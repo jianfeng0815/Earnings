@@ -17,6 +17,7 @@ TYPES = {"产品数据": 3, "新品管线": 2, "战略指引": 2, "业绩会问�
 TOTAL_CAP = 8
 BANNED = ["表现强劲", "稳健", "持续发力", "看好", "赋能", "护城河", "用户参与度提升", "亮眼", "强劲增长",
           "持续向好", "行稳致远", "高质量发展", "多款长青", "抓手"]
+RANK = re.compile(r"畅销榜|免费榜|下载榜|下载榜首|榜第|榜单|榜首|Top ?\s?\d|TOP ?\s?\d|愿望单|心愿单|Sensor ?Tower|data\.ai|点点数据|七麦|Steam ?愿望单|名第\s*\d|排名第")
 errs = []
 def E(msg): errs.append(msg)
 
@@ -164,6 +165,7 @@ else:
         if len(txt) > lim: E(f"{tag}: text {len(txt)} chars > {lim}")
         for b in BANNED:
             if b in txt: E(f"{tag}: banned phrase '{b}'")
+        if t != "分析" and RANK.search(txt): E(f"{tag}: ranking / third-party list not allowed: '{RANK.search(txt).group()}'")
         nt = norm(txt)
         if nt in texts: E(f"{tag}: duplicate text of {texts[nt]}")
         texts[nt] = tag
