@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "statement.schema.json",
+  "title": "管理层说法（statements.jsonl 每行一条）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stmt_id", "slug", "cycle", "doc_id", "location", "kind", "topics", "quote_original"],
+  "properties": {
+    "stmt_id": {"type": "string", "pattern": "^S-[a-z0-9]+-20[0-9]{2}Q[1-4]-[0-9]{4}$"},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+$"},
+    "cycle": {"type": "string", "pattern": "^20[0-9]{2}Q[1-4]$"},
+    "doc_id": {"type": "string", "pattern": "^D-[a-z0-9]+-20[0-9]{2}Q[1-4]-[0-9]{3}$"},
+    "location": {"type": "string", "minLength": 1},
+    "speaker": {
+      "type": "object",
+      "required": ["name", "title"],
+      "properties": {"name": {"type": "string"}, "title": {"type": "string"}}
+    },
+    "section": {"enum": ["prepared_remarks", "qa", "document"]},
+    "question": {
+      "type": "object",
+      "required": ["text"],
+      "properties": {"text": {"type": "string"}, "asker_org": {"type": "string"}, "is_summary": {"type": "boolean"}}
+    },
+    "kind": {"enum": ["guidance", "pipeline", "strategy", "explanation", "operating_data", "organization", "capital", "risk"]},
+    "topics": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "products": {"type": "array", "items": {"type": "string"}},
+    "quote_original": {"type": "string", "minLength": 1},
+    "quote_zh": {"type": "string"},
+    "target_period": {"type": "string"},
+    "numbers": {"type": "array", "items": {"type": "string", "pattern": "^F-"}},
+    "note": {"type": "string"},
+    "void": {"type": "boolean"},
+    "void_reason": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"const": "guidance"}}}, "then": {"required": ["target_period"]}},
+    {"if": {"properties": {"section": {"const": "qa"}}}, "then": {"required": ["question", "speaker"]}},
+    {"if": {"properties": {"section": {"const": "prepared_remarks"}}}, "then": {"required": ["speaker"]}}
+  ]
+}

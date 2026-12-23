@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fact.schema.json",
+  "title": "数字事实（facts.jsonl 每行一条）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["fact_id", "slug", "cycle", "metric_id", "label_raw", "value_raw", "value", "unit", "metric_type", "period", "basis", "scope", "is_comparative", "status", "confidence"],
+  "properties": {
+    "fact_id": {"type": "string", "pattern": "^F-[a-z0-9]+-20[0-9]{2}Q[1-4]-[0-9]{5}$"},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+$"},
+    "cycle": {"type": "string", "pattern": "^20[0-9]{2}Q[1-4]$"},
+    "metric_id": {"type": "string", "minLength": 1},
+    "label_raw": {"type": "string", "minLength": 1},
+    "value_raw": {"type": "string", "minLength": 1},
+    "value": {"type": "string", "pattern": "^-?[0-9]+(\\.[0-9]+)?$"},
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+        "scale": {"enum": ["1", "thousand", "10thousand", "million", "100million", "billion", "trillion"]},
+        "count_unit": {"type": "string"}
+      },
+      "required": ["scale"]
+    },
+    "metric_type": {"enum": ["amount", "count", "ratio", "growth", "per_unit", "text_number"]},
+    "percent_form": {"const": "percent"},
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["end", "kind"],
+      "properties": {
+        "start": {"type": ["string", "null"], "format": "date"},
+        "end": {"type": "string", "format": "date"},
+        "kind": {"enum": ["quarter", "half", "nine_months", "year", "ytd_other", "point_in_time", "lifetime", "period_average"]},
+        "fiscal_label": {"type": "string"},
+        "calendar_quarter": {"type": "string", "pattern": "^20[0-9]{2}Q[1-4]$"}
+      }
+    },
+    "basis": {"type": "string", "minLength": 1},
+    "scope": {"type": "string", "minLength": 1},
+    "continuity": {"enum": ["continuing", "total"]},
+    "is_comparative": {"type": "boolean"},
+    "restatement": {
+      "type": "object",
+      "properties": {"restated": {"type": "boolean"}, "reason": {"type": "string"}},
+      "required": ["restated"]
+    },
+    "status": {"enum": ["disclosed", "derived"]},
+    "derivation": {
+      "type": "object",
+      "required": ["formula", "inputs"],
+      "properties": {
+        "formula": {"type": "string"},
+        "inputs": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["doc_id", "locator", "quote"],
+      "properties": {
+        "doc_id": {"type": "string", "pattern": "^D-[a-z0-9]+-20[0-9]{2}Q[1-4]-[0-9]{3}$"},
+        "page": {"type": ["integer", "null"], "minimum": 1},
+        "locator": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1}
+      }
+    },
+    "confidence": {"enum": ["exact", "transcribed", "text_approx"]},
+    "note": {"type": "string"},
+    "void": {"type": "boolean"},
+    "void_reason": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"const": "disclosed"}}}, "then": {"required": ["source"]}},
+    {"if": {"properties": {"status": {"const": "derived"}}}, "then": {"required": ["derivation"]}},
+    {"if": {"properties": {"metric_type": {"enum": ["ratio", "growth"]}}}, "then": {"required": ["percent_form"]}},
+    {"if": {"properties": {"period": {"properties": {"kind": {"not": {"enum": ["quarter", "period_average"]}}}}}}, "then": {"properties": {"period": {"not": {"required": ["calendar_quarter"]}}}}}
+  ]
+}

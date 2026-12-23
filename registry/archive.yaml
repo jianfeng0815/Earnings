@@ -1,0 +1,50 @@
+# 原文存档库与采集配置｜总控维护｜v0.2 2026-12-10
+# D1 已定：存档库在腾讯网盘，采集配置页在关联的腾讯文档。
+# 云上目录名、文件名、配置页地址均来自 tdrive CLI / drives 的实际输出，不自行拼接。
+# 配置页里的源地址只是"去哪里找官方原文"的采集线索；入库事实仍以存档库里的原文为准。
+
+archive:
+  location: "tdrive:/游戏行业财报资料库"
+  access: "tdrive CLI（已接入 Agent：Claude Code）；ls 列目录，cp 逐份下载原文；所有命令加 --json"
+  layout: "<类型>/<公司>/<文件>"   # 类型见下 archive_categories；公司目录名见各类型实际列举
+  naming: "<YYYYQn>_<类型英文>_<公司>_<来源或标题>"   # 例：2026Q3_earnings_腾讯_腾讯2026Q3业绩公告中文含完整财报表
+  formats: ["pdf", "html", "md"]
+  coverage_from: "2023Q1"          # 云端实际存有更早年度原文（如腾讯自 2020Q1），按本范围取用
+  t1_may_write: false              # 云端存档库只读，T1 只下载与登记，不写回云端
+
+  host:
+    product: "腾讯网盘"
+    drive: "tdrive"
+    connected_source: "tencent-docs"   # 腾讯文档，只读，采集配置页所在来源
+    agent_name: "Claude Code"
+
+  archive_categories:
+    - {key: earnings,      path: "tdrive:/游戏行业财报资料库/Earnings财报原文",                     company_dirs: 46}
+    - {key: presentation,  path: "tdrive:/游戏行业财报资料库/Presentation业绩会",                   company_dirs: 32}
+    - {key: transcript,    path: "tdrive:/游戏行业财报资料库/Transcript业绩会现场逐字稿和QA",        company_dirs: 32}
+
+  # 云端为只读来源：目录不能整体下载，需 ls 后逐份 cp；云内写操作一律被拒。
+  read_only: true
+
+# 采集配置：业绩材料原文的源地址（去哪里采集）
+collection_config:
+  location: "tencent-docs:/游戏行业头部厂商业绩材料采集配置页"
+  file_id: "ZfpDXQrhLBxvegNPnh"
+  format: "tencentsheet (xlsx 导出)"
+  access: "tdrive cp \"tencent-docs:/游戏行业头部厂商业绩材料采集配置页\" <本地目录> --json（只读导出，同名覆盖本地文件需先确认）"
+  companies: 45          # 配置页行数；另有仅财报原文目录有的金山软件，名册合计 46 家
+  columns: ["公司", "财报原文·源地址", "财报原文·类型", "业绩会PPT·源地址", "业绩会PPT·类型", "逐字稿·源地址", "逐字稿·类型"]
+  name_alignment: "registry/name_alignment.yaml"   # 45 家配置页公司 + 1 家仅云端有 ↔ 46 家名册 ↔ 云端 46 个公司目录名，含逐家源地址
+  coverage:
+    财报原文: {with_url: 44, by_type: {"官方": 32, "交易所": 12, "已私有化(2026-08)": 1}}
+    业绩会PPT: {with_url: 35, by_type: {"官方": 35}}
+    逐字稿: {with_url: 31, by_type: {"官方": 11, "第三方转译": 17, "官方音频·需转译": 3}}
+  source_types: ["官方", "交易所", "已私有化(2026-08)", "第三方转译", "官方音频·需转译"]
+
+# 红线与采集配置的关系（见 README 五条红线、specs/01_事实数据规范.md）：
+# - 标注"第三方转译"的地址仅作定位线索，不得把第三方数据当事实来源；
+#   逐字稿须回到官方原文或官方音频转写，并在 documents.jsonl 里注明出处。
+# - "官方音频·需转译"须以存档库里已入库的官方音频转写稿为准。
+# - 配置页公司名与 registry/companies.yaml 的 name_cn / name_en 不完全一致，
+#   配置页 45 家 + 仅云端有的金山软件 1 家 = 名册 46 家；逐家对齐结果见 registry/name_alignment.yaml，
+#   T1 按其中的 slug / config_name / cloud_dirs 定位，不自行标准化名称。

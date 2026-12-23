@@ -1,0 +1,180 @@
+{
+ "facts_checked": 0,
+ "info_checked": 86,
+ "issues": [
+  {
+   "ref": "info#4",
+   "kind": "text",
+   "detail": "“4月”“今夏起陆续回归”不在引用的新闻稿p1（仅写Renewed a publishing agreement），出自业绩会转写稿",
+   "fix": "file改为2024Q1_transcript p0，quote用“renewed agreement with Blizzard Entertainment in April to bring beloved titles back to China sequentially beginning this summer”"
+  },
+  {
+   "ref": "info#7",
+   "kind": "basis",
+   "detail": "结论“Q1游戏增长靠长青老产品”与管理层原话相反：增长主要来自新品《逆水寒》手游和《蛋仔派对》；“世界之外贡献增量”没有原文支持（原文只有iOS畅销第3）",
+   "fix": "依据2024Q1_transcript p0“growth was primarily due to increased revenue contribution from newly launched games, such as Justice Mobile, and ... Eggie Party”及新闻稿p1改写，长青产品纪录作为补充"
+  },
+  {
+   "ref": "info#15",
+   "kind": "basis",
+   "detail": "Q2游戏增长管理层归因于《第五人格》《逆水寒》手游；魔兽6月才回归，basis原文是“will increase PC revenue”（将来时），不能作为Q2增量；七日世界、永劫手游均为7月（Q3）上线，不是Q2贡献",
+   "fix": "依据2024Q2_transcript p0“growth was primarily due to ... Identity V and Justice Mobile”改写；删掉魔兽和7月新品的Q2归因"
+  },
+  {
+   "ref": "info#18",
+   "kind": "dup",
+   "detail": "永劫三周年更新带来的同时在线新峰值，#10（2024Q2）已写过（三周年Steam在线纪录38万），本条重复且未给新数字",
+   "fix": "删“三周年更新带动同时在线新峰值”，只保留Q3收入纪录和手游9月畅销第4"
+  },
+  {
+   "ref": "info#21",
+   "kind": "text",
+   "detail": "说话人：原文是丁磊先用中文作答（“Dreamweaver has stable data. This August...”），Bill Pang只是翻译；其他条目同类情况都记为丁磊，本条不一致",
+   "fix": "speaker改为丁磊（CEO）（2024Q3_transcript p0）"
+  },
+  {
+   "ref": "info#24",
+   "kind": "text",
+   "detail": "原文是“attracting over 10 million players in its first 72 hours”，说的是玩家数，不是注册数",
+   "fix": "改为“72小时玩家破1000万”"
+  },
+  {
+   "ref": "info#29",
+   "kind": "text",
+   "detail": "说话人：原始回答是中文（转写稿把说话人误标成“Frag Punk”，当场管理层只有丁磊和Bill Pang），Bill Pang是翻译；正文写“管理层”，speaker填Bill Pang，两处不一致",
+   "fix": "speaker改为丁磊（CEO），正文用“丁磊（CEO）：”开头（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#30",
+   "kind": "text",
+   "detail": "说话人：中文原答者被误标为“Frag Punk”（即丁磊，“I will answer this question...”），Bill Pang只是翻译",
+   "fix": "speaker改为丁磊（CEO）（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#32",
+   "kind": "text",
+   "detail": "“3月28日新增河西地图”不在引用的新闻稿p1里",
+   "fix": "出自2025Q1_transcript p0“We added more fresh content on March 28, introducing Hexi”；补充这条出处，或删掉这半句"
+  },
+  {
+   "ref": "info#36",
+   "kind": "text",
+   "detail": "“4月登陆主机”不在引用的新闻稿p1里",
+   "fix": "出自2025Q1_transcript p0“chapter two of season one on April 29th ... FragPunk also debuted on consoles”；补充出处或删掉"
+  },
+  {
+   "ref": "info#45",
+   "kind": "text",
+   "detail": "说话人无法核实：转写稿把中文原答标为“Bill Pang”，Bill的英文翻译以“thank you for the answer”开头，说明原答者另有其人，但原文没写是丁磊",
+   "fix": "改为“管理层”，或核对官方回放后再定（2025Q2_transcript p0）"
+  },
+  {
+   "ref": "info#46",
+   "kind": "quality",
+   "detail": "把两组问答合成了一条：漫威争锋S3那部分是Richie Sun问的，“漫威秘法狂乱面临长线增长挑战”是Jialong Shi另提的问题",
+   "fix": "删掉漫威秘法狂乱半句，或拆成单独一条（2025Q2_transcript p0）"
+  },
+  {
+   "ref": "info#47",
+   "kind": "basis",
+   "detail": "basis里的梦幻端游PCU 293万是2025年8月（Q3）的事，无限服也是7月才开，都不能解释Q2增长；管理层给的Q2同比驱动是燕云、漫威争锋、第五人格",
+   "fix": "依据2025Q2_transcript p0“year-over-year growth was mainly driven by ... Will Wings Meet and Marvel Rivals, as well as ... Identity V”改写"
+  },
+  {
+   "ref": "info#52",
+   "kind": "text",
+   "detail": "说话人错误：回答这个问题的是Drew Peng Hu（即胡志鹏，执行副总裁），不是丁磊",
+   "fix": "speaker改为胡志鹏（执行副总裁）（2025Q3_transcript p0“Drew Peng Hu: I will answer this question...”）"
+  },
+  {
+   "ref": "info#53",
+   "kind": "text",
+   "detail": "说话人：胡志鹏先用中文作答，Bill Peng是翻译；按其他条目的惯例应记原答者",
+   "fix": "speaker改为胡志鹏（执行副总裁）（2025Q3_transcript p0）"
+  },
+  {
+   "ref": "info#54",
+   "kind": "text",
+   "detail": "说话人：胡志鹏先用中文作答（“...the data of the fifth personality was higher than that of the same period”），Bill Peng是翻译",
+   "fix": "speaker改为胡志鹏（执行副总裁）（2025Q3_transcript p0）"
+  },
+  {
+   "ref": "info#62",
+   "kind": "text",
+   "detail": "说话人：丁磊先用中文作答（“梦幻西游PC...做了三件最重要的事情”），Bill Pang是翻译",
+   "fix": "speaker改为丁磊（CEO）（2025Q4_transcript p0）"
+  },
+  {
+   "ref": "info#63",
+   "kind": "basis",
+   "detail": "“新品空窗期”与事实不符：Q4有《命运：群星》国服10月16日上线、《逆水寒》手游11月7日出海、《燕云》11月14日海外上线",
+   "fix": "删“新品空窗期”；依据2025Q3_earnings p1、2025Q4_transcript p0（Q4同比增长来自梦幻端游、燕云、漫威争锋）改写"
+  },
+  {
+   "ref": "info#67",
+   "kind": "dup",
+   "detail": "“按Q3上线窗口推进”和#59（2025Q4“计划2026年Q3正式上线”）是同一里程碑，时间没变",
+   "fix": "只保留新信息（筹备“破晓”测试、付费以角色和外观为核心）"
+  },
+  {
+   "ref": "info#67",
+   "kind": "text",
+   "detail": "说话人名字没还原：“Hu Jiepeng”是机器转写错误，网易执行副总裁是胡志鹏（20-F写作Zhipeng Hu；2026Q2转写稿作“Hu Zhi Pang, executive vice president”）",
+   "fix": "speaker改为胡志鹏（执行副总裁）"
+  },
+  {
+   "ref": "info#68",
+   "kind": "text",
+   "detail": "说话人名字没还原：胡杰鹏应为胡志鹏（理由同#67）",
+   "fix": "speaker和正文都改为胡志鹏（执行副总裁）"
+  },
+  {
+   "ref": "info#69",
+   "kind": "text",
+   "detail": "说话人名字没还原：胡杰鹏应为胡志鹏（理由同#67）",
+   "fix": "speaker和正文都改为胡志鹏（执行副总裁）"
+  },
+  {
+   "ref": "info#75",
+   "kind": "text",
+   "detail": "说话人错误：回答者是Hu Zhi Pang（胡志鹏，执行副总裁，“第一个,我们对精品游戏内容的投入...”），不是丁磊",
+   "fix": "speaker改为胡志鹏（执行副总裁）（2026Q2_transcript p0）"
+  },
+  {
+   "ref": "info#76",
+   "kind": "text",
+   "detail": "说话人：胡志鹏先用中文作答，Bill Pang是翻译；另外“因美术与肉鸽玩法过于大胆”有夸大，原文是在尝试大胆美术和肉鸽玩法时没把新手学习成本降够",
+   "fix": "speaker改为胡志鹏（执行副总裁）；改为“大胆的美术与肉鸽玩法下新手学习成本未降够”（2026Q2_transcript p0）"
+  },
+  {
+   "ref": "info#78",
+   "kind": "text",
+   "detail": "“江南”更新不在引用的新闻稿p2里",
+   "fix": "出自2026Q3_transcript p0“the Jiangnan update once again drove growth across key metrics”；补充出处"
+  },
+  {
+   "ref": "info#80",
+   "kind": "text",
+   "detail": "说话人“庞会泽（高级副总裁）”只出现在这份第三方中文转写稿里；前几季回答游戏问题的执行副总裁都是胡志鹏，没有其他材料能佐证这个人名和职务（低置信）",
+   "fix": "核对官方回放或投资者演示材料；核不了就改为“管理层”"
+  },
+  {
+   "ref": "info#83",
+   "kind": "text",
+   "detail": "说话人“庞会泽（高级副总裁）”无法佐证（同#80，低置信）",
+   "fix": "同#80"
+  },
+  {
+   "ref": "info#84",
+   "kind": "text",
+   "detail": "说话人错误：转写稿写明回答者是“Amber（管理层代表）”，Bill Pang只是现场翻译",
+   "fix": "speaker改为Amber（管理层代表）（2026Q3_transcript p0）"
+  },
+  {
+   "ref": "info#85",
+   "kind": "basis",
+   "detail": "“季内无新品接力”与事实不符：《遗忘之海》2026年7月（Q3）国内上线，《梦幻西游：重逢》也在Q3上线（同文件#82）",
+   "fix": "依据2026Q2_transcript p0“Sea of Remnants. Released in China in July”改写，例如“Q3新品遗忘之海首发口碑受挫，未能抵消部分自研游戏收入回落”"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# fiscal_end_month: month in which the fiscal year ends; used to map YTD -> single quarter
+tencent:  {name: 腾讯, fy_end: 12, currency: CNY, ticker: 0700.HK}
+netease:  {name: 网易, fy_end: 12, currency: CNY, ticker: 9999.HK}
+nintendo: {name: 任天堂, fy_end: 3, currency: JPY, ticker: 7974.T}
+krafton:  {name: Krafton, fy_end: 12, currency: KRW, ticker: 259960.KS}
+ubisoft:  {name: 育碧, fy_end: 3, currency: EUR, ticker: UBI.PA}
+"37":     {name: 三七互娱, fy_end: 12, currency: CNY, ticker: 002555.SZ}

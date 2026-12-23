@@ -1,0 +1,90 @@
+{
+ "facts_checked": 0,
+ "info_checked": 88,
+ "issues": [
+  {
+   "ref": "info#29",
+   "kind": "text",
+   "detail": "说话人混拼：“2024年新品开发投入约1400亿韩元”是CEO金昌汉回答第一问时说的；CFO只回答了60/40拆分与模拟测算方法。",
+   "fix": "该半句改标CEO，或删去（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#34",
+   "kind": "text",
+   "detail": "说话人：逐字稿中回答JPM手游问题（四条产品线+20%~40%、4月进阶服装日销纪录）的段落标为T. S. Chang（PUBG IP系列负责人），不是CFO；本场CFO只在回答高盛的BM问题时出现（info#39 basis中“CFO称”同理）。",
+   "fix": "speaker改为“张泰锡（PUBG IP系列负责人）”（2025Q1_transcript p0）"
+  },
+  {
+   "ref": "info#38",
+   "kind": "text",
+   "detail": "说话人：回答NH(韩宰敏)关于inZOI问题的段落标为T. S. Chang，不是CFO。",
+   "fix": "speaker改为“张泰锡（PUBG IP系列负责人）”（2025Q1_transcript p0）"
+  },
+  {
+   "ref": "info#30",
+   "kind": "text",
+   "detail": "原文是“流失用户回流+拓展西方用户群”（churned users will return and ... expand to Western user base），文字写成“召回西方用户”，含义走样。",
+   "fix": "改为“意在常青化、召回流失用户并拓展西方用户”（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#47",
+   "kind": "text",
+   "detail": "“开学季淡季”原文没有，原文只说seasonality。",
+   "fix": "改为“季节性淡季”（2025Q2_transcript p0）"
+  },
+  {
+   "ref": "info#56",
+   "kind": "text",
+   "detail": "PUBG IP总收入+13%是“剔除2024年合作方激励收入”后的口径（同句mobile +11%即剔除口径，随后Consequently +13%），文字没写口径，容易误读为报表口径。",
+   "fix": "改为“剔除2024年合作方激励后PUBG IP总收入同比+13%”（2025Q4_transcript p0）"
+  },
+  {
+   "ref": "info#62",
+   "kind": "text",
+   "detail": "“1月合作方技术服务费已明显回升”出自CFO的发言稿；CEO回答汇丰时只说“1月数据已回升”，没有具体到技术服务费。",
+   "fix": "改为“1月数据已回升（CFO：合作方技术服务费1月已回升）”或拆开标说话人（2025Q4_transcript p0）"
+  },
+  {
+   "ref": "info#82",
+   "kind": "text",
+   "detail": "“PUBG Mobile Flash同步CBT”不准确：PUBG Mobile Flash自去年9月起已在多个新兴国家CBT，11月CBT的是BGMI Air。",
+   "fix": "改为“PUBG Mobile Flash自9月起在新兴市场CBT，BGMI Air 11月CBT”（2026Q3_transcript p0）"
+  },
+  {
+   "ref": "info#68",
+   "kind": "quality",
+   "detail": "Socar自动驾驶合资/韩华航空航天是非游戏业务，归为“新品管线”类型不对，信息与游戏业务关系弱。",
+   "fix": "改归战略指引并补理由（物理AI），或删除"
+  },
+  {
+   "ref": "info#11",
+   "kind": "text",
+   "detail": "《Hi-Fi Rush》有官方中文名《完美音浪》。",
+   "fix": "改为《完美音浪》"
+  },
+  {
+   "ref": "info#27",
+   "kind": "dup",
+   "detail": "《inZOI》2025年3月抢先体验已在2024Q3 info#19出现（3月28日），本季没有新数字；Smart Zoi与DnD Mobile软上线是新信息。",
+   "fix": "删去inZOI 3月EA半句，只留Smart Zoi/DnD Mobile"
+  },
+  {
+   "ref": "info#45",
+   "kind": "dup",
+   "detail": "7万亿韩元目标及PUBG/新IP拆分已在2024Q4 info#28、#29出现（60%/40%）；本条4万亿/3万亿只是同一目标的重述，不是数字更新。另，speaker“Jin Oh”应为Jin-Ho Oh（首席全球发行官），且引自幻灯片而非口述。",
+   "fix": "删除，或改写成全球发行部门新增的具体职责/数字"
+  },
+  {
+   "ref": "info#59",
+   "kind": "dup",
+   "detail": "《深海迷航2》2026年抢先体验已在2025Q2 info#43出现；Steam愿望单第1在2026Q1 info#66又出现一次。",
+   "fix": "删去“2026年抢先体验”，保留愿望单第1、《幻兽帕鲁》手游CBT、Neon Giant新作；info#66删去愿望单第1半句"
+  },
+  {
+   "ref": "info#84",
+   "kind": "dup",
+   "detail": "5款科隆展新作“2027年前上线”已在2026Q2 info#75列过；本条新增的只有《inZOI》正式版/PS5版、《幻兽帕鲁》手游、Waltz and Jam。",
+   "fix": "只写新增项"
+  }
+ ]
+}

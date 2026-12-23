@@ -1,0 +1,377 @@
+# 公司名对齐表｜总控维护｜v0.2 2026-12-22
+# 三方名称逐家核对：腾讯文档「游戏行业头部厂商业绩材料采集配置页」45 家、
+# registry/companies.yaml 46 家、网盘三类原文目录下的 46 家公司目录名（Earnings 46 / Presentation 32 / Transcript 32）。
+# 用途：T1 用 slug 定位配置页行与云端目录；不改动 companies.yaml 的名册与分层。
+#
+# 字段：
+#   slug          名册中的公司代号（46 家名册内全部已配 slug，2026-12-22 扩编后无 null）
+#   config_name   配置页「公司」列原文（逐字）
+#   cloud_dirs    三类原文目录里的实际公司目录名；无该目录则省略该键
+#   urls          配置页三类源地址与类型（逐字；空串表示配置页未填）
+#   note          需要总控或 T1 留意的事项
+
+meta:
+  config_source: "tencent-docs:/游戏行业头部厂商业绩材料采集配置页"
+  config_file_id: "ZfpDXQrhLBxvegNPnh"
+  roster: "registry/companies.yaml"
+  archive: "registry/archive.yaml"
+  cloud_category_keys: ["earnings", "presentation", "transcript"]
+  counts:
+    config_rows: 45
+    roster_companies: 46
+    matched_to_roster: 45              # 配置页 45 行全部匹配到名册
+    config_only: 0
+    cloud_only: 1                      # 金山软件：仅财报原文目录有，配置页无，已纳入名册（slug: kingsoft）
+  conventions:
+    - "config_name、cloud_dirs、urls 三类值逐字照抄来源；不做名称标准化或大小写改写"
+    - "云端目录名与配置页公司名不一致时，以 cloud_dirs 里的实际目录名拼接路径"
+    - "urls 的 type=第三方转译 / 官方音频·需转译 只是采集线索，不能当事实来源（见 archive.yaml 红线说明）"
+    - "2026-12-22 扩编：原 config_only 的 10 家与 cloud_only 的金山软件均已纳入名册，T1 采集范围 = 名册 46 家"
+
+companies:
+  - slug: "37"
+    config_name: 三七互娱
+    cloud_dirs: {earnings: 三七互娱}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=002555", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: bandai
+    config_name: Bandai Namco
+    cloud_dirs: {earnings: Bandai Namco, presentation: Bandai Namco, transcript: Bandai Namco}
+    urls:
+      财报原文: {url: "https://www.bandainamco.co.jp/en/ir", type: 官方}
+      业绩会PPT: {url: "https://www.bandainamco.co.jp/en/ir", type: 官方}
+      逐字稿: {url: "https://www.bandainamco.co.jp/ir/result/interview/index.html", type: 官方}
+  - slug: bilibili
+    config_name: 哔哩哔哩
+    cloud_dirs: {earnings: 哔哩哔哩, presentation: 哔哩哔哩, transcript: 哔哩哔哩}
+    urls:
+      财报原文: {url: "https://ir.bilibili.com/", type: 官方}
+      业绩会PPT: {url: "https://ir.bilibili.com", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/nasdaq/s/bili", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: capcom
+    config_name: Capcom
+    cloud_dirs: {earnings: Capcom, presentation: Capcom, transcript: Capcom}
+    urls:
+      财报原文: {url: "https://www.capcom.co.jp/ir/english/", type: 官方}
+      业绩会PPT: {url: "https://www.capcom.co.jp/ir/english/", type: 官方}
+      逐字稿: {url: "https://www.capcom.co.jp/ir/english/", type: 官方}
+  - slug: cdprojekt
+    config_name: CD Projekt
+    cloud_dirs: {earnings: CD Projekt, presentation: CD Projekt, transcript: CD Projekt}
+    urls:
+      财报原文: {url: "https://www.cdprojekt.com/en/investors/", type: 官方}
+      业绩会PPT: {url: "https://www.cdprojekt.com/en/investors/", type: 官方}
+      逐字稿: {url: "https://www.cdprojekt.com/en/investors/", type: 官方}
+  - slug: century
+    config_name: 世纪华通
+    cloud_dirs: {earnings: 世纪华通}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=002602", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: cmge
+    config_name: 中手游
+    cloud_dirs: {earnings: 中手游}
+    urls:
+      财报原文: {url: "https://www.cmge.com/cn/investorRelations", type: 官方}
+      业绩会PPT: {url: "https://www.cmge.com/cn/investorRelations", type: 官方}
+      逐字稿: {url: "https://www.cmge.com/cn/investorRelations", type: 官方音频·需转译}
+    note: 逐字稿须以存档库里已入库的官方音频转写稿为准
+  - slug: cyberagent
+    config_name: CyberAgent
+    cloud_dirs: {earnings: CyberAgent, presentation: CyberAgent, transcript: CyberAgent}
+    urls:
+      财报原文: {url: "https://www.cyberagent.co.jp/en/ir/", type: 官方}
+      业绩会PPT: {url: "https://www.cyberagent.co.jp/en/ir/", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/otc/s/cyagf", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: ea
+    config_name: EA
+    cloud_dirs: {earnings: Electronic Arts, transcript: Electronic Arts}
+    urls:
+      财报原文: {url: "", type: "已私有化(2026-08)"}
+      业绩会PPT: {url: "", type: "已私有化(2026-08)"}
+      逐字稿: {url: "", type: ""}
+    note: 配置页标注已私有化(2026-08)，无源地址；云端仍有财报原文与逐字稿目录
+  - slug: embracer
+    config_name: Embracer
+    cloud_dirs: {earnings: Embracer, presentation: Embracer, transcript: Embracer}
+    urls:
+      财报原文: {url: "https://embracer.com/investors", type: 官方}
+      业绩会PPT: {url: "https://embracer.com/investors", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/EMBRAC-B.ST/earnings/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: gbits
+    config_name: 吉比特
+    cloud_dirs: {earnings: 吉比特, presentation: 吉比特}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=603444", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+    note: 云端有 PPT 目录，但配置页该格为空
+  - slug: giant
+    config_name: 巨人网络
+    cloud_dirs: {earnings: 巨人网络}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=002558", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: igg
+    config_name: IGG
+    cloud_dirs: {earnings: IGG, presentation: IGG}
+    urls:
+      财报原文: {url: "https://investor.igg.com/financial_report.php", type: 官方}
+      业绩会PPT: {url: "https://investor.igg.com/", type: 官方}
+      逐字稿: {url: "https://investor.igg.com/", type: 官方音频·需转译}
+    note: 逐字稿须以存档库里已入库的官方音频转写稿为准
+  - slug: kaiying
+    config_name: 恺英网络
+    cloud_dirs: {earnings: 恺英网络}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=002517", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: koeitecmo
+    config_name: 光荣特库摩
+    cloud_dirs: {earnings: Koei Tecmo, presentation: Koei Tecmo, transcript: Koei Tecmo}
+    urls:
+      财报原文: {url: "https://www.koeitecmo.co.jp/e/ir/", type: 官方}
+      业绩会PPT: {url: "https://www.koeitecmo.co.jp/e/ir/", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/3635.T/earnings-calls/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: konami
+    config_name: 科乐美
+    cloud_dirs: {earnings: Konami, presentation: Konami}
+    urls:
+      财报原文: {url: "https://www.konami.com/ir/en/ir-data/statements.html", type: 官方}
+      业绩会PPT: {url: "https://www.konami.com/ir/en/ir-data/meeting.html", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/9766.T/earnings/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: krafton
+    config_name: Krafton
+    cloud_dirs: {earnings: Krafton, presentation: Krafton}
+    urls:
+      财报原文: {url: "https://www.krafton.com/en/ir/", type: 官方}
+      业绩会PPT: {url: "https://www.krafton.com/en/ir/", type: 官方}
+      逐字稿: {url: "https://stockanalysis.com/quote/krx/259960/transcripts", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: microsoft
+    config_name: 微软
+    cloud_dirs: {earnings: Microsoft, presentation: Microsoft, transcript: Microsoft}
+    urls:
+      财报原文: {url: "https://www.microsoft.com/en-us/Investor/earnings", type: 官方}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "https://earningscall.biz/e/nasdaq/s/msft", type: 第三方转译}
+    note: 云端有 PPT 目录但配置页 PPT 格为空；逐字稿类型为第三方转译
+  - slug: ncsoft
+    config_name: NCSOFT
+    cloud_dirs: {earnings: NCSOFT, presentation: NCSOFT}
+    urls:
+      财报原文: {url: "https://www.ncsoft.com/en/ir", type: 官方}
+      业绩会PPT: {url: "https://www.ncsoft.com/en/ir", type: 官方}
+      逐字稿: {url: "https://stockanalysis.com/quote/krx/036570/transcripts", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: netease
+    config_name: 网易
+    cloud_dirs: {earnings: 网易, presentation: 网易, transcript: 网易}
+    urls:
+      财报原文: {url: "https://ir.netease.com/financial-information/quarterly-results", type: 官方}
+      业绩会PPT: {url: "https://ir.netease.com/shareholder-services/presentation", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/nasdaq/s/ntes", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: netmarble
+    config_name: Netmarble
+    cloud_dirs: {earnings: Netmarble, presentation: Netmarble}
+    urls:
+      财报原文: {url: "https://company.netmarble.com/ir/earnings", type: 官方}
+      业绩会PPT: {url: "https://company.netmarble.com/ir/earnings", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/251270.KS/earnings/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: nexon
+    config_name: Nexon
+    cloud_dirs: {earnings: Nexon, presentation: Nexon, transcript: Nexon}
+    urls:
+      财报原文: {url: "https://www.nexon.co.jp/en/ir/", type: 官方}
+      业绩会PPT: {url: "https://www.nexon.co.jp/en/ir/", type: 官方}
+      逐字稿: {url: "https://www.nexon.co.jp/en/ir/", type: 官方}
+  - slug: nintendo
+    config_name: 任天堂
+    cloud_dirs: {earnings: Nintendo, presentation: Nintendo, transcript: Nintendo}
+    urls:
+      财报原文: {url: "https://www.nintendo.co.jp/ir/en", type: 官方}
+      业绩会PPT: {url: "https://www.nintendo.co.jp/ir/en", type: 官方}
+      逐字稿: {url: "https://www.nintendo.co.jp/ir/en/events/index.html", type: 官方}
+  - slug: pearlabyss
+    config_name: Pearl Abyss
+    cloud_dirs: {earnings: Pearl Abyss}
+    urls:
+      财报原文: {url: "https://www.pearlabyss.com/en-US/IR/Data/Performance", type: 官方}
+      业绩会PPT: {url: "https://www.pearlabyss.com/en-US/IR/Data/Performance", type: 官方}
+      逐字稿: {url: "https://stockanalysis.com/quote/krx/263750/transcripts", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: perfect
+    config_name: 完美世界
+    cloud_dirs: {earnings: 完美世界}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=002624", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: roblox
+    config_name: Roblox
+    cloud_dirs: {earnings: Roblox, presentation: Roblox, transcript: Roblox}
+    urls:
+      财报原文: {url: "https://ir.roblox.com/", type: 官方}
+      业绩会PPT: {url: "https://ir.roblox.com", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/nyse/s/rblx", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: sea
+    config_name: SEA
+    cloud_dirs: {earnings: Sea, presentation: Sea, transcript: Sea}
+    urls:
+      财报原文: {url: "https://www.sea.com/investor/quarterlyresults", type: 官方}
+      业绩会PPT: {url: "https://www.sea.com/investor/quarterlyresults", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/nyse/s/se", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: segasammy
+    config_name: 世嘉飒美
+    cloud_dirs: {earnings: Sega Sammy, presentation: Sega Sammy, transcript: Sega Sammy}
+    urls:
+      财报原文: {url: "https://www.segasammy.co.jp/en/ir/library/", type: 官方}
+      业绩会PPT: {url: "https://www.segasammy.co.jp/en/ir/library/presentation/", type: 官方}
+      逐字稿: {url: "https://www.segasammy.co.jp/en/ir/library/", type: 官方}
+  - slug: shenzhou
+    config_name: 神州泰岳
+    cloud_dirs: {earnings: 神州泰岳}
+    urls:
+      财报原文: {url: "http://www.cninfo.com.cn/new/disclosure/stock?stockCode=300002", type: 交易所}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: sony
+    config_name: Sony
+    cloud_dirs: {earnings: Sony, presentation: Sony, transcript: Sony}
+    urls:
+      财报原文: {url: "https://www.sony.com/en/SonyInfo/IR/library/presen/er/archive.html", type: 官方}
+      业绩会PPT: {url: "https://www.sony.com/en/SonyInfo/IR/library/presen/", type: 官方}
+      逐字稿: {url: "https://www.sony.com/en/SonyInfo/IR/library/presen/er/archive.html", type: 官方}
+  - slug: square
+    config_name: Square Enix
+    cloud_dirs: {earnings: Square Enix, presentation: Square Enix, transcript: Square Enix}
+    urls:
+      财报原文: {url: "https://www.square-enix.com/eng/ir/", type: 官方}
+      业绩会PPT: {url: "https://www.hd.square-enix.com/eng/ir/library/explanatory.html", type: 官方}
+      逐字稿: {url: "https://www.hd.square-enix.com/eng/ir/library/", type: 官方}
+  - slug: taketwo
+    config_name: Take-Two
+    cloud_dirs: {earnings: Take-Two, presentation: Take-Two, transcript: Take-Two}
+    urls:
+      财报原文: {url: "https://ir.take2games.com/", type: 官方}
+      业绩会PPT: {url: "https://ir.take2games.com", type: 官方}
+      逐字稿: {url: "https://earningscall.biz/e/nasdaq/s/ttwo", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: tencent
+    config_name: 腾讯
+    cloud_dirs: {earnings: 腾讯, presentation: 腾讯, transcript: 腾讯}
+    urls:
+      财报原文: {url: "https://www.hkexnews.hk/", type: 交易所}
+      业绩会PPT: {url: "https://www.tencent.com/zh-cn/investors.html", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/0700.HK/earnings/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: ubisoft
+    config_name: 育碧
+    cloud_dirs: {earnings: Ubisoft, presentation: Ubisoft, transcript: Ubisoft}
+    urls:
+      财报原文: {url: "https://ubisoft.com/en-us/company/investor_center/earnings_sales.aspx", type: 官方}
+      业绩会PPT: {url: "https://www.ubisoft.com/en-us/company/investor_center/regulated-information", type: 官方}
+      逐字稿: {url: "https://finance.yahoo.com/quote/UBI.PA/earnings/", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+  - slug: xindong
+    config_name: 心动公司
+    cloud_dirs: {earnings: 心动公司}
+    urls:
+      财报原文: {url: "https://ir.xd.com/en/annual-interim-results", type: 官方}
+      业绩会PPT: {url: "https://ir.xd.com", type: 官方}
+      逐字稿: {url: "https://ir.xd.com", type: 官方音频·需转译}
+    note: 逐字稿须以存档库里已入库的官方音频转写稿为准
+
+  # ---- 2026-12-22 扩编纳入名册的 10 家（原为配置页有、名册无）----
+  - slug: shiftup
+    config_name: Shift Up
+    cloud_dirs: {earnings: Shift_Up}
+    urls:
+      财报原文: {url: "https://dart.fss.or.kr/", type: 交易所}
+      业绩会PPT: {url: "https://shiftup.com/en/ir", type: 官方}
+      逐字稿: {url: "", type: ""}
+  - slug: kakaogames
+    config_name: Kakao Games
+    cloud_dirs: {earnings: Kakao_Games}
+    urls:
+      财报原文: {url: "https://dart.fss.or.kr/", type: 交易所}
+      业绩会PPT: {url: "https://kakaogames.com/ir", type: 官方}
+      逐字稿: {url: "", type: ""}
+  - slug: wemade
+    config_name: WeMade
+    cloud_dirs: {earnings: WeMade}
+    urls:
+      财报原文: {url: "https://dart.fss.or.kr/", type: 交易所}
+      业绩会PPT: {url: "https://www.wemade.com/ir", type: 官方}
+      逐字稿: {url: "", type: ""}
+  - slug: neowiz
+    config_name: Neowiz
+    cloud_dirs: {earnings: Neowiz}
+    urls:
+      财报原文: {url: "https://dart.fss.or.kr/", type: 交易所}
+      业绩会PPT: {url: "https://www.neowiz.com/ir", type: 官方}
+      逐字稿: {url: "", type: ""}
+  - slug: gungho
+    config_name: GungHo
+    cloud_dirs: {earnings: GungHo}
+    urls:
+      财报原文: {url: "https://www.gungho.co.jp/en/ir/library/result.html", type: 官方}
+      业绩会PPT: {url: "https://www.gungho.co.jp/en/ir/library/result.html", type: 官方}
+      逐字稿: {url: "https://www.gungho.co.jp/jp/ir/library/result.html", type: 官方}
+  - slug: mixi
+    config_name: MIXI
+    cloud_dirs: {earnings: MIXI}
+    urls:
+      财报原文: {url: "https://ir.mixi.co.jp/financial/", type: 官方}
+      业绩会PPT: {url: "https://ir.mixi.co.jp/financial/", type: 官方}
+      逐字稿: {url: "https://ir.mixi.co.jp/financial/", type: 官方}
+  - slug: dena
+    config_name: DeNA
+    cloud_dirs: {earnings: DeNA, transcript: DeNA}
+    urls:
+      财报原文: {url: "https://dena.com/intl/ir/library/", type: 官方}
+      业绩会PPT: {url: "https://dena.com/intl/ir/library/", type: 官方}
+      逐字稿: {url: "https://dena.com/intl/ir/library/", type: 官方}
+  - slug: paradox
+    config_name: Paradox
+    cloud_dirs: {earnings: Paradox}
+    urls:
+      财报原文: {url: "https://paradoxinteractive.com/investors/financial-reports/", type: 官方}
+      业绩会PPT: {url: "https://paradoxinteractive.com/investors", type: 官方}
+      逐字稿: {url: "", type: ""}
+  - slug: remedy
+    config_name: Remedy
+    cloud_dirs: {earnings: Remedy}
+    urls:
+      财报原文: {url: "https://investors.remedygames.com/financials-and-reports/financial-reports/", type: 官方}
+      业绩会PPT: {url: "", type: ""}
+      逐字稿: {url: "", type: ""}
+  - slug: playtika
+    config_name: Playtika
+    cloud_dirs: {earnings: Playtika}
+    urls:
+      财报原文: {url: "https://investors.playtika.com/news-and-events/press-releases/", type: 官方}
+      业绩会PPT: {url: "https://investors.playtika.com/news-and-events/press-releases/", type: 官方}
+      逐字稿: {url: "https://seekingalpha.com/symbol/PLTK/earnings/transcripts", type: 第三方转译}
+    note: 逐字稿类型为第三方转译，事实须回官方原文或官方音频转写
+
+# 云端目录有、配置页无对应行的公司目录（2026-12-22 起已纳入名册，slug: kingsoft，配置页无 config_name）
+cloud_only_dirs:
+  - slug: kingsoft
+    name: 金山软件
+    cloud_dirs: {earnings: 金山软件}
+    note: 仅财报原文目录下有，配置页无此行；已纳入名册

@@ -1,0 +1,74 @@
+# 公司名册｜总控维护｜v0.1 2026-12-08
+# fiscal_year_end：财年截止月-日。来自旧项目，标 verified: false 的须由 T1 在首次采集时对照原文核实后由总控改为 true。
+# tier：1 深度 / 2 标准 / 3 轻量。分层只决定发布内容的多少，不影响核验深度。
+# pilot：阶段 1 试点公司。
+
+companies:
+  # ---------- 第一档 ----------
+  - {slug: tencent,   name_cn: 腾讯,        name_en: Tencent Holdings,          ticker: "00700.HK", exchange: HKEX,   region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 1, pilot: true,  verified: false}
+  - {slug: netease,   name_cn: 网易,        name_en: NetEase,                   ticker: "09999.HK / NTES", exchange: HKEX/NASDAQ, region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 1, pilot: true,  verified: false}
+  - {slug: sony,      name_cn: 索尼(G&NS),  name_en: Sony Group (Game & Network Services), ticker: "6758.T", exchange: TSE, region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: nintendo,  name_cn: 任天堂,      name_en: Nintendo,                  ticker: "7974.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly_cumulative, tier: 1, pilot: true,  verified: false}
+  - {slug: microsoft, name_cn: 微软游戏,    name_en: Microsoft (Gaming),        ticker: MSFT,       exchange: NASDAQ, region: 欧美, currency: USD, fiscal_year_end: "06-30", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: ea,        name_cn: EA,          name_en: Electronic Arts,           ticker: EA,         exchange: NASDAQ, region: 欧美, currency: USD, fiscal_year_end: "03-31", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: taketwo,   name_cn: Take-Two,    name_en: Take-Two Interactive,      ticker: TTWO,       exchange: NASDAQ, region: 欧美, currency: USD, fiscal_year_end: "03-31", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: roblox,    name_cn: Roblox,      name_en: Roblox Corporation,        ticker: RBLX,       exchange: NYSE,   region: 欧美, currency: USD, fiscal_year_end: "12-31", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: krafton,   name_cn: Krafton,     name_en: KRAFTON Inc.,              ticker: "259960.KS", exchange: KRX,   region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 1, pilot: true,  verified: false}
+  - {slug: nexon,     name_cn: Nexon,       name_en: NEXON Co., Ltd.,           ticker: "3659.T",   exchange: TSE,    region: 日本/韩国, currency: JPY, fiscal_year_end: "12-31", reporting: quarterly, tier: 1, pilot: false, verified: false}
+  - {slug: capcom,    name_cn: Capcom,      name_en: Capcom Co., Ltd.,          ticker: "9697.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly_cumulative, tier: 1, pilot: true,  verified: false}
+
+  # ---------- 第二档 ----------
+  - {slug: "37",      name_cn: 三七互娱,    name_en: 37 Interactive Entertainment, ticker: "002555.SZ", exchange: SZSE, region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: xindong,   name_cn: 心动公司,    name_en: XD Inc.,                   ticker: "02400.HK", exchange: HKEX,   region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: semiannual, tier: 2, pilot: false, verified: false}
+  - {slug: century,   name_cn: 世纪华通,    name_en: Zhejiang Century Huatong,  ticker: "002602.SZ", exchange: SZSE,  region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: gbits,     name_cn: 吉比特,      name_en: G-bits Network Technology, ticker: "603444.SH", exchange: SSE,   region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: perfect,   name_cn: 完美世界,    name_en: Perfect World,             ticker: "002624.SZ", exchange: SZSE,  region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: bilibili,  name_cn: 哔哩哔哩,    name_en: Bilibili Inc.,             ticker: "09626.HK / BILI", exchange: HKEX/NASDAQ, region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: bandai,    name_cn: 万代南梦宫,  name_en: Bandai Namco Holdings,     ticker: "7832.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: square,    name_cn: 史克威尔艾尼克斯, name_en: Square Enix Holdings, ticker: "9684.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly_cumulative, tier: 2, pilot: false, verified: false}
+  - {slug: segasammy, name_cn: 世嘉飒美,    name_en: Sega Sammy Holdings,       ticker: "6460.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: ubisoft,   name_cn: 育碧,        name_en: Ubisoft Entertainment,     ticker: UBI.PA,     exchange: Euronext, region: 欧美, currency: EUR, fiscal_year_end: "03-31", reporting: quarterly_sales_semiannual_profit, tier: 2, pilot: false, verified: false}
+  - {slug: ncsoft,    name_cn: NCSOFT,      name_en: NCSOFT Corporation,        ticker: "036570.KS", exchange: KRX,   region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: netmarble, name_cn: Netmarble,   name_en: Netmarble Corporation,     ticker: "251270.KS", exchange: KRX,   region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: sea,       name_cn: Sea(Garena), name_en: Sea Limited,               ticker: SE,         exchange: NYSE,   region: 东南亚, currency: USD, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: cdprojekt, name_cn: CD Projekt,  name_en: CD Projekt S.A.,           ticker: CDR.WA,     exchange: GPW,    region: 欧美, currency: PLN, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+
+  # ---------- 第三档 ----------
+  - {slug: giant,     name_cn: 巨人网络,    name_en: Giant Network Group,       ticker: "002558.SZ", exchange: SZSE,  region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: kaiying,   name_cn: 恺英网络,    name_en: Kingnet Network,           ticker: "002517.SZ", exchange: SZSE,  region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: shenzhou,  name_cn: 神州泰岳,    name_en: Shenzhou Taiyue,           ticker: "300002.SZ", exchange: SZSE,  region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: cmge,      name_cn: 中手游,      name_en: CMGE Technology Group,     ticker: "00302.HK", exchange: HKEX,   region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: semiannual, tier: 3, pilot: false, verified: false}
+  - {slug: igg,       name_cn: IGG,         name_en: IGG Inc.,                  ticker: "00799.HK", exchange: HKEX,   region: 中国/海外, currency: HKD, fiscal_year_end: "12-31", reporting: semiannual, tier: 3, pilot: false, verified: false}
+  - {slug: cyberagent, name_cn: CyberAgent, name_en: CyberAgent, Inc.,          ticker: "4751.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "09-30", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: konami,    name_cn: 科乐美,      name_en: Konami Group,              ticker: "9766.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: koeitecmo, name_cn: 光荣特库摩,  name_en: Koei Tecmo Holdings,       ticker: "3635.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly_cumulative, tier: 3, pilot: false, verified: false}
+  - {slug: embracer,  name_cn: Embracer,    name_en: Embracer Group,            ticker: EMBRAC-B.ST, exchange: Nasdaq Stockholm, region: 欧美, currency: SEK, fiscal_year_end: "03-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: pearlabyss, name_cn: Pearl Abyss, name_en: Pearl Abyss Corp.,        ticker: "263750.KQ", exchange: KOSDAQ, region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+
+  # ---------- 第三档（续）：2026-12-22 按网盘实际目录扩编（10 家配置页公司 + 金山软件）----------
+  - {slug: wemade,    name_cn: WeMade,      name_en: Wemade Co., Ltd.,          ticker: "112040.KQ", exchange: KOSDAQ, region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: neowiz,    name_cn: Neowiz,      name_en: Neowiz Holdings / Neowiz,  ticker: "095660.KQ", exchange: KOSDAQ, region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: gungho,    name_cn: GungHo,      name_en: GungHo Online Entertainment, ticker: "3765.T",  exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: mixi,      name_cn: MIXI,        name_en: MIXI, Inc.,                ticker: "4238.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: paradox,   name_cn: Paradox,     name_en: Paradox Interactive AB,    ticker: "PDX.ST",   exchange: Nasdaq Stockholm, region: 欧美, currency: SEK, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: remedy,    name_cn: Remedy,      name_en: Remedy Entertainment Plc,  ticker: "REMEDY.HE", exchange: Nasdaq Helsinki, region: 欧美, currency: EUR, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+  - {slug: playtika,  name_cn: Playtika,    name_en: Playtika Holding Corp.,    ticker: PLTK,       exchange: NASDAQ, region: 欧美, currency: USD, fiscal_year_end: "12-31", reporting: quarterly, tier: 3, pilot: false, verified: false}
+
+  # ---------- 第二档（续）：扩编时拟定的分层，待用户确认 ----------
+  - {slug: shiftup,   name_cn: Shift Up,    name_en: Shift Up Corp.,            ticker: "462870.KS", exchange: KRX,   region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: kakaogames, name_cn: Kakao Games, name_en: Kakao Games Corp.,        ticker: "293490.KQ", exchange: KOSDAQ, region: 韩国, currency: KRW, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: dena,      name_cn: DeNA,        name_en: DeNA Co., Ltd.,            ticker: "2432.T",   exchange: TSE,    region: 日本, currency: JPY, fiscal_year_end: "03-31", reporting: quarterly, tier: 2, pilot: false, verified: false}
+  - {slug: kingsoft,  name_cn: 金山软件,    name_en: Kingsoft Corporation,      ticker: "03888.HK", exchange: HKEX,   region: 中国, currency: CNY, fiscal_year_end: "12-31", reporting: quarterly, tier: 2, pilot: false, verified: false, note: "仅财报原文目录有；业务含办公软件，游戏业务为西山居；配置页无此行"}
+
+# 名册扩编说明（2026-12-22）：
+#   旧名册 35 家 → 46 家，以网盘三类目录实际公司目录并集为准（Earnings 46 / Presentation 32 / Transcript 32）。
+#   新增 11 家 = 采集配置页有、旧名册无的 10 家 + 仅财报原文目录有的金山软件 1 家。
+#   新增 11 家的 ticker/exchange/currency/fiscal_year_end/reporting 均为总控拟定，verified: false，T1 首次采集时对照原文核实。
+
+# reporting 取值说明：
+#   quarterly                          每季披露单季数
+#   quarterly_cumulative               每季披露财年累计数（单季需推导）
+#   semiannual                         只有半年/全年报告（Q1/Q3 可能有自愿经营公告）
+#   quarterly_sales_semiannual_profit  季度只披露收入/Net bookings，利润半年披露
+# 以上均为旧项目经验，首次采集时由 T1 对照原文确认。
+# 注：旧项目 slug "pearlabryss" 为拼写错误，新体系改为 "pearlabyss"。

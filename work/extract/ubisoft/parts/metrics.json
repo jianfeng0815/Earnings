@@ -1,0 +1,282 @@
+[
+ {
+  "id": "nb",
+  "label": "净预订 Net bookings",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "nb_yoy",
+  "label": "单季净预订同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "nb"
+  }
+ },
+ {
+  "id": "ifrs_sales",
+  "label": "营业收入 IFRS 15 sales",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gm_nb",
+  "label": "毛利（基于净预订）Gross margin based on net bookings",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gp_ifrs",
+  "label": "毛利（IFRS）Gross profit",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd_nonifrs",
+  "label": "研发费用（non-IFRS）Non-IFRS R&D expenses",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sell_nonifrs",
+  "label": "销售费用（non-IFRS）Non-IFRS selling expenses",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga_nonifrs",
+  "label": "管理费用（non-IFRS）Non-IFRS G&A expenses",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd_ifrs",
+  "label": "研发费用（IFRS）R&D costs",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "mkt_ifrs",
+  "label": "营销费用（IFRS）Marketing costs",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga_ifrs",
+  "label": "管理及IT费用（IFRS）Administrative costs",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op_nonifrs",
+  "label": "经营利润（non-IFRS）Non-IFRS operating income",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op_nonifrs_margin",
+  "label": "non-IFRS经营利润率（占净预订）",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "op_nonifrs",
+   "den": "nb"
+  }
+ },
+ {
+  "id": "op_ifrs",
+  "label": "经营利润（IFRS）Operating income",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni_ifrs",
+  "label": "归母净利（IFRS）",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni_nonifrs",
+  "label": "归母净利（non-IFRS）",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fixed_cost",
+  "label": "固定成本基数 Fixed cost base（约数）",
+  "unit": "百万欧元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "digital_nb",
+  "label": "数字业务净预订 Digital net bookings",
+  "unit": "百万欧元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "digital_pct",
+  "label": "数字业务占净预订比例",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "pri_nb",
+  "label": "玩家经常性投入净预订 PRI net bookings",
+  "unit": "百万欧元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "pri_pct",
+  "label": "PRI占净预订比例",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "backcat_nb",
+  "label": "存量游戏净预订 Back-catalog net bookings",
+  "unit": "百万欧元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "backcat_pct",
+  "label": "存量游戏占净预订比例",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "eu_pct",
+  "label": "地区占比：欧洲",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "na_pct",
+  "label": "地区占比：北美",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "row_pct",
+  "label": "地区占比：其他地区",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "console_pct",
+  "label": "平台占比：主机",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "pc_pct",
+  "label": "平台占比：PC",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mobile_pct",
+  "label": "平台占比：移动",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "other_pct",
+  "label": "平台占比：其他（周边等）",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mau",
+  "label": "月活跃用户 MAU（主机+PC，期间平均）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "uau",
+  "label": "独立活跃用户 Unique active users（主机+PC）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "headcount",
+  "label": "员工总数 Headcount",
+  "unit": "人",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "cash",
+  "label": "现金及现金等价物",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "netcash_nonifrs",
+  "label": "净现金/(净债务)（non-IFRS，剔除IFRS16）",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "netcash_ifrs",
+  "label": "净现金/(净债务)（IFRS）",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cfo_nonifrs",
+  "label": "经营活动现金流（non-IFRS）",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "fcf",
+  "label": "自由现金流 Free cash flow",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "rd_invest",
+  "label": "研发投资支出 R&D investment expenditure",
+  "unit": "百万欧元",
+  "section": "资产负债与现金",
+  "calc": null
+ }
+]

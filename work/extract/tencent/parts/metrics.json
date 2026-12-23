@@ -1,0 +1,274 @@
+[
+ {
+  "id": "rev",
+  "label": "收入 Revenues",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gp",
+  "label": "毛利 Gross profit",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sm",
+  "label": "销售及市场推广开支 S&M expenses",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga",
+  "label": "一般及行政开支（含研发） G&A expenses",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发开支 R&D expenses（附注，Q4仅全年）",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op",
+  "label": "经营盈利 Operating profit",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "net",
+  "label": "期内盈利 Profit for the period",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni_attr",
+  "label": "本公司权益持有人应占盈利 Profit attributable to equity holders",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "nonifrs_op",
+  "label": "Non-IFRS经营盈利",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "nonifrs_op_ex_ai",
+  "label": "Non-IFRS经营盈利（剔除新AI产品）",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "nonifrs_ni",
+  "label": "Non-IFRS本公司权益持有人应占盈利",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_yoy",
+  "label": "收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "ni_yoy",
+  "label": "归母净利同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "ni_attr"
+  }
+ },
+ {
+  "id": "gm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gp",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "opm",
+  "label": "经营利润率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "op",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "seg_vas",
+  "label": "增值服务收入 VAS",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_dom_games",
+  "label": "其中：本土市场游戏收入 Domestic Games（原文以亿元披露）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_intl_games",
+  "label": "其中：国际市场游戏收入 International Games（原文以亿元披露）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_social",
+  "label": "其中：社交网络收入 Social Networks（原文以亿元披露）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_mkt",
+  "label": "营销服务收入 Marketing Services（2024Q3前名网络广告）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_fbs",
+  "label": "金融科技及企业服务收入 FinTech and Business Services",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_oth",
+  "label": "其他收入 Others",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dom_games_yoy",
+  "label": "本土市场游戏收入同比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "yoy",
+   "of": "seg_dom_games"
+  }
+ },
+ {
+  "id": "intl_games_yoy",
+  "label": "国际市场游戏收入同比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "yoy",
+   "of": "seg_intl_games"
+  }
+ },
+ {
+  "id": "gp_vas",
+  "label": "增值服务毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gp_mkt",
+  "label": "营销服务毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gp_fbs",
+  "label": "金融科技及企业服务毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gp_oth",
+  "label": "其他毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mau_weixin",
+  "label": "微信及WeChat合并月活跃账户数",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "mau_qq",
+  "label": "QQ移动终端月活跃账户数",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "vas_subs",
+  "label": "收费增值服务注册账户/付费会员/订阅会员数（季度日均）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "video_subs",
+  "label": "腾讯视频（长视频）付费会员数（季度日均）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "music_subs",
+  "label": "音乐付费会员数（季度每月末平均）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "capex",
+  "label": "资本开支 Capital expenditures",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "fcf",
+  "label": "自由现金流 Free cash flow（原文以亿元披露）",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "net_cash",
+  "label": "现金/(债务)净额 Net cash/(debt)",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ }
+]

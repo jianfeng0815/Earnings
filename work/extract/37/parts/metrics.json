@@ -1,0 +1,204 @@
+[
+ {
+  "id": "rev",
+  "label": "营业收入",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_yoy",
+  "label": "营业收入同比（单季）",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "cogs",
+  "label": "营业成本",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sell",
+  "label": "销售费用",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "admin",
+  "label": "管理费用",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发费用",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fin",
+  "label": "财务费用",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op",
+  "label": "营业利润",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "np",
+  "label": "归属于上市公司股东的净利润",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "np_yoy",
+  "label": "归母净利润同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "np"
+  }
+ },
+ {
+  "id": "np_ded",
+  "label": "归母扣除非经常性损益的净利润",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_game",
+  "label": "网络游戏行业收入（分行业）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gm_game",
+  "label": "网络游戏行业毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_mobile",
+  "label": "移动游戏收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gm_mobile",
+  "label": "移动游戏毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_web",
+  "label": "网页游戏收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gm_web",
+  "label": "网页游戏毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_other",
+  "label": "其他收入（分产品）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_dom",
+  "label": "境内收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gm_dom",
+  "label": "境内毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_os",
+  "label": "境外收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gm_os",
+  "label": "境外毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_self",
+  "label": "自营收入（分销售模式，仅年报）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_joint",
+  "label": "联运及其他收入（分销售模式，仅年报）",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "ocf",
+  "label": "经营活动产生的现金流量净额",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cash",
+  "label": "货币资金（期末）",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cl",
+  "label": "合同负债（期末）",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "shares",
+  "label": "总股本（资产负债表股本，面值1元/股）",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]

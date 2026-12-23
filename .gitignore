@@ -1,0 +1,14 @@
+# 脚本可重建的中间产物（约 38M）
+work/text/
+work/out/
+work/market/
+work/checks/_tmp/
+.scratch/
+
+# Excel/Office 临时锁文件、Python 缓存
+~$*
+__pycache__/
+*.pyc
+
+# 抽取与核验记录保留在版本控制中：
+# work/extract/、work/checks/*.json、work/checks/*.txt

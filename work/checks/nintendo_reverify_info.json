@@ -1,0 +1,123 @@
+{
+ "info_checked": 80,
+ "rechecked": [
+  "info#7",
+  "info#8",
+  "info#10",
+  "info#11",
+  "info#12",
+  "info#16",
+  "info#20",
+  "info#23",
+  "info#25",
+  "info#27",
+  "info#30",
+  "info#31",
+  "info#35",
+  "info#39",
+  "info#42",
+  "info#44",
+  "info#49",
+  "info#54",
+  "info#56",
+  "info#60",
+  "info#64",
+  "info#65",
+  "info#67",
+  "info#68",
+  "info#69",
+  "info#71",
+  "info#73",
+  "info#74",
+  "info#75",
+  "info#76",
+  "info#78",
+  "info#79"
+ ],
+ "resolved": [
+  "info#7",
+  "info#10",
+  "info#16(dup)",
+  "info#23",
+  "info#25",
+  "info#27",
+  "info#60",
+  "info#64",
+  "info#71",
+  "info#76",
+  "info#79",
+  "info#8",
+  "info#16(name)",
+  "info#39/42/49/67",
+  "info#44/54",
+  "info#65/74",
+  "info#68",
+  "info#69",
+  "info#73",
+  "info#75"
+ ],
+ "unresolved": [],
+ "notes": "上轮20条问题逐条回原文核对，全部解决。对比修复前后的条目，共32条被改写，含清单外的#11/#12/#20/#30/#31/#35/#56/#78，已逐条完整重核。作品名在任天堂香港官网复核了页面title：路易吉洋樓２ HD、咚奇剛 蕉力全開、卡比的馭天飛行者、Tomodachi Life 朋友收集 夢想生活、Splatoon Raiders (斯普拉遁 塗擊隊)、Nintendo Switch Sports Resort、密特羅德 絕境嗜生、兄弟齊航！！（作品页是两个！，软件列表页是一个！，取作品页正确）；宝可梦官网为寶可夢 風／寶可夢 波。#12 环球影城园区 Donkey Kong Country 的官方中文名（可能是『咚奇剛國度』）未能从 USJ 官网取到，暂按原名，未列为问题。#68/#73 分别为89和86字，超过 spec 的80字硬限，但在校验器对英文书名放宽的90字以内，沿用上轮做法。仅作提示、不列为问题：#31 的塞尔达真人电影日期2027-03-26，后在2025Q2 Financial_Results p21改为2027-05-07，info 中没有更新条；#74 的883万（累计）与#79 basis 中的881万（上半年销量）口径不同，两个数字都有出处。",
+ "issues": [
+  {
+   "ref": "info#27",
+   "kind": "dup",
+   "detail": "[2024Q4 分析，本轮改写] 末句『缺少带动全局的单品为软件下调因素之一』与同季 info#25（业绩会问答：软件指引下调因素之一是缺少王国之泪、惊奇级单品）是同一事实；前半句也基本是复述古川 A1。原问题（观望归因）已解决，但改出了同季重复。上轮建议写入正文的『常青作约占第一方终端7成』只留在了 basis 里。",
+   "fix": "假日季派对新作畅销、海外同捆主机稳定但未达年初目标，再度下调全年指引；缺爆款下常青作占第一方软件终端约7成（上年约5成）（2024Q4_transcript p1/p5）"
+  },
+  {
+   "ref": "info#79",
+   "kind": "dup",
+   "detail": "[2026Q3 分析，本轮改写] 『Switch 2硬件低于上年首发期，但朋友收集等新作与常青软件提升软件占比，叠加1Q美国IEEPA关税退款推高营业利润』与上季 info#71 的归因结构几乎一样，IEEPA退款也是1Q事件、已写在#71；末句『预计3Q起高价内存影响加大』又与同季 info#78 是同一事实。整条没有超出#71和#78的新判断。原问题（涨价归因、电影撑利润）已解决。",
+   "fix": "改写为不与#71/#78重复的上半年判断，例如：硬件同比-37.4%，但Switch 2软件+18.8%、Switch软件+6.8%，靠朋友收集881万、节奏天国289万、Splatoon Raiders 242万等新作撑住软件占比（2026Q3 Explanatory p5；Six_Months p3）；或者删除本条"
+  },
+  {
+   "ref": "info#20",
+   "kind": "dup",
+   "detail": "[2024Q3 分析，本轮改写] 新加的首句『上年王国之泪与电影的特殊因素不再、Switch进入第8年…硬软件同比大降』与上季 info#13（上年同期王国之泪首发与马力欧电影的高基数消退…硬软件同比大降）是同一归因，没有新数字。本条的新内容是低于年初预期、下调指引和毛利率驱动，这些都有原文支持（Financial_Results p5/p8/p10，Six_Months p3）。轻微。",
+   "fix": "上半年硬软件均低于年初预期，全年硬件指引1350→1250万台、软件1.65亿→1.6亿套；数字占比升与低毛利OLED占比降推高毛利率（2024Q3 Financial_Results p5/p8）"
+  },
+  {
+   "ref": "info#76",
+   "kind": "text",
+   "detail": "[2026Q3 战略指引，本轮改写] quote 全部是别府（Yusuke Beppu, Senior Executive Officer and Corporate Director）的原话（transcript p4），speaker 字段却只写了『古川俊太郎（社长）』，与引文不符。另外原文是 'in and beyond 2028'，即2028年及以后；『2028年后』容易读成2028年之后、不含2028年。",
+   "fix": "speaker 改为别府（按 spec 写『姓名（职务）』，职务为 Senior Executive Officer and Corporate Director），或者把 quote 换成古川 A4 的原句并把别府部分单独写明；『2028年后继续投资』改为『2028年及以后继续投资』（2026Q3_transcript p4）"
+  },
+  {
+   "ref": "info#23",
+   "kind": "text",
+   "detail": "[2024Q4 新品管线，本轮改写] 本轮扩展后的 quote 出自古川在 A2 的回答（2024Q4_transcript p2，『Furukawa: On January 16, we announced…』），speaker 字段却为空。轻微。",
+   "fix": "speaker 填『古川俊太郎（社长）』"
+  },
+  {
+   "ref": "info#54",
+   "kind": "text",
+   "detail": "[2025Q4 业绩会问答，本轮改写] (1)『促使日本用户更快换机』：原文是 'transition to Nintendo Switch 2 at a relatively higher rate compared to Nintendo Switch owners outside of Japan'，讲的是换机比例高于海外，不是换得更快。(2)『宝可梦Z-A』是简称，其他条目写的是《宝可梦传说 Z-A》，且原文特指 Switch 2 Edition。轻微。",
+   "fix": "问日本硬件占比超预期原因：古川称《宝可梦传说 Z-A》Switch 2版与《卡比的驭天飞行者》促使日本用户换机比例高于海外，海外略弱于预期（2025Q4_transcript p2）"
+  },
+  {
+   "ref": "info#35",
+   "kind": "text",
+   "detail": "[2025Q1 分析，本轮改写] 正文用了英文简称『MK8D』，应写官方中文名；『IP收入降27.0%』是财务表里的同比数（Financial_Results p4、Fiscal_Year p3），放进正文属于复述财务数字。其余内容与 Fiscal_Year p3 一致。轻微。",
+   "fix": "上年王国之泪、惊奇拉动形成高基数，第9年的Switch硬软件同比回落，电影收入退坡拖累IP收入；《马力欧赛车8 豪华版》等旧作销售稳定（2025Q1_Fiscal_Year p3）"
+  },
+  {
+   "ref": "info#11",
+   "kind": "text",
+   "detail": "[2024Q2 新品管线，清单外改写] 原文（Financial_Results_2 p14，标题 'Fiscal Year Ending March 2025'）没有『下半年』的说法，而且9月26日在任天堂财年的上半年（4-9月）里，按财年读会产生歧义。日期和作品都对。轻微。",
+   "fix": "后续阵容：《塞尔达传说 智慧的再现》定于9月26日、《超级马力欧派对 空前盛会》定于10月17日发售"
+  },
+  {
+   "ref": "info#52",
+   "kind": "dup",
+   "detail": "[2025Q4 新品管线，未改条目，扫描中发现] 『定于4月上映』这一事实已在 info#3（2024Q1：目标2026年4月全球上映）和 info#10（2024Q2：美国4月3日、日本4月24日）出现，本条新增的只有片名。另外『配合马力欧40周年』在所引的 p20 中找不到；p21 只说电影上映前推出了银河1/2作为40周年作品，没有说电影本身是为40周年而做。",
+   "fix": "官方片名定为《超级马力欧银河大电影》（与Illumination合拍）；电影上映前推出Switch版《超级马力欧银河》1/2作为马力欧40周年作品（2025Q4_Financial_Results p20/p21）；或者删除本条"
+  },
+  {
+   "ref": "info#14",
+   "kind": "text",
+   "detail": "[2024Q3 产品数据，未改条目，扫描中发现] 正文的『9月26日发售』在所引的 Six_Months p3 中找不到（原文只写 'released in September'），这个日期出自 2024Q2_Financial_Results_2 p14。事实本身没错。轻微。",
+   "fix": "改为『9月发售』"
+  }
+ ]
+}

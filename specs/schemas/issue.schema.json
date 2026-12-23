@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "issue.schema.json",
+  "title": "问题单（verification/<cycle>/issues/ISSUE-<编号>.json）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["issue_id", "cycle", "gate", "rule_id", "severity", "owner_task", "target", "finding", "evidence", "status", "opened_at"],
+  "properties": {
+    "issue_id": {"type": "string", "pattern": "^ISSUE-20[0-9]{2}Q[1-4]-[0-9]{4}$"},
+    "cycle": {"type": "string", "pattern": "^20[0-9]{2}Q[1-4]$"},
+    "gate": {"enum": ["G1_data", "G2_analysis", "G3_page", "G4_release"]},
+    "rule_id": {"type": "string", "description": "05_校对规则.md 中的规则编号，如 V-D07"},
+    "severity": {"enum": ["blocker", "major", "minor"], "description": "blocker 与 major 均阻断发布；minor 为表述与格式问题，同样须关闭后放行"},
+    "owner_task": {"enum": ["T1", "T2", "T3", "coordinator"]},
+    "target": {
+      "type": "object",
+      "required": ["file"],
+      "properties": {
+        "file": {"type": "string"},
+        "record_id": {"type": "string"},
+        "slug": {"type": "string"},
+        "page_url": {"type": "string"}
+      }
+    },
+    "finding": {"type": "string", "minLength": 1},
+    "expected": {"type": "string"},
+    "actual": {"type": "string"},
+    "evidence": {
+      "type": "object",
+      "required": ["doc_id", "locator"],
+      "properties": {"doc_id": {"type": "string"}, "page": {"type": ["integer", "null"]}, "locator": {"type": "string"}, "quote": {"type": "string"}}
+    },
+    "status": {"enum": ["open", "fixed", "closed", "reopened", "disputed"]},
+    "fix_note": {"type": "string"},
+    "dispute_reason": {"type": "string"},
+    "user_ruling": {"type": "string"},
+    "opened_at": {"type": "string"},
+    "closed_at": {"type": "string"},
+    "history": {"type": "array", "items": {"type": "object"}}
+  }
+}
