@@ -1,0 +1,25 @@
+{
+ "resolved": 31,
+ "unresolved": [],
+ "scope_note": "31条原问题（含#66/#81/#83/#84合并项）逐条回原文：3条删除（原#13、#21、#25）无残留；书名号、说话人、数字（超+120%/超+150%、超50万、近2200万）均已改对；#87改写的留存、DAU环比+12%、美加ABPDAU -4%在逐字稿p4/p6与Data Sheet p4核实。85条全量跨季与榜单扫描。",
+ "issues": [
+  {
+   "ref": "info#45",
+   "kind": "text",
+   "detail": "“2025年9月”不在本条quote所在页：2025Q3股东信（10月30日）写'Earlier this month, Steal a Brainrot eclipsed 25 million'，按信件日期是10月；“9月”出自下一季2025Q4股东信。两份公司材料说法不一，本条月份没有本页原文支持",
+   "fix": "去掉月份：“《Steal a Brainrot》同时在线破2500万”（2025Q3_presentation p1），date按信件写2025-10；或注明“2025Q4股东信称9月”"
+  },
+  {
+   "ref": "info#77",
+   "kind": "basis",
+   "detail": "把两款近乎全AI创作的作品认定为《Steal an Egg》《Huss Valley》，依据不足：p3只说'2 titles created almost exclusively with AI hit the top 20'未点名；p4开头'That's Break and Steal an Egg and Huss Valley'是断句不全的转写（似列了三个名字）；Chopra p6只说推荐算法帮这两款快速起量，没说是AI创作",
+   "fix": "去掉作品名：“前100名体验80%以上用AI创作；两款近乎全AI创作的游戏在Q3跻身热门”（2026Q3_transcript p3）"
+  },
+  {
+   "ref": "info#84",
+   "kind": "basis",
+   "detail": "basis写“138M DAU同比+12%”，原文是'138 million DAUs in Q3, up 12% quarter-on-quarter'（逐字稿p4），应为环比；text写环比是对的",
+   "fix": "basis改为“138M DAU环比+12%”"
+  }
+ ]
+}

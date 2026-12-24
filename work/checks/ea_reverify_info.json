@@ -1,0 +1,44 @@
+{
+ "resolved": 32,
+ "unresolved": [
+  {
+   "orig_ref": "info#29",
+   "now": "info#29",
+   "text": "实时服务下滑主因《EA SPORTS FC》UT与《Apex 英雄》内购减少；FC低于预期约一半因新作转化慢，其余为竞技玩家流失",
+   "why": "原问题要求FC加《》；第一处已改《EA SPORTS FC》，后半句“FC低于预期约一半……”仍未加《》"
+  }
+ ],
+ "scope_note": "33条原问题逐条回原文：31条加《》/改写已核；#4/#5/#63口径改写与10-K p16-17逐项一致；#61新闻稿口径已分开；#42驳回成立（档案现为“战地风云6”无空格）。67条全量跨季与榜单扫描。",
+ "issues": [
+  {
+   "ref": "info#29",
+   "kind": "text",
+   "detail": "“其余为竞技玩家流失”与原文不符：Wilson说'Softer than expected engagement made up most of the rest'，竞技玩家群体是'lower than expected engagement'，不是流失；且“FC低于预期”未加《》",
+   "fix": "改为“……；《EA SPORTS FC 25》低于预期约一半因新玩家获取慢，其余主要是竞技玩家参与度低于预期”（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#21",
+   "kind": "text",
+   "detail": "“两款美式橄榄球作品的Ultimate Team及FC内购”中FC未加《》（指global football/EA SPORTS FC Ultimate Team）",
+   "fix": "改为“……及《EA SPORTS FC》UT内购”（2024Q3 10-Q p19）"
+  },
+  {
+   "ref": "info#49",
+   "kind": "quarter",
+   "detail": "修复时新加的“本季相继上线”不对：本条q=2025Q3（7-9月），date=2025-10；当季10-Q p19只写'pre-release activities for Battlefield 6 and skate.'（上市前营销），2025Q2逐字稿提到《战地风云6》10月10日发售，即季末之后",
+   "fix": "删去“本季”：“《skate.》与《战地风云6》相继上线，公司称首发成功”（2025Q3_ea_PressRelease p1）"
+  },
+  {
+   "ref": "info#0",
+   "kind": "text",
+   "detail": "括注“约15–19%”是添加的解释，原文只有'high-teens percent'；15%通常算mid-teens，括注范围本身不准",
+   "fix": "删去括注，写“增长high-teens%（高十几个百分点）”或直接保留原文high-teens"
+  },
+  {
+   "ref": "info#64",
+   "kind": "text",
+   "detail": "“与FC全游戏销售增长”中FC未加《》（原文'sales in EA SPORTS FC'）",
+   "fix": "改为“与《EA SPORTS FC》全游戏销售增长一起……”（2026Q2 10-Q p14）"
+  }
+ ]
+}
