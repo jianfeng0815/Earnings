@@ -50,10 +50,10 @@
 ## 3. 产品与官方中文名
 | 原名 | 官方中文名 | 来源 URL |
 |---|---|---|
-| Grand Theft Auto V | 侠盗猎车手V（Steam 国区标题为"Grand Theft Auto V 传承版"） | https://store.steampowered.com/app/271590/?l=schinese |
+| Grand Theft Auto V | Grand Theft Auto V（无官方中文名；Steam 国区标题"Grand Theft Auto V 传承版/增强版"，侠盗猎车手为通行译名，不采用） | https://store.steampowered.com/app/271590/?l=schinese |
 | Grand Theft Auto VI | 暂无官方中文名，保留原名 | — |
 | Grand Theft Auto 系列 / GTA Online | 保留 GTA / Grand Theft Auto Online | — |
-| Red Dead Redemption 2 | 荒野大镖客：救赎2（国区页仅显示英文，此为通行译名，待官方确认） | https://store.steampowered.com/app/1174180/?l=schinese |
+| Red Dead Redemption 2 | Red Dead Redemption 2（无官方中文名；荒野大镖客为通行译名，不采用） | https://store.steampowered.com/app/1174180/?l=schinese |
 | NBA 2K26 / NBA 2K25 | NBA 2K26 / NBA 2K25（国区标题保留原名） | https://store.steampowered.com/app/3472040/?l=schinese |
 | Borderlands 4 | 无主之地4（Steam 国区"无主之地®4"）；系列：无主之地 | https://store.steampowered.com/app/1285190/?l=schinese |
 | Sid Meier's Civilization VII | 席德·梅尔的文明VII | https://store.steampowered.com/app/1295660/?l=schinese |
@@ -71,6 +71,9 @@
 | Top Eleven | Top Eleven（无官方中文名） | Apple 国区查询无结果 |
 | CSR | CSR（CSR Racing 系列，无官方中文名） | - |
 | NBA 2K All-Star | 美职篮全明星 | App Store 国区（腾讯天游发行） |
+| NBA 2K27 | NBA 2K27（无官方中文名） | https://store.steampowered.com/app/4356430/?l=schinese |
+| WWE 2K26 | WWE 2K26（无官方中文名） | - |
+| Words With Friends | Words With Friends（无官方中文名） | - |
 注：表中"待官方确认"的项抽取时请再查一次；中文名未查实不得自造。
 
 ## 4. 人名与职务
