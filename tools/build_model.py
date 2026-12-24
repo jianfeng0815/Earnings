@@ -13,7 +13,9 @@ from openpyxl.utils import get_column_letter as L
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = pathlib.Path(sys.argv[1]); SLUGS = sys.argv[2:]
 REG = {"tencent": ("腾讯", 12, "CNY"), "netease": ("网易", 12, "CNY"), "nintendo": ("任天堂", 3, "JPY"),
-       "krafton": ("Krafton", 12, "KRW"), "ubisoft": ("育碧", 3, "EUR"), "37": ("三七互娱", 12, "CNY")}
+       "krafton": ("Krafton", 12, "KRW"), "ubisoft": ("育碧", 3, "EUR"), "37": ("三七互娱", 12, "CNY"),
+       "sony": ("Sony", 3, "JPY"), "microsoft": ("微软", 6, "USD"), "ea": ("EA", 3, "USD"),
+       "taketwo": ("Take-Two", 3, "USD"), "roblox": ("Roblox", 12, "USD")}
 QS = [f"{y}Q{q}" for y in range(2023, 2027) for q in range(1, 5)][:15]
 C0 = 4  # first quarter column
 COL = {q: C0 + i for i, q in enumerate(QS)}

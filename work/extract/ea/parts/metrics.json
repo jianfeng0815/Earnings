@@ -1,0 +1,181 @@
+[
+ {
+  "id": "rev",
+  "label": "净收入（GAAP）",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_yoy",
+  "label": "净收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "gp",
+  "label": "毛利",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gp",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "rd",
+  "label": "研发费用",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sm",
+  "label": "销售与营销费用",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "oi",
+  "label": "营业利润",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni",
+  "label": "净利润（归母，无少数股东）",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "bookings",
+  "label": "净预订额 Net bookings",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "def_chg",
+  "label": "递延净收入变动（联机游戏）",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "deferred_bal",
+  "label": "递延净收入余额（联机游戏）",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "fg_rev",
+  "label": "全游戏 Full game 净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "fgd_rev",
+  "label": "　全游戏下载",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "pkg_rev",
+  "label": "　实体版",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "ls_rev",
+  "label": "实时服务及其他 Live services and other 净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "ls_share",
+  "label": "实时服务占净收入比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "ratio",
+   "num": "ls_rev",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "ls_bookings",
+  "label": "实时服务及其他净预订额",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "fg_bookings",
+  "label": "全游戏净预订额",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "console_rev",
+  "label": "主机净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "pc_rev",
+  "label": "PC 及其他净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mobile_rev",
+  "label": "手游净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "na_rev",
+  "label": "北美净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "intl_rev",
+  "label": "国际净收入",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末已发行股份数",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]
