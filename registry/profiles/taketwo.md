@@ -74,6 +74,12 @@
 | NBA 2K27 | NBA 2K27（无官方中文名） | https://store.steampowered.com/app/4356430/?l=schinese |
 | WWE 2K26 | WWE 2K26（无官方中文名） | - |
 | Words With Friends | Words With Friends（无官方中文名） | - |
+| PGA TOUR 2K25 | PGA TOUR 2K25（无官方中文名） | https://store.steampowered.com/app/2385530/?l=schinese |
+| WWE 2K25 | WWE 2K25（无官方中文名） | https://store.steampowered.com/app/2878960/?l=schinese |
+| NBA 2K24 MyTeam | NBA 2K24 MyTeam（NBA 2K 内模式，无官方中文名） | Steam 国区无独立条目 |
+| Toy Blast | Toy Blast（无官方中文名） | App Store 国区查无 |
+| Star Wars: Hunters | Star Wars: Hunters（无官方中文名） | App Store 国区查无 |
+| Game of Thrones: Legends | Game of Thrones: Legends（无官方中文名） | App Store 国区查无 |
 注：表中"待官方确认"的项抽取时请再查一次；中文名未查实不得自造。
 
 ## 4. 人名与职务
