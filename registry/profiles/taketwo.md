@@ -64,6 +64,13 @@
 | NBA 2K24 | NBA 2K24（无官方中文名） | https://store.steampowered.com/app/2338770/?l=schinese |
 | NBA 2K25 | NBA 2K25（无官方中文名） | https://store.steampowered.com/app/2878980/?l=schinese |
 | WWE 2K24 | WWE 2K24（无官方中文名） | https://store.steampowered.com/app/2315690/?l=schinese |
+| Toon Blast | Toon Blast（App Store 国区无，无官方中文名） | Apple 国区查询无结果 |
+| Match Factory! | Match Factory!（无官方中文名） | Apple 国区查询无结果 |
+| Color Block Jam | Color Block Jam（无官方中文名） | Apple 国区查询无结果 |
+| Empires & Puzzles | Empires & Puzzles（无官方中文名） | Apple 国区查询无结果 |
+| Top Eleven | Top Eleven（无官方中文名） | Apple 国区查询无结果 |
+| CSR | CSR（CSR Racing 系列，无官方中文名） | - |
+| NBA 2K All-Star | 美职篮全明星 | App Store 国区（腾讯天游发行） |
 注：表中"待官方确认"的项抽取时请再查一次；中文名未查实不得自造。
 
 ## 4. 人名与职务
