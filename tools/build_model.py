@@ -171,7 +171,7 @@ for slug in SLUGS:
     def put_fact(rr, q, val, f, o, unit_fmt):
         c = ws.cell(rr, COL[q], val); c.number_format = unit_fmt; c.font = F_N
         src = f"{f['file']} p{f['page']}"
-        txt = f"来源：{src}\n原文：{f['quote'][:160]}\nraw={f['raw']} ×{f['factor']}"
+        txt = f"来源：{src}\n原文：{f['quote'][:160]}\nraw={f['raw']} ×{f['factor']}" + (f"\n注：{f['note']}" if f.get('note') else "")
         if o is not None:
             c.fill = FILL_RST
             txt += f"\n【重述】原报 {o['value']}（{o['file']} p{o['page']}），{f['restated_in']} 报告重述为 {val}"

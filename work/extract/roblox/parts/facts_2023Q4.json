@@ -235,11 +235,12 @@
   "q": "2023Q4",
   "kind": "Q",
   "raw": "44,755",
-  "factor": 0.001,
-  "value": 44.755,
+  "factor": -0.001,
+  "value": -44.755,
   "file": "2024Q4_presentation_Roblox_Presentation.txt",
   "page": 1,
-  "quote": "Adjusted EBITDA $ 65,608 $ 44,755"
+  "quote": "Adjusted EBITDA $ 65,608 $ 44,755",
+  "note": "原文 PDF 文本层丢失表示负数的括号；FY2023 为 (170,742)，前三季合计 (125,987)，故 Q4 为 (44,755)"
  },
  {
   "m": "sbc",

@@ -40,7 +40,7 @@
 ## 3. 产品与官方中文名
 | 原名 | 官方中文名（无则原名） | 来源 URL |
 |---|---|---|
-| Battlefield 6 | 战地风云 6 | https://store.steampowered.com/app/2807960/?l=schinese |
+| Battlefield 6 | 战地风云6 | https://store.steampowered.com/app/2807960/?l=schinese |
 | EA SPORTS FC 26 | EA SPORTS FC™ 26（无中文名） | https://store.steampowered.com/app/3405690/?l=schinese |
 | EA SPORTS FC 25 | EA SPORTS FC™ 25（原名） | https://store.steampowered.com/app/2669320/?l=schinese |
 | Madden NFL 26 | Madden NFL 26（Steam 国区写 EA SPORTS™《Madden NFL 26》） | https://store.steampowered.com/app/3230400/?l=schinese |
@@ -64,6 +64,7 @@
 | College Football 26 | College Football 26（Steam 国区未上架） | - |
 | MySims: Cozy Bundle | MySims: Cozy Bundle（无官方中文名） | https://store.steampowered.com/app/1178552/?l=schinese |
 | EA SPORTS UFC 6 | EA SPORTS UFC 6（无官方中文名） | https://www.ea.com/zh-cn/games/ufc/ufc-6 |
+| Madden Mobile | Madden Mobile（无官方中文名） | App Store 国区未上架 |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |

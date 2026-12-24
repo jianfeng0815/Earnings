@@ -130,6 +130,12 @@ else:
                 E(f"{tag}: value {f['value']} != raw {f['raw']} x factor {f['factor']} = {exp}")
         except Exception as ex:
             E(f"{tag}: cannot parse raw/value ({ex})")
+        qt = f.get("quote", "")
+        rr = str(f.get("raw", "")).strip("()")
+        if rr and re.search("[\ue081(]\\s*" + re.escape(rr) + "\\s*[\ue082)]", qt) and float(f.get("value", 0)) > 0 \
+                and not str(f.get("m", "")).startswith(("capex", "capx")) and not f.get("sign_ok") \
+                and not re.search(r"费用|开支|成本|费|expense|cost|capex|资本开支|S&M|G&A|R&D|支出", mets.get(f.get("m"), {}).get("label", ""), re.I):
+            E(f"{tag}: quote shows the number in parentheses (negative) but value is positive; fix sign or set sign_ok=true with a note")
         if check_quote(tag, f.get("file", ""), int(f.get("page", 0) or 0), f.get("quote", "")):
             nraw = norm(str(f["raw"]))
             if nraw.strip("()") not in norm(f["quote"]):
