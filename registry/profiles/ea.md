@@ -46,7 +46,7 @@
 | Madden NFL 26 | Madden NFL 26（Steam 国区写 EA SPORTS™《Madden NFL 26》） | https://store.steampowered.com/app/3230400/?l=schinese |
 | EA SPORTS College Football 26 | EA SPORTS College Football 26（Steam 国区无条目，原名） | 查询未命中 |
 | EA SPORTS F1 25 | EA SPORTS F1 25（Steam 国区无条目，原名） | 查询未命中 |
-| Apex Legends | Apex 英雄（国服/国区品牌名）；Steam 国区条目名为 Apex Legends™ | https://store.steampowered.com/app/1172470/?l=schinese （“Apex 英雄”为通行中文名，未在 Steam 页确认） |
+| Apex Legends | Apex 英雄 | https://www.ea.com/zh-cn/games/apex-legends （EA 中文官网） |
 | The Sims 4 | The Sims™ 4（模拟人生 4 为通行译名，Steam 国区条目名为原名） | https://store.steampowered.com/app/1222670/?l=schinese |
 | Dragon Age: The Veilguard | 龙腾世纪：影障守护者 | https://store.steampowered.com/app/1845910/?l=schinese |
 | Need for Speed Unbound | 极品飞车：不羁 | https://store.steampowered.com/app/1846380/?l=schinese |
@@ -63,13 +63,14 @@
 | College Football 25 | College Football 25（Steam 国区未上架） | - |
 | College Football 26 | College Football 26（Steam 国区未上架） | - |
 | MySims: Cozy Bundle | MySims: Cozy Bundle（无官方中文名） | https://store.steampowered.com/app/1178552/?l=schinese |
+| EA SPORTS UFC 6 | EA SPORTS UFC 6（无官方中文名） | https://www.ea.com/zh-cn/games/ufc/ufc-6 |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |
 |---|---|---|---|
 | Andrew Wilson | CEO and Director | | 主讲 |
 | Stuart Canfield | EVP and CFO（10-K 官方名单 EVP & Chief Financial Officer） | | 主讲财务 |
-| Laura Miele | President, EA Entertainment & Technology（10-K/10-Q 披露） | | 游戏业务负责人之一；现有逐字稿中未检出其姓名 |
+| Laura Miele | President, EA Entertainment & Central Development（2025-01 起，10-K 披露；此前 EA Entertainment & Technology） | | 游戏业务负责人之一；现有逐字稿中未检出其姓名 |
 | Investor Relations Host | 主持，无署名 | | 逐字稿用 “Investor Relations Host” 标签，不是人名 |
 （已有逐字稿 2024Q1–2025Q2 共 7 份。分析师提问者姓名以逐字稿为准，档案不预列。）
 
