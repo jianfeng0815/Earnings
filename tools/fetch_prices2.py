@@ -14,10 +14,10 @@ T = {  # slug: (eastmoney secid, tencent code or None, ticker, ccy)
     "ubisoft": ("186.UBI", None, "UBI.PA", "EUR"),
     "37": ("0.002555", "sz002555", "002555.SZ", "CNY"),
     "sony": ("176.6758", None, "6758.T", "JPY"),
-    "microsoft": ("105.MSFT", "usMSFT", "MSFT", "USD"),
-    "ea": ("105.EA", "usEA", "EA", "USD"),
-    "taketwo": ("105.TTWO", "usTTWO", "TTWO", "USD"),
-    "roblox": ("106.RBLX", "usRBLX", "RBLX", "USD"),
+    "microsoft": ("105.MSFT", "usMSFT.OQ", "MSFT", "USD"),
+    "ea": ("105.EA", "usEA.OQ", "EA", "USD"),
+    "taketwo": ("105.TTWO", "usTTWO.OQ", "TTWO", "USD"),
+    "roblox": ("106.RBLX", "usRBLX.N", "RBLX", "USD"),
 }
 UA = {"User-Agent": "Mozilla/5.0", "Referer": "https://quote.eastmoney.com/"}
 
