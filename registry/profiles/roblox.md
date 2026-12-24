@@ -58,6 +58,13 @@ Roblox 以平台为主，逐字稿中被点名的头部体验（Grow a Garden、
 | Roblox Studio | 保留原名 | — |
 | Grow a Garden / Dress to Impress / Brookhaven / Rivals / 99 Nights in the Forest / Adopt Me! | 保留原名 | 无官方中文站（未逐项实查，取用前再查一次） |
 | Robux | 保留 Robux | — |
+| Steal a Brainrot | Steal a Brainrot（Roblox 体验，无官方中文名） | Roblox 股东信/逐字稿原名 |
+| Ink Game | Ink Game（Roblox 体验，无官方中文名） | 同上 |
+| Animal Hospital | Animal Hospital（Roblox 体验，无官方中文名） | 同上 |
+| Grow a Garden 2 | Grow a Garden 2（Roblox 体验，无官方中文名） | 同上 |
+| Kick a Lucky Block | Kick a Lucky Block（Roblox 体验，无官方中文名） | 同上 |
+| Steal an Egg | Steal an Egg（Roblox 体验，无官方中文名） | 同上 |
+| Huss Valley | Huss Valley（Roblox 体验，无官方中文名） | 同上 |
 注：抽取时若 transcript 出现新体验名，需再查并追加。
 
 ## 4. 人名与职务
