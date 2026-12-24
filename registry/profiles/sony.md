@@ -50,7 +50,7 @@
 ## 3. 产品与官方中文名
 | 原名 | 官方中文名（无则原名） | 来源 URL |
 |---|---|---|
-| Ghost of Yōtei | Ghost of Yōtei（未查到官方简中名，写原名） | Steam 国区无条目；PS 港区简中页搜索未命中 |
+| Ghost of Yōtei | 羊蹄山之魂 | https://www.playstation.com/zh-hans-hk/games/ghost-of-yotei/ （PS 港区简中页标题） |
 | Marvel's Wolverine | 漫威金刚狼 | https://www.jp.playstation.com/zh-hans-hk/ps5/games |
 | SAROS | SAROS（官方保留英文） | 同上 |
 | Marathon | 失落星船：马拉松 | https://store.steampowered.com/app/3065800/?l=schinese |

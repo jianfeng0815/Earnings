@@ -1,0 +1,96 @@
+{
+ "facts_checked": 0,
+ "info_checked": 85,
+ "issues": [
+  {
+   "ref": "info#1",
+   "kind": "text",
+   "detail": "作品名“绝地潜兵2”未加《》，且不是档案写法（档案：HELLDIVERS™ 绝地潜兵2）",
+   "fix": "改为《HELLDIVERS™ 绝地潜兵2》（2024Q1_presentation p8）"
+  },
+  {
+   "ref": "info#15",
+   "kind": "text",
+   "detail": "“对马岛PC、绝地潜兵2”未加《》且不是档案名",
+   "fix": "改为《Ghost of Tsushima》PC版、《HELLDIVERS™ 绝地潜兵2》"
+  },
+  {
+   "ref": "info#34",
+   "kind": "text",
+   "detail": "《羊蹄山之魂》与档案不一致：档案§3写“Ghost of Yōtei（未查到官方简中名，写原名）”，同公司#19、#27用《Ghost of Yōtei》，前后不统一",
+   "fix": "统一为档案名《Ghost of Yōtei》；若确认《羊蹄山之魂》为PS官方简中名，则先更新档案再统一全部条目"
+  },
+  {
+   "ref": "info#40",
+   "kind": "text",
+   "detail": "同#34：《羊蹄山之魂》与档案名不一致",
+   "fix": "同#34"
+  },
+  {
+   "ref": "info#45",
+   "kind": "text",
+   "detail": "同#34：《羊蹄山之魂》与档案名不一致",
+   "fix": "同#34"
+  },
+  {
+   "ref": "info#54",
+   "kind": "text",
+   "detail": "同#34：《羊蹄山之魂》与档案名不一致",
+   "fix": "同#34"
+  },
+  {
+   "ref": "info#60",
+   "kind": "text",
+   "detail": "同#34：《羊蹄山之魂》与档案名不一致",
+   "fix": "同#34"
+  },
+  {
+   "ref": "info#62",
+   "kind": "quality",
+   "detail": "Metacritic 82分、Steam玩家好评超90%是第三方机构/平台给的数字，按规则6b不收",
+   "fix": "只保留公司自述的“留存等参与度指标保持高位”，或换条（2026Q1_presentation p10）"
+  },
+  {
+   "ref": "info#71",
+   "kind": "quality",
+   "detail": "《SAROS》Metacritic 88分是第三方评分（规则6b）；“4月发售”已在2026Q1 #63出现，本条只剩“用户基础持续扩大”这句空话",
+   "fix": "删除本条，或换成有公司数字的产品数据"
+  },
+  {
+   "ref": "info#12",
+   "kind": "quality",
+   "detail": "“平台事业群以维持并扩大活跃用户与参与度为优先；工作室加强开发进度管理、优化项目”没有具体对象和数字，近于空话",
+   "fix": "删除，或换成2024Q2材料里有具体对象的指引（如Bungie重组、Concord/宇宙机器人排期已在别条）"
+  },
+  {
+   "ref": "info#30",
+   "kind": "text",
+   "detail": "问题转述不准：原问题是“FY2025 G&NS、I&SS有哪些上行/下行因素、如何应对”（2024Q4_transcript p2 Questioner 4），不是“FY25游戏利润是否回落”",
+   "fix": "改为“问FY25 G&NS上下行因素：……”，答案部分不变"
+  },
+  {
+   "ref": "info#35",
+   "kind": "text",
+   "detail": "出自陶琳回答野村/瑞穗分析师提问（2025Q1_transcript_2 p0），实为业绩会问答而非战略指引；“经结构改革后财务纪律明显增强”依据的是乱码原文“the financial discipline is displaced”，含义需谨慎",
+   "fix": "类型改为业绩会问答（本季问答已满2条，需取舍），或改写为“第一方工作室心态已显著改变，改革仅过半、仍有上行空间”"
+  },
+  {
+   "ref": "info#76",
+   "kind": "basis",
+   "detail": "basis里“集团全年关税退款约800亿日元，首笔大部分归游戏”原文无支持：逐字稿说的是约800亿日元退款大部分计入集团营业利润预测上调，未说归游戏。正文未用这句",
+   "fix": "basis改为“集团预计全年关税退款约800亿日元，大部分已计入集团OI预测上调”（2026Q2_transcript p0）"
+  },
+  {
+   "ref": "info#27",
+   "kind": "dup",
+   "detail": "“FY25推出《Ghost of Yōtei》”已在2024Q3 #19出现（同一事实跨季重复），本条只有《死亡搁浅2》是新增",
+   "fix": "改写为只写新增信息：FY25计划推出《死亡搁浅2》，公司预计第一方软件收益进一步扩大"
+  },
+  {
+   "ref": "info#72",
+   "kind": "dup",
+   "detail": "“《漫威金刚狼》9月发售”已在2026Q1 #63出现，属于跨季重复；新增的只有《漫威斗魂》8月、《God of War Laufey》2027年2月",
+   "fix": "删去金刚狼部分"
+  }
+ ]
+}
