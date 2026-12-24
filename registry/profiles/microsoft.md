@@ -50,11 +50,14 @@
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024（原名） | https://store.steampowered.com/app/2537590/?l=schinese |
 | Fable | 神鬼寓言（Steam 国区 2769570） | https://store.steampowered.com/app/2769570/?l=schinese |
 | Xbox Game Pass | Xbox Game Pass（品牌；原文 FY26 Q4 起写 XBOX Game Pass） | 原文 |
-| Minecraft | 我的世界（国服品牌名，未经 WebFetch 复核；Steam 无本体条目） | 未验证，抽取时如出现须再核 |
+| Minecraft | 我的世界 | 未验证，抽取时如出现须再核 |
 | The Elder Scrolls IV: Oblivion Remastered | 上古卷轴IV：湮灭重制版 | https://store.steampowered.com/app/2623190/?l=schinese |
 | NINJA GAIDEN 4 | 忍者龙剑传4 | https://store.steampowered.com/app/2627260/?l=schinese |
 | Keeper | Keeper（无官方中文名） | https://store.steampowered.com/app/3043580/?l=schinese |
 | Fallout | Fallout（无官方中文名） | https://store.steampowered.com/app/377160/?l=schinese |
+| Grand Theft Auto VI | Grand Theft Auto VI（未发售，无官方中文名） | https://www.rockstargames.com/zh/VI |
+| Call of Duty: Modern Warfare 4 | 使命召唤：现代战争 4 | https://store.steampowered.com/app/5008910/?l=schinese |
+| World of Warcraft | 魔兽世界 | https://wow.blizzard.cn/ |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |
