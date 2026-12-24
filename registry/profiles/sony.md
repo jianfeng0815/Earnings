@@ -67,6 +67,8 @@
 | Concord | 星鸣特攻 | https://store.steampowered.com/app/2443720/?l=schinese |
 | Destiny 2 | 命运2 | https://store.steampowered.com/app/1085660/?l=schinese |
 | Destiny 2: The Final Shape | 命运2：终焉之形 | https://store.steampowered.com/app/1085660/?l=schinese |
+| Grand Theft Auto VI | Grand Theft Auto VI（未发售，无官方中文名） | Steam 国区搜索无条目（2026-12-24） |
+| MLB The Show | MLB The Show（Steam 国区未上架，无官方中文名） | Steam 国区搜索无条目（2026-12-24） |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |

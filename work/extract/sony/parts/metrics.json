@@ -1,0 +1,206 @@
+[
+ {
+  "id": "grp_rev",
+  "label": "集团销售额（不含金融）",
+  "unit": "十亿日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "grp_oi",
+  "label": "集团营业利润",
+  "unit": "十亿日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "grp_ni",
+  "label": "归母净利润",
+  "unit": "十亿日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "grp_oi_margin",
+  "label": "集团营业利润率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "grp_oi",
+   "den": "grp_rev"
+  }
+ },
+ {
+  "id": "gns_rev",
+  "label": "G&NS 销售额（分部总额）",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_oi",
+  "label": "G&NS 营业利润",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_oi_margin",
+  "label": "G&NS 营业利润率",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "ratio",
+   "num": "gns_oi",
+   "den": "gns_rev"
+  }
+ },
+ {
+  "id": "gns_rev_yoy",
+  "label": "G&NS 销售额同比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "yoy",
+   "of": "gns_rev"
+  }
+ },
+ {
+  "id": "gns_hw",
+  "label": "硬件 (Hardware)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_game_sw",
+  "label": "游戏软件 (Game Software)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_phys",
+  "label": "　实体软件 (Physical Software)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_digital",
+  "label": "　数字软件 (Digital Software)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_addon",
+  "label": "　附加内容 (Add-on Content)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_othersw",
+  "label": "　其他软件 (Other Software)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_net",
+  "label": "网络服务 (Network Services)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_other",
+  "label": "其他 (Others)",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_ext_dsac",
+  "label": "外部客户：数字软件与附加内容合计",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_ext_hw",
+  "label": "外部客户：硬件及其他",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gns_ext_total",
+  "label": "外部客户：G&NS 合计",
+  "unit": "十亿日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "ps5_units",
+  "label": "PS5 出货量（单季）",
+  "unit": "百万台",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "ps5_cum_sellin",
+  "label": "PS5 累计出货（财年末）",
+  "unit": "百万台",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "sw_units",
+  "label": "全游戏软件销量（单季）",
+  "unit": "百万套",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fp_units",
+  "label": "第一方软件销量（单季）",
+  "unit": "百万套",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fp_share",
+  "label": "第一方占比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": {
+   "type": "ratio",
+   "num": "fp_units",
+   "den": "sw_units"
+  }
+ },
+ {
+  "id": "dl_ratio",
+  "label": "全游戏软件数字下载占比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "mau",
+  "label": "月活账户（季末）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末已发行股份数",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]
