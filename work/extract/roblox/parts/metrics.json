@@ -1,0 +1,404 @@
+[
+ {
+  "id": "rev",
+  "label": "营业收入 Revenue",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_yoy",
+  "label": "收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "cor",
+  "label": "收入成本 Cost of revenue（支付渠道费等）",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "devex",
+  "label": "开发者兑换费 Developer exchange fees",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "devex_pct",
+  "label": "开发者兑换费占收入比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "devex",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "infra_ts",
+  "label": "基础设施与信任安全 Infrastructure and trust & safety",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发费用 Research and development",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga",
+  "label": "管理费用 General and administrative",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sm",
+  "label": "销售费用 Sales and marketing",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "opex_total",
+  "label": "总成本费用 Total costs and expenses",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "opinc",
+  "label": "营业亏损 Loss from operations",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "opm",
+  "label": "营业利润率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "opinc",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "ni_cons",
+  "label": "合并净亏损 Consolidated net loss",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni",
+  "label": "归母净亏损 Net loss attributable to common stockholders",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "eps",
+  "label": "每股净亏损 Net loss per share（基本及摊薄）",
+  "unit": "美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "adj_ebitda",
+  "label": "调整后EBITDA Adjusted EBITDA（非GAAP）",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "sbc",
+  "label": "股权激励费用 Stock-based compensation",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "bookings",
+  "label": "Bookings（非GAAP）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "bookings_yoy",
+  "label": "Bookings同比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": {
+   "type": "yoy",
+   "of": "bookings"
+  }
+ },
+ {
+  "id": "def_rev_chg",
+  "label": "递延收入变动 Change in deferred revenue",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "dau",
+  "label": "日活 DAUs（期间平均）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "dau_yoy",
+  "label": "DAU同比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": {
+   "type": "yoy",
+   "of": "dau"
+  }
+ },
+ {
+  "id": "hours",
+  "label": "使用时长 Hours engaged",
+  "unit": "十亿小时",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "abpdau",
+  "label": "人均Bookings ABPDAU（总体）",
+  "unit": "美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "mup",
+  "label": "月均付费用户 MUPs",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "abpmup",
+  "label": "人均付费用户Bookings ABPMUP",
+  "unit": "美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "headcount",
+  "label": "期末员工数（约数）",
+  "unit": "人",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "dau_us",
+  "label": "DAU 分区：美加",
+  "unit": "百万",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dau_eu",
+  "label": "DAU 分区：欧洲",
+  "unit": "百万",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dau_apac",
+  "label": "DAU 分区：亚太",
+  "unit": "百万",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dau_row",
+  "label": "DAU 分区：其他",
+  "unit": "百万",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "hrs_us",
+  "label": "Hours 分区：美加",
+  "unit": "十亿小时",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "hrs_eu",
+  "label": "Hours 分区：欧洲",
+  "unit": "十亿小时",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "hrs_apac",
+  "label": "Hours 分区：亚太",
+  "unit": "十亿小时",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "hrs_row",
+  "label": "Hours 分区：其他",
+  "unit": "十亿小时",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "abpdau_us",
+  "label": "ABPDAU 分区：美加",
+  "unit": "美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "abpdau_eu",
+  "label": "ABPDAU 分区：欧洲",
+  "unit": "美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "abpdau_apac",
+  "label": "ABPDAU 分区：亚太",
+  "unit": "美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "abpdau_row",
+  "label": "ABPDAU 分区：其他",
+  "unit": "美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "bk_us",
+  "label": "Bookings 分区：美加（按付款人账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "bk_eu",
+  "label": "Bookings 分区：欧洲（按付款人账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "bk_apac",
+  "label": "Bookings 分区：亚太（按付款人账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "bk_row",
+  "label": "Bookings 分区：其他（按付款人账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_us",
+  "label": "收入分区：美加（账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_eu",
+  "label": "收入分区：欧洲（账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_apac",
+  "label": "收入分区：亚太（账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "rev_row",
+  "label": "收入分区：其他（账单国）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "cfo",
+  "label": "经营现金流 Operating cash flow",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "capex",
+  "label": "资本开支 Acquisition of property and equipment",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "fcf",
+  "label": "自由现金流 Free cash flow（非GAAP）",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "def_rev",
+  "label": "递延收入（流动）Deferred revenue—current",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "def_rev_nc",
+  "label": "递延收入（非流动）Deferred revenue—non-current",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "devex_liab",
+  "label": "应计开发者兑换负债 Developer exchange liability",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cash_inv",
+  "label": "现金及投资合计 Total cash, cash equivalents and investments",
+  "unit": "十亿美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末股本 A+B类",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]
