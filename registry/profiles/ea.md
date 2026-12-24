@@ -55,6 +55,14 @@
 | Titanfall 2 | Titanfall® 2（原名） | https://store.steampowered.com/app/1237970/?l=schinese |
 | FC Mobile / FC Online | FC Mobile / FC Online（原名，国服名未查） | — |
 | Skate. | skate.（Steam 搜索无对应条目，原名） | 查询未命中 |
+| Battlefield 2042 | 战地风云 2042 | https://store.steampowered.com/app/1517290/?l=schinese |
+| Star Wars Jedi: Survivor | 星球大战 绝地：幸存者 | https://store.steampowered.com/app/1774580/?l=schinese |
+| EA SPORTS FC 24 | EA SPORTS FC 24（无官方中文名） | https://store.steampowered.com/app/2195250/?l=schinese |
+| Madden NFL 25 | EA SPORTS Madden NFL 25 | https://store.steampowered.com/app/2582560/?l=schinese |
+| Madden NFL 24 | Madden NFL 24（Steam 国区未上架） | - |
+| College Football 25 | College Football 25（Steam 国区未上架） | - |
+| College Football 26 | College Football 26（Steam 国区未上架） | - |
+| MySims: Cozy Bundle | MySims: Cozy Bundle（无官方中文名） | https://store.steampowered.com/app/1178552/?l=schinese |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |

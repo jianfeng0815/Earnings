@@ -61,6 +61,9 @@
 | WWE 2K26 / WWE 2K 系列 | 保留原名 | — |
 | Toon Blast、Match Factory!、Empires & Puzzles、Words With Friends、Color Block Jam、Zynga Poker、Merge Dragons!、CSR 3、Top Goal | 保留原名（Zynga/Playtika 类手游无统一官方中文名；抽取前须再查 App Store 国区，查不到用原名） | — |
 | Rockstar Games / 2K / Zynga / Gearbox / Private Division | 保留原名（Private Division 厂牌 2024 年 10 月已出售） | — |
+| NBA 2K24 | NBA 2K24（无官方中文名） | https://store.steampowered.com/app/2338770/?l=schinese |
+| NBA 2K25 | NBA 2K25（无官方中文名） | https://store.steampowered.com/app/2878980/?l=schinese |
+| WWE 2K24 | WWE 2K24（无官方中文名） | https://store.steampowered.com/app/2315690/?l=schinese |
 注：表中"待官方确认"的项抽取时请再查一次；中文名未查实不得自造。
 
 ## 4. 人名与职务

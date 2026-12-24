@@ -64,6 +64,9 @@
 | God of War Ragnarök | God of War Ragnarök（Steam 国区无中文名） | https://store.steampowered.com/app/2322010/?l=schinese |
 | Gran Turismo 7 | 跑车浪漫旅 7（PS 港区简中页，国服名未核） | https://www.jp.playstation.com/zh-hans-hk/ps5/games |
 | PlayStation Plus | PlayStation Plus（PS Plus） | — |
+| Concord | 星鸣特攻 | https://store.steampowered.com/app/2443720/?l=schinese |
+| Destiny 2 | 命运2 | https://store.steampowered.com/app/1085660/?l=schinese |
+| Destiny 2: The Final Shape | 命运2：终焉之形 | https://store.steampowered.com/app/1085660/?l=schinese |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |

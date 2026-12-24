@@ -43,7 +43,7 @@
 | Avowed | Avowed（原名） | https://store.steampowered.com/app/2457220/?l=schinese |
 | Gears of War: Reloaded | Gears of War: Reloaded（原名） | https://store.steampowered.com/app/2523720/?l=schinese |
 | South of Midnight | South of Midnight（原名） | https://store.steampowered.com/app/1934570/?l=schinese |
-| The Outer Worlds 2 | The Outer Worlds 2（原名） | https://store.steampowered.com/app/1449110/?l=schinese |
+| The Outer Worlds 2 | 天外世界2 | https://store.steampowered.com/app/1449110/?l=schinese |
 | Grounded 2 | 禁闭求生2 Grounded 2 | https://store.steampowered.com/app/2661300/?l=schinese |
 | DOOM: The Dark Ages | DOOM: The Dark Ages（原名） | https://store.steampowered.com/app/3017860/?l=schinese |
 | Halo: Campaign Evolved | Halo: Campaign Evolved（原名） | https://store.steampowered.com/app/2806050/?l=schinese |
@@ -51,6 +51,10 @@
 | Fable | 神鬼寓言（Steam 国区 2769570） | https://store.steampowered.com/app/2769570/?l=schinese |
 | Xbox Game Pass | Xbox Game Pass（品牌；原文 FY26 Q4 起写 XBOX Game Pass） | 原文 |
 | Minecraft | 我的世界（国服品牌名，未经 WebFetch 复核；Steam 无本体条目） | 未验证，抽取时如出现须再核 |
+| The Elder Scrolls IV: Oblivion Remastered | 上古卷轴IV：湮灭重制版 | https://store.steampowered.com/app/2623190/?l=schinese |
+| NINJA GAIDEN 4 | 忍者龙剑传4 | https://store.steampowered.com/app/2627260/?l=schinese |
+| Keeper | Keeper（无官方中文名） | https://store.steampowered.com/app/3043580/?l=schinese |
+| Fallout | Fallout（无官方中文名） | https://store.steampowered.com/app/377160/?l=schinese |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |
