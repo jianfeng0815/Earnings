@@ -38,8 +38,8 @@ for i, it in enumerate(items):
         out.append(f"ERR 分析无 basis：info#{i}")
 # 4. speakers not in profile
 for i, it in enumerate(items):
-    sp = (it.get("speaker") or "").split("（")[0].strip()
-    if sp and sp not in ("管理层", "") and prof and sp not in prof:
+    sp = re.sub(r"\s+", " ", (it.get("speaker") or "").split("（")[0].split("(")[0]).strip()
+    if sp and sp not in ("管理层", "") and prof and sp not in prof and sp.split()[-1] not in prof:
         out.append(f"CHK 说话人未在档案人名表：info#{i} {sp}")
 p = ROOT / f"work/checks/{slug}_precheck.txt"; p.parent.mkdir(parents=True, exist_ok=True)
 p.write_text("\n".join(out), encoding="utf-8")
