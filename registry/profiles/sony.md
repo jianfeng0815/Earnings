@@ -69,6 +69,9 @@
 | Destiny 2: The Final Shape | 命运2：终焉之形 | https://store.steampowered.com/app/1085660/?l=schinese |
 | Grand Theft Auto VI | Grand Theft Auto VI（未发售，无官方中文名） | Steam 国区搜索无条目（2026-12-24） |
 | MLB The Show | MLB The Show（Steam 国区未上架，无官方中文名） | Steam 国区搜索无条目（2026-12-24） |
+| MARVEL Tōkon: Fighting Souls | 漫威斗魂 | https://store.steampowered.com/app/3787240/?l=schinese |
+| God of War Laufey | God of War Laufey（无官方中文名） | https://www.playstation.com/zh-hans-hk/games/god-of-war-laufey/ |
+| Spider-Man: Brand New Day | Spider-Man: Brand New Day（电影，未查到官方中文名来源） | 中文维基译名非官方，未采用 |
 
 ## 4. 人名与职务
 | 正确写法 | 职务 | 转写稿常见错写 | 备注 |
