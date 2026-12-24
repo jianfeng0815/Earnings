@@ -40,6 +40,26 @@ for p in sorted(raw.rglob("*")):
             txt = html_text(p)
         elif ext in (".md", ".txt"):
             txt = p.read_text(encoding="utf-8", errors="replace")
+        elif ext == ".pptx":
+            from pptx import Presentation
+            pr = Presentation(str(p)); parts = []
+            for i, sl in enumerate(pr.slides):
+                lines = []
+                for sh in sl.shapes:
+                    if sh.has_text_frame:
+                        lines += [para.text for para in sh.text_frame.paragraphs if para.text.strip()]
+                    if getattr(sh, "has_table", False) and sh.has_table:
+                        for row in sh.table.rows:
+                            lines.append(" | ".join(c.text.strip() for c in row.cells))
+                parts.append(f"=== PAGE {i+1} ===\n" + "\n".join(lines))
+            txt = "\n".join(parts)
+        elif ext == ".docx":
+            import docx
+            d = docx.Document(str(p))
+            lines = [para.text for para in d.paragraphs if para.text.strip()]
+            for t in d.tables:
+                for row in t.rows: lines.append(" | ".join(c.text.strip() for c in row.cells))
+            txt = "\n".join(lines)
         elif ext in (".xls", ".xlsx"):
             import pandas as pd
             xs = pd.read_excel(p, sheet_name=None, header=None)
