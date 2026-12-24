@@ -9,6 +9,10 @@
 
 工具：`python -I tools/find.py`、`python -I tools/page.py`（用法见 `specs/agent_brief.md`）。纯图片的 PDF/PPT 页面需要时用 PyMuPDF 渲染成 PNG 后用 Read 看图（`python -c "import fitz;d=fitz.open(p);d[i].get_pixmap(dpi=110).save(out)"`，图片放 work/checks/_tmp/）。
 
+## 作品名规则（硬性）
+
+所有作品名一律放在《》中，不论中文还是英文原名。英文作品名必须先查官方中文名（Steam 国区、发行商官方中文站），查到就用中文名；确认没有官方中文名的保留原名、仍放在《》中，并在回报里列出"原名 + 查证来源"，由总控登记到公司档案。**不得为了绕过检查而去掉书名号。**
+
 ## 你要产出
 
 - 只写 `work/extract/<slug>/parts/info_<季度>.json`（每季一个文件，最多 8 条）。数字由另一个代理负责，不要写 facts / metrics。
