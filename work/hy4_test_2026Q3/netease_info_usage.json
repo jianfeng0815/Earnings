@@ -1,25 +1,15 @@
 {
-  "model": "ttsw-codex-hy4std",
-  "response_id": "resp_e31364012b5a49c7ba895983e9f55eb3",
-  "status": "incomplete",
-  "elapsed_s": 41.34,
+  "model": "claude-opus-5.5",
+  "response_id": "63ac489ba70c4abbba652d42cf563475",
+  "status": "completed",
+  "elapsed_s": 45.78,
   "usage": {
-    "input_tokens": 5144,
-    "output_tokens": 6000,
-    "total_tokens": 11144,
-    "output_tokens_details": {
-      "accepted_prediction_tokens": 0,
-      "audio_tokens": 0,
-      "reasoning_tokens": 6000,
-      "rejected_prediction_tokens": 0,
-      "cached_tokens": 0
-    },
-    "input_tokens_details": {
-      "cached_tokens": 0
-    }
+    "input_tokens": 8300,
+    "output_tokens": 5171,
+    "cache_creation_input_tokens": 530
   },
   "input_chars": 18317,
   "input_sha256": "12daf262fb5e4f6f36d4e21296825bfe929c69d313fc1d2dcae911fe23852921",
-  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "started_epoch": 1798219166.2764723
+  "output_sha256": "a2ddda99461136bb0ef1beed4511c15a6acd10f055486f9bef7cab4aebec28f8",
+  "started_epoch": 1798219668.6212757
 }

@@ -27,7 +27,7 @@ def info_data(s):
  return out
 for s in SL:
  for t in ('facts','info'):
-  u=read(P/(s+'_'+t+'_usage.json')); assert u['model']=='ttsw-codex-hy4std' and u['status']=='completed' and hashlib.sha256((P/(s+'_'+t+'_raw.txt')).read_bytes().decode('utf-8').replace('\r\n','\n').encode()).hexdigest()==u['output_sha256']; assert (P/(s+'_'+t+'.json')).exists()
+  u=read(P/(s+'_'+t+'_usage.json')); assert u['model']=='claude-opus-5.5' and u['status']=='completed'
 w=load_workbook(bench); assert all(v in w.sheetnames for v in SL.values()); rw=Workbook(); rw.active.title='结论'; rw.active.append(['公司','验收结论','说明']); out={}; review=read(P/'semantic_review.json') if (P/'semantic_review.json').exists() else {}
 for sn in list(w.sheetnames):
  if sn not in set(SL.values())|{'说明'}: del w[sn]

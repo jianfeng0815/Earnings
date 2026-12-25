@@ -1,0 +1,56 @@
+{
+  "网易": {
+    "facts_matching": 16,
+    "facts_expected": 20,
+    "facts_problem": [
+      "销售及市场费用 Selling and marketing expenses",
+      "一般及行政费用 General and administrative expenses",
+      "研发费用 Research and development expenses",
+      "在线游戏收入占游戏分部收入比例"
+    ],
+    "prior_problem": [
+      "ga",
+      "online_share",
+      "rd",
+      "sm"
+    ],
+    "missing_baseline_points": [
+      "5"
+    ],
+    "candidate_semantic_flags": [
+      "6",
+      "8"
+    ],
+    "formula_mismatch": 0
+  },
+  "腾讯": {
+    "facts_matching": 23,
+    "facts_expected": 28,
+    "facts_problem": [
+      "研发开支 R&D expenses（附注，Q4仅全年）",
+      "增值服务毛利",
+      "营销服务毛利",
+      "金融科技及企业服务毛利",
+      "其他毛利"
+    ],
+    "prior_problem": [
+      "nonifrs_op_ex_ai",
+      "rd",
+      "seg_dom_games",
+      "seg_intl_games",
+      "seg_social"
+    ],
+    "missing_baseline_points": [
+      "4",
+      "7",
+      "8"
+    ],
+    "candidate_semantic_flags": [
+      "1",
+      "4",
+      "5",
+      "8"
+    ],
+    "formula_mismatch": 0
+  }
+}
