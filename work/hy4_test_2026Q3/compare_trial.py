@@ -10,6 +10,8 @@ def read(f):return json.loads(f.read_text(encoding='utf-8'))
 def norm(x):return re.sub(r'\s+','',str(x)).replace('−','-').replace('’',"'").replace('–','-').casefold()
 def num(f):
  try:
+  # Parentheses are source formatting. Signed value = (-1 if parenthesized else 1)
+  # * number * the model's explicit factor (which already encodes unit / sign conventions).
   raw=str(f['raw']).strip().replace(',','').replace('%','').replace('−','-'); return (-1 if raw.startswith('(') else 1)*float(raw.strip('()'))*float(f['factor'])
  except (ValueError,TypeError,KeyError): return None
 def cm(s):
@@ -23,11 +25,12 @@ def info_data(s):
   ev=it.get('evidence',[]); rows=[]
   for e in ev:
    ref=e.get('src',''); quote=e.get('quote',''); body=src['blocks'].get(ref,''); match=bool(quote and norm(quote) in norm(body)); rows.append([ref,quote,match]);
-  out.append({'n':n,'type':it.get('type',''),'text':it.get('text',''),'speaker':it.get('speaker',''),'evidence':rows,'source_note':'\n'.join(f"{src['files'].get(k[:1],'未知文件')} {'行' if k.startswith('T') else '页'}{k[1:]}：{q}" for k,q,_ in rows)})
+  # The card-clipped sources use a one-letter code plus digits and a letter (P16A), not a bare page number.
+  out.append({'n':n,'type':it.get('type',''),'text':it.get('text',''),'speaker':it.get('speaker',''),'evidence':rows,'source_note':'\n'.join(f"{src['files'].get(k[:1],'未知文件')} {'行' if k.startswith('T') else '卡片' if len(k)>1 and k[-1].isalpha() else '页'}{k[1:]}：{q}" for k,q,_ in rows)})
  return out
 for s in SL:
  for t in ('facts','info'):
-  u=read(P/(s+'_'+t+'_usage.json')); assert u['model']=='claude-opus-5.5' and u['status']=='completed'
+  u=read(P/(s+'_'+t+'_usage.json')); assert u['model']=='claude-opus-5.5' and u['status']=='completed'; assert u['output_sha256']==hashlib.sha256((P/(s+'_'+t+'_raw.txt')).read_text(encoding='utf-8').encode()).hexdigest()
 w=load_workbook(bench); assert all(v in w.sheetnames for v in SL.values()); rw=Workbook(); rw.active.title='结论'; rw.active.append(['公司','验收结论','说明']); out={}; review=read(P/'semantic_review.json') if (P/'semantic_review.json').exists() else {}
 for sn in list(w.sheetnames):
  if sn not in set(SL.values())|{'说明'}: del w[sn]
@@ -67,8 +70,8 @@ for s,cn in SL.items():
    k=str(it['n']); ass=review.get(s,{}).get('old' if side.startswith('基准') else 'new',{}).get(k,['未评','']); src=it.get('source',it.get('source_note','')); good=('；'.join('是' if y[2] else '否' for y in it['evidence']) if 'evidence' in it else None);itab.append([side,it['n'],it['type'],it['text'],src,good,*ass]);
  for kind in cats:
   for i,item in enumerate(x for x in info if x['type']==kind):
-   row=slots[kind][i] if i<len(slots[kind]) else ws.max_row+1
-   if row>ws.max_row:ws.cell(row,1,kind)
+   if i>=len(slots[kind]):break  # never append past the delivered template's category block
+   row=slots[kind][i]
    c=ws.cell(row,col);safe(c,item['text']+(f"（{item['speaker']}）" if item['speaker'] and item['speaker'] not in item['text'] else '')); c.comment=cm(item['source_note'] or '未附出处');c.alignment=Alignment(wrap_text=True,vertical='top');ws.row_dimensions[row].height=max(ws.row_dimensions[row].height or 20,80)
  out[s]={'facts':facts,'prior':pri,'oldinfo':oldinfo,'newinfo':info};rw.active.append([cn,review.get(s,{}).get('verdict','待评审'),review.get(s,{}).get('reason','')]);
 (P/'comparison.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8');

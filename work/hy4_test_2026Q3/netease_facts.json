@@ -3,6 +3,8 @@
     {
       "m": "rev",
       "period": "current",
+      "row": "Net revenues",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "27,852,400",
       "factor": 0.001,
       "src": "E11",
@@ -11,6 +13,8 @@
     {
       "m": "rev",
       "period": "prior",
+      "row": "Net revenues",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "28,358,625",
       "factor": 0.001,
       "src": "E11",
@@ -19,6 +23,8 @@
     {
       "m": "gp",
       "period": "current",
+      "row": "Gross profit",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "19,045,025",
       "factor": 0.001,
       "src": "E11",
@@ -27,6 +33,8 @@
     {
       "m": "gp",
       "period": "prior",
+      "row": "Gross profit",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "18,177,605",
       "factor": 0.001,
       "src": "E11",
@@ -35,54 +43,68 @@
     {
       "m": "sm",
       "period": "current",
+      "row": "Selling and marketing expenses",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "(4,090,659)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "Selling and marketing expenses  (4,457,675)  (3,678,809)  (4,090,659)"
     },
     {
       "m": "sm",
       "period": "prior",
+      "row": "Selling and marketing expenses",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "(4,457,675)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "Selling and marketing expenses  (4,457,675)  (3,678,809)  (4,090,659)"
     },
     {
       "m": "ga",
       "period": "current",
+      "row": "General and administrative expenses",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "(832,311)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "General and administrative expenses  (1,164,573)  (805,268)  (832,311)"
     },
     {
       "m": "ga",
       "period": "prior",
+      "row": "General and administrative expenses",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "(1,164,573)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "General and administrative expenses  (1,164,573)  (805,268)  (832,311)"
     },
     {
       "m": "rd",
       "period": "current",
+      "row": "Research and development expenses",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "(4,694,212)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "Research and development expenses  (4,541,891)  (4,643,910)  (4,694,212)"
     },
     {
       "m": "rd",
       "period": "prior",
+      "row": "Research and development expenses",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "(4,541,891)",
-      "factor": 0.001,
+      "factor": -0.001,
       "src": "E11",
       "quote": "Research and development expenses  (4,541,891)  (4,643,910)  (4,694,212)"
     },
     {
       "m": "op",
       "period": "current",
+      "row": "Operating profit",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "9,427,843",
       "factor": 0.001,
       "src": "E11",
@@ -91,6 +113,8 @@
     {
       "m": "op",
       "period": "prior",
+      "row": "Operating profit",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "8,013,466",
       "factor": 0.001,
       "src": "E11",
@@ -99,38 +123,48 @@
     {
       "m": "ni",
       "period": "current",
+      "row": "Net income attributable to the Company’s shareholders",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "8,402,223",
       "factor": 0.001,
       "src": "E11",
-      "quote": "Net income attributable to the Company's shareholders  8,615,677  6,980,656  8,402,223"
+      "quote": "shareholders  8,615,677  6,980,656  8,402,223"
     },
     {
       "m": "ni",
       "period": "prior",
+      "row": "Net income attributable to the Company’s shareholders",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "8,615,677",
       "factor": 0.001,
       "src": "E11",
-      "quote": "Net income attributable to the Company's shareholders  8,615,677  6,980,656  8,402,223"
+      "quote": "shareholders  8,615,677  6,980,656  8,402,223"
     },
     {
       "m": "ni_ng",
       "period": "current",
+      "row": "Non-GAAP net income attributable to the Company’s shareholders",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "9,163,569",
       "factor": 0.001,
       "src": "E15",
-      "quote": "Non-GAAP net income attributable to the Company's shareholders  9,502,057  7,746,714  9,163,569"
+      "quote": "to the Company’s shareholders  9,502,057  7,746,714  9,163,569"
     },
     {
       "m": "ni_ng",
       "period": "prior",
+      "row": "Non-GAAP net income attributable to the Company’s shareholders",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "9,502,057",
       "factor": 0.001,
       "src": "E15",
-      "quote": "Non-GAAP net income attributable to the Company's shareholders  9,502,057  7,746,714  9,163,569"
+      "quote": "to the Company’s shareholders  9,502,057  7,746,714  9,163,569"
     },
     {
       "m": "seg_game_rev",
       "period": "current",
+      "row": "Net revenues: Games and related value-added services",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "22,937,367",
       "factor": 0.001,
       "src": "E14",
@@ -139,6 +173,8 @@
     {
       "m": "seg_game_rev",
       "period": "prior",
+      "row": "Net revenues: Games and related value-added services",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "23,327,508",
       "factor": 0.001,
       "src": "E14",
@@ -147,6 +183,8 @@
     {
       "m": "seg_youdao_rev",
       "period": "current",
+      "row": "Net revenues: Youdao",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "1,428,803",
       "factor": 0.001,
       "src": "E14",
@@ -155,6 +193,8 @@
     {
       "m": "seg_youdao_rev",
       "period": "prior",
+      "row": "Net revenues: Youdao",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "1,628,524",
       "factor": 0.001,
       "src": "E14",
@@ -163,6 +203,8 @@
     {
       "m": "seg_music_rev",
       "period": "current",
+      "row": "Net revenues: NetEase Cloud Music",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "1,946,001",
       "factor": 0.001,
       "src": "E14",
@@ -171,6 +213,8 @@
     {
       "m": "seg_music_rev",
       "period": "prior",
+      "row": "Net revenues: NetEase Cloud Music",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "1,964,063",
       "factor": 0.001,
       "src": "E14",
@@ -179,6 +223,8 @@
     {
       "m": "seg_innov_rev",
       "period": "current",
+      "row": "Net revenues: Innovative businesses and others",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "1,540,229",
       "factor": 0.001,
       "src": "E14",
@@ -187,6 +233,8 @@
     {
       "m": "seg_innov_rev",
       "period": "prior",
+      "row": "Net revenues: Innovative businesses and others",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "1,438,530",
       "factor": 0.001,
       "src": "E14",
@@ -195,22 +243,28 @@
     {
       "m": "seg_game_gp",
       "period": "current",
+      "row": "Gross profit: Games and related value-added services",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "17,053,275",
       "factor": 0.001,
       "src": "E14",
-      "quote": "Gross profit: Games and related value-added services  16,176,378  19,048,823  17,053,275"
+      "quote": "Games and related value-added services  16,176,378  19,048,823  17,053,275"
     },
     {
       "m": "seg_game_gp",
       "period": "prior",
+      "row": "Gross profit: Games and related value-added services",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "16,176,378",
       "factor": 0.001,
       "src": "E14",
-      "quote": "Gross profit: Games and related value-added services  16,176,378  19,048,823  17,053,275"
+      "quote": "Games and related value-added services  16,176,378  19,048,823  17,053,275"
     },
     {
       "m": "seg_youdao_gp",
       "period": "current",
+      "row": "Gross profit: Youdao",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "622,703",
       "factor": 0.001,
       "src": "E14",
@@ -219,6 +273,8 @@
     {
       "m": "seg_youdao_gp",
       "period": "prior",
+      "row": "Gross profit: Youdao",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "687,863",
       "factor": 0.001,
       "src": "E14",
@@ -227,6 +283,8 @@
     {
       "m": "seg_music_gp",
       "period": "current",
+      "row": "Gross profit: NetEase Cloud Music",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "697,973",
       "factor": 0.001,
       "src": "E14",
@@ -235,6 +293,8 @@
     {
       "m": "seg_music_gp",
       "period": "prior",
+      "row": "Gross profit: NetEase Cloud Music",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "694,774",
       "factor": 0.001,
       "src": "E14",
@@ -243,6 +303,8 @@
     {
       "m": "seg_innov_gp",
       "period": "current",
+      "row": "Gross profit: Innovative businesses and others",
+      "col": "Three Months Ended September 30, 2026 RMB",
       "raw": "671,074",
       "factor": 0.001,
       "src": "E14",
@@ -251,14 +313,38 @@
     {
       "m": "seg_innov_gp",
       "period": "prior",
+      "row": "Gross profit: Innovative businesses and others",
+      "col": "Three Months Ended September 30, 2025 RMB",
       "raw": "618,590",
       "factor": 0.001,
       "src": "E14",
       "quote": "Innovative businesses and others  618,590  711,386  671,074"
     },
     {
+      "m": "online_share",
+      "period": "current",
+      "row": "Net revenues from the operation of online games (share of segment)",
+      "col": "third quarter of 2026",
+      "raw": "97.5",
+      "factor": 1,
+      "src": "E2",
+      "quote": "Net revenues from the operation of online games accounted for approximately 97.5% of the segment’s net revenues for the third quarter of 2026, compared with 97.7% and 97.6% for the preceding quarter and the same quarter of 2025"
+    },
+    {
+      "m": "online_share",
+      "period": "prior",
+      "row": "Net revenues from the operation of online games (share of segment)",
+      "col": "same quarter of 2025",
+      "raw": "97.6",
+      "factor": 1,
+      "src": "E2",
+      "quote": "Net revenues from the operation of online games accounted for approximately 97.5% of the segment’s net revenues for the third quarter of 2026, compared with 97.7% and 97.6% for the preceding quarter and the same quarter of 2025"
+    },
+    {
       "m": "contract_liab",
       "period": "current",
+      "row": "Contract liabilities",
+      "col": "September 30, 2026 RMB",
       "raw": "20,213,305",
       "factor": 0.001,
       "src": "E9",
@@ -267,6 +353,8 @@
     {
       "m": "cash",
       "period": "current",
+      "row": "Cash and cash equivalents",
+      "col": "September 30, 2026 RMB",
       "raw": "14,333,233",
       "factor": 0.001,
       "src": "E9",
@@ -275,15 +363,28 @@
     {
       "m": "net_cash",
       "period": "current",
+      "row": "Other Financial Information: net cash",
+      "col": "As of September 30, 2026",
       "raw": "175.2",
       "factor": 1000,
       "src": "E4",
-      "quote": "As of September 30, 2026, the Company's net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB175.2 billion (US$26.1 billion)"
+      "quote": "net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB175.2 billion (US$26.1 billion)"
     }
   ],
   "missing": [
-    "online_share",
     "mobile_share",
     "shares_out"
+  ],
+  "notes": [
+    {
+      "src": "E2",
+      "quote": "Where Winds Meet surpassed 100 million players globally in August 2026",
+      "point": "产品KPI：《燕云十六声》2026年8月全球玩家数突破1亿"
+    },
+    {
+      "src": "E2",
+      "quote": "Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027",
+      "point": "产品要点：Ananta计划于2027年1月15日多平台全球上线"
+    }
   ]
 }

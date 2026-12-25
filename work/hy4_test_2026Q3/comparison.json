@@ -45,10 +45,10 @@
           "单季",
           "百万元",
           4090.659,
-          -4090.659,
-          "数值不同",
+          4090.659,
+          "相符",
           "(4,090,659)",
-          0.001,
+          -0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页11",
           "Selling and marketing expenses  (4,457,675)  (3,678,809)  (4,090,659)",
           true,
@@ -63,10 +63,10 @@
           "单季",
           "百万元",
           832.311,
-          -832.311,
-          "数值不同",
+          832.311,
+          "相符",
           "(832,311)",
-          0.001,
+          -0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页11",
           "General and administrative expenses  (1,164,573)  (805,268)  (832,311)",
           true,
@@ -81,10 +81,10 @@
           "单季",
           "百万元",
           4694.212,
-          -4694.212,
-          "数值不同",
+          4694.212,
+          "相符",
           "(4,694,212)",
-          0.001,
+          -0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页11",
           "Research and development expenses  (4,541,891)  (4,643,910)  (4,694,212)",
           true,
@@ -122,7 +122,7 @@
           "8,402,223",
           0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页11",
-          "Net income attributable to the Company's shareholders  8,615,677  6,980,656  8,402,223",
+          "shareholders  8,615,677  6,980,656  8,402,223",
           true,
           true
         ]
@@ -140,7 +140,7 @@
           "9,163,569",
           0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页15",
-          "Non-GAAP net income attributable to the Company's shareholders  9,502,057  7,746,714  9,163,569",
+          "to the Company’s shareholders  9,502,057  7,746,714  9,163,569",
           true,
           true
         ]
@@ -230,7 +230,7 @@
           "17,053,275",
           0.001,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页14",
-          "Gross profit: Games and related value-added services  16,176,378  19,048,823  17,053,275",
+          "Games and related value-added services  16,176,378  19,048,823  17,053,275",
           true,
           true
         ]
@@ -297,14 +297,14 @@
           "单季",
           "%",
           97.5,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          97.5,
+          "相符",
+          "97.5",
+          1,
+          "2026Q3_earnings_网易_Earnings_Release.pdf 页2",
+          "Net revenues from the operation of online games accounted for approximately 97.5% of the segment’s net revenues for the third quarter of 2026, compared with 97.7% and 97.6% for the preceding quarter and the same quarter of 2025",
+          true,
+          true
         ]
       },
       {
@@ -374,7 +374,7 @@
           "175.2",
           1000,
           "2026Q3_earnings_网易_Earnings_Release.pdf 页4",
-          "As of September 30, 2026, the Company's net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB175.2 billion (US$26.1 billion)",
+          "net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB175.2 billion (US$26.1 billion)",
           true,
           true
         ]
@@ -402,8 +402,8 @@
       [
         "ga",
         1164.573,
-        -1164.573,
-        "数值不同"
+        1164.573,
+        "相符"
       ],
       [
         "gp",
@@ -426,8 +426,8 @@
       [
         "online_share",
         97.6,
-        null,
-        "漏项"
+        97.6,
+        "相符"
       ],
       [
         "op",
@@ -438,8 +438,8 @@
       [
         "rd",
         4541.891,
-        -4541.8910000000005,
-        "数值不同"
+        4541.8910000000005,
+        "相符"
       ],
       [
         "rev",
@@ -498,8 +498,8 @@
       [
         "sm",
         4457.675,
-        -4457.675,
-        "数值不同"
+        4457.675,
+        "相符"
       ]
     ],
     "oldinfo": [
@@ -564,7 +564,31 @@
       {
         "n": 1,
         "type": "产品数据",
-        "text": "《阴阳师》9月迎来十周年，月活跃用户达2022年以来最高；《大话西游：归来》原始服务器带动日活跃用户创新高。",
+        "text": "《燕云十六声》2026年8月全球玩家突破1亿；国内江南版本再次带动关键指标增长，新上线的菠萝农场玩法带动玩家参与度和日均时长提升",
+        "speaker": "",
+        "evidence": [
+          [
+            "E2",
+            "Where Winds Meet surpassed 100 million players globally in August 2026",
+            true
+          ],
+          [
+            "T88-104",
+            "江南版本再次带动各项关键指标增长",
+            true
+          ],
+          [
+            "T20-33",
+            "新上线的菠萝农场模拟玩法提供更轻松的游玩方式，带动玩家参与度和日均时长提升",
+            true
+          ]
+        ],
+        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：Where Winds Meet surpassed 100 million players globally in August 2026\n2026Q3_transcript_网易_Transcript.txt 行88-104：江南版本再次带动各项关键指标增长\n2026Q3_transcript_网易_Transcript.txt 行20-33：新上线的菠萝农场模拟玩法提供更轻松的游玩方式，带动玩家参与度和日均时长提升"
+      },
+      {
+        "n": 2,
+        "type": "产品数据",
+        "text": "《阴阳师》9月迎来十周年，月活跃用户达2022年以来最高水平；《大话西游：归来》原始服务器带动日活跃用户创下新高",
         "speaker": "",
         "evidence": [
           [
@@ -579,64 +603,21 @@
           ],
           [
             "T20-33",
-            "《大话西游：归来》持续积累势头，原始服务器带动日活跃用户创下新高。",
+            "《大话西游：归来》持续积累势头，原始服务器带动日活跃用户创下新高",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_网易_Transcript.txt 行20-33：经典二次元产品《阴阳师》九月迎来十周年\n2026Q3_transcript_网易_Transcript.txt 行20-33：月活跃用户达到 2022 年以来最高水平\n2026Q3_transcript_网易_Transcript.txt 行20-33：《大话西游：归来》持续积累势头，原始服务器带动日活跃用户创下新高。"
-      },
-      {
-        "n": 2,
-        "type": "产品数据",
-        "text": "《万国觉醒》夏季联动《镇魂街》并举办十一周年庆，新武将等活动推动日活跃用户达2015年上线以来最高。",
-        "speaker": "",
-        "evidence": [
-          [
-            "T20-33",
-            "夏季与国产人气动漫《镇魂街》及海军题材联动",
-            true
-          ],
-          [
-            "T20-33",
-            "十一周庆进一步激活社区，新武将、周年活动及主题联盟战役推动日活达到 2015 年上线以来最高",
-            true
-          ]
-        ],
-        "source_note": "2026Q3_transcript_网易_Transcript.txt 行20-33：夏季与国产人气动漫《镇魂街》及海军题材联动\n2026Q3_transcript_网易_Transcript.txt 行20-33：十一周庆进一步激活社区，新武将、周年活动及主题联盟战役推动日活达到 2015 年上线以来最高"
+        "source_note": "2026Q3_transcript_网易_Transcript.txt 行20-33：经典二次元产品《阴阳师》九月迎来十周年\n2026Q3_transcript_网易_Transcript.txt 行20-33：月活跃用户达到 2022 年以来最高水平\n2026Q3_transcript_网易_Transcript.txt 行20-33：《大话西游：归来》持续积累势头，原始服务器带动日活跃用户创下新高"
       },
       {
         "n": 3,
-        "type": "产品数据",
-        "text": "《燕云十六声》于2026年8月全球玩家突破1亿；8月上线新地图「岚桑寨」，菠萝农场玩法带动参与度和日均时长提升。",
-        "speaker": "",
-        "evidence": [
-          [
-            "E2",
-            "Where Winds Meet surpassed 100 million players globally in August 2026",
-            true
-          ],
-          [
-            "T20-33",
-            "八月推出更新后首张新地图「岚桑寨」",
-            true
-          ],
-          [
-            "T20-33",
-            "新上线的菠萝农场模拟玩法提供更轻松的游玩方式，带动玩家参与度和日均时长提升",
-            true
-          ]
-        ],
-        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：Where Winds Meet surpassed 100 million players globally in August 2026\n2026Q3_transcript_网易_Transcript.txt 行20-33：八月推出更新后首张新地图「岚桑寨」\n2026Q3_transcript_网易_Transcript.txt 行20-33：新上线的菠萝农场模拟玩法提供更轻松的游玩方式，带动玩家参与度和日均时长提升"
-      },
-      {
-        "n": 4,
         "type": "新品管线",
-        "text": "《无限大》目前计划于2027年1月15日多平台全球上线；三季度另有多款在研产品开始陆续开启玩家测试。",
+        "text": "《无限大》目前计划于2027年1月15日在多平台全球上线；本季另有多款在研游戏开始陆续推出玩家测试",
         "speaker": "",
         "evidence": [
           [
             "E2",
-            "We progressed development and launch preparations for Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027.",
+            "Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027",
             true
           ],
           [
@@ -645,36 +626,36 @@
             true
           ]
         ],
-        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：We progressed development and launch preparations for Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027.\n2026Q3_earnings_网易_Earnings_Release.pdf 页2：We also began rolling out player tests for several other titles in development."
+        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027\n2026Q3_earnings_网易_Earnings_Release.pdf 页2：We also began rolling out player tests for several other titles in development."
       },
       {
-        "n": 5,
-        "type": "战略指引",
-        "text": "为支撑长线运营，《燕云十六声》将保持每年一张高规格大地图的更新节奏，推进包体瘦身和网络优化，并缩小国内外核心内容上线时间差。",
+        "n": 4,
+        "type": "新品管线",
+        "text": "《梦幻西游：重逢》本季上线，将无限服体验带到移动端，并实现PC与手机互通",
         "speaker": "",
         "evidence": [
           [
-            "T88-104",
-            "我们保持每年一张高规格大地图更新的节奏",
-            true
-          ],
-          [
-            "T88-104",
-            "继续推进全平台性能优化、包体瘦身和网络体验提升，并加快国内外核心内容上线节奏差距",
+            "T20-33",
+            "《梦幻西游：重逢》上线，把无限服体验带到移动端，让玩家在玩法和场景上更自由；PC 与手机互通后",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_网易_Transcript.txt 行88-104：我们保持每年一张高规格大地图更新的节奏\n2026Q3_transcript_网易_Transcript.txt 行88-104：继续推进全平台性能优化、包体瘦身和网络体验提升，并加快国内外核心内容上线节奏差距"
+        "source_note": "2026Q3_transcript_网易_Transcript.txt 行20-33：《梦幻西游：重逢》上线，把无限服体验带到移动端，让玩家在玩法和场景上更自由；PC 与手机互通后"
       },
       {
-        "n": 6,
+        "n": 5,
         "type": "业绩会问答",
-        "text": "《无限大》采用外观付费，管理层更看重长期收入规模而非ARPU，拟靠全球覆盖、付费转化和用户生命周期形成持续收入；目前正内测并做最后打磨。",
-        "speaker": "庞会泽",
+        "text": "摩根士丹利问《无限大》采用外观付费、ARPU偏低时的收入天花板。庞会泽称更看重长期收入规模，靠全球覆盖、付费转化和更长生命周期支撑；目前正在内测打磨",
+        "speaker": "庞会泽（高级副总裁）",
         "evidence": [
           [
             "T56-67",
-            "Regarding Ananta, we focus more on the long-term revenue scale rather than ARPU alone.",
+            "管理层如何评估这款游戏的长期收入天花板？",
+            true
+          ],
+          [
+            "T56-67",
+            "我们更关注游戏长期收入规模，而非单一 ARPU",
             true
           ],
           [
@@ -684,18 +665,23 @@
           ],
           [
             "T56-67",
-            "近期我们正围绕各项内容进行内测和评估，团队全员进行最后的优化打磨",
+            "近期我们正围绕各项内容进行内测和评估",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_网易_Transcript.txt 行56-67：Regarding Ananta, we focus more on the long-term revenue scale rather than ARPU alone.\n2026Q3_transcript_网易_Transcript.txt 行56-67：依托更广泛的全球玩家覆盖、更高付费参与度和更长用户生命周期，可以形成持续收入\n2026Q3_transcript_网易_Transcript.txt 行56-67：近期我们正围绕各项内容进行内测和评估，团队全员进行最后的优化打磨"
+        "source_note": "2026Q3_transcript_网易_Transcript.txt 行56-67：管理层如何评估这款游戏的长期收入天花板？\n2026Q3_transcript_网易_Transcript.txt 行56-67：我们更关注游戏长期收入规模，而非单一 ARPU\n2026Q3_transcript_网易_Transcript.txt 行56-67：依托更广泛的全球玩家覆盖、更高付费参与度和更长用户生命周期，可以形成持续收入\n2026Q3_transcript_网易_Transcript.txt 行56-67：近期我们正围绕各项内容进行内测和评估"
       },
       {
-        "n": 7,
+        "n": 6,
         "type": "业绩会问答",
-        "text": "季后：新上线的《魔兽世界》同时在线与活跃均创重启以来新高，年卡销量创纪录；《炉石传说》10月周年庆活跃达年内最高；《守望先锋》10月新赛季为重启以来最佳。",
-        "speaker": "庞会泽",
+        "text": "汇丰问暴雪游戏商业化表现。庞会泽称《魔兽世界》无限的同时在线、活跃及年卡销量均创重启以来纪录，收入大幅提升；《炉石传说》上月周年庆后活跃达年内最高",
+        "speaker": "庞会泽（高级副总裁）",
         "evidence": [
+          [
+            "T88-104",
+            "新上线的《魔兽世界》无限及暴雪其他经典游戏近期商业化表现如何",
+            true
+          ],
           [
             "T88-104",
             "新上线的《魔兽世界》无限表现超出预期，创下重启开服以来同时在线和活跃的历史新高",
@@ -703,45 +689,59 @@
           ],
           [
             "T88-104",
-            "年卡销量同样创下重启以来开服纪录",
+            "年卡销量同样创下重启以来开服纪录，体现玩家对游戏长久的信心，收入也大幅提升",
             true
           ],
           [
             "T88-104",
             "《炉石传说》上个月周年庆表现突出，活跃用户大幅提升至年内最高",
             true
+          ]
+        ],
+        "source_note": "2026Q3_transcript_网易_Transcript.txt 行88-104：新上线的《魔兽世界》无限及暴雪其他经典游戏近期商业化表现如何\n2026Q3_transcript_网易_Transcript.txt 行88-104：新上线的《魔兽世界》无限表现超出预期，创下重启开服以来同时在线和活跃的历史新高\n2026Q3_transcript_网易_Transcript.txt 行88-104：年卡销量同样创下重启以来开服纪录，体现玩家对游戏长久的信心，收入也大幅提升\n2026Q3_transcript_网易_Transcript.txt 行88-104：《炉石传说》上个月周年庆表现突出，活跃用户大幅提升至年内最高"
+      },
+      {
+        "n": 7,
+        "type": "战略指引",
+        "text": "针对《燕云十六声》进入平稳期的提问，管理层称将保持每年一张高规格大地图的更新节奏，加快国内外核心内容上线节奏，并在海外一周年推出周年内容和活动",
+        "speaker": "Amber（游戏业务管理层）",
+        "evidence": [
+          [
+            "T88-104",
+            "我们保持每年一张高规格大地图更新的节奏",
+            true
           ],
           [
             "T88-104",
-            "《守望先锋》十月新赛季迎来重启以来最好表现",
+            "加快国内外核心内容上线节奏差距",
+            true
+          ],
+          [
+            "T88-104",
+            "海外一周年节点将为全球玩家推出丰富周年内容和活动",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_网易_Transcript.txt 行88-104：新上线的《魔兽世界》无限表现超出预期，创下重启开服以来同时在线和活跃的历史新高\n2026Q3_transcript_网易_Transcript.txt 行88-104：年卡销量同样创下重启以来开服纪录\n2026Q3_transcript_网易_Transcript.txt 行88-104：《炉石传说》上个月周年庆表现突出，活跃用户大幅提升至年内最高\n2026Q3_transcript_网易_Transcript.txt 行88-104：《守望先锋》十月新赛季迎来重启以来最好表现"
+        "source_note": "2026Q3_transcript_网易_Transcript.txt 行88-104：我们保持每年一张高规格大地图更新的节奏\n2026Q3_transcript_网易_Transcript.txt 行88-104：加快国内外核心内容上线节奏差距\n2026Q3_transcript_网易_Transcript.txt 行88-104：海外一周年节点将为全球玩家推出丰富周年内容和活动"
       },
       {
         "n": 8,
         "type": "分析",
-        "text": "分析：游戏收入环比由250亿元降至229亿元，主因部分自研游戏收入下降，老产品多项纪录未能扭转环比下滑；下一个主要增量看2027年1月15日上线的《无限大》。",
+        "text": "游戏收入环比下滑，新闻稿归因于部分自研游戏净收入减少；同期营业费用环比上升，主要因营销费用增加。依据：新闻稿对环比变化的原因说明",
         "speaker": "",
         "evidence": [
-          [
-            "E2",
-            "Net revenues from games and related value-added services were RMB22.9 billion (US$3.4 billion) for the third quarter of 2026, compared with RMB25.0 billion and RMB23.3 billion for the preceding quarter and the same quarter of 2025, respectively.",
-            true
-          ],
           [
             "E2",
             "The quarter-over-quarter decrease was primarily due to lower net revenues from certain self-developed games.",
             true
           ],
           [
-            "E2",
-            "Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027",
+            "E3",
+            "The quarter-over-quarter increase was primarily due to increased marketing expenses.",
             true
           ]
         ],
-        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：Net revenues from games and related value-added services were RMB22.9 billion (US$3.4 billion) for the third quarter of 2026, compared with RMB25.0 billion and RMB23.3 billion for the preceding quarter and the same quarter of 2025, respectively.\n2026Q3_earnings_网易_Earnings_Release.pdf 页2：The quarter-over-quarter decrease was primarily due to lower net revenues from certain self-developed games.\n2026Q3_earnings_网易_Earnings_Release.pdf 页2：Ananta, which is currently scheduled for a multiplatform global launch on January 15, 2027"
+        "source_note": "2026Q3_earnings_网易_Earnings_Release.pdf 页2：The quarter-over-quarter decrease was primarily due to lower net revenues from certain self-developed games.\n2026Q3_earnings_网易_Earnings_Release.pdf 页3：The quarter-over-quarter increase was primarily due to increased marketing expenses."
       }
     ]
   },
@@ -793,8 +793,8 @@
           12144,
           12144.0,
           "相符",
-          "12,144",
-          1,
+          "(12,144)",
+          -1,
           "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页5",
           "Selling and marketing expenses  (12,144)  (11,468)",
           true,
@@ -811,8 +811,8 @@
           44077,
           44077.0,
           "相符",
-          "44,077",
-          1,
+          "(44,077)",
+          -1,
           "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页5",
           "General and administrative expenses  (44,077)  (34,259)",
           true,
@@ -827,14 +827,14 @@
           "单季",
           "百万元",
           32362,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          32362.0,
+          "相符",
+          "32,362",
+          1,
+          "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页28",
+          "the Group had incurred expenses for the purpose of R&D of approximately RMB32,362 million and RMB82,182 million, respectively",
+          true,
+          true
         ]
       },
       {
@@ -921,8 +921,8 @@
           "相符",
           "83.3",
           1000,
-          "2026Q3_earnings_腾讯_Results_Announcement.pdf 页1",
-          "Operating profit excluding New AI Products1 was RMB83.3 billion, increased by 8% YoY.",
+          "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页4",
+          "Operating Profit excl. New AI Products2  83.3  77.4  +8%  86.1  -3%",
           true,
           true
         ]
@@ -1079,14 +1079,14 @@
           "单季",
           "百万元",
           63017,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          63017.0,
+          "相符",
+          "63,017",
+          1,
+          "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页26",
+          "Gross profit/(loss)  63,017  22,578  31,551  (1,235)  115,911",
+          true,
+          true
         ]
       },
       {
@@ -1097,14 +1097,14 @@
           "单季",
           "百万元",
           22578,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          22578.0,
+          "相符",
+          "22,578",
+          1,
+          "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页26",
+          "Gross profit/(loss)  63,017  22,578  31,551  (1,235)  115,911",
+          true,
+          true
         ]
       },
       {
@@ -1115,14 +1115,14 @@
           "单季",
           "百万元",
           31551,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          31551.0,
+          "相符",
+          "31,551",
+          1,
+          "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页26",
+          "Gross profit/(loss)  63,017  22,578  31,551  (1,235)  115,911",
+          true,
+          true
         ]
       },
       {
@@ -1133,14 +1133,14 @@
           "单季",
           "百万元",
           -1235,
-          null,
-          "漏项",
-          "",
-          null,
-          "",
-          "",
-          null,
-          null
+          -1235.0,
+          "相符",
+          "-1235",
+          1,
+          "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页26",
+          "Gross profit/(loss)  63,017  22,578  31,551  (1,235)  115,911",
+          true,
+          false
         ]
       },
       {
@@ -1261,8 +1261,8 @@
           -69100,
           -69100.0,
           "相符",
-          "-69.1",
-          1000,
+          "69.1",
+          -1000,
           "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页17",
           "We recorded negative free cash flow of RMB69.1 billion for the third quarter of 2026",
           true,
@@ -1279,12 +1279,12 @@
           -13702,
           -13702.0,
           "相符",
-          "-13,702",
+          "-13702",
           1,
           "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页17",
           "Net cash/(debt)  (13,702)  58,191",
           true,
-          true
+          false
         ]
       }
     ],
@@ -1352,8 +1352,8 @@
       [
         "nonifrs_op_ex_ai",
         77400,
-        null,
-        "漏项"
+        77400.0,
+        "相符"
       ],
       [
         "op",
@@ -1364,8 +1364,8 @@
       [
         "rd",
         22822,
-        null,
-        "漏项"
+        22822.0,
+        "相符"
       ],
       [
         "rev",
@@ -1376,8 +1376,8 @@
       [
         "seg_dom_games",
         42800,
-        null,
-        "漏项"
+        42800.0,
+        "相符"
       ],
       [
         "seg_fbs",
@@ -1388,8 +1388,8 @@
       [
         "seg_intl_games",
         20800,
-        null,
-        "漏项"
+        20800.0,
+        "相符"
       ],
       [
         "seg_mkt",
@@ -1406,8 +1406,8 @@
       [
         "seg_social",
         32300,
-        null,
-        "漏项"
+        32299.999999999996,
+        "相符"
       ],
       [
         "seg_vas",
@@ -1484,189 +1484,189 @@
       {
         "n": 1,
         "type": "产品数据",
-        "text": "《三角洲行动》3Q26平均DAU与流水均创历史新高；《无畏契约：源能行动》平均DAU同比增长超50%，DAU同样创历史新高。",
+        "text": "三角洲行动3Q26平均DAU同比增长超50%，DAU创历史新高；本季新增新地图，并加入5v5战术射击模式",
         "speaker": "",
         "evidence": [
           [
-            "E3",
-            "Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each achieved lifetime high",
-            true
-          ],
-          [
-            "P16",
-            "Average DAU and gross receipts achieved lifetime",
-            true
-          ],
-          [
-            "P16",
+            "P16A",
             "Average DAU grew over 50% YoY in 3Q26",
+            true
+          ],
+          [
+            "H4",
+            "Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each",
+            true
+          ],
+          [
+            "P16A",
+            "Refined extraction experience with a new map",
+            true
+          ],
+          [
+            "P16A",
+            "added new 5v5",
             true
           ]
         ],
-        "source_note": "2026Q3_earnings_腾讯_Results_Announcement.pdf 页3：Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each achieved lifetime high\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：Average DAU and gross receipts achieved lifetime\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：Average DAU grew over 50% YoY in 3Q26"
+        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16A：Average DAU grew over 50% YoY in 3Q26\n2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页4：Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16A：Refined extraction experience with a new map\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16A：added new 5v5"
       },
       {
         "n": 2,
         "type": "产品数据",
-        "text": "《王者荣耀》3Q26平均DAU与流水均同比增长。DAU增长来自新Aspect系统和暑期快节奏街机模式，流水增长由IP联动与暗黑奇幻皮肤带动。",
+        "text": "无畏契约：源能行动3Q26平均DAU与流水均创历史新高，受益于花朵主题及中国民俗主题武器道具",
         "speaker": "",
         "evidence": [
           [
-            "P16",
-            "Average DAU grew YoY in 3Q26, benefitting from",
+            "P16B",
+            "Average DAU and gross receipts achieved lifetime",
             true
           ],
           [
-            "P16",
-            "1) new Aspect system which reimagines classic",
-            true
-          ],
-          [
-            "P16",
-            "Gross receipts grew YoY, driven by successful IP",
-            true
-          ],
-          [
-            "P16",
-            "and by dark-fantasy outfits",
+            "P16B",
+            "themed and Chinese folklore-themed weapon",
             true
           ]
         ],
-        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：Average DAU grew YoY in 3Q26, benefitting from\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：1) new Aspect system which reimagines classic\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：Gross receipts grew YoY, driven by successful IP\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页16：and by dark-fantasy outfits"
+        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16B：Average DAU and gross receipts achieved lifetime\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16B：themed and Chinese folklore-themed weapon"
       },
       {
         "n": 3,
         "type": "产品数据",
-        "text": "国际市场：《VALORANT》3Q26流水同比增长。PUBG Mobile与Steal a Brainrot开发商合作推出的地图，带来沙盒模式上线以来最大的DAU增幅。",
+        "text": "PUBG Mobile联动Brainrot IP推出Brainrot Royale地图，沙盒模式DAU增幅创上线以来最大，约30%的DAU每日参与",
         "speaker": "",
         "evidence": [
           [
-            "P17",
-            "Gross  receipts grew YoY  in 3Q26,",
+            "P17B",
+            "The  resulting map,  Brainrot  Royale,",
             true
           ],
           [
-            "P17",
-            "Partnered  with  Steal  a  Brainrot",
-            true
-          ],
-          [
-            "P17",
+            "P17B",
             "drove the sandbox mode’s largest DAU",
+            true
+          ],
+          [
+            "P17B",
+            "increase  since  its  launch; ~30%  of",
             true
           ]
         ],
-        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页17：Gross  receipts grew YoY  in 3Q26,\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页17：Partnered  with  Steal  a  Brainrot\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页17：drove the sandbox mode’s largest DAU"
+        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17B：The  resulting map,  Brainrot  Royale,\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17B：drove the sandbox mode’s largest DAU\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17B：increase  since  its  launch; ~30%  of"
       },
       {
         "n": 4,
         "type": "新品管线",
-        "text": "季后事件：手游动作RPG《Monster Hunter Outlanders》于10月29日上线。",
+        "text": "HoK：ACE为王者荣耀世界观下的跨平台策略英雄卡牌对战新作，含roguelite机制，每局都有翻盘机会",
         "speaker": "",
         "evidence": [
           [
-            "P17",
-            "Mobile action RPG launched on Oct",
+            "P16D",
+            "New cross-platform strategy hero card battler set",
+            true
+          ],
+          [
+            "P16D",
+            "in the HoK universe, providing roguelite features",
             true
           ]
         ],
-        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 页17：Mobile action RPG launched on Oct"
+        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16D：New cross-platform strategy hero card battler set\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片16D：in the HoK universe, providing roguelite features"
       },
       {
         "n": 5,
-        "type": "战略指引",
-        "text": "管理层认为，AI游戏生成工具将推动旗下长青游戏向UGC平台演进，《和平精英》已有成效，并视之为对公司的重大利好。",
-        "speaker": "刘炽平",
+        "type": "新品管线",
+        "text": "怪物猎人：旅人（动作RPG手游）于季后10月29日上线，加入简化操作的新冒险模式",
+        "speaker": "",
         "evidence": [
           [
-            "T112-119",
-            "AI 游戏生成工具实际上可以帮助游戏平台越来越多地向UGC方向演进。",
+            "P17C",
+            "Mobile action RPG launched on Oct",
             true
           ],
           [
-            "T112-119",
-            "我们已经在《和平精英》中看到这一点做得非常好。",
+            "P17C",
+            "new  adventure  mode  with",
             true
           ],
           [
-            "T112-119",
-            "这对我们来说将是重大利好。",
+            "P17C",
+            "streamlined controls",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行112-119：AI 游戏生成工具实际上可以帮助游戏平台越来越多地向UGC方向演进。\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行112-119：我们已经在《和平精英》中看到这一点做得非常好。\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行112-119：这对我们来说将是重大利好。"
+        "source_note": "2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17C：Mobile action RPG launched on Oct\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17C：new  adventure  mode  with\n2026Q3_presentation_腾讯_Earnings_Presentation.pdf 卡片17C：streamlined controls"
       },
       {
         "n": 6,
         "type": "业绩会问答",
-        "text": "关于国际游戏何时恢复增长：管理层称收入放缓早于《GTA6》预热，由内外因素共同导致；今年有段时间未推买断制游戏，明年将恢复正常发布节奏。",
-        "speaker": "",
+        "text": "法巴问国际游戏何时恢复增长、是否受GTA拖累；詹姆斯·米歇尔称放缓早于GTA6预热，明年将恢复正常发布节奏，推出更多首发销售驱动的游戏",
+        "speaker": "詹姆斯·米歇尔",
         "evidence": [
           [
             "T80-83",
-            "我们的收入放缓发生在《GTA6》预热之前，由一系列内部和外部因素共同导致的",
+            "我们什么时候能看到国际市场游戏收入恢复正增长？",
             true
           ],
           [
             "T80-83",
-            "今年有一段时间我们没有推出买断制游戏，明年我们将恢复更正常的发布节奏，推出更多以首发销售驱动的游戏。",
+            "我们的收入放缓发生在《GTA6》预热之前",
+            true
+          ],
+          [
+            "T80-83",
+            "明年我们将恢复更正常的发布节奏，推出更多以首发销售驱动的游戏",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行80-83：我们的收入放缓发生在《GTA6》预热之前，由一系列内部和外部因素共同导致的\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行80-83：今年有一段时间我们没有推出买断制游戏，明年我们将恢复更正常的发布节奏，推出更多以首发销售驱动的游戏。"
+        "source_note": "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行80-83：我们什么时候能看到国际市场游戏收入恢复正增长？\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行80-83：我们的收入放缓发生在《GTA6》预热之前\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行80-83：明年我们将恢复更正常的发布节奏，推出更多以首发销售驱动的游戏"
       },
       {
         "n": 7,
         "type": "业绩会问答",
-        "text": "关于广告毛利下滑：本季新变化是绿泡泡短剧入口突破，需提前投入独立短剧工作室内容成本；管理层称若无短剧超预期表现，广告增速会更低。",
-        "speaker": "",
+        "text": "瑞银问广告毛利率下滑走势；詹姆斯·米歇尔称短剧入口突破性成功，需提前投入内容成本，若无短剧超预期表现，广告增速会更低",
+        "speaker": "詹姆斯·米歇尔",
         "evidence": [
           [
             "T100-110",
-            "本季度真正的新变化，是在短剧入口上（如绿泡泡）取得了突破性的成功。",
+            "我们应该如何判断广告毛利率的走势？",
             true
           ],
           [
             "T100-110",
-            "正在鼓励引入一批独立短剧工作室的内容",
+            "为了推动短剧流量和收入增长，我们需要提前投入一定的成本",
             true
           ],
           [
             "T100-110",
-            "因此，为了推动短剧流量和收入增长，我们需要提前投入一定的成本。",
-            true
-          ],
-          [
-            "T100-110",
-            "如果没有短剧超出预期的表现，我们的广告收入增速就会更低。",
+            "如果没有短剧超出预期的表现，我们的广告收入增速就会更低",
             true
           ]
         ],
-        "source_note": "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：本季度真正的新变化，是在短剧入口上（如绿泡泡）取得了突破性的成功。\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：正在鼓励引入一批独立短剧工作室的内容\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：因此，为了推动短剧流量和收入增长，我们需要提前投入一定的成本。\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：如果没有短剧超出预期的表现，我们的广告收入增速就会更低。"
+        "source_note": "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：我们应该如何判断广告毛利率的走势？\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：为了推动短剧流量和收入增长，我们需要提前投入一定的成本\n2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt 行100-110：如果没有短剧超出预期的表现，我们的广告收入增速就会更低"
       },
       {
         "n": 8,
         "type": "分析",
-        "text": "分析：国内游戏增长已由近两年新品接力，而非仅靠王者。依据：三角洲行动与源能行动DAU创新高，国内游戏收入同比增长11%，由二者及王者驱动。",
+        "text": "国际游戏收入同比降9%（固定汇率降4%）；依据：上年同期Supercell部分游戏社媒热度及《消逝的光芒：困兽》买断销售形成高基数",
         "speaker": "",
         "evidence": [
           [
-            "E3",
-            "Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each achieved lifetime high",
+            "H6",
+            "down 9% year-on-year (or down 4% on a constant currency basis), reflecting a high",
             true
           ],
           [
             "H6",
-            "Domestic Games revenues were RMB47.6 billion, up 11% year-on-year,",
+            "base period arising from social media excitement around certain Supercell games and",
             true
           ],
           [
             "H6",
-            "driven by growth in revenues from games including Delta Force, VALORANT",
+            "from copy sales of Dying Light: The Beast released in the year-ago period",
             true
           ]
         ],
-        "source_note": "2026Q3_earnings_腾讯_Results_Announcement.pdf 页3：Delta Force (released in 2024) and VALORANT MOBILE (released in 2025) each achieved lifetime high\n2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页6：Domestic Games revenues were RMB47.6 billion, up 11% year-on-year,\n2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页6：driven by growth in revenues from games including Delta Force, VALORANT"
+        "source_note": "2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页6：down 9% year-on-year (or down 4% on a constant currency basis), reflecting a high\n2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页6：base period arising from social media excitement around certain Supercell games and\n2026Q3_earnings_腾讯_HKEX_3Q_Results.pdf 页6：from copy sales of Dying Light: The Beast released in the year-ago period"
       }
     ]
   }

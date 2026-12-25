@@ -1,7 +1,7 @@
 """Read-only verification; no eval of workbook contents, no model call."""
 import pathlib, json, math, re
 from openpyxl import load_workbook
-P=pathlib.Path(__file__).resolve().parent; root=P.parents[1]; src=next(f for f in (root/'exports').glob('*11家*.xlsx') if not f.name.startswith('~')); original=load_workbook(src); a=load_workbook(P/'HY4候选_网易腾讯_2026Q3.xlsx'); v=load_workbook(P/'HY4候选_网易腾讯_2026Q3.xlsx',data_only=True); bench=load_workbook(P/'baseline_recalc.xlsx',data_only=True); out={}
+P=pathlib.Path(__file__).resolve().parent; root=P.parents[1]; src=next(f for f in (root/'exports').glob('*11家*.xlsx') if not f.name.startswith('~')); original=load_workbook(src); a=load_workbook(P/'HY4候选_网易腾讯_2026Q3.xlsx'); v=load_workbook(P/'hy4_recalc.xlsx',data_only=True); bench=load_workbook(P/'baseline_recalc.xlsx',data_only=True); out={}
 for n in ('网易','腾讯'):
  ws=a[n]; source=original[n]; bv=bench[n]; vs=v[n]; q=next(c.column for c in ws[4] if c.value=='2026Q3'); formulas=[c for line in ws for c in line if c.data_type=='f']; changed=[c.coordinate for c in formulas if c.value!=source[c.coordinate].value]; lost=[c.coordinate for line in source for c in line if c.data_type=='f' and ws[c.coordinate].data_type!='f']; errs=[c.coordinate for line in vs for c in line if c.data_type=='e']; diff=[]; count=0
  for c in formulas:
