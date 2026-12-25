@@ -1,0 +1,19 @@
+{
+ "items": 24,
+ "flags": {
+  "CHK": 11
+ },
+ "lines": [
+  "CHK info.json#0: near-duplicate with info.json#8 (2026Q2) ratio=0.75 common=[]",
+  "CHK info.json#2: near-duplicate with info.json#9 (2026Q2) ratio=0.78 common=[]",
+  "CHK info.json#3: multiple numbers/dates in text absent from its own quote: ['5', '59980', '9']",
+  "CHK info.json#4: near-duplicate with info.json#10 (2026Q2) ratio=0.88 common=[]",
+  "CHK info.json#8: near-duplicate with info.json#0 (2026Q1) ratio=0.75 common=[]",
+  "CHK info.json#9: near-duplicate with info.json#2 (2026Q1) ratio=0.78 common=[]",
+  "CHK info.json#10: near-duplicate with info.json#4 (2026Q1) ratio=0.88 common=[]",
+  "CHK info.json#11: multiple numbers/dates in text absent from its own quote: ['10', '9']",
+  "CHK info.json#16: near-duplicate with info.json#0 (2026Q1) ratio=0.75 common=[]",
+  "CHK info.json#18: near-duplicate with info.json#2 (2026Q1) ratio=0.66 common=[]",
+  "CHK info.json#20: near-duplicate with info.json#10 (2026Q2) ratio=0.63 common=[]"
+ ]
+}

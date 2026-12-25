@@ -1,0 +1,14 @@
+{
+ "items": 24,
+ "flags": {
+  "CHK": 4,
+  "ERR": 1
+ },
+ "lines": [
+  "CHK info.json#7: basis has no file/page locator (legacy format)",
+  "CHK info.json#10: multiple numbers/dates in text absent from its own quote: ['6', '87']",
+  "CHK info.json#15: basis has no file/page locator (legacy format)",
+  "ERR info.json#19: quote is a plan/future but text states it as done",
+  "CHK info.json#23: basis has no file/page locator (legacy format)"
+ ]
+}

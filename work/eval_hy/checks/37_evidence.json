@@ -1,0 +1,11 @@
+{
+ "items": 42,
+ "flags": {
+  "CHK": 3
+ },
+ "lines": [
+  "CHK info.json#10: analysis basis/text contains future or next-quarter event",
+  "CHK info.json#22: near-duplicate with info.json#30 (2026Q2) ratio=0.79 common=[]",
+  "CHK info.json#30: near-duplicate with info.json#22 (2025Q4) ratio=0.79 common=[]"
+ ]
+}

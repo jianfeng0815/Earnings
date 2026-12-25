@@ -1,0 +1,29 @@
+{
+ "items": 54,
+ "flags": {
+  "CHK": 21
+ },
+ "lines": [
+  "CHK info.json#3: basis has no file/page locator (legacy format)",
+  "CHK info.json#4: analysis basis/text contains future or next-quarter event",
+  "CHK info.json#4: near-duplicate with info.json#9 (2024Q2) ratio=0.38 common=['31', '61']",
+  "CHK info.json#8: multiple numbers/dates in text absent from its own quote: ['30', '7']",
+  "CHK info.json#9: near-duplicate with info.json#4 (2024Q1) ratio=0.38 common=['31', '61']",
+  "CHK info.json#11: multiple numbers/dates in text absent from its own quote: ['7', '9']",
+  "CHK info.json#12: multiple numbers/dates in text absent from its own quote: ['10', '30']",
+  "CHK info.json#18: near-duplicate with info.json#35 (2025Q3) ratio=0.68 common=['29']",
+  "CHK info.json#21: multiple numbers/dates in text absent from its own quote: ['1.4e+08', '1000']",
+  "CHK info.json#24: multiple numbers/dates in text absent from its own quote: ['30', '6']",
+  "CHK info.json#24: near-duplicate with info.json#30 (2025Q2) ratio=0.69 common=['30']",
+  "CHK info.json#30: multiple numbers/dates in text absent from its own quote: ['30', '7', '9']",
+  "CHK info.json#30: near-duplicate with info.json#24 (2025Q1) ratio=0.69 common=['30']",
+  "CHK info.json#34: multiple numbers/dates in text absent from its own quote: ['10', '29']",
+  "CHK info.json#35: multiple numbers/dates in text absent from its own quote: ['10', '29']",
+  "CHK info.json#35: near-duplicate with info.json#18 (2024Q4) ratio=0.68 common=['29']",
+  "CHK info.json#38: near-duplicate with info.json#18 (2024Q4) ratio=0.70 common=[]",
+  "CHK info.json#43: near-duplicate with info.json#18 (2024Q4) ratio=0.73 common=['29']",
+  "CHK info.json#47: near-duplicate with info.json#35 (2025Q3) ratio=0.16 common=['10', '29']",
+  "CHK info.json#49: multiple numbers/dates in text absent from its own quote: ['10', '28']",
+  "CHK info.json#50: multiple numbers/dates in text absent from its own quote: ['10', '11']"
+ ]
+}

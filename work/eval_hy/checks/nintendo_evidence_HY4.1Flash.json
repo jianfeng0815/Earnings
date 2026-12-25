@@ -1,0 +1,14 @@
+{
+ "items": 22,
+ "flags": {
+  "CHK": 6
+ },
+ "lines": [
+  "CHK info.json#0: multiple numbers/dates in text absent from its own quote: ['1.5e+07', '1.9e+07']",
+  "CHK info.json#3: multiple numbers/dates in text absent from its own quote: ['49980', '5', '59980', '9']",
+  "CHK info.json#3: near-duplicate with info.json#13 (2026Q2) ratio=0.15 common=['25', '5']",
+  "CHK info.json#11: multiple numbers/dates in text absent from its own quote: ['10', '9']",
+  "CHK info.json#13: near-duplicate with info.json#3 (2026Q1) ratio=0.15 common=['25', '5']",
+  "CHK info.json#18: multiple numbers/dates in text absent from its own quote: ['10', '11', '40']"
+ ]
+}

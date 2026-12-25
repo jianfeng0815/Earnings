@@ -1,0 +1,29 @@
+{
+ "items": 88,
+ "flags": {
+  "CHK": 19,
+  "ERR": 1
+ },
+ "lines": [
+  "CHK info.json#1: multiple numbers/dates in text absent from its own quote: ['15', '1e+06']",
+  "ERR info.json#4: quote is a plan/future but text states it as done",
+  "CHK info.json#7: basis has no file/page locator (legacy format)",
+  "CHK info.json#14: multiple numbers/dates in text absent from its own quote: ['7', '8']",
+  "CHK info.json#15: basis has no file/page locator (legacy format)",
+  "CHK info.json#16: multiple numbers/dates in text absent from its own quote: ['890000', '9']",
+  "CHK info.json#23: basis has no file/page locator (legacy format)",
+  "CHK info.json#28: multiple numbers/dates in text absent from its own quote: ['5', '70000']",
+  "CHK info.json#31: basis has no file/page locator (legacy format)",
+  "CHK info.json#39: basis has no file/page locator (legacy format)",
+  "CHK info.json#57: multiple numbers/dates in text absent from its own quote: ['10000', '11']",
+  "CHK info.json#63: basis has no file/page locator (legacy format)",
+  "CHK info.json#66: multiple numbers/dates in text absent from its own quote: ['1.85e+07', '10']",
+  "CHK info.json#71: basis has no file/page locator (legacy format)",
+  "CHK info.json#72: multiple numbers/dates in text absent from its own quote: ['5', '5e+06']",
+  "CHK info.json#72: near-duplicate with info.json#81 (2026Q3) ratio=0.57 common=['15', '5', '5e+06']",
+  "CHK info.json#75: multiple numbers/dates in text absent from its own quote: ['5', '8']",
+  "CHK info.json#79: basis has no file/page locator (legacy format)",
+  "CHK info.json#81: near-duplicate with info.json#72 (2026Q2) ratio=0.57 common=['15', '5', '5e+06']",
+  "CHK info.json#87: basis has no file/page locator (legacy format)"
+ ]
+}

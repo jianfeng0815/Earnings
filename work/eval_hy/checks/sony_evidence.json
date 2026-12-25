@@ -1,0 +1,31 @@
+{
+ "items": 82,
+ "flags": {
+  "ERR": 2,
+  "CHK": 20
+ },
+ "lines": [
+  "ERR info.json#6: quote not on stated page",
+  "CHK info.json#6: multiple numbers/dates in text absent from its own quote: ['23', '24', '27']",
+  "CHK info.json#8: near-duplicate with info.json#38 (2025Q2) ratio=0.06 common=['5', '6', '7']",
+  "CHK info.json#11: multiple numbers/dates in text absent from its own quote: ['8', '9']",
+  "CHK info.json#15: multiple numbers/dates in text absent from its own quote: ['6', '9']",
+  "CHK info.json#17: multiple numbers/dates in text absent from its own quote: ['8', '9']",
+  "ERR info.json#21: quote not on stated page",
+  "CHK info.json#32: multiple numbers/dates in text absent from its own quote: ['25', '5']",
+  "CHK info.json#32: near-duplicate with info.json#63 (2026Q1) ratio=0.26 common=['25', '5']",
+  "CHK info.json#38: multiple numbers/dates in text absent from its own quote: ['18', '6']",
+  "CHK info.json#38: near-duplicate with info.json#8 (2024Q2) ratio=0.06 common=['5', '6', '7']",
+  "CHK info.json#39: multiple numbers/dates in text absent from its own quote: ['10', '6']",
+  "CHK info.json#44: multiple numbers/dates in text absent from its own quote: ['10', '11']",
+  "CHK info.json#47: multiple numbers/dates in text absent from its own quote: ['10', '80000']",
+  "CHK info.json#54: multiple numbers/dates in text absent from its own quote: ['0.4', '12']",
+  "CHK info.json#54: near-duplicate with info.json#60 (2026Q1) ratio=0.68 common=[]",
+  "CHK info.json#60: near-duplicate with info.json#54 (2025Q4) ratio=0.68 common=[]",
+  "CHK info.json#63: near-duplicate with info.json#32 (2025Q1) ratio=0.26 common=['25', '5']",
+  "CHK info.json#73: analysis basis/text contains future or next-quarter event",
+  "CHK info.json#74: near-duplicate with info.json#54 (2025Q4) ratio=0.62 common=[]",
+  "CHK info.json#76: multiple numbers/dates in text absent from its own quote: ['2.5e+09', '7']",
+  "CHK info.json#80: multiple numbers/dates in text absent from its own quote: ['5', '9e+06']"
+ ]
+}

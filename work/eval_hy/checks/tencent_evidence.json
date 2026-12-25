@@ -1,0 +1,20 @@
+{
+ "items": 77,
+ "flags": {
+  "CHK": 12
+ },
+ "lines": [
+  "CHK info.json#6: basis has no file/page locator (legacy format)",
+  "CHK info.json#7: basis has no file/page locator (legacy format)",
+  "CHK info.json#10: multiple numbers/dates in text absent from its own quote: ['1e+07', '5']",
+  "CHK info.json#23: basis has no file/page locator (legacy format)",
+  "CHK info.json#29: basis has no file/page locator (legacy format)",
+  "CHK info.json#30: near-duplicate with info.json#36 (2025Q2) ratio=0.82 common=[]",
+  "CHK info.json#36: multiple numbers/dates in text absent from its own quote: ['2e+07', '7']",
+  "CHK info.json#36: near-duplicate with info.json#30 (2025Q1) ratio=0.82 common=[]",
+  "CHK info.json#42: basis has no file/page locator (legacy format)",
+  "CHK info.json#45: multiple numbers/dates in text absent from its own quote: ['10', '7', '9']",
+  "CHK info.json#50: near-duplicate with info.json#30 (2025Q1) ratio=0.68 common=[]",
+  "CHK info.json#63: basis has no file/page locator (legacy format)"
+ ]
+}

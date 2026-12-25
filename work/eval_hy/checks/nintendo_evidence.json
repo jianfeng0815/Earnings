@@ -1,0 +1,30 @@
+{
+ "items": 75,
+ "flags": {
+  "CHK": 22
+ },
+ "lines": [
+  "CHK info.json#5: multiple numbers/dates in text absent from its own quote: ['1.35e+07', '8']",
+  "CHK info.json#8: multiple numbers/dates in text absent from its own quote: ['5', '6']",
+  "CHK info.json#11: multiple numbers/dates in text absent from its own quote: ['10', '9']",
+  "CHK info.json#13: basis has no file/page locator (legacy format)",
+  "CHK info.json#20: multiple numbers/dates in text absent from its own quote: ['10', '12']",
+  "CHK info.json#33: multiple numbers/dates in text absent from its own quote: ['5', '6']",
+  "CHK info.json#36: multiple numbers/dates in text absent from its own quote: ['10', '7']",
+  "CHK info.json#38: basis has no file/page locator (legacy format)",
+  "CHK info.json#39: multiple numbers/dates in text absent from its own quote: ['7', '9']",
+  "CHK info.json#39: near-duplicate with info.json#46 (2025Q4) ratio=0.78 common=[]",
+  "CHK info.json#41: multiple numbers/dates in text absent from its own quote: ['11', '12']",
+  "CHK info.json#43: multiple numbers/dates in text absent from its own quote: ['1.5e+08', '1e+07']",
+  "CHK info.json#45: basis has no file/page locator (legacy format)",
+  "CHK info.json#46: near-duplicate with info.json#39 (2025Q3) ratio=0.78 common=[]",
+  "CHK info.json#52: basis has no file/page locator (legacy format)",
+  "CHK info.json#53: multiple numbers/dates in text absent from its own quote: ['1.5e+07', '1.9e+07']",
+  "CHK info.json#56: multiple numbers/dates in text absent from its own quote: ['49980', '5', '59980', '9']",
+  "CHK info.json#56: near-duplicate with info.json#66 (2026Q2) ratio=0.15 common=['25', '5']",
+  "CHK info.json#63: near-duplicate with info.json#39 (2025Q3) ratio=0.69 common=[]",
+  "CHK info.json#64: multiple numbers/dates in text absent from its own quote: ['10', '9']",
+  "CHK info.json#66: near-duplicate with info.json#56 (2026Q1) ratio=0.15 common=['25', '5']",
+  "CHK info.json#71: multiple numbers/dates in text absent from its own quote: ['10', '11', '40']"
+ ]
+}
