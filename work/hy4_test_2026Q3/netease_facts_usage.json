@@ -1,0 +1,25 @@
+{
+  "model": "ttsw-codex-hy4std",
+  "response_id": "resp_4235d6e3a5524613aeb9faf4e1a057da",
+  "status": "incomplete",
+  "elapsed_s": 64.42,
+  "usage": {
+    "input_tokens": 6717,
+    "output_tokens": 10000,
+    "total_tokens": 16717,
+    "output_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 10000,
+      "rejected_prediction_tokens": 0,
+      "cached_tokens": 0
+    },
+    "input_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "input_chars": 18395,
+  "input_sha256": "f658649c38e040c750ac22690a3152971ad6078a0b3cf6d4912cdd6054e08249",
+  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_epoch": 1798219166.2760725
+}
