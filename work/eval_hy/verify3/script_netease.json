@@ -1,0 +1,42 @@
+{
+ "items": 86,
+ "flags": {
+  "CHK": 22,
+  "ERR": 11
+ },
+ "lines": [
+  "CHK info.json#8: multiple numbers/dates in text absent from its own quote: ['1e+07', '230000', '7', '8']",
+  "ERR info.json#9: ranking / third-party chart word",
+  "CHK info.json#10: multiple numbers/dates in text absent from its own quote: ['380000', '7']",
+  "ERR info.json#10: ranking / third-party chart word",
+  "CHK info.json#11: near-duplicate with info.json#24 (2024Q4) ratio=0.29 common=['12', '6']",
+  "CHK info.json#18: multiple numbers/dates in text absent from its own quote: ['7', '9']",
+  "CHK info.json#20: multiple numbers/dates in text absent from its own quote: ['11', '8']",
+  "ERR info.json#20: ranking / third-party chart word",
+  "CHK info.json#22: multiple numbers/dates in text absent from its own quote: ['7', '8']",
+  "ERR info.json#22: ranking / third-party chart word",
+  "CHK info.json#23: basis has no file/page locator (legacy format)",
+  "CHK info.json#24: near-duplicate with info.json#11 (2024Q2) ratio=0.29 common=['12', '6']",
+  "CHK info.json#25: multiple numbers/dates in text absent from its own quote: ['12', '3e+06']",
+  "CHK info.json#35: multiple numbers/dates in text absent from its own quote: ['160', '24', '6e+06']",
+  "ERR info.json#35: ranking / third-party chart word",
+  "CHK info.json#36: multiple numbers/dates in text absent from its own quote: ['110000', '6']",
+  "CHK info.json#39: basis has no file/page locator (legacy format)",
+  "CHK info.json#40: multiple numbers/dates in text absent from its own quote: ['22', '8']",
+  "CHK info.json#41: multiple numbers/dates in text absent from its own quote: ['5', '7']",
+  "ERR info.json#41: ranking / third-party chart word",
+  "ERR info.json#42: ranking / third-party chart word",
+  "CHK info.json#43: multiple numbers/dates in text absent from its own quote: ['22', '25', '5', '6']",
+  "ERR info.json#43: ranking / third-party chart word",
+  "CHK info.json#48: multiple numbers/dates in text absent from its own quote: ['11', '14', '190000', '5']",
+  "CHK info.json#50: multiple numbers/dates in text absent from its own quote: ['11', '7', '9']",
+  "CHK info.json#51: multiple numbers/dates in text absent from its own quote: ['10', '8']",
+  "ERR info.json#51: ranking / third-party chart word",
+  "CHK info.json#56: multiple numbers/dates in text absent from its own quote: ['12', '8e+07']",
+  "CHK info.json#61: multiple numbers/dates in text absent from its own quote: ['1.5e+07', '10000']",
+  "CHK info.json#64: multiple numbers/dates in text absent from its own quote: ['11', '2017']",
+  "CHK info.json#70: basis has no file/page locator (legacy format)",
+  "ERR info.json#79: ranking / third-party chart word",
+  "ERR info.json#81: quote is a plan/future but text states it as done"
+ ]
+}
