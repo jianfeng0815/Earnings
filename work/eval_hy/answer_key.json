@@ -1,0 +1,2202 @@
+{
+ "netease": {
+  "metrics": [
+   {
+    "id": "rev",
+    "label": "净收入 Net revenues",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "rev_yoy",
+    "label": "净收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+     "type": "yoy",
+     "of": "rev"
+    }
+   },
+   {
+    "id": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "gpm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+     "type": "ratio",
+     "num": "gp",
+     "den": "rev"
+    }
+   },
+   {
+    "id": "sm",
+    "label": "销售及市场费用 Selling and marketing expenses",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "ga",
+    "label": "一般及行政费用 General and administrative expenses",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "rd",
+    "label": "研发费用 Research and development expenses",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "op",
+    "label": "经营利润 Operating profit",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "opm",
+    "label": "经营利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+     "type": "ratio",
+     "num": "op",
+     "den": "rev"
+    }
+   },
+   {
+    "id": "ni",
+    "label": "归属于公司股东的净利润",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "ni_yoy",
+    "label": "归母净利同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+     "type": "yoy",
+     "of": "ni"
+    }
+   },
+   {
+    "id": "ni_ng",
+    "label": "Non-GAAP 归母净利",
+    "unit": "百万元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "seg_game_rev",
+    "label": "游戏及相关增值服务净收入",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_game_rev_yoy",
+    "label": "游戏及相关增值服务收入同比",
+    "unit": "%",
+    "section": "分部",
+    "calc": {
+     "type": "yoy",
+     "of": "seg_game_rev"
+    }
+   },
+   {
+    "id": "seg_youdao_rev",
+    "label": "有道净收入",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_music_rev",
+    "label": "网易云音乐净收入",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_innov_rev",
+    "label": "创新及其他业务净收入",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_game_gp",
+    "label": "游戏及相关增值服务毛利",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_game_gpm",
+    "label": "游戏及相关增值服务毛利率",
+    "unit": "%",
+    "section": "分部",
+    "calc": {
+     "type": "ratio",
+     "num": "seg_game_gp",
+     "den": "seg_game_rev"
+    }
+   },
+   {
+    "id": "seg_youdao_gp",
+    "label": "有道毛利",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_music_gp",
+    "label": "网易云音乐毛利",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_innov_gp",
+    "label": "创新及其他业务毛利",
+    "unit": "百万元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "online_share",
+    "label": "在线游戏收入占游戏分部收入比例",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "mobile_share",
+    "label": "手游收入占在线游戏收入比例（2025Q1起不再披露）",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "contract_liab",
+    "label": "合同负债期末余额 Contract liabilities",
+    "unit": "百万元",
+    "section": "资产负债与现金",
+    "calc": null
+   },
+   {
+    "id": "cash",
+    "label": "现金及现金等价物期末余额",
+    "unit": "百万元",
+    "section": "资产负债与现金",
+    "calc": null
+   },
+   {
+    "id": "net_cash",
+    "label": "净现金（公司口径）",
+    "unit": "百万元",
+    "section": "资产负债与现金",
+    "calc": null
+   },
+   {
+    "id": "shares_out",
+    "label": "期末已发行在外普通股（1 ADS=5 股）",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null
+   }
+  ],
+  "rows": [
+   {
+    "m": "rev",
+    "label": "净收入 Net revenues",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 30591.281,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 21217.072,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "sm",
+    "label": "销售及市场费用 Selling and marketing expenses",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 3441.485,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "ga",
+    "label": "一般及行政费用 General and administrative expenses",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 636.597,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 Research and development expenses",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 4482.157,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "op",
+    "label": "经营利润 Operating profit",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 12656.833,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "ni",
+    "label": "归属于公司股东的净利润",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 10674.106,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 3
+   },
+   {
+    "m": "ni_ng",
+    "label": "Non-GAAP 归母净利",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 11274.824,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_game_rev",
+    "label": "游戏及相关增值服务净收入",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 25712.975,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_youdao_rev",
+    "label": "有道净收入",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 1348.022,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_music_rev",
+    "label": "网易云音乐净收入",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 1981.234,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_innov_rev",
+    "label": "创新及其他业务净收入",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 1549.05,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_game_gp",
+    "label": "游戏及相关增值服务毛利",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 19230.544,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_youdao_gp",
+    "label": "有道毛利",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 602.293,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_music_gp",
+    "label": "网易云音乐毛利",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 734.168,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "seg_innov_gp",
+    "label": "创新及其他业务毛利",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 650.067,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 4
+   },
+   {
+    "m": "cash",
+    "label": "现金及现金等价物期末余额",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 50815.211,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 2
+   },
+   {
+    "m": "contract_liab",
+    "label": "合同负债期末余额 Contract liabilities",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 21811.53,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 2
+   },
+   {
+    "m": "net_cash",
+    "label": "净现金（公司口径）",
+    "unit": "百万元",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 167500,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 1
+   },
+   {
+    "m": "online_share",
+    "label": "在线游戏收入占游戏分部收入比例",
+    "unit": "%",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 97.5,
+    "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+    "page": 1
+   },
+   {
+    "m": "rev",
+    "label": "净收入 Net revenues",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 30106.546,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 21217.325,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "sm",
+    "label": "销售及市场费用 Selling and marketing expenses",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 3678.809,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "ga",
+    "label": "一般及行政费用 General and administrative expenses",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 805.268,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 Research and development expenses",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 4643.91,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "op",
+    "label": "经营利润 Operating profit",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 12089.338,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "ni",
+    "label": "归属于公司股东的净利润",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 6980.656,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 4
+   },
+   {
+    "m": "ni_ng",
+    "label": "Non-GAAP 归母净利",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 7746.714,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 3
+   },
+   {
+    "m": "seg_game_rev",
+    "label": "游戏及相关增值服务净收入",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 25022.788,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_youdao_rev",
+    "label": "有道净收入",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 1466.861,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_music_rev",
+    "label": "网易云音乐净收入",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 1977.472,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_innov_rev",
+    "label": "创新及其他业务净收入",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 1639.425,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_game_gp",
+    "label": "游戏及相关增值服务毛利",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 19048.823,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_youdao_gp",
+    "label": "有道毛利",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 716.875,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_music_gp",
+    "label": "网易云音乐毛利",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 740.241,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "seg_innov_gp",
+    "label": "创新及其他业务毛利",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 711.386,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 5
+   },
+   {
+    "m": "cash",
+    "label": "现金及现金等价物期末余额",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 22814.542,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 3
+   },
+   {
+    "m": "contract_liab",
+    "label": "合同负债期末余额 Contract liabilities",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 19297.191,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 3
+   },
+   {
+    "m": "net_cash",
+    "label": "净现金（公司口径）",
+    "unit": "百万元",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 167500,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 2
+   },
+   {
+    "m": "online_share",
+    "label": "在线游戏收入占游戏分部收入比例",
+    "unit": "%",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 97.7,
+    "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+    "page": 2
+   },
+   {
+    "m": "rev",
+    "label": "净收入 Net revenues",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 27852.4,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 19045.025,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "sm",
+    "label": "销售及市场费用 Selling and marketing expenses",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 4090.659,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "ga",
+    "label": "一般及行政费用 General and administrative expenses",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 832.311,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 Research and development expenses",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 4694.212,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "op",
+    "label": "经营利润 Operating profit",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 9427.843,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "ni",
+    "label": "归属于公司股东的净利润",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 8402.223,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 11
+   },
+   {
+    "m": "ni_ng",
+    "label": "Non-GAAP 归母净利",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 9163.569,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 15
+   },
+   {
+    "m": "seg_game_rev",
+    "label": "游戏及相关增值服务净收入",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 22937.367,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_youdao_rev",
+    "label": "有道净收入",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 1428.803,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_music_rev",
+    "label": "网易云音乐净收入",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 1946.001,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_innov_rev",
+    "label": "创新及其他业务净收入",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 1540.229,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_game_gp",
+    "label": "游戏及相关增值服务毛利",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 17053.275,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_youdao_gp",
+    "label": "有道毛利",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 622.703,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_music_gp",
+    "label": "网易云音乐毛利",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 697.973,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "seg_innov_gp",
+    "label": "创新及其他业务毛利",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 671.074,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 14
+   },
+   {
+    "m": "cash",
+    "label": "现金及现金等价物期末余额",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 14333.233,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 9
+   },
+   {
+    "m": "contract_liab",
+    "label": "合同负债期末余额 Contract liabilities",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 20213.305,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 9
+   },
+   {
+    "m": "net_cash",
+    "label": "净现金（公司口径）",
+    "unit": "百万元",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 175200,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 4
+   },
+   {
+    "m": "online_share",
+    "label": "在线游戏收入占游戏分部收入比例",
+    "unit": "%",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 97.5,
+    "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+    "page": 2
+   }
+  ]
+ },
+ "nintendo": {
+  "metrics": [
+   {
+    "id": "rev",
+    "label": "净销售额 Net sales",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+     "type": "ratio",
+     "num": "gp",
+     "den": "rev"
+    }
+   },
+   {
+    "id": "sga",
+    "label": "销售及一般管理费 SG&A",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "adv",
+    "label": "广告宣传费 Advertising expenses",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "rd",
+    "label": "研发费用 R&D expenses",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "op",
+    "label": "营业利润 Operating profit",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "ord",
+    "label": "经常利润 Ordinary profit",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "np",
+    "label": "归母净利 Profit attributable to owners of parent",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "seg_dvg",
+    "label": "专用游戏平台销售额 Dedicated video game platform",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_swp",
+    "label": "其中 Nintendo Switch 平台（FY3/2025 前口径）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_mob",
+    "label": "移动/IP相关收入等 Mobile, IP related income, etc.（FY3/2025 前口径）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_oth",
+    "label": "其他 Other（官方店商品、扑克牌；FY3/2025 前口径）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "seg_ip",
+    "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "reg_jp",
+    "label": "地区销售：日本",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "reg_am",
+    "label": "地区销售：美洲",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "reg_eu",
+    "label": "地区销售：欧洲",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "reg_ot",
+    "label": "地区销售：其他",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null
+   },
+   {
+    "id": "digital",
+    "label": "数字销售额 Digital sales（单季）",
+    "unit": "百万日元",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "dig_pct",
+    "label": "数字销售占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "hw_pct",
+    "label": "硬件（含配件）占专用平台销售比例（单季）",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "fp_pct",
+    "label": "第一方软件占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null
+   },
+   {
+    "id": "s2_hw",
+    "label": "Switch 2 硬件销量（财年累计）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "s2_sw",
+    "label": "Switch 2 软件销量（财年累计）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "sw_hw",
+    "label": "Switch 硬件销量（财年累计）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "sw_sw",
+    "label": "Switch 软件销量（财年累计）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "s2_hw_ltd",
+    "label": "Switch 2 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "s2_sw_ltd",
+    "label": "Switch 2 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "sw_hw_ltd",
+    "label": "Switch 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "sw_sw_ltd",
+    "label": "Switch 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "msellers",
+    "label": "百万级销量作品数（财年累计，含第三方）",
+    "unit": "款",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "fc_rev",
+    "label": "公司预测：财年净销售额（q=预测发布季度）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "fc_op",
+    "label": "公司预测：财年营业利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "fc_ord",
+    "label": "公司预测：财年经常利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "fc_np",
+    "label": "公司预测：财年归母净利（q=预测发布季度）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null
+   },
+   {
+    "id": "fc_s2_hw",
+    "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "fc_s2_sw",
+    "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "fc_sw_hw",
+    "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "fc_sw_sw",
+    "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "section": "产品",
+    "calc": null
+   },
+   {
+    "id": "shares_out",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null
+   },
+   {
+    "id": "treasury",
+    "label": "期末库存股数",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null
+   }
+  ],
+  "rows": [
+   {
+    "m": "rev",
+    "label": "净销售额 Net sales",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 2313051.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 908956.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "sga",
+    "label": "销售及一般管理费 SG&A",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 548839.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "op",
+    "label": "营业利润 Operating profit",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 360117.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "ord",
+    "label": "经常利润 Ordinary profit",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 542196.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "np",
+    "label": "归母净利 Profit attributable to owners of parent",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 424056.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 7
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 R&D expenses",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 177892.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "adv",
+    "label": "广告宣传费 Advertising expenses",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 144684.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "seg_dvg",
+    "label": "专用游戏平台销售额 Dedicated video game platform",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 2239541.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "seg_ip",
+    "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 73510.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "reg_jp",
+    "label": "地区销售：日本",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 534924.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "reg_am",
+    "label": "地区销售：美洲",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 935251.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "reg_eu",
+    "label": "地区销售：欧洲",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 551468.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "reg_ot",
+    "label": "地区销售：其他",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 291405.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "digital",
+    "label": "数字销售额 Digital sales（单季）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 125600.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 25
+   },
+   {
+    "m": "sw_hw",
+    "label": "Switch 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 3.8,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "sw_hw_ltd",
+    "label": "Switch 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 155.92,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "fc_sw_hw",
+    "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 2.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "sw_sw",
+    "label": "Switch 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 136.91,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "sw_sw_ltd",
+    "label": "Switch 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 1528.14,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "fc_sw_sw",
+    "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 105.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "s2_hw",
+    "label": "Switch 2 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 19.86,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "s2_hw_ltd",
+    "label": "Switch 2 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 19.86,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "fc_s2_hw",
+    "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 16.5,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "s2_sw",
+    "label": "Switch 2 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 48.71,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "s2_sw_ltd",
+    "label": "Switch 2 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 48.71,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "fc_s2_sw",
+    "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 60.0,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 26
+   },
+   {
+    "m": "fc_rev",
+    "label": "公司预测：财年净销售额（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 2050000.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "fc_op",
+    "label": "公司预测：财年营业利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 370000.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "fc_ord",
+    "label": "公司预测：财年经常利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 430000.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "fc_np",
+    "label": "公司预测：财年归母净利（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q1",
+    "kind": "YTD12",
+    "value": 310000.0,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "shares_out",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 1287.26,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "treasury",
+    "label": "期末库存股数",
+    "unit": "百万股",
+    "q": "2026Q1",
+    "kind": "PIT",
+    "value": 134.431295,
+    "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+    "page": 2
+   },
+   {
+    "m": "hw_pct",
+    "label": "硬件（含配件）占专用平台销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 51.8,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 25
+   },
+   {
+    "m": "fp_pct",
+    "label": "第一方软件占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 73.8,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 25
+   },
+   {
+    "m": "dig_pct",
+    "label": "数字销售占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q1",
+    "kind": "Q",
+    "value": 67.2,
+    "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+    "page": 25
+   },
+   {
+    "m": "rev",
+    "label": "净销售额 Net sales",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 517813.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 281396.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "sga",
+    "label": "销售及一般管理费 SG&A",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 138800.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "op",
+    "label": "营业利润 Operating profit",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 142596.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "ord",
+    "label": "经常利润 Ordinary profit",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 206150.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "np",
+    "label": "归母净利 Profit attributable to owners of parent",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 147423.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 5
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 R&D expenses",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 49133.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "adv",
+    "label": "广告宣传费 Advertising expenses",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 28602.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "seg_dvg",
+    "label": "专用游戏平台销售额 Dedicated video game platform",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 483009.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "seg_ip",
+    "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 34803.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "reg_jp",
+    "label": "地区销售：日本",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 114532.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "reg_am",
+    "label": "地区销售：美洲",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 218564.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "reg_eu",
+    "label": "地区销售：欧洲",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 122365.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "reg_ot",
+    "label": "地区销售：其他",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 62351.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 22
+   },
+   {
+    "m": "digital",
+    "label": "数字销售额 Digital sales（单季）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 132700.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 23
+   },
+   {
+    "m": "sw_hw",
+    "label": "Switch 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 0.66,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "sw_hw_ltd",
+    "label": "Switch 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 156.59,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "fc_sw_hw",
+    "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 2.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "sw_sw",
+    "label": "Switch 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 33.81,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "sw_sw_ltd",
+    "label": "Switch 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 1561.95,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "fc_sw_sw",
+    "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 105.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "s2_hw",
+    "label": "Switch 2 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 3.82,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "s2_hw_ltd",
+    "label": "Switch 2 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 23.68,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "fc_s2_hw",
+    "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 16.5,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "s2_sw",
+    "label": "Switch 2 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 9.46,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "s2_sw_ltd",
+    "label": "Switch 2 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 58.17,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "fc_s2_sw",
+    "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 60.0,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 24
+   },
+   {
+    "m": "fc_rev",
+    "label": "公司预测：财年净销售额（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 2050000.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_op",
+    "label": "公司预测：财年营业利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 370000.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_ord",
+    "label": "公司预测：财年经常利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 430000.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_np",
+    "label": "公司预测：财年归母净利（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q2",
+    "kind": "YTD12",
+    "value": 310000.0,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 1
+   },
+   {
+    "m": "shares_out",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 1287.26,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 2
+   },
+   {
+    "m": "treasury",
+    "label": "期末库存股数",
+    "unit": "百万股",
+    "q": "2026Q2",
+    "kind": "PIT",
+    "value": 134.431384,
+    "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+    "page": 2
+   },
+   {
+    "m": "hw_pct",
+    "label": "硬件（含配件）占专用平台销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 55.3,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 23
+   },
+   {
+    "m": "fp_pct",
+    "label": "第一方软件占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 82.6,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 23
+   },
+   {
+    "m": "dig_pct",
+    "label": "数字销售占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q2",
+    "kind": "Q",
+    "value": 61.5,
+    "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+    "page": 23
+   },
+   {
+    "m": "rev",
+    "label": "净销售额 Net sales",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 966041.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "gp",
+    "label": "毛利 Gross profit",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 486459.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "sga",
+    "label": "销售及一般管理费 SG&A",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 269959.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "op",
+    "label": "营业利润 Operating profit",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 216500.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "ord",
+    "label": "经常利润 Ordinary profit",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 300676.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "np",
+    "label": "归母净利 Profit attributable to owners of parent",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 220917.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 5
+   },
+   {
+    "m": "rd",
+    "label": "研发费用 R&D expenses",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 96238.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "adv",
+    "label": "广告宣传费 Advertising expenses",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 53372.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "seg_dvg",
+    "label": "专用游戏平台销售额 Dedicated video game platform",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 903333.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "seg_ip",
+    "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 62707.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "reg_jp",
+    "label": "地区销售：日本",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 203614.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "reg_am",
+    "label": "地区销售：美洲",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 419045.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "reg_eu",
+    "label": "地区销售：欧洲",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 207491.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "reg_ot",
+    "label": "地区销售：其他",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 135889.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 13
+   },
+   {
+    "m": "digital",
+    "label": "数字销售额 Digital sales（单季）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 116900.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 14
+   },
+   {
+    "m": "sw_hw",
+    "label": "Switch 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 1.27,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "sw_hw_ltd",
+    "label": "Switch 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 157.2,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "fc_sw_hw",
+    "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 2.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "sw_sw",
+    "label": "Switch 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 65.73,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "sw_sw_ltd",
+    "label": "Switch 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 1593.87,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "fc_sw_sw",
+    "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 105.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "s2_hw",
+    "label": "Switch 2 硬件销量（财年累计）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 6.49,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "s2_hw_ltd",
+    "label": "Switch 2 硬件累计销量（生命周期）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 26.35,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "fc_s2_hw",
+    "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+    "unit": "百万台",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 16.5,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "s2_sw",
+    "label": "Switch 2 软件销量（财年累计）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "YTD6",
+    "value": 24.49,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "s2_sw_ltd",
+    "label": "Switch 2 软件累计销量（生命周期）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 73.21,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "fc_s2_sw",
+    "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+    "unit": "百万套",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 60.0,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 15
+   },
+   {
+    "m": "fc_rev",
+    "label": "公司预测：财年净销售额（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 2050000.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_op",
+    "label": "公司预测：财年营业利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 370000.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_ord",
+    "label": "公司预测：财年经常利润（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 430000.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 1
+   },
+   {
+    "m": "fc_np",
+    "label": "公司预测：财年归母净利（q=预测发布季度）",
+    "unit": "百万日元",
+    "q": "2026Q3",
+    "kind": "YTD12",
+    "value": 310000.0,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 1
+   },
+   {
+    "m": "shares_out",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 1287.26,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 2
+   },
+   {
+    "m": "treasury",
+    "label": "期末库存股数",
+    "unit": "百万股",
+    "q": "2026Q3",
+    "kind": "PIT",
+    "value": 134.34105,
+    "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+    "page": 2
+   },
+   {
+    "m": "hw_pct",
+    "label": "硬件（含配件）占专用平台销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 53.5,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 14
+   },
+   {
+    "m": "fp_pct",
+    "label": "第一方软件占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 69.7,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 14
+   },
+   {
+    "m": "dig_pct",
+    "label": "数字销售占专用平台软件销售比例（单季）",
+    "unit": "%",
+    "q": "2026Q3",
+    "kind": "Q",
+    "value": 59.8,
+    "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+    "page": 14
+   }
+  ]
+ }
+}
