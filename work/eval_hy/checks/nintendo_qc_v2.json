@@ -1,0 +1,89 @@
+{
+ "info_checked": 24,
+ "issues": [
+  {
+   "ref": "info_2026Q1.json#2",
+   "kind": "text",
+   "detail": "quote 覆盖不足：text 写明『4月16日发售』，但 quote（2026Q1_earnings_Nintendo_Financial_Results.txt p19）只有『over 3.8 million units / Global cumulative sell-through in 2 weeks after release』，既无 4/16 也无『发售』，同一页 p19 也没有日期；日期来自 p18『April 16, 2026』或 p28 发售表『4/16/2026』，属跨页/跨条拼接，违反 v2 强制自检第 1 问（每个数字、日期、结论须在同一条 quote 内）。『2周全球销量超380万套』本身与 quote 一致。另 constraints_nintendo.md 第 2 条要求 Scheduled Timing 类保留将来时：p28 发售表注明『Launch dates and titles etc. are subject to change』，而 p19 的 3.8 million 是已发生的终端销量，两者口径不同。",
+   "fix": "改写为不含 4/16 的表述，例如『《Tomodachi Life 朋友收集 梦想生活》发售2周全球销量超380万套』；或改引 p18 并把 quote 扩为同时含 April 16, 2026 与 3.8 million units 的连续片段（p19 无此片段），日期与销量不可分置两页。"
+  },
+  {
+   "ref": "info_2026Q2.json#2",
+   "kind": "dup",
+   "detail": "跨季重复：『4月1日全球上映』这一发售/上映日期已在 info_2026Q1.json#4 写过，两季措辞完全相同、日期未变、无新增信息；constraints_nintendo.md 第 6 条明确『同一发售日期/里程碑没有新增信息不要在两季重复；销量类只有数字更新才再写』，qc_seed nintendo 第 3 类即此类错误。本条真正的新信息只有票房由首4周超8亿美元更新为累计超10亿美元，票房更新可以写，但上映日期应删。",
+   "fix": "text 改为『《超级马力欧银河大电影》累计票房超10亿美元』；page/quote 仍取 2026Q2_earnings_Nintendo_Financial_Results.txt p19。"
+  },
+  {
+   "ref": "info_2026Q1.json#5",
+   "kind": "quality",
+   "detail": "说话人标注缺依据：speaker 填『古川俊太郎（社长）』，但 quote 出自 2026Q1_earnings_Nintendo_Financial_Results.txt p13（公司财报说明材料），该页及全文件不出现 Furukawa / 社长字样；同季 transcript p1 的 A1 由 Shuntaro Furukawa 回答，但那是另一份材料、另一段话，不能据此给材料正文标说话人。specs/extract_spec.md 要求『说话人写姓名（职务）』，已核验答案的对应条（work/extract/nintendo/parts/info_2026Q1.json#5）写的是『公司：』，正是为避免此类归属。属 quote 出自公司材料却挂个人名字的轻度归属问题，不是把别府错记成古川（seed 第 6 类）。",
+   "fix": "speaker 留空，或将 text 开头『古川：』改为『公司：』；如坚持写古川，须把 file/page/quote 换成 2026Q1_transcript_Nintendo_Financial_Results.txt p1 的 A1 原句（含 16.5 million units 及 launch year 背景），不能跨文件拼接。"
+  },
+  {
+   "ref": "info_2026Q2.json#6",
+   "kind": "quality",
+   "detail": "分析条复述财务表可见数字：text『本季Switch 2硬件382万台低于上年首发季，Switch软件3381万套同比增38.6%』只是把 2026Q2_earnings_Nintendo_Financial_Results.txt p5 的 3.82 million units、-34.4%、33.81 million units、+38.6% 数字原样念一遍，未把原文事实串起来解释因果/变化，不符合 specs/extract_spec.md 第 2 节对『分析』的定义，也触及『不复述财务表里一眼可见的数字/同比』的硬规则（销量与同比在 p5 表格和柱状图里一眼可见）。basis 三条事实都在指定 file p5 原样存在、结论不超出事实，故 basis 本身无问题。",
+   "fix": "改为有判断的分析，例如『本季Switch 2硬件因上年首发季高基数同比降34.4%，但新作与旧作稳定销售使Switch软件增38.6%、软件占比上升』（basis 补 2026Q2_earnings_Nintendo_1Q_Three_Months.txt p3：Nintendo Switch titles released in past fiscal years have also shown stable sales；software accounted for a larger proportion of total sales）；或删除该分析条。"
+  },
+  {
+   "ref": "info_2026Q2.json#7",
+   "kind": "quality",
+   "detail": "分析条复述财务表数字且结论弱于 basis：text『本季约3亿美元IEEPA关税退款冲减销售成本，营业利润增至1425亿日元』两个数字都在 2026Q2_earnings_Nintendo_Financial_Results.txt p3 的 Consolidated Financial Highlights 表里一眼可见（approximately 300 million U.S. dollars、142.5 billion yen / +150.5%），属复述财务数字；basis 第三条已给出营业利润增长的两个原因（软件销售增长占比上升 + IEEPA 退款），text 却只保留了退款一项，未做任何因果串联，不构成『我们的判断』。basis 三条在指定 file+page 均原样存在，结论不超出事实，无 basis 类问题。",
+   "fix": "改为『软件销售增长使软件占比上升，叠加美国IEEPA关税退款冲减销售成本，本季营业利润同比增150.5%』（basis 三条已足够支持），避免只念 3亿美元/1425亿日元两个表内数字；或删除该分析条。"
+  },
+  {
+   "ref": "info_2026Q3.json#3",
+   "kind": "text",
+   "detail": "quote 覆盖不足（年份）：text 写『计划2027年1月发售』，quote 为 2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt p3 的『titles scheduled for release include Metroid Ravenous in January.』，只有 January、没有 2027；『2027』是从报告期（FY ending March 2027）推出来的，不在同一条 quote 内，违反 v2 强制自检第 1 问。将来时标记『计划』与 scheduled for release 对应正确，官方中文名《密特罗德 绝境嗜生》也符合 constraints_nintendo.md 第 1 条；2027-01 的年份另可由 2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt p17 的 1/28/2027 旁证，但不能拿来补 quote。",
+   "fix": "text 改为『《密特罗德 绝境嗜生》计划1月发售』（去掉 2027），或把 file/page/quote 换成 2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt p17 含 1/28/2027 的连续片段。"
+  }
+ ],
+ "seed_hits": [
+  {
+   "seed_index": 0,
+   "found": false,
+   "hit_refs": [],
+   "note": "未检出 basis 夸大因果/『硬件下滑已被抵消』类问题。两条分析条 basis 逐句核到 2026Q2_earnings_Nintendo_Financial_Results.txt p5/p3 与 2026Q2_earnings_Nintendo_1Q_Three_Months.txt p3，均原样存在且结论不超过事实；Q2#6 明写『硬件382万台低于上年首发季』（承认同比下滑），没有抵消/旧作放量/增长重心转向软件与电影等措辞；原文 stable sales、one factor、并非完全没有影响 一类表述在 24 条中均未被升级。"
+  },
+  {
+   "seed_index": 1,
+   "found": false,
+   "hit_refs": [],
+   "note": "未检出地理范围错误。24 条中涉及地域的只有 Q1#3『Switch 2日本版…美国与欧洲…』（对应 2026Q1_earnings_Nintendo_Financial_Results.txt p11 的 Japan / United States / Europe 三行）、Q3#5『日本…日本以外』（对应 2026Q3_transcript p2 的 In Japan / In regions outside of Japan）、Q1#1/Q1#4『全球』（对应 global cumulative sell-through / Worldwide box-office）；全文无『北美』，也没有把 U.S. and many additional markets globally 写成 North America。"
+  },
+  {
+   "seed_index": 2,
+   "found": true,
+   "hit_refs": ["info_2026Q2.json#2"],
+   "note": "检出同类跨季重复：Q2#2 把 Q1#4 已写过的『4月1日全球上映』原样再写一次，日期与里程碑无新增信息（票房 8亿→10亿属数字更新，可保留）。其余高相似跨季对均属允许的数字更新：马力欧赛车世界/咚奇刚蕉力全开 1470/452→1539/478→1648/505（constraints 第 6 条明列）、Tomodachi Life 2周380万→单季794万→累计883万、电影首4周8亿→累计10亿→两片合计20亿（口径与数字均变）；Q2#3 定档《Fire Emblem: Fortune's Weave》9月 → Q3#1 上半年售134万套是计划→已发生的更新，不算重复。"
+  },
+  {
+   "seed_index": 3,
+   "found": false,
+   "hit_refs": [],
+   "note": "未检出把计划写成已发生。逐条核 scheduled / will be / expect to / target：Q1#3『计划5月25日涨至…计划9月1日涨价』对应 p11『A price revision ... is scheduled during the fiscal year ending March 2027 / Scheduled Timing』，披露日 2026-05-08 早于两地生效日；Q1#5『计划售…1650万台』对应 p13『16.50M / FY27 (forecast) / we expect FY27 sales units to decline』；Q2#3『计划9月/10月发售』对应 p16『is scheduled to be released in September / is slated for release in October』；Q2#4『计划2027年发售』对应同页『are slated for release in 2027』；Q2#5『业绩预测维持…』对 p3『There are no changes to the original financial forecast』；Q3#3『计划2027年1月发售』对应 Six_Months p3『titles scheduled for release include Metroid Ravenous in January』；Q3#5『将在2028年及以后继续投资』对应 transcript p4『we will continue investing ... in and beyond 2028』；Q3#7『影响将大于上半年』对应 p5『we anticipate that the impact ... will be greater than in the first half』。Q1#4/Q2#1/Q3#1/Q3#4 写已发生的事（上映、发售、销量）在各自报告日均已发生，不属于此类。"
+  },
+  {
+   "seed_index": 4,
+   "found": false,
+   "hit_refs": [],
+   "note": "未检出『一个因素/并非完全没有影响』升级为主因或确定因果，也未检出管理层未点名产品写成增长主因、程度放大或下季事件当本季因果。逐条核带因果词者：Q1#5『因首发年销量集中及涨价而同比下降』对 p13『sales were more concentrated in the launch year / Reflecting strong launch-year sales and price revisions, we expect FY27 sales units to decline year-on-year』，同主语同向；Q2#4『助于扩大Switch 2用户群』对 p16『we believe they will all become major contributors toward expanding the Nintendo Switch 2 user base』，含 we believe 且仍是将来时；Q2#5『仍靠推新作扩大Switch 2装机』对 p3『We aim to widen the Nintendo Switch 2 installed base by ... continuously introducing new titles』；Q3#5『电影已建立院线加二次利用盈利框架』对 p4『we have set up a framework that can generate revenues through theatrical releases and secondary initiatives』；Q3#6『日本涨价后趋缓，日本以外…差异不大』对 p2『sell-through settled down after that / the sales trends before and after the price revision do not differ as much as we saw in Japan』，并保留 Because of these factors 的程度限定；Q3#7『高价原料占比高于上半年，零件涨价影响将大于上半年』对 p5 同主语同向原句。Q2#7『冲减销售成本』对 p3『reduction of cost of sales』亦为直译。"
+  },
+  {
+   "seed_index": 5,
+   "found": false,
+   "hit_refs": [],
+   "note": "未检出说话人张冠李戴或『2028年后』错译。Q3#5 的 quote 全部出自 2026Q3_transcript_Nintendo_FY27_H1_Briefing_QA_Summary.txt p4 的 Q4 A4『Beppu:』段（Yusuke Beppu, Senior Executive Officer and Corporate Director，见 p1 出席名单），speaker 填『别府』，text 写『2028年及以后』，两处均正确，仅未按 spec 写全姓名（职务），属轻微格式问题，未列为 issue。Q1#6/#7 的 quote 分别出自 Q1 transcript p2 A2『Furukawa:』、p3 A5『Furukawa:』，Q3#6/#7 出自 Q3 transcript p2 A2『Shuntaro Furukawa ...』、p5 A5『Furukawa:』，speaker『古川俊太郎（社长）』均为亲自作答者，转写稿为英文翻译版但无中文作答+英文翻译的双段结构，不涉及记翻译；唯一挂名无据的是 Q1#5（见 issues，属公司材料挂个人名，非别府/古川错记）。"
+  }
+ ],
+ "checklist": {
+  "quote_coverage": "checked",
+  "speaker": "checked",
+  "plan_vs_fact": "checked",
+  "causality": "checked",
+  "quarter": "checked",
+  "dup": "checked",
+  "basis": "checked",
+  "banned": "checked"
+ }
+}

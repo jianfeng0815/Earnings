@@ -1,0 +1,1485 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "净销售额 Net sales",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "gp",
+   "label": "毛利 Gross profit",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "gm",
+   "label": "毛利率",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "ratio",
+    "num": "gp",
+    "den": "rev"
+   }
+  },
+  {
+   "id": "sga",
+   "label": "销售及一般管理费 SG&A",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "adv",
+   "label": "广告宣传费 Advertising expenses",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "rd",
+   "label": "研发费用 R&D expenses",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "op",
+   "label": "营业利润 Operating profit",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "ord",
+   "label": "经常利润 Ordinary profit",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "np",
+   "label": "归母净利 Profit attributable to owners of parent",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "seg_dvg",
+   "label": "专用游戏平台销售额 Dedicated video game platform",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_swp",
+   "label": "其中 Nintendo Switch 平台（FY3/2025 前口径）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_mob",
+   "label": "移动/IP相关收入等 Mobile, IP related income, etc.（FY3/2025 前口径）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_oth",
+   "label": "其他 Other（官方店商品、扑克牌；FY3/2025 前口径）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_ip",
+   "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "reg_jp",
+   "label": "地区销售：日本",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "reg_am",
+   "label": "地区销售：美洲",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "reg_eu",
+   "label": "地区销售：欧洲",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "reg_ot",
+   "label": "地区销售：其他",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "digital",
+   "label": "数字销售额 Digital sales（单季）",
+   "unit": "百万日元",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "dig_pct",
+   "label": "数字销售占专用平台软件销售比例（单季）",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "hw_pct",
+   "label": "硬件（含配件）占专用平台销售比例（单季）",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "fp_pct",
+   "label": "第一方软件占专用平台软件销售比例（单季）",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "s2_hw",
+   "label": "Switch 2 硬件销量（财年累计）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "s2_sw",
+   "label": "Switch 2 软件销量（财年累计）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "sw_hw",
+   "label": "Switch 硬件销量（财年累计）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "sw_sw",
+   "label": "Switch 软件销量（财年累计）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "s2_hw_ltd",
+   "label": "Switch 2 硬件累计销量（生命周期）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "s2_sw_ltd",
+   "label": "Switch 2 软件累计销量（生命周期）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "sw_hw_ltd",
+   "label": "Switch 硬件累计销量（生命周期）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "sw_sw_ltd",
+   "label": "Switch 软件累计销量（生命周期）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "msellers",
+   "label": "百万级销量作品数（财年累计，含第三方）",
+   "unit": "款",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "fc_rev",
+   "label": "公司预测：财年净销售额（q=预测发布季度）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "fc_op",
+   "label": "公司预测：财年营业利润（q=预测发布季度）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "fc_ord",
+   "label": "公司预测：财年经常利润（q=预测发布季度）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "fc_np",
+   "label": "公司预测：财年归母净利（q=预测发布季度）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "fc_s2_hw",
+   "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "fc_s2_sw",
+   "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "fc_sw_hw",
+   "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+   "unit": "百万台",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "fc_sw_sw",
+   "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+   "unit": "百万套",
+   "section": "产品",
+   "calc": null
+  },
+  {
+   "id": "shares_out",
+   "label": "期末已发行股数（含库存股）",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null
+  },
+  {
+   "id": "treasury",
+   "label": "期末库存股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "2,313,051",
+   "factor": 1,
+   "value": 2313051.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "Net sales 1,164,922 2,313,051"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "908,956",
+   "factor": 1,
+   "value": 908956.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "Gross profit 710,168 908,956"
+  },
+  {
+   "m": "sga",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "548,839",
+   "factor": 1,
+   "value": 548839.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "Gross profit 710,168 908,956 427,614 548,839"
+  },
+  {
+   "m": "op",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "360,117",
+   "factor": 1,
+   "value": 360117.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "Operating profit 282,553 360,117"
+  },
+  {
+   "m": "ord",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "542,196",
+   "factor": 1,
+   "value": 542196.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "Total non-operating expenses 8,630 837 372,316 542,196"
+  },
+  {
+   "m": "np",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "424,056",
+   "factor": 1,
+   "value": 424056.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 7,
+   "quote": "278,806 424,056"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "177,892",
+   "factor": 1,
+   "value": 177892.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "143,788 177,892"
+  },
+  {
+   "m": "adv",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "144,684",
+   "factor": 1,
+   "value": 144684.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "86,575 144,684"
+  },
+  {
+   "m": "seg_dvg",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "2,239,541",
+   "factor": 1,
+   "value": 2239541.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "289,587 2,239,541"
+  },
+  {
+   "m": "reg_jp",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "534,924",
+   "factor": 1,
+   "value": 534924.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "Total 534,924"
+  },
+  {
+   "m": "reg_am",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "935,251",
+   "factor": 1,
+   "value": 935251.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "534,924 935,251"
+  },
+  {
+   "m": "reg_eu",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "551,468",
+   "factor": 1,
+   "value": 551468.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "935,251 551,468"
+  },
+  {
+   "m": "reg_ot",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "291,405",
+   "factor": 1,
+   "value": 291405.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "551,468 291,405"
+  },
+  {
+   "m": "digital",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "125.6",
+   "factor": 1000,
+   "value": 125600.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 25,
+   "quote": "126.5 125.6"
+  },
+  {
+   "m": "sw_hw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "380",
+   "factor": 0.01,
+   "value": 3.8,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "1,080 380 15,592"
+  },
+  {
+   "m": "sw_hw_ltd",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "15,592",
+   "factor": 0.01,
+   "value": 155.92,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "1,080 380 15,592"
+  },
+  {
+   "m": "fc_sw_hw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "200",
+   "factor": 0.01,
+   "value": 2.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "15,592 200"
+  },
+  {
+   "m": "sw_sw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "13,691",
+   "factor": 0.01,
+   "value": 136.91,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "15,541 13,691 152,814"
+  },
+  {
+   "m": "sw_sw_ltd",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "152,814",
+   "factor": 0.01,
+   "value": 1528.14,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "15,541 13,691 152,814"
+  },
+  {
+   "m": "fc_sw_sw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "10,500",
+   "factor": 0.01,
+   "value": 105.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "152,814 10,500"
+  },
+  {
+   "m": "s2_hw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "1,986",
+   "factor": 0.01,
+   "value": 19.86,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "1,986 1,650"
+  },
+  {
+   "m": "s2_hw_ltd",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "1,986",
+   "factor": 0.01,
+   "value": 19.86,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "- 1,986"
+  },
+  {
+   "m": "fc_s2_hw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "1,650",
+   "factor": 0.01,
+   "value": 16.5,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "1,986 1,650"
+  },
+  {
+   "m": "s2_sw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "4,871",
+   "factor": 0.01,
+   "value": 48.71,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "4,871 6,000"
+  },
+  {
+   "m": "s2_sw_ltd",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "4,871",
+   "factor": 0.01,
+   "value": 48.71,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "- 4,871"
+  },
+  {
+   "m": "fc_s2_sw",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "6,000",
+   "factor": 0.01,
+   "value": 60.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 26,
+   "quote": "4,871 6,000"
+  },
+  {
+   "m": "fc_rev",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "2,050,000",
+   "factor": 1,
+   "value": 2050000.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_op",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "370,000",
+   "factor": 1,
+   "value": 370000.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_ord",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "430,000",
+   "factor": 1,
+   "value": 430000.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "2,050,000 (11.4) 370,000 2.7 430,000 (20.7)"
+  },
+  {
+   "m": "fc_np",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "310,000",
+   "factor": 1,
+   "value": 310000.0,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "2,050,000 (11.4) 370,000 2.7 430,000 (20.7) 310,000"
+  },
+  {
+   "m": "shares_out",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "1,287,260,000",
+   "factor": 1e-06,
+   "value": 1287.26,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "Number of shares outstanding (including treasury shares) As of Mar. 31, 2026: 1,287,260,000  shares"
+  },
+  {
+   "m": "treasury",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "134,431,295",
+   "factor": 1e-06,
+   "value": 134.431295,
+   "file": "2026Q1_earnings_Nintendo_Fiscal_Year.txt",
+   "page": 2,
+   "quote": "Number of treasury shares As of Mar. 31, 2026: 134,431,295  shares"
+  },
+  {
+   "m": "hw_pct",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "51.8%",
+   "factor": 1,
+   "value": 51.8,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 25,
+   "quote": "65.1% 51.8%"
+  },
+  {
+   "m": "fp_pct",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "73.8%",
+   "factor": 1,
+   "value": 73.8,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 25,
+   "quote": "FY25 73.8%"
+  },
+  {
+   "m": "dig_pct",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "67.2%",
+   "factor": 1,
+   "value": 67.2,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 25,
+   "quote": "73.2% 67.2%"
+  },
+  {
+   "m": "seg_ip",
+   "q": "2026Q1",
+   "kind": "YTD12",
+   "raw": "73,510",
+   "factor": 1,
+   "value": 73510.0,
+   "file": "2026Q1_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "1,818 73,510"
+  },
+  {
+   "m": "rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "517,813",
+   "factor": 1,
+   "value": 517813.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "Net sales 572,363 517,813"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "281,396",
+   "factor": 1,
+   "value": 281396.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "Gross profit 185,155 281,396"
+  },
+  {
+   "m": "sga",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "138,800",
+   "factor": 1,
+   "value": 138800.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "Gross profit 185,155 281,396 128,226 138,800"
+  },
+  {
+   "m": "op",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "142,596",
+   "factor": 1,
+   "value": 142596.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "Operating profit 56,928 142,596"
+  },
+  {
+   "m": "ord",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "206,150",
+   "factor": 1,
+   "value": 206150.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "Total non-operating expenses 368 173 95,822 206,150"
+  },
+  {
+   "m": "np",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "147,423",
+   "factor": 1,
+   "value": 147423.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 5,
+   "quote": "96,032 147,423 Profit Profit (loss) attributable to non-controlling interests Profit attributable to owners of parent"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "49,133",
+   "factor": 1,
+   "value": 49133.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "38,981 49,133"
+  },
+  {
+   "m": "adv",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "28,602",
+   "factor": 1,
+   "value": 28602.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "37,091 28,602"
+  },
+  {
+   "m": "seg_dvg",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "483,009",
+   "factor": 1,
+   "value": 483009.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "61,784 483,009"
+  },
+  {
+   "m": "seg_ip",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "34,803",
+   "factor": 1,
+   "value": 34803.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "566 34,803"
+  },
+  {
+   "m": "reg_jp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "114,532",
+   "factor": 1,
+   "value": 114532.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "Total 114,532"
+  },
+  {
+   "m": "reg_am",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "218,564",
+   "factor": 1,
+   "value": 218564.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "114,532 218,564"
+  },
+  {
+   "m": "reg_eu",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "122,365",
+   "factor": 1,
+   "value": 122365.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "218,564 122,365"
+  },
+  {
+   "m": "reg_ot",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "62,351",
+   "factor": 1,
+   "value": 62351.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 22,
+   "quote": "122,365 62,351"
+  },
+  {
+   "m": "digital",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "132.7",
+   "factor": 1000,
+   "value": 132700.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 23,
+   "quote": "63.3% 132.7"
+  },
+  {
+   "m": "sw_hw",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "66",
+   "factor": 0.01,
+   "value": 0.66,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "98 66 15,659"
+  },
+  {
+   "m": "sw_hw_ltd",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "15,659",
+   "factor": 0.01,
+   "value": 156.59,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "98 66 15,659"
+  },
+  {
+   "m": "fc_sw_hw",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "200",
+   "factor": 0.01,
+   "value": 2.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "15,659 200"
+  },
+  {
+   "m": "sw_sw",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "3,381",
+   "factor": 0.01,
+   "value": 33.81,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "2,440 3,381 156,195"
+  },
+  {
+   "m": "sw_sw_ltd",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "156,195",
+   "factor": 0.01,
+   "value": 1561.95,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "2,440 3,381 156,195"
+  },
+  {
+   "m": "fc_sw_sw",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "10,500",
+   "factor": 0.01,
+   "value": 105.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "156,195 10,500"
+  },
+  {
+   "m": "s2_hw",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "382",
+   "factor": 0.01,
+   "value": 3.82,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "582 382 2,368"
+  },
+  {
+   "m": "s2_hw_ltd",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "2,368",
+   "factor": 0.01,
+   "value": 23.68,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "582 382 2,368"
+  },
+  {
+   "m": "fc_s2_hw",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "1,650",
+   "factor": 0.01,
+   "value": 16.5,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "2,368 1,650"
+  },
+  {
+   "m": "s2_sw",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "946",
+   "factor": 0.01,
+   "value": 9.46,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "867 946 5,817"
+  },
+  {
+   "m": "s2_sw_ltd",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "5,817",
+   "factor": 0.01,
+   "value": 58.17,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "867 946 5,817"
+  },
+  {
+   "m": "fc_s2_sw",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "6,000",
+   "factor": 0.01,
+   "value": 60.0,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 24,
+   "quote": "5,817 6,000"
+  },
+  {
+   "m": "fc_rev",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "2,050,000",
+   "factor": 1,
+   "value": 2050000.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 1,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_op",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "370,000",
+   "factor": 1,
+   "value": 370000.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 1,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_ord",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "430,000",
+   "factor": 1,
+   "value": 430000.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 1,
+   "quote": "Revisions to previously announced financial forecast: Not applicable 430,000"
+  },
+  {
+   "m": "fc_np",
+   "q": "2026Q2",
+   "kind": "YTD12",
+   "raw": "310,000",
+   "factor": 1,
+   "value": 310000.0,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 1,
+   "quote": "(20.7) 310,000"
+  },
+  {
+   "m": "shares_out",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "1,287,260,000",
+   "factor": 1e-06,
+   "value": 1287.26,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 2,
+   "quote": "Number of shares outstanding (including treasury shares) As of Jun. 30, 2026: 1,287,260,000  shares"
+  },
+  {
+   "m": "treasury",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "134,431,384",
+   "factor": 1e-06,
+   "value": 134.431384,
+   "file": "2026Q2_earnings_Nintendo_1Q_Three_Months.txt",
+   "page": 2,
+   "quote": "Number of treasury shares As of Jun. 30, 2026: 134,431,384  shares"
+  },
+  {
+   "m": "hw_pct",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "55.3%",
+   "factor": 1,
+   "value": 55.3,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 23,
+   "quote": "77.9% 55.3%"
+  },
+  {
+   "m": "fp_pct",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "82.6%",
+   "factor": 1,
+   "value": 82.6,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 23,
+   "quote": "FY26 82.6%"
+  },
+  {
+   "m": "dig_pct",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "61.5%",
+   "factor": 1,
+   "value": 61.5,
+   "file": "2026Q2_earnings_Nintendo_Financial_Results.txt",
+   "page": 23,
+   "quote": "132.7 61.5%"
+  },
+  {
+   "m": "rev",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "966,041",
+   "factor": 1,
+   "value": 966041.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "Net sales 1,099,565 966,041"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "486,459",
+   "factor": 1,
+   "value": 486459.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "Gross profit 398,466 486,459"
+  },
+  {
+   "m": "sga",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "269,959",
+   "factor": 1,
+   "value": 269959.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "Gross profit 398,466 486,459 253,284 269,959"
+  },
+  {
+   "m": "op",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "216,500",
+   "factor": 1,
+   "value": 216500.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "Operating profit 145,181 216,500"
+  },
+  {
+   "m": "ord",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "300,676",
+   "factor": 1,
+   "value": 300676.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "Total non-operating expenses 539 7,733 236,040 300,676"
+  },
+  {
+   "m": "np",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "220,917",
+   "factor": 1,
+   "value": 220917.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 5,
+   "quote": "198,936 220,917 Profit Profit attributable to non-controlling interests Profit attributable to owners of parent"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "96,238",
+   "factor": 1,
+   "value": 96238.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "82,420 96,238"
+  },
+  {
+   "m": "adv",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "53,372",
+   "factor": 1,
+   "value": 53372.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "64,655 53,372"
+  },
+  {
+   "m": "seg_dvg",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "903,333",
+   "factor": 1,
+   "value": 903333.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "133,700 903,333"
+  },
+  {
+   "m": "seg_ip",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "62,707",
+   "factor": 1,
+   "value": 62707.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "2,189 62,707"
+  },
+  {
+   "m": "reg_jp",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "203,614",
+   "factor": 1,
+   "value": 203614.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "Total 203,614"
+  },
+  {
+   "m": "reg_am",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "419,045",
+   "factor": 1,
+   "value": 419045.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "203,614 419,045"
+  },
+  {
+   "m": "reg_eu",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "207,491",
+   "factor": 1,
+   "value": 207491.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "419,045 207,491"
+  },
+  {
+   "m": "reg_ot",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "135,889",
+   "factor": 1,
+   "value": 135889.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 13,
+   "quote": "207,491 135,889"
+  },
+  {
+   "m": "digital",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "116.9",
+   "factor": 1000,
+   "value": 116900.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 14,
+   "quote": "132.7 116.9"
+  },
+  {
+   "m": "sw_hw",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "127",
+   "factor": 0.01,
+   "value": 1.27,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "189 127 15,720"
+  },
+  {
+   "m": "sw_hw_ltd",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "15,720",
+   "factor": 0.01,
+   "value": 157.2,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "189 127 15,720"
+  },
+  {
+   "m": "fc_sw_hw",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "200",
+   "factor": 0.01,
+   "value": 2.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "15,720 200"
+  },
+  {
+   "m": "sw_sw",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "6,573",
+   "factor": 0.01,
+   "value": 65.73,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "6,156 6,573 159,387"
+  },
+  {
+   "m": "sw_sw_ltd",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "159,387",
+   "factor": 0.01,
+   "value": 1593.87,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "6,156 6,573 159,387"
+  },
+  {
+   "m": "fc_sw_sw",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "10,500",
+   "factor": 0.01,
+   "value": 105.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "159,387 10,500"
+  },
+  {
+   "m": "s2_hw",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "649",
+   "factor": 0.01,
+   "value": 6.49,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "1,036 649 2,635"
+  },
+  {
+   "m": "s2_hw_ltd",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "2,635",
+   "factor": 0.01,
+   "value": 26.35,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "1,036 649 2,635"
+  },
+  {
+   "m": "fc_s2_hw",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "1,650",
+   "factor": 0.01,
+   "value": 16.5,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "2,635 1,650"
+  },
+  {
+   "m": "s2_sw",
+   "q": "2026Q3",
+   "kind": "YTD6",
+   "raw": "2,449",
+   "factor": 0.01,
+   "value": 24.49,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "2,062 2,449 7,321"
+  },
+  {
+   "m": "s2_sw_ltd",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "7,321",
+   "factor": 0.01,
+   "value": 73.21,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "2,062 2,449 7,321"
+  },
+  {
+   "m": "fc_s2_sw",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "6,000",
+   "factor": 0.01,
+   "value": 60.0,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 15,
+   "quote": "7,321 6,000"
+  },
+  {
+   "m": "fc_rev",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "2,050,000",
+   "factor": 1,
+   "value": 2050000.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 1,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_op",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "370,000",
+   "factor": 1,
+   "value": 370000.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 1,
+   "quote": "2,050,000 (11.4) 370,000"
+  },
+  {
+   "m": "fc_ord",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "430,000",
+   "factor": 1,
+   "value": 430000.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 1,
+   "quote": "Revisions to previously announced financial forecast: Not applicable 430,000"
+  },
+  {
+   "m": "fc_np",
+   "q": "2026Q3",
+   "kind": "YTD12",
+   "raw": "310,000",
+   "factor": 1,
+   "value": 310000.0,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 1,
+   "quote": "(20.7) 310,000"
+  },
+  {
+   "m": "shares_out",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "1,287,260,000",
+   "factor": 1e-06,
+   "value": 1287.26,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 2,
+   "quote": "Number of shares outstanding (including treasury shares) As of Sep. 30, 2026: 1,287,260,000  shares"
+  },
+  {
+   "m": "treasury",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "134,341,050",
+   "factor": 1e-06,
+   "value": 134.34105,
+   "file": "2026Q3_earnings_Nintendo_FY27_2Q_Six_Months_Earnings_Release.txt",
+   "page": 2,
+   "quote": "Number of treasury shares As of Sep. 30, 2026: 134,341,050  shares"
+  },
+  {
+   "m": "hw_pct",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "53.5%",
+   "factor": 1,
+   "value": 53.5,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 14,
+   "quote": "76.6% 53.5%"
+  },
+  {
+   "m": "fp_pct",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "69.7%",
+   "factor": 1,
+   "value": 69.7,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 14,
+   "quote": "82.6% 69.7%"
+  },
+  {
+   "m": "dig_pct",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "59.8%",
+   "factor": 1,
+   "value": 59.8,
+   "file": "2026Q3_presentation_Nintendo_FY27_2Q_Financial_Results_Explanatory_Material.txt",
+   "page": 14,
+   "quote": "61.5% 59.8%"
+  }
+ ]
+}

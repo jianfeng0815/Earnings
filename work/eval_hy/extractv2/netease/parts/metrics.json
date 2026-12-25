@@ -1,0 +1,219 @@
+[
+ {
+  "id": "rev",
+  "label": "净收入 Net revenues",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_yoy",
+  "label": "净收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "gp",
+  "label": "毛利 Gross profit",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gpm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gp",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "sm",
+  "label": "销售及市场费用 Selling and marketing expenses",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga",
+  "label": "一般及行政费用 General and administrative expenses",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发费用 Research and development expenses",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op",
+  "label": "经营利润 Operating profit",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "opm",
+  "label": "经营利润率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "op",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "ni",
+  "label": "归属于公司股东的净利润",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni_yoy",
+  "label": "归母净利同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "ni"
+  }
+ },
+ {
+  "id": "ni_ng",
+  "label": "Non-GAAP 归母净利",
+  "unit": "百万元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "seg_game_rev",
+  "label": "游戏及相关增值服务净收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_game_rev_yoy",
+  "label": "游戏及相关增值服务收入同比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "yoy",
+   "of": "seg_game_rev"
+  }
+ },
+ {
+  "id": "seg_youdao_rev",
+  "label": "有道净收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_music_rev",
+  "label": "网易云音乐净收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_innov_rev",
+  "label": "创新及其他业务净收入",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_game_gp",
+  "label": "游戏及相关增值服务毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_game_gpm",
+  "label": "游戏及相关增值服务毛利率",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "ratio",
+   "num": "seg_game_gp",
+   "den": "seg_game_rev"
+  }
+ },
+ {
+  "id": "seg_youdao_gp",
+  "label": "有道毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_music_gp",
+  "label": "网易云音乐毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_innov_gp",
+  "label": "创新及其他业务毛利",
+  "unit": "百万元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "online_share",
+  "label": "在线游戏收入占游戏分部收入比例",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "mobile_share",
+  "label": "手游收入占在线游戏收入比例（2025Q1起不再披露）",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "contract_liab",
+  "label": "合同负债期末余额 Contract liabilities",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cash",
+  "label": "现金及现金等价物期末余额",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "net_cash",
+  "label": "净现金（公司口径）",
+  "unit": "百万元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末已发行在外普通股（1 ADS=5 股）",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]

@@ -1,0 +1,293 @@
+[
+ {
+  "id": "rev",
+  "label": "净销售额 Net sales",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gp",
+  "label": "毛利 Gross profit",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gp",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "sga",
+  "label": "销售及一般管理费 SG&A",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "adv",
+  "label": "广告宣传费 Advertising expenses",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发费用 R&D expenses",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "op",
+  "label": "营业利润 Operating profit",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ord",
+  "label": "经常利润 Ordinary profit",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "np",
+  "label": "归母净利 Profit attributable to owners of parent",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "seg_dvg",
+  "label": "专用游戏平台销售额 Dedicated video game platform",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_swp",
+  "label": "其中 Nintendo Switch 平台（FY3/2025 前口径）",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_mob",
+  "label": "移动/IP相关收入等 Mobile, IP related income, etc.（FY3/2025 前口径）",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_oth",
+  "label": "其他 Other（官方店商品、扑克牌；FY3/2025 前口径）",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "seg_ip",
+  "label": "IP相关收入等 IP related income, etc.（FY3/2026 起口径，含官方店商品）",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "reg_jp",
+  "label": "地区销售：日本",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "reg_am",
+  "label": "地区销售：美洲",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "reg_eu",
+  "label": "地区销售：欧洲",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "reg_ot",
+  "label": "地区销售：其他",
+  "unit": "百万日元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "digital",
+  "label": "数字销售额 Digital sales（单季）",
+  "unit": "百万日元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "dig_pct",
+  "label": "数字销售占专用平台软件销售比例（单季）",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "hw_pct",
+  "label": "硬件（含配件）占专用平台销售比例（单季）",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fp_pct",
+  "label": "第一方软件占专用平台软件销售比例（单季）",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "s2_hw",
+  "label": "Switch 2 硬件销量（财年累计）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "s2_sw",
+  "label": "Switch 2 软件销量（财年累计）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "sw_hw",
+  "label": "Switch 硬件销量（财年累计）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "sw_sw",
+  "label": "Switch 软件销量（财年累计）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "s2_hw_ltd",
+  "label": "Switch 2 硬件累计销量（生命周期）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "s2_sw_ltd",
+  "label": "Switch 2 软件累计销量（生命周期）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "sw_hw_ltd",
+  "label": "Switch 硬件累计销量（生命周期）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "sw_sw_ltd",
+  "label": "Switch 软件累计销量（生命周期）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "msellers",
+  "label": "百万级销量作品数（财年累计，含第三方）",
+  "unit": "款",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_rev",
+  "label": "公司预测：财年净销售额（q=预测发布季度）",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fc_op",
+  "label": "公司预测：财年营业利润（q=预测发布季度）",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fc_ord",
+  "label": "公司预测：财年经常利润（q=预测发布季度）",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fc_np",
+  "label": "公司预测：财年归母净利（q=预测发布季度）",
+  "unit": "百万日元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "fc_s2_hw",
+  "label": "公司预测：财年 Switch 2 硬件销量（q=预测发布季度）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_s2_sw",
+  "label": "公司预测：财年 Switch 2 软件销量（不含捆绑，q=预测发布季度）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_sw_hw",
+  "label": "公司预测：财年 Switch 硬件销量（q=预测发布季度）",
+  "unit": "百万台",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_sw_sw",
+  "label": "公司预测：财年 Switch 软件销量（不含捆绑，q=预测发布季度）",
+  "unit": "百万套",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末已发行股数（含库存股）",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ },
+ {
+  "id": "treasury",
+  "label": "期末库存股数",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]

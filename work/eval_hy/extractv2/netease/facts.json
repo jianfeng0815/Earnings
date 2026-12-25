@@ -1,0 +1,883 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "净收入 Net revenues",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "rev_yoy",
+   "label": "净收入同比",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "yoy",
+    "of": "rev"
+   }
+  },
+  {
+   "id": "gp",
+   "label": "毛利 Gross profit",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "gpm",
+   "label": "毛利率",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "ratio",
+    "num": "gp",
+    "den": "rev"
+   }
+  },
+  {
+   "id": "sm",
+   "label": "销售及市场费用 Selling and marketing expenses",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "ga",
+   "label": "一般及行政费用 General and administrative expenses",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "rd",
+   "label": "研发费用 Research and development expenses",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "op",
+   "label": "经营利润 Operating profit",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "opm",
+   "label": "经营利润率",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "ratio",
+    "num": "op",
+    "den": "rev"
+   }
+  },
+  {
+   "id": "ni",
+   "label": "归属于公司股东的净利润",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "ni_yoy",
+   "label": "归母净利同比",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "yoy",
+    "of": "ni"
+   }
+  },
+  {
+   "id": "ni_ng",
+   "label": "Non-GAAP 归母净利",
+   "unit": "百万元",
+   "section": "损益",
+   "calc": null
+  },
+  {
+   "id": "seg_game_rev",
+   "label": "游戏及相关增值服务净收入",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_game_rev_yoy",
+   "label": "游戏及相关增值服务收入同比",
+   "unit": "%",
+   "section": "分部",
+   "calc": {
+    "type": "yoy",
+    "of": "seg_game_rev"
+   }
+  },
+  {
+   "id": "seg_youdao_rev",
+   "label": "有道净收入",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_music_rev",
+   "label": "网易云音乐净收入",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_innov_rev",
+   "label": "创新及其他业务净收入",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_game_gp",
+   "label": "游戏及相关增值服务毛利",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_game_gpm",
+   "label": "游戏及相关增值服务毛利率",
+   "unit": "%",
+   "section": "分部",
+   "calc": {
+    "type": "ratio",
+    "num": "seg_game_gp",
+    "den": "seg_game_rev"
+   }
+  },
+  {
+   "id": "seg_youdao_gp",
+   "label": "有道毛利",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_music_gp",
+   "label": "网易云音乐毛利",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "seg_innov_gp",
+   "label": "创新及其他业务毛利",
+   "unit": "百万元",
+   "section": "分部",
+   "calc": null
+  },
+  {
+   "id": "online_share",
+   "label": "在线游戏收入占游戏分部收入比例",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "mobile_share",
+   "label": "手游收入占在线游戏收入比例（2025Q1起不再披露）",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null
+  },
+  {
+   "id": "contract_liab",
+   "label": "合同负债期末余额 Contract liabilities",
+   "unit": "百万元",
+   "section": "资产负债与现金",
+   "calc": null
+  },
+  {
+   "id": "cash",
+   "label": "现金及现金等价物期末余额",
+   "unit": "百万元",
+   "section": "资产负债与现金",
+   "calc": null
+  },
+  {
+   "id": "net_cash",
+   "label": "净现金（公司口径）",
+   "unit": "百万元",
+   "section": "资产负债与现金",
+   "calc": null
+  },
+  {
+   "id": "shares_out",
+   "label": "期末已发行在外普通股（1 ADS=5 股）",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "30,591,281",
+   "factor": 0.001,
+   "value": 30591.281,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Net revenues | 28,828,545 | 27,546,973 | 30,591,281 | 4,434,804"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "21,217,072",
+   "factor": 0.001,
+   "value": 21217.072,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Gross profit | 18,479,406 | 17,692,375 | 21,217,072 | 3,075,829"
+  },
+  {
+   "m": "sm",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "3,441,485",
+   "factor": 0.001,
+   "value": 3441.485,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Selling and marketing expenses | (2,695,597 | (3,888,256 | (3,441,485 | (498,911"
+  },
+  {
+   "m": "ga",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "636,597",
+   "factor": 0.001,
+   "value": 636.597,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "General and administrative expenses | (956,337 | (1,050,701 | (636,597 | (92,287"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "4,482,157",
+   "factor": 0.001,
+   "value": 4482.157,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Research and development expenses | (4,386,313 | (4,434,260 | (4,482,157 | (649,776"
+  },
+  {
+   "m": "op",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "12,656,833",
+   "factor": 0.001,
+   "value": 12656.833,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Operating profit | 10,441,159 | 8,319,158 | 12,656,833 | 1,834,855"
+  },
+  {
+   "m": "ni",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "10,674,106",
+   "factor": 0.001,
+   "value": 10674.106,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 3,
+   "quote": "Net income attributable to the Company’s shareholders | 10,301,157 | 6,241,956 | 10,674,106 | 1,547,419"
+  },
+  {
+   "m": "ni_ng",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "11,274,824",
+   "factor": 0.001,
+   "value": 11274.824,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Non-GAAP net income attributable to the Company’s shareholders | 11,236,727 | 7,072,987 | 11,274,824 | 1,634,505"
+  },
+  {
+   "m": "seg_game_rev",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "25,712,975",
+   "factor": 0.001,
+   "value": 25712.975,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Games and related value-added services | 24,048,007 | 21,966,634 | 25,712,975 | 3,727,598"
+  },
+  {
+   "m": "seg_youdao_rev",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "1,348,022",
+   "factor": 0.001,
+   "value": 1348.022,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Youdao | 1,298,262 | 1,564,692 | 1,348,022 | 195,422"
+  },
+  {
+   "m": "seg_music_rev",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "1,981,234",
+   "factor": 0.001,
+   "value": 1981.234,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "NetEase Cloud Music | 1,858,388 | 1,968,270 | 1,981,234 | 287,219"
+  },
+  {
+   "m": "seg_innov_rev",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "1,549,050",
+   "factor": 0.001,
+   "value": 1549.05,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Innovative businesses and others | 1,623,888 | 2,047,377 | 1,549,050 | 224,565"
+  },
+  {
+   "m": "seg_game_gp",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "19,230,544",
+   "factor": 0.001,
+   "value": 19230.544,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Games and related value-added services | 16,552,745 | 15,494,405 | 19,230,544 | 2,787,843"
+  },
+  {
+   "m": "seg_youdao_gp",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "602,293",
+   "factor": 0.001,
+   "value": 602.293,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Youdao | 614,227 | 705,378 | 602,293 | 87,314"
+  },
+  {
+   "m": "seg_music_gp",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "734,168",
+   "factor": 0.001,
+   "value": 734.168,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "NetEase Cloud Music | 682,611 | 682,333 | 734,168 | 106,432"
+  },
+  {
+   "m": "seg_innov_gp",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "650,067",
+   "factor": 0.001,
+   "value": 650.067,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 4,
+   "quote": "Innovative businesses and others | 629,823 | 810,259 | 650,067 | 94,240"
+  },
+  {
+   "m": "online_share",
+   "q": "2026Q1",
+   "kind": "Q",
+   "raw": "97.5%",
+   "factor": 1,
+   "value": 97.5,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 1,
+   "quote": "Net revenues from the operation of online games accounted for approximately 97.5% of the segment’s net revenues for the first quarter of 2026"
+  },
+  {
+   "m": "contract_liab",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "21,811,530",
+   "factor": 0.001,
+   "value": 21811.53,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 2,
+   "quote": "Contract liabilities | 20,514,540 | 21,811,530 | 3,162,008"
+  },
+  {
+   "m": "cash",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "50,815,211",
+   "factor": 0.001,
+   "value": 50815.211,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 2,
+   "quote": "Cash and cash equivalents | 47,167,904 | 50,815,211 | 7,366,659"
+  },
+  {
+   "m": "net_cash",
+   "q": "2026Q1",
+   "kind": "PIT",
+   "raw": "167.5",
+   "factor": 1000,
+   "value": 167500,
+   "file": "2026Q1_earnings_网易_netease_NTES_PressRelease.txt",
+   "page": 1,
+   "quote": "net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus short-term and long-term loans) totaled RMB167.5 billion (US$24.3 billion)"
+  },
+  {
+   "m": "rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "30,106,546",
+   "factor": 0.001,
+   "value": 30106.546,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "revenues | 27,891,664 | 30,591,281 | 30,106,546 | 4,437,156 | 56,720,209 | 60,697,827 | 8,945,753"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "21,217,325",
+   "factor": 0.001,
+   "value": 21217.325,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "profit | 18,052,482 | 21,217,072 | 21,217,325 | 3,127,047 | 36,531,888 | 42,434,397 | 6,254,056"
+  },
+  {
+   "m": "sm",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "3,678,809",
+   "factor": 0.001,
+   "value": 3678.809,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "and marketing expenses | (3,578,174 | (3,441,485 | (3,678,809 | (542,189 | (6,273,771 | (7,120,294 | (1,049,401"
+  },
+  {
+   "m": "ga",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "805,268",
+   "factor": 0.001,
+   "value": 805.268,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "and administrative expenses | (1,056,578 | (636,597 | (805,268 | (118,682 | (2,012,915 | (1,441,865 | (212,505"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "4,643,910",
+   "factor": 0.001,
+   "value": 4643.91,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "and development expenses | (4,356,646 | (4,482,157 | (4,643,910 | (684,428 | (8,742,959 | (9,126,067 | (1,345,016"
+  },
+  {
+   "m": "op",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "12,089,338",
+   "factor": 0.001,
+   "value": 12089.338,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "profit | 9,061,084 | 12,656,833 | 12,089,338 | 1,781,748 | 19,502,243 | 24,746,171 | 3,647,134"
+  },
+  {
+   "m": "ni",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "6,980,656",
+   "factor": 0.001,
+   "value": 6980.656,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 4,
+   "quote": "income attributable to the Company’s shareholders | 8,601,010 | 10,674,106 | 6,980,656 | 1,028,821 | 18,902,167 | 17,654,762 | 2,601,989"
+  },
+  {
+   "m": "ni_ng",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "7,746,714",
+   "factor": 0.001,
+   "value": 7746.714,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 3,
+   "quote": "Non-GAAP net income attributable to the Company’s shareholders | 9,531,931 | 11,274,824 | 7,746,714 | 1,141,724 | 20,768,658 | 19,021,538 | 2,803,427"
+  },
+  {
+   "m": "seg_game_rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "25,022,788",
+   "factor": 0.001,
+   "value": 25022.788,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Games and related value-added services | 22,806,459 | 25,712,975 | 25,022,788 | 3,687,903 | 46,854,466 | 50,735,763 | 7,477,527"
+  },
+  {
+   "m": "seg_youdao_rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "1,466,861",
+   "factor": 0.001,
+   "value": 1466.861,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Youdao | 1,417,541 | 1,348,022 | 1,466,861 | 216,189 | 2,715,803 | 2,814,883 | 414,862"
+  },
+  {
+   "m": "seg_music_rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "1,977,472",
+   "factor": 0.001,
+   "value": 1977.472,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "NetEase Cloud Music | 1,968,729 | 1,981,234 | 1,977,472 | 291,443 | 3,827,117 | 3,958,706 | 583,441"
+  },
+  {
+   "m": "seg_innov_rev",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "1,639,425",
+   "factor": 0.001,
+   "value": 1639.425,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Innovative businesses and others | 1,698,935 | 1,549,050 | 1,639,425 | 241,621 | 3,322,823 | 3,188,475 | 469,923"
+  },
+  {
+   "m": "seg_game_gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "19,048,823",
+   "factor": 0.001,
+   "value": 19048.823,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Games and related value-added services | 16,014,219 | 19,230,544 | 19,048,823 | 2,807,450 | 32,566,964 | 38,279,367 | 5,641,681"
+  },
+  {
+   "m": "seg_youdao_gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "716,875",
+   "factor": 0.001,
+   "value": 716.875,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Youdao | 609,360 | 602,293 | 716,875 | 105,655 | 1,223,587 | 1,319,168 | 194,421"
+  },
+  {
+   "m": "seg_music_gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "740,241",
+   "factor": 0.001,
+   "value": 740.241,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "NetEase Cloud Music | 709,874 | 734,168 | 740,241 | 109,098 | 1,392,485 | 1,474,409 | 217,301"
+  },
+  {
+   "m": "seg_innov_gp",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "711,386",
+   "factor": 0.001,
+   "value": 711.386,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 5,
+   "quote": "Innovative businesses and others | 719,029 | 650,067 | 711,386 | 104,844 | 1,348,852 | 1,361,453 | 200,653"
+  },
+  {
+   "m": "online_share",
+   "q": "2026Q2",
+   "kind": "Q",
+   "raw": "97.7%",
+   "factor": 1,
+   "value": 97.7,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 2,
+   "quote": "97.7% of the segment’s net revenues for the second quarter of 2026"
+  },
+  {
+   "m": "contract_liab",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "19,297,191",
+   "factor": 0.001,
+   "value": 19297.191,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 3,
+   "quote": "Contract liabilities | 20,514,540 | 19,297,191 | 2,844,054"
+  },
+  {
+   "m": "cash",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "22,814,542",
+   "factor": 0.001,
+   "value": 22814.542,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 3,
+   "quote": "Cash and cash equivalents | 47,167,904 | 22,814,542 | 3,362,447"
+  },
+  {
+   "m": "net_cash",
+   "q": "2026Q2",
+   "kind": "PIT",
+   "raw": "167.5",
+   "factor": 1000,
+   "value": 167500,
+   "file": "2026Q2_earnings_网易_netease_Announcement_6-K_EX-99.1,_2026-..txt",
+   "page": 2,
+   "quote": "net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB167.5 billion (US$24.7 billion)"
+  },
+  {
+   "m": "rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "27,852,400",
+   "factor": 0.001,
+   "value": 27852.4,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "28,358,625      30,106,546     27,852,400      4,154,284      85,078,834      88,550,227      13,207,581"
+  },
+  {
+   "m": "gp",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "19,045,025",
+   "factor": 0.001,
+   "value": 19045.025,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "18,177,605      21,217,325      19,045,025      2,840,633      54,709,493      61,479,422      9,169,874"
+  },
+  {
+   "m": "sm",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "4,090,659",
+   "factor": 0.001,
+   "value": 4090.659,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "(4,457,675)     (3,678,809)     (4,090,659)     (610,136)     (10,731,446)     (11,210,953)     (1,672,153)"
+  },
+  {
+   "m": "ga",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "832,311",
+   "factor": 0.001,
+   "value": 832.311,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "(1,164,573)     (805,268)     (832,311)     (124,142)     (3,177,488)     (2,274,176)     (339,201)"
+  },
+  {
+   "m": "rd",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "4,694,212",
+   "factor": 0.001,
+   "value": 4694.212,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "(4,541,891)     (4,643,910)     (4,694,212)     (700,158)     (13,284,850)     (13,820,279)     (2,061,344)"
+  },
+  {
+   "m": "op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "9,427,843",
+   "factor": 0.001,
+   "value": 9427.843,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "8,013,466      12,089,338      9,427,843      1,406,197      27,515,709      34,174,014      5,097,176"
+  },
+  {
+   "m": "ni",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "8,402,223",
+   "factor": 0.001,
+   "value": 8402.223,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 11,
+   "quote": "8,615,677      6,980,656      8,402,223      1,253,223      27,517,844      26,056,985      3,886,494"
+  },
+  {
+   "m": "ni_ng",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "9,163,569",
+   "factor": 0.001,
+   "value": 9163.569,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 15,
+   "quote": "Non-GAAP net income attributable to the Company’s shareholders      9,502,057      7,746,714      9,163,569      1,366,780      30,270,715      28,185,107      4,203,911"
+  },
+  {
+   "m": "seg_game_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "22,937,367",
+   "factor": 0.001,
+   "value": 22937.367,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "23,327,508      25,022,788      22,937,367      3,421,190      70,181,974      73,673,130      10,988,609"
+  },
+  {
+   "m": "seg_youdao_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,428,803",
+   "factor": 0.001,
+   "value": 1428.803,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "1,628,524      1,466,861      1,428,803      213,111      4,344,327      4,243,686      632,961"
+  },
+  {
+   "m": "seg_music_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,946,001",
+   "factor": 0.001,
+   "value": 1946.001,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "1,964,063      1,977,472      1,946,001      290,253      5,791,180      5,904,707      880,708"
+  },
+  {
+   "m": "seg_innov_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,540,229",
+   "factor": 0.001,
+   "value": 1540.229,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "1,438,530      1,639,425      1,540,229      229,730      4,761,353      4,728,704      705,303"
+  },
+  {
+   "m": "seg_game_gp",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "17,053,275",
+   "factor": 0.001,
+   "value": 17053.275,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "16,176,378      19,048,823      17,053,275      2,543,557      48,743,342      55,332,642      8,253,060"
+  },
+  {
+   "m": "seg_youdao_gp",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "622,703",
+   "factor": 0.001,
+   "value": 622.703,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "687,863      716,875      622,703      92,878      1,911,450      1,941,871      289,637"
+  },
+  {
+   "m": "seg_music_gp",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "697,973",
+   "factor": 0.001,
+   "value": 697.973,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "694,774      740,241      697,973      104,105      2,087,259      2,172,382      324,018"
+  },
+  {
+   "m": "seg_innov_gp",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "671,074",
+   "factor": 0.001,
+   "value": 671.074,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 14,
+   "quote": "618,590      711,386      671,074      100,093      1,967,442      2,032,527      303,159"
+  },
+  {
+   "m": "online_share",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "97.5%",
+   "factor": 1,
+   "value": 97.5,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 2,
+   "quote": "revenues from the operation of online games accounted for approximately 97.5% of the segment’s net revenues for the third quarter of 2026"
+  },
+  {
+   "m": "contract_liab",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "20,213,305",
+   "factor": 0.001,
+   "value": 20213.305,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 9,
+   "quote": "20,514,540      20,213,305      3,014,886"
+  },
+  {
+   "m": "cash",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "14,333,233",
+   "factor": 0.001,
+   "value": 14333.233,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 9,
+   "quote": "47,167,904      14,333,233      2,137,853"
+  },
+  {
+   "m": "net_cash",
+   "q": "2026Q3",
+   "kind": "PIT",
+   "raw": "175.2",
+   "factor": 1000,
+   "value": 175200,
+   "file": "2026Q3_earnings_网易_Earnings_Release.txt",
+   "page": 4,
+   "quote": "net cash (total cash and cash equivalents, current and non-current time deposits and restricted cash, as well as short-term investments balance, minus loans) totaled RMB175.2 billion (US$26.1 billion)"
+  }
+ ]
+}

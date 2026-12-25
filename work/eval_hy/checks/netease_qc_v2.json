@@ -1,0 +1,65 @@
+{
+ "info_checked": 24,
+ "issues": [
+  {
+   "ref": "info_2026Q1.json#3",
+   "kind": "quality",
+   "detail": "speaker 漏填：quote 是 Bill Tung 对胡志鹏中文回答的英文翻译（『I will translate the answer of the first question first』），原答者是 Hu Jiepeng（即胡志鹏，执行副总裁），但本条 speaker 为空。同季 #5/#6、Q2 #5/#6 同类业绩会问答都填了说话人，本条不一致。另《遗忘之海》『以角色为核心、外观定制为主要变现』与目标Q3上线同属胡志鹏回答内容，译文 quote 完整覆盖，无跨来源拼接。",
+   "fix": "speaker 补『胡志鹏（执行副总裁）』（2026Q1_transcript_网易_Transcript.txt p0，Hu Jiepeng 段及 Bill Tung 翻译段）"
+  },
+  {
+   "ref": "info_2026Q1.json#7",
+   "kind": "basis",
+   "detail": "basis 第三条『2026Q1_transcript_网易_Transcript.txt p0：translated into another record in quarterly revenue（《燕云十六声》）』在原文中不存在原样片段：真实原句为『Strong momentum across both overseas and domestic markets backed by sustained player engagement translated into another record in quarterly revenue』，且括号内的《燕云十六声》是抽取者自行加注，不是原文文字。按 v2 规则 basis 每个事实须注明来源文件+页并真实存在。",
+   "fix": "改为『2026Q1_transcript_网易_Transcript.txt p0：Strong momentum across both overseas and domestic markets backed by sustained player engagement translated into another record in quarterly revenue』（或本季 info#2 的 quote 原文）"
+  },
+  {
+   "ref": "info_2026Q3.json#7",
+   "kind": "basis",
+   "detail": "分析条结论超出 basis 所含事实、且与『分析』定义不符：text 后半『季内《梦幻西游：重逢》上线，《无限大》计划2027年1月上线』只是把当季两条新品管线要点复述一遍，未与『Q3游戏收入环比回落』串成任何原文支持的因果或对比；basis 里也没有任何事实说明这两款产品与环比回落的关系（新闻稿 p2 明确归因仅为『primarily due to lower net revenues from certain self-developed games』）。构成把季内事件与业绩变化无依据并列的越界推断，同时与 #3、#4 内容重复。",
+   "fix": "删去『季内《梦幻西游：重逢》上线，《无限大》计划2027年1月上线』及对应两条 basis，分析只保留原文明确口径『Q3游戏收入环比回落主要因部分自研游戏净收入减少』；如需解释差异，可补当季原文明确给出的其他事实"
+  }
+ ],
+ "seed_hits": [
+  {
+   "seed_index": 0,
+   "found": false,
+   "hit_refs": [],
+   "note": "逐条核对 quote 在转写稿中的实际位置：Q1 #5/#6、Q2 #5/#6 的英文翻译段原答者均为 Hu Jiepeng / Hu Zhi Pang（胡志鹏），speaker 正确写『胡志鹏（执行副总裁）』；Q3 两条问答 quote 出自第三方转写稿 Huize Pang 段（低置信人名，按规则留空 speaker），全部待检条目无把丁磊或 Bill Tung / Bill Pang 等翻译误记为原答者的情况。仅 Q1 #3 同类问答漏填 speaker（见 issues），不属于张冠李戴/记翻译类错误。"
+  },
+  {
+   "seed_index": 1,
+   "found": false,
+   "hit_refs": [],
+   "note": "24 条中 speaker 只出现『胡志鹏（执行副总裁）』一种写法，档案内姓名已还原；无 Hu Jiepeng / 胡杰鹏 / Hu Zhi Pang / Drew Peng Hu 等乱码名，也没有把低置信名『庞会泽』写入 speaker。"
+  },
+  {
+   "seed_index": 2,
+   "found": false,
+   "hit_refs": [],
+   "note": "三条分析条 basis 逐条核到指定 file+page：Q1 的梦幻端游390万PCU、燕云季度收入纪录、新闻稿 p1 归因均存在；Q2 的同比/环比归因在公告 p2 原样存在；Q3 的环比归因在新闻稿 p2 与转写稿 p0 存在。没有出现『新品空窗期说成无新品上线』或 basis 事实虚构（Q1 #7 一条 basis 引号/加注不原样属格式问题，事实本身真实，见 issues）。"
+  },
+  {
+   "seed_index": 3,
+   "found": true,
+   "hit_refs": ["info_2026Q3.json#7"],
+   "note": "有同类跨季/同季重复：Q3 分析条 #7 复述了同季 #3（《无限大》计划2027年1月15日上线）和 #4（《梦幻西游：重逢》上线）的里程碑，数字与时间均无更新，属同一里程碑重复写一次以上。Q1《遗忘之海》目标Q3上线 → Q2 7月中国上线是计划→已发生的更新，Q1《燕云》季度收入纪录 → Q3 全球玩家破1亿是数字更新，均不算重复。"
+  },
+  {
+   "seed_index": 4,
+   "found": false,
+   "hit_refs": [],
+   "note": "逐条核因果：Q1 #2『海内外势头带动季度收入再创纪录』对应 quote 的『translated into another record in quarterly revenue』同主语同向；Q2 #2『杭州更新带动季度收入同比增与MAU创新高』对应『This update ... driving year-over-year growth in quarterly revenue and achieving record-high monthly active users』，未错配给6月Xbox上线；Q3 #2『原始服务器带动日活跃用户创下新高』与原文一致；Q1/Q2/Q3 三条分析归因一律沿用新闻稿明确点名的自研游戏（梦幻西游系列、燕云十六声、部分自研及代理游戏），未把管理层未点名产品或下一季事件写成本季业绩原因，也未把『稳定/潜力/因素之一』升级为主因或已实现。"
+  }
+ ],
+ "checklist": {
+  "quote_coverage": "checked",
+  "speaker": "checked",
+  "plan_vs_fact": "checked",
+  "causality": "checked",
+  "quarter": "checked",
+  "dup": "checked",
+  "basis": "checked",
+  "banned": "checked"
+ }
+}
