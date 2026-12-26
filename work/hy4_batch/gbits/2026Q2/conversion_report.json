@@ -1,7 +1,7 @@
 {
   "slug": "gbits",
   "quarter": "2026Q2",
-  "facts": 11,
+  "facts": 22,
   "info": 8,
   "metrics": 42,
   "auto_metrics": false,
@@ -14,13 +14,12 @@
   ],
   "usage": {
     "facts": {
-      "input_tokens": 14928,
-      "output_tokens": 19241,
-      "cache_read_input_tokens": 512
+      "input_tokens": 15440,
+      "output_tokens": 31999
     },
     "info": {
       "input_tokens": 9148,
-      "output_tokens": 27034,
+      "output_tokens": 32142,
       "cache_read_input_tokens": 640
     }
   },

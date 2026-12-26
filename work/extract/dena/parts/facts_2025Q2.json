@@ -1,6 +1,18 @@
 [
   {
-    "m": "rev_q",
+    "m": "rev_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "33,982",
+    "factor": 1.0,
+    "value": 33982.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Revenue  33,982  41,727",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "rev_h1",
     "q": "2025Q2",
     "kind": "Q",
     "raw": "41,727",
@@ -9,6 +21,259 @@
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
     "page": 10,
     "quote": "Revenue  33,982  41,727"
+  },
+  {
+    "m": "cogs_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "(17,783)",
+    "factor": 1.0,
+    "value": -17783.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Cost of sales  (17,783)  (16,890)",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "cogs_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "(16,890)",
+    "factor": 1.0,
+    "value": -16890.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Cost of sales  (17,783)  (16,890)"
+  },
+  {
+    "m": "gp_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "16,200",
+    "factor": 1.0,
+    "value": 16200.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Gross profit  16,200  24,837",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "gp_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "24,837",
+    "factor": 1.0,
+    "value": 24837.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Gross profit  16,200  24,837"
+  },
+  {
+    "m": "sga_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "(14,236)",
+    "factor": 1.0,
+    "value": -14236.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Selling, general and administrative expenses  (14,236)  (12,312)",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "sga_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "(12,312)",
+    "factor": 1.0,
+    "value": -12312.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Selling, general and administrative expenses  (14,236)  (12,312)"
+  },
+  {
+    "m": "op_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "1,917",
+    "factor": 1.0,
+    "value": 1917.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Operating profit  1,917  13,800",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "op_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "13,800",
+    "factor": 1.0,
+    "value": 13800.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Operating profit  1,917  13,800"
+  },
+  {
+    "m": "fin_inc_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "2,808",
+    "factor": 1.0,
+    "value": 2808.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Finance income  2,808  751",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "fin_inc_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "751",
+    "factor": 1.0,
+    "value": 751.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Finance income  2,808  751"
+  },
+  {
+    "m": "fin_cost_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "(64)",
+    "factor": 1.0,
+    "value": -64.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Finance costs  (64)  (390)",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "fin_cost_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "(390)",
+    "factor": 1.0,
+    "value": -390.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Finance costs  (64)  (390)"
+  },
+  {
+    "m": "equity_inc_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "(173)",
+    "factor": 1.0,
+    "value": -173.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "equity_inc_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "1,710",
+    "factor": 1.0,
+    "value": 1710.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
+  },
+  {
+    "m": "pbt_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "4,489",
+    "factor": 1.0,
+    "value": 4489.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Profit before tax  4,489  15,871",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "pbt_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "15,871",
+    "factor": 1.0,
+    "value": 15871.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Profit before tax  4,489  15,871"
+  },
+  {
+    "m": "tax_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "(1,642)",
+    "factor": 1.0,
+    "value": -1642.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Income tax expense  (1,642)  (4,796)",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "tax_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "(4,796)",
+    "factor": 1.0,
+    "value": -4796.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Income tax expense  (1,642)  (4,796)"
+  },
+  {
+    "m": "np_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "2,846",
+    "factor": 1.0,
+    "value": 2846.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Profit for the period  2,846  11,076",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "np_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "11,076",
+    "factor": 1.0,
+    "value": 11076.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Profit for the period  2,846  11,076"
+  },
+  {
+    "m": "np_parent_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "3,052",
+    "factor": 1.0,
+    "value": 3052.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Owners of the parent  3,052  11,203",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "np_parent_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "11,203",
+    "factor": 1.0,
+    "value": 11203.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Owners of the parent  3,052  11,203"
   },
   {
     "m": "rev_q",
@@ -23,15 +288,15 @@
     "restated_in": "2025Q2"
   },
   {
-    "m": "op_q",
+    "m": "rev_q",
     "q": "2025Q2",
     "kind": "Q",
-    "raw": "13,800",
+    "raw": "41,727",
     "factor": 1.0,
-    "value": 13800.0,
+    "value": 41727.0,
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
     "page": 10,
-    "quote": "Operating profit  1,917  13,800"
+    "quote": "Revenue  33,982  41,727"
   },
   {
     "m": "op_q",
@@ -46,15 +311,15 @@
     "restated_in": "2025Q2"
   },
   {
-    "m": "fin_net_q",
+    "m": "op_q",
     "q": "2025Q2",
     "kind": "Q",
-    "raw": "361",
+    "raw": "13,800",
     "factor": 1.0,
-    "value": 361.0,
+    "value": 13800.0,
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
-    "page": 16,
-    "quote": "Finance income (costs), net  361"
+    "page": 10,
+    "quote": "Operating profit  1,917  13,800"
   },
   {
     "m": "fin_net_q",
@@ -69,15 +334,15 @@
     "restated_in": "2025Q2"
   },
   {
-    "m": "equity_inc_q",
+    "m": "fin_net_q",
     "q": "2025Q2",
     "kind": "Q",
-    "raw": "1,710",
+    "raw": "361",
     "factor": 1.0,
-    "value": 1710.0,
+    "value": 361.0,
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
-    "page": 10,
-    "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
+    "page": 16,
+    "quote": "Finance income (costs), net  361"
   },
   {
     "m": "equity_inc_q",
@@ -92,15 +357,15 @@
     "restated_in": "2025Q2"
   },
   {
-    "m": "pbt_q",
+    "m": "equity_inc_q",
     "q": "2025Q2",
     "kind": "Q",
-    "raw": "15,871",
+    "raw": "1,710",
     "factor": 1.0,
-    "value": 15871.0,
+    "value": 1710.0,
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
     "page": 10,
-    "quote": "Profit before tax  4,489  15,871"
+    "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
   },
   {
     "m": "pbt_q",
@@ -115,15 +380,15 @@
     "restated_in": "2025Q2"
   },
   {
-    "m": "np_parent_q",
+    "m": "pbt_q",
     "q": "2025Q2",
     "kind": "Q",
-    "raw": "11,203",
+    "raw": "15,871",
     "factor": 1.0,
-    "value": 11203.0,
+    "value": 15871.0,
     "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
     "page": 10,
-    "quote": "Owners of the parent  3,052  11,203"
+    "quote": "Profit before tax  4,489  15,871"
   },
   {
     "m": "np_parent_q",
@@ -136,6 +401,17 @@
     "page": 10,
     "quote": "Owners of the parent  3,052  11,203",
     "restated_in": "2025Q2"
+  },
+  {
+    "m": "np_parent_q",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "11,203",
+    "factor": 1.0,
+    "value": 11203.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 10,
+    "quote": "Owners of the parent  3,052  11,203"
   },
   {
     "m": "seg_game_rev",
@@ -366,6 +642,29 @@
     "page": 15,
     "quote": "Segment profit (loss) *1  866  (576)  3,335  (1,376)  (272)  (13)  1,963",
     "restated_in": "2025Q2"
+  },
+  {
+    "m": "cfo_h1",
+    "q": "2024Q2",
+    "kind": "Q",
+    "raw": "7,093",
+    "factor": 1.0,
+    "value": 7093.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 13,
+    "quote": "Net cash flows from (used in) operating activities  7,093  6,950",
+    "restated_in": "2025Q2"
+  },
+  {
+    "m": "cfo_h1",
+    "q": "2025Q2",
+    "kind": "Q",
+    "raw": "6,950",
+    "factor": 1.0,
+    "value": 6950.0,
+    "file": "2025Q2_earnings_DeNA_Financial_Results.txt",
+    "page": 13,
+    "quote": "Net cash flows from (used in) operating activities  7,093  6,950"
   },
   {
     "m": "cash",

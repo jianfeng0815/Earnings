@@ -337,7 +337,7 @@ def quote_ok(quote, ref, src, slug=None):
            "\ue617": "7", "\ue616": "6", "\ue615": "5", "\ue614": "4", "\ue613": "3",
            "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
            "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
-    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|NCSOFT\s+\d{4}-\dQ\s+Page\s+\d+|=?\s*==\s*PAGE\s+\d+\s*===?", "",
                             "".join(lig.get(ch, ch) for ch in x))
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(body):
@@ -346,11 +346,13 @@ def quote_ok(quote, ref, src, slug=None):
         # whitespace is removed. The model's continuous excerpt has neither;
         # compare both forms on the same pinned page/file/layout column.
         dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
+        # A printed column may keep an end-of-line hyphen in the body while the
+        # model quotes the word unbroken ("full-scale" vs "full-\nscale"). Only
+        # such wrap hyphens are ignored, on the same pinned body; a hyphen that
+        # belongs to the cited sentence stays part of both strings.
+        qd = flat(clean(dehy(re.sub(r"(?<=[A-Za-z])-(?=[A-Za-z])", "-\n", quote))))
         for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
-            if flat(clean(quote)) in flat(clean(s)): return True
-        # Textify may keep the wrap hyphen after whitespace is removed; the
-        # same dehyphenation applies to the cached body, not to the evidence.
-        if flat(clean(quote)) in flat(clean(dehy(body))): return True
+            if flat(clean(quote)) in flat(clean(s)) or qd in flat(clean(dehy(s))): return True
         # Bilibili-style HTML tables use "|" as a column delimiter while the
         # PDF extraction uses the same glyph as an apostrophe (\x92). Both are
         # typographic artifacts, not words or numbers; ignore them for

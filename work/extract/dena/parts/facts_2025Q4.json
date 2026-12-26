@@ -7,8 +7,8 @@
     "factor": 1.0,
     "value": 97531.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 8,
-    "quote": "Cash and cash equivalents  92,803  97,531"
+    "page": 6,
+    "quote": "Cash and cash equivalents (collectively, “cash”) at the end of the nine months ended December 31, 2025\n  increased by ¥4,729 million compared to the end of the previous fiscal year to ¥97,531 million."
   },
   {
     "m": "total_assets",
@@ -18,8 +18,8 @@
     "factor": 1.0,
     "value": 374986.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 8,
-    "quote": "Total assets  394,188  374,986"
+    "page": 6,
+    "quote": "Total assets at the end of the nine months ended December 31, 2025 decreased by ¥19,202 million compared\n  to the end of the previous fiscal year to ¥374,986 million."
   },
   {
     "m": "total_liab",
@@ -29,8 +29,8 @@
     "factor": 1.0,
     "value": 115298.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 9,
-    "quote": "Total liabilities  141,312  115,298"
+    "page": 6,
+    "quote": "Total liabilities at the end of the nine months ended December 31, 2025 decreased by ¥26,014 million\n  compared to the end of the previous fiscal year to ¥115,298 million."
   },
   {
     "m": "total_equity",
@@ -40,8 +40,8 @@
     "factor": 1.0,
     "value": 259688.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 9,
-    "quote": "Total equity  252,875  259,688"
+    "page": 6,
+    "quote": "Total equity at the end of the nine months ended December 31, 2025 increased by ¥6,813 million\n  compared to the end of the previous fiscal year to ¥259,688 million."
   },
   {
     "m": "rev_h1",
@@ -135,8 +135,8 @@
     "factor": 1.0,
     "value": 273.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 15,
-    "quote": "Share of profit (loss) of\nassociates accounted for  273\nusing the equity method",
+    "page": 10,
+    "quote": "Share of profit (loss) of associates accounted for using\n  273  6,277  the equity method",
     "restated_in": "2025Q4"
   },
   {
@@ -183,8 +183,8 @@
     "factor": 1.0,
     "value": 15755.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 17,
-    "quote": "Profit for the period attributable to owners of the\n  15,755  16,821\nparent (Millions of yen)",
+    "page": 10,
+    "quote": "Owners of the parent  15,755  16,821",
     "restated_in": "2025Q4"
   },
   {
@@ -194,54 +194,6 @@
     "raw": "50,581",
     "factor": 1.0,
     "value": 50581.0,
-    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 15,
-    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
-    "restated_in": "2025Q4"
-  },
-  {
-    "m": "seg_live_rev",
-    "q": "2024Q4",
-    "kind": "Q",
-    "raw": "30,935",
-    "factor": 1.0,
-    "value": 30935.0,
-    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 15,
-    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
-    "restated_in": "2025Q4"
-  },
-  {
-    "m": "seg_sports_rev",
-    "q": "2024Q4",
-    "kind": "Q",
-    "raw": "26,450",
-    "factor": 1.0,
-    "value": 26450.0,
-    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 15,
-    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
-    "restated_in": "2025Q4"
-  },
-  {
-    "m": "seg_health_rev",
-    "q": "2024Q4",
-    "kind": "Q",
-    "raw": "6,447",
-    "factor": 1.0,
-    "value": 6447.0,
-    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "page": 15,
-    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
-    "restated_in": "2025Q4"
-  },
-  {
-    "m": "seg_new_rev",
-    "q": "2024Q4",
-    "kind": "Q",
-    "raw": "2,555",
-    "factor": 1.0,
-    "value": 2555.0,
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
     "page": 15,
     "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
@@ -260,6 +212,18 @@
     "restated_in": "2025Q4"
   },
   {
+    "m": "seg_live_rev",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "30,935",
+    "factor": 1.0,
+    "value": 30935.0,
+    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
+    "page": 15,
+    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
+    "restated_in": "2025Q4"
+  },
+  {
     "m": "seg_live_op",
     "q": "2024Q4",
     "kind": "Q",
@@ -269,6 +233,18 @@
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
     "page": 15,
     "quote": "Segment profit (loss) *1  21,026  (376)  5,044  (3,545)  (776)  22  21,395",
+    "restated_in": "2025Q4"
+  },
+  {
+    "m": "seg_sports_rev",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "26,450",
+    "factor": 1.0,
+    "value": 26450.0,
+    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
+    "page": 15,
+    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
     "restated_in": "2025Q4"
   },
   {
@@ -284,6 +260,18 @@
     "restated_in": "2025Q4"
   },
   {
+    "m": "seg_health_rev",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "6,447",
+    "factor": 1.0,
+    "value": 6447.0,
+    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
+    "page": 15,
+    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
+    "restated_in": "2025Q4"
+  },
+  {
     "m": "seg_health_op",
     "q": "2024Q4",
     "kind": "Q",
@@ -293,6 +281,18 @@
     "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
     "page": 15,
     "quote": "Segment profit (loss) *1  21,026  (376)  5,044  (3,545)  (776)  22  21,395",
+    "restated_in": "2025Q4"
+  },
+  {
+    "m": "seg_new_rev",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "2,555",
+    "factor": 1.0,
+    "value": 2555.0,
+    "file": "2025Q4_earnings_DeNA_Financial_Results.txt",
+    "page": 15,
+    "quote": "Total  50,581  30,935  26,450  6,447  2,555  (241)  116,727",
     "restated_in": "2025Q4"
   },
   {

@@ -116,3 +116,10 @@ DONE shiftup_2026Q2_info {'usage': {'input_tokens': 16857, 'output_tokens': 3612
 [51/56] shiftup 2026Q2 info ok 
 DONE shiftup_2026Q2_facts {'usage': {'input_tokens': 25496, 'output_tokens': 36078, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 46}
 [52/56] shiftup 2026Q2 facts ok 
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19003, 'output_tokens': 31020, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[53/56] kakaogames 2026Q2 info ok 
+DONE dena_2026Q2_facts {'usage': {'input_tokens': 11296, 'output_tokens': 32348, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 63}
+[54/56] dena 2026Q2 facts ok 
+DONE dena_2026Q2_info {'usage': {'input_tokens': 6118, 'output_tokens': 39418, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[55/56] dena 2026Q2 info ok 
+[56/56] kakaogames 2026Q2 facts error ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=15721): Read timed out. (read timeout=240)

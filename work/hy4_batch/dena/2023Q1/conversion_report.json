@@ -1,7 +1,7 @@
 {
   "slug": "dena",
   "quarter": "2023Q1",
-  "facts": 27,
+  "facts": 4,
   "info": 0,
   "metrics": 42,
   "auto_metrics": false,
@@ -13,12 +13,13 @@
   "usage": {
     "facts": {
       "input_tokens": 14866,
-      "output_tokens": 34516,
+      "output_tokens": 18491,
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 9776,
-      "output_tokens": 29642
+      "input_tokens": 9136,
+      "output_tokens": 27799,
+      "cache_read_input_tokens": 640
     }
   },
   "applied": true,

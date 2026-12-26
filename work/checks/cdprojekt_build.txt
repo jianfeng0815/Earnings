@@ -142,10 +142,6 @@ WARN 仅有对照值 ('np_disc', '2024Q4', 'Q') 来自 2025Q4（无本期原值�
 CHK 对照不一致 ('np', '2024Q4', 'Q'): 原报 469.874 (2024Q4_presentation_CD Projekt_Presentation.txt p13) vs 2025Q4 报告 444.253 (2025Q4_presentation_CD Projekt_Presentation.txt p13)
 CHK 对照不一致 ('rev_witcher', '2024Q4', 'Q'): 原报 163.457 (2024Q4_presentation_CD Projekt_Presentation.txt p13) vs 2025Q4 报告 191.633 (2025Q4_presentation_CD Projekt_Presentation.txt p13)
 CHK 对照不一致 ('rev_cyberpunk', '2024Q4', 'Q'): 原报 588.807 (2024Q4_presentation_CD Projekt_Presentation.txt p13) vs 2025Q4 报告 598.674 (2025Q4_presentation_CD Projekt_Presentation.txt p13)
-WARN 仅有对照值 ('noncurrent_liab', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
-WARN 仅有对照值 ('current_liab', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
-WARN 仅有对照值 ('equity', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
-WARN 仅有对照值 ('share_capital', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
 CHK 对照不一致 ('rev', '2025Q1', 'Q'): 原报 226.305 (2025Q1_presentation_CD Projekt_Presentation.txt p10) vs 2026Q1 报告 180.091 (2026Q1_presentation_CD Projekt_Presentation.txt p9)
 CHK 对照不一致 ('rev_products', '2025Q1', 'Q'): 原报 179.832 (2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt p7) vs 2026Q1 报告 178.069 (2026Q1_presentation_CD Projekt_Presentation.txt p9)
 CHK 对照不一致 ('rev_goods', '2025Q1', 'Q'): 原报 45.104 (2025Q1_presentation_CD Projekt_Presentation.txt p10) vs 2026Q1 报告 2.022 (2026Q1_presentation_CD Projekt_Presentation.txt p9)
@@ -171,9 +167,6 @@ OK  对照一致 ('rev_box', '2025Q1', 'Q') = 6.794 (复核于 2026Q1)
 CHK 对照不一致 ('rev_digital', '2025Q1', 'Q'): 原报 213.563 (2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt p86) vs 2026Q1 报告 168.506 (2026Q1_earnings_CD Projekt_Financial_Statements.txt p44)
 CHK 对照不一致 ('rev_channel_other', '2025Q1', 'Q'): 原报 5.948 (2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt p86) vs 2026Q1 报告 4.791 (2026Q1_earnings_CD Projekt_Financial_Statements.txt p44)
 WARN 仅有对照值 ('rev', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
-WARN 仅有对照值 ('rev_witcher', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
-WARN 仅有对照值 ('rev_cyberpunk', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
-WARN 仅有对照值 ('rev_ip_licensing', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('cogs', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('gross_profit', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('opex', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
@@ -181,10 +174,21 @@ WARN 仅有对照值 ('selling_exp', '2025Q2', 'Q') 来自 2026Q2（无本期原
 WARN 仅有对照值 ('admin_exp', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('research_cost', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('other_op_inc', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('other_op_exp', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('ebit', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('fin_inc', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('fin_cost', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('pbt', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('tax', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('np_cont', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 WARN 仅有对照值 ('np_disc', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('np', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_witcher', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_cyberpunk', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_ip_licensing', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_box', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_digital', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+WARN 仅有对照值 ('rev_channel_other', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
 CHK 对照不一致 ('rev', '2025Q3', 'Q'): 原报 349.072 (2025Q3_presentation_CD Projekt_Presentation.txt p7) vs 2026Q3 报告 302.924 (2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt p7)
 CHK 对照不一致 ('rev_products', '2025Q3', 'Q'): 原报 291.438 (2025Q3_presentation_CD Projekt_Presentation.txt p7) vs 2026Q3 报告 288.476 (2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt p7)
 CHK 对照不一致 ('rev_goods', '2025Q3', 'Q'): 原报 57.634 (2025Q3_presentation_CD Projekt_Presentation.txt p7) vs 2026Q3 报告 14.448 (2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt p7)

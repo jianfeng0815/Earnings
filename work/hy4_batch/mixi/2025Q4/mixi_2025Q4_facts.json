@@ -1,0 +1,313 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "48.9",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "For the third quarter, we had net sales of 48.9 billion yen, EBITDA of 8.3 billion yen,\noperating income of 5.9 billion yen, ordinary income of 7.8 billion yen, and profit\nattributable to owners of parent of 5.6 billion yen."
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "8.3",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "For the third quarter, we had net sales of 48.9 billion yen, EBITDA of 8.3 billion yen,\noperating income of 5.9 billion yen, ordinary income of 7.8 billion yen, and profit\nattributable to owners of parent of 5.6 billion yen."
+    },
+    {
+      "m": "op_inc",
+      "period": "current",
+      "raw": "5.9",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "For the third quarter, we had net sales of 48.9 billion yen, EBITDA of 8.3 billion yen,\noperating income of 5.9 billion yen, ordinary income of 7.8 billion yen, and profit\nattributable to owners of parent of 5.6 billion yen."
+    },
+    {
+      "m": "ord_inc",
+      "period": "current",
+      "raw": "7.8",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "For the third quarter, we had net sales of 48.9 billion yen, EBITDA of 8.3 billion yen,\noperating income of 5.9 billion yen, ordinary income of 7.8 billion yen, and profit\nattributable to owners of parent of 5.6 billion yen."
+    },
+    {
+      "m": "np_parent",
+      "period": "current",
+      "raw": "5.6",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "For the third quarter, we had net sales of 48.9 billion yen, EBITDA of 8.3 billion yen,\noperating income of 5.9 billion yen, ordinary income of 7.8 billion yen, and profit\nattributable to owners of parent of 5.6 billion yen."
+    },
+    {
+      "m": "outsourcing_cost",
+      "period": "current",
+      "raw": "11,536",
+      "factor": 1,
+      "src": "B27",
+      "quote": "  Unit: millions of yen  FY2024  FY2025  FY2026\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Outsourcing (Costs)  6,557  7,520  8,802  7,116  5,955  7,020  8,539  7,238  6,125  6,404  11,536"
+    },
+    {
+      "m": "ad_exp",
+      "period": "current",
+      "raw": "9,089",
+      "factor": 1,
+      "src": "B27",
+      "quote": "  Unit: millions of yen  FY2024  FY2025  FY2026\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Advertising Expenses (SG&A Expenses)  3,487  7,119  5,822  4,142  3,325  4,831  4,892  4,679  4,181  6,151  9,089"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "current",
+      "raw": "20,400",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "prior",
+      "raw": "10,157",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "current",
+      "raw": "1,477",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "prior",
+      "raw": "395",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "current",
+      "raw": "5,598",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "prior",
+      "raw": "5,942",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "current",
+      "raw": "1,079",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "prior",
+      "raw": "1,008",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "21,992",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "25,316",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "current",
+      "raw": "10,477",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "prior",
+      "raw": "12,303",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "current",
+      "raw": "999",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "prior",
+      "raw": "99",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "current",
+      "raw": "(81)",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "prior",
+      "raw": "178",
+      "factor": 1,
+      "src": "B28",
+      "quote": "  Unit: millions of yen\n  FY2025  FY2026  Change\n  (Oct 2024 - Dec 2024)  (Oct 2025 - Dec 2025)  (YoY)\n\n\n  Sports\n  Net Sales  10,157  20,400  +100.8%\n  Segment Profit (Loss) (EBITDA)  395  1,477  +273.4%\n\n\n  Lifestyle\n  Net Sales  5,942  5,598  (5.8%)\n  Segment Profit (Loss) (EBITDA)  1,008  1,079  +7.0%\n\n\n  Digital Entertainment\n  Net Sales  25,316  21,992  (13.1%)\n  Segment Profit (Loss) (EBITDA)  12,303  10,477  (14.8%)\n\n\n  Investment Business\n  Net Sales  99  999  +906.4%\n  Segment Profit (Loss) (EBITDA)  178  (81)  -"
+    },
+    {
+      "m": "betting_rev_yoy",
+      "period": "current",
+      "raw": "149.3%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  • Net sales for betting businesses increased 149.3% YoY with the addition of PointsBet (an increase of 47.5% YoY excluding this\n  consolidation)"
+    },
+    {
+      "m": "tipstar_rev_yoy",
+      "period": "current",
+      "raw": "87.2%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  • Existing businesses are performing well with net sales for TIPSTAR increasing 87.2% YoY and net sales for Chariloto increasing 40.7% YoY"
+    },
+    {
+      "m": "familyalbum_focus_yoy",
+      "period": "current",
+      "raw": "20%",
+      "factor": 1,
+      "src": "B13",
+      "quote": "While the New Year card service recorded a 30% year-on-year decline in sales, major\n  products achieved about 20% growth."
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "262,287",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "168,796",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "noncurrent_assets",
+      "period": "current",
+      "raw": "93,491",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "65,087",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "noncurrent_liab",
+      "period": "current",
+      "raw": "21,657",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "175,541",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "equity",
+      "period": "current",
+      "raw": "173,806",
+      "factor": 1,
+      "src": "A1",
+      "quote": "(Reference)  Equity: As of December 31, 2025: ¥173,806 million\n  As of March 31, 2025: ¥178,980 million"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "66.3",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  Total assets  Net assets  Equity ratio\n  ¥ million  ¥ million  %\n As of December 31, 2025  262,287  175,541  66.3\n As of March 31, 2025  225,544  181,333  79.4"
+    },
+    {
+      "m": "cash_eq",
+      "period": "current",
+      "raw": "90,168",
+      "factor": 1,
+      "src": "B29",
+      "quote": "  Unit: millions of yen\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (End of Mar 2025)  (End of Dec 2025)\n\n  Current Assets  169,931  168,796  -\n  Non-Current Assets  55,612  93,491  Increasedue to acquisitionin goodwill ofandsubsidiariesother items\n\n  Total Assets  225,544  262,287  -\n\n  Current Liabilities  31,380  65,087  Increase in borrowings\n\n  Non-Current Liabilities  12,829  21,657  -\n\n  Net Assets  181,333  175,541  -\n\n  FY2025  FY2026\n  Main Causes of Difference\n  (Apr 2024 - Dec 2024)  (Apr 2025 - Dec 2025)\n\n  CF from Operating Activities  13,733  (361)  Increase in paid corporate taxes\n  CF From Investing Activities  (8,748)  (33,855)  Increasesubsidiaryin expenditureacquisitiondue to\n\n  CF From Financing Activities  (7,893)  15,171  Increase in borrowings\n\n  Cash and Cash Equivalents at\n  102,834  90,168  -  End of Period"
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "71,330,850",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "  1) Total number of issued shares at the end of the period (including treasury shares):\n  December 31, 2025: 71,330,850 shares\n  March 31, 2025: 73,730,850 shares"
+    },
+    {
+      "m": "treasury_shares",
+      "period": "current",
+      "raw": "6,224,404",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "  2) Total number of treasury shares at the end of the period:\n  December 31, 2025: 6,224,404 shares\n  March 31, 2025: 5,967,604 shares"
+    }
+  ],
+  "missing": [
+    "cogs_h1",
+    "gross_profit_h1",
+    "sga_h1",
+    "minimo_rev_yoy",
+    "inv_nav",
+    "inv_net_invested",
+    "cfo_h1",
+    "cfi_h1",
+    "cff_h1",
+    "capex_h1",
+    "avg_shares_h1"
+  ]
+}

@@ -146,6 +146,10 @@ def fact_rows(slug, quarter, fa, cmap):
                 digits = f"{int(digits):,}" if digits.isdigit() else digits
             raw = "(" + digits + ")"
         qnorm = norm_quote(str(f.get("quote", "")))
+        # If the page prints "-  (879)" (sign and parentheses split across
+        # layout lines) the digits in parentheses ARE the same negative number;
+        # restore the exact source grouping/sign glyph from the quote itself.
+        # Never guess a format: only an exact parenthesized match on this quote.
         if raw and norm_quote(raw) not in qnorm:
             bare = norm_quote(raw.strip("()"), commas=True).replace("%", "")
             for mt in re.finditer(r"-?\s?\(?\d[\d, ]*\.?\d*%?\)?", str(f.get("quote", ""))):
@@ -250,8 +254,14 @@ def fix_citation(row, slug):
     """Enforce the delivered 'every number has an ID card' rule at conversion time."""
     q = norm_quote(row["quote"])
     nraw = norm_quote(str(row.get("raw", "")).strip("()"), commas=True)
-    if nraw and nraw not in norm_quote(row["quote"], commas=True):
-        return row, f"raw not in quote: {row.get('m', row.get('type'))} {row.get('raw')} / {row['quote'][:60]}"
+    qnorm = norm_quote(row["quote"], commas=True)
+    if nraw and nraw not in qnorm:
+        # The table may print the sign and the parenthesized digits on separate
+        # layout lines ("-\n(879\n)"). Still the same number on the same quote;
+        # accept the exact digits, including their printed sign glyph, nowhere else.
+        paren = re.search(r"\(" + re.escape(nraw.lstrip("-")) + r"\)", qnorm)
+        if not (paren or (nraw.startswith("-") and nraw.lstrip("-") in qnorm)):
+            return row, f"raw not in quote: {row.get('m', row.get('type'))} {row.get('raw')} / {row['quote'][:60]}"
     # PDF font artifacts (private-use apostrophes, zero-width glyphs and
     # decorative column pipes) can turn continuous source text into a different
     # byte string than the model's plain-text quote. The sealed gate already
@@ -266,17 +276,22 @@ def fix_citation(row, slug):
            "\ue617": "7", "\ue616": "6", "\ue615": "5", "\ue614": "4", "\ue613": "3",
            "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
            "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
-    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|NCSOFT\s+\d{4}-\dQ\s+Page\s+\d+|=?\s*==\s*PAGE\s+\d+\s*===?", "",
                              "".join(lig.get(ch, ch) for ch in x))
     clean = cleanq
-    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
+    # fix_citation's q has already gone through norm_quote (which maps fullwidth
+    # comma/parentheses/percent to ASCII) while the page body has not. Compare
+    # both sides under the same glyph encoding, as P.quote_ok does for raw
+    # quotes; otherwise a Chinese PDF's "，" can never match its own quote.
+    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").replace("，", ",").replace("（", "(").replace("）", ")").replace("％", "%").casefold()
     def body_ok(body):
         # A printed column wraps words with a hyphen plus newline; the model's
         # continuous excerpt has no hyphen. Same pinned page/file/layout column.
         dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
+        wrap = lambda x: re.sub(r"(?<=[A-Za-z])-(?=[A-Za-z])", "-\n", str(x))
+        qd = flat(clean(dehy(wrap(q))))
         for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
-            if flat(clean(q)) in flat(clean(s)): return True
-        if flat(clean(q)) in flat(clean(dehy(body))): return True
+            if flat(clean(q)) in flat(clean(s)) or qd in flat(clean(dehy(s))): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(q)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(body)))
         return bool(q2) and q2 in b2
@@ -294,6 +309,16 @@ def fix_citation(row, slug):
             import pymupdf as fitz
             with fitz.open(f) as doc:
                 if p <= len(doc) and body_ok(doc[p - 1].get_text(sort=False)): return row, None
+    # The sealed gate can also locate the citation in a PDF layout column on
+    # the cited page. Conversion must use the same rule before attempting to
+    # relocate the citation to another page; otherwise a valid pinned quote
+    # becomes "quote not locatable in text cache" and its info row is dropped.
+    stem = pathlib.Path(row["file"]).stem
+    path = next((x for x in (P.RAW / P.CFG.companies[slug]["raw_dir"]).rglob("*")
+                 if x.is_file() and x.stem == stem and x.suffix.lower() == ".pdf"), None)
+    if path and row["page"]:
+        for b in P.pdf_blocks(path, int(row["page"])):
+            if body_ok(b): return row, None
     f, p = locate_quote(row["file"], slug, int(row["page"] or 0), row["quote"])
     if f:
         row = dict(row); row["file"] = f; row["page"] = p

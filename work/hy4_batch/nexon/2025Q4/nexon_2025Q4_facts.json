@@ -1,0 +1,335 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "123,599",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Revenues  ¥79,726  ¥115,800 ~  ¥129,336  ¥123,599  55%  51%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "79,726",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Revenues  ¥79,726  ¥115,800 ~  ¥129,336  ¥123,599  55%  51%"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "60,797",
+      "factor": 1,
+      "src": "C33",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244  ¥47,225  ¥45,822  ¥60,797"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "33,970",
+      "factor": 1,
+      "src": "C33",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244  ¥47,225  ¥45,822  ¥60,797"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "55,566",
+      "factor": 1,
+      "src": "C33",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165  35,173  38,024  55,566"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "40,647",
+      "factor": 1,
+      "src": "C33",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165  35,173  38,024  55,566"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "7,175",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Operating income(loss)  (1,729)  21,744 ~  31,874  7,175  na  na"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "(1,729)",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Operating income(loss)  (1,729)  21,744 ~  31,874  7,175  na  na"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "16,578",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876  9,110  25,688  16,578"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "45,581",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876  9,110  25,688  16,578"
+    },
+    {
+      "m": "fin_costs",
+      "period": "current",
+      "raw": "3,898",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642  18,257  2,718  3,898"
+    },
+    {
+      "m": "fin_costs",
+      "period": "prior",
+      "raw": "1,592",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642  18,257  2,718  3,898"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "18,488",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701  28,844  54,418  18,488"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "41,407",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701  28,844  54,418  18,488"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "8,717",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378  12,961  16,696  8,717"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "9,226",
+      "factor": 1,
+      "src": "C34",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378  12,961  16,696  8,717"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "10,857",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Net income2  32,029  22,231 ~  30,606  10,857  (66%)  (72%)"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "32,029",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Net income2  32,029  22,231 ~  30,606  10,857  (66%)  (72%)"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "current",
+      "raw": "91,588",
+      "factor": 1,
+      "src": "C10",
+      "quote": "PC/Console  49,553  83,232  ~  92,067  91,588  85%  77%"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "prior",
+      "raw": "49,553",
+      "factor": 1,
+      "src": "C10",
+      "quote": "PC/Console  49,553  83,232  ~  92,067  91,588  85%  77%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "32,011",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Mobile  30,173  32,568  ~  37,269  32,011  6%  7%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "30,173",
+      "factor": 1,
+      "src": "C10",
+      "quote": "Mobile  30,173  32,568  ~  37,269  32,011  6%  7%"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "current",
+      "raw": "3,636",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Japan  3,630  4,556  5,988  3,594  3,969  2,983  3,426  3,636  1%"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "prior",
+      "raw": "3,594",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Japan  3,630  4,556  5,988  3,594  3,969  2,983  3,426  3,636  1%"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "current",
+      "raw": "55,643",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Korea  ¥57,340  ¥48,870  ¥47,308  ¥41,504  ¥54,252  ¥71,006  ¥69,072  ¥55,643  34%"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "prior",
+      "raw": "41,504",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Korea  ¥57,340  ¥48,870  ¥47,308  ¥41,504  ¥54,252  ¥71,006  ¥69,072  ¥55,643  34%"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "current",
+      "raw": "16,685",
+      "factor": 1,
+      "src": "C32",
+      "quote": "China  29,182  56,340  57,156  21,438  37,580  26,871  28,377  16,685  (22%)"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "prior",
+      "raw": "21,438",
+      "factor": 1,
+      "src": "C32",
+      "quote": "China  29,182  56,340  57,156  21,438  37,580  26,871  28,377  16,685  (22%)"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "current",
+      "raw": "8,818",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Rest of World 1  8,347  5,664  7,953  4,819  7,277  8,533  8,392  8,818  83%"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "prior",
+      "raw": "4,819",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Rest of World 1  8,347  5,664  7,953  4,819  7,277  8,533  8,392  8,818  83%"
+    },
+    {
+      "m": "pc_mau",
+      "period": "current",
+      "raw": "11.1",
+      "factor": 1,
+      "src": "C32",
+      "quote": "MAU (millions)  18.3  14.1  17.6  13.3  12.9  13.4  13.3  11.1  (17%)"
+    },
+    {
+      "m": "pc_mau",
+      "period": "prior",
+      "raw": "13.3",
+      "factor": 1,
+      "src": "C32",
+      "quote": "MAU (millions)  18.3  14.1  17.6  13.3  12.9  13.4  13.3  11.1  (17%)"
+    },
+    {
+      "m": "pc_pu",
+      "period": "current",
+      "raw": "1.9",
+      "factor": 1,
+      "src": "C32",
+      "quote": "PU (millions)  3.1  2.6  2.9  1.9  2.4  2.6  2.6  1.9  3%"
+    },
+    {
+      "m": "pc_pu",
+      "period": "prior",
+      "raw": "1.9",
+      "factor": 1,
+      "src": "C32",
+      "quote": "PU (millions)  3.1  2.6  2.9  1.9  2.4  2.6  2.6  1.9  3%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "current",
+      "raw": "17.5%",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Pay Rate  17.0%  18.5%  16.2%  14.2%  18.6%  19.7%  19.9%  17.5%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "prior",
+      "raw": "14.2%",
+      "factor": 1,
+      "src": "C32",
+      "quote": "Pay Rate  17.0%  18.5%  16.2%  14.2%  18.6%  19.7%  19.9%  17.5%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "current",
+      "raw": "10,732",
+      "factor": 1,
+      "src": "C32",
+      "quote": "ARPPU (as-reported)  12,545  9,279  11,939  9,942  16,137  12,472  13,705  10,732  8%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "prior",
+      "raw": "9,942",
+      "factor": 1,
+      "src": "C32",
+      "quote": "ARPPU (as-reported)  12,545  9,279  11,939  9,942  16,137  12,472  13,705  10,732  8%"
+    },
+    {
+      "m": "arc_raiders_units",
+      "period": "current",
+      "raw": "14",
+      "factor": 1,
+      "src": "B3",
+      "quote": "And as we post this letter, with 15 weeks in the market, ARC Raiders has reached\n\ntotal unit sales of 14 million and continues to grow at a rate that defies the standard"
+    }
+  ],
+  "missing": [
+    "gross_profit",
+    "profit",
+    "seg_rev_na",
+    "seg_rev_europe",
+    "seg_op_japan",
+    "seg_op_korea",
+    "seg_op_china",
+    "seg_op_na",
+    "seg_op_europe",
+    "seg_op_other",
+    "maple_franchise_yoy",
+    "dave_diver_units",
+    "total_assets",
+    "total_liabilities",
+    "total_equity",
+    "cash",
+    "equity_ratio"
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "232,377",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net sales  203,842  232,377"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "203,842",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net sales  203,842  232,377"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "157,404",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Cost of sales  149,862  157,404"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "149,862",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Cost of sales  149,862  157,404"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "74,973",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Gross profit  53,979  74,973"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "53,979",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Gross profit  53,979  74,973"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "51,578",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Selling, general and administrative expenses  45,678  51,578"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "45,678",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Selling, general and administrative expenses  45,678  51,578"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "23,395",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Operating income  8,301  23,395"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "8,301",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Operating income  8,301  23,395"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "24,212",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Ordinary income  8,806  24,212"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "8,806",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Ordinary income  8,806  24,212"
+    },
+    {
+      "m": "extra_gain",
+      "period": "current",
+      "raw": "0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total extraordinary gain  1,711  0"
+    },
+    {
+      "m": "extra_gain",
+      "period": "prior",
+      "raw": "1,711",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total extraordinary gain  1,711  0"
+    },
+    {
+      "m": "extra_loss",
+      "period": "current",
+      "raw": "229",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total extraordinary loss  1,312  229"
+    },
+    {
+      "m": "extra_loss",
+      "period": "prior",
+      "raw": "1,312",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total extraordinary loss  1,312  229"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "23,982",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income before income taxes  9,206  23,982"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "9,206",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income before income taxes  9,206  23,982"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "8,000",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total income tax  3,210  8,000"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "3,210",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total income tax  3,210  8,000"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "15,982",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income  5,995  15,982"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "5,995",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income  5,995  15,982"
+    },
+    {
+      "m": "nci_profit",
+      "period": "current",
+      "raw": "3,519",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income attributable to non-controlling interests  923  3,519"
+    },
+    {
+      "m": "nci_profit",
+      "period": "prior",
+      "raw": "923",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income attributable to non-controlling interests  923  3,519"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "12,462",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income attributable to owners of the parent  5,071  12,462"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "5,071",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income attributable to owners of the parent  5,071  12,462"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "current",
+      "raw": "62,617",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total  62,617  114,642  64,722  209  242,191  (9,813)  232,377"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "prior",
+      "raw": "55,638",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total  55,638  117,792  38,247  465  212,143  (8,300)  203,842"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "current",
+      "raw": "114,642",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total  62,617  114,642  64,722  209  242,191  (9,813)  232,377"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "prior",
+      "raw": "117,792",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total  55,638  117,792  38,247  465  212,143  (8,300)  203,842"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "current",
+      "raw": "64,722",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total  62,617  114,642  64,722  209  242,191  (9,813)  232,377"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "prior",
+      "raw": "38,247",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total  55,638  117,792  38,247  465  212,143  (8,300)  203,842"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "current",
+      "raw": "209",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total  62,617  114,642  64,722  209  242,191  (9,813)  232,377"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "prior",
+      "raw": "465",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total  55,638  117,792  38,247  465  212,143  (8,300)  203,842"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "current",
+      "raw": "4,900",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Segment income  4,900  4,379  17,675  (552)  26,403  (3,008)  23,395(loss)"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "prior",
+      "raw": "1,416",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Segment income  1,416  6,012  3,352  85  10,867  (2,566)  8,301(loss)"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "current",
+      "raw": "4,379",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Segment income  4,900  4,379  17,675  (552)  26,403  (3,008)  23,395(loss)"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "prior",
+      "raw": "6,012",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Segment income  1,416  6,012  3,352  85  10,867  (2,566)  8,301(loss)"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "current",
+      "raw": "17,675",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Segment income  4,900  4,379  17,675  (552)  26,403  (3,008)  23,395(loss)"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "prior",
+      "raw": "3,352",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Segment income  1,416  6,012  3,352  85  10,867  (2,566)  8,301(loss)"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "current",
+      "raw": "(552)",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Segment income  4,900  4,379  17,675  (552)  26,403  (3,008)  23,395(loss)"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "prior",
+      "raw": "85",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Segment income  1,416  6,012  3,352  85  10,867  (2,566)  8,301(loss)"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "current",
+      "raw": "(3,008)",
+      "factor": -1,
+      "src": "A9",
+      "quote": "Segment income  4,900  4,379  17,675  (552)  26,403  (3,008)  23,395(loss)"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "prior",
+      "raw": "(2,566)",
+      "factor": -1,
+      "src": "A8",
+      "quote": "Segment income  1,416  6,012  3,352  85  10,867  (2,566)  8,301(loss)"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "524,692",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Total assets  524,692  521,241  0.7%  557,162  -5.8%"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "356,539",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Current assets  356,539  367,429  -3.0%  390,215  -8.6%"
+    },
+    {
+      "m": "cash_deposits",
+      "period": "current",
+      "raw": "189,158",
+      "factor": 1,
+      "src": "B11",
+      "quote": "(Cash deposits)  189,158  205,583  -8.0%  229,849  -17.7%"
+    },
+    {
+      "m": "fixed_assets",
+      "period": "current",
+      "raw": "168,117",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Fixed assets  168,117  153,766  9.3%  166,908  0.7%"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "152,722",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Current liabilities  152,722  173,182  -11.8%  177,791  -14.1%"
+    },
+    {
+      "m": "fixed_liab",
+      "period": "current",
+      "raw": "104,485",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Fixed liabilities  104,485  99,787  4.7%  103,689  0.8%"
+    },
+    {
+      "m": "sh_equity",
+      "period": "current",
+      "raw": "170,151",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Shareholders' equity  170,151  139,260  22.2%  166,285  2.3%"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "267,484",
+      "factor": 1,
+      "src": "B11",
+      "quote": "Net Assets  267,484  248,271  7.7%  275,681  -3.0%"
+    },
+    {
+      "m": "depreciation",
+      "period": "current",
+      "raw": "2,842",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Depreciation  1,935  2,842"
+    },
+    {
+      "m": "depreciation",
+      "period": "prior",
+      "raw": "1,935",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Depreciation  1,935  2,842"
+    }
+  ],
+  "missing": [
+    "special_incentive",
+    "cfo",
+    "cfi",
+    "cff",
+    "cash_end",
+    "capex_ppe",
+    "capex_intangible",
+    "shares_issued",
+    "avg_shares"
+  ]
+}

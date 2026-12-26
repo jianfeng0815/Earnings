@@ -1,0 +1,511 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "12,156",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "REVENUE  12,156  17,866  42,469  39,010  50,661"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "17,866",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "REVENUE  12,156  17,866  42,469  39,010  50,661"
+    },
+    {
+      "m": "rev_yoy",
+      "period": "current",
+      "raw": "-32.0%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Growth in revenue, %  -32.0%  128.6%  8.9%  65.1%  49.3%"
+    },
+    {
+      "m": "rev_yoy",
+      "period": "prior",
+      "raw": "128.6%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Growth in revenue, %  -32.0%  128.6%  8.9%  65.1%  49.3%"
+    },
+    {
+      "m": "rev_dev_fees",
+      "period": "current",
+      "raw": "6,115",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Development fees  6,115  17,028  24,261  35,425  45,609"
+    },
+    {
+      "m": "rev_dev_fees",
+      "period": "prior",
+      "raw": "17,028",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Development fees  6,115  17,028  24,261  35,425  45,609"
+    },
+    {
+      "m": "rev_game_sales_royalties",
+      "period": "current",
+      "raw": "6,041",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Game sales and royalties  6,041  839  18,208  3,585  5,052"
+    },
+    {
+      "m": "rev_game_sales_royalties",
+      "period": "prior",
+      "raw": "839",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Game sales and royalties  6,041  839  18,208  3,585  5,052"
+    },
+    {
+      "m": "other_op_income",
+      "period": "current",
+      "raw": "0",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Other operating income  0  1  0  2  2"
+    },
+    {
+      "m": "other_op_income",
+      "period": "prior",
+      "raw": "1",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Other operating income  0  1  0  2  2"
+    },
+    {
+      "m": "materials_services",
+      "period": "current",
+      "raw": "-3,010",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Materials and services  -3,010  -4,312  -9,230  -12,340  -16,557"
+    },
+    {
+      "m": "materials_services",
+      "period": "prior",
+      "raw": "-4,312",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Materials and services  -3,010  -4,312  -9,230  -12,340  -16,557"
+    },
+    {
+      "m": "personnel_exp",
+      "period": "current",
+      "raw": "-5,842",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Personnel expenses  -5,842  -5,359  -18,307  -18,469  -24,672"
+    },
+    {
+      "m": "personnel_exp",
+      "period": "prior",
+      "raw": "-5,359",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Personnel expenses  -5,842  -5,359  -18,307  -18,469  -24,672"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "-17,113",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Depreciation and impairment  -17,113  -4,242  -23,068  -5,972  -6,791"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "-4,242",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Depreciation and impairment  -17,113  -4,242  -23,068  -5,972  -6,791"
+    },
+    {
+      "m": "other_opex",
+      "period": "current",
+      "raw": "-2,615",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Other operating expenses  -2,615  -1,557  -7,453  -5,121  -6,922"
+    },
+    {
+      "m": "other_opex",
+      "period": "prior",
+      "raw": "-1,557",
+      "factor": -0.001,
+      "src": "A14",
+      "quote": "Other operating expenses  -2,615  -1,557  -7,453  -5,121  -6,922"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "0.7",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA  0.7  6.6  7.5  3.1  2.5"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "6.6",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA  0.7  6.6  7.5  3.1  2.5"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "current",
+      "raw": "5.7%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA, % of revenue  5.7%  37.2%  17.6%  7.9%  5.0%"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "prior",
+      "raw": "37.2%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA, % of revenue  5.7%  37.2%  17.6%  7.9%  5.0%"
+    },
+    {
+      "m": "ebit",
+      "period": "current",
+      "raw": "-16,424",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "OPERATING PROFIT (LOSS)  -16,424  2,398  -15,589  -2,890  -4,280"
+    },
+    {
+      "m": "ebit",
+      "period": "prior",
+      "raw": "2,398",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "OPERATING PROFIT (LOSS)  -16,424  2,398  -15,589  -2,890  -4,280"
+    },
+    {
+      "m": "ebit_margin",
+      "period": "current",
+      "raw": "-135.1%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit, % of revenue  -135.1%  13.4%  -36.7%  -7.4%  -8.4%"
+    },
+    {
+      "m": "ebit_margin",
+      "period": "prior",
+      "raw": "13.4%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit, % of revenue  -135.1%  13.4%  -36.7%  -7.4%  -8.4%"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "-16,696",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "PROFIT (LOSS) BEFORE\n INCOME TAXES  -16,696  2,447  -16,157  -2,461  -3,820"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "2,447",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "PROFIT (LOSS) BEFORE\n INCOME TAXES  -16,696  2,447  -16,157  -2,461  -3,820"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "3,242",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Income tax  3,242  -570  2,725  126  224"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "-570",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Income tax  3,242  -570  2,725  126  224"
+    },
+    {
+      "m": "net_income",
+      "period": "current",
+      "raw": "-13,454",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "PROFIT (LOSS) FOR THE\n FINANCIAL YEAR  -13,454  1,877  -13,431  -2,335  -3,596"
+    },
+    {
+      "m": "net_income",
+      "period": "prior",
+      "raw": "1,877",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "PROFIT (LOSS) FOR THE\n FINANCIAL YEAR  -13,454  1,877  -13,431  -2,335  -3,596"
+    },
+    {
+      "m": "cfo",
+      "period": "current",
+      "raw": "11.3",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash flow from operations  11.3  8.0  7.8  13.5  11.0"
+    },
+    {
+      "m": "cfo",
+      "period": "prior",
+      "raw": "8.0",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash flow from operations  11.3  8.0  7.8  13.5  11.0"
+    },
+    {
+      "m": "cfi",
+      "period": "current",
+      "raw": "-2.2",
+      "factor": 1,
+      "src": "A8",
+      "quote": "In July‒September 2025, Remedy’s cash flow from investing activities amounted to\nEUR -2.2 (-8.9) million and cash flow from financing activities amounted to EUR -0.4 (-\n0.3) million."
+    },
+    {
+      "m": "cfi",
+      "period": "prior",
+      "raw": "-8.9",
+      "factor": 1,
+      "src": "A8",
+      "quote": "In July‒September 2025, Remedy’s cash flow from investing activities amounted to\nEUR -2.2 (-8.9) million and cash flow from financing activities amounted to EUR -0.4 (-\n0.3) million."
+    },
+    {
+      "m": "cff",
+      "period": "current",
+      "raw": "-0.4",
+      "factor": 1,
+      "src": "A8",
+      "quote": "In July‒September 2025, Remedy’s cash flow from investing activities amounted to\nEUR -2.2 (-8.9) million and cash flow from financing activities amounted to EUR -0.4 (-\n0.3) million."
+    },
+    {
+      "m": "cff",
+      "period": "prior",
+      "raw": "0.3",
+      "factor": -1,
+      "src": "A8",
+      "quote": "In July‒September 2025, Remedy’s cash flow from investing activities amounted to\nEUR -2.2 (-8.9) million and cash flow from financing activities amounted to EUR -0.4 (-\n0.3) million."
+    },
+    {
+      "m": "capex",
+      "period": "current",
+      "raw": "2.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Capital expenditures  2.2  1.9  11.4  24.9*  26.6*"
+    },
+    {
+      "m": "capex",
+      "period": "prior",
+      "raw": "1.9",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Capital expenditures  2.2  1.9  11.4  24.9*  26.6*"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "87,975",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "TOTAL ASSETS  87,975  87,196  99,333"
+    },
+    {
+      "m": "total_assets",
+      "period": "prior",
+      "raw": "87,196",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "TOTAL ASSETS  87,975  87,196  99,333"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "18,811",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "Cash and cash equivalents  18,811  21,173  20,996"
+    },
+    {
+      "m": "cash",
+      "period": "prior",
+      "raw": "21,173",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "Cash and cash equivalents  18,811  21,173  20,996"
+    },
+    {
+      "m": "cash_liquid_inv",
+      "period": "current",
+      "raw": "36.5",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash and liquid investments  36.5  28.2  36.5  28.2  41.1"
+    },
+    {
+      "m": "cash_liquid_inv",
+      "period": "prior",
+      "raw": "28.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash and liquid investments  36.5  28.2  36.5  28.2  41.1"
+    },
+    {
+      "m": "net_cash",
+      "period": "current",
+      "raw": "19.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net cash  19.2  24.4  19.2  24.4  25.3"
+    },
+    {
+      "m": "net_cash",
+      "period": "prior",
+      "raw": "24.4",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net cash  19.2  24.4  19.2  24.4  25.3"
+    },
+    {
+      "m": "receivables",
+      "period": "current",
+      "raw": "8,360",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "Trade and other receivables  8,360  5,248  6,237"
+    },
+    {
+      "m": "receivables",
+      "period": "prior",
+      "raw": "5,248",
+      "factor": 0.001,
+      "src": "A15",
+      "quote": "Trade and other receivables  8,360  5,248  6,237"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "68.9%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Equity ratio, %  68.9%  79.8%  68.9%  79.8%  70.9%"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "prior",
+      "raw": "79.8%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Equity ratio, %  68.9%  79.8%  68.9%  79.8%  70.9%"
+    },
+    {
+      "m": "net_gearing",
+      "period": "current",
+      "raw": "-34.0%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net gearing, %  -34.0%  -36.1%  -34.0%  -36.1%  -36.9%"
+    },
+    {
+      "m": "net_gearing",
+      "period": "prior",
+      "raw": "-36.1%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net gearing, %  -34.0%  -36.1%  -34.0%  -36.1%  -36.9%"
+    },
+    {
+      "m": "capdev_balance",
+      "period": "current",
+      "raw": "19,726",
+      "factor": 0.001,
+      "src": "A20",
+      "quote": "Carrying amount on September 30  19,726  24,888  7,905  13,517  27,631  38,405"
+    },
+    {
+      "m": "capdev_balance",
+      "period": "prior",
+      "raw": "24,888",
+      "factor": 0.001,
+      "src": "A20",
+      "quote": "Carrying amount on September 30  19,726  24,888  7,905  13,517  27,631  38,405"
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "391",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Headcount at the end of period  391  363  391  363  367"
+    },
+    {
+      "m": "headcount",
+      "period": "prior",
+      "raw": "363",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Headcount at the end of period  391  363  391  363  367"
+    },
+    {
+      "m": "fte_avg",
+      "period": "current",
+      "raw": "377",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Average number of personnel\n  377  354  370  350  351\n during review period (FTE)"
+    },
+    {
+      "m": "fte_avg",
+      "period": "prior",
+      "raw": "354",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Average number of personnel\n  377  354  370  350  351\n during review period (FTE)"
+    },
+    {
+      "m": "shares_end",
+      "period": "current",
+      "raw": "13,640,451",
+      "factor": 1e-06,
+      "src": "A3",
+      "quote": "Number of shares at the end of\n  13,640,451  13,569,151  13,640,451  13,569,151  13,574,151\n period"
+    },
+    {
+      "m": "shares_end",
+      "period": "prior",
+      "raw": "13,569,151",
+      "factor": 1e-06,
+      "src": "A3",
+      "quote": "Number of shares at the end of\n  13,640,451  13,569,151  13,640,451  13,569,151  13,574,151\n period"
+    }
+  ],
+  "missing": [
+    "net_cash_flow",
+    "capdev_payments",
+    "payables",
+    "convertible_bonds",
+    "total_liabilities",
+    "total_equity",
+    "cr_units_sold",
+    "cr_wishlists",
+    "cr_metacritic"
+  ]
+}

@@ -1,0 +1,5 @@
+DONE square_2026Q3_facts {'usage': {'input_tokens': 10942, 'output_tokens': 32875}, 'quote_failures': 0, 'items': 38}
+attempt 0 {'slug': 'square', 'quarter': '2026Q3', 'task': 'facts', 'state': 'ok', 'attempt': 0} catalog []
+DONE square_2026Q3_facts {'usage': {'input_tokens': 10430, 'output_tokens': 48478, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 39}
+attempt 1 {'slug': 'square', 'quarter': '2026Q3', 'task': 'facts', 'state': 'ok', 'attempt': 0} catalog [{'m': 'units_catalog', 'period': 'prior', 'raw': '848', 'factor': 0.01, 'src': 'E9', 'quote': '  Catalog Title Unit Sales\n\n  1,300  1,259\n\n\n  1,100\n\n\n  900  848\n  794\n\n  700  655\n\n\n  500\n  FY2024/3 1H  FY2025/3 1H  FY2026/3 1H  FY2027/3 1H\n  (10,000 units)  Current Medium-Term Business Plan Period'}]
+DONE

@@ -1,247 +1,5 @@
 [
   {
-    "m": "rev_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "134,914",
-    "factor": 1.0,
-    "value": 134914.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Revenue  130,868  134,914"
-  },
-  {
-    "m": "cogs_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(70,825)",
-    "factor": 1.0,
-    "value": -70825.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Cost of sales  (64,931)  (70,825)"
-  },
-  {
-    "m": "gp_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "64,089",
-    "factor": 1.0,
-    "value": 64089.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Gross profit  65,937  64,089"
-  },
-  {
-    "m": "sga_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(59,957)",
-    "factor": 1.0,
-    "value": -59957.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Selling, general and administrative expenses  (57,220)  (59,957)"
-  },
-  {
-    "m": "op_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "4,202",
-    "factor": 1.0,
-    "value": 4202.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Operating profit  11,462  4,202"
-  },
-  {
-    "m": "fin_inc_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "7,805",
-    "factor": 1.0,
-    "value": 7805.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Finance income  5,195  7,805"
-  },
-  {
-    "m": "fin_cost_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(182)",
-    "factor": 1.0,
-    "value": -182.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Finance costs  (1,463)  (182)"
-  },
-  {
-    "m": "equity_inc_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "1,770",
-    "factor": 1.0,
-    "value": 1770.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Share of profit (loss) of associates accounted for using  14,226  1,770  the equity method"
-  },
-  {
-    "m": "pbt_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "13,595",
-    "factor": 1.0,
-    "value": 13595.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Profit before tax  29,419  13,595"
-  },
-  {
-    "m": "tax_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(4,934)",
-    "factor": 1.0,
-    "value": -4934.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Income tax expense  1,232  (4,934)"
-  },
-  {
-    "m": "np_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "8,661",
-    "factor": 1.0,
-    "value": 8661.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Profit for the period  30,651  8,661"
-  },
-  {
-    "m": "np_parent_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "8,857",
-    "factor": 1.0,
-    "value": 8857.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 25,
-    "quote": "  Owners of the parent  30,532  8,857"
-  },
-  {
-    "m": "seg_game_rev",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "64,006",
-    "factor": 1.0,
-    "value": 64006.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "  Total  64,006  40,106  20,958  6,985  2,928  (69)  134,914"
-  },
-  {
-    "m": "seg_game_op",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "9,582",
-    "factor": 1.0,
-    "value": 9582.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "Segment profit (loss)*1  9,582  (572)  (23)  (2,202)  (882)  (1,772)  4,131"
-  },
-  {
-    "m": "seg_live_rev",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "40,106",
-    "factor": 1.0,
-    "value": 40106.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "  Total  64,006  40,106  20,958  6,985  2,928  (69)  134,914"
-  },
-  {
-    "m": "seg_live_op",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(572)",
-    "factor": 1.0,
-    "value": -572.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "Segment profit (loss)*1  9,582  (572)  (23)  (2,202)  (882)  (1,772)  4,131"
-  },
-  {
-    "m": "seg_sports_rev",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "20,958",
-    "factor": 1.0,
-    "value": 20958.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "  Total  64,006  40,106  20,958  6,985  2,928  (69)  134,914"
-  },
-  {
-    "m": "seg_sports_op",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(23)",
-    "factor": 1.0,
-    "value": -23.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "Segment profit (loss)*1  9,582  (572)  (23)  (2,202)  (882)  (1,772)  4,131"
-  },
-  {
-    "m": "seg_health_rev",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "6,985",
-    "factor": 1.0,
-    "value": 6985.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "  Total  64,006  40,106  20,958  6,985  2,928  (69)  134,914"
-  },
-  {
-    "m": "seg_health_op",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(2,202)",
-    "factor": 1.0,
-    "value": -2202.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "Segment profit (loss)*1  9,582  (572)  (23)  (2,202)  (882)  (1,772)  4,131"
-  },
-  {
-    "m": "seg_new_rev",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "2,928",
-    "factor": 1.0,
-    "value": 2928.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "  Total  64,006  40,106  20,958  6,985  2,928  (69)  134,914"
-  },
-  {
-    "m": "seg_new_op",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "(882)",
-    "factor": 1.0,
-    "value": -882.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 31,
-    "quote": "Segment profit (loss)*1  9,582  (572)  (23)  (2,202)  (882)  (1,772)  4,131"
-  },
-  {
     "m": "cash",
     "q": "2023Q1",
     "kind": "Q",
@@ -249,8 +7,8 @@
     "factor": 1.0,
     "value": 97732.0,
     "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 8,
-    "quote": "  Cash and cash equivalents (collectively, “cash”) at the end of the fiscal year ended March 31, 2023 increased\n  by ¥19,436 million to ¥97,732 million compared to the end of the previous fiscal year."
+    "page": 23,
+    "quote": "  (Millions of yen)\n  As of  As of\n  March 31, 2022  March 31, 2023\n  Assets\n\n  Current assets\n\n  Cash and cash equivalents  78,296  97,732"
   },
   {
     "m": "total_assets",
@@ -261,7 +19,7 @@
     "value": 348942.0,
     "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
     "page": 8,
-    "quote": "  Total assets at the end of the fiscal year ended March 31, 2023 were ¥348,942 million, an increase of ¥8,373\n  million compared to the end of the previous fiscal year."
+    "quote": "  Total assets at the end of the fiscal year ended March 31, 2023 were ¥348,942\n  million"
   },
   {
     "m": "total_liab",
@@ -272,7 +30,7 @@
     "value": 114949.0,
     "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
     "page": 8,
-    "quote": "  Total liabilities at the end of the fiscal year ended March 31, 2023 amounted to ¥114,949 million, an\n  increase of ¥19,286 million compared to the end of the previous fiscal year."
+    "quote": "  Total liabilities at the end of the fiscal year ended March 31, 2023 amounted to ¥114,949 million"
   },
   {
     "m": "total_equity",
@@ -283,17 +41,6 @@
     "value": 233993.0,
     "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
     "page": 8,
-    "quote": "  Total equity at the end of the fiscal year ended March 31, 2023 was ¥233,993 million, representing a\n  decrease of ¥10,914 million compared to the end of the previous fiscal year."
-  },
-  {
-    "m": "cfo_h1",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "10,808",
-    "factor": 1.0,
-    "value": 10808.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 28,
-    "quote": "  Net cash flows from (used in) operating activities  18,375  10,808"
+    "quote": "  Total equity at the end of the fiscal year ended March 31, 2023 was ¥233,993 million"
   }
 ]

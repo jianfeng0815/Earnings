@@ -1,7 +1,7 @@
 {
   "slug": "dena",
   "quarter": "2025Q2",
-  "facts": 36,
+  "facts": 62,
   "info": 8,
   "metrics": 42,
   "auto_metrics": false,
@@ -15,15 +15,14 @@
   ],
   "usage": {
     "facts": {
-      "input_tokens": 11016,
-      "output_tokens": 27863,
-      "cache_read_input_tokens": 256
+      "input_tokens": 10760,
+      "output_tokens": 32595,
+      "cache_read_input_tokens": 512
     },
     "info": {
       "input_tokens": 5755,
       "output_tokens": 24309,
       "cache_read_input_tokens": 640
     }
-  },
-  "applied": true
+  }
 }

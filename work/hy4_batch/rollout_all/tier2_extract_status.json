@@ -2,403 +2,405 @@
   "pending": 56,
   "done": 56,
   "states": {
-    "ok": 54,
-    "gate_failed": 2
+    "ok": 53,
+    "gate_failed": 2,
+    "error": 1
   },
   "results": [
     {
-      "slug": "gbits",
-      "quarter": "2025Q3",
+      "slug": "century",
+      "quarter": "2026Q1",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "century",
-      "quarter": "2025Q3",
+      "quarter": "2026Q1",
       "task": "info",
       "state": "ok",
       "attempt": 1
     },
     {
       "slug": "gbits",
-      "quarter": "2025Q3",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q1",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "perfect",
-      "quarter": "2025Q3",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q1",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "perfect",
-      "quarter": "2025Q3",
+      "slug": "bilibili",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 2
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 2
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "century",
-      "quarter": "2025Q3",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "gate_failed",
       "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "bilibili",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
       "slug": "square",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "square",
-      "quarter": "2025Q3",
+      "quarter": "2026Q2",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "segasammy",
-      "quarter": "2025Q3",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "ok",
       "attempt": 0
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
     },
     {
       "slug": "segasammy",
-      "quarter": "2025Q3",
+      "quarter": "2026Q2",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "ncsoft",
-      "quarter": "2025Q3",
+      "slug": "square",
+      "quarter": "2026Q2",
       "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "sea",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "ncsoft",
-      "quarter": "2025Q3",
-      "task": "info",
       "state": "gate_failed",
       "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "sea",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "shiftup",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "shiftup",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "century",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "century",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gbits",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gbits",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "perfect",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "perfect",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "segasammy",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "square",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "square",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "segasammy",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
       "slug": "ncsoft",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "ncsoft",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "netmarble",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "sea",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "sea",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q2",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "cdprojekt",
-      "quarter": "2025Q4",
-      "task": "facts",
+      "quarter": "2026Q2",
+      "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "cdprojekt",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q2",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "shiftup",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "shiftup",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "kakaogames",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q2",
       "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q2",
+      "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "kakaogames",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q4",
+      "quarter": "2026Q2",
       "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
+      "state": "error",
+      "reason": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=15721): Read timed out. (read timeout=240)",
+      "attempt": 2
     }
   ]
 }

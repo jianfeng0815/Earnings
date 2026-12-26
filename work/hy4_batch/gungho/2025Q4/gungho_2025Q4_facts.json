@@ -1,0 +1,217 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "196",
+      "factor": 100,
+      "src": "C22",
+      "quote": "Unit: 100 Million of Yen\n\n  Net Sales  Operating Profit\n  279.1  271.1  268.1  257.3  237.7  230  228.2  196\n\n\n  62.6  59.4  36.1  28.3  21.8  16.6  8.4  -8.1\n\n  2024.1Q  2024.2Q  2024.3Q  2024.4Q  2025.1Q  2025.2Q  2025.3Q  2025.4Q"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "257.3",
+      "factor": 100,
+      "src": "C22",
+      "quote": "Unit: 100 Million of Yen\n\n  Net Sales  Operating Profit\n  279.1  271.1  268.1  257.3  237.7  230  228.2  196\n\n\n  62.6  59.4  36.1  28.3  21.8  16.6  8.4  -8.1\n\n  2024.1Q  2024.2Q  2024.3Q  2024.4Q  2025.1Q  2025.2Q  2025.3Q  2025.4Q"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "-8.1",
+      "factor": 100,
+      "src": "C22",
+      "quote": "Unit: 100 Million of Yen\n\n  Net Sales  Operating Profit\n  279.1  271.1  268.1  257.3  237.7  230  228.2  196\n\n\n  62.6  59.4  36.1  28.3  21.8  16.6  8.4  -8.1\n\n  2024.1Q  2024.2Q  2024.3Q  2024.4Q  2025.1Q  2025.2Q  2025.3Q  2025.4Q"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "28.3",
+      "factor": 100,
+      "src": "C22",
+      "quote": "Unit: 100 Million of Yen\n\n  Net Sales  Operating Profit\n  279.1  271.1  268.1  257.3  237.7  230  228.2  196\n\n\n  62.6  59.4  36.1  28.3  21.8  16.6  8.4  -8.1\n\n  2024.1Q  2024.2Q  2024.3Q  2024.4Q  2025.1Q  2025.2Q  2025.3Q  2025.4Q"
+    },
+    {
+      "m": "rev_gravity",
+      "period": "current",
+      "raw": "11893",
+      "factor": 1,
+      "src": "C23",
+      "quote": "  Units: Millions of Yen  Excluding Gravity  Gravity  Consolidated Sales Transition\n 40,000  36,948\n\n  33,033 35,000\n  30,722  30,177  27,918 30,000  27,466  27,116  26,812  24,550  25,836\n  25,736  23,954  23,775  17,588  22,828  23,007 25,000  22,680  19,022\n  16,501\n  19,646  9,926  15,823  13,532 20,000  7,731  13,540  12,827  9,243  17,070  13,536  13,732  14,373 15,000\n  11,893\n\n 10,000  15,909  14,385\n  16,223  15,444  12,909  13,576  13,437  14,221  10,239  5,000  12,398  11,642  9,096  8,634  9,742  7,752  11,154\n  0\n  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q\n  2022  2023  2024  2025"
+    },
+    {
+      "m": "rev_gravity",
+      "period": "prior",
+      "raw": "12827",
+      "factor": 1,
+      "src": "C23",
+      "quote": "  Units: Millions of Yen  Excluding Gravity  Gravity  Consolidated Sales Transition\n 40,000  36,948\n\n  33,033 35,000\n  30,722  30,177  27,918 30,000  27,466  27,116  26,812  24,550  25,836\n  25,736  23,954  23,775  17,588  22,828  23,007 25,000  22,680  19,022\n  16,501\n  19,646  9,926  15,823  13,532 20,000  7,731  13,540  12,827  9,243  17,070  13,536  13,732  14,373 15,000\n  11,893\n\n 10,000  15,909  14,385\n  16,223  15,444  12,909  13,576  13,437  14,221  10,239  5,000  12,398  11,642  9,096  8,634  9,742  7,752  11,154\n  0\n  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q\n  2022  2023  2024  2025"
+    },
+    {
+      "m": "rev_ex_gravity",
+      "period": "current",
+      "raw": "7752",
+      "factor": 1,
+      "src": "C23",
+      "quote": "  Units: Millions of Yen  Excluding Gravity  Gravity  Consolidated Sales Transition\n 40,000  36,948\n\n  33,033 35,000\n  30,722  30,177  27,918 30,000  27,466  27,116  26,812  24,550  25,836\n  25,736  23,954  23,775  17,588  22,828  23,007 25,000  22,680  19,022\n  16,501\n  19,646  9,926  15,823  13,532 20,000  7,731  13,540  12,827  9,243  17,070  13,536  13,732  14,373 15,000\n  11,893\n\n 10,000  15,909  14,385\n  16,223  15,444  12,909  13,576  13,437  14,221  10,239  5,000  12,398  11,642  9,096  8,634  9,742  7,752  11,154\n  0\n  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q\n  2022  2023  2024  2025"
+    },
+    {
+      "m": "rev_ex_gravity",
+      "period": "prior",
+      "raw": "12909",
+      "factor": 1,
+      "src": "C23",
+      "quote": "  Units: Millions of Yen  Excluding Gravity  Gravity  Consolidated Sales Transition\n 40,000  36,948\n\n  33,033 35,000\n  30,722  30,177  27,918 30,000  27,466  27,116  26,812  24,550  25,836\n  25,736  23,954  23,775  17,588  22,828  23,007 25,000  22,680  19,022\n  16,501\n  19,646  9,926  15,823  13,532 20,000  7,731  13,540  12,827  9,243  17,070  13,536  13,732  14,373 15,000\n  11,893\n\n 10,000  15,909  14,385\n  16,223  15,444  12,909  13,576  13,437  14,221  10,239  5,000  12,398  11,642  9,096  8,634  9,742  7,752  11,154\n  0\n  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q\n  2022  2023  2024  2025"
+    },
+    {
+      "m": "overseas_ratio",
+      "period": "current",
+      "raw": "66％",
+      "factor": 1,
+      "src": "C7",
+      "quote": "  the net sales especially in  FY2025  North America and Europe\n  by launching new titles  Overseas Net Sales Ratio: 66％"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "130474",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Cash and deposits  99,598  130,474"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "10130",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Accounts receivable - trade, and contract\n  13,515  10,130\n  assets"
+    },
+    {
+      "m": "securities",
+      "period": "current",
+      "raw": "5775",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Securities  5,018  5,775"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "153750",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Total current assets  120,875  153,750"
+    },
+    {
+      "m": "invest_other",
+      "period": "current",
+      "raw": "13743",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Total investments and other assets  52,513  13,743"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "169474",
+      "factor": 1,
+      "src": "B9",
+      "quote": "  Total assets  175,464  169,474"
+    },
+    {
+      "m": "ap",
+      "period": "current",
+      "raw": "5817",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Accounts payable - trade  5,861  5,817"
+    },
+    {
+      "m": "tax_payable",
+      "period": "current",
+      "raw": "592",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Income taxes payable  2,989  592"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "15368",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Total current liabilities  19,453  15,368"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "18141",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Total liabilities  21,929  18,141"
+    },
+    {
+      "m": "nci",
+      "period": "current",
+      "raw": "28315",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Non-controlling interests  24,759  28,315"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "151333",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Total net assets  153,535  151,333"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "71.9",
+      "factor": 1,
+      "src": "B1",
+      "quote": "Fiscal year ended\nDecember 31,  169,474  151,333  71.9  2,242.37\n2025"
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "69161416",
+      "factor": 1,
+      "src": "B3",
+      "quote": "  1) Number of shares of common stock  Fiscal year  Fiscal year\n  outstanding at the end of the period  ended  69,161,416  shares ended  83,161,416  shares  December  December\n  (including treasury shares)  31, 2025  31, 2024"
+    },
+    {
+      "m": "treasury_shares",
+      "period": "current",
+      "raw": "14818472",
+      "factor": 1,
+      "src": "B3",
+      "quote": "  2) Number of treasury shares at the end of  ended  ended\n  14,818,472  shares  27,341,332  shares\n  the period  December  December\n  31, 2025  31, 2024"
+    }
+  ],
+  "missing": [
+    "cogs",
+    "gross_profit",
+    "sga",
+    "non_op_income",
+    "interest_income",
+    "non_op_exp",
+    "fx_loss",
+    "ordinary_profit",
+    "impairment",
+    "pbt",
+    "income_tax",
+    "profit",
+    "np_nci",
+    "np_parent",
+    "comprehensive_income",
+    "pipeline_titles",
+    "da",
+    "buyback_amt",
+    "avg_shares"
+  ]
+}

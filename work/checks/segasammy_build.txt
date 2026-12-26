@@ -196,6 +196,37 @@ WARN 仅有对照值 ('pachinko_rev', '2024Q4', 'Q') 来自 2025Q4（无本期�
 WARN 仅有对照值 ('fullgame_units', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
 WARN 仅有对照值 ('pachislot_units', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
 WARN 仅有对照值 ('pachinko_units', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+OK  对照一致 ('rev', '2025Q2', 'Q') = 81026.0 (复核于 2026Q2)
+OK  对照一致 ('cogs', '2025Q2', 'Q') = 46868.0 (复核于 2026Q2)
+OK  对照一致 ('gross_profit', '2025Q2', 'Q') = 34158.0 (复核于 2026Q2)
+OK  对照一致 ('sga', '2025Q2', 'Q') = 34677.0 (复核于 2026Q2)
+OK  对照一致 ('op_income', '2025Q2', 'Q') = -519.0 (复核于 2026Q2)
+OK  对照一致 ('ordinary_income', '2025Q2', 'Q') = -2124.0 (复核于 2026Q2)
+OK  对照一致 ('extra_loss', '2025Q2', 'Q') = 474.0 (复核于 2026Q2)
+OK  对照一致 ('pretax_income', '2025Q2', 'Q') = -2579.0 (复核于 2026Q2)
+OK  对照一致 ('income_tax', '2025Q2', 'Q') = 808.0 (复核于 2026Q2)
+OK  对照一致 ('net_income_parent', '2025Q2', 'Q') = -3387.0 (复核于 2026Q2)
+OK  对照一致 ('adj_ebitda', '2025Q2', 'Q') = 1461.0 (复核于 2026Q2)
+OK  对照一致 ('comp_income', '2025Q2', 'Q') = 2897.0 (复核于 2026Q2)
+OK  对照一致 ('ec_rev', '2025Q2', 'Q') = 67870.0 (复核于 2026Q2)
+OK  对照一致 ('ec_ord_income', '2025Q2', 'Q') = 5022.0 (复核于 2026Q2)
+OK  对照一致 ('ec_adj_ebitda', '2025Q2', 'Q') = 7983.0 (复核于 2026Q2)
+OK  对照一致 ('pp_rev', '2025Q2', 'Q') = 11076.0 (复核于 2026Q2)
+OK  对照一致 ('pp_ord_income', '2025Q2', 'Q') = -3632.0 (复核于 2026Q2)
+OK  对照一致 ('pp_adj_ebitda', '2025Q2', 'Q') = -2884.0 (复核于 2026Q2)
+OK  对照一致 ('gm_rev', '2025Q2', 'Q') = 1358.0 (复核于 2026Q2)
+OK  对照一致 ('gm_ord_income', '2025Q2', 'Q') = 180.0 (复核于 2026Q2)
+OK  对照一致 ('gm_adj_ebitda', '2025Q2', 'Q') = 102.0 (复核于 2026Q2)
+OK  对照一致 ('consumer_rev', '2025Q2', 'Q') = 44600.0 (复核于 2026Q2)
+OK  对照一致 ('animation_rev', '2025Q2', 'Q') = 7000.0 (复核于 2026Q2)
+OK  对照一致 ('amtoy_rev', '2025Q2', 'Q') = 16000.0 (复核于 2026Q2)
+OK  对照一致 ('fullgame_rev', '2025Q2', 'Q') = 11500.0 (复核于 2026Q2)
+OK  对照一致 ('f2p_rev', '2025Q2', 'Q') = 11500.0 (复核于 2026Q2)
+OK  对照一致 ('pachislot_rev', '2025Q2', 'Q') = 0.0 (复核于 2026Q2)
+OK  对照一致 ('pachinko_rev', '2025Q2', 'Q') = 7700.0 (复核于 2026Q2)
+CHK 对照不一致 ('fullgame_units', '2025Q2', 'Q'): 原报 4940.0 (2025Q2_presentation_Sega Sammy_Presentation.txt p12) vs 2026Q2 报告 4210.0 (2026Q2_presentation_Sega Sammy_Presentation.txt p11)
+OK  对照一致 ('pachislot_units', '2025Q2', 'Q') = 52.0 (复核于 2026Q2)
+OK  对照一致 ('pachinko_units', '2025Q2', 'Q') = 18596.0 (复核于 2026Q2)
 WARN 仅有对照值 ('rev', '2025Q3', 'Q') 来自 2026Q3（无本期原值）
 WARN 仅有对照值 ('op_income', '2025Q3', 'Q') 来自 2026Q3（无本期原值）
 WARN 仅有对照值 ('ordinary_income', '2025Q3', 'Q') 来自 2026Q3（无本期原值）

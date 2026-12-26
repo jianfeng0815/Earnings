@@ -1,9 +1,7 @@
 {
   "slug": "kakaogames",
   "quarter": "2025Q2",
-  "errors": [
-    "info#8: ranking / third-party list not allowed"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 28577,
@@ -17,13 +15,13 @@
     "info": {
       "input_chars": 34209,
       "usage": {
-        "input_tokens": 18247,
-        "output_tokens": 32722,
-        "cache_read_input_tokens": 640
+        "input_tokens": 71,
+        "output_tokens": 25572,
+        "cache_read_input_tokens": 18816
       },
-      "n": 8
+      "n": 7
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

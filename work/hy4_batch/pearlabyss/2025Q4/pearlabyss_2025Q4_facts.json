@@ -1,0 +1,81 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "95.5",
+      "factor": 1000,
+      "src": "B3",
+      "quote": "Q4 operating revenue posted KRW 95.5 billion"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "103.9",
+      "factor": 1000,
+      "src": "B4",
+      "quote": "Q4 operating expense posted KRW 103.9 billion, an 8% increase QoQ."
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "8.4",
+      "factor": -1000,
+      "src": "B3",
+      "quote": "operating loss and net profit loss each posted KRW 8.4 billion and KRW 14.4 billion respectively"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "raw": "14.4",
+      "factor": -1000,
+      "src": "B3",
+      "quote": "operating loss and net profit loss each posted KRW 8.4 billion and KRW 14.4 billion respectively"
+    },
+    {
+      "m": "rev_bd",
+      "period": "current",
+      "raw": "63",
+      "factor": 1000,
+      "src": "B3",
+      "quote": "quarter's Black Desert IP operating revenue posted KRW 63 billion, a 20.8% drop QoQ."
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "1,363",
+      "factor": 1,
+      "src": "B4",
+      "quote": "For your reference, Q4 head count is 1,363"
+    }
+  ],
+  "missing": [
+    "opm",
+    "fin_net",
+    "fin_inc",
+    "fin_cost",
+    "oth_inc",
+    "eq_method",
+    "pbt",
+    "tax",
+    "np_cont",
+    "np_disc",
+    "np_parent",
+    "tci",
+    "rev_guide_fy",
+    "op_guide_fy",
+    "seg_game",
+    "seg_other",
+    "rev_cd",
+    "overseas_pct",
+    "cash",
+    "st_fin",
+    "fvpl",
+    "fvoci",
+    "ar",
+    "st_debt",
+    "lt_debt",
+    "lease_liab",
+    "equity"
+  ]
+}

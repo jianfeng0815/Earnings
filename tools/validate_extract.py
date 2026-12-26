@@ -68,14 +68,16 @@ def check_quote(tag, fname, page, quote):
            "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
            "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
-    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
+    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").replace("，", ",").replace("（", "(").replace("）", ")").replace("％", "%").casefold()
     def body_ok(b):
-        # Printed columns wrap words with "-\n"; the continuous citation has
-        # no hyphen. Same cited physical page, same dict order / layout block.
+        # Printed columns wrap words with "-\n", or keep the wrap hyphen after
+        # whitespace is removed; the continuous citation has no hyphen. A
+        # hyphen belonging to the cited sentence stays in both strings.
         dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
+        wrap = lambda x: re.sub(r"(?<=[A-Za-z])-(?=[A-Za-z])", "-\n", str(x))
+        qd = flat(clean(dehy(wrap(nq))))
         for s in (b, b.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", b), dehy(b)):
-            if flat(clean(nq)) in flat(clean(s)): return True
-        if flat(clean(nq)) in flat(clean(dehy(b))): return True
+            if flat(clean(nq)) in flat(clean(s)) or qd in flat(clean(dehy(s))): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(nq)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(b)))
         return bool(q2) and q2 in b2
@@ -94,9 +96,23 @@ def check_quote(tag, fname, page, quote):
     # glyphs as apostrophes; PDF layout blocks use a different one. Apply the
     # same glyph-only normalization to the same cited physical page as the
     # sealed gate and the parts converter, never across files or pages.
-    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|NCSOFT\s+\d{4}-\dQ\s+Page\s+\d+|=?\s*==\s*PAGE\s+\d+\s*===?", "",
                              "".join(lig.get(ch, ch) for ch in x))
     if body_ok(cleanq(body)): return True
+    # norm() maps fullwidth comma/parentheses to ASCII for the quote but not
+    # for the page body. Compare both sides under the same glyph encoding so
+    # an ordinary Chinese PDF's "，" is not mistaken for a missing citation.
+    nbody = norm(body)
+    if body_ok(nbody): return True
+    # Chinese PDF annual-report tables print a whole row continuously in the
+    # PDF's dict order while the textify cache (sort=True) interleaves the
+    # columns. The sealed gate and the parts converter already accept the
+    # same pinned continuous excerpt from the cited physical page's
+    # sort=False text; apply the identical PDF-layout rule here.
+    if path and page:
+        import pymupdf as fitz
+        with fitz.open(path) as doc:
+            if page <= len(doc) and body_ok(doc[page - 1].get_text(sort=False)): return True
     # allow quote spanning into next page
     nxt = pg.get(page + 1, "") if page else ""
     if page and nq in norm(body + nxt):

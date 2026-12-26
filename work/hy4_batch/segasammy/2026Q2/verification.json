@@ -1,10 +1,7 @@
 {
   "slug": "segasammy",
   "quarter": "2026Q2",
-  "errors": [
-    "info#1: ranking / third-party list not allowed",
-    "info#2: ranking / third-party list not allowed"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 45091,
@@ -19,12 +16,12 @@
       "input_chars": 31246,
       "usage": {
         "input_tokens": 9270,
-        "output_tokens": 44681,
+        "output_tokens": 29100,
         "cache_read_input_tokens": 640
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

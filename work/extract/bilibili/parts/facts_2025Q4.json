@@ -88,7 +88,7 @@
     "value": 37.0,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
     "page": 1,
-    "quote": "profit margin was 37.0%, improving from 36.1% in the same period of 2024."
+    "quote": "Gross\nprofit margin was 37.0%, improving from 36.1% in the same period of 2024."
   },
   {
     "m": "gpm",
@@ -99,7 +99,7 @@
     "value": 36.1,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
     "page": 1,
-    "quote": "profit margin was 37.0%, improving from 36.1% in the same period of 2024.",
+    "quote": "Gross\nprofit margin was 37.0%, improving from 36.1% in the same period of 2024.",
     "restated_in": "2025Q4"
   },
   {
@@ -255,9 +255,9 @@
     "m": "other_inc",
     "q": "2024Q4",
     "kind": "Q",
-    "raw": "(61,040)",
+    "raw": "61,040",
     "factor": 0.001,
-    "value": -61.04,
+    "value": 61.04,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
     "page": 3,
     "quote": "Total other (expenses)/income, net | (61,040 | 100,693 | 4,011 | (56,226 | 83,635",
@@ -382,46 +382,46 @@
     "m": "npm",
     "q": "2025Q4",
     "kind": "Q",
-    "raw": "6.2",
+    "raw": "6.2%",
     "factor": 1.0,
     "value": 6.2,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
-    "page": 3,
-    "quote": "Net profit/(loss) margin | 1.1 | 6.1 | 6.2 | (5.1 | %) | 3.9"
+    "page": 1,
+    "quote": "Net profit\nmargin was 6.2%, improving from 1.1% in the same period of 2024."
   },
   {
     "m": "npm",
     "q": "2024Q4",
     "kind": "Q",
-    "raw": "1.1",
+    "raw": "1.1%",
     "factor": 1.0,
     "value": 1.1,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
-    "page": 3,
-    "quote": "Net profit/(loss) margin | 1.1 | 6.1 | 6.2 | (5.1 | %) | 3.9",
+    "page": 1,
+    "quote": "Net profit\nmargin was 6.2%, improving from 1.1% in the same period of 2024.",
     "restated_in": "2025Q4"
   },
   {
     "m": "adj_npm",
     "q": "2025Q4",
     "kind": "Q",
-    "raw": "10.6",
+    "raw": "10.6%",
     "factor": 1.0,
     "value": 10.6,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
-    "page": 3,
-    "quote": "Adjusted net profit/(loss) margin | 5.8 | 10.2 | 10.6 | (0.1 | %) | 8.5"
+    "page": 1,
+    "quote": "Adjusted net profit margin 1 was 10.6%, improving from 5.8% in the same period of 2024."
   },
   {
     "m": "adj_npm",
     "q": "2024Q4",
     "kind": "Q",
-    "raw": "5.8",
+    "raw": "5.8%",
     "factor": 1.0,
     "value": 5.8,
     "file": "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
-    "page": 3,
-    "quote": "Adjusted net profit/(loss) margin | 5.8 | 10.2 | 10.6 | (0.1 | %) | 8.5",
+    "page": 1,
+    "quote": "Adjusted net profit margin 1 was 10.6%, improving from 5.8% in the same period of 2024.",
     "restated_in": "2025Q4"
   },
   {
@@ -528,6 +528,18 @@
     "quote": "Average DAUs (1)(3) | 102.4 | 102.3 | 107.3 | 103.0 | 106.7 | 109.4 | 117.3 | 113.0"
   },
   {
+    "m": "dau",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "103.0",
+    "factor": 1.0,
+    "value": 103.0,
+    "file": "2025Q4_earnings_哔哩哔哩_20F.txt",
+    "page": 25,
+    "quote": "Average DAUs (1)(3) | 102.4 | 102.3 | 107.3 | 103.0 | 106.7 | 109.4 | 117.3 | 113.0",
+    "restated_in": "2025Q4"
+  },
+  {
     "m": "daily_time",
     "q": "2025Q4",
     "kind": "Q",
@@ -548,6 +560,18 @@
     "file": "2025Q4_earnings_哔哩哔哩_20F.txt",
     "page": 25,
     "quote": "Average MAUs (2)(3) | 341.5 | 335.8 | 347.8 | 339.6 | 367.6 | 362.8 | 376.2 | 366.2"
+  },
+  {
+    "m": "mau",
+    "q": "2024Q4",
+    "kind": "Q",
+    "raw": "339.6",
+    "factor": 1.0,
+    "value": 339.6,
+    "file": "2025Q4_earnings_哔哩哔哩_20F.txt",
+    "page": 25,
+    "quote": "Average MAUs (2)(3) | 341.5 | 335.8 | 347.8 | 339.6 | 367.6 | 362.8 | 376.2 | 366.2",
+    "restated_in": "2025Q4"
   },
   {
     "m": "cash",
