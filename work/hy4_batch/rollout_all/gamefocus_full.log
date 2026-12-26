@@ -1,0 +1,83 @@
+pending 149 workers 8 attempts 4
+DONE century_2024Q1_info {'usage': {'input_tokens': 3996, 'output_tokens': 1148}, 'quote_failures': 0, 'items': 0}
+{
+  "slug": "century",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14426,
+      "usage": {
+        "input_tokens": 8365,
+        "output_tokens": 22496
+      },
+      "n": 62
+    },
+    "info": {
+      "input_chars": 5596,
+      "usage": {
+        "input_tokens": 3996,
+        "output_tokens": 1148
+      },
+      "n": 0
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[1/149] century 2024Q1 ok 0 
+DONE perfect_2024Q1_info {'usage': {'input_tokens': 5786, 'output_tokens': 11425}, 'quote_failures': 0, 'items': 1}
+{
+  "slug": "perfect",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 15968,
+      "usage": {
+        "input_tokens": 9124,
+        "output_tokens": 30917
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 8841,
+      "usage": {
+        "input_tokens": 5786,
+        "output_tokens": 11425
+      },
+      "n": 1
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[2/149] perfect 2024Q1 ok 0 
+DONE bilibili_2024Q1_info {'usage': {'input_tokens': 7351, 'output_tokens': 12265}, 'quote_failures': 0, 'items': 2}
+{
+  "slug": "bilibili",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 22399,
+      "usage": {
+        "input_tokens": 6839,
+        "output_tokens": 25957
+      },
+      "n": 58
+    },
+    "info": {
+      "input_chars": 27042,
+      "usage": {
+        "input_tokens": 7351,
+        "output_tokens": 12265
+      },
+      "n": 2
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[3/149] bilibili 2024Q1 ok 0 
+DONE ncsoft_2024Q1_info {'usage': {'input_tokens': 4669, 'output_tokens': 17691}, 'quote_failures': 2, 'items': 6}

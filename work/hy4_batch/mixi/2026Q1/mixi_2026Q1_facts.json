@@ -1,0 +1,325 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "54,944",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Net Sales  44,494  54,944  +23.5%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "44,494",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Net Sales  44,494  54,944  +23.5%"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "13,213",
+      "factor": 1,
+      "src": "B5",
+      "quote": "EBITDA  11,051  13,213  +19.6%"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "11,051",
+      "factor": 1,
+      "src": "B5",
+      "quote": "EBITDA  11,051  13,213  +19.6%"
+    },
+    {
+      "m": "op_inc",
+      "period": "current",
+      "raw": "9,087",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Operating Income  9,569  9,087  (5.0%)"
+    },
+    {
+      "m": "op_inc",
+      "period": "prior",
+      "raw": "9,569",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Operating Income  9,569  9,087  (5.0%)"
+    },
+    {
+      "m": "ord_inc",
+      "period": "current",
+      "raw": "9,609",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Ordinary Income  9,776  9,609  (1.7%)"
+    },
+    {
+      "m": "ord_inc",
+      "period": "prior",
+      "raw": "9,776",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Ordinary Income  9,776  9,609  (1.7%)"
+    },
+    {
+      "m": "np_parent",
+      "period": "current",
+      "raw": "6,707",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Profit Attributable\n  to Owners of  7,185  6,707  (6.7%)\n  Parent"
+    },
+    {
+      "m": "np_parent",
+      "period": "prior",
+      "raw": "7,185",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Profit Attributable\n  to Owners of  7,185  6,707  (6.7%)\n  Parent"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "current",
+      "raw": "23,471",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Sports\n  Net Sales  11,811  23,471  +98.7%"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "prior",
+      "raw": "11,811",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Sports\n  Net Sales  11,811  23,471  +98.7%"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "current",
+      "raw": "3,169",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Sports\n  Net Sales  11,811  23,471  +98.7%\n  Segment Profit (Loss) (EBITDA)  885  3,169  +258.1%"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "prior",
+      "raw": "885",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Sports\n  Net Sales  11,811  23,471  +98.7%\n  Segment Profit (Loss) (EBITDA)  885  3,169  +258.1%"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "current",
+      "raw": "4,465",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Lifestyle\n  Net Sales  3,397  4,465  +31.4%"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "prior",
+      "raw": "3,397",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Lifestyle\n  Net Sales  3,397  4,465  +31.4%"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "current",
+      "raw": "(275)",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Lifestyle\n  Net Sales  3,397  4,465  +31.4%\n  Segment Profit (Loss) (EBITDA)  (623)  (275)  -"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "prior",
+      "raw": "(623)",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Lifestyle\n  Net Sales  3,397  4,465  +31.4%\n  Segment Profit (Loss) (EBITDA)  (623)  (275)  -"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "26,204",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Digital Entertainment\n  Net Sales  28,626  26,204  (8.5%)"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "28,626",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Digital Entertainment\n  Net Sales  28,626  26,204  (8.5%)"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "current",
+      "raw": "16,000",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Digital Entertainment\n  Net Sales  28,626  26,204  (8.5%)\n  Segment Profit (Loss) (EBITDA)  15,807  16,000  +1.2%"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "prior",
+      "raw": "15,807",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Digital Entertainment\n  Net Sales  28,626  26,204  (8.5%)\n  Segment Profit (Loss) (EBITDA)  15,807  16,000  +1.2%"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "current",
+      "raw": "803",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Investment\n  Net Sales  643  803  +25.0%"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "prior",
+      "raw": "643",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Investment\n  Net Sales  643  803  +25.0%"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "current",
+      "raw": "(382)",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Investment\n  Net Sales  643  803  +25.0%\n  Segment Profit (Loss) (EBITDA)  (604)  (382)  -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "prior",
+      "raw": "(604)",
+      "factor": 1,
+      "src": "B52",
+      "quote": "Investment\n  Net Sales  643  803  +25.0%\n  Segment Profit (Loss) (EBITDA)  (604)  (382)  -"
+    },
+    {
+      "m": "betting_rev_yoy",
+      "period": "current",
+      "raw": "126.1%",
+      "factor": 1,
+      "src": "B12",
+      "quote": "Net sales for betting businesses increased 126.1% YoY with the addition of PointsBet (an increase of 55.7% YoY\n  excluding this consolidation)"
+    },
+    {
+      "m": "tipstar_rev_yoy",
+      "period": "current",
+      "raw": "55.8%",
+      "factor": 1,
+      "src": "B12",
+      "quote": "Net sales for TIPSTAR increased by 55.8% year-on-year with continued increase"
+    },
+    {
+      "m": "inv_net_invested",
+      "period": "current",
+      "raw": "31,898",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Total Funds in Use1\n\n\n  6,831\n  4,059\n Unit: millions of yen\n  5,000\n  (5,685)  11,061  4,500\n  7,182  4,000\n  3,500\n  3,000\n  2,500\n  2,000  Estimated exchange value\n  1,500  Operational investment securities\n  1,000  30,571  31,898\n  500\n  0\n  (500)\n  (1,000)\n\n  FY2025  Increase Due  Decrease Due  Revaluation, Etc. 2  FY2026\n  FY2025  FY2026  End of Q4  to Investment  to Distribution  End of Q4"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "280,405",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total assets  Net assets  Equity ratio  Net assets per share\n  ¥ million  ¥ million  %  ¥\n As of March 31, 2026  280,405  189,466  64.7  2,787.63"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "176,340",
+      "factor": 1,
+      "src": "A6",
+      "quote": "The financial position as of March 31, 2026 is as follows. In terms of assets, current assets amounted to ¥176,340 million"
+    },
+    {
+      "m": "noncurrent_assets",
+      "period": "current",
+      "raw": "104,064",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Non-current assets were ¥104,064 million"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "40,022",
+      "factor": 1,
+      "src": "A6",
+      "quote": "In terms of liabilities, current liabilities came to ¥40,022 million"
+    },
+    {
+      "m": "noncurrent_liab",
+      "period": "current",
+      "raw": "50,916",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Non-current liabilities came to ¥50,916 million"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "189,466",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total assets  Net assets  Equity ratio  Net assets per share\n  ¥ million  ¥ million  %  ¥\n As of March 31, 2026  280,405  189,466  64.7  2,787.63"
+    },
+    {
+      "m": "equity",
+      "period": "current",
+      "raw": "181,492",
+      "factor": 1,
+      "src": "A1",
+      "quote": "(Reference)  Equity: As of March 31, 2026: ¥181,492 million"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "64.7",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total assets  Net assets  Equity ratio  Net assets per share\n  ¥ million  ¥ million  %  ¥\n As of March 31, 2026  280,405  189,466  64.7  2,787.63"
+    },
+    {
+      "m": "cash_eq",
+      "period": "current",
+      "raw": "111,190",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Cash and cash  Cash flows from  Cash flows from  Cash flows from  equivalents at  operating activities  investing activities  financing activities  end of period\n  Fiscal year ended  ¥ million  ¥ million  ¥ million  ¥ million\n March 31, 2026  19,287  (31,552)  14,161  111,190"
+    }
+  ],
+  "missing": [
+    "cogs_h1",
+    "gross_profit_h1",
+    "sga_h1",
+    "outsourcing_cost",
+    "ad_exp",
+    "familyalbum_focus_yoy",
+    "minimo_rev_yoy",
+    "inv_nav",
+    "cfo_h1",
+    "cfi_h1",
+    "cff_h1",
+    "capex_h1",
+    "shares_issued",
+    "treasury_shares",
+    "avg_shares_h1"
+  ]
+}

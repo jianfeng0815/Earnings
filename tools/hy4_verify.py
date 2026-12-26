@@ -28,6 +28,12 @@ CAPS = {"产品数据": 3, "新品管线": 2, "战略指引": 2, "业绩会问�
 BANNED = ["表现强劲", "稳健", "持续发力", "看好", "赋能", "护城河", "用户参与度提升", "亮眼",
           "强劲增长", "持续向好", "行稳致远", "高质量发展", "多款长青", "抓手"]
 RANK = re.compile(r"畅销榜|免费榜|下载榜|下载榜首|榜第|榜单|榜首|Top ?\s?\d|TOP ?\s?\d|愿望单|心愿单|Sensor ?Tower|data\.ai|点点数据|七麦|Steam ?愿望单|名第\s*\d|排名第")
+# Tier-2 content-quality gate, tightened after the user's review: 本季要点 is
+# game-business intelligence, not a financial readout or marketing/AI filler.
+# This is a selection rule (reject the item, re-ask from the same pinned
+# evidence), never a license to rewrite a sealed answer or its quote.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import content_gate as G
 
 
 def load(slug, quarter, task):
@@ -83,6 +89,8 @@ def check_answer(task, answer, src, slug=None):
             lim = 90 if re.search(r"《[^》]*[A-Za-z]{4,}[^》]*》", txt) else 80
             if len(txt) > lim: e.append(f"info#{i}: text {len(txt)} chars > {lim}")
             if t != "分析" and RANK.search(txt): e.append(f"info#{i}: ranking / third-party list not allowed")
+            for why in G.game_focus_issues(txt, t):
+                e.append(f"info#{i}: {why}")
         for t, n in cnt.items():
             if t in CAPS and n > CAPS[t]: e.append(f"info/{t}: {n} > cap {CAPS[t]}")
         if total > 8: e.append(f"info: {total} > total cap 8")

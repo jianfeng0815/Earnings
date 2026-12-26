@@ -1,0 +1,86 @@
+pending 24 workers 1 attempts 1
+DONE sea_2024Q1_info {'usage': {'input_tokens': 10994, 'output_tokens': 25017}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "sea",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 27343,
+      "usage": {
+        "input_tokens": 8042,
+        "output_tokens": 37561,
+        "cache_read_input_tokens": 256
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 40458,
+      "usage": {
+        "input_tokens": 10994,
+        "output_tokens": 25017
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[1/24] sea 2024Q1 ok 0 
+DONE sea_2024Q2_info {'usage': {'input_tokens': 10892, 'output_tokens': 22338}, 'quote_failures': 0, 'items': 5}
+{
+  "slug": "sea",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 31742,
+      "usage": {
+        "input_tokens": 9029,
+        "output_tokens": 33418,
+        "cache_read_input_tokens": 384
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 39367,
+      "usage": {
+        "input_tokens": 10892,
+        "output_tokens": 22338
+      },
+      "n": 5
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[2/24] sea 2024Q2 ok 0 
+DONE sea_2024Q3_info {'usage': {'input_tokens': 10765, 'output_tokens': 17881}, 'quote_failures': 0, 'items': 4}
+{
+  "slug": "sea",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 29124,
+      "usage": {
+        "input_tokens": 8730,
+        "output_tokens": 40511
+      },
+      "n": 66
+    },
+    "info": {
+      "input_chars": 39872,
+      "usage": {
+        "input_tokens": 10765,
+        "output_tokens": 17881
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[3/24] sea 2024Q3 ok 0 
+DONE sea_2024Q4_info {'usage': {'input_tokens': 10824, 'output_tokens': 22471}, 'quote_failures': 0, 'items': 6}
+[4/24] sea 2024Q4 failed 1 

@@ -1,0 +1,386 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "246,206",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Net Sales  246,206  217,372  13.3%  232,377  6.0%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "217,372",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Net Sales  246,206  217,372  13.3%  232,377  6.0%"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "79,928",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Gross profit  79,928  65,827  21.4%  74,973  6.6%"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "65,827",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Gross profit  79,928  65,827  21.4%  74,973  6.6%"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "50,864",
+      "factor": 1,
+      "src": "B10",
+      "quote": "SG&A expenses  50,864  44,959  13.1%  51,578  -1.4%"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "44,959",
+      "factor": 1,
+      "src": "B10",
+      "quote": "SG&A expenses  50,864  44,959  13.1%  51,578  -1.4%"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "29,064",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Operating income  29,064  20,868  39.3%  23,395  24.2%"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "20,868",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Operating income  29,064  20,868  39.3%  23,395  24.2%"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "29,708",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Ordinary income  29,708  20,371  45.8%  24,212  22.7%"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "20,371",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Ordinary income  29,708  20,371  45.8%  24,212  22.7%"
+    },
+    {
+      "m": "extra_gain",
+      "period": "current",
+      "raw": "92",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Extraordinary income  92  508  -81.7%  0  35,488.2%"
+    },
+    {
+      "m": "extra_gain",
+      "period": "prior",
+      "raw": "508",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Extraordinary income  92  508  -81.7%  0  35,488.2%"
+    },
+    {
+      "m": "extra_loss",
+      "period": "current",
+      "raw": "1,527",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Extraordinary loss  1,527  380  301.7%  229  564.1%"
+    },
+    {
+      "m": "extra_loss",
+      "period": "prior",
+      "raw": "380",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Extraordinary loss  1,527  380  301.7%  229  564.1%"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "28,274",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Income before income taxes\n  28,274  20,499  37.9%  23,982  17.9%\n  and non-controlling interests"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "20,499",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Income before income taxes\n  28,274  20,499  37.9%  23,982  17.9%\n  and non-controlling interests"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "14,874",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Net income attributable to\n  14,874  10,792  37.8%  12,462  19.4%\n  　 owners of the parent *"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "10,792",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Net income attributable to\n  14,874  10,792  37.8%  12,462  19.4%\n  　 owners of the parent *"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "current",
+      "raw": "62,194",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Media & IP Business  メディア&IP事業  55,638  57,083  56,192  62,629  231,543  62,617  62,194  0  0  124,812"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "prior",
+      "raw": "57,083",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Media & IP Business  メディア&IP事業  55,638  57,083  56,192  62,629  231,543  62,617  62,194  0  0  124,812"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "current",
+      "raw": "127,706",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  117,792  117,564  111,391  114,472  461,220  114,642  127,706  0  0  242,349"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "prior",
+      "raw": "117,564",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  117,792  117,564  111,391  114,472  461,220  114,642  127,706  0  0  242,349"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "current",
+      "raw": "67,504",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Game Business  ゲーム事業  38,247  51,465  50,651  76,346  216,710  64,722  67,504  0  0  132,227"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "prior",
+      "raw": "51,465",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Game Business  ゲーム事業  38,247  51,465  50,651  76,346  216,710  64,722  67,504  0  0  132,227"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "current",
+      "raw": "26",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Investment Development Business  投資育成事業  465  163  806  228  1,663  209  26  0  0  235"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "prior",
+      "raw": "163",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Investment Development Business  投資育成事業  465  163  806  228  1,663  209  26  0  0  235"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "current",
+      "raw": "5,496",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Media & IP Business  メディア&IP事業  1,416  3,313  2,278  1,253  8,262  4,900  5,496  0  0  10,396"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "prior",
+      "raw": "3,313",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Media & IP Business  メディア&IP事業  1,416  3,313  2,278  1,253  8,262  4,900  5,496  0  0  10,396"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "current",
+      "raw": "6,896",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  6,012  6,052  3,632  3,396  19,094  4,379  6,896  0  0  11,275"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "prior",
+      "raw": "6,052",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  6,012  6,052  3,632  3,396  19,094  4,379  6,896  0  0  11,275"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "current",
+      "raw": "20,921",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Game Business  ゲーム事業  3,352  15,355  16,454  25,610  60,772  17,675  20,921  0  0  38,596"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "prior",
+      "raw": "15,355",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Game Business  ゲーム事業  3,352  15,355  16,454  25,610  60,772  17,675  20,921  0  0  38,596"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "current",
+      "raw": "-212",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Investment Development Business  投資育成事業  85  -835  -111  -652  -1,513  -552  -212  0  0  -764"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "prior",
+      "raw": "-835",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Investment Development Business  投資育成事業  85  -835  -111  -652  -1,513  -552  -212  0  0  -764"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "current",
+      "raw": "-4,037",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Adjustment Amount  調整額  -2,566  -3,017  -2,625  -3,099  -11,308  -3,008  -4,037  0  0  -7,045"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "prior",
+      "raw": "-3,017",
+      "factor": 1,
+      "src": "C1",
+      "quote": "Adjustment Amount  調整額  -2,566  -3,017  -2,625  -3,099  -11,308  -3,008  -4,037  0  0  -7,045"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "556,509",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total assets  557,162  556,509"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "384,557",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total current assets  390,215  384,557"
+    },
+    {
+      "m": "cash_deposits",
+      "period": "current",
+      "raw": "211,281",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Cash and deposits  229,849  211,281"
+    },
+    {
+      "m": "fixed_assets",
+      "period": "current",
+      "raw": "171,918",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total non-current assets  166,908  171,918"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "166,062",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total current liabilities  177,791  166,062"
+    },
+    {
+      "m": "fixed_liab",
+      "period": "current",
+      "raw": "106,062",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total non-current liabilities  103,689  106,062"
+    },
+    {
+      "m": "sh_equity",
+      "period": "current",
+      "raw": "185,132",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total shareholders' equity  166,285  185,132"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "284,384",
+      "factor": 1,
+      "src": "A5",
+      "quote": "Total Equity  275,681  284,384"
+    },
+    {
+      "m": "cash_end",
+      "period": "current",
+      "raw": "177,949",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Cash and cash equivalents at the end of period  200,400  177,949"
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "507,098,570",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "(i)  Total number of issued shares at the end of the period (including treasury shares)\n  As of March 31, 2026  507,098,570 shares"
+    }
+  ],
+  "missing": [
+    "cogs",
+    "income_tax",
+    "net_profit",
+    "nci_profit",
+    "special_incentive",
+    "cfo",
+    "cfi",
+    "cff",
+    "capex_ppe",
+    "capex_intangible",
+    "depreciation",
+    "avg_shares"
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "152,234",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Revenue  113,934  118,850  118,719  123,599  152,234  34%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "113,934",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Revenue  113,934  118,850  118,719  123,599  152,234  34%"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "50,132",
+      "factor": 1,
+      "src": "B32",
+      "quote": "  Total Cost of Revenue 1  ¥39,244  ¥47,225  ¥45,822  ¥60,797  ¥50,132"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "39,244",
+      "factor": 1,
+      "src": "B32",
+      "quote": "  Total Cost of Revenue 1  ¥39,244  ¥47,225  ¥45,822  ¥60,797  ¥50,132"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "42,989",
+      "factor": 1,
+      "src": "B32",
+      "quote": "  Total SG&A 1  33,165  35,173  38,024  55,566  42,989"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "33,165",
+      "factor": 1,
+      "src": "B32",
+      "quote": "  Total SG&A 1  33,165  35,173  38,024  55,566  42,989"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "58,163",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Operating income  41,611  37,698  37,528  7,175  58,163  40%"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "41,611",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Operating income  41,611  37,698  37,528  7,175  58,163  40%"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "19,973",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Finance Income 1  6,876  9,110  25,688  16,578  19,973"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "6,876",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Finance Income 1  6,876  9,110  25,688  16,578  19,973"
+    },
+    {
+      "m": "fin_costs",
+      "period": "current",
+      "raw": "1,218",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Finance Costs 2  6,642  18,257  2,718  3,898  1,218"
+    },
+    {
+      "m": "fin_costs",
+      "period": "prior",
+      "raw": "6,642",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Finance Costs 2  6,642  18,257  2,718  3,898  1,218"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "75,230",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Income / before Income Tax  38,701  28,844  54,418  18,488  75,230"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "38,701",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Income / before Income Tax  38,701  28,844  54,418  18,488  75,230"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "18,856",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Tax expense  12,378  12,961  16,696  8,717  18,856"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "12,378",
+      "factor": 1,
+      "src": "B33",
+      "quote": "  Tax expense  12,378  12,961  16,696  8,717  18,856"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "57,225",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Net income 2  26,272  16,758  38,165  10,857  57,225  118%"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "26,272",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Net income 2  26,272  16,758  38,165  10,857  57,225  118%"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "current",
+      "raw": "117,566",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  PC/Console  77,596  84,482  85,191  91,588  117,566  52%"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "prior",
+      "raw": "77,596",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  PC/Console  77,596  84,482  85,191  91,588  117,566  52%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "34,668",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Mobile  36,338  34,368  33,528  32,011  34,668  -5%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "36,338",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Mobile  36,338  34,368  33,528  32,011  34,668  -5%"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "current",
+      "raw": "3,538",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Japan  3,969  2,983  3,426  3,636  3,538  -11%"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "prior",
+      "raw": "3,969",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Japan  3,969  2,983  3,426  3,636  3,538  -11%"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "current",
+      "raw": "57,481",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Korea  ¥54,252  ¥71,006  ¥69,072  ¥55,643  ¥57,481  6%"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "prior",
+      "raw": "54,252",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Korea  ¥54,252  ¥71,006  ¥69,072  ¥55,643  ¥57,481  6%"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "current",
+      "raw": "31,393",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  China  37,580  26,871  28,377  16,685  31,393  -16%"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "prior",
+      "raw": "37,580",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  China  37,580  26,871  28,377  16,685  31,393  -16%"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "current",
+      "raw": "15,357",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Rest of World 1  7,277  8,533  8,392  8,818  15,357  111%"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "prior",
+      "raw": "7,277",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Rest of World 1  7,277  8,533  8,392  8,818  15,357  111%"
+    },
+    {
+      "m": "pc_mau",
+      "period": "current",
+      "raw": "10.9",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  MAU (millions)  12.9  13.4  13.3  11.1  10.9  -16%"
+    },
+    {
+      "m": "pc_mau",
+      "period": "prior",
+      "raw": "12.9",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  MAU (millions)  12.9  13.4  13.3  11.1  10.9  -16%"
+    },
+    {
+      "m": "pc_pu",
+      "period": "current",
+      "raw": "2.0",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  PU (millions)  2.4  2.6  2.6  1.9  2.0  -17%"
+    },
+    {
+      "m": "pc_pu",
+      "period": "prior",
+      "raw": "2.4",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  PU (millions)  2.4  2.6  2.6  1.9  2.0  -17%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "current",
+      "raw": "18.4%",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Pay Rate  18.6%  19.7%  19.9%  17.5%  18.4%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "prior",
+      "raw": "18.6%",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  Pay Rate  18.6%  19.7%  19.9%  17.5%  18.4%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "current",
+      "raw": "18,692",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  ARPPU (as-reported)  16,137  12,472  13,705  10,732  18,692  16%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "prior",
+      "raw": "16,137",
+      "factor": 1,
+      "src": "B31",
+      "quote": "  ARPPU (as-reported)  16,137  12,472  13,705  10,732  18,692  16%"
+    },
+    {
+      "m": "maple_franchise_yoy",
+      "period": "current",
+      "raw": "42%",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Q1 Franchise Revenue Grew 42% Y/Y Driven by MapleStory: Idle RPG and"
+    },
+    {
+      "m": "arc_raiders_units",
+      "period": "current",
+      "raw": "15.5",
+      "factor": 1,
+      "src": "B8",
+      "quote": "ARC Raiders\n•  Sold an additional 4.6 million units; reached cumulative unit\n  sales of 15.5 million in Q1"
+    }
+  ],
+  "missing": [
+    "gross_profit",
+    "profit",
+    "seg_rev_na",
+    "seg_rev_europe",
+    "seg_op_japan",
+    "seg_op_korea",
+    "seg_op_china",
+    "seg_op_na",
+    "seg_op_europe",
+    "seg_op_other",
+    "dave_diver_units",
+    "total_assets",
+    "total_liabilities",
+    "total_equity",
+    "cash",
+    "equity_ratio"
+  ]
+}

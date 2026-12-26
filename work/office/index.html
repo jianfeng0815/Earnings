@@ -95,28 +95,28 @@ input{flex:1;min-width:130px}
     <div class="kpis" id="kpis"></div>
     <div class="legend" id="legend"></div>
     <div class="desk-grid" id="desks" style="margin-top:10px"></div>
-    <div id="detail">点一个工位，看这位 agent 正在处理什么。</div>
+    <div id="detail">点一张桌子，看这里在忙什么。</div>
   </section>
   <section class="card">
-    <div class="card-head"><h2>Inbox · 实时事件</h2><span class="sub">近 90 分钟文件落盘</span></div>
+    <div class="card-head"><h2>收件箱 · 刚办完的事</h2><span class="sub">近 90 分钟有动静的活</span></div>
     <div id="feed"><p class="sub">读取中…</p></div>
   </section>
 </div>
 
 <section class="card" style="margin-top:14px">
-  <div class="card-head"><h2>任务明细 · 公司 × 季度</h2><span class="sub" id="row-count"></span></div>
+  <div class="card-head"><h2>每家公司每个季度，干到哪一步</h2><span class="sub" id="row-count"></span></div>
   <div class="filters">
-    <select id="f-stage" aria-label="按阶段筛选"><option value="all">全部阶段</option></select>
+    <select id="f-stage" aria-label="按进度筛选"><option value="all">全部进度</option></select>
     <select id="f-quarter" aria-label="按季度筛选"><option value="all">全部季度</option></select>
-    <select id="f-block" aria-label="按阻塞筛选"><option value="all">全部状态</option><option value="blocked">仅阻塞项</option></select>
-    <input id="f-q" type="search" placeholder="搜索公司 slug…" aria-label="搜索公司">
+    <select id="f-block" aria-label="按卡住筛选"><option value="all">全部</option><option value="blocked">只看卡住的</option></select>
+    <input id="f-q" type="search" placeholder="搜公司…" aria-label="搜索公司">
   </div>
   <div class="tbl-scroll"><table>
-    <thead><tr><th>公司 · 季度</th><th>阶段</th><th>计划</th><th>数字</th><th>要点</th><th>验收</th><th>parts</th><th>分钟前</th></tr></thead>
+    <thead><tr><th>公司 · 季度</th><th>进度</th><th>材料</th><th>数字</th><th>要点</th><th>核对</th><th>整理好</th><th>分钟前</th></tr></thead>
     <tbody id="tbody"></tbody>
   </table></div>
 </section>
-<p class="foot">数据每 5 秒从 /api/status 与 /api/events 重读，服务端由 tools/office_server.py 直接从取证计划、封存答案、验收门禁、parts 分片和批量日志计算；无模拟数据。点工位会筛选下方明细。</p>
+<p class="foot">每 5 秒自动重新读一遍工作区里的文件，画面上的数字和进度都是真的，没有编的。点某个工位，下面会只显示它负责的活。</p>
 </div>
 <script>
 const W=960,H=560,S=4,TILE=40;
@@ -129,22 +129,22 @@ const C={
  bubble:'#f7efd9',bubbleEdge:'#3a2a1b',ink:'#2e2318',white:'#ffffff',black:'#241a12',yellow:'#edc25c',purple:'#a884dd'
 };
 const STAGES=[
- {id:0,name:'待入库',color:'#8d7856',soft:'#4a3f2d'},
- {id:1,name:'已 pin 计划',color:'#4e7fb5',soft:'#223d5c'},
- {id:2,name:'HY4 抽取中',color:'#a884dd',soft:'#3e2f5c'},
- {id:3,name:'验收门禁',color:'#e2a33f',soft:'#5c431d'},
- {id:4,name:'门禁通过',color:'#55bfa0',soft:'#215145'},
- {id:5,name:'parts 已入库',color:'#d86252',soft:'#5c2a22'}
+ {id:0,name:'还没开始',color:'#8d7856',soft:'#4a3f2d'},
+ {id:1,name:'找好材料',color:'#4e7fb5',soft:'#223d5c'},
+ {id:2,name:'正在抄数',color:'#a884dd',soft:'#3e2f5c'},
+ {id:3,name:'正在核对',color:'#e2a33f',soft:'#5c431d'},
+ {id:4,name:'核对通过',color:'#55bfa0',soft:'#215145'},
+ {id:5,name:'整理完成',color:'#d86252',soft:'#5c2a22'}
 ];
 const DESKS=[
- {role:'总控 · 编排',agent:'Opus',hint:'规范、名册、派批次',stageIds:[],x:100,y:200,shirt:C.shirt,face:'right',bubble:'left',speech:'本季度按手册走'},
- {role:'脚本 · 采集',agent:'textify / hy4_plan',hint:'到件、转文本、pin 计划',stageIds:[1],x:340,y:200,shirt:C.shirt2,face:'left',bubble:'left',speech:'在封存证据页'},
- {role:'HY4 · 抽取',agent:'4 路并发',hint:'数字 + 要点两路',stageIds:[2],x:580,y:200,shirt:C.shirt3,face:'right',bubble:'right',speech:'正在读当季原文'},
- {role:'脚本 · 验收',agent:'hy4_verify',hint:'引文、数字、语义门禁',stageIds:[3,4],x:100,y:398,shirt:C.shirt4,face:'right',bubble:'left',speech:'逐条核，不抽查'},
- {role:'脚本 · 导表',agent:'hy4_to_parts / build_model',hint:'parts、Excel、实算比对',stageIds:[5],x:340,y:398,shirt:C.shirt,face:'left',bubble:'left',speech:'分片入库了'},
- {role:'用户 · 签发',agent:'质量基准 11 家',hint:'语义评审、发布裁定',stageIds:[],x:580,y:398,shirt:C.shirt2,face:'right',bubble:'right',speech:'宁缺勿错'}
+ {role:'管事的',agent:'Opus',hint:'定规矩、分工、派活',stageIds:[],x:100,y:200,shirt:C.shirt,face:'right',bubble:'left',speech:'按手册派活'},
+ {role:'找材料',agent:'textify / hy4_plan',hint:'找官网原文，记下该看哪页',stageIds:[1],x:340,y:200,shirt:C.shirt2,face:'left',bubble:'left',speech:'记下证据页了'},
+ {role:'抄数',agent:'4 路并发',hint:'一路抄数字，一路抄产品消息',stageIds:[2],x:580,y:200,shirt:C.shirt3,face:'right',bubble:'right',speech:'正在读当季原文'},
+ {role:'核对',agent:'hy4_verify',hint:'逐条核引文和数字，不抽查',stageIds:[3,4],x:100,y:398,shirt:C.shirt4,face:'right',bubble:'left',speech:'一条条核对'},
+ {role:'整理成表',agent:'hy4_to_parts / build_model',hint:'整理成 Excel 能用的文件并比对',stageIds:[5],x:340,y:398,shirt:C.shirt,face:'left',bubble:'left',speech:'整理好入库了'},
+ {role:'你拍板',agent:'已认可的 11 家',hint:'看内容好坏，决定能不能发布',stageIds:[],x:580,y:398,shirt:C.shirt2,face:'right',bubble:'right',speech:'宁缺勿错'}
 ];
-const ROLE_TAG=['总控','采集','抽取','验收','导表','签发'];
+const ROLE_TAG=['管事','找材料','抄数','核对','整理','你拍板'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let DATA=null,EVENTS=[],selected=-1,playing=true,animated=true,t=0,last=0,speed=1,hover=-1,feedSig='';
@@ -226,7 +226,7 @@ function speech(x,y,label,accent,tail){
 function drawInbox(){
  const x=690,y=466,w=248,h=82;
  px(x-8,y-8,w+16,h+16,C.woodEdge);px(x,y,w,h,'#33261c');outline(x,y,w,h,'#6d5033',S);
- px(x,y,w,22,'#4a3827');text('YOUR INBOX',x+12,y+16,13,C.paper);
+ px(x,y,w,22,'#4a3827');text('刚办完的事',x+12,y+16,13,C.paper);
  px(x+8,y+30,w-16,48,'#241a12');
  const evs=EVENTS.slice(0,2);
  evs.forEach((e,i)=>{const col=e.blocked?'#e79479':STAGES[e.stage].color;px(x+16,y+40+i*20,6,6,col);
@@ -236,18 +236,18 @@ function drawInbox(){
 function drawHud(d){
  const x=232,y=28,w=496,h=88;
  px(x,y,w,h,'#33261c');outline(x,y,w,h,'#6d5033',S);
- text('当前传送带',x+14,y+22,13,C.yellow);
+ text('活儿干到哪了',x+14,y+22,13,C.yellow);
  const counts=d.stages,total=d.total;
  let bx=x+14;
  STAGES.forEach(s=>{const n=counts[s.id]||0;const seg=Math.max(4,(w-28)*n/total);px(bx,y+34,seg-S,18,s.color);bx+=seg});
- text(`${total} 个公司-季度 · ${d.companies} 家 · ${d.quarters.length} 季`,x+14,y+70,13,C.paper);
- const active=(d.active||[])[0]||'空闲';
- text(fitText(`正在处理：${active}`,190,12),x+w-14,y+70,12,'#d9bd82','right');
+ text(`${total} 家公司季度 · ${d.companies} 家 · ${d.quarters.length} 季`,x+14,y+70,13,C.paper);
+ const active=(d.active||[])[0]||'暂时空着';
+ text(fitText(`现在在办：${active}`,190,12),x+w-14,y+70,12,'#d9bd82','right');
  // left side bulletin
  px(40,28,176,88,C.woodEdge);px(44,32,168,80,'#2f3f42');px(48,36,160,72,'#3d5659');
  px(56,44,144,12,'#c9b17c');text('AGENT OFFICE',128,54,13,'#3a2a1b','center');
- text(`parts ${counts['5']||0} · 门禁过 ${counts['4']||0}`,128,78,12,C.paper,'center');
- text(`阻塞 ${Object.values(d.blockers).reduce((a,b)=>a+b,0)} 项`,128,96,12,'#e79479','center');
+ text(`整理好 ${counts['5']||0} · 核对过 ${counts['4']||0}`,128,78,12,C.paper,'center');
+ text(`卡住 ${Object.values(d.blockers).reduce((a,b)=>a+b,0)} 处`,128,96,12,'#e79479','center');
 }
 function scene(){
  ctx.clearRect(0,0,W,H);drawWalls();drawFloor();drawPots();
@@ -274,7 +274,7 @@ function scene(){
  });
  const cx=456+Math.round(Math.sin(t/1600)*32/S)*S, cy=310+(animated&&playing?Math.round(Math.sin(t/300)*2/S)*S:0);
  drawPerson(cx,cy,C.shirt,0,animated&&playing?4:0,'right');
- if(DATA&&selected<0&&hover<0){const cx2=770;px(cx2,292,160,26,C.bubble);outline(cx2,292,160,26,C.bubbleEdge,S);text(fitText(`总控：${DATA.active.length} 个任务在跑`,148,12),cx2+80,310,12,C.ink,'center')}
+ if(DATA&&selected<0&&hover<0){const cx2=762;px(cx2,292,176,26,C.bubble);outline(cx2,292,176,26,C.bubbleEdge,S);text(fitText(`现在有 ${DATA.active.length} 件事在办`,164,12),cx2+88,310,12,C.ink,'center')}
 }
 function loop(ts){
  const dt=Math.min(80,ts-last||16);last=ts;
@@ -287,7 +287,7 @@ cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect(),mx=(e.cli
  hover=deskHit(mx,my);cv.style.cursor=hover>=0?'pointer':'crosshair';
  const b=$('#bubble');if(hover<0||!DATA){b.style.display='none';return}
  const d=DESKS[hover],n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
- b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.agent)}<br>${esc(d.hint)}<br>负责 ${n} 个公司-季度`;
+ b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.agent)}<br>${esc(d.hint)}<br>负责 ${n} 家公司季度`;
  b.style.display='block';const wrap=document.querySelector('.wrap').getBoundingClientRect();
  b.style.left=Math.min(e.clientX+14,wrap.right-b.offsetWidth)+'px';b.style.top=Math.max(4,e.clientY-b.offsetHeight-12)+'px';
 });
@@ -299,21 +299,21 @@ function selectDesk(i){
  document.querySelectorAll('.desk-row').forEach((el,k)=>el.classList.toggle('sel',k===selected));
  const d=DESKS[i];if(!DATA)return;
  const n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
- const blockers=d.stageIds.map(s=>Object.entries(DATA.blockers).filter(([k])=>k===({1:'取证计划缺口',2:'封存答案缺一路',3:'门禁未过',4:'待转 parts',5:'待转 parts'})[s]).map(([k,v])=>`${k} ${v}`)).flat();
- $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.agent)}）｜${esc(d.hint)}<br>负责 <b>${n}</b> 个公司-季度；${d.speech}。${blockers.length?'<br>阻塞：'+esc(blockers.join('；')):''}<br>当前批次：${esc((DATA.active||[]).slice(0,4).join('、')||'无')}`;
+ const blockers=d.stageIds.map(s=>Object.entries(DATA.blockers).filter(([k])=>k===({1:'还没找好材料',2:'数字或要点缺一份',3:'没核对通过',4:'还没整理好',5:'还没整理好'})[s]).map(([k,v])=>`${k} ${v}`)).flat();
+ $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.agent)}）｜${esc(d.hint)}<br>负责 <b>${n}</b> 家公司季度；${d.speech}。${blockers.length?'<br>卡在：'+esc(blockers.join('；')):''}<br>正在办：${esc((DATA.active||[]).slice(0,4).join('、')||'无')}`;
  $('#f-stage').value=d.stageIds.length===1?String(d.stageIds[0]):'all';renderTable();
 }
 function renderKpis(d){
  const parts=d.stages['5']||0;
- const k=[['总量',d.total],['parts 入库',parts],['门禁已过',d.stages['4']||0],['当前活跃',(d.active||[]).length],['阻塞项',Object.values(d.blockers).reduce((a,b)=>a+b,0)]];
+ const k=[['一共',d.total],['整理好',parts],['核对过',d.stages['4']||0],['正在办',(d.active||[]).length],['卡住的',Object.values(d.blockers).reduce((a,b)=>a+b,0)]];
  $('#kpis').innerHTML=k.map(([l,v])=>`<div class="kpi"><div class="lab">${l}</div><div class="val">${v}</div></div>`).join('');
- $('#total-note').textContent=`${d.total} 个公司-季度`;
+ $('#total-note').textContent=`${d.total} 家公司季度`;
  $('#legend').innerHTML=STAGES.map(s=>`<span><i class="sw" style="background:${s.color}"></i>${s.name}</span>`).join('');
  $('#desks').innerHTML=DESKS.map((x,i)=>{
   const ids=x.stageIds.length?x.stageIds:STAGES.map(s=>s.id),max=x.stageIds.length?d.total:d.total;
   const seg=ids.map(s=>`<i style="width:${((d.stages[s]||0)/max*100).toFixed(2)}%;background:${STAGES[s].color}"></i>`).join('');
   const n=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0);
-  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 负责 ${n} 个公司-季度"><span class="nm">${esc(x.role)}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${x.stageIds.length?n:'签发'}</span></div>`;
+  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 负责 ${n} 家公司季度"><span class="nm">${esc(x.role)}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${x.stageIds.length?n:'拍板'}</span></div>`;
  }).join('');
  document.querySelectorAll('.desk-row').forEach(el=>{const go=()=>selectDesk(+el.dataset.i);el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
@@ -321,7 +321,7 @@ function renderFeed(){
  const sig=EVENTS.slice(0,12).map(e=>e.text).join('|');
  if(sig===feedSig)return;feedSig=sig;
  $('#inbox-count').textContent=`Inbox ${EVENTS.length}`;
- $('#feed').innerHTML=EVENTS.length?EVENTS.map(e=>`<div class="ev ${e.blocked?'bad':''}"><span class="t">${e.age_min}m</span><span class="x">${esc(e.text)}</span></div>`).join(''):'<p class="sub">近 90 分钟无落盘</p>';
+ $('#feed').innerHTML=EVENTS.length?EVENTS.map(e=>`<div class="ev ${e.blocked?'bad':''}"><span class="t">${e.age_min}m</span><span class="x">${esc(e.text)}</span></div>`).join(''):'<p class="sub">近 90 分钟没动静</p>';
 }
 function filteredRows(){
  if(!DATA)return[];const s=$('#f-stage').value,q=$('#f-quarter').value,b=$('#f-block').value,k=$('#f-q').value.trim().toLowerCase();
@@ -330,14 +330,14 @@ function filteredRows(){
 function renderTable(){
  if(!DATA)return;const rows=filteredRows();$('#row-count').textContent=`${rows.length} / ${DATA.total}`;
  $('#tbody').innerHTML=rows.map(r=>{const s=STAGES[r.stage],badge=r.blockers.length?'bad':r.stage===5?'ok':r.stage>=4?'warn':'';
-  const yn=v=>v?'✓':'—';return `<tr><td>${esc(r.company_quarter)}</td><td><span class="badge ${badge}">${s.name}</span></td><td>${yn(r.both_plans)}</td><td>${yn(r.files.facts)}</td><td>${yn(r.files.info)}</td><td>${r.ver_pass?'通过':r.files.verify?'未过':'—'}</td><td>${yn(r.files.parts_facts&&r.files.parts_info)}</td><td>${r.age_min===null?'—':r.age_min}</td></tr>`}).join('');
+  const yn=v=>v?'✓':'—';return `<tr><td>${esc(r.company_quarter)}</td><td><span class="badge ${badge}">${s.name}</span></td><td>${yn(r.both_plans)}</td><td>${yn(r.files.facts)}</td><td>${yn(r.files.info)}</td><td>${r.ver_pass?'对上了':r.files.verify?'没对上':'—'}</td><td>${yn(r.files.parts_facts&&r.files.parts_info)}</td><td>${r.age_min===null?'—':r.age_min}</td></tr>`}).join('');
 }
 function renderAll(){
- const d=DATA;$('#stamp').textContent=`快照 ${d.generated_at}｜${d.total} 个公司-季度`;
+ const d=DATA;$('#stamp').textContent=`快照 ${d.generated_at}｜${d.total} 家公司季度`;
  $('#f-quarter').innerHTML='<option value="all">全部季度</option>'+d.quarters.map(q=>`<option value="${q}">${q}</option>`).join('');
- $('#f-stage').innerHTML='<option value="all">全部阶段</option>'+STAGES.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
+ $('#f-stage').innerHTML='<option value="all">全部进度</option>'+STAGES.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
  renderKpis(d);renderTable();
- cv.setAttribute('aria-label',`像素风办公室：${d.total} 个公司-季度，parts 已入库 ${d.stages['5']||0}，门禁通过 ${d.stages['4']||0}，当前活跃 ${(d.active||[]).length} 个任务`);
+ cv.setAttribute('aria-label',`像素风办公室：一共 ${d.total} 家公司季度，整理好 ${d.stages['5']||0}，核对过 ${d.stages['4']||0}，正在办 ${(d.active||[]).length} 件`);
 }
 async function poll(){
  try{

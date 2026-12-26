@@ -25,12 +25,12 @@ EXTRACT = ROOT / "work" / "extract"
 PLANS = ROOT / "registry" / "evidence_plans"
 QUARTERS = [f"{y}Q{q}" for y in (2023, 2024, 2025, 2026) for q in range(1, 5)]
 STAGE_NAMES = {
-    0: "待入库 / 无计划",
-    1: "已 pin 取证计划",
-    2: "HY4 抽取中",
-    3: "验收门禁",
-    4: "已通过门禁",
-    5: "parts 已入库",
+    0: "还没开始",
+    1: "找好材料",
+    2: "正在抄数",
+    3: "正在核对",
+    4: "核对通过",
+    5: "整理完成",
 }
 LOG_NAMES = [
     "tier2_extract_q1q2_26.log",
@@ -129,13 +129,13 @@ def build():
 
             blockers = []
             if stage < 1:
-                blockers.append("取证计划缺口")
+                blockers.append("还没找好材料")
             if stage == 2 and not (facts and info):
-                blockers.append("封存答案缺一路")
+                blockers.append("数字或要点缺一份")
             if has_ver and not ver_pass:
-                blockers.append("门禁未过")
+                blockers.append("没核对通过")
             if ver_pass and not (parts_f and parts_i):
-                blockers.append("待转 parts")
+                blockers.append("还没整理好")
 
             usage = {}
             for task in ("facts", "info"):

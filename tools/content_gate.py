@@ -1,0 +1,108 @@
+"""Tier-2 本季要点 content-selection gate.
+
+The user's review of the second-tier delivery: this is a game strategist's
+quarterly brief, so financial restatements, non-game business metrics,
+marketing vanity numbers and empty AI/strategy talk are junk. Only a fact about
+games (product, KPI, launch, pipeline, platform, Q&A, game-level causation)
+belongs in 本季要点.
+
+This gate is a REJECTION rule only: a bad item makes the sealed answer fail,
+and the pipeline re-asks from the same pinned evidence. It never edits an
+answer, a quote, or a source. Kept separate from prompt text so both
+hy4_verify.py (re-ask authority) and validate_extract.py (publication
+authority) use exactly one rule.
+"""
+import re
+
+# Explicit non-game / restated-financial / vanity topics. Deliberately narrow:
+# a game item that merely mentions a currency or a revenue line as context
+# is still rejected by the financial patterns, but the required GAME_ANCHOR
+# check prevents false positives on ordinary product names.
+NON_GAME = re.compile(
+    r"演唱会|粉丝|热搜|社媒观看|社交媒体观看|social media views|城市改造|品牌曝光|"
+    r"台北巨蛋|内容观看|视频观看|视频理解|创作者|主播|广告主|电商|物流|配送|"
+    r"GMV|Shopee|Monee|算力|机柜|回购|增持|行政处罚|保留意见|诉讼|预计负债|"
+    r"汇率|折算|每股收益|经营现金流|现金流净额|归母净利|扣非净利|净利润同比|"
+    r"营业收入|营业利润|毛利率|营业成本|销售费用|管理费用|财务费用|研发费用|"
+    r"广告收入|AI投入|AI能力|日均时长|总用户时长|月互动|正式会员|充电|"
+    r"fan charging|Sparkle|直播电商|PUGV|跨年晚会|观看次数|views to date|"
+    r"票房|授权收入|transmedia|广告take rate|ad load|广告变现|广告技术|"
+    r"广告产品|广告效率|效果广告|AIGC|视频播放|视频播客|日均使用|用户价值|"
+    r"股东回报|财务结构|减值|佣金率|支付比例|订单量|总订单|活跃买家|"
+    r"卖家|广告支出|广告投放|广告预算|结构性壁垒|structural moats|"
+    r"优质内容|更易|更高效|长期价值|协同|生态|助力|聚焦|赋能", re.I)
+
+FINANCIAL = re.compile(
+    r"同比(增|降|减少|上升)?\s*\d|环比(增|降|减少|上升)?\s*\d|"
+    r"营收|营业收入|净利|利润|毛利率|营业成本|现金流|每股收益|"
+    r"汇率|折算|US\$1|RMB\s*\d|费用(同比|增|降|减少)|"
+    r"Bookings|GAAP|EBITDA|调整后|财年|口径(为|按|：|:)", re.I)
+
+# A real game-business item names a product/platform/pipeline/KPI/event.
+GAME_ANCHOR = re.compile(
+    r"《[^》]+》|<[^>]+>|游戏|手游|端游|主机|新作|新游|上线|发售|登陆|"
+    r"公测|CBT|测试|版号|联动|版本|资料片|扩展包|预约|下载|"
+    r"DAU|MAU|MPU|流水|销量|玩家|copies|units|bookings|"
+    r"付费用户|活跃用户|Pipeline|IP|Steam|PlayStation|Xbox|Nintendo|Switch|"
+    r"iOS|Android|PC/|콘솔|게임", re.I)
+
+# Strong game-specific anchors: these may legitimately mention a financial
+# line as the *causation* of a product KPI move (not as the point itself).
+GAME_STRONG = re.compile(
+    r"《[^》]+》|<[^>]+>|上线|发售|登陆|公测|CBT|联动|新作|新游|版本|"
+    r"资料片|扩展包|销量|玩家|copies|units|游戏|手游|端游|主机|"
+    r"DAU|MAU|付费用户|活跃用户|Pipeline|预约|下载|bookings|"
+    r"首月|单季流水|充值|PCU|MAU|IP", re.I)
+
+LABEL_PREFIX = re.compile(
+    r"^(分析|依据|报告|计划|战略指引|新品管线|产品数据|业绩会问答|问|分析师问|"
+    r"战略|报告归因|报告说明|依据报告|分析依据|分析依据|依据[A-Z]\d+|"
+    r"KPI|业绩会口径|当期变化|按[^\s]{0,8}口径)[：:｜|]")
+
+EVIDENCE_LEAK = re.compile(r"依据[A-Z]\d+|[A-Z]\d+[：:]|basis\s*[:=]|src\s*[:=]|；依据表|依据表", re.I)
+
+
+def _date_only(t):
+    """Strip dates/periods so they don't count as a game-business fact."""
+    return re.sub(r"20\d\d(?:[Qq][1-4]|年)?|\d{1,2}月\d{1,2}日|[Qq][1-4]|FY\d+|\d+[Qq]\d+", "", t)
+
+
+def game_focus_issues(text, typ=""):
+    """Return a list of reasons why this 本季要点 item is not deliverable."""
+    t = str(text or "")
+    if not t:
+        return ["empty text"]
+    e = []
+    core = _date_only(t)
+    # Strong non-game topics are rejected even when a game word appears:
+    # 'AoV十周年台北巨蛋演唱会...#1热搜' must not pass because of 'AoV'.
+    hard = re.search(
+        r"演唱会|粉丝|热搜|社媒观看|social media views|城市改造|品牌曝光|台北巨蛋|"
+        r"内容观看|视频观看|视频理解|创作者|主播|广告主|电商|物流|配送|"
+        r"GMV|Shopee|Monee|算力|机柜|回购|增持|行政处罚|保留意见|诉讼|"
+        r"预计负债|汇率|折算|每股收益|经营现金流|现金流净额|每股收益|"
+        r"归母净利|扣非净利|营业收入|营业利润|毛利率|营业成本|销售费用|"
+        r"管理费用|财务费用|研发费用|广告收入|AI投入|AI能力|日均时长|"
+        r"总用户时长|月互动|正式会员|充电|fan charging|Sparkle|直播电商|"
+        r"PUGV|跨年晚会|观看次数|views to date|票房|授权收入|transmedia|"
+        r"广告take rate|ad load|广告变现|广告技术|广告产品|广告效率|"
+        r"效果广告|AIGC|视频播放|视频播客|日均使用|用户价值|股东回报|"
+        r"财务结构|减值|佣金率|支付比例|订单量|总订单|活跃买家|卖家|"
+        r"广告支出|广告投放|广告预算|结构性壁垒|structural moats", t, re.I)
+    if hard:
+        e.append(f"non-game / financial / vanity topic: {hard.group()}")
+    if NON_GAME.search(t):
+        e.append(f"non-game / empty-talk wording: {NON_GAME.search(t).group()}")
+    # A pure financial/accounting readout is rejected; a game-product item
+    # that mentions a financial line as its causation is judged by the hard
+    # topic / anchor rules instead (avoid false positives on product names).
+    if FINANCIAL.search(t) and not GAME_STRONG.search(t) and not GAME_ANCHOR.search(core):
+        e.append("financial restatement")
+    if not GAME_ANCHOR.search(core):
+        e.append("no game-business anchor")
+    m = LABEL_PREFIX.match(t)
+    if m:
+        e.append(f"category label prefix: {m.group()}")
+    if EVIDENCE_LEAK.search(t):
+        e.append("evidence-id leak in text")
+    return e

@@ -1,9 +1,9 @@
 {
-  "pending": 272,
-  "done": 100,
+  "pending": 107,
+  "done": 30,
   "states": {
-    "ok": 94,
-    "gate_failed": 6,
+    "ok": 28,
+    "gate_failed": 2,
     "hash_drift": 0,
     "prompt_drift": 0,
     "wrong_route": 0,
@@ -13,95 +13,15 @@
   },
   "results": [
     {
-      "slug": "sea",
-      "quarter": "2024Q1",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2024Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2024Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2024Q2",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "embracer",
-      "quarter": "2025Q1",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q1",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q2",
-      "task": "info",
-      "state": "gate_failed",
-      "reason": "gate_failed",
-      "attempt": 2
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q2",
-      "task": "info",
-      "state": "gate_failed",
-      "reason": "gate_failed",
-      "attempt": 2
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q2",
-      "task": "facts",
-      "state": "gate_failed",
-      "reason": "gate_failed",
-      "attempt": 2
-    },
-    {
       "slug": "shenzhou",
-      "quarter": "2025Q2",
-      "task": "facts",
+      "quarter": "2025Q4",
+      "task": "info",
       "state": "ok",
       "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2025Q2",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
     },
     {
       "slug": "wemade",
-      "quarter": "2025Q2",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "capcom",
-      "quarter": "2025Q3",
+      "quarter": "2025Q4",
       "task": "facts",
       "state": "ok",
       "attempt": 0
@@ -109,612 +29,198 @@
     {
       "slug": "cyberagent",
       "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "wemade",
-      "quarter": "2025Q2",
       "task": "info",
-      "state": "ok",
-      "attempt": 2
-    },
-    {
-      "slug": "capcom",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "embracer",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "cyberagent",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "gate_failed",
-      "reason": "gate_failed",
-      "attempt": 2
-    },
-    {
-      "slug": "embracer",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "giant",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "giant",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kaiying",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kaiying",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "koeitecmo",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "koeitecmo",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "konami",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "konami",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "mixi",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "mixi",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "neowiz",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "neowiz",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "nexon",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "paradox",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "gate_failed",
-      "reason": "gate_failed",
-      "attempt": 2
-    },
-    {
-      "slug": "paradox",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "pearlabyss",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "nexon",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "playtika",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "remedy",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "pearlabyss",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "remedy",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "playtika",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "shenzhou",
-      "quarter": "2025Q3",
-      "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "shenzhou",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "sea",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "shiftup",
-      "quarter": "2025Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "shiftup",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "wemade",
-      "quarter": "2025Q3",
+      "quarter": "2025Q4",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "wemade",
-      "quarter": "2025Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bilibili",
       "quarter": "2025Q4",
       "task": "info",
       "state": "ok",
       "attempt": 0
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
     },
     {
       "slug": "capcom",
-      "quarter": "2025Q4",
+      "quarter": "2026Q1",
       "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "cdprojekt",
-      "quarter": "2025Q4",
-      "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "cyberagent",
-      "quarter": "2025Q4",
+      "quarter": "2026Q1",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "capcom",
-      "quarter": "2025Q4",
+      "quarter": "2026Q1",
       "task": "info",
       "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "giant",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
       "attempt": 1
+    },
+    {
+      "slug": "giant",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
     },
     {
       "slug": "cyberagent",
-      "quarter": "2025Q4",
+      "quarter": "2026Q1",
       "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "dena",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "century",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 2
-    },
-    {
-      "slug": "embracer",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "embracer",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gbits",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gbits",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "giant",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "giant",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kaiying",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "kaiying",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "kakaogames",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "koeitecmo",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "konami",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "koeitecmo",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "konami",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2025Q4",
-      "task": "facts",
       "state": "gate_failed",
       "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "mixi",
-      "quarter": "2025Q4",
+      "slug": "gungho",
+      "quarter": "2026Q1",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "ncsoft",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "mixi",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "ncsoft",
-      "quarter": "2025Q4",
+      "slug": "embracer",
+      "quarter": "2026Q1",
       "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "neowiz",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "neowiz",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "nexon",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "nexon",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "pearlabyss",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "paradox",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "perfect",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "playtika",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "paradox",
-      "quarter": "2025Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "playtika",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "pearlabyss",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "perfect",
-      "quarter": "2025Q4",
-      "task": "info",
-      "state": "ok",
+      "state": "gate_failed",
+      "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "remedy",
-      "quarter": "2025Q4",
+      "slug": "kaiying",
+      "quarter": "2026Q1",
       "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "konami",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "konami",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2026Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2026Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2026Q1",
+      "task": "info",
       "state": "ok",
       "attempt": 0
     }
