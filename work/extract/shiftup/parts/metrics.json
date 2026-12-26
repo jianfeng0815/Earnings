@@ -278,5 +278,25 @@
     "section": "股本",
     "calc": null,
     "source": "B12: 올해 소각 규모는 총 650,000주(발행주식 총수 대비 약 1.1%)"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "ni_yoy",
+    "label": "净利润同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "ni"
+    }
   }
 ]

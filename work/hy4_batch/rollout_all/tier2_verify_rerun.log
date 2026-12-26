@@ -1,0 +1,1184 @@
+verify candidates 56 workers 3
+{
+  "slug": "perfect",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 17113,
+      "usage": {
+        "input_tokens": 9898,
+        "output_tokens": 36358
+      },
+      "n": 49
+    },
+    "info": {
+      "input_chars": 9582,
+      "usage": {
+        "input_tokens": 5375,
+        "output_tokens": 19843,
+        "cache_read_input_tokens": 640
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 24099,
+      "usage": {
+        "input_tokens": 13262,
+        "output_tokens": 26977,
+        "cache_read_input_tokens": 512
+      },
+      "n": 28
+    },
+    "info": {
+      "input_chars": 10495,
+      "usage": {
+        "input_tokens": 6575,
+        "output_tokens": 31109
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "century",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 16096,
+      "usage": {
+        "input_tokens": 8893,
+        "output_tokens": 26003,
+        "cache_read_input_tokens": 512
+      },
+      "n": 53
+    },
+    "info": {
+      "input_chars": 4422,
+      "usage": {
+        "input_tokens": 2946,
+        "output_tokens": 15656,
+        "cache_read_input_tokens": 256
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 23290,
+      "usage": {
+        "input_tokens": 7340,
+        "output_tokens": 39264
+      },
+      "n": 56
+    },
+    "info": {
+      "input_chars": 27042,
+      "usage": {
+        "input_tokens": 7246,
+        "output_tokens": 33569
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 44097,
+      "usage": {
+        "input_tokens": 12066,
+        "output_tokens": 27114,
+        "cache_read_input_tokens": 512
+      },
+      "n": 37
+    },
+    "info": {
+      "input_chars": 34591,
+      "usage": {
+        "input_tokens": 8788,
+        "output_tokens": 31927,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "square",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 37216,
+      "usage": {
+        "input_tokens": 9834,
+        "output_tokens": 31906,
+        "cache_read_input_tokens": 512
+      },
+      "n": 30
+    },
+    "info": {
+      "input_chars": 33987,
+      "usage": {
+        "input_tokens": 8369,
+        "output_tokens": 38493,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "ncsoft",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 7711,
+      "usage": {
+        "input_tokens": 3716,
+        "output_tokens": 24355
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 16092,
+      "usage": {
+        "input_tokens": 6034,
+        "output_tokens": 28499,
+        "cache_read_input_tokens": 640
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "segasammy",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 51885,
+      "usage": {
+        "input_tokens": 14989,
+        "output_tokens": 28280,
+        "cache_read_input_tokens": 512
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 40624,
+      "usage": {
+        "input_tokens": 10697,
+        "output_tokens": 37158,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "netmarble",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 8752,
+      "usage": {
+        "input_tokens": 4342,
+        "output_tokens": 37415
+      },
+      "n": 51
+    },
+    "info": {
+      "input_chars": 12454,
+      "usage": {
+        "input_tokens": 5517,
+        "output_tokens": 37367
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "sea",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 29124,
+      "usage": {
+        "input_tokens": 8730,
+        "output_tokens": 40511
+      },
+      "n": 66
+    },
+    "info": {
+      "input_chars": 39872,
+      "usage": {
+        "input_tokens": 10564,
+        "output_tokens": 28542
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "shiftup",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35023,
+      "usage": {
+        "input_tokens": 21545,
+        "output_tokens": 33457,
+        "cache_read_input_tokens": 256
+      },
+      "n": 39
+    },
+    "info": {
+      "input_chars": 26487,
+      "usage": {
+        "input_tokens": 16763,
+        "output_tokens": 30822,
+        "cache_read_input_tokens": 256
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cdprojekt",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 42531,
+      "usage": {
+        "input_tokens": 14948,
+        "output_tokens": 44511,
+        "cache_read_input_tokens": 512
+      },
+      "n": 43
+    },
+    "info": {
+      "input_chars": 44122,
+      "usage": {
+        "input_tokens": 13906,
+        "output_tokens": 38745
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "kakaogames",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35577,
+      "usage": {
+        "input_tokens": 22299,
+        "output_tokens": 30883,
+        "cache_read_input_tokens": 512
+      },
+      "n": 50
+    },
+    "info": {
+      "input_chars": 40521,
+      "usage": {
+        "input_tokens": 20632,
+        "output_tokens": 34097,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "century",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 41140,
+      "usage": {
+        "input_tokens": 22423,
+        "output_tokens": 42151,
+        "cache_read_input_tokens": 512
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 26962,
+      "usage": {
+        "input_tokens": 14331,
+        "output_tokens": 19823,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 26798,
+      "usage": {
+        "input_tokens": 14845,
+        "output_tokens": 33744
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 16537,
+      "usage": {
+        "input_tokens": 8937,
+        "output_tokens": 27841,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "dena",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35256,
+      "usage": {
+        "input_tokens": 9972,
+        "output_tokens": 26955,
+        "cache_read_input_tokens": 384
+      },
+      "n": 49
+    },
+    "info": {
+      "input_chars": 22767,
+      "usage": {
+        "input_tokens": 6152,
+        "output_tokens": 28806
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "perfect",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 40742,
+      "usage": {
+        "input_tokens": 22470,
+        "output_tokens": 34476,
+        "cache_read_input_tokens": 256
+      },
+      "n": 51
+    },
+    "info": {
+      "input_chars": 21286,
+      "usage": {
+        "input_tokens": 12500,
+        "output_tokens": 30326
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58509,
+      "usage": {
+        "input_tokens": 15551,
+        "output_tokens": 28847
+      },
+      "n": 69
+    },
+    "info": {
+      "input_chars": 54065,
+      "usage": {
+        "input_tokens": 11629,
+        "output_tokens": 17306
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "square",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 36291,
+      "usage": {
+        "input_tokens": 9506,
+        "output_tokens": 33076,
+        "cache_read_input_tokens": 512
+      },
+      "n": 28
+    },
+    "info": {
+      "input_chars": 31108,
+      "usage": {
+        "input_tokens": 7406,
+        "output_tokens": 27818,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 52399,
+      "usage": {
+        "input_tokens": 16055,
+        "output_tokens": 41617,
+        "cache_read_input_tokens": 512
+      },
+      "n": 49
+    },
+    "info": {
+      "input_chars": 38912,
+      "usage": {
+        "input_tokens": 11562,
+        "output_tokens": 24669,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[20/56] {'ok': 20}
+{
+  "slug": "segasammy",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 52732,
+      "usage": {
+        "input_tokens": 15722,
+        "output_tokens": 26927,
+        "cache_read_input_tokens": 512
+      },
+      "n": 36
+    },
+    "info": {
+      "input_chars": 43157,
+      "usage": {
+        "input_tokens": 11538,
+        "output_tokens": 33990,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "ncsoft",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 9888,
+      "usage": {
+        "input_tokens": 4112,
+        "output_tokens": 25626,
+        "cache_read_input_tokens": 512
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 14127,
+      "usage": {
+        "input_tokens": 4628,
+        "output_tokens": 28890
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "netmarble",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 20446,
+      "usage": {
+        "input_tokens": 8858,
+        "output_tokens": 27602,
+        "cache_read_input_tokens": 512
+      },
+      "n": 40
+    },
+    "info": {
+      "input_chars": 22414,
+      "usage": {
+        "input_tokens": 7860,
+        "output_tokens": 31793,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "sea",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58887,
+      "usage": {
+        "input_tokens": 16376,
+        "output_tokens": 36143,
+        "cache_read_input_tokens": 512
+      },
+      "n": 51
+    },
+    "info": {
+      "input_chars": 54060,
+      "usage": {
+        "input_tokens": 9983,
+        "output_tokens": 25342,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cdprojekt",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 8043,
+      "usage": {
+        "input_tokens": 3654,
+        "output_tokens": 27781
+      },
+      "n": 29
+    },
+    "info": {
+      "input_chars": 19495,
+      "usage": {
+        "input_tokens": 6492,
+        "output_tokens": 23051,
+        "cache_read_input_tokens": 640
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "kakaogames",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 38548,
+      "usage": {
+        "input_tokens": 23105,
+        "output_tokens": 33076,
+        "cache_read_input_tokens": 512
+      },
+      "n": 46
+    },
+    "info": {
+      "input_chars": 39222,
+      "usage": {
+        "input_tokens": 20607,
+        "output_tokens": 29381
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "shiftup",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33080,
+      "usage": {
+        "input_tokens": 20432,
+        "output_tokens": 36237,
+        "cache_read_input_tokens": 512
+      },
+      "n": 33
+    },
+    "info": {
+      "input_chars": 24465,
+      "usage": {
+        "input_tokens": 15012,
+        "output_tokens": 27533,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "century",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14410,
+      "usage": {
+        "input_tokens": 7881,
+        "output_tokens": 29743,
+        "cache_read_input_tokens": 512
+      },
+      "n": 62
+    },
+    "info": {
+      "input_chars": 5450,
+      "usage": {
+        "input_tokens": 3125,
+        "output_tokens": 8848,
+        "cache_read_input_tokens": 640
+      },
+      "n": 1
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 20240,
+      "usage": {
+        "input_tokens": 11561,
+        "output_tokens": 33863
+      },
+      "n": 59
+    },
+    "info": {
+      "input_chars": 6265,
+      "usage": {
+        "input_tokens": 3485,
+        "output_tokens": 19564,
+        "cache_read_input_tokens": 640
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "dena",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 37358,
+      "usage": {
+        "input_tokens": 10277,
+        "output_tokens": 28861,
+        "cache_read_input_tokens": 512
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 24681,
+      "usage": {
+        "input_tokens": 5867,
+        "output_tokens": 23370,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "perfect",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 13358,
+      "usage": {
+        "input_tokens": 7246,
+        "output_tokens": 32325,
+        "cache_read_input_tokens": 512
+      },
+      "n": 54
+    },
+    "info": {
+      "input_chars": 6971,
+      "usage": {
+        "input_tokens": 4303,
+        "output_tokens": 22663,
+        "cache_read_input_tokens": 256
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33969,
+      "usage": {
+        "input_tokens": 9961,
+        "output_tokens": 34843,
+        "cache_read_input_tokens": 512
+      },
+      "n": 64
+    },
+    "info": {
+      "input_chars": 40672,
+      "usage": {
+        "input_tokens": 10389,
+        "output_tokens": 31060,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[40/56] {'ok': 32, 'no_sealed': 8}
+{
+  "slug": "century",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14804,
+      "usage": {
+        "input_tokens": 8095,
+        "output_tokens": 18589,
+        "cache_read_input_tokens": 512
+      },
+      "n": 53
+    },
+    "info": {
+      "input_chars": 5507,
+      "usage": {
+        "input_tokens": 3133,
+        "output_tokens": 6486,
+        "cache_read_input_tokens": 640
+      },
+      "n": 2
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59625,
+      "usage": {
+        "input_tokens": 17944,
+        "output_tokens": 28884,
+        "cache_read_input_tokens": 512
+      },
+      "n": 55
+    },
+    "info": {
+      "input_chars": 39320,
+      "usage": {
+        "input_tokens": 10669,
+        "output_tokens": 33323,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "square",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 53344,
+      "usage": {
+        "input_tokens": 14035,
+        "output_tokens": 30249,
+        "cache_read_input_tokens": 512
+      },
+      "n": 27
+    },
+    "info": {
+      "input_chars": 51815,
+      "usage": {
+        "input_tokens": 11107,
+        "output_tokens": 33294,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 21815,
+      "usage": {
+        "input_tokens": 12138,
+        "output_tokens": 38010,
+        "cache_read_input_tokens": 512
+      },
+      "n": 65
+    },
+    "info": {
+      "input_chars": 7936,
+      "usage": {
+        "input_tokens": 4649,
+        "output_tokens": 26304,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "perfect",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14946,
+      "usage": {
+        "input_tokens": 8722,
+        "output_tokens": 28384
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 6862,
+      "usage": {
+        "input_tokens": 3892,
+        "output_tokens": 22970,
+        "cache_read_input_tokens": 640
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35520,
+      "usage": {
+        "input_tokens": 11036,
+        "output_tokens": 35630
+      },
+      "n": 64
+    },
+    "info": {
+      "input_chars": 29050,
+      "usage": {
+        "input_tokens": 8166,
+        "output_tokens": 24934
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: unparseable raw/factor seg_elim_rev △48,691",
+    "facts: unparseable raw/factor seg_elim_rev △40,436",
+    "facts: unparseable raw/factor seg_elim_op △7,591",
+    "facts: unparseable raw/factor seg_elim_op △10,495"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 28278,
+      "usage": {
+        "input_tokens": 16524,
+        "output_tokens": 29337,
+        "cache_read_input_tokens": 512
+      },
+      "n": 62
+    },
+    "info": {
+      "input_chars": 18634,
+      "usage": {
+        "input_tokens": 10617,
+        "output_tokens": 33001,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}
+{
+  "slug": "kakaogames",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "facts: raw not in quote opex -95379948856",
+    "facts: raw not in quote opex -132914294039",
+    "facts: raw not in quote op_inc -26310439903",
+    "facts: raw not in quote op_inc -5446586386",
+    "facts: raw not in quote other_exp -1555993185",
+    "facts: raw not in quote other_exp -4437109090",
+    "facts: raw not in quote fin_exp -9957258066",
+    "facts: raw not in quote fin_exp -2785425932",
+    "facts: raw not in quote equity_method -507886251",
+    "facts: raw not in quote equity_method -545754123",
+    "facts: raw not in quote pretax -24979699346",
+    "facts: raw not in quote ni_cont -17078419863",
+    "facts: raw not in quote ni -17078419863",
+    "facts: raw not in quote ni_parent -22369217030",
+    "facts: raw not in quote op_inc_sep -8536829695",
+    "facts: raw not in quote ni_sep -17596275681",
+    "info: gateway/usage not sealed on HY4",
+    "info: prompt hash drift (usage)"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 34183,
+      "usage": {
+        "input_tokens": 27901,
+        "output_tokens": 8706,
+        "cache_read_input_tokens": 707
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 35710,
+      "usage": {
+        "input_tokens": 28081,
+        "output_tokens": 5139,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}
+{
+  "slug": "cdprojekt",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "facts: raw not in quote np_disc 0",
+    "info: gateway/usage not sealed on HY4",
+    "info: prompt hash drift (usage)",
+    "info: quote 4 no evidence or >80 chars",
+    "info#4: text 83 chars > 80"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 59526,
+      "usage": {
+        "input_tokens": 21230,
+        "output_tokens": 6222,
+        "cache_read_input_tokens": 707
+      },
+      "n": 63
+    },
+    "info": {
+      "input_chars": 51062,
+      "usage": {
+        "input_tokens": 18637,
+        "output_tokens": 6292,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}
+{
+  "slug": "square",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33502,
+      "usage": {
+        "input_tokens": 10430,
+        "output_tokens": 34732,
+        "cache_read_input_tokens": 512
+      },
+      "n": 66
+    },
+    "info": {
+      "input_chars": 31396,
+      "usage": {
+        "input_tokens": 8488,
+        "output_tokens": 33473,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "dena",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "info: gateway/usage not sealed on HY4",
+    "info: prompt hash drift (usage)",
+    "info: quote 1 no evidence or >80 chars",
+    "info#1: text 84 chars > 80"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 41962,
+      "usage": {
+        "input_tokens": 16811,
+        "output_tokens": 6880,
+        "cache_read_input_tokens": 707
+      },
+      "n": 69
+    },
+    "info": {
+      "input_chars": 33217,
+      "usage": {
+        "input_tokens": 12478,
+        "output_tokens": 6267,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}
+[56/56] {'ok': 39, 'no_sealed': 13, 'gate_failed': 4}

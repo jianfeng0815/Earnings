@@ -689,3 +689,57 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_DeNA_Consolidated_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+        - 11
+        - 13
+        - 15
+        - 21
+        - 23
+        - 24
+        - 25
+        - 26
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+      input_sha256: 041ccd057fc0fed738df49ef9f89cf1062acd8cfaee7382d540e64e80e5cc574
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_DeNA_Consolidated_Financial_Results
+        code: A
+        pages:
+        - 4
+        - 6
+        - 7
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 17
+        - 20
+        - 29
+      input_sha256: 2c67aa4e2efc378566237afaa466e2f2383af9c1702743000464a1e8fdf92d35
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

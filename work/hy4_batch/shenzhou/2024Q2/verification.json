@@ -1,0 +1,26 @@
+{
+  "slug": "shenzhou",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35504,
+      "usage": {
+        "input_tokens": 19283,
+        "output_tokens": 25688
+      },
+      "n": 32
+    },
+    "info": {
+      "input_chars": 24080,
+      "usage": {
+        "input_tokens": 12777,
+        "output_tokens": 17828,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}

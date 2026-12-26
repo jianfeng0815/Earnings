@@ -1,0 +1,339 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "649",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Revenue  666  585  782  647  649  2,502  2,664"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "666",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Revenue  666  585  782  647  649  2,502  2,664"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "613.8",
+      "factor": 1000,
+      "src": "A8",
+      "quote": "  [4Q24 Operating Cost] KRW 613.8bn (QoQ 5.5% ▲/ YoY 5.1% ▼)"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "35",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Operating Income  19  4  111  66  35  (69)  216"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "19",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Operating Income  19  4  111  66  35  (69)  216"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "(181)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Pre-tax Profit  (7)  1  217  42  (181)  (159)  80"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "(7)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Pre-tax Profit  (7)  1  217  42  (181)  (159)  80"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "(14)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Tax  178  11  55  22  (14)  145  73"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "178",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Tax  178  11  55  22  (14)  145  73"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "(167)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Net Profit  (186)  (10)  162  21  (167)  (304)  6"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "(186)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Net Profit  (186)  (10)  162  21  (167)  (304)  6"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "current",
+      "raw": "(163)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Net Profit (controlling)  (172)  (0)  170  22  (163)  (256)  29"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "prior",
+      "raw": "(172)",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Net Profit (controlling)  (172)  (0)  170  22  (163)  (256)  29"
+    },
+    {
+      "m": "commission",
+      "period": "current",
+      "raw": "232",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Commission  254  227  263  225  232  980  947"
+    },
+    {
+      "m": "commission",
+      "period": "prior",
+      "raw": "254",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Commission  254  227  263  225  232  980  947"
+    },
+    {
+      "m": "labor",
+      "period": "current",
+      "raw": "179",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Labor Cost  183  180  183  179  179  744  720"
+    },
+    {
+      "m": "labor",
+      "period": "prior",
+      "raw": "183",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Labor Cost  183  180  183  179  179  744  720"
+    },
+    {
+      "m": "marketing",
+      "period": "current",
+      "raw": "121",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Marketing Cost  128  102  144  105  121  487  470"
+    },
+    {
+      "m": "marketing",
+      "period": "prior",
+      "raw": "128",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Marketing Cost  128  102  144  105  121  487  470"
+    },
+    {
+      "m": "other_cost",
+      "period": "current",
+      "raw": "45",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Other Costs (exc. D&A)  40  34  42  36  45  174  157"
+    },
+    {
+      "m": "other_cost",
+      "period": "prior",
+      "raw": "40",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  Other Costs (exc. D&A)  40  34  42  36  45  174  157"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "38",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  D&A  43  39  40  37  38  185  154"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "43",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  D&A  43  39  40  37  38  185  154"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "73",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  EBITDA  62  43  151  103  73  117  370"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "62",
+      "factor": 1000,
+      "src": "A10",
+      "quote": "  EBITDA  62  43  151  103  73  117  370"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "current",
+      "raw": "11.3%",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  EBITDA  62  43  151  103  73  117  370\n\n  Margin(%)  9.2%  7.3%  19.3%  15.9%  11.3%  4.7%  13.9%"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "prior",
+      "raw": "9.2%",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  EBITDA  62  43  151  103  73  117  370\n\n  Margin(%)  9.2%  7.3%  19.3%  15.9%  11.3%  4.7%  13.9%"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "5.4%",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Operating Income  19  4  111  66  35  (69)  216\n\n  Margin(%)  2.8%  0.6%  14.2%  10.1%  5.4%  -2.7%  8.1%"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "2.8%",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Operating Income  19  4  111  66  35  (69)  216\n\n  Margin(%)  2.8%  0.6%  14.2%  10.1%  5.4%  -2.7%  8.1%"
+    },
+    {
+      "m": "cur_assets",
+      "period": "current",
+      "raw": "1,115",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Current Assets  906  1,211  999  1,009  1,115  906  1,115"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "578",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Cash and Cash Equivalents  430  759  473  529  578  430  578"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "277",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Accounts Receivable  255  221  337  241  277  255  277"
+    },
+    {
+      "m": "inv_assets",
+      "period": "current",
+      "raw": "2,920",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Investment Assets  2,996  2,920  2,844  2,906  2,920  2,996  2,920"
+    },
+    {
+      "m": "intangibles",
+      "period": "current",
+      "raw": "3,245",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Intangible Assets  3,229  3,328  3,375  3,202  3,245  3,229  3,245"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "8,179",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Total Assets  7,916  8,294  8,030  7,986  8,179  7,916  8,179"
+    },
+    {
+      "m": "cur_liab",
+      "period": "current",
+      "raw": "1,348",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Current Liabilities  1,940  1,790  972  993  1,348  1,940  1,348"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "617",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Short-term Debt  1,383  1,300  407  405  617  1,383  617"
+    },
+    {
+      "m": "noncur_liab",
+      "period": "current",
+      "raw": "1,355",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Non-Current Liabilities  897  1,363  1,681  1,725  1,355  897  1,355"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "2,703",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Total Liabilities  2,837  3,153  2,653  2,718  2,703  2,837  2,703"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "5,476",
+      "factor": 1000,
+      "src": "A11",
+      "quote": "  Total Equity  5,079  5,141  5,377  5,268  5,476  5,079  5,476"
+    }
+  ],
+  "missing": [
+    "fin_inc",
+    "fin_cost",
+    "nonop_inc",
+    "nonop_exp",
+    "equity_pl",
+    "rev_game",
+    "rev_goods",
+    "rev_service",
+    "rev_other",
+    "rev_mobile_ytd",
+    "rev_pc_console_ytd",
+    "rev_other_ytd",
+    "bonds"
+  ]
+}

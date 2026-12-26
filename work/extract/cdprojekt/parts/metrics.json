@@ -318,5 +318,26 @@
     "section": "股本",
     "calc": null,
     "source": "A3: Weighted average number of outstanding shares"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gross_profit",
+      "den": "rev"
+    }
   }
 ]

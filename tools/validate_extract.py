@@ -81,6 +81,11 @@ def check_quote(tag, fname, page, quote):
                 if body_ok(pdfpg.get_text(sort=False)): return True
                 for b in pdfpg.get_text("blocks", sort=True):
                     if body_ok(str(b[4])): return True
+    # HTML-derived textify pages use "|" as a column delimiter and private-use
+    # glyphs as apostrophes; PDF layout blocks use a different one. Apply the
+    # same glyph-only normalization to the same cited physical page as the
+    # sealed gate and the parts converter, never across files or pages.
+    if body_ok(body): return True
     # allow quote spanning into next page
     nxt = pg.get(page + 1, "") if page else ""
     if page and nq in norm(body + nxt):
@@ -93,7 +98,7 @@ def check_quote(tag, fname, page, quote):
     return False
 
 def parse_raw(raw):
-    s = str(raw).strip().replace("\u2212", "-").replace(",", "").replace("，", "")
+    s = str(raw).strip().replace("\u2212", "-").replace(",", "").replace("，", "").replace("\u25b3", "-")
     neg = s.startswith("(") and s.endswith(")")
     s = s.strip("()").replace("%", "").strip()
     v = float(s)
@@ -165,9 +170,15 @@ else:
                 and not str(f.get("m", "")).startswith(("capex", "capx")) and not f.get("sign_ok") \
                 and not re.search(r"费用|开支|成本|费|expense|cost|capex|资本开支|S&M|G&A|R&D|支出", mets.get(f.get("m"), {}).get("label", ""), re.I):
             E(f"{tag}: quote shows the number in parentheses (negative) but value is positive; fix sign or set sign_ok=true with a note")
+        # Official tables sometimes use a space as the thousands separator
+        # ("-2 872"), while the delivered raw contract forbids whitespace and
+        # uses comma grouping ("(2,872)"). Compare the digits under the same
+        # glyph/separation normalization as the sealed gate and the converter;
+        # the value gate above still requires parse_raw(raw) * factor == value.
+        compact = lambda x: re.sub(r"[\s,]", "", norm(str(x))).replace("\u2212", "-")
         if check_quote(tag, f.get("file", ""), int(f.get("page", 0) or 0), f.get("quote", "")):
-            nraw = norm(str(f["raw"]))
-            if nraw.strip("()") not in norm(f["quote"]):
+            nraw = compact(f["raw"]).strip("()")
+            if nraw and nraw.lstrip("-") not in compact(f["quote"]):
                 E(f"{tag}: raw '{f['raw']}' not inside quote")
         fq = str(f.get("file", ""))[:6]
         if f.get("q") in QMAIN and fq != f.get("q") and not f.get("restated_in"):

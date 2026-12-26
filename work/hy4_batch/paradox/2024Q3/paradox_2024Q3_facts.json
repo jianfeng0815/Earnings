@@ -1,0 +1,441 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "433,994",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Revenues  433,994  426,442  1,491,848  1,646,553  2,642,107"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "426,442",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Revenues  433,994  426,442  1,491,848  1,646,553  2,642,107"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "-217,092",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Cost of goods sold  -217,092  -254,508  -940,967  -855,340  -1,567,321"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "-254,508",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Cost of goods sold  -217,092  -254,508  -940,967  -855,340  -1,567,321"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "216,902",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Gross profit  216,902  171,934  550,881  791,214  1,074,786"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "171,934",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Gross profit  216,902  171,934  550,881  791,214  1,074,786"
+    },
+    {
+      "m": "selling_exp",
+      "period": "current",
+      "raw": "-44,239",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Selling expenses  -44,239  -65,544  -165,347  -203,595  -291,180"
+    },
+    {
+      "m": "selling_exp",
+      "period": "prior",
+      "raw": "-65,544",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Selling expenses  -44,239  -65,544  -165,347  -203,595  -291,180"
+    },
+    {
+      "m": "admin_exp",
+      "period": "current",
+      "raw": "-22,121",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Administrative expenses  -22,121  -22,750  -74,645  -71,935  -99,225"
+    },
+    {
+      "m": "admin_exp",
+      "period": "prior",
+      "raw": "-22,750",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Administrative expenses  -22,121  -22,750  -74,645  -71,935  -99,225"
+    },
+    {
+      "m": "other_income",
+      "period": "current",
+      "raw": "1,721",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Other income  1,721  1,899  25,412  18,780  20,916"
+    },
+    {
+      "m": "other_income",
+      "period": "prior",
+      "raw": "1,899",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Other income  1,721  1,899  25,412  18,780  20,916"
+    },
+    {
+      "m": "other_expense",
+      "period": "current",
+      "raw": "-9,425",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Other expenses  -9,425  -176  -10,196  -503  -47,428"
+    },
+    {
+      "m": "other_expense",
+      "period": "prior",
+      "raw": "-176",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Other expenses  -9,425  -176  -10,196  -503  -47,428"
+    },
+    {
+      "m": "op_profit",
+      "period": "current",
+      "raw": "142,838",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Operating profit  142,838  85,363  326,105  533,961  657,868"
+    },
+    {
+      "m": "op_profit",
+      "period": "prior",
+      "raw": "85,363",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Operating profit  142,838  85,363  326,105  533,961  657,868"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "33%",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Operating margin  33%  20%  22%  32%  25%"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "20%",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Operating margin  33%  20%  22%  32%  25%"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "9,188",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Financial income  9,188  5,847  32,633  15,798  25,086"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "5,847",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Financial income  9,188  5,847  32,633  15,798  25,086"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "151,228",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Profit after financial items  151,228  88,465  353,007  556,486  687,759"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "88,465",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Profit after financial items  151,228  88,465  353,007  556,486  687,759"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "-31,566",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Tax  -31,566  -19,171  -79,199  -124,129  -157,134"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "-19,171",
+      "factor": -0.001,
+      "src": "A13",
+      "quote": "Tax  -31,566  -19,171  -79,199  -124,129  -157,134"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "119,661",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Profit for the period  119,661  69,294  273,808  432,356  530,625"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "69,294",
+      "factor": 0.001,
+      "src": "A13",
+      "quote": "Profit for the period  119,661  69,294  273,808  432,356  530,625"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "121,031",
+      "factor": 0.001,
+      "src": "A16",
+      "quote": "Adjustment of depreciation, amortisation and write-downs  121,031  146,798  595,039  488,313  990,312"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "146,798",
+      "factor": 0.001,
+      "src": "A16",
+      "quote": "Adjustment of depreciation, amortisation and write-downs  121,031  146,798  595,039  488,313  990,312"
+    },
+    {
+      "m": "rev_pc",
+      "period": "current",
+      "raw": "380,180",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "PC  380,180  330,970  1,285,606  1,310,551  2,202,494"
+    },
+    {
+      "m": "rev_pc",
+      "period": "prior",
+      "raw": "330,970",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "PC  380,180  330,970  1,285,606  1,310,551  2,202,494"
+    },
+    {
+      "m": "rev_console",
+      "period": "current",
+      "raw": "38,111",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Console  38,111  65,066  151,732  231,557  310,562"
+    },
+    {
+      "m": "rev_console",
+      "period": "prior",
+      "raw": "65,066",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Console  38,111  65,066  151,732  231,557  310,562"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "12,143",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Mobile  12,143  16,704  38,660  51,534  65,756"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "16,704",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Mobile  12,143  16,704  38,660  51,534  65,756"
+    },
+    {
+      "m": "rev_other_cat",
+      "period": "current",
+      "raw": "3,560",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Other  3,560  13,702  15,849  52,910  63,295"
+    },
+    {
+      "m": "rev_other_cat",
+      "period": "prior",
+      "raw": "13,702",
+      "factor": 0.001,
+      "src": "A19",
+      "quote": "Other  3,560  13,702  15,849  52,910  63,295"
+    },
+    {
+      "m": "rev_steam",
+      "period": "current",
+      "raw": "370.4",
+      "factor": 1,
+      "src": "A19",
+      "quote": "During the quarter and the 9-month period respectively MSEK 370.4 (MSEK 323.2) and MSEK 1,240.1 (MSEK 1,143.3) of the group's revenue came\nfrom one and the same platform - Steam."
+    },
+    {
+      "m": "rev_steam",
+      "period": "prior",
+      "raw": "323.2",
+      "factor": 1,
+      "src": "A19",
+      "quote": "During the quarter and the 9-month period respectively MSEK 370.4 (MSEK 323.2) and MSEK 1,240.1 (MSEK 1,143.3) of the group's revenue came\nfrom one and the same platform - Steam."
+    },
+    {
+      "m": "coming_releases",
+      "period": "current",
+      "raw": "8",
+      "factor": 1,
+      "src": "A4",
+      "quote": "  6  8\n  Million MAU  Games in pipeline"
+    },
+    {
+      "m": "avg_employees",
+      "period": "current",
+      "raw": "584",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Average number of employees  584  634  591  658  649"
+    },
+    {
+      "m": "cap_dev",
+      "period": "current",
+      "raw": "1,387,301",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Capitalised development  1,387,301  1,785,667  1,463,202"
+    },
+    {
+      "m": "licenses",
+      "period": "current",
+      "raw": "65,835",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Licenses, brands and similar rights  65,835  126,991  105,532"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "202,667",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Accounts receivable  202,667  219,261  358,219"
+    },
+    {
+      "m": "prepaid",
+      "period": "current",
+      "raw": "102,422",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Prepaid expenses and accrued revenue  102,422  77,186  57,837"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "1,190,355",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Cash and cash equivalents  1,190,355  734,902  1,098,025"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "3,239,084",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "TOTAL ASSETS  3,239,084  3,433,686  3,580,126"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "2,589,982",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Total equity  2,589,982  2,528,527  2,620,455"
+    },
+    {
+      "m": "accrued_exp",
+      "period": "current",
+      "raw": "290,684",
+      "factor": 0.001,
+      "src": "A14",
+      "quote": "Accrued expenses and prepaid revenues  290,684  417,031  493,864"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "80%",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Equity/assets ratio  80%  74%  80%  74%  73%"
+    },
+    {
+      "m": "cfo",
+      "period": "current",
+      "raw": "153,666",
+      "factor": 0.001,
+      "src": "A16",
+      "quote": "Cash flow from current operations  153,666  260,140  681,722  926,326  1,451,842"
+    },
+    {
+      "m": "capex_dev",
+      "period": "current",
+      "raw": "-114,982",
+      "factor": -0.001,
+      "src": "A16",
+      "quote": "Investments in capitalised development  -114,982  -160,696  -444,211  -553,945  -676,045"
+    },
+    {
+      "m": "cfi",
+      "period": "current",
+      "raw": "-115,293",
+      "factor": 0.001,
+      "src": "A16",
+      "quote": "Cash flow from investing activities  -115,293  -359,129  -244,367  -701,660  -848,278"
+    },
+    {
+      "m": "cff",
+      "period": "current",
+      "raw": "-9,600",
+      "factor": 0.001,
+      "src": "A16",
+      "quote": "Cash flow from financing activities  -9,600  -9,525  -345,518  -238,820  -248,960"
+    },
+    {
+      "m": "avg_shares",
+      "period": "current",
+      "raw": "105,623,025",
+      "factor": 1e-06,
+      "src": "A12",
+      "quote": "Average number of shares before dilution  105,623,025  105,623,025  105,623,025  105,620,481  105,621,117"
+    }
+  ],
+  "missing": [
+    "divest_gain",
+    "buyback_shares",
+    "buyback_amt"
+  ]
+}

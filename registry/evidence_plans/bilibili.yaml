@@ -605,3 +605,35 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: 72f1fc506ec677a016dd6852622e02748d3ddfcc22ba505d760bf8c452a934d0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: transcript
+        stem: 2023Q1_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 80
+      input_sha256: 69c993861b75033a7ebc4c53d0d4f66386111a3d5e5d72485f50d3b83b84253e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

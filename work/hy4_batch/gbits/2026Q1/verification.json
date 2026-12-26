@@ -1,0 +1,26 @@
+{
+  "slug": "gbits",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 20240,
+      "usage": {
+        "input_tokens": 11561,
+        "output_tokens": 33863
+      },
+      "n": 59
+    },
+    "info": {
+      "input_chars": 6265,
+      "usage": {
+        "input_tokens": 3485,
+        "output_tokens": 19564,
+        "cache_read_input_tokens": 640
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}

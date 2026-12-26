@@ -1,0 +1,31 @@
+{
+  "slug": "segasammy",
+  "quarter": "2025Q2",
+  "facts": 67,
+  "info": 8,
+  "metrics": 40,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q2_earnings_Sega Sammy_Financial_Results.txt",
+    "2025Q2_presentation_Sega Sammy_Presentation.txt"
+  ],
+  "info_files": [
+    "2025Q2_earnings_Sega Sammy_Financial_Results.txt",
+    "2025Q2_presentation_Sega Sammy_Presentation.txt",
+    "2025Q2_transcript_Sega Sammy_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 12853,
+      "output_tokens": 23710,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 8867,
+      "output_tokens": 44030,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

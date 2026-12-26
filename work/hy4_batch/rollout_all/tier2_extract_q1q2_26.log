@@ -1,0 +1,39 @@
+pending tier2 tasks 56 workers 3
+DONE century_2026Q1_info {'usage': {'input_tokens': 3125, 'output_tokens': 19386, 'cache_read_input_tokens': 640}, 'quote_failures': 2, 'items': 5}
+DONE century_2026Q1_facts {'usage': {'input_tokens': 7881, 'output_tokens': 29743, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
+[1/56] century 2026Q1 facts ok 
+DONE century_2026Q1_info {'usage': {'input_tokens': 3125, 'output_tokens': 8848, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 1}
+[2/56] century 2026Q1 info ok 
+DONE gbits_2026Q1_facts {'usage': {'input_tokens': 11561, 'output_tokens': 33863}, 'quote_failures': 0, 'items': 59}
+[3/56] gbits 2026Q1 facts ok 
+DONE gbits_2026Q1_info {'usage': {'input_tokens': 3485, 'output_tokens': 20108, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 7}
+DONE perfect_2026Q1_info {'usage': {'input_tokens': 4303, 'output_tokens': 22663, 'cache_read_input_tokens': 256}, 'quote_failures': 0, 'items': 7}
+[4/56] perfect 2026Q1 info ok 
+DONE perfect_2026Q1_facts {'usage': {'input_tokens': 7246, 'output_tokens': 32325, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 54}
+[5/56] perfect 2026Q1 facts ok 
+DONE gbits_2026Q1_info {'usage': {'input_tokens': 3485, 'output_tokens': 19564, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 7}
+[6/56] gbits 2026Q1 info ok 
+DONE bilibili_2026Q1_info {'usage': {'input_tokens': 10389, 'output_tokens': 31060, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[7/56] bilibili 2026Q1 info ok 
+DONE bilibili_2026Q1_facts {'usage': {'input_tokens': 9961, 'output_tokens': 34843, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 64}
+[8/56] bilibili 2026Q1 facts ok 
+DONE bandai_2026Q1_facts {'usage': {'input_tokens': 17944, 'output_tokens': 42006, 'cache_read_input_tokens': 512}, 'quote_failures': 36, 'items': 54}
+DONE bandai_2026Q1_info {'usage': {'input_tokens': 10669, 'output_tokens': 33323, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[9/56] bandai 2026Q1 info ok 
+DONE square_2026Q1_facts {'usage': {'input_tokens': 14035, 'output_tokens': 30249, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 27}
+[10/56] square 2026Q1 facts ok 
+DONE bandai_2026Q1_facts {'usage': {'input_tokens': 17944, 'output_tokens': 33215, 'cache_read_input_tokens': 512}, 'quote_failures': 3, 'items': 54}
+DONE segasammy_2026Q1_facts {'usage': {'input_tokens': 16083, 'output_tokens': 15798, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 5}
+[11/56] segasammy 2026Q1 facts ok 
+DONE square_2026Q1_info {'usage': {'input_tokens': 11107, 'output_tokens': 33294, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[12/56] square 2026Q1 info ok 
+DONE bandai_2026Q1_facts {'usage': {'input_tokens': 17944, 'output_tokens': 28884, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 55}
+[13/56] bandai 2026Q1 facts ok 
+DONE segasammy_2026Q1_info {'usage': {'input_tokens': 10666, 'output_tokens': 31778, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[14/56] segasammy 2026Q1 info ok 
+DONE ncsoft_2026Q1_facts {'usage': {'input_tokens': 2073, 'output_tokens': 21242, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 8}
+[15/56] ncsoft 2026Q1 facts ok 
+DONE ncsoft_2026Q1_info {'usage': {'input_tokens': 3772, 'output_tokens': 33707, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[16/56] ncsoft 2026Q1 info ok 
+DONE netmarble_2026Q1_facts {'usage': {'input_tokens': 7828, 'output_tokens': 28264, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 41}
+[17/56] netmarble 2026Q1 facts ok 

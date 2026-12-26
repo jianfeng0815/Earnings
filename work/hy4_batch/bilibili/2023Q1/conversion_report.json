@@ -1,0 +1,27 @@
+{
+  "slug": "bilibili",
+  "quarter": "2023Q1",
+  "facts": 35,
+  "info": 0,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2023Q1_earnings_哔哩哔哩_Financial_Results.txt"
+  ],
+  "info_files": [],
+  "usage": {
+    "facts": {
+      "input_tokens": 6541,
+      "output_tokens": 29762,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 6308,
+      "output_tokens": 21960,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true,
+  "base_year_info_sealed": true
+}

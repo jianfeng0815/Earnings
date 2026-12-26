@@ -1,0 +1,66 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "665,040",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  (2) Consolidated Financial Position  (Millions of Yen, except percentages and per share amounts)\n  Total equity  Ratio of equity  Equity attributable\n  attributable to  attributable to  to owners of the\n  owners of the  owners of the  parent per share\n  Total assets  Total equity  parent  parent  (yen)\nMarch 31, 2025  665,040  481,868  481,852  72.5%  3,554.61"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "481,868",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  (2) Consolidated Financial Position  (Millions of Yen, except percentages and per share amounts)\n  Total equity  Ratio of equity  Equity attributable\n  attributable to  attributable to  to owners of the\n  owners of the  owners of the  parent per share\n  Total assets  Total equity  parent  parent  (yen)\nMarch 31, 2025  665,040  481,868  481,852  72.5%  3,554.61"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "72.5%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  (2) Consolidated Financial Position  (Millions of Yen, except percentages and per share amounts)\n  Total equity  Ratio of equity  Equity attributable\n  attributable to  attributable to  to owners of the\n  owners of the  owners of the  parent per share\n  Total assets  Total equity  parent  parent  (yen)\nMarch 31, 2025  665,040  481,868  481,852  72.5%  3,554.61"
+    }
+  ],
+  "missing": [
+    "rev",
+    "rev_product",
+    "rev_service",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "biz_profit",
+    "other_inc_exp",
+    "op_profit",
+    "fin_income",
+    "fin_costs",
+    "equity_method",
+    "pbt",
+    "tax",
+    "net_profit",
+    "np_parent",
+    "total_ci",
+    "guide_rev_fy",
+    "guide_bp_fy",
+    "guide_np_fy",
+    "seg_de_rev",
+    "seg_arcade_rev",
+    "seg_gs_rev",
+    "seg_sports_rev",
+    "seg_other_rev",
+    "seg_de_bp",
+    "seg_arcade_bp",
+    "seg_gs_bp",
+    "seg_sports_bp",
+    "seg_other_bp",
+    "seg_adj_bp",
+    "seg_de_op",
+    "seg_sports_op",
+    "synkros_machines",
+    "pilates_studios",
+    "ygo_md_downloads"
+  ]
+}

@@ -1,11 +1,6 @@
 {
   "results": [
     {
-      "slug": "bandai",
-      "quarter": "2024Q1",
-      "state": "gate_not_passed"
-    },
-    {
       "slug": "bilibili",
       "quarter": "2024Q1",
       "state": "ok",
@@ -19,6 +14,14 @@
       "state": "ok",
       "problems": [],
       "facts": 0,
+      "info": 8
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 52,
       "info": 8
     },
     {
@@ -108,7 +111,10 @@
     {
       "slug": "ncsoft",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 7
     },
     {
       "slug": "neowiz",
@@ -116,9 +122,12 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "netmarble",
+      "slug": "kakaogames",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 46,
+      "info": 8
     },
     {
       "slug": "nexon",
@@ -136,9 +145,12 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "perfect",
+      "slug": "netmarble",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 41,
+      "info": 8
     },
     {
       "slug": "playtika",
@@ -158,7 +170,10 @@
     {
       "slug": "segasammy",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 5,
+      "info": 8
     },
     {
       "slug": "shenzhou",
@@ -166,9 +181,12 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "square",
+      "slug": "perfect",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 57,
+      "info": 6
     },
     {
       "slug": "wemade",
@@ -176,16 +194,1750 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "kakaogames",
+      "slug": "square",
       "quarter": "2024Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 50,
+      "info": 8
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 58,
+      "info": 7
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 22,
+      "info": 6
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 55,
+      "info": 8
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 61,
+      "info": 7
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 41,
+      "info": 7
+    },
+    {
+      "slug": "giant",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 11,
+      "info": 8
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 8
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 46,
+      "info": 7
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 52,
+      "info": 8
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q2",
       "state": "ok",
       "problems": [],
       "facts": 46,
       "info": 8
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 67,
+      "info": 8
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 67,
+      "info": 8
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2024Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 53,
+      "info": 8
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 37,
+      "info": 8
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 56,
+      "info": 8
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 43,
+      "info": 8
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 49,
+      "info": 7
+    },
+    {
+      "slug": "giant",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 28,
+      "info": 8
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 50,
+      "info": 8
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 7
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 51,
+      "info": 8
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 49,
+      "info": 6
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 66,
+      "info": 8
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 67,
+      "info": 8
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 39,
+      "info": 7
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2024Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 30,
+      "info": 8
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 49,
+      "info": 8
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 69,
+      "info": 8
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 29,
+      "info": 7
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 8
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 8
+    },
+    {
+      "slug": "giant",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 41,
+      "info": 8
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 8
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 46,
+      "info": 8
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 51,
+      "info": 8
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 51,
+      "info": 8
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 36,
+      "info": 8
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 33,
+      "info": 8
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2024Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q4",
+      "state": "ok",
+      "problems": [],
+      "facts": 28,
+      "info": 8
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 58,
+      "info": 8
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 8,
+      "info": 8
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 4,
+      "info": 8
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 58,
+      "info": 4
+    },
+    {
+      "slug": "giant",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 48,
+      "info": 8
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 56,
+      "info": 7
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 26,
+      "info": 7
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 41,
+      "info": 8
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 68,
+      "info": 8
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 58,
+      "info": 7
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 40,
+      "info": 8
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 37,
+      "info": 8
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2025Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 6,
+      "info": 8
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 60,
+      "info": 8
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 61,
+      "info": 7
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 36,
+      "info": 8
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 38,
+      "info": 8
+    },
+    {
+      "slug": "giant",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 24,
+      "info": 8
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 18,
+      "info": 8
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 27,
+      "info": 8
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 41,
+      "info": 8
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2025Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "giant",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2025Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "giant",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2025Q4",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "giant",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2026Q1",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "giant",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2026Q2",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q2",
+      "state": "ok",
+      "problems": [],
+      "facts": 48,
+      "info": 8
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 53,
+      "info": 2
+    },
+    {
+      "slug": "giant",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gungho",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kaiying",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "koeitecmo",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "konami",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "mixi",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "neowiz",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "nexon",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "paradox",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "pearlabyss",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "playtika",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "remedy",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shenzhou",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "wemade",
+      "quarter": "2026Q3",
+      "state": "gate_not_passed"
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q3",
+      "state": "ok",
+      "problems": [],
+      "facts": 65,
+      "info": 8
     }
   ],
   "states": {
-    "gate_not_passed": 19,
-    "ok": 11
+    "ok": 80,
+    "gate_not_passed": 259
   }
 }

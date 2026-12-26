@@ -1,0 +1,488 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "643,816",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Net sales  611,391  643,816"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "611,391",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Net sales  611,391  643,816"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "381,536",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Cost of sales  356,470  381,536"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "356,470",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Cost of sales  356,470  381,536"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "262,279",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Gross profit  254,920  262,279"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "254,920",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Gross profit  254,920  262,279"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "156,798",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Selling, general and administrative expenses  141,249  156,798"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "141,249",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Selling, general and administrative expenses  141,249  156,798"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "105,481",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Operating profit  113,670  105,481"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "113,670",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Operating profit  113,670  105,481"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "current",
+      "raw": "110,196",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Ordinary profit  115,553  110,196"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "prior",
+      "raw": "115,553",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Ordinary profit  115,553  110,196"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "110,572",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Profit before income taxes  115,661  110,572"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "115,661",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Profit before income taxes  115,661  110,572"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "31,514",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Income taxes  34,840  31,514"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "34,840",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Income taxes  34,840  31,514"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "78,909",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Profit attributable to owners of parent  80,727  78,909"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "80,727",
+      "factor": 1,
+      "src": "A15",
+      "quote": "Profit attributable to owners of parent  80,727  78,909"
+    },
+    {
+      "m": "comp_income",
+      "period": "current",
+      "raw": "86,518",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Comprehensive income  86,618  86,518"
+    },
+    {
+      "m": "comp_income",
+      "period": "prior",
+      "raw": "86,618",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Comprehensive income  86,618  86,518"
+    },
+    {
+      "m": "seg_toy_rev",
+      "period": "current",
+      "raw": "317,830",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_toy_rev",
+      "period": "prior",
+      "raw": "291,633",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_toy_op",
+      "period": "current",
+      "raw": "65,035",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_toy_op",
+      "period": "prior",
+      "raw": "59,743",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "seg_digital_rev",
+      "period": "current",
+      "raw": "231,504",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_digital_rev",
+      "period": "prior",
+      "raw": "228,550",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_digital_op",
+      "period": "current",
+      "raw": "37,386",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_digital_op",
+      "period": "prior",
+      "raw": "44,703",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "seg_vm_rev",
+      "period": "current",
+      "raw": "41,078",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_vm_rev",
+      "period": "prior",
+      "raw": "41,289",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_vm_op",
+      "period": "current",
+      "raw": "5,359",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_vm_op",
+      "period": "prior",
+      "raw": "6,711",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "seg_amuse_rev",
+      "period": "current",
+      "raw": "75,380",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_amuse_rev",
+      "period": "prior",
+      "raw": "71,640",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_amuse_op",
+      "period": "current",
+      "raw": "7,046",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_amuse_op",
+      "period": "prior",
+      "raw": "7,292",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "seg_other_rev",
+      "period": "current",
+      "raw": "18,457",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_other_rev",
+      "period": "prior",
+      "raw": "17,395",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_other_op",
+      "period": "current",
+      "raw": "1,150",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_other_op",
+      "period": "prior",
+      "raw": "1,245",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "current",
+      "raw": "(40,436)",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Total  317,830  231,504  41,078  75,380  665,794  18,457  684,252  (40,436)  643,816"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "prior",
+      "raw": "(39,118)",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Total  291,633  228,550  41,289  71,640  633,113  17,395  650,509  (39,118)  611,391"
+    },
+    {
+      "m": "seg_elim_op",
+      "period": "current",
+      "raw": "(10,495)",
+      "factor": 1,
+      "src": "A18",
+      "quote": "Segment profit  65,035  37,386  5,359  7,046  114,826  1,150  115,976  (10,495)  105,481"
+    },
+    {
+      "m": "seg_elim_op",
+      "period": "prior",
+      "raw": "(6,026)",
+      "factor": 1,
+      "src": "A17",
+      "quote": "Segment profit  59,743  44,703  6,711  7,292  118,452  1,245  119,697  (6,026)  113,670"
+    },
+    {
+      "m": "amuse_sss_yoy",
+      "period": "current",
+      "raw": "106.0%",
+      "factor": 1,
+      "src": "A7",
+      "quote": "As for the Amusement Business, net sales for existing amusement facilities in Japan increased to 106.0% year on year."
+    },
+    {
+      "m": "toy_tariff_refund",
+      "period": "current",
+      "raw": "2.0",
+      "factor": 1000,
+      "src": "C5",
+      "quote": "Impact of U.S. tariff policy on operating profit: around ¥2.0 billion"
+    },
+    {
+      "m": "fy_rev_guid",
+      "period": "current",
+      "raw": "1,250,000",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Revised projections (B)  1,250,000  165,000  172,000  120,000  185.38"
+    },
+    {
+      "m": "fy_op_guid",
+      "period": "current",
+      "raw": "165,000",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Revised projections (B)  1,250,000  165,000  172,000  120,000  185.38"
+    },
+    {
+      "m": "fy_ni_parent_guid",
+      "period": "current",
+      "raw": "120,000",
+      "factor": 1,
+      "src": "A12",
+      "quote": "Revised projections (B)  1,250,000  165,000  172,000  120,000  185.38"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "372,487",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Cash and deposits  388,460  372,487"
+    },
+    {
+      "m": "receivables",
+      "period": "current",
+      "raw": "159,102",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Notes and accounts receivable - trade, and contract assets  123,998  159,102"
+    },
+    {
+      "m": "inventory_goods",
+      "period": "current",
+      "raw": "57,540",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Merchandise and finished goods  43,375  57,540"
+    },
+    {
+      "m": "inv_securities",
+      "period": "current",
+      "raw": "183,145",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Investment securities  173,350  183,145"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "1,160,358",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total assets  1,102,636  1,160,358"
+    },
+    {
+      "m": "payables",
+      "period": "current",
+      "raw": "121,819",
+      "factor": 1,
+      "src": "A14",
+      "quote": "Notes and accounts payable - trade  98,068  121,819"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "318,728",
+      "factor": 1,
+      "src": "A14",
+      "quote": "Total liabilities  309,420  318,728"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "841,629",
+      "factor": 1,
+      "src": "A14",
+      "quote": "Total net assets  793,216  841,629"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "72.5%",
+      "factor": 1,
+      "src": "A7",
+      "quote": "As a result, the equity ratio became 72.5% compared with 71.9% at the end of the previous fiscal year."
+    },
+    {
+      "m": "shares_outstanding",
+      "period": "current",
+      "raw": "650,000,000",
+      "factor": 1e-06,
+      "src": "A4",
+      "quote": "As of September 30, 2025  650,000,000 shares"
+    },
+    {
+      "m": "shares_avg",
+      "period": "current",
+      "raw": "647,282,288",
+      "factor": 1e-06,
+      "src": "A4",
+      "quote": "For the Second Quarter (Six Months) of the Fiscal Year Ending March 31, 2026  647,282,288 shares"
+    }
+  ],
+  "missing": [
+    "console_repeat_units_2h_fcst",
+    "console_new_units_2h_fcst"
+  ]
+}

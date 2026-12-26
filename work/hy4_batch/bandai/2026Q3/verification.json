@@ -1,34 +1,27 @@
 {
   "slug": "bandai",
   "quarter": "2026Q3",
-  "errors": [
-    "facts: gateway/usage not sealed on HY4",
-    "facts: evidence hash drift",
-    "facts: prompt hash drift (usage)",
-    "info: gateway/usage not sealed on HY4",
-    "info: evidence hash drift",
-    "info: prompt hash drift (usage)"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
-      "input_chars": 28267,
+      "input_chars": 28278,
       "usage": {
-        "input_tokens": 20884,
-        "output_tokens": 7006,
-        "cache_creation_input_tokens": 707
+        "input_tokens": 16524,
+        "output_tokens": 29337,
+        "cache_read_input_tokens": 512
       },
-      "n": 63
+      "n": 62
     },
     "info": {
-      "input_chars": 19112,
+      "input_chars": 18634,
       "usage": {
-        "input_tokens": 14612,
-        "output_tokens": 5241,
-        "cache_creation_input_tokens": 1104
+        "input_tokens": 10617,
+        "output_tokens": 33001,
+        "cache_read_input_tokens": 640
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

@@ -1,0 +1,103 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "557,383",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Quarterly performance\n\n  (Unit : KRW MN)\n\n  Revenue  557,383  Operating Income"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "360,278",
+      "factor": 1,
+      "src": "A4",
+      "quote": "404,218  382,393  360,278  360,036  113,277"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "113,277",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Revenue  557,383  Operating Income\n  404,218  382,393  360,278  360,036  113,277"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "5,220",
+      "factor": 1,
+      "src": "A4",
+      "quote": "↑55% YoY  5,220  15,079  3,247  ↑2,070% YoY"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "187,290",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Pre-tax Income  Net Income\n  435,145  347,360\n  187,290  ↑563% QoQ  152,428  TTP QoQ"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "31,252",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Pre-tax Income  Net Income\n  435,145  347,360\n  187,290  ↑563% QoQ  152,428  TTP QoQ\n  ↑499% YoY  ↑306% YoY\n  31,252  28,248  37,507"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "152,428",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Pre-tax Income  Net Income\n  435,145  347,360\n  187,290  ↑563% QoQ  152,428  TTP QoQ"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "37,507",
+      "factor": 1,
+      "src": "A4",
+      "quote": "Pre-tax Income  Net Income\n  435,145  347,360\n  187,290  ↑563% QoQ  152,428  TTP QoQ\n  ↑499% YoY  ↑306% YoY\n  31,252  28,248  37,507"
+    }
+  ],
+  "missing": [
+    "opex",
+    "opm",
+    "nonop",
+    "fin_inc",
+    "fin_exp",
+    "oth_gain",
+    "oth_loss",
+    "eq_method",
+    "tax",
+    "ni_parent",
+    "ni_nci",
+    "oci",
+    "seg_game_rev",
+    "seg_game_op",
+    "prod_lineage",
+    "prod_aion2",
+    "aion2_global_bookings",
+    "rd_exp",
+    "rd_ratio",
+    "cash",
+    "st_fin",
+    "st_inv",
+    "ar",
+    "cur_assets",
+    "total_assets",
+    "liquid_fa",
+    "cur_liab",
+    "bonds",
+    "equity",
+    "debt_ratio",
+    "cfo_gen",
+    "dep",
+    "amort"
+  ]
+}

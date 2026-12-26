@@ -543,3 +543,36 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: d13b01cb1c55e96d0e1aec03980a8ac426c148408843dbc252f7c5fd3924883f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 8
+      input_sha256: 16615e4f433f328ee71867a44af0d9751ffa1c148ade9c6c52983ddf04dae9d9
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

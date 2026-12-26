@@ -294,5 +294,37 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "A8: 流動比率は、前連結会計年度末に比べ5.4ポイント上昇し、348.7％となりました"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gross_profit",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_income",
+      "den": "rev"
+    }
   }
 ]

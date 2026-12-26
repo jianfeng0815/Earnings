@@ -1,0 +1,258 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "421,569",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Total assets  410,876  421,569"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "350,480",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Total current assets  339,219  350,480"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "71,703",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Total current liabilities  81,559  71,703"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "85,855",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Total liabilities  93,747  85,855"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "335,714",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Total net assets  317,129  335,714"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "79.5",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, the consolidated equity ratio stood at 79.5％ (77.0％ as of March 31, 2024)."
+    },
+    {
+      "m": "fy_guide_rev",
+      "period": "current",
+      "raw": "310,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": " Fiscal year ending  310,000  (13.0)  40,000  22.9  40,000  (3.7)  28,000  87.8  233.52 March 31, 2025"
+    },
+    {
+      "m": "fy_guide_op",
+      "period": "current",
+      "raw": "40,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": " Fiscal year ending  310,000  (13.0)  40,000  22.9  40,000  (3.7)  28,000  87.8  233.52 March 31, 2025"
+    },
+    {
+      "m": "fy_guide_ord",
+      "period": "current",
+      "raw": "40,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": " Fiscal year ending  310,000  (13.0)  40,000  22.9  40,000  (3.7)  28,000  87.8  233.52 March 31, 2025"
+    },
+    {
+      "m": "fy_guide_ni",
+      "period": "current",
+      "raw": "28,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": " Fiscal year ending  310,000  (13.0)  40,000  22.9  40,000  (3.7)  28,000  87.8  233.52 March 31, 2025"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "257,612",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Net sales  257,612  248,519"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "121,993",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Cost of sales  121,993  122,440"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "135,618",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Gross profit  135,618  126,078"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "100,699",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Selling, general and administrative expenses  100,699  92,697"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "34,918",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Operating income  34,918  33,381"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "40,910",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Ordinary income  40,910  37,759"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "39,458",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Profit before income taxes  39,458  37,721"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "12,674",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Total income taxes  12,674  12,982"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "26,768",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Profit attributable to owners of parent  26,768  24,718"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "179,654",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Total  179,654  44,858  22,745  12,429  259,688  (2,076)  257,612"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "30,715",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Segment operating income  30,715  5,488  8,929  3,210  48,343  (13,425)  34,918"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "44,858",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Total  179,654  44,858  22,745  12,429  259,688  (2,076)  257,612"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "5,488",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Segment operating income  30,715  5,488  8,929  3,210  48,343  (13,425)  34,918"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "prior",
+      "raw": "22,745",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Total  179,654  44,858  22,745  12,429  259,688  (2,076)  257,612"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "prior",
+      "raw": "8,929",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Segment operating income  30,715  5,488  8,929  3,210  48,343  (13,425)  34,918"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "prior",
+      "raw": "12,429",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Total  179,654  44,858  22,745  12,429  259,688  (2,076)  257,612"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "prior",
+      "raw": "3,210",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Segment operating income  30,715  5,488  8,929  3,210  48,343  (13,425)  34,918"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "prior",
+      "raw": "(13,425)",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  Segment operating income  30,715  5,488  8,929  3,210  48,343  (13,425)  34,918"
+    }
+  ],
+  "missing": [
+    "rev",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "op_income",
+    "op_margin",
+    "ordinary_income",
+    "pbt",
+    "income_tax",
+    "ni_parent",
+    "seg_de_rev",
+    "seg_de_op",
+    "seg_am_rev",
+    "seg_am_op",
+    "seg_pub_rev",
+    "seg_pub_op",
+    "seg_md_rev",
+    "seg_md_op",
+    "seg_adj_op",
+    "sub_hd_rev",
+    "sub_hd_op",
+    "sub_mmo_rev",
+    "sub_mmo_op",
+    "sub_smart_rev",
+    "sub_smart_op",
+    "units_packaged",
+    "units_download",
+    "units_catalog"
+  ]
+}

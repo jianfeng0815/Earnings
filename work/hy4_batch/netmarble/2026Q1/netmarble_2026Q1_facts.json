@@ -1,0 +1,347 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "6,517",
+      "factor": 100,
+      "src": "B9",
+      "quote": "매출액  6,239  7,176  6,960  7,976  6,517"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "6,239",
+      "factor": 100,
+      "src": "B9",
+      "quote": "매출액  6,239  7,176  6,960  7,976  6,517"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "5,986",
+      "factor": 100,
+      "src": "B7",
+      "quote": "[1Q26 영업비용] 5,986억(QoQ 12.8% ▼/ YoY 4.2% ▲)"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "5,742",
+      "factor": 100,
+      "src": "B7",
+      "quote": "6,165  6,051  (9.3%)  5,986\n  5,742  638"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "531",
+      "factor": 100,
+      "src": "B9",
+      "quote": "영업이익  497  1,011  909  1,108  531"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "497",
+      "factor": 100,
+      "src": "B9",
+      "quote": "영업이익  497  1,011  909  1,108  531"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "2,772",
+      "factor": 100,
+      "src": "B9",
+      "quote": "세전이익  976  1,899  559  28  2,772"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "976",
+      "factor": 100,
+      "src": "B9",
+      "quote": "세전이익  976  1,899  559  28  2,772"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "663",
+      "factor": 100,
+      "src": "B9",
+      "quote": "법인세비용  174  297  153  530  663"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "174",
+      "factor": 100,
+      "src": "B9",
+      "quote": "법인세비용  174  297  153  530  663"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "2,109",
+      "factor": 100,
+      "src": "B9",
+      "quote": "순이익  802  1,602  406  (502)  2,109"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "802",
+      "factor": 100,
+      "src": "B9",
+      "quote": "순이익  802  1,602  406  (502)  2,109"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "current",
+      "raw": "2,097",
+      "factor": 100,
+      "src": "B9",
+      "quote": "지배주주순이익  756  1,603  375  (484)  2,097"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "prior",
+      "raw": "756",
+      "factor": 100,
+      "src": "B9",
+      "quote": "지배주주순이익  756  1,603  375  (484)  2,097"
+    },
+    {
+      "m": "commission",
+      "period": "current",
+      "raw": "2,009",
+      "factor": 100,
+      "src": "B9",
+      "quote": "지급수수료  2,191  2,424  2,249  2,524  2,009"
+    },
+    {
+      "m": "commission",
+      "period": "prior",
+      "raw": "2,191",
+      "factor": 100,
+      "src": "B9",
+      "quote": "지급수수료  2,191  2,424  2,249  2,524  2,009"
+    },
+    {
+      "m": "labor",
+      "period": "current",
+      "raw": "1,676",
+      "factor": 100,
+      "src": "B9",
+      "quote": "인건비  1,721  1,749  1,704  1,820  1,676"
+    },
+    {
+      "m": "labor",
+      "period": "prior",
+      "raw": "1,721",
+      "factor": 100,
+      "src": "B9",
+      "quote": "인건비  1,721  1,749  1,704  1,820  1,676"
+    },
+    {
+      "m": "marketing",
+      "period": "current",
+      "raw": "1,682",
+      "factor": 100,
+      "src": "B9",
+      "quote": "마케팅비  1,142  1,354  1,453  1,787  1,682"
+    },
+    {
+      "m": "marketing",
+      "period": "prior",
+      "raw": "1,142",
+      "factor": 100,
+      "src": "B9",
+      "quote": "마케팅비  1,142  1,354  1,453  1,787  1,682"
+    },
+    {
+      "m": "other_cost",
+      "period": "current",
+      "raw": "311",
+      "factor": 100,
+      "src": "B9",
+      "quote": "기타 (감가상각비 제외)  369  338  330  356  311"
+    },
+    {
+      "m": "other_cost",
+      "period": "prior",
+      "raw": "369",
+      "factor": 100,
+      "src": "B9",
+      "quote": "기타 (감가상각비 제외)  369  338  330  356  311"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "308",
+      "factor": 100,
+      "src": "B9",
+      "quote": "감가상각비  319  300  315  381  308"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "319",
+      "factor": 100,
+      "src": "B9",
+      "quote": "감가상각비  319  300  315  381  308"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "839",
+      "factor": 100,
+      "src": "B9",
+      "quote": "EBITDA  816  1,311  1,224  1,489  839"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "816",
+      "factor": 100,
+      "src": "B9",
+      "quote": "EBITDA  816  1,311  1,224  1,489  839"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "current",
+      "raw": "12.9%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "마진율(%)  13.1%  18.3%  17.6%  18.7%  12.9%"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "prior",
+      "raw": "13.1%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "마진율(%)  13.1%  18.3%  17.6%  18.7%  12.9%"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "8.1%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "마진율(%)  8.0%  14.1%  13.1%  13.9%  8.1%"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "8.0%",
+      "factor": 1,
+      "src": "B9",
+      "quote": "마진율(%)  8.0%  14.1%  13.1%  13.9%  8.1%"
+    },
+    {
+      "m": "cur_assets",
+      "period": "current",
+      "raw": "13,418",
+      "factor": 100,
+      "src": "B9",
+      "quote": "유동자산  10,910  11,098  11,191  12,565  13,418"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "7,564",
+      "factor": 100,
+      "src": "B9",
+      "quote": "현금 및 현금성 자산  5,933  5,130  5,914  6,889  7,564"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "2,599",
+      "factor": 100,
+      "src": "B9",
+      "quote": "매출채권  2,410  2,711  2,579  2,806  2,599"
+    },
+    {
+      "m": "inv_assets",
+      "period": "current",
+      "raw": "30,748",
+      "factor": 100,
+      "src": "B9",
+      "quote": "투자자산  28,893  29,629  30,275  30,524  30,748"
+    },
+    {
+      "m": "intangibles",
+      "period": "current",
+      "raw": "29,774",
+      "factor": 100,
+      "src": "B9",
+      "quote": "무형자산  30,851  28,629  29,366  28,583  29,774"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "83,216",
+      "factor": 100,
+      "src": "B9",
+      "quote": "자산총계  79,713  78,250  79,797  80,936  83,216"
+    },
+    {
+      "m": "cur_liab",
+      "period": "current",
+      "raw": "19,552",
+      "factor": 100,
+      "src": "B9",
+      "quote": "유동부채  15,267  16,171  17,701  19,006  19,552"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "7,625",
+      "factor": 100,
+      "src": "B9",
+      "quote": "단기차입금  6,073  7,500  7,358  7,613  7,625"
+    },
+    {
+      "m": "noncur_liab",
+      "period": "current",
+      "raw": "5,547",
+      "factor": 100,
+      "src": "B9",
+      "quote": "비유동부채  9,834  7,480  7,507  7,006  5,547"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "25,099",
+      "factor": 100,
+      "src": "B9",
+      "quote": "부채총계  25,101  23,651  25,208  26,012  25,099"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "58,117",
+      "factor": 100,
+      "src": "B9",
+      "quote": "자본총계  54,612  54,599  54,589  54,924  58,117"
+    }
+  ],
+  "missing": [
+    "fin_inc",
+    "fin_cost",
+    "nonop_inc",
+    "nonop_exp",
+    "equity_pl",
+    "rev_game",
+    "rev_goods",
+    "rev_service",
+    "rev_other",
+    "rev_mobile_ytd",
+    "rev_pc_console_ytd",
+    "rev_other_ytd",
+    "bonds"
+  ]
+}

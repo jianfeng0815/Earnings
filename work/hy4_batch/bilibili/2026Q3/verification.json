@@ -1,39 +1,25 @@
 {
   "slug": "bilibili",
   "quarter": "2026Q3",
-  "errors": [
-    "facts: gateway/usage not sealed on HY4",
-    "facts: prompt hash drift (usage)",
-    "facts: raw not in quote cogs -5214489",
-    "facts: raw not in quote cogs -4867533",
-    "facts: raw not in quote opex -2634256",
-    "facts: raw not in quote opex -2463980",
-    "facts: raw not in quote sm_exp -1115686",
-    "facts: raw not in quote sm_exp -1050774",
-    "facts: raw not in quote rd_exp -1007714",
-    "info: gateway/usage not sealed on HY4",
-    "info: prompt hash drift (usage)"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 35520,
       "usage": {
-        "input_tokens": 14613,
-        "output_tokens": 10048,
-        "cache_read_input_tokens": 707
+        "input_tokens": 11036,
+        "output_tokens": 35630
       },
-      "n": 63
+      "n": 64
     },
     "info": {
       "input_chars": 29050,
       "usage": {
-        "input_tokens": 10732,
-        "output_tokens": 4762,
-        "cache_read_input_tokens": 1104
+        "input_tokens": 8166,
+        "output_tokens": 24934
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

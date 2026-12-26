@@ -1,0 +1,235 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "113,934",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Revenue  108,418  122,474  135,593  79,726  113,934  5%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "108,418",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Revenue  108,418  122,474  135,593  79,726  113,934  5%"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "39,244",
+      "factor": 1,
+      "src": "B30",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "40,557",
+      "factor": 1,
+      "src": "B30",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "33,165",
+      "factor": 1,
+      "src": "B30",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "32,723",
+      "factor": 1,
+      "src": "B30",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "41,611",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Operating income (loss)  29,146  45,224  51,535  (1,729)  41,611  43%"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "29,146",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Operating income (loss)  29,146  45,224  51,535  (1,729)  41,611  43%"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "6,876",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "25,680",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876"
+    },
+    {
+      "m": "fin_costs",
+      "period": "current",
+      "raw": "6,642",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642"
+    },
+    {
+      "m": "fin_costs",
+      "period": "prior",
+      "raw": "518",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "38,701",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "54,239",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "12,378",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "18,288",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "26,272",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Net income 2  35,918  39,878  27,023  32,029  26,272  (27%)"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "35,918",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Net income 2  35,918  39,878  27,023  32,029  26,272  (27%)"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "current",
+      "raw": "77,596",
+      "factor": 1,
+      "src": "B29",
+      "quote": "PC/Console  79,297  56,881  70,793  49,553  77,596  (2%)"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "prior",
+      "raw": "79,297",
+      "factor": 1,
+      "src": "B29",
+      "quote": "PC/Console  79,297  56,881  70,793  49,553  77,596  (2%)"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "36,338",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Mobile  29,121  65,593  64,800  30,173  36,338  25%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "29,121",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Mobile  29,121  65,593  64,800  30,173  36,338  25%"
+    },
+    {
+      "m": "pc_mau",
+      "period": "current",
+      "raw": "12.9",
+      "factor": 1,
+      "src": "B29",
+      "quote": "MAU (millions)  18.3  14.1  17.6  13.3  12.9  (30%)"
+    },
+    {
+      "m": "pc_pu",
+      "period": "current",
+      "raw": "2.4",
+      "factor": 1,
+      "src": "B29",
+      "quote": "PU (millions)  3.1  2.6  2.9  1.9  2.4  (23%)"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "current",
+      "raw": "18.6%",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Pay Rate  17.0%  18.5%  16.2%  14.2%  18.6%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "current",
+      "raw": "16,137",
+      "factor": 1,
+      "src": "B29",
+      "quote": "ARPPU (as-reported)  12,545  9,279  11,939  9,942  16,137  29%"
+    }
+  ],
+  "missing": [
+    "gross_profit",
+    "profit",
+    "seg_rev_japan",
+    "seg_rev_korea",
+    "seg_rev_china",
+    "seg_rev_na",
+    "seg_rev_europe",
+    "seg_rev_other",
+    "seg_op_japan",
+    "seg_op_korea",
+    "seg_op_china",
+    "seg_op_na",
+    "seg_op_europe",
+    "seg_op_other",
+    "arc_raiders_units",
+    "dave_diver_units",
+    "total_assets",
+    "total_liabilities",
+    "total_equity",
+    "cash",
+    "equity_ratio"
+  ]
+}

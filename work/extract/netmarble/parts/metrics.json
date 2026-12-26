@@ -310,5 +310,36 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "D9: 자본총계  54,589  54,924  58,117  60,218  55,624"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "ni_yoy",
+    "label": "净利润同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "ni"
+    }
   }
 ]

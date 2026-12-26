@@ -1,0 +1,1355 @@
+{
+  "quarters": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "company_quarters": 164,
+  "facts": {
+    "ok": 120,
+    "gate_failed": 2,
+    "missing": 39,
+    "prompt_drift": 3
+  },
+  "info": {
+    "ok": 111,
+    "gate_failed": 8,
+    "missing": 44,
+    "prompt_drift": 1
+  },
+  "verify": {
+    "pass": 111,
+    "fail": 6,
+    "none": 47
+  },
+  "parts": {
+    "yes": 111,
+    "no": 53
+  },
+  "rows": [
+    {
+      "slug": "century",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2023Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "gate_failed",
+      "verify": "fail",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2024Q4",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "gate_failed",
+      "verify": "fail",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q2",
+      "facts": "gate_failed",
+      "info": "gate_failed",
+      "verify": "fail",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "gate_failed",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q2",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "gate_failed",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q3",
+      "facts": "gate_failed",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q3",
+      "facts": "ok",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q4",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q1",
+      "facts": "ok",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q1",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q2",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "century",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "square",
+      "quarter": "2026Q3",
+      "facts": "ok",
+      "info": "ok",
+      "verify": "pass",
+      "parts": true
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2026Q3",
+      "facts": "missing",
+      "info": "gate_failed",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2026Q3",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2026Q3",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "sea",
+      "quarter": "2026Q3",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2026Q3",
+      "facts": "prompt_drift",
+      "info": "gate_failed",
+      "verify": "fail",
+      "parts": false
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2026Q3",
+      "facts": "missing",
+      "info": "missing",
+      "verify": "none",
+      "parts": false
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2026Q3",
+      "facts": "prompt_drift",
+      "info": "prompt_drift",
+      "verify": "fail",
+      "parts": false
+    },
+    {
+      "slug": "dena",
+      "quarter": "2026Q3",
+      "facts": "prompt_drift",
+      "info": "gate_failed",
+      "verify": "fail",
+      "parts": false
+    }
+  ]
+}

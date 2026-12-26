@@ -1,0 +1,31 @@
+{
+  "slug": "bandai",
+  "quarter": "2025Q2",
+  "facts": 60,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q2_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+    "2025Q2_earnings_Bandai Namco_Financial_Highlights.txt"
+  ],
+  "info_files": [
+    "2025Q2_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+    "2025Q2_earnings_Bandai Namco_Financial_Highlights.txt",
+    "2025Q2_presentation_Bandai Namco_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 17096,
+      "output_tokens": 40665,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 11460,
+      "output_tokens": 28862,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

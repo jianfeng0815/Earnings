@@ -318,5 +318,37 @@
     "section": "股本",
     "calc": null,
     "source": "A11: Weighted average number of ordinary shares, diluted  454,956,127  453,578,335  455,505,308"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "总净营收同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gross_profit",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "经营利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_profit",
+      "den": "rev"
+    }
   }
 ]

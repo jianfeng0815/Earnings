@@ -1,0 +1,283 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "651.2",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Revenues | 651.2 | 656.2"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "656.2",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Revenues | 651.2 | 656.2"
+    },
+    {
+      "m": "cost_of_rev",
+      "period": "current",
+      "raw": "177.0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Cost of revenue | 177.0 | 185.7"
+    },
+    {
+      "m": "cost_of_rev",
+      "period": "prior",
+      "raw": "185.7",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Cost of revenue | 177.0 | 185.7"
+    },
+    {
+      "m": "rnd",
+      "period": "current",
+      "raw": "106.9",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Research and development | 106.9 | 102.4"
+    },
+    {
+      "m": "rnd",
+      "period": "prior",
+      "raw": "102.4",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Research and development | 106.9 | 102.4"
+    },
+    {
+      "m": "snm",
+      "period": "current",
+      "raw": "190.4",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Sales and marketing | 190.4 | 143.7"
+    },
+    {
+      "m": "snm",
+      "period": "prior",
+      "raw": "143.7",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Sales and marketing | 190.4 | 143.7"
+    },
+    {
+      "m": "gna",
+      "period": "current",
+      "raw": "71.8",
+      "factor": 1,
+      "src": "A6",
+      "quote": "General and administrative | 71.8 | 72.0"
+    },
+    {
+      "m": "gna",
+      "period": "prior",
+      "raw": "72.0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "General and administrative | 71.8 | 72.0"
+    },
+    {
+      "m": "impairment",
+      "period": "current",
+      "raw": "7.0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Impairment charge | 7.0 | —"
+    },
+    {
+      "m": "total_costs",
+      "period": "current",
+      "raw": "553.1",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total costs and expenses | 553.1 | 503.8"
+    },
+    {
+      "m": "total_costs",
+      "period": "prior",
+      "raw": "503.8",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total costs and expenses | 553.1 | 503.8"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "98.1",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income from operations | 98.1 | 152.4"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "152.4",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income from operations | 98.1 | 152.4"
+    },
+    {
+      "m": "interest_other",
+      "period": "current",
+      "raw": "23.2",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Interest and other, net | 23.2 | 28.6"
+    },
+    {
+      "m": "interest_other",
+      "period": "prior",
+      "raw": "28.6",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Interest and other, net | 23.2 | 28.6"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "74.9",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income before income taxes | 74.9 | 123.8"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "123.8",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income before income taxes | 74.9 | 123.8"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "21.9",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Provision for income taxes | 21.9 | 39.7"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "39.7",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Provision for income taxes | 21.9 | 39.7"
+    },
+    {
+      "m": "net_income",
+      "period": "current",
+      "raw": "53.0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income | 53.0 | 84.1"
+    },
+    {
+      "m": "net_income",
+      "period": "prior",
+      "raw": "84.1",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Net income | 53.0 | 84.1"
+    },
+    {
+      "m": "contingent_consid_chg",
+      "period": "current",
+      "raw": "2.8",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Change in contingent consideration | 2.8 | —"
+    },
+    {
+      "m": "rev_dtc",
+      "period": "current",
+      "raw": "171.5",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Direct-to-consumer platforms | 171.5 | 151.5"
+    },
+    {
+      "m": "rev_dtc",
+      "period": "prior",
+      "raw": "151.5",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Direct-to-consumer platforms | 171.5 | 151.5"
+    },
+    {
+      "m": "contingent_consid_cur",
+      "period": "current",
+      "raw": "49.5",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Contingent consideration | 49.5 | 46.0"
+    },
+    {
+      "m": "lt_debt",
+      "period": "current",
+      "raw": "2,397.2",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Long-term debt | 2,397.2 | 2,424.0 | 2,399.6"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "180.4",
+      "factor": -1,
+      "src": "A6",
+      "quote": "Total stockholders' deficit | ( 180.4 ) | ( 221.5 )"
+    },
+    {
+      "m": "shares_outstanding",
+      "period": "current",
+      "raw": "371.0",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Common stock of $ 0.01 par value; 1,600.0 shares authorized; 371.0 and 370.0 shares issued and outstanding at March 31, 2024 and December 31, 2023, respectively | 4.1 | 4.1"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "current",
+      "raw": "370.8",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 370.8 | 365.1"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "prior",
+      "raw": "365.1",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 370.8 | 365.1"
+    }
+  ],
+  "missing": [
+    "adj_ebitda",
+    "adj_ebitda_margin",
+    "adj_net_income",
+    "rev_bingo_blitz",
+    "rev_disney_solitaire",
+    "rev_junes_journey",
+    "dau",
+    "dpu",
+    "payer_conversion",
+    "arpdau",
+    "mau",
+    "cash",
+    "st_investments",
+    "cash_sti",
+    "total_assets",
+    "goodwill",
+    "contingent_consid_nc",
+    "total_liab",
+    "ocf_9m",
+    "fcf_9m",
+    "contingent_consid_paid_9m"
+  ]
+}

@@ -589,3 +589,39 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 11
+      input_sha256: 9d7537d9cde65cb7da03c3f01d16674f2db374c41c6e4a5ca160f208509f2555
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: be0c5ee20764cf3208f90db51a48f36a63434ad6a51cca8ac201f99080ad6054
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

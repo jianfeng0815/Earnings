@@ -318,5 +318,37 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "A14: Total liabilities  16,722,651  19,747,135"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "总营收同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gp",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "经营利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_inc",
+      "den": "rev"
+    }
   }
 ]

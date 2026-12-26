@@ -1,0 +1,174 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "115,808,059",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "부문 합계  115,808,059  238,662,153"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "152,812,523",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "부문 합계  152,812,523  331,154,616"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "(26,116,806)",
+      "factor": 0.001,
+      "src": "A99",
+      "quote": "지배기업의 보통주에 귀속되는 당기순이익(손실)  (26,116,806)  (49,147,821)"
+    },
+    {
+      "m": "ni_disc",
+      "period": "current",
+      "raw": "2,106,596",
+      "factor": 0.001,
+      "src": "A181",
+      "quote": "ⅩII. 중단영업순이익(손실)  2,106,596  (630,095)  1,426,573  (354,000)"
+    },
+    {
+      "m": "ni_disc",
+      "period": "prior",
+      "raw": "1,426,573",
+      "factor": 0.001,
+      "src": "A181",
+      "quote": "ⅩII. 중단영업순이익(손실)  2,106,596  (630,095)  1,426,573  (354,000)"
+    },
+    {
+      "m": "rev_pc",
+      "period": "current",
+      "raw": "14,817,740",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "PC  14,817,740  41,601,099"
+    },
+    {
+      "m": "rev_pc",
+      "period": "prior",
+      "raw": "16,327,881",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "PC  16,327,881  31,903,139"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "99,372,652",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "모바일  99,372,652  194,268,695"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "134,504,725",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "모바일  134,504,725  295,814,317"
+    },
+    {
+      "m": "rev_other",
+      "period": "current",
+      "raw": "1,617,667",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "기타  1,617,667  2,792,359"
+    },
+    {
+      "m": "rev_other",
+      "period": "prior",
+      "raw": "1,979,917",
+      "factor": 0.001,
+      "src": "A70",
+      "quote": "기타  1,979,917  3,437,160"
+    },
+    {
+      "m": "rd_exp",
+      "period": "current",
+      "raw": "83,368",
+      "factor": 1,
+      "src": "A30",
+      "quote": "연구개발비용 계  83,368  168,830  149,218"
+    },
+    {
+      "m": "rd_ratio",
+      "period": "current",
+      "raw": "34.9%",
+      "factor": 1,
+      "src": "A30",
+      "quote": "연구개발비 / 매출액 비율\n  34.9%  26.9%  20.6%"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "426,787,203",
+      "factor": 0.001,
+      "src": "A71",
+      "quote": "현금및현금성자산  　  　  426,787,203"
+    },
+    {
+      "m": "st_fin",
+      "period": "current",
+      "raw": "2,887,700",
+      "factor": 0.001,
+      "src": "A71",
+      "quote": "단기금융상품  　  　  2,887,700"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "42,306,344",
+      "factor": 0.001,
+      "src": "A71",
+      "quote": "매출채권  　  　  42,306,344"
+    },
+    {
+      "m": "rev_sep",
+      "period": "current",
+      "raw": "109,846,553",
+      "factor": 0.001,
+      "src": "A133",
+      "quote": "부문 합계  109,846,553  226,328,651"
+    },
+    {
+      "m": "rev_sep",
+      "period": "prior",
+      "raw": "144,254,354",
+      "factor": 0.001,
+      "src": "A133",
+      "quote": "부문 합계  144,254,354  312,399,196"
+    }
+  ],
+  "missing": [
+    "opex",
+    "op_inc",
+    "other_inc",
+    "other_exp",
+    "fin_inc",
+    "fin_exp",
+    "equity_method",
+    "pretax",
+    "tax",
+    "ni_cont",
+    "ni",
+    "ni_nci",
+    "st_debt",
+    "lt_debt",
+    "eb",
+    "cb",
+    "contract_liab_game",
+    "total_liab",
+    "equity_parent",
+    "total_equity",
+    "total_liab_eq",
+    "op_inc_sep",
+    "ni_sep",
+    "options_out"
+  ]
+}

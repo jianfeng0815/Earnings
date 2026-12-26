@@ -1,0 +1,322 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "41.5",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "Net sales were 41.5 billion yen."
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "9.5",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "EBITDA was 9.5 billion."
+    },
+    {
+      "m": "op_inc",
+      "period": "current",
+      "raw": "8.2",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "Operating income was 8.2 billion and"
+    },
+    {
+      "m": "np_parent",
+      "period": "current",
+      "raw": "5.1",
+      "factor": 1000,
+      "src": "B5",
+      "quote": "profit attributable to owners of parent was 5.1 billion yen."
+    },
+    {
+      "m": "outsourcing_cost",
+      "period": "current",
+      "raw": "8,539",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Unit: millions of yen  FY2023  FY2024  FY2025\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Outsourcing (Costs)  5,550  6,454  8,574  8,587  6,557  7,520  8,802  7,116  5,955  7,020  8,539"
+    },
+    {
+      "m": "outsourcing_cost",
+      "period": "prior",
+      "raw": "8,802",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Unit: millions of yen  FY2023  FY2024  FY2025\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Outsourcing (Costs)  5,550  6,454  8,574  8,587  6,557  7,520  8,802  7,116  5,955  7,020  8,539"
+    },
+    {
+      "m": "ad_exp",
+      "period": "current",
+      "raw": "4,892",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Unit: millions of yen  FY2023  FY2024  FY2025\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Advertising Expenses\n  2,895  4,881  4,553  4,395  3,487  7,119  5,822  4,142  3,325  4,831  4,892  (SG&A Expenses)"
+    },
+    {
+      "m": "ad_exp",
+      "period": "prior",
+      "raw": "5,822",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Unit: millions of yen  FY2023  FY2024  FY2025\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2  Q3\n  Advertising Expenses\n  2,895  4,881  4,553  4,395  3,487  7,119  5,822  4,142  3,325  4,831  4,892  (SG&A Expenses)"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "current",
+      "raw": "10,157",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Sports\n  Net Sales  8,409  10,157  +20.8%\n  Segment Profit (Loss) (EBITDA)  (16)  395  -"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "prior",
+      "raw": "8,409",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Sports\n  Net Sales  8,409  10,157  +20.8%\n  Segment Profit (Loss) (EBITDA)  (16)  395  -"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "current",
+      "raw": "395",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Sports\n  Net Sales  8,409  10,157  +20.8%\n  Segment Profit (Loss) (EBITDA)  (16)  395  -"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "prior",
+      "raw": "(16)",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Sports\n  Net Sales  8,409  10,157  +20.8%\n  Segment Profit (Loss) (EBITDA)  (16)  395  -"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "current",
+      "raw": "5,942",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Lifestyle\n  Net Sales  6,131  5,942  (3.1%)\n  Segment Profit (Loss) (EBITDA)  747  1,008  +34.9%"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "prior",
+      "raw": "6,131",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Lifestyle\n  Net Sales  6,131  5,942  (3.1%)\n  Segment Profit (Loss) (EBITDA)  747  1,008  +34.9%"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "current",
+      "raw": "1,008",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Lifestyle\n  Net Sales  6,131  5,942  (3.1%)\n  Segment Profit (Loss) (EBITDA)  747  1,008  +34.9%"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "prior",
+      "raw": "747",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Lifestyle\n  Net Sales  6,131  5,942  (3.1%)\n  Segment Profit (Loss) (EBITDA)  747  1,008  +34.9%"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "25,316",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Digital Entertainment\n  Net Sales  26,690  25,316  (5.1%)\n  Segment Profit (Loss) (EBITDA)  10,797  12,303  +14.0%"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "26,690",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Digital Entertainment\n  Net Sales  26,690  25,316  (5.1%)\n  Segment Profit (Loss) (EBITDA)  10,797  12,303  +14.0%"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "current",
+      "raw": "12,303",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Digital Entertainment\n  Net Sales  26,690  25,316  (5.1%)\n  Segment Profit (Loss) (EBITDA)  10,797  12,303  +14.0%"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "prior",
+      "raw": "10,797",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Digital Entertainment\n  Net Sales  26,690  25,316  (5.1%)\n  Segment Profit (Loss) (EBITDA)  10,797  12,303  +14.0%"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "current",
+      "raw": "99",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Investment\n  Net Sales  (28)  99  -\n  Segment Profit (Loss) (EBITDA)  (345)  178  -"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "prior",
+      "raw": "(28)",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Investment\n  Net Sales  (28)  99  -\n  Segment Profit (Loss) (EBITDA)  (345)  178  -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "current",
+      "raw": "178",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Investment\n  Net Sales  (28)  99  -\n  Segment Profit (Loss) (EBITDA)  (345)  178  -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "prior",
+      "raw": "(345)",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Investment\n  Net Sales  (28)  99  -\n  Segment Profit (Loss) (EBITDA)  (345)  178  -"
+    },
+    {
+      "m": "betting_rev_yoy",
+      "period": "current",
+      "raw": "11.4%",
+      "factor": 1,
+      "src": "B10",
+      "quote": "• Total net sales of TIPSTAR, Chariloto, and Net Dreamers is up 11.4% YoY"
+    },
+    {
+      "m": "tipstar_rev_yoy",
+      "period": "current",
+      "raw": "36.1%",
+      "factor": 1,
+      "src": "B10",
+      "quote": "• TIPSTAR continues growing at a high rate with a 36.1% YoY increase in sales"
+    },
+    {
+      "m": "inv_net_invested",
+      "period": "current",
+      "raw": "30,074",
+      "factor": 1,
+      "src": "B19",
+      "quote": "Unit: millions of yen  (1,726)  (104)\n  7,608\n  5,000\n  4,500  11,341\n  4,000\n  3,500\n  3,000\n  2,500\n  2,000  30,074\n  1,500  23,620\n  1,000  Estimated exchange value\n  500  Investment amount\n  0\n  (500)  FY2024  Increase  Decrease  Revaluation,  FY2025\n  FY2024  FY2025  End of Q4  Due to  Due to  Etc.2  End of Q3\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Investment  Distribution\n  and Sales"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "220,445",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Total Assets  207,342  220,445  -"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "166,108",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Current Assets  154,236  166,108"
+    },
+    {
+      "m": "noncurrent_assets",
+      "period": "current",
+      "raw": "54,337",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Non-Current Assets  53,105  54,337  -"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "31,949",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Current Liabilities  22,992  31,949  -"
+    },
+    {
+      "m": "noncurrent_liab",
+      "period": "current",
+      "raw": "12,950",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Non-Current Liabilities  8,619  12,950"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "175,545",
+      "factor": 1,
+      "src": "B29",
+      "quote": "Net Assets  175,730  175,545  -"
+    },
+    {
+      "m": "equity",
+      "period": "current",
+      "raw": "173,015",
+      "factor": 1,
+      "src": "A1",
+      "quote": "(Reference)  Equity: As of December 31, 2024: ¥173,015 million"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "78.5",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total assets  Net assets  Equity ratio\n  ¥ million  ¥ million  %\n As of December 31, 2024  220,445  175,545  78.5"
+    },
+    {
+      "m": "cash_eq",
+      "period": "current",
+      "raw": "102,834",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Cash and cash equivalents at end of period  *1 100,290  *1 102,834"
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "73,730,850",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "1) Total number of issued shares at the end of the period (including treasury shares):\n  December 31, 2024: 73,730,850 shares"
+    },
+    {
+      "m": "treasury_shares",
+      "period": "current",
+      "raw": "5,716,979",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "2) Total number of treasury shares at the end of the period:\n  December 31, 2024: 5,716,979 shares"
+    }
+  ],
+  "missing": [
+    "ord_inc",
+    "cogs_h1",
+    "gross_profit_h1",
+    "sga_h1",
+    "familyalbum_focus_yoy",
+    "minimo_rev_yoy",
+    "inv_nav",
+    "cfo_h1",
+    "cfi_h1",
+    "cff_h1",
+    "capex_h1",
+    "avg_shares_h1"
+  ]
+}

@@ -65,8 +65,9 @@ for ws in wb.worksheets[1:]:
                 out.append(f"CHK {ws.title}!{c.coordinate} {label} {q} 同比 {r:.1%} 绝对值>300%")
             if kind == "比率" and not (-1.5 <= r <= 1.5):
                 out.append(f"CHK {ws.title}!{c.coordinate} {label} {q} 比率 {r:.1%} 超出常理")
-        # percent-unit facts must be in 0..100 scale
-        if unit == "%" and kind not in ("同比", "比率"):
+        # percent-unit facts must be in 0..100 scale; a ratio such as 流动比率
+        # 348.7% is legitimately above 100 (it is a ratio, not a share).
+        if unit == "%" and kind not in ("同比", "比率") and not re.search(r"比率|ratio|覆盖率", label):
             for c in row[3:]:
                 if isinstance(c.value, (int, float)) and not (-100 <= c.value <= 100):
                     out.append(f"ERR {ws.title}!{c.coordinate} {label} 百分比数值 {c.value} 超出 ±100")

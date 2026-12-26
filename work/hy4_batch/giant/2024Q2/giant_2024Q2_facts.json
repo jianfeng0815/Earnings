@@ -1,0 +1,243 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "13,990,661,320.73",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 总资产（元）  13,990,661,320.73  13,370,515,051.64  4.64%"
+    },
+    {
+      "m": "equity_attr",
+      "period": "current",
+      "raw": "12,291,730,979.71",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 归属于上市公司股东的净资\n  12,291,730,979.71  11,688,701,654.62  5.16%\n 产（元）"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "1,443,488,091.21",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 营业收入（元）  1,427,137,420.29  1,443,488,091.21  -1.13%"
+    },
+    {
+      "m": "np_attr",
+      "period": "prior",
+      "raw": "663,590,315.62",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 归属于上市公司股东的净利\n  717,710,876.16  663,590,315.62  8.16%\n 润（元）"
+    },
+    {
+      "m": "np_attr_adj",
+      "period": "prior",
+      "raw": "691,381,453.35",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 归属于上市公司股东的扣除\n 非经常性损益的净利润  884,393,163.39  691,381,453.35  27.92%\n （元）"
+    },
+    {
+      "m": "roe_wavg",
+      "period": "prior",
+      "raw": "5.36%",
+      "factor": 1,
+      "src": "A7",
+      "quote": " 加权平均净资产收益率  5.95%  5.36%  0.59%"
+    },
+    {
+      "m": "total_cost",
+      "period": "prior",
+      "raw": "1,147,989,613.84",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": " 二、营业总成本  1,029,040,392.71  1,147,989,613.84"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "151,650,297.69",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  其中：营业成本  165,269,191.18  151,650,297.69"
+    },
+    {
+      "m": "tax_surcharge",
+      "period": "prior",
+      "raw": "16,023,401.73",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  税金及附加  14,689,295.85  16,023,401.73"
+    },
+    {
+      "m": "selling_exp",
+      "period": "prior",
+      "raw": "557,112,124.45",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  销售费用  429,233,167.80  557,112,124.45"
+    },
+    {
+      "m": "admin_exp",
+      "period": "prior",
+      "raw": "92,453,236.14",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  管理费用  89,286,343.59  92,453,236.14"
+    },
+    {
+      "m": "rnd_exp",
+      "period": "prior",
+      "raw": "334,621,474.11",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  研发费用  332,014,872.48  334,621,474.11"
+    },
+    {
+      "m": "fin_exp",
+      "period": "prior",
+      "raw": "-3,870,920.28",
+      "factor": -1e-06,
+      "src": "A43",
+      "quote": "  财务费用  -1,452,478.19  -3,870,920.28"
+    },
+    {
+      "m": "other_income",
+      "period": "prior",
+      "raw": "76,336,511.83",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  加：其他收益  83,516,773.63  76,336,511.83"
+    },
+    {
+      "m": "inv_income",
+      "period": "prior",
+      "raw": "358,391,124.75",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  投资收益（损失以“—”号填\n  337,625,751.90  358,391,124.75\n 列）"
+    },
+    {
+      "m": "assoc_income",
+      "period": "prior",
+      "raw": "359,975,360.01",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  其中：对联营企业和合营\n  334,139,394.72  359,975,360.01\n 企业的投资收益"
+    },
+    {
+      "m": "fv_change",
+      "period": "prior",
+      "raw": "-52,982,267.36",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": "  公允价值变动收益（损失以\n  -66,293,830.92  -52,982,267.36\n “—”号填列）"
+    },
+    {
+      "m": "op_profit",
+      "period": "prior",
+      "raw": "676,584,092.37",
+      "factor": 1e-06,
+      "src": "A43",
+      "quote": " 三、营业利润（亏损以“—”号填  752,044,382.22  676,584,092.37"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "676,383,715.51",
+      "factor": 1e-06,
+      "src": "A44",
+      "quote": " 四、利润总额（亏损总额以“—”号\n  747,350,986.37  676,383,715.51\n 填列）"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "10,451,355.70",
+      "factor": 1e-06,
+      "src": "A44",
+      "quote": "  减：所得税费用  26,918,712.09  10,451,355.70"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "665,932,359.81",
+      "factor": 1e-06,
+      "src": "A44",
+      "quote": " 五、净利润（净亏损以“—”号填\n  720,432,274.28  665,932,359.81\n 列）"
+    },
+    {
+      "m": "minority_pl",
+      "period": "prior",
+      "raw": "2,342,044.19",
+      "factor": 1e-06,
+      "src": "A44",
+      "quote": "  2.少数股东损益（净亏损以\n  2,721,398.12  2,342,044.19\n “—”号填列）"
+    },
+    {
+      "m": "cfo",
+      "period": "prior",
+      "raw": "537,007,444.03",
+      "factor": 1e-06,
+      "src": "A7",
+      "quote": " 经营活动产生的现金流量净\n  464,988,577.23  537,007,444.03  -13.41%\n 额（元）"
+    },
+    {
+      "m": "cfi",
+      "period": "prior",
+      "raw": "1,298,846.52",
+      "factor": 1e-06,
+      "src": "A13",
+      "quote": " 投资活动产生的现金  主要系本报告期投资\n  -7,031,009.77  1,298,846.52  -641.33%\n 流量净额  支出上升所致。"
+    },
+    {
+      "m": "cff",
+      "period": "prior",
+      "raw": "-398,881,104.06",
+      "factor": 1e-06,
+      "src": "A13",
+      "quote": " 筹资活动产生的现金\n  -194,386,440.24  -398,881,104.06  -51.27% 股利支付的现金下降\n 流量净额"
+    }
+  ],
+  "missing": [
+    "rev",
+    "np_attr",
+    "np_attr_adj",
+    "roe_wavg",
+    "nonrec_total",
+    "total_cost",
+    "cogs",
+    "tax_surcharge",
+    "selling_exp",
+    "admin_exp",
+    "rnd_exp",
+    "fin_exp",
+    "other_income",
+    "inv_income",
+    "assoc_income",
+    "fv_change",
+    "op_profit",
+    "pbt",
+    "income_tax",
+    "net_profit",
+    "minority_pl",
+    "cash",
+    "trading_fa",
+    "ar",
+    "lt_equity_inv",
+    "other_equity_inv",
+    "other_ncfa",
+    "goodwill",
+    "contract_liab",
+    "total_liab",
+    "cfo",
+    "cfi",
+    "cff",
+    "capex",
+    "dividends_paid",
+    "cash_eq_end",
+    "share_capital"
+  ]
+}

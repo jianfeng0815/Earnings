@@ -1,0 +1,34 @@
+{
+  "slug": "square",
+  "quarter": "2026Q3",
+  "facts": 66,
+  "info": 8,
+  "metrics": 41,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice.txt",
+    "2026Q3_earnings_Square Enix_Financial_Results.txt",
+    "2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_Square Enix_2QFY27_Press_Release.txt",
+    "2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice.txt",
+    "2026Q3_earnings_Square Enix_Financial_Results.txt",
+    "2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides.txt",
+    "2026Q3_transcript_Square Enix_Briefing.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 10430,
+      "output_tokens": 34732,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 8488,
+      "output_tokens": 33473,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

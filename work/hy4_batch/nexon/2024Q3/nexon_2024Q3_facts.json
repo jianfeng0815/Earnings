@@ -1,0 +1,57 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "135.6",
+      "factor": 1000,
+      "src": "A2",
+      "quote": "record-breaking quarterly\nrevenue at ¥135.6 billion"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "51.5",
+      "factor": 1000,
+      "src": "A2",
+      "quote": "record-breaking Q3 operating income at\n¥51.5 billion"
+    }
+  ],
+  "missing": [
+    "cogs",
+    "gross_profit",
+    "sga",
+    "fin_income",
+    "fin_costs",
+    "pbt",
+    "tax",
+    "profit",
+    "ni_parent",
+    "rev_pc_console",
+    "rev_mobile",
+    "seg_rev_japan",
+    "seg_rev_korea",
+    "seg_rev_china",
+    "seg_rev_na",
+    "seg_rev_europe",
+    "seg_rev_other",
+    "seg_op_japan",
+    "seg_op_korea",
+    "seg_op_china",
+    "seg_op_na",
+    "seg_op_europe",
+    "seg_op_other",
+    "pc_mau",
+    "pc_pu",
+    "pc_pay_rate",
+    "pc_arppu",
+    "maple_franchise_yoy",
+    "arc_raiders_units",
+    "dave_diver_units",
+    "total_assets",
+    "total_liabilities",
+    "total_equity",
+    "cash",
+    "equity_ratio"
+  ]
+}

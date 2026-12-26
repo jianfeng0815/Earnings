@@ -1,0 +1,414 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "356,344",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Net sales  *1 ¥356,344  *1 ¥343,267"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "343,267",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Net sales  *1 ¥356,344  *1 ¥343,267"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "188,975",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Cost of sales  *2 188,975  *2 167,377"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "167,377",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Cost of sales  *2 188,975  *2 167,377"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "167,369",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Gross profit  167,369  175,889"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "175,889",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Gross profit  167,369  175,889"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "134,810",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Total selling, general and administrative expenses  *3 134,810  *3 131,557"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "131,557",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Total selling, general and administrative expenses  *3 134,810  *3 131,557"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "32,558",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Operating income  32,558  44,331"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "44,331",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Operating income  32,558  44,331"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "9.1",
+      "factor": 1,
+      "src": "A47",
+      "quote": "Operating income  ¥32,558  9.1%  ¥44,331  12.9%  ¥(11,773)  -26.6%"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "12.9",
+      "factor": 1,
+      "src": "A47",
+      "quote": "Operating income  ¥32,558  9.1%  ¥44,331  12.9%  ¥(11,773)  -26.6%"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "41,541",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Ordinary income  41,541  54,709"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "54,709",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Ordinary income  41,541  54,709"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "17,935",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Profit before income taxes  17,935  58,431"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "58,431",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Profit before income taxes  17,935  58,431"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "3,001",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Total income taxes  3,001  9,143"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "9,143",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Total income taxes  3,001  9,143"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "14,912",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Profit attributable to owners of parent  ¥14,912  ¥49,264"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "49,264",
+      "factor": 1,
+      "src": "A53",
+      "quote": "Profit attributable to owners of parent  ¥14,912  ¥49,264"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "248,109",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Total  248,109  61,569  31,089  18,924  359,693  (3,348)  356,344"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "245,548",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Total  245,548  56,376  29,164  15,664  346,753  (3,486)  343,267"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "current",
+      "raw": "25,468",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Segment operating income  25,468  7,566  11,984  5,658  50,678  (18,119)  32,558"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "41,253",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Segment operating income  41,253  5,285  11,641  3,723  61,904  (17,572)  44,331"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "current",
+      "raw": "61,569",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Total  248,109  61,569  31,089  18,924  359,693  (3,348)  356,344"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "56,376",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Total  245,548  56,376  29,164  15,664  346,753  (3,486)  343,267"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "current",
+      "raw": "7,566",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Segment operating income  25,468  7,566  11,984  5,658  50,678  (18,119)  32,558"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "5,285",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Segment operating income  41,253  5,285  11,641  3,723  61,904  (17,572)  44,331"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "current",
+      "raw": "31,089",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Total  248,109  61,569  31,089  18,924  359,693  (3,348)  356,344"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "prior",
+      "raw": "29,164",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Total  245,548  56,376  29,164  15,664  346,753  (3,486)  343,267"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "current",
+      "raw": "11,984",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Segment operating income  25,468  7,566  11,984  5,658  50,678  (18,119)  32,558"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "prior",
+      "raw": "11,641",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Segment operating income  41,253  5,285  11,641  3,723  61,904  (17,572)  44,331"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "current",
+      "raw": "18,924",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Total  248,109  61,569  31,089  18,924  359,693  (3,348)  356,344"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "prior",
+      "raw": "15,664",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Total  245,548  56,376  29,164  15,664  346,753  (3,486)  343,267"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "current",
+      "raw": "5,658",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Segment operating income  25,468  7,566  11,984  5,658  50,678  (18,119)  32,558"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "prior",
+      "raw": "3,723",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Segment operating income  41,253  5,285  11,641  3,723  61,904  (17,572)  44,331"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "current",
+      "raw": "(18,119)",
+      "factor": 1,
+      "src": "B28",
+      "quote": "Segment operating income  25,468  7,566  11,984  5,658  50,678  (18,119)  32,558"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "prior",
+      "raw": "(17,572)",
+      "factor": 1,
+      "src": "B27",
+      "quote": "Segment operating income  41,253  5,285  11,641  3,723  61,904  (17,572)  44,331"
+    },
+    {
+      "m": "sub_hd_rev",
+      "period": "current",
+      "raw": "99.2",
+      "factor": 1000,
+      "src": "C2",
+      "quote": "The HD Games sub-segment booked net sales of ¥99.2\n  billion (up ¥20.7 billion YoY) and an operating loss of ¥8.1\n  billion (loss widened ¥4 billion YoY)."
+    },
+    {
+      "m": "sub_hd_op",
+      "period": "current",
+      "raw": "8.1",
+      "factor": -1000,
+      "src": "C2",
+      "quote": "The HD Games sub-segment booked net sales of ¥99.2\n  billion (up ¥20.7 billion YoY) and an operating loss of ¥8.1\n  billion (loss widened ¥4 billion YoY)."
+    },
+    {
+      "m": "sub_mmo_rev",
+      "period": "current",
+      "raw": "47.3",
+      "factor": 1000,
+      "src": "C3",
+      "quote": "The MMO sub-segment booked net sales of ¥47.3 billion\n  (down ¥6.0 billion YoY) and operating income of ¥19.3 billion\n  (down ¥9.8 billion)"
+    },
+    {
+      "m": "sub_mmo_op",
+      "period": "current",
+      "raw": "19.3",
+      "factor": 1000,
+      "src": "C3",
+      "quote": "The MMO sub-segment booked net sales of ¥47.3 billion\n  (down ¥6.0 billion YoY) and operating income of ¥19.3 billion\n  (down ¥9.8 billion)"
+    },
+    {
+      "m": "sub_smart_rev",
+      "period": "current",
+      "raw": "101.5",
+      "factor": 1000,
+      "src": "C3",
+      "quote": "The Games for Smart Devices/PC Browser sub-segment\n  posted net sales of ¥101.5 billion (down ¥12.1 billion YoY)\n  and operating income of ¥14.2 billion (down ¥2.0 billion)."
+    },
+    {
+      "m": "sub_smart_op",
+      "period": "current",
+      "raw": "14.2",
+      "factor": 1000,
+      "src": "C3",
+      "quote": "The Games for Smart Devices/PC Browser sub-segment\n  posted net sales of ¥101.5 billion (down ¥12.1 billion YoY)\n  and operating income of ¥14.2 billion (down ¥2.0 billion)."
+    },
+    {
+      "m": "units_total",
+      "period": "current",
+      "raw": "26.32",
+      "factor": 1,
+      "src": "C3",
+      "quote": "The Digital Entertainment segment sold 26.32 million units"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "410,876",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As a result, total assets were ¥410,876 million"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "339,219",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2024, total current assets were ¥339,219 million"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "81,559",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2024, total current liabilities were ¥81,559 million"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "93,747",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As a result, total liabilities were ¥93,747 million"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "317,129",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2024, net assets were ¥317,129 million"
+    }
+  ],
+  "missing": [
+    "fy_guide_rev",
+    "fy_guide_op",
+    "fy_guide_ord",
+    "fy_guide_ni",
+    "units_packaged",
+    "units_download",
+    "units_catalog",
+    "equity_ratio"
+  ]
+}

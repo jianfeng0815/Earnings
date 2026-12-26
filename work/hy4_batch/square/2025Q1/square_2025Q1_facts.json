@@ -1,0 +1,87 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "416,160",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As a result, total assets were ¥416,160 million, an increase of 1.3％ from the prior fiscal year."
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "344,515",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2025, total current assets were ¥344,515 million, an increase of 1.6％ from the prior fiscal\nyear."
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "67,360",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2025, total current liabilities were ¥67,360 million, a decrease of 17.4％ from the prior fiscal\nyear."
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "79,792",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As a result, total liabilities were ¥79,792 million, a decrease of 14.9％ from the prior fiscal year."
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "336,368",
+      "factor": 1,
+      "src": "B6",
+      "quote": "As of March 31, 2025, net assets were ¥336,368 million, an increase of 6.1％ from the prior fiscal year."
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "80.7",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Equity ratio  72.1  74.4  79.1  77.0  80.7"
+    }
+  ],
+  "missing": [
+    "rev",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "op_income",
+    "op_margin",
+    "ordinary_income",
+    "pbt",
+    "income_tax",
+    "ni_parent",
+    "fy_guide_rev",
+    "fy_guide_op",
+    "fy_guide_ord",
+    "fy_guide_ni",
+    "seg_de_rev",
+    "seg_de_op",
+    "seg_am_rev",
+    "seg_am_op",
+    "seg_pub_rev",
+    "seg_pub_op",
+    "seg_md_rev",
+    "seg_md_op",
+    "seg_adj_op",
+    "sub_hd_rev",
+    "sub_hd_op",
+    "sub_mmo_rev",
+    "sub_mmo_op",
+    "sub_smart_rev",
+    "sub_smart_op",
+    "units_total",
+    "units_packaged",
+    "units_download",
+    "units_catalog"
+  ]
+}

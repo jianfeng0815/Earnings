@@ -318,5 +318,26 @@
     "section": "股本",
     "calc": null,
     "source": "A8: 为284,800 股，占公司总股本的比例为0.40%"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_profit",
+      "den": "rev"
+    }
   }
 ]

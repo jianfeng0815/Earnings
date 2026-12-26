@@ -1,32 +1,27 @@
 {
   "slug": "gbits",
   "quarter": "2026Q3",
-  "errors": [
-    "facts: gateway/usage not sealed on HY4",
-    "facts: prompt hash drift (usage)",
-    "info: gateway/usage not sealed on HY4",
-    "info: prompt hash drift (usage)"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 21815,
       "usage": {
-        "input_tokens": 17062,
-        "output_tokens": 4842,
-        "cache_read_input_tokens": 707
+        "input_tokens": 12138,
+        "output_tokens": 38010,
+        "cache_read_input_tokens": 512
       },
-      "n": 37
+      "n": 65
     },
     "info": {
       "input_chars": 7936,
       "usage": {
-        "input_tokens": 6709,
-        "output_tokens": 5864,
-        "cache_read_input_tokens": 1104
+        "input_tokens": 4649,
+        "output_tokens": 26304,
+        "cache_read_input_tokens": 640
       },
-      "n": 7
+      "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

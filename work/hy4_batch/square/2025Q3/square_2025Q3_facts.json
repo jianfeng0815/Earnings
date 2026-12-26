@@ -1,0 +1,238 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "409,653",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, total assets were ¥409,653 million, a decrease of ¥6,506 million compared to March 31, 2025."
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "341,262",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of September 30, 2025, total current assets were ¥341,262 million, a decrease of ¥3,253 million\ncompared to March 31, 2025."
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "61,269",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of September 30, 2025, total current liabilities were ¥61,269 million, a decrease of ¥6,090 million\ncompared to March 31, 2025."
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "75,833",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, total liabilities were ¥75,833 million, a decrease of ¥3,959 million compared to March 31, 2025."
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "333,820",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of September 30, 2025, net assets were ¥333,820 million, a decrease of ¥2,547 million compared to\nMarch 31, 2025."
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "81.3",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, the consolidated equity ratio stood at 81.3％ (80.7％ as of March 31, 2025)."
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "157,591",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Net sales  157,591  133,895"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "75,097",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Cost of sales  75,097  56,757"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "82,493",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Gross profit  82,493  77,137"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "61,317",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Selling, general and administrative expenses  61,317  49,859"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "21,176",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Operating income  21,176  27,278"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "18,141",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Ordinary income  18,141  28,553"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "17,688",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Profit before income taxes  17,688  18,496"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "5,924",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Total income taxes  5,924  8,430"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "11,750",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Profit attributable to owners of parent  11,750  10,052"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "98,151",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Total  98,151  36,247  14,884  9,605  158,887  (1,296)  157,591"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "36,247",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Total  98,151  36,247  14,884  9,605  158,887  (1,296)  157,591"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "prior",
+      "raw": "14,884",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Total  98,151  36,247  14,884  9,605  158,887  (1,296)  157,591"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "prior",
+      "raw": "9,605",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Total  98,151  36,247  14,884  9,605  158,887  (1,296)  157,591"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "16,834",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Segment operating\n  16,834  4,230  5,397  3,384  29,847  (8,671)  21,176\n  income"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "4,230",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Segment operating\n  16,834  4,230  5,397  3,384  29,847  (8,671)  21,176\n  income"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "prior",
+      "raw": "5,397",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Segment operating\n  16,834  4,230  5,397  3,384  29,847  (8,671)  21,176\n  income"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "prior",
+      "raw": "3,384",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Segment operating\n  16,834  4,230  5,397  3,384  29,847  (8,671)  21,176\n  income"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "prior",
+      "raw": "(8,671)",
+      "factor": 1,
+      "src": "A12",
+      "quote": "  Segment operating\n  16,834  4,230  5,397  3,384  29,847  (8,671)  21,176\n  income"
+    },
+    {
+      "m": "sub_hd_op",
+      "period": "prior",
+      "raw": "1.2",
+      "factor": -1000,
+      "src": "B3",
+      "quote": "  In HD games, we released FINAL FANTASY TACTICS - The Ivalice\n  Chronicles in the first half, and strong initial sales contributed to\n  improved performance.\n  In addition to steady performance from new titles, net sales from\n  catalog titles also exceeded the prior year. As a result, while\n  operating income was a loss of ¥ 1.2 billion in the prior year,\n  performance improved by ¥ 6.2 billion, and operating income was\n  ¥ 5.0 billion."
+    }
+  ],
+  "missing": [
+    "rev",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "op_income",
+    "op_margin",
+    "ordinary_income",
+    "pbt",
+    "income_tax",
+    "ni_parent",
+    "fy_guide_rev",
+    "fy_guide_op",
+    "fy_guide_ord",
+    "fy_guide_ni",
+    "seg_de_rev",
+    "seg_de_op",
+    "seg_am_rev",
+    "seg_am_op",
+    "seg_pub_rev",
+    "seg_pub_op",
+    "seg_md_rev",
+    "seg_md_op",
+    "seg_adj_op",
+    "sub_hd_rev",
+    "sub_hd_op",
+    "sub_mmo_rev",
+    "sub_mmo_op",
+    "sub_smart_rev",
+    "sub_smart_op",
+    "units_packaged",
+    "units_download",
+    "units_catalog"
+  ]
+}

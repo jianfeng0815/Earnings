@@ -1,32 +1,27 @@
 {
   "slug": "century",
   "quarter": "2026Q3",
-  "errors": [
-    "facts: gateway/usage not sealed on HY4",
-    "facts: prompt hash drift (usage)",
-    "info: gateway/usage not sealed on HY4",
-    "info: prompt hash drift (usage)"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 14804,
       "usage": {
-        "input_tokens": 11478,
-        "output_tokens": 5281,
-        "cache_read_input_tokens": 707
+        "input_tokens": 8095,
+        "output_tokens": 18589,
+        "cache_read_input_tokens": 512
       },
       "n": 53
     },
     "info": {
       "input_chars": 5507,
       "usage": {
-        "input_tokens": 4348,
-        "output_tokens": 1825,
-        "cache_read_input_tokens": 1104
+        "input_tokens": 3133,
+        "output_tokens": 6486,
+        "cache_read_input_tokens": 640
       },
       "n": 2
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

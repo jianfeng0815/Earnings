@@ -1,0 +1,29 @@
+{
+  "slug": "netmarble",
+  "quarter": "2025Q1",
+  "facts": 41,
+  "info": 8,
+  "metrics": 42,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q1_earnings_Netmarble_Earnings_Release.txt"
+  ],
+  "info_files": [
+    "2025Q1_earnings_Netmarble_Earnings_Release.txt",
+    "2025Q1_transcript_Netmarble_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 3890,
+      "output_tokens": 35242,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 6245,
+      "output_tokens": 42127,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

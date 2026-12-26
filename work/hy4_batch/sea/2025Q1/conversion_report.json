@@ -1,0 +1,29 @@
+{
+  "slug": "sea",
+  "quarter": "2025Q1",
+  "facts": 68,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q1_earnings_Sea_SEC_6K_ex99-1.txt"
+  ],
+  "info_files": [
+    "2025Q1_earnings_Sea_SEC_6K_ex99-1.txt",
+    "2025Q1_transcript_Sea_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 8481,
+      "output_tokens": 41819,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 8955,
+      "output_tokens": 31070,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

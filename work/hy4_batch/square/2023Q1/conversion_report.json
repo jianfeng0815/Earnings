@@ -1,0 +1,28 @@
+{
+  "slug": "square",
+  "quarter": "2023Q1",
+  "facts": 10,
+  "info": 0,
+  "metrics": 41,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2023Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2023-.txt",
+    "2023Q1_presentation_Square Enix_Presentation.txt"
+  ],
+  "info_files": [],
+  "usage": {
+    "facts": {
+      "input_tokens": 14460,
+      "output_tokens": 22162,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 10409,
+      "output_tokens": 28131,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true,
+  "base_year_info_sealed": true
+}

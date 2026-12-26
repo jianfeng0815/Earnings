@@ -13,12 +13,18 @@ usage:
   python -I tools/hy4_pipeline.py verify <slug> <quarter> [facts|info]
   python -I tools/hy4_pipeline.py build <out.xlsx> slug [slug ...]
 """
-import sys, json, re, pathlib, hashlib, time, urllib.parse
+import sys, json, re, pathlib, hashlib, time, urllib.parse, threading
 from collections import defaultdict
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import yaml
+import pymupdf as fitz
 from pipeline_config import Config, CATS, RAW
 from hy4_prompts import SYS, derived_info_variant
+
+# PyMuPDF/MuPDF is not thread-safe: several rollout workers calling
+# fitz.open()/page.get_text() concurrently crashed the native library with
+# SIGSEGV after ~339 tasks. Serialize only PDF access; HTTP calls stay parallel.
+PDF_LOCK = threading.RLock()
 
 
 def batch_facts_variant():
@@ -72,7 +78,11 @@ def norm(x):
 
 def num(f):
     try:
-        raw = str(f["raw"]).strip().replace(",", "").replace("%", "").replace("\u2212", "-")
+        # Japanese official tables print negative numbers with the △ (triangle
+        # minus) glyph instead of parentheses. It is the source's own negative
+        # sign, not a missing digit or a formatting artifact: keep the exact
+        # glyph in the sealed raw/quote, and only normalize it for arithmetic.
+        raw = str(f["raw"]).strip().replace(",", "").replace("%", "").replace("\u2212", "-").replace("\u25b3", "-")
         return (-1 if raw.startswith("(") else 1) * float(raw.strip("()")) * float(f["factor"])
     except (ValueError, TypeError, KeyError):
         return None
@@ -112,8 +122,7 @@ def pages(fname, slug):
 
 def pdf_pages(f):
     """Physical PDF pages with sort=True (identical extraction to the proven trial)."""
-    import pymupdf as fitz
-    with fitz.open(f) as doc:
+    with PDF_LOCK, fitz.open(f) as doc:
         return {i + 1: re.sub(r"[ \t]{2,}", "  ", p.get_text(sort=True)).strip()
                 for i, p in enumerate(doc)}
 
@@ -133,11 +142,10 @@ def card_plan(slug, quarter):
 
 def card_blocks(slug, quarter, cat, stem, plan):
     """Return clipped card blocks for a deck. Keys are <code><page><letter>, e.g. P16A."""
-    import pymupdf as fitz
     f = doc_of(slug, quarter, cat, stem)
     if not f or f.suffix.lower() != ".pdf": return {}
     out = {}
-    with fitz.open(f) as doc:
+    with PDF_LOCK, fitz.open(f) as doc:
         for pno, cards in plan.items():
             if pno > len(doc): continue
             page = doc[pno - 1]; w, h = page.rect.width, page.rect.height
@@ -234,7 +242,12 @@ def call_hy4(inp, system):
     # The catalog allows 64000; a finished answer is still ~5-11k tokens.
     payload = {"model": MODEL, "max_tokens": 64000, "system": system,
                "messages": [{"role": "user", "content": inp}]}
-    r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, 240))
+    # Hy4's reasoning on a dense facts page can take almost four minutes; a
+    # 240s read timeout discarded completed upstream work and surfaced as
+    # spurious rollout errors. 600s still bounds a hung request, and the
+    # rollout retries the identical pinned payload on a genuine transport error.
+    READ_TIMEOUT = 600
+    r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, READ_TIMEOUT))
     # The local gateway rate-limits concurrent requests and applies an
     # adaptive cooldown (up to a few minutes) after repeated limits. A short
     # fixed backoff just keeps re-hitting that cooldown and multiplies 429s,
@@ -251,7 +264,7 @@ def call_hy4(inp, system):
         except Exception:
             pass
         time.sleep(wait)
-        r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, 240))
+        r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, READ_TIMEOUT))
     r.raise_for_status(); o = r.json()
     text = "".join(x.get("text", "") for x in o.get("content", []) if x.get("type") == "text")
     meta = {"model": o.get("model"), "response_id": o.get("id"),
@@ -273,8 +286,7 @@ def pdf_blocks(f, pno):
     excerpt of the flat page string. Reading the PDF's own layout blocks keeps
     the citation pinned to its cited page and column without guessing a source.
     """
-    import pymupdf as fitz
-    with fitz.open(f) as doc:
+    with PDF_LOCK, fitz.open(f) as doc:
         if pno > len(doc): return []
         return [str(b[4]) for b in doc[pno - 1].get_text("blocks", sort=True)]
 
@@ -329,8 +341,7 @@ def quote_ok(quote, ref, src, slug=None):
         stem = pathlib.Path(c["file"]).stem
         path = next((x for x in f if x.is_file() and x.stem == stem and x.suffix.lower() == ".pdf"), None)
         if path:
-            import pymupdf as fitz
-            with fitz.open(path) as doc:
+            with PDF_LOCK, fitz.open(path) as doc:
                 if p <= len(doc):
                     # Dict-order PDF tables (Chinese quarterly reports): the
                     # printed row is continuous in get_text(sort=False) but

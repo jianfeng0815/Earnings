@@ -887,3 +887,80 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+        - 8
+        - 9
+        - 12
+        - 15
+        - 22
+        - 24
+        - 25
+        - 27
+        - 28
+        - 29
+        - 30
+      - cat: earnings
+        stem: 2023Q1_earnings_Bandai Namco_Financial_Highlights
+        code: B
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2023Q1_presentation_Bandai Namco_Presentation
+        code: C
+        pages:
+        - 2
+        - 3
+        - 6
+        - 7
+      input_sha256: 8c6ad42ac5d655f3570e917757d69ab34fc663dfe3a8c2c0174aff16a631369c
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 4
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 23
+        - 28
+      - cat: earnings
+        stem: 2023Q1_earnings_Bandai Namco_Financial_Highlights
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2023Q1_presentation_Bandai Namco_Presentation
+        code: C
+        pages:
+        - 2
+        - 3
+        - 5
+        - 8
+        - 11
+        - 14
+      input_sha256: 70c42969520f983d4c3742e100a46e7c8b88872525830f057b3bafabf80ed36d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

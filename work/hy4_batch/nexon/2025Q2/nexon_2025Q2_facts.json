@@ -1,0 +1,335 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "118,850",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Revenue  108,418  122,474  135,593  79,726  113,934  118,850  (3%)"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "122,474",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Revenue  108,418  122,474  135,593  79,726  113,934  118,850  (3%)"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "47,225",
+      "factor": 1,
+      "src": "B32",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244  ¥47,225"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "44,187",
+      "factor": 1,
+      "src": "B32",
+      "quote": "Total Cost of Revenue 1  ¥40,557  ¥44,187  ¥46,124  ¥33,970  ¥39,244  ¥47,225"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "35,173",
+      "factor": 1,
+      "src": "B32",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165  35,173"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "32,422",
+      "factor": 1,
+      "src": "B32",
+      "quote": "Total SG&A 1  32,723  32,422  36,384  40,647  33,165  35,173"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "37,698",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Operating Income (Loss)  ¥29,146  ¥45,224  ¥51,535  (¥1,729)  ¥41,611  ¥37,698"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "45,224",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Operating Income (Loss)  ¥29,146  ¥45,224  ¥51,535  (¥1,729)  ¥41,611  ¥37,698"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "9,110",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876  9,110"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "19,325",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Finance Income 1  25,680  19,325  8,753  45,581  6,876  9,110"
+    },
+    {
+      "m": "fin_costs",
+      "period": "current",
+      "raw": "18,257",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642  18,257"
+    },
+    {
+      "m": "fin_costs",
+      "period": "prior",
+      "raw": "608",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Finance Costs 2  518  608  20,323  1,592  6,642  18,257"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "28,844",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701  28,844"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "61,434",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Income / before Income Tax  54,239  61,434  38,907  41,407  38,701  28,844"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "12,961",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378  12,961"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "22,046",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Tax expense  18,288  22,046  10,211  9,226  12,378  12,961"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "16,758",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Net income 4  35,918  39,878  27,023  32,029  26,272  16,758"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "39,878",
+      "factor": 1,
+      "src": "B33",
+      "quote": "Net income 4  35,918  39,878  27,023  32,029  26,272  16,758"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "current",
+      "raw": "84,482",
+      "factor": 1,
+      "src": "B31",
+      "quote": "PC/Console  79,297  56,881  70,793  49,553  77,596  84,482  49%"
+    },
+    {
+      "m": "rev_pc_console",
+      "period": "prior",
+      "raw": "56,881",
+      "factor": 1,
+      "src": "B31",
+      "quote": "PC/Console  79,297  56,881  70,793  49,553  77,596  84,482  49%"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "34,368",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Mobile  29,121  65,593  64,800  30,173  36,338  34,368  (48%)"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "65,593",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Mobile  29,121  65,593  64,800  30,173  36,338  34,368  (48%)"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "current",
+      "raw": "2,983",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Japan  3,630  4,556  5,988  3,594  3,969  2,983  (35%)"
+    },
+    {
+      "m": "seg_rev_japan",
+      "period": "prior",
+      "raw": "4,556",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Japan  3,630  4,556  5,988  3,594  3,969  2,983  (35%)"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "current",
+      "raw": "71,006",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Korea  ¥57,340  ¥48,870  ¥47,308  ¥41,504  ¥54,252  ¥71,006  45%"
+    },
+    {
+      "m": "seg_rev_korea",
+      "period": "prior",
+      "raw": "48,870",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Korea  ¥57,340  ¥48,870  ¥47,308  ¥41,504  ¥54,252  ¥71,006  45%"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "current",
+      "raw": "26,871",
+      "factor": 1,
+      "src": "B31",
+      "quote": "China  29,182  56,340  57,156  21,438  37,580  26,871  (52%)"
+    },
+    {
+      "m": "seg_rev_china",
+      "period": "prior",
+      "raw": "56,340",
+      "factor": 1,
+      "src": "B31",
+      "quote": "China  29,182  56,340  57,156  21,438  37,580  26,871  (52%)"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "current",
+      "raw": "8,533",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Rest of World 1  8,347  5,664  7,953  4,819  7,277  8,533  51%"
+    },
+    {
+      "m": "seg_rev_other",
+      "period": "prior",
+      "raw": "5,664",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Rest of World 1  8,347  5,664  7,953  4,819  7,277  8,533  51%"
+    },
+    {
+      "m": "pc_mau",
+      "period": "current",
+      "raw": "13.4",
+      "factor": 1,
+      "src": "B31",
+      "quote": "MAU (millions)  18.3  14.1  17.6  13.3  12.9  13.4  (5%)"
+    },
+    {
+      "m": "pc_mau",
+      "period": "prior",
+      "raw": "14.1",
+      "factor": 1,
+      "src": "B31",
+      "quote": "MAU (millions)  18.3  14.1  17.6  13.3  12.9  13.4  (5%)"
+    },
+    {
+      "m": "pc_pu",
+      "period": "current",
+      "raw": "2.6",
+      "factor": 1,
+      "src": "B31",
+      "quote": "PU (millions)  3.1  2.6  2.9  1.9  2.4  2.6  2%"
+    },
+    {
+      "m": "pc_pu",
+      "period": "prior",
+      "raw": "2.6",
+      "factor": 1,
+      "src": "B31",
+      "quote": "PU (millions)  3.1  2.6  2.9  1.9  2.4  2.6  2%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "current",
+      "raw": "19.7%",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Pay Rate  17.0%  18.5%  16.2%  14.2%  18.6%  19.7%"
+    },
+    {
+      "m": "pc_pay_rate",
+      "period": "prior",
+      "raw": "18.5%",
+      "factor": 1,
+      "src": "B31",
+      "quote": "Pay Rate  17.0%  18.5%  16.2%  14.2%  18.6%  19.7%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "current",
+      "raw": "12,472",
+      "factor": 1,
+      "src": "B31",
+      "quote": "ARPPU (as-reported)  12,545  9,279  11,939  9,942  16,137  12,472  34%"
+    },
+    {
+      "m": "pc_arppu",
+      "period": "prior",
+      "raw": "9,279",
+      "factor": 1,
+      "src": "B31",
+      "quote": "ARPPU (as-reported)  12,545  9,279  11,939  9,942  16,137  12,472  34%"
+    },
+    {
+      "m": "maple_franchise_yoy",
+      "period": "current",
+      "raw": "60%",
+      "factor": 1,
+      "src": "B3",
+      "quote": "MapleStory franchise: Delivered outperformance and 60% Y/Y franchise revenue growth"
+    }
+  ],
+  "missing": [
+    "gross_profit",
+    "profit",
+    "seg_rev_na",
+    "seg_rev_europe",
+    "seg_op_japan",
+    "seg_op_korea",
+    "seg_op_china",
+    "seg_op_na",
+    "seg_op_europe",
+    "seg_op_other",
+    "arc_raiders_units",
+    "dave_diver_units",
+    "total_assets",
+    "total_liabilities",
+    "total_equity",
+    "cash",
+    "equity_ratio"
+  ]
+}

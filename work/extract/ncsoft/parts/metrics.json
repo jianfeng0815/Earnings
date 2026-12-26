@@ -294,5 +294,25 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "A34: 무형자산상각비  6,848,256,713  2,836,130,775"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "ni_yoy",
+    "label": "净利润同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "ni"
+    }
   }
 ]

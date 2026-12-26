@@ -893,3 +893,82 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2023-
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+        - 7
+        - 12
+        - 15
+        - 16
+        - 18
+        - 19
+        - 21
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+      - cat: presentation
+        stem: 2023Q1_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+      input_sha256: faf7701d4e29d7f65bc7fac396dc6043229ca253e947e381ed87d9149825d6a4
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2023-
+        code: A
+        pages:
+        - 3
+        - 5
+        - 6
+        - 11
+        - 12
+        - 25
+      - cat: presentation
+        stem: 2023Q1_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      - cat: transcript
+        stem: 2023Q1_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 504
+          - 546
+      input_sha256: 652c5fae553e9a4de584c97efe0431b8022b67673ccc4afc1bd5993fc3613070
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

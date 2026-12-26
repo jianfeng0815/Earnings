@@ -318,5 +318,26 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "A13: Net cash flows from (used in) operating activities  15,055  (1,821)"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev_q"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_q",
+      "den": "rev_q"
+    }
   }
 ]

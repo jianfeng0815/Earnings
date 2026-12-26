@@ -1,16 +1,16 @@
 {
-  "model": "claude-opus-5.5",
-  "response_id": "1d8d3a12202943b5ac218fcc1788fffa",
+  "model": "hy4-ioa",
+  "response_id": "12601983d3ea412aab191d88d18cb546",
   "status": "completed",
-  "elapsed_s": 45.83,
+  "elapsed_s": 136.68,
   "usage": {
-    "input_tokens": 6709,
-    "output_tokens": 5864,
-    "cache_read_input_tokens": 1104
+    "input_tokens": 4649,
+    "output_tokens": 26304,
+    "cache_read_input_tokens": 640
   },
   "input_chars": 7936,
   "input_sha256": "e7190e8e923a347785d4019d81751062e0b7b59175b8f325afbe56d3d0ea9244",
-  "output_sha256": "7925ff24d38e5fad561d8f027f4d07a19cce836094f65a697f8934530a7eadde",
-  "system_sha256": "246c9f40c214a7135756b4be7bba777882cd7d432ec2d54c6fb7df949679ed3b",
-  "started_epoch": 1798258715.4199398
+  "output_sha256": "b8112bbd996f705f27b764d5061cdfb958e57fb15f93b2eaf52d4ec795f72cb6",
+  "system_sha256": "16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1",
+  "started_epoch": 1798276213.2072477
 }

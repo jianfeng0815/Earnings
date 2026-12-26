@@ -1,0 +1,27 @@
+{
+  "slug": "segasammy",
+  "quarter": "2023Q1",
+  "facts": 5,
+  "info": 0,
+  "metrics": 40,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2023Q1_earnings_Sega Sammy_Financial_Results.txt"
+  ],
+  "info_files": [],
+  "usage": {
+    "facts": {
+      "input_tokens": 16901,
+      "output_tokens": 34018,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 10920,
+      "output_tokens": 30934,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true,
+  "base_year_info_sealed": true
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "sea",
+  "quarter": "2023Q1",
+  "facts": 36,
+  "info": 0,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2023Q1_earnings_Sea_SEC_6K_ex99-1.txt"
+  ],
+  "info_files": [],
+  "usage": {
+    "facts": {
+      "input_tokens": 8317,
+      "output_tokens": 34821,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 8501,
+      "output_tokens": 27155,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true,
+  "base_year_info_sealed": true
+}

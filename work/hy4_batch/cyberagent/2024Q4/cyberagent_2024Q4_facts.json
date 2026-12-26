@@ -1,0 +1,412 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "203,842",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net sales  193,075  203,842"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "193,075",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net sales  193,075  203,842"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "149,862",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Cost of sales  143,056  149,862"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "143,056",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Cost of sales  143,056  149,862"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "53,979",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Gross profit  50,019  53,979"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "50,019",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Gross profit  50,019  53,979"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "45,678",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Selling, general and administrative expenses  43,734  45,678"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "43,734",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Selling, general and administrative expenses  43,734  45,678"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "8,301",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Operating income  6,284  8,301"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "6,284",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Operating income  6,284  8,301"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "8,806",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Ordinary income  6,478  8,806"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "6,478",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Ordinary income  6,478  8,806"
+    },
+    {
+      "m": "extra_gain",
+      "period": "current",
+      "raw": "1,711",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total extraordinary gain  168  1,711"
+    },
+    {
+      "m": "extra_gain",
+      "period": "prior",
+      "raw": "168",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total extraordinary gain  168  1,711"
+    },
+    {
+      "m": "extra_loss",
+      "period": "current",
+      "raw": "1,312",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total extraordinary loss  3,556  1,312"
+    },
+    {
+      "m": "extra_loss",
+      "period": "prior",
+      "raw": "3,556",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total extraordinary loss  3,556  1,312"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "9,206",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Income before income taxes  3,090  9,206"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "3,090",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Income before income taxes  3,090  9,206"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "3,210",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total income tax  3,284  3,210"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "3,284",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Total income tax  3,284  3,210"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "5,995",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income  (193)  5,995"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "-193",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income  (193)  5,995"
+    },
+    {
+      "m": "nci_profit",
+      "period": "current",
+      "raw": "923",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income attributable to non-controlling interests  278  923"
+    },
+    {
+      "m": "nci_profit",
+      "period": "prior",
+      "raw": "278",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income attributable to non-controlling interests  278  923"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "5,071",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income attributable to owners of the parent  (472)  5,071"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "-472",
+      "factor": 1,
+      "src": "B6",
+      "quote": "Net income attributable to owners of the parent  (472)  5,071"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "current",
+      "raw": "55,638",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Media & IP Business  メディア&IP事業  50,351  49,914  47,730  52,182  200,178  55,638  0  0  0  55,638"
+    },
+    {
+      "m": "seg_media_rev",
+      "period": "prior",
+      "raw": "50,351",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Media & IP Business  メディア&IP事業  50,351  49,914  47,730  52,182  200,178  55,638  0  0  0  55,638"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "current",
+      "raw": "117,792",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  105,320  107,337  112,180  111,532  436,372  117,792  0  0  0  117,792"
+    },
+    {
+      "m": "seg_ad_rev",
+      "period": "prior",
+      "raw": "105,320",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  105,320  107,337  112,180  111,532  436,372  117,792  0  0  0  117,792"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "current",
+      "raw": "38,247",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Game Business  ゲーム事業  45,043  67,170  38,856  44,915  195,985  38,247  0  0  0  38,247"
+    },
+    {
+      "m": "seg_game_rev",
+      "period": "prior",
+      "raw": "45,043",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Game Business  ゲーム事業  45,043  67,170  38,856  44,915  195,985  38,247  0  0  0  38,247"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "current",
+      "raw": "465",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Investment Development Business  投資育成事業  619  261  215  5,246  6,342  465  0  0  0  465"
+    },
+    {
+      "m": "seg_invest_rev",
+      "period": "prior",
+      "raw": "619",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Investment Development Business  投資育成事業  619  261  215  5,246  6,342  465  0  0  0  465"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "current",
+      "raw": "1,416",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Media & IP Business  メディア&IP事業  -796  512  292  -763  -755  1,416  0  0  0  1,416"
+    },
+    {
+      "m": "seg_media_op",
+      "period": "prior",
+      "raw": "-796",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Media & IP Business  メディア&IP事業  -796  512  292  -763  -755  1,416  0  0  0  1,416"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "current",
+      "raw": "6,012",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  5,667  5,906  5,979  5,752  23,305  6,012  0  0  0  6,012"
+    },
+    {
+      "m": "seg_ad_op",
+      "period": "prior",
+      "raw": "5,667",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Internet Advertisement Business  インターネット広告事業  5,667  5,906  5,979  5,752  23,305  6,012  0  0  0  6,012"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "current",
+      "raw": "3,352",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Game Business  ゲーム事業  3,495  18,218  5,130  4,211  31,055  3,352  0  0  0  3,352"
+    },
+    {
+      "m": "seg_game_op",
+      "period": "prior",
+      "raw": "3,495",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Game Business  ゲーム事業  3,495  18,218  5,130  4,211  31,055  3,352  0  0  0  3,352"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "current",
+      "raw": "85",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Investment Development Business  投資育成事業  102  -1,063  -365  1,756  430  85  0  0  0  85"
+    },
+    {
+      "m": "seg_invest_op",
+      "period": "prior",
+      "raw": "102",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Investment Development Business  投資育成事業  102  -1,063  -365  1,756  430  85  0  0  0  85"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "current",
+      "raw": "-2,566",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Adjustment Amount  調整額  -2,183  -2,503  -2,460  -2,454  -9,602  -2,566  0  0  0  -2,566"
+    },
+    {
+      "m": "seg_op_adj",
+      "period": "prior",
+      "raw": "-2,183",
+      "factor": 1,
+      "src": "D1",
+      "quote": "Adjustment Amount  調整額  -2,183  -2,503  -2,460  -2,454  -9,602  -2,566  0  0  0  -2,566"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "524,972",
+      "factor": 1,
+      "src": "B1",
+      "quote": "As of 1Q FY2025  524,972  252,002  156,590  29.8"
+    },
+    {
+      "m": "sh_equity",
+      "period": "current",
+      "raw": "156,590",
+      "factor": 1,
+      "src": "B1",
+      "quote": "As of 1Q FY2025  524,972  252,002  156,590  29.8"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "252,002",
+      "factor": 1,
+      "src": "B1",
+      "quote": "As of 1Q FY2025  524,972  252,002  156,590  29.8"
+    },
+    {
+      "m": "depreciation",
+      "period": "current",
+      "raw": "1,935",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Depreciation  2,542  1,935"
+    },
+    {
+      "m": "depreciation",
+      "period": "prior",
+      "raw": "2,542",
+      "factor": 1,
+      "src": "B10",
+      "quote": "Depreciation  2,542  1,935"
+    }
+  ],
+  "missing": [
+    "special_incentive",
+    "current_assets",
+    "cash_deposits",
+    "fixed_assets",
+    "current_liab",
+    "fixed_liab",
+    "cfo",
+    "cfi",
+    "cff",
+    "cash_end",
+    "capex_ppe",
+    "capex_intangible",
+    "shares_issued",
+    "avg_shares"
+  ]
+}

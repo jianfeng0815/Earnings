@@ -1,0 +1,30 @@
+{
+  "slug": "square",
+  "quarter": "2025Q2",
+  "facts": 51,
+  "info": 8,
+  "metrics": 41,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2025-06.txt",
+    "2025Q2_presentation_Square Enix_Presentation.txt"
+  ],
+  "info_files": [
+    "2025Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2025-06.txt",
+    "2025Q2_presentation_Square Enix_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 12676,
+      "output_tokens": 34818,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 13026,
+      "output_tokens": 33316,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

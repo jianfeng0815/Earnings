@@ -1,0 +1,461 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "7,305,620",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total net revenues | 5,805,081 | 6,127,144 | 7,305,620 | 16,178,891 | 19,097,364"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "5,805,081",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total net revenues | 5,805,081 | 6,127,144 | 7,305,620 | 16,178,891 | 19,097,364"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "4,758,434",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Cost of revenues | (4,354,664 | (4,293,943 | (4,758,434 | (12,397,008 | (13,111,617"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "4,354,664",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Cost of revenues | (4,354,664 | (4,293,943 | (4,758,434 | (12,397,008 | (13,111,617"
+    },
+    {
+      "m": "rev_share_cost",
+      "period": "current",
+      "raw": "2.91",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "Revenue-sharing costs, a key component of cost of revenues, were RMB2.91 billion (US$414.8 million),"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "2,547,186",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Gross profit | 1,450,417 | 1,833,201 | 2,547,186 | 3,781,883 | 5,985,747"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "1,450,417",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Gross profit | 1,450,417 | 1,833,201 | 2,547,186 | 3,781,883 | 5,985,747"
+    },
+    {
+      "m": "gpm",
+      "period": "current",
+      "raw": "34.9",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Gross profit margin reached 34.9%, improving from 25.0% in the same period last year."
+    },
+    {
+      "m": "gpm",
+      "period": "prior",
+      "raw": "25.0",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Gross profit margin reached 34.9%, improving from 25.0% in the same period last year."
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "2,613,865",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total operating expenses | (2,557,590 | (2,418,336 | (2,613,865 | (7,541,400 | (7,456,157"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "2,557,590",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total operating expenses | (2,557,590 | (2,418,336 | (2,613,865 | (7,541,400 | (7,456,157"
+    },
+    {
+      "m": "sm_exp",
+      "period": "current",
+      "raw": "1,202,407",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Sales and marketing expenses | (992,303 | (1,035,596 | (1,202,407 | (2,790,686 | (3,165,062"
+    },
+    {
+      "m": "sm_exp",
+      "period": "prior",
+      "raw": "992,303",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Sales and marketing expenses | (992,303 | (1,035,596 | (1,202,407 | (2,790,686 | (3,165,062"
+    },
+    {
+      "m": "ga_exp",
+      "period": "current",
+      "raw": "505,386",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "General and administrative expenses | (499,132 | (488,039 | (505,386 | (1,610,526 | (1,525,202"
+    },
+    {
+      "m": "ga_exp",
+      "period": "prior",
+      "raw": "499,132",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "General and administrative expenses | (499,132 | (488,039 | (505,386 | (1,610,526 | (1,525,202"
+    },
+    {
+      "m": "rd_exp",
+      "period": "current",
+      "raw": "906,072",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Research and development expenses | (1,066,155 | (894,701 | (906,072 | (3,140,188 | (2,765,893"
+    },
+    {
+      "m": "rd_exp",
+      "period": "prior",
+      "raw": "1,066,155",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Research and development expenses | (1,066,155 | (894,701 | (906,072 | (3,140,188 | (2,765,893"
+    },
+    {
+      "m": "op_profit",
+      "period": "current",
+      "raw": "66,679",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Loss from operations | (1,107,173 | (585,135 | (66,679 | (3,759,517 | (1,470,410"
+    },
+    {
+      "m": "op_profit",
+      "period": "prior",
+      "raw": "1,107,173",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Loss from operations | (1,107,173 | (585,135 | (66,679 | (3,759,517 | (1,470,410"
+    },
+    {
+      "m": "adj_op_profit",
+      "period": "current",
+      "raw": "272,208",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted (loss)/profit from operations | (755,402 | (283,880 | 272,208 | (2,749,896 | (523,906"
+    },
+    {
+      "m": "adj_op_profit",
+      "period": "prior",
+      "raw": "755,402",
+      "factor": -0.001,
+      "src": "A3",
+      "quote": "Adjusted (loss)/profit from operations | (755,402 | (283,880 | 272,208 | (2,749,896 | (523,906"
+    },
+    {
+      "m": "other_inc",
+      "period": "current",
+      "raw": "21,545",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Total other (expenses)/income, net | (212,098 | (29,168 | (21,545 | 318,059 | 4,814"
+    },
+    {
+      "m": "other_inc",
+      "period": "prior",
+      "raw": "212,098",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Total other (expenses)/income, net | (212,098 | (29,168 | (21,545 | 318,059 | 4,814"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "88,224",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Loss before income tax | (1,319,271 | (614,303 | (88,224 | (3,441,458 | (1,465,596"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "1,319,271",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Loss before income tax | (1,319,271 | (614,303 | (88,224 | (3,441,458 | (1,465,596"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "8,419",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Income tax (expense)/benefit | (17,975 | 6,154 | 8,419 | (73,565 | 13,011"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "17,975",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Income tax (expense)/benefit | (17,975 | 6,154 | 8,419 | (73,565 | 13,011"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "79,805",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Net loss | (1,337,246 | (608,149 | (79,805 | (3,515,023 | (1,452,585"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "1,337,246",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Net loss | (1,337,246 | (608,149 | (79,805 | (3,515,023 | (1,452,585"
+    },
+    {
+      "m": "np_attr",
+      "period": "current",
+      "raw": "79,515",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Net loss attributable to the Bilibili Inc.’s shareholders | (1,351,444 | (608,700 | (79,515 | (3,525,837 | (1,436,760"
+    },
+    {
+      "m": "np_attr",
+      "period": "prior",
+      "raw": "1,351,444",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Net loss attributable to the Bilibili Inc.’s shareholders | (1,351,444 | (608,700 | (79,515 | (3,525,837 | (1,436,760"
+    },
+    {
+      "m": "adj_net_profit",
+      "period": "current",
+      "raw": "235,898",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted net (loss)/profit | (863,451 | (270,990 | 235,898 | (2,858,303 | (490,974"
+    },
+    {
+      "m": "adj_net_profit",
+      "period": "prior",
+      "raw": "863,451",
+      "factor": -0.001,
+      "src": "A3",
+      "quote": "Adjusted net (loss)/profit | (863,451 | (270,990 | 235,898 | (2,858,303 | (490,974"
+    },
+    {
+      "m": "rev_vas",
+      "period": "current",
+      "raw": "2,821,269",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Value-added services (VAS) | 2,595,036 | 2,565,888 | 2,821,269 | 7,053,001 | 7,916,066"
+    },
+    {
+      "m": "rev_vas",
+      "period": "prior",
+      "raw": "2,595,036",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Value-added services (VAS) | 2,595,036 | 2,565,888 | 2,821,269 | 7,053,001 | 7,916,066"
+    },
+    {
+      "m": "rev_ads",
+      "period": "current",
+      "raw": "2,094,427",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Advertising | 1,638,232 | 2,037,491 | 2,094,427 | 4,482,876 | 5,800,502"
+    },
+    {
+      "m": "rev_ads",
+      "period": "prior",
+      "raw": "1,638,232",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Advertising | 1,638,232 | 2,037,491 | 2,094,427 | 4,482,876 | 5,800,502"
+    },
+    {
+      "m": "rev_games",
+      "period": "current",
+      "raw": "1,822,609",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Mobile games | 991,776 | 1,007,367 | 1,822,609 | 3,014,279 | 3,812,786"
+    },
+    {
+      "m": "rev_games",
+      "period": "prior",
+      "raw": "991,776",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Mobile games | 991,776 | 1,007,367 | 1,822,609 | 3,014,279 | 3,812,786"
+    },
+    {
+      "m": "rev_ip",
+      "period": "current",
+      "raw": "567,315",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "IP derivatives and others | 580,037 | 516,398 | 567,315 | 1,628,735 | 1,568,010"
+    },
+    {
+      "m": "rev_ip",
+      "period": "prior",
+      "raw": "580,037",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "IP derivatives and others | 580,037 | 516,398 | 567,315 | 1,628,735 | 1,568,010"
+    },
+    {
+      "m": "dau",
+      "period": "current",
+      "raw": "107.3",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average daily active users (DAUs) were 107.3 million, compared with 102.8 million in the same\nperiod last year."
+    },
+    {
+      "m": "dau",
+      "period": "prior",
+      "raw": "102.8",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average daily active users (DAUs) were 107.3 million, compared with 102.8 million in the same\nperiod last year."
+    },
+    {
+      "m": "daily_time",
+      "period": "current",
+      "raw": "106",
+      "factor": 1,
+      "src": "A1",
+      "quote": "average daily time spent also reached a new high of 106 minutes,"
+    },
+    {
+      "m": "mau",
+      "period": "current",
+      "raw": "348",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Both DAUs and MAUs hit record highs of 107 million and 348 million, respectively."
+    },
+    {
+      "m": "cash_td_sti",
+      "period": "current",
+      "raw": "15.23",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "As of September 30, 2024, the Company had cash and cash equivalents, time deposits and short-term investments of RMB15.23 billion (US$2.17 billion)."
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "32,021,300",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Total liabilities and shareholders’ equity | 33,159,067 | 32,021,300"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "18,298,184",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Total liabilities | 18,754,800 | 18,298,184"
+    },
+    {
+      "m": "deferred_rev",
+      "period": "current",
+      "raw": "4,106,212",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Deferred revenue | 2,954,088 | 4,106,212"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "4,297,045",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Short-term loan and current portion of long-term debt | 7,455,753 | 4,297,045"
+    },
+    {
+      "m": "lt_debt",
+      "period": "current",
+      "raw": "724",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Long-term debt | 646 | 724"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "13,723,116",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Total shareholders’ equity | 14,404,267 | 13,723,116"
+    },
+    {
+      "m": "wavg_shares_basic",
+      "period": "current",
+      "raw": "417,849,446",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, basic | 413,983,020 | 416,287,273 | 417,849,446 | 412,676,893 | 416,475,386"
+    },
+    {
+      "m": "wavg_shares_basic",
+      "period": "prior",
+      "raw": "413,983,020",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, basic | 413,983,020 | 416,287,273 | 417,849,446 | 412,676,893 | 416,475,386"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "current",
+      "raw": "417,849,446",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, diluted | 413,983,020 | 416,287,273 | 417,849,446 | 412,676,893 | 416,475,386"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "prior",
+      "raw": "413,983,020",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, diluted | 413,983,020 | 416,287,273 | 417,849,446 | 412,676,893 | 416,475,386"
+    }
+  ],
+  "missing": [
+    "npm",
+    "adj_npm",
+    "mpu",
+    "premium_members",
+    "cash",
+    "time_deposits",
+    "st_invest"
+  ]
+}

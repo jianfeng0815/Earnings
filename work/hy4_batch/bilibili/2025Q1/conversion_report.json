@@ -1,0 +1,28 @@
+{
+  "slug": "bilibili",
+  "quarter": "2025Q1",
+  "facts": 58,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q1_earnings_哔哩哔哩_Financial_Results.txt"
+  ],
+  "info_files": [
+    "2025Q1_earnings_哔哩哔哩_Financial_Results.txt",
+    "2025Q1_transcript_哔哩哔哩_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 6886,
+      "output_tokens": 33597
+    },
+    "info": {
+      "input_tokens": 6383,
+      "output_tokens": 28579,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

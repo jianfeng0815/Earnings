@@ -1,0 +1,318 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "428,948",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales  468,925  428,948"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "468,925",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales  468,925  428,948"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "236,240",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Cost of sales  271,159  236,240"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "271,159",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Cost of sales  271,159  236,240"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "192,708",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Gross profit  197,766  192,708"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "197,766",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Gross profit  197,766  192,708"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "144,584",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total selling, general and administrative expenses  139,901  144,584"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "139,901",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total selling, general and administrative expenses  139,901  144,584"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "48,124",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income  57,865  48,124"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "57,865",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income  57,865  48,124"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "53,114",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Ordinary income  59,778  53,114"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "59,778",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Ordinary income  59,778  53,114"
+    },
+    {
+      "m": "pretax_income",
+      "period": "current",
+      "raw": "54,803",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Income (loss) before income taxes  41,831  54,803"
+    },
+    {
+      "m": "pretax_income",
+      "period": "prior",
+      "raw": "41,831",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Income (loss) before income taxes  41,831  54,803"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "9,744",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Total income taxes  8,699  9,744"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "8,699",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Total income taxes  8,699  9,744"
+    },
+    {
+      "m": "net_income_parent",
+      "period": "current",
+      "raw": "45,051",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Profit attributable to owners of parent  33,055  45,051"
+    },
+    {
+      "m": "net_income_parent",
+      "period": "prior",
+      "raw": "33,055",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Profit attributable to owners of parent  33,055  45,051"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "current",
+      "raw": "62,283",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA※1  54,753  62,283  7,530  13.8"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "prior",
+      "raw": "54,753",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA※1  54,753  62,283  7,530  13.8"
+    },
+    {
+      "m": "comp_income",
+      "period": "current",
+      "raw": "42,804",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Comprehensive income  52,720  42,804"
+    },
+    {
+      "m": "comp_income",
+      "period": "prior",
+      "raw": "52,720",
+      "factor": 1,
+      "src": "B47",
+      "quote": "Comprehensive income  52,720  42,804"
+    },
+    {
+      "m": "ec_rev",
+      "period": "current",
+      "raw": "321,575",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  321,575  97,105  5,451  424,132  4,816  428,948"
+    },
+    {
+      "m": "ec_rev",
+      "period": "prior",
+      "raw": "319,813",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  319,813  133,248  1,941  455,004  13,921  468,925"
+    },
+    {
+      "m": "ec_ord_income",
+      "period": "current",
+      "raw": "41,886",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Ordinary income  30,823  41,886  11,062  35.9"
+    },
+    {
+      "m": "ec_ord_income",
+      "period": "prior",
+      "raw": "30,823",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Ordinary income  30,823  41,886  11,062  35.9"
+    },
+    {
+      "m": "ec_adj_ebitda",
+      "period": "current",
+      "raw": "48,123",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA  22,036  48,123  26,086  118.4"
+    },
+    {
+      "m": "ec_adj_ebitda",
+      "period": "prior",
+      "raw": "22,036",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA  22,036  48,123  26,086  118.4"
+    },
+    {
+      "m": "pp_rev",
+      "period": "current",
+      "raw": "97,105",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  321,575  97,105  5,451  424,132  4,816  428,948"
+    },
+    {
+      "m": "pp_rev",
+      "period": "prior",
+      "raw": "133,248",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  319,813  133,248  1,941  455,004  13,921  468,925"
+    },
+    {
+      "m": "pp_ord_income",
+      "period": "current",
+      "raw": "20,977",
+      "factor": 1,
+      "src": "A22",
+      "quote": "Segment income (loss)  41,886  20,977  2,186  65,050  (11,935)  53,114"
+    },
+    {
+      "m": "pp_adj_ebitda",
+      "period": "current",
+      "raw": "24.2",
+      "factor": 1000,
+      "src": "B18",
+      "quote": "Pachislot & Pachinko Machines  26.5  24.2  -2.3  31.0  33.0  +2.0  33.0"
+    },
+    {
+      "m": "gm_rev",
+      "period": "current",
+      "raw": "5,451",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  321,575  97,105  5,451  424,132  4,816  428,948"
+    },
+    {
+      "m": "gm_rev",
+      "period": "prior",
+      "raw": "1,941",
+      "factor": 1,
+      "src": "B69",
+      "quote": "Sales to external customers  319,813  133,248  1,941  455,004  13,921  468,925"
+    },
+    {
+      "m": "gm_ord_income",
+      "period": "current",
+      "raw": "2,186",
+      "factor": 1,
+      "src": "A22",
+      "quote": "Segment income (loss)  41,886  20,977  2,186  65,050  (11,935)  53,114"
+    },
+    {
+      "m": "gm_adj_ebitda",
+      "period": "current",
+      "raw": "1.0",
+      "factor": 1000,
+      "src": "B18",
+      "quote": "Gaming  -1.5  1.0  +2.5  1.0  -2.5  -3.5  1.5"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "644,777",
+      "factor": 1,
+      "src": "A22",
+      "quote": "Segment assets  352,031  127,443  30,549  510,024  134,752  644,777"
+    }
+  ],
+  "missing": [
+    "extra_loss",
+    "consumer_rev",
+    "animation_rev",
+    "amtoy_rev",
+    "fullgame_rev",
+    "f2p_rev",
+    "pachislot_rev",
+    "pachinko_rev",
+    "fullgame_units",
+    "pachislot_units",
+    "pachinko_units",
+    "employees",
+    "total_liabilities",
+    "net_assets",
+    "equity_ratio",
+    "current_ratio"
+  ]
+}

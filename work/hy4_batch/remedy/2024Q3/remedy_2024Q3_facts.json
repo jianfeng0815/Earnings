@@ -1,0 +1,323 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "17.9",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Revenue  17.9  7.8  39.0  23.6  33.9"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "7.8",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Revenue  17.9  7.8  39.0  23.6  33.9"
+    },
+    {
+      "m": "rev_yoy",
+      "period": "current",
+      "raw": "128.6%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Growth in revenue, %  128.6%  -1.1%  65.1%  -21.1%  -22.2%"
+    },
+    {
+      "m": "rev_yoy",
+      "period": "prior",
+      "raw": "-1.1%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Growth in revenue, %  128.6%  -1.1%  65.1%  -21.1%  -22.2%"
+    },
+    {
+      "m": "rev_dev_fees",
+      "period": "current",
+      "raw": "17,028",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Development fees  17,028  9,436  8,961  7,648  6,714"
+    },
+    {
+      "m": "rev_dev_fees",
+      "period": "prior",
+      "raw": "6,714",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Development fees  17,028  9,436  8,961  7,648  6,714"
+    },
+    {
+      "m": "rev_game_sales_royalties",
+      "period": "current",
+      "raw": "839",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Royalties  839  912  1,834  2,655  1,102"
+    },
+    {
+      "m": "rev_game_sales_royalties",
+      "period": "prior",
+      "raw": "1,102",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Royalties  839  912  1,834  2,655  1,102"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "6.6",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA  6.6  -4.2  3.1  -13.1  -17.0"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "-4.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "EBITDA  6.6  -4.2  3.1  -13.1  -17.0"
+    },
+    {
+      "m": "ebit",
+      "period": "current",
+      "raw": "2.4",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit (EBIT)  2.4  -5.5  -2.9  -15.9  -28.6"
+    },
+    {
+      "m": "ebit",
+      "period": "prior",
+      "raw": "-5.5",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit (EBIT)  2.4  -5.5  -2.9  -15.9  -28.6"
+    },
+    {
+      "m": "ebit_margin",
+      "period": "current",
+      "raw": "13.4%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit, % of revenue  13.4%  -70.0%  -7.4%  -67.1%  -84.4%"
+    },
+    {
+      "m": "ebit_margin",
+      "period": "prior",
+      "raw": "-70.0%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Operating profit, % of revenue  13.4%  -70.0%  -7.4%  -67.1%  -84.4%"
+    },
+    {
+      "m": "net_income",
+      "period": "current",
+      "raw": "1.9",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Result for review period  1.9  -4.4  -2.3  -12.7  -22.7"
+    },
+    {
+      "m": "net_income",
+      "period": "prior",
+      "raw": "-4.4",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Result for review period  1.9  -4.4  -2.3  -12.7  -22.7"
+    },
+    {
+      "m": "cfo",
+      "period": "current",
+      "raw": "6.6",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash flow from operations  6.6  -5.1  13.5  -16.1  -16.0"
+    },
+    {
+      "m": "cfo",
+      "period": "prior",
+      "raw": "-5.1",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash flow from operations  6.6  -5.1  13.5  -16.1  -16.0"
+    },
+    {
+      "m": "capex",
+      "period": "current",
+      "raw": "1.9",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Capital expenditures  1.9  2.0  24.9*  6.6  10.0"
+    },
+    {
+      "m": "capex",
+      "period": "prior",
+      "raw": "2.0",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Capital expenditures  1.9  2.0  24.9*  6.6  10.0"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "87.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Balance sheet total  87.2  89.0  87.2  89.0  79.0"
+    },
+    {
+      "m": "total_assets",
+      "period": "prior",
+      "raw": "89.0",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Balance sheet total  87.2  89.0  87.2  89.0  79.0"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "21.2",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash position  21.2  21.7  21.2  21.7  20.1"
+    },
+    {
+      "m": "cash",
+      "period": "prior",
+      "raw": "21.7",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Cash position  21.2  21.7  21.2  21.7  20.1"
+    },
+    {
+      "m": "net_cash",
+      "period": "current",
+      "raw": "24.4",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net cash  24.4  23.8  24.4  23.8  23.8"
+    },
+    {
+      "m": "net_cash",
+      "period": "prior",
+      "raw": "23.8",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net cash  24.4  23.8  24.4  23.8  23.8"
+    },
+    {
+      "m": "convertible_bonds",
+      "period": "current",
+      "raw": "15",
+      "factor": 1,
+      "src": "A2",
+      "quote": "In September, Remedy announced it entered into a EUR 15 million unsecured\n  convertible loan agreement with Tencent."
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "77.6%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Equity ratio, %  77.6%  86.4%  77.6%  86.4%  85.5%"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "prior",
+      "raw": "86.4%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Equity ratio, %  77.6%  86.4%  77.6%  86.4%  85.5%"
+    },
+    {
+      "m": "net_gearing",
+      "period": "current",
+      "raw": "-36.1%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net gearing, %  -36.1%  -31.0%  -36.1%  -31.0%  -35.1%"
+    },
+    {
+      "m": "net_gearing",
+      "period": "prior",
+      "raw": "-31.0%",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Net gearing, %  -36.1%  -31.0%  -36.1%  -31.0%  -35.1%"
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "363",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Headcount at the end of period  363  348  363  348  352"
+    },
+    {
+      "m": "headcount",
+      "period": "prior",
+      "raw": "348",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Headcount at the end of period  363  348  363  348  352"
+    },
+    {
+      "m": "fte_avg",
+      "period": "current",
+      "raw": "354",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Average number of personnel\n  354  338  350  333  334\n during review period (FTE)"
+    },
+    {
+      "m": "fte_avg",
+      "period": "prior",
+      "raw": "338",
+      "factor": 1,
+      "src": "A3",
+      "quote": "Average number of personnel\n  354  338  350  333  334\n during review period (FTE)"
+    },
+    {
+      "m": "shares_end",
+      "period": "current",
+      "raw": "13,569,151",
+      "factor": 1e-06,
+      "src": "A4",
+      "quote": "Number of shares at the end of\n  13,569,151  13,490,151  13,569,151  13,490,151  13,490,151\n period"
+    },
+    {
+      "m": "shares_end",
+      "period": "prior",
+      "raw": "13,490,151",
+      "factor": 1e-06,
+      "src": "A4",
+      "quote": "Number of shares at the end of\n  13,569,151  13,490,151  13,569,151  13,490,151  13,490,151\n period"
+    }
+  ],
+  "missing": [
+    "other_op_income",
+    "materials_services",
+    "personnel_exp",
+    "da",
+    "other_opex",
+    "ebitda_margin",
+    "pbt",
+    "income_tax",
+    "cfi",
+    "cff",
+    "net_cash_flow",
+    "capdev_payments",
+    "cash_liquid_inv",
+    "receivables",
+    "payables",
+    "total_liabilities",
+    "total_equity",
+    "capdev_balance",
+    "cr_units_sold",
+    "cr_wishlists",
+    "cr_metacritic"
+  ]
+}

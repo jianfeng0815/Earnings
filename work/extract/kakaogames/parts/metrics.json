@@ -286,5 +286,36 @@
     "section": "股本",
     "calc": null,
     "source": "A77: 713,296  16,200  697,096  697,096"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_inc",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "ni_yoy",
+    "label": "净利润同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "ni"
+    }
   }
 ]

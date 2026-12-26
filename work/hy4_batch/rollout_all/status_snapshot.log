@@ -1,0 +1,41 @@
+{
+  "quarters": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "company_quarters": 164,
+  "facts": {
+    "ok": 115,
+    "gate_failed": 3,
+    "missing": 43,
+    "prompt_drift": 3
+  },
+  "info": {
+    "ok": 109,
+    "gate_failed": 8,
+    "missing": 46,
+    "prompt_drift": 1
+  },
+  "verify": {
+    "pass": 107,
+    "fail": 8,
+    "none": 49
+  },
+  "parts": {
+    "yes": 97,
+    "no": 67
+  }
+}

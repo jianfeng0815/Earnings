@@ -1,0 +1,29 @@
+{
+  "slug": "ncsoft",
+  "quarter": "2025Q2",
+  "facts": 27,
+  "info": 8,
+  "metrics": 39,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q2_earnings_NCSOFT_Earnings_Release.txt"
+  ],
+  "info_files": [
+    "2025Q2_earnings_NCSOFT_Earnings_Release.txt",
+    "2025Q2_transcript_NCSOFT_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 3394,
+      "output_tokens": 24347,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 3323,
+      "output_tokens": 38248,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

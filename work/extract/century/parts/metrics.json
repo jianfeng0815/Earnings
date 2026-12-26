@@ -294,5 +294,25 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "A10: 六、期末现金及现金等价物余额  9,473,241,163.11"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev_q"
+    }
+  },
+  {
+    "id": "ni_yoy",
+    "label": "归母净利同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "ni_attr_q"
+    }
   }
 ]

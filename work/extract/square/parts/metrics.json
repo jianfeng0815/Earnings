@@ -310,5 +310,26 @@
     "section": "资产负债与现金",
     "calc": null,
     "source": "B6: the equity ratio was 80.3％"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gross_profit",
+      "den": "rev"
+    }
   }
 ]

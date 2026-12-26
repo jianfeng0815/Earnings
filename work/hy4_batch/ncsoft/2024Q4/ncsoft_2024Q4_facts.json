@@ -1,0 +1,234 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "409,407",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Sales  437,709  397,911  368,869  401,937  409,407  1,779,833  1,578,123"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "437,709",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Sales  437,709  397,911  368,869  401,937  409,407  1,779,833  1,578,123"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "538,897",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Operating Expenses  433,856  372,188  360,025  416,228  538,897  1,642,549  1,687,339"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "433,856",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Operating Expenses  433,856  372,188  360,025  416,228  538,897  1,642,549  1,687,339"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "(129,491)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Operating Income  3,853  25,723  8,844  (14,291)  (129,491)  137,284  (109,215)"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "3,853",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Operating Income  3,853  25,723  8,844  (14,291)  (129,491)  137,284  (109,215)"
+    },
+    {
+      "m": "nonop",
+      "period": "current",
+      "raw": "119,156",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Non-operating Income  (24,221)  52,642  76,069  (17,744)  119,156  68,945  230,123"
+    },
+    {
+      "m": "nonop",
+      "period": "prior",
+      "raw": "(24,221)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Non-operating Income  (24,221)  52,642  76,069  (17,744)  119,156  68,945  230,123"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "(10,334)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Pre-tax Income  (20,368)  78,365  84,912  (32,036)  (10,334)  206,228  120,908"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "(20,368)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Pre-tax Income  (20,368)  78,365  84,912  (32,036)  (10,334)  206,228  120,908"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "(2,746)",
+      "factor": -1,
+      "src": "A11",
+      "quote": "  Income Tax  (45,558)  21,244  13,806  (5,512)  (2,746)  (7,686)  26,792"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "(45,558)",
+      "factor": -1,
+      "src": "A11",
+      "quote": "  Income Tax  (45,558)  21,244  13,806  (5,512)  (2,746)  (7,686)  26,792"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "(7,588)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Net Income  25,190  57,122  71,107  (26,524)  (7,588)  213,914  94,116"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "25,190",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Net Income  25,190  57,122  71,107  (26,524)  (7,588)  213,914  94,116"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "(7,455)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Equity Attribution to the\n  24,953  57,176  70,994  (26,500)  (7,455)  212,139  94,215  Owners of the Parent Company"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "24,953",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Equity Attribution to the\n  24,953  57,176  70,994  (26,500)  (7,455)  212,139  94,215  Owners of the Parent Company"
+    },
+    {
+      "m": "ni_nci",
+      "period": "current",
+      "raw": "(134)",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Non-controlling interest  237  (55)  112  (23)  (134)  1,775  (100)"
+    },
+    {
+      "m": "ni_nci",
+      "period": "prior",
+      "raw": "237",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Non-controlling interest  237  (55)  112  (23)  (134)  1,775  (100)"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "1,260,473",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Borrowings  239,954  -  Cash and cash equivalents  365,200  1,260,473"
+    },
+    {
+      "m": "st_fin",
+      "period": "current",
+      "raw": "178,293",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Account payables  78,084  70,549  Short-term financial instruments  1,167,467  178,293"
+    },
+    {
+      "m": "st_inv",
+      "period": "current",
+      "raw": "39,816",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Short-term investment assets  585,401  39,816  Liabilities held for sale  -  11,354"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "130,279",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Lease liabilities  39,958  45,845  Account receivables  132,703  130,279"
+    },
+    {
+      "m": "cur_assets",
+      "period": "current",
+      "raw": "1,788,537",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  I. Current Assets  2,336,839  1,788,537  I. Current Liabilities  614,287  322,188"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "3,953,941",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Total Assets  4,393,800  3,953,941  Non-controlling interest  3,332  5,130"
+    },
+    {
+      "m": "cur_liab",
+      "period": "current",
+      "raw": "322,188",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  I. Current Assets  2,336,839  1,788,537  I. Current Liabilities  614,287  322,188"
+    },
+    {
+      "m": "equity",
+      "period": "current",
+      "raw": "3,063,589",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Total Stockholders Equity  3,253,029  3,063,589"
+    }
+  ],
+  "missing": [
+    "opm",
+    "fin_inc",
+    "fin_exp",
+    "oth_gain",
+    "oth_loss",
+    "eq_method",
+    "oci",
+    "seg_game_rev",
+    "seg_game_op",
+    "prod_lineage",
+    "prod_aion2",
+    "aion2_global_bookings",
+    "rd_exp",
+    "rd_ratio",
+    "liquid_fa",
+    "bonds",
+    "debt_ratio",
+    "cfo_gen",
+    "dep",
+    "amort"
+  ]
+}

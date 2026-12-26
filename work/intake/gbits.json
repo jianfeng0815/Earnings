@@ -1,0 +1,215 @@
+{
+ "slug": "gbits",
+ "period": [
+  "2024Q1",
+  "2026Q3"
+ ],
+ "expected_categories": [
+  "earnings",
+  "presentation"
+ ],
+ "fact_sources": {
+  "earnings": true,
+  "presentation": false,
+  "transcript": false
+ },
+ "text": {
+  "2024Q1": {
+   "earnings": [
+    "2024Q1_earnings_吉比特_Quarterly_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q2": {
+   "earnings": [
+    "2024Q2_earnings_吉比特_Semi_Annual_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q3": {
+   "earnings": [
+    "2024Q3_earnings_吉比特_Quarterly_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q4": {
+   "earnings": [
+    "2024Q4_earnings_吉比特_Annual_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q1": {
+   "earnings": [
+    "2025Q1_earnings_吉比特_Quarterly_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q2": {
+   "earnings": [
+    "2025Q2_earnings_吉比特_Semi_Annual_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q3": {
+   "earnings": [
+    "2025Q3_earnings_吉比特_Quarterly_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q4": {
+   "earnings": [
+    "2025Q4_earnings_吉比特_Annual_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2026Q1": {
+   "earnings": [
+    "2026Q1_earnings_吉比特_Quarterly_Report.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2026Q2": {
+   "earnings": [
+    "2026Q2_earnings_吉比特_Semi_Annual_Report.txt"
+   ],
+   "presentation": [
+    "2026Q2_presentation_吉比特_Presentation.txt"
+   ],
+   "transcript": []
+  },
+  "2026Q3": {
+   "earnings": [
+    "2026Q3_earnings_吉比特_2026年三季度报告.txt"
+   ],
+   "presentation": [],
+   "transcript": []
+  }
+ },
+ "raw": {
+  "2024Q1": {
+   "earnings": [
+    "2024Q1_earnings_吉比特_Quarterly_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q2": {
+   "earnings": [
+    "2024Q2_earnings_吉比特_Semi_Annual_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q3": {
+   "earnings": [
+    "2024Q3_earnings_吉比特_Quarterly_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2024Q4": {
+   "earnings": [
+    "2024Q4_earnings_吉比特_Annual_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q1": {
+   "earnings": [
+    "2025Q1_earnings_吉比特_Quarterly_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q2": {
+   "earnings": [
+    "2025Q2_earnings_吉比特_Semi_Annual_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q3": {
+   "earnings": [
+    "2025Q3_earnings_吉比特_Quarterly_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2025Q4": {
+   "earnings": [
+    "2025Q4_earnings_吉比特_Annual_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2026Q1": {
+   "earnings": [
+    "2026Q1_earnings_吉比特_Quarterly_Report.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  },
+  "2026Q2": {
+   "earnings": [
+    "2026Q2_earnings_吉比特_Semi_Annual_Report.pdf"
+   ],
+   "presentation": [
+    "2026Q2_presentation_吉比特_Presentation.pdf"
+   ],
+   "transcript": []
+  },
+  "2026Q3": {
+   "earnings": [
+    "2026Q3_earnings_吉比特_2026年三季度报告.pdf"
+   ],
+   "presentation": [],
+   "transcript": []
+  }
+ },
+ "missing": {
+  "earnings": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
+  },
+  "presentation": {
+   "quarters_without_raw": [
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q3"
+   ],
+   "quarters_without_text": [
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q3"
+   ]
+  }
+ },
+ "flags": [
+  "2026Q2 文本过短（1885 字）：2026Q2_presentation_吉比特_Presentation.txt",
+  "presentation 本地原文缺 10 季：2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2026Q1,2026Q3",
+  "presentation 文本缺 10 季：2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2026Q1,2026Q3"
+ ]
+}

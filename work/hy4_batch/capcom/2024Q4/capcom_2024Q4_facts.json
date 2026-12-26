@@ -1,0 +1,333 @@
+{
+  "facts": [
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "124,574",
+      "factor": 1,
+      "src": "A7",
+      "quote": "  Cash on hand and in banks  125,191  124,574"
+    },
+    {
+      "m": "game_wip",
+      "period": "current",
+      "raw": "54,558",
+      "factor": 1,
+      "src": "A7",
+      "quote": "  Work in progress for game software  39,035  54,558"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "251,443",
+      "factor": 1,
+      "src": "A7",
+      "quote": "  Total assets  243,476  251,443"
+    },
+    {
+      "m": "deferred_rev",
+      "period": "current",
+      "raw": "758",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Deferred income  683  758"
+    },
+    {
+      "m": "total_liabilities",
+      "period": "current",
+      "raw": "48,372",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Total liabilities  48,394  48,372"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "203,071",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Total net assets  195,081  203,071"
+    },
+    {
+      "m": "cash_eq_end",
+      "period": "current",
+      "raw": "107,303",
+      "factor": 1,
+      "src": "A11",
+      "quote": "  Cash and cash equivalents at end of quarter  92,898  107,303"
+    },
+    {
+      "m": "store_count",
+      "period": "current",
+      "raw": "52",
+      "factor": 1,
+      "src": "B14",
+      "quote": "  ●Number of Stores  (stores)\n  20/12  YoY  21/12  YoY  22/12  YoY  23/12  YoY  24/12  YoY  2025/3 plan\n  Consolidated  41  -  42  -  45  -  48  -  52  -  56"
+    },
+    {
+      "m": "employees",
+      "period": "current",
+      "raw": "3,775",
+      "factor": 1,
+      "src": "B14",
+      "quote": "  ●Number of Employees  (people)\n  20/12  YoY  21/12  YoY  22/12  YoY  23/12  YoY  24/12  YoY  2025/3 plan\n  Consolidated  3,188  6.3%  3,253  2.0%  3,336  2.6%  3,534  5.9%  3,775  6.8%  3,792"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "106,179",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Net sales  106,179  88,853"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "40,128",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Cost of sales  40,128  38,313"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "66,051",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Gross profit  66,051  50,540"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "18,346",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Selling, general and administrative expenses  18,346  19,519"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "47,704",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Operating income  47,704  31,020"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "49,460",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Ordinary income  49,460  31,417"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "34,636",
+      "factor": 1,
+      "src": "A9",
+      "quote": "  Net income attributable to owners of the parent  34,636  23,066"
+    },
+    {
+      "m": "seg_dc_rev",
+      "period": "prior",
+      "raw": "81,436",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales\n\n\n  (1)  Customers\n  81,436  13,847  8,020  103,303  2,875  106,179  －  106,179"
+    },
+    {
+      "m": "seg_amfac_rev",
+      "period": "prior",
+      "raw": "13,847",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales\n\n\n  (1)  Customers\n  81,436  13,847  8,020  103,303  2,875  106,179  －  106,179"
+    },
+    {
+      "m": "seg_ammach_rev",
+      "period": "prior",
+      "raw": "8,020",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales\n\n\n  (1)  Customers\n  81,436  13,847  8,020  103,303  2,875  106,179  －  106,179"
+    },
+    {
+      "m": "seg_other_rev",
+      "period": "prior",
+      "raw": "2,875",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net sales\n\n\n  (1)  Customers\n  81,436  13,847  8,020  103,303  2,875  106,179  －  106,179"
+    },
+    {
+      "m": "seg_dc_op",
+      "period": "prior",
+      "raw": "47,361",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income (loss)  47,361  1,547  4,560  53,469  642  54,111  (6,406)  47,704"
+    },
+    {
+      "m": "seg_amfac_op",
+      "period": "prior",
+      "raw": "1,547",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income (loss)  47,361  1,547  4,560  53,469  642  54,111  (6,406)  47,704"
+    },
+    {
+      "m": "seg_ammach_op",
+      "period": "prior",
+      "raw": "4,560",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income (loss)  47,361  1,547  4,560  53,469  642  54,111  (6,406)  47,704"
+    },
+    {
+      "m": "seg_other_op",
+      "period": "prior",
+      "raw": "642",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Operating income (loss)  47,361  1,547  4,560  53,469  642  54,111  (6,406)  47,704"
+    },
+    {
+      "m": "seg_adj",
+      "period": "prior",
+      "raw": "-6,406",
+      "factor": 1,
+      "src": "A13",
+      "quote": "  2. Adjustments of operating income (loss) of -6,406 million yen include unallocated corporate operating expenses of -6,406 million yen."
+    },
+    {
+      "m": "dc_package_rev",
+      "period": "prior",
+      "raw": "141",
+      "factor": 100,
+      "src": "B7",
+      "quote": "  Package sales  99  2%  256  159%  102  -60%  141  38%  83  -41%  144"
+    },
+    {
+      "m": "dc_digital_rev",
+      "period": "prior",
+      "raw": "648",
+      "factor": 100,
+      "src": "B7",
+      "quote": "  Digital sales (incl. digital license)  343  22%  418  22%  490  17%  648  32%  473  -27%  1,066"
+    },
+    {
+      "m": "dc_consumer_rev",
+      "period": "prior",
+      "raw": "790",
+      "factor": 100,
+      "src": "B7",
+      "quote": "  Consumer total  442  17%  674  53%  592  -12%  790  33%  557  -30%  1,211"
+    },
+    {
+      "m": "dc_rev_deferral",
+      "period": "prior",
+      "raw": "0",
+      "factor": 100,
+      "src": "B7",
+      "quote": "  Deferred revenue portion  -16  -  53  -  43  -  0  -"
+    },
+    {
+      "m": "dc_mobile_rev",
+      "period": "prior",
+      "raw": "24",
+      "factor": 100,
+      "src": "B7",
+      "quote": "  Mobile Contents  47  81%  30  -36%  20  -33%  24  20%  28  17%  39"
+    },
+    {
+      "m": "units_total",
+      "period": "prior",
+      "raw": "32,600",
+      "factor": 0.1,
+      "src": "B8",
+      "quote": "  Total  YoY  YoY  YoY  YoY  YoY  YoY\n  unit sales  19,800  20.0%  25,800  30.3%  29,100  12.8%  32,600  12.0%  30,531  -6.3%  50,000  8.9%"
+    },
+    {
+      "m": "units_repeat",
+      "period": "prior",
+      "raw": "26,700",
+      "factor": 0.1,
+      "src": "B8",
+      "quote": "  Catalog units  15,800  79.8%  29.5%  18,200  70.5%  15.2%  22,000  75.6%  20.9%  26,700  81.9%  21.4%  28,619  93.7%  7.2%  37,000  74.0%  1.9%"
+    },
+    {
+      "m": "units_new",
+      "period": "prior",
+      "raw": "5,900",
+      "factor": 0.1,
+      "src": "B8",
+      "quote": "  New units  4,000  20.2%  -7.0%  7,600  29.5%  90.0%  7,100  24.4%  -6.6%  5,900  18.1%  -16.9%  1,911  6.3%  -67.6%  13,000  26.0%  35.5%"
+    },
+    {
+      "m": "units_digital",
+      "period": "prior",
+      "raw": "29,300",
+      "factor": 0.1,
+      "src": "B8",
+      "quote": "  Digital units  16,200  81.8%  26.6%  18,700  72.5%  15.4%  26,550  91.2%  42.0%  29,300  89.9%  10.4%  27,838  91.2%  -5.0%  46,600  93.2%  12.7%"
+    },
+    {
+      "m": "store_count",
+      "period": "prior",
+      "raw": "48",
+      "factor": 1,
+      "src": "B14",
+      "quote": "  ●Number of Stores  (stores)\n  20/12  YoY  21/12  YoY  22/12  YoY  23/12  YoY  24/12  YoY  2025/3 plan\n  Consolidated  41  -  42  -  45  -  48  -  52  -  56"
+    },
+    {
+      "m": "sss_yoy",
+      "period": "prior",
+      "raw": "111%",
+      "factor": 1,
+      "src": "B10",
+      "quote": "  Same store sales  72%  -  122%  -  121%  -  111%  -  113%  -  102%"
+    },
+    {
+      "m": "pachislot_units",
+      "period": "prior",
+      "raw": "28.4",
+      "factor": 1,
+      "src": "B11",
+      "quote": "  Sales (thousand units)  21.0  -  18.0  -14%  32.0  78%  28.4  -11%  36.4  28%  41.5"
+    }
+  ],
+  "missing": [
+    "rev",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "op",
+    "ordinary_income",
+    "ni_parent",
+    "seg_dc_rev",
+    "seg_dc_op",
+    "seg_amfac_rev",
+    "seg_amfac_op",
+    "seg_ammach_rev",
+    "seg_ammach_op",
+    "seg_other_rev",
+    "seg_other_op",
+    "seg_adj",
+    "dc_package_rev",
+    "dc_digital_rev",
+    "dc_consumer_rev",
+    "dc_rev_deferral",
+    "dc_mobile_rev",
+    "units_total",
+    "units_new",
+    "units_repeat",
+    "units_digital",
+    "sss_yoy",
+    "pachislot_units",
+    "dev_invest",
+    "cfo",
+    "cfi",
+    "cff"
+  ]
+}

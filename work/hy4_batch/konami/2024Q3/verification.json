@@ -1,0 +1,27 @@
+{
+  "slug": "konami",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 51000,
+      "usage": {
+        "input_tokens": 14246,
+        "output_tokens": 30249,
+        "cache_read_input_tokens": 512
+      },
+      "n": 36
+    },
+    "info": {
+      "input_chars": 37446,
+      "usage": {
+        "input_tokens": 10236,
+        "output_tokens": 24468,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}

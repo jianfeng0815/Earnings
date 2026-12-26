@@ -601,3 +601,37 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      input_sha256: 39bdc529c3a53c2f20f198d075bb783618dfe57b79fbac0e19e5d7acd3481653
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: transcript
+        stem: 2023Q1_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 44
+      input_sha256: eb275b727afe48cfdc8118fa0ff590388fd9e4fea55a56dd647a1667748f1ee4
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

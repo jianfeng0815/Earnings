@@ -1,0 +1,267 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "81,761",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Revenue  78,356  84,926  84,445  85,440  81,761"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "78,356",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Revenue  78,356  84,926  84,445  85,440  81,761"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "87,596",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Operating Expenses  92,460  82,793  89,919  84,852  87,596"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "92,460",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Operating Expenses  92,460  82,793  89,919  84,852  87,596"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "(5,835)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Operating Profit  (14,104)  2,133  (5,474)  588  (5,835)"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "(14,104)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Operating Profit  (14,104)  2,133  (5,474)  588  (5,835)"
+    },
+    {
+      "m": "opm",
+      "period": "current",
+      "raw": "-7%",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Operating Revenue  Operating Profit(Loss)  Net Profit(Loss)  (Unit: billion KRW, %)\n\n\n  2%  1%  17%  15%\n  -7%  -7%  -6%  -5%  11%\n  84.9  84.4  85.4  81.8  -18%  78.4\n\n\n  2.1\n  0.6\n  14.8\n  12.8\n  2Q23  3Q23  4Q23  1Q24  2Q242Q24\n  9.1\n\n  (5.5)  (5.8)\n\n  2Q23  3Q23  4Q23  1Q24  2Q24\n  (4.4)  (4.6)\n\n  2Q23  3Q23  4Q23  1Q24  2Q24\n  (14.1)\n\n  YoY 4.3%  YoY Continuing loss  YoY Turn to profit\n  QoQ -4.2%  QoQ Turn to loss  QoQ -28.9%"
+    },
+    {
+      "m": "opm",
+      "period": "prior",
+      "raw": "-18%",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Operating Revenue  Operating Profit(Loss)  Net Profit(Loss)  (Unit: billion KRW, %)\n\n\n  2%  1%  17%  15%\n  -7%  -7%  -6%  -5%  11%\n  84.9  84.4  85.4  81.8  -18%  78.4\n\n\n  2.1\n  0.6\n  14.8\n  12.8\n  2Q23  3Q23  4Q23  1Q24  2Q242Q24\n  9.1\n\n  (5.5)  (5.8)\n\n  2Q23  3Q23  4Q23  1Q24  2Q24\n  (4.4)  (4.6)\n\n  2Q23  3Q23  4Q23  1Q24  2Q24\n  (14.1)\n\n  YoY 4.3%  YoY Continuing loss  YoY Turn to profit\n  QoQ -4.2%  QoQ Turn to loss  QoQ -28.9%"
+    },
+    {
+      "m": "fin_net",
+      "period": "current",
+      "raw": "8,532",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Financial Income  8,287  9,357  (5,158)  16,219  8,532"
+    },
+    {
+      "m": "fin_net",
+      "period": "prior",
+      "raw": "8,287",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Financial Income  8,287  9,357  (5,158)  16,219  8,532"
+    },
+    {
+      "m": "oth_inc",
+      "period": "current",
+      "raw": "8,991",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Other Income  2,216  14,067  1,970  1,027  8,991"
+    },
+    {
+      "m": "oth_inc",
+      "period": "prior",
+      "raw": "2,216",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Other Income  2,216  14,067  1,970  1,027  8,991"
+    },
+    {
+      "m": "eq_method",
+      "period": "current",
+      "raw": "(1,612)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Income from Equity Method  (1,548)  (2,782)  (400)  (637)  (1,612)"
+    },
+    {
+      "m": "eq_method",
+      "period": "prior",
+      "raw": "(1,548)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Income from Equity Method  (1,548)  (2,782)  (400)  (637)  (1,612)"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "10,076",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Income before Income Tax  (5,149)  22,775  (9,062)  17,197  10,076"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "(5,149)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Income before Income Tax  (5,149)  22,775  (9,062)  17,197  10,076"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "945",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Income Tax Expenses  (716)  7,932  (4,466)  4,395  945"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "(716)",
+      "factor": -1,
+      "src": "A11",
+      "quote": " Income Tax Expenses  (716)  7,932  (4,466)  4,395  945"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "raw": "9,131",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Net Profit  (4,433)  14,843  (4,596)  12,802  9,131"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "raw": "(4,433)",
+      "factor": 1,
+      "src": "A11",
+      "quote": " Net Profit  (4,433)  14,843  (4,596)  12,802  9,131"
+    },
+    {
+      "m": "rev_bd",
+      "period": "current",
+      "raw": "60.0",
+      "factor": 1000,
+      "src": "A6",
+      "quote": "  Revenue by Core IP  Revenue by Region  Revenue by Platform\n\n  (Unit: billion KRW)\n\n  84.4  84.8\n  81.6\n  80.0\n  76.7\n  16.0  18.0  16%  13%  12%  21%\n  19.9  21.6  6%  5%  26%\n  5%  20.2\n  4%\n  53%  53%  56%  5%  59%  57%\n\n\n\n  68.4  66.8  79%  81%  83%  75%  20%  60.1  60.0  69%  56.5  22%  20%  29%  26%\n\n  27%\n  21%  21%  18%  18%\n\n\n  2Q23  3Q23  4Q23  1Q24  2Q24  2Q23  3Q23  4Q23  1Q24  2Q24  2Q23  3Q23  4Q23  1Q24  2Q24\n\n  Black Desert  EVE\n  Korea  Asia  NA/EU  PC  Console  Mobile\n\n  (*) Black Desert/EVE IP"
+    },
+    {
+      "m": "rev_bd",
+      "period": "prior",
+      "raw": "56.5",
+      "factor": 1000,
+      "src": "A6",
+      "quote": "  Revenue by Core IP  Revenue by Region  Revenue by Platform\n\n  (Unit: billion KRW)\n\n  84.4  84.8\n  81.6\n  80.0\n  76.7\n  16.0  18.0  16%  13%  12%  21%\n  19.9  21.6  6%  5%  26%\n  5%  20.2\n  4%\n  53%  53%  56%  5%  59%  57%\n\n\n\n  68.4  66.8  79%  81%  83%  75%  20%  60.1  60.0  69%  56.5  22%  20%  29%  26%\n\n  27%\n  21%  21%  18%  18%\n\n\n  2Q23  3Q23  4Q23  1Q24  2Q24  2Q23  3Q23  4Q23  1Q24  2Q24  2Q23  3Q23  4Q23  1Q24  2Q24\n\n  Black Desert  EVE\n  Korea  Asia  NA/EU  PC  Console  Mobile\n\n  (*) Black Desert/EVE IP"
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "1,331",
+      "factor": 1,
+      "src": "A7",
+      "quote": "  Employees  1,341  1,293  1,324  1,351  1,331  -1.5%  -0.7%  100.0%"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "237,404",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Cash and cash equivalents  235,673  237,404"
+    },
+    {
+      "m": "st_fin",
+      "period": "current",
+      "raw": "252,330",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  ST financial instruments  264,750  252,330"
+    },
+    {
+      "m": "fvpl",
+      "period": "current",
+      "raw": "22,490",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Financial assets measured at fair value  7,193  22,490"
+    },
+    {
+      "m": "fvoci",
+      "period": "current",
+      "raw": "128,502",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Financial assets measured at fair value  118,452  128,502"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "62,843",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Account receivables  59,479  62,843"
+    },
+    {
+      "m": "lt_debt",
+      "period": "current",
+      "raw": "70,000",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Long-term debt  70,000  70,000"
+    },
+    {
+      "m": "lease_liab",
+      "period": "current",
+      "raw": "13,263",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Lease liabilities  14,825  13,263"
+    },
+    {
+      "m": "equity",
+      "period": "current",
+      "raw": "759,188",
+      "factor": 1,
+      "src": "A10",
+      "quote": " Total Assets  1,212,879  1,241,384  Total Capital  724,990  759,188"
+    }
+  ],
+  "missing": [
+    "fin_inc",
+    "fin_cost",
+    "np_cont",
+    "np_disc",
+    "np_parent",
+    "tci",
+    "rev_guide_fy",
+    "op_guide_fy",
+    "seg_game",
+    "seg_other",
+    "rev_cd",
+    "overseas_pct",
+    "st_debt"
+  ]
+}

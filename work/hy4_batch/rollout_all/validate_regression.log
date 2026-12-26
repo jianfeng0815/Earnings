@@ -1,0 +1,708 @@
+===== 37 rc=0
+37: 0 errors
+
+===== bandai rc=0
+bandai: 0 errors
+
+===== bilibili rc=1
+ERR metric npm: no facts
+ERR metric premium_members: no facts
+bilibili: 2 errors
+
+===== capcom rc=1
+ERR metric rev: no facts
+ERR metric cogs: no facts
+ERR metric gross_profit: no facts
+ERR metric sga: no facts
+ERR metric op: no facts
+ERR metric ordinary_income: no facts
+ERR metric ni_parent: no facts
+ERR metric seg_dc_rev: no facts
+ERR metric seg_dc_op: no facts
+ERR metric seg_amfac_rev: no facts
+ERR metric seg_amfac_op: no facts
+ERR metric seg_ammach_rev: no facts
+ERR metric seg_ammach_op: no facts
+ERR metric seg_other_rev: no facts
+ERR metric seg_other_op: no facts
+ERR metric seg_adj: no facts
+ERR metric dc_package_rev: no facts
+ERR metric dc_digital_rev: no facts
+ERR metric dc_consumer_rev: no facts
+ERR metric dc_rev_deferral: no facts
+ERR metric dc_mobile_rev: no facts
+ERR metric units_total: no facts
+ERR metric units_new: no facts
+ERR metric units_repeat: no facts
+ERR metric units_digital: no facts
+ERR metric store_count: no facts
+ERR metric sss_yoy: no facts
+ERR metric pachislot_units: no facts
+ERR metric dev_invest: no facts
+ERR metric employees: no facts
+ERR metric cash: no facts
+ERR metric game_wip: no facts
+ERR metric deferred_rev: no facts
+ERR metric total_assets: no facts
+ERR metric total_liabilities: no facts
+ERR metric net_assets: no facts
+ERR metric cfo: no facts
+ERR metric cfi: no facts
+ERR metric cff: no facts
+ERR metric cash_eq_end: no facts
+capcom: 40 errors
+
+===== cdprojekt rc=1
+ERR fact#30 tax/2024Q1/Q: raw '(2,872)' not inside quote
+ERR fact#109 dev_capex_q3/2024Q3/Q: raw '(64,429)' not inside quote
+ERR fact#131 tax/2024Q4/Q: raw '(39,790)' not inside quote
+ERR metric np_disc: no facts
+ERR metric rev_ip_licensing: no facts
+ERR metric w3_steam_ccu: no facts
+ERR metric cp2077_steam_ccu: no facts
+ERR metric cp2077_units: no facts
+ERR metric pl_units: no facts
+ERR metric cfi_ytd: no facts
+ERR metric total_assets: no facts
+ERR metric noncurrent_liab: no facts
+ERR metric current_liab: no facts
+ERR metric equity: no facts
+ERR metric share_capital: no facts
+ERR metric shares_wavg: no facts
+cdprojekt: 16 errors
+
+===== century rc=0
+century: 0 errors
+
+===== cyberagent rc=1
+ERR metric cogs: no facts
+ERR metric income_tax: no facts
+ERR metric net_profit: no facts
+ERR metric nci_profit: no facts
+ERR metric special_incentive: no facts
+ERR metric current_assets: no facts
+ERR metric cash_deposits: no facts
+ERR metric fixed_assets: no facts
+ERR metric current_liab: no facts
+ERR metric fixed_liab: no facts
+ERR metric cfo: no facts
+ERR metric cfi: no facts
+ERR metric cff: no facts
+ERR metric capex_ppe: no facts
+ERR metric capex_intangible: no facts
+ERR metric depreciation: no facts
+ERR metric shares_issued: no facts
+ERR metric avg_shares: no facts
+cyberagent: 18 errors
+
+===== dena rc=1
+ERR metric op_ng_q: no facts
+ERR metric ptcgp_mau: no facts
+ERR metric ptcgp_overseas_share: no facts
+ERR metric pococha_dl: no facts
+ERR metric iriam_dl: no facts
+ERR metric join_facilities: no facts
+ERR metric home_games_q: no facts
+dena: 7 errors
+
+===== ea rc=0
+ea: 0 errors
+
+===== embracer rc=1
+ERR fact#39 fcf_after_wc/2023Q1/Q: value 32.0 != raw (-32) x factor -1.0 = -32.0
+ERR fact#39 fcf_after_wc/2023Q1/Q: quote shows the number in parentheses (negative) but value is positive; fix sign or set sign_ok=true with a note
+ERR metric cash_ebit: no facts
+ERR metric adj_ebitda: no facts
+ERR metric np_cont: no facts
+ERR metric fe_rev: no facts
+ERR metric fe_pd_rev: no facts
+ERR metric fe_lic_rev: no facts
+ERR metric emb_rev: no facts
+ERR metric emb_pcc_rev: no facts
+ERR metric emb_mob_rev: no facts
+ERR metric emb_es_rev: no facts
+ERR metric emb_oth_rev: no facts
+ERR metric fe_cash_ebit: no facts
+ERR metric fe_adj_ebit: no facts
+ERR metric emb_cash_ebit: no facts
+ERR metric emb_adj_ebit: no facts
+ERR metric pd_catalog: no facts
+ERR metric pd_other: no facts
+ERR metric capex: no facts
+ERR metric net_cash: no facts
+embracer: 21 errors
+
+===== gbits rc=0
+gbits: 0 errors
+
+===== giant rc=0
+giant: 0 errors
+
+===== gungho rc=1
+ERR metric rev: no facts
+ERR metric cogs: no facts
+ERR metric gross_profit: no facts
+ERR metric sga: no facts
+ERR metric op: no facts
+ERR metric non_op_income: no facts
+ERR metric interest_income: no facts
+ERR metric non_op_exp: no facts
+ERR metric fx_loss: no facts
+ERR metric ordinary_profit: no facts
+ERR metric impairment: no facts
+ERR metric pbt: no facts
+ERR metric income_tax: no facts
+ERR metric profit: no facts
+ERR metric np_nci: no facts
+ERR metric np_parent: no facts
+ERR metric comprehensive_income: no facts
+ERR metric rev_gravity: no facts
+ERR metric rev_ex_gravity: no facts
+ERR metric overseas_ratio: no facts
+ERR metric pipeline_titles: no facts
+ERR metric cash: no facts
+ERR metric ar: no facts
+ERR metric securities: no facts
+ERR metric current_assets: no facts
+ERR metric invest_other: no facts
+ERR metric total_assets: no facts
+ERR metric ap: no facts
+ERR metric tax_payable: no facts
+ERR metric current_liab: no facts
+ERR metric total_liab: no facts
+ERR metric nci: no facts
+ERR metric net_assets: no facts
+ERR metric equity_ratio: no facts
+ERR metric da: no facts
+ERR metric buyback_amt: no facts
+ERR metric shares_issued: no facts
+ERR metric treasury_shares: no facts
+ERR metric avg_shares: no facts
+ERR info.json missing
+gungho: 40 errors
+
+===== kaiying rc=1
+ERR metric tfa: no facts
+ERR metric st_debt: no facts
+ERR metric notes_pay: no facts
+ERR metric treasury_shares: no facts
+kaiying: 4 errors
+
+===== kakaogames rc=1
+ERR metric contract_liab_game: no facts
+ERR metric total_liab: no facts
+ERR metric equity_parent: no facts
+ERR info#41 2025Q2/产品数据: ranking / third-party list not allowed: '排名第'
+ERR info#46 2025Q2/业绩会问答: ranking / third-party list not allowed: 'Steam愿望单'
+kakaogames: 5 errors
+
+===== koeitecmo rc=1
+ERR metric rev: no facts
+ERR metric cogs: no facts
+ERR metric gp: no facts
+ERR metric sga: no facts
+ERR metric op: no facts
+ERR metric nonop_inc: no facts
+ERR metric nonop_exp: no facts
+ERR metric ord_profit: no facts
+ERR metric tax: no facts
+ERR metric np: no facts
+ERR metric seg_ent_rev: no facts
+ERR metric seg_ent_op: no facts
+ERR metric seg_am_rev: no facts
+ERR metric seg_am_op: no facts
+ERR metric seg_re_rev: no facts
+ERR metric seg_re_op: no facts
+ERR metric seg_oth_rev: no facts
+ERR metric seg_oth_op: no facts
+ERR metric seg_elim_rev: no facts
+ERR metric cpc_rev: no facts
+ERR metric cpc_pkg_rev: no facts
+ERR metric cpc_dl_rev: no facts
+ERR metric cpc_dlc_rev: no facts
+ERR metric om_rev: no facts
+ERR metric online_rev: no facts
+ERR metric mobile_rev: no facts
+ERR metric goods_rev: no facts
+ERR metric headcount: no facts
+ERR metric units_total: no facts
+ERR metric units_digital: no facts
+ERR metric digital_ratio: no facts
+ERR metric units_overseas_ratio: no facts
+ERR metric cash: no facts
+ERR metric securities: no facts
+ERR metric inv_securities: no facts
+ERR metric total_assets: no facts
+ERR metric st_borrowings: no facts
+ERR metric total_liab: no facts
+ERR metric net_assets: no facts
+ERR metric shares_issued: no facts
+ERR info.json missing
+koeitecmo: 41 errors
+
+===== konami rc=1
+ERR metric rev: no facts
+ERR metric rev_product: no facts
+ERR metric rev_service: no facts
+ERR metric cogs: no facts
+ERR metric gross_profit: no facts
+ERR metric sga: no facts
+ERR metric biz_profit: no facts
+ERR metric other_inc_exp: no facts
+ERR metric op_profit: no facts
+ERR metric fin_income: no facts
+ERR metric fin_costs: no facts
+ERR metric equity_method: no facts
+ERR metric pbt: no facts
+ERR metric tax: no facts
+ERR metric net_profit: no facts
+ERR metric np_parent: no facts
+ERR metric total_ci: no facts
+ERR metric guide_rev_fy: no facts
+ERR metric guide_bp_fy: no facts
+ERR metric guide_np_fy: no facts
+ERR metric seg_de_rev: no facts
+ERR metric seg_arcade_rev: no facts
+ERR metric seg_gs_rev: no facts
+ERR metric seg_sports_rev: no facts
+ERR metric seg_other_rev: no facts
+ERR metric seg_de_bp: no facts
+ERR metric seg_arcade_bp: no facts
+ERR metric seg_gs_bp: no facts
+ERR metric seg_sports_bp: no facts
+ERR metric seg_other_bp: no facts
+ERR metric seg_adj_bp: no facts
+ERR metric seg_de_op: no facts
+ERR metric seg_sports_op: no facts
+ERR metric synkros_machines: no facts
+ERR metric pilates_studios: no facts
+ERR metric ygo_md_downloads: no facts
+ERR metric total_assets: no facts
+ERR metric total_equity: no facts
+ERR metric equity_ratio: no facts
+ERR info.json missing
+konami: 40 errors
+
+===== krafton rc=0
+krafton: 0 errors
+
+===== microsoft rc=0
+microsoft: 0 errors
+
+===== mixi rc=1
+ERR metric rev: no facts
+ERR metric ebitda: no facts
+ERR metric op_inc: no facts
+ERR metric ord_inc: no facts
+ERR metric np_parent: no facts
+ERR metric cogs_h1: no facts
+ERR metric gross_profit_h1: no facts
+ERR metric sga_h1: no facts
+ERR metric outsourcing_cost: no facts
+ERR metric ad_exp: no facts
+ERR metric seg_sports_rev: no facts
+ERR metric seg_sports_ebitda: no facts
+ERR metric seg_life_rev: no facts
+ERR metric seg_life_ebitda: no facts
+ERR metric seg_de_rev: no facts
+ERR metric seg_de_ebitda: no facts
+ERR metric seg_inv_rev: no facts
+ERR metric seg_inv_ebitda: no facts
+ERR metric betting_rev_yoy: no facts
+ERR metric tipstar_rev_yoy: no facts
+ERR metric familyalbum_focus_yoy: no facts
+ERR metric minimo_rev_yoy: no facts
+ERR metric inv_nav: no facts
+ERR metric inv_net_invested: no facts
+ERR metric total_assets: no facts
+ERR metric current_assets: no facts
+ERR metric noncurrent_assets: no facts
+ERR metric current_liab: no facts
+ERR metric noncurrent_liab: no facts
+ERR metric net_assets: no facts
+ERR metric equity: no facts
+ERR metric equity_ratio: no facts
+ERR metric cash_eq: no facts
+ERR metric cfo_h1: no facts
+ERR metric cfi_h1: no facts
+ERR metric cff_h1: no facts
+ERR metric capex_h1: no facts
+ERR metric shares_issued: no facts
+ERR metric treasury_shares: no facts
+ERR metric avg_shares_h1: no facts
+ERR info.json missing
+mixi: 41 errors
+
+===== ncsoft rc=1
+ERR metric opm: no facts
+ERR metric fin_inc: no facts
+ERR metric fin_exp: no facts
+ERR metric oth_gain: no facts
+ERR metric oth_loss: no facts
+ERR metric eq_method: no facts
+ERR metric oci: no facts
+ERR metric seg_game_rev: no facts
+ERR metric seg_game_op: no facts
+ERR metric prod_lineage: no facts
+ERR metric prod_aion2: no facts
+ERR metric aion2_global_bookings: no facts
+ERR metric rd_exp: no facts
+ERR metric rd_ratio: no facts
+ERR metric liquid_fa: no facts
+ERR metric debt_ratio: no facts
+ERR metric cfo_gen: no facts
+ERR metric dep: no facts
+ERR metric amort: no facts
+ncsoft: 19 errors
+
+===== neowiz rc=1
+ERR metric rev_q3: no facts
+ERR metric rev_9m: no facts
+ERR metric opex_q3: no facts
+ERR metric op_q3: no facts
+ERR metric op_9m: no facts
+ERR metric pbt_q3: no facts
+ERR metric net_q3: no facts
+ERR metric net_9m: no facts
+ERR metric net_attr_q3: no facts
+ERR metric nci_q3: no facts
+ERR metric game_rev: no facts
+ERR metric rental_rev: no facts
+ERR metric other_rev: no facts
+ERR metric seg_hold_rev: no facts
+ERR metric seg_hold_op: no facts
+ERR metric seg_game_rev: no facts
+ERR metric seg_game_op: no facts
+ERR metric seg_rental_rev: no facts
+ERR metric seg_rental_op: no facts
+ERR metric seg_other_rev: no facts
+ERR metric seg_other_op: no facts
+ERR metric total_assets: no facts
+ERR metric total_equity: no facts
+ERR metric cash: no facts
+ERR metric fvpl_assets: no facts
+ERR metric receivables: no facts
+ERR metric total_fin_assets: no facts
+ERR metric ocf_9m: no facts
+ERR info.json missing
+neowiz: 29 errors
+
+===== netease rc=0
+netease: 0 errors
+
+===== netmarble rc=1
+ERR metric fin_inc: no facts
+ERR metric fin_cost: no facts
+ERR metric nonop_inc: no facts
+ERR metric nonop_exp: no facts
+ERR metric equity_pl: no facts
+ERR metric rev_game: no facts
+ERR metric rev_goods: no facts
+ERR metric rev_service: no facts
+ERR metric rev_other: no facts
+ERR metric rev_mobile_ytd: no facts
+ERR metric rev_pc_console_ytd: no facts
+ERR metric rev_other_ytd: no facts
+ERR metric bonds: no facts
+netmarble: 13 errors
+
+===== nexon rc=0
+nexon: 0 errors
+
+===== nintendo rc=0
+nintendo: 0 errors
+
+===== paradox rc=1
+ERR metric rev: no facts
+ERR metric cogs: no facts
+ERR metric gross_profit: no facts
+ERR metric selling_exp: no facts
+ERR metric admin_exp: no facts
+ERR metric other_income: no facts
+ERR metric other_expense: no facts
+ERR metric divest_gain: no facts
+ERR metric op_profit: no facts
+ERR metric op_margin: no facts
+ERR metric fin_income: no facts
+ERR metric pbt: no facts
+ERR metric tax: no facts
+ERR metric net_profit: no facts
+ERR metric da: no facts
+ERR metric rev_pc: no facts
+ERR metric rev_console: no facts
+ERR metric rev_mobile: no facts
+ERR metric rev_other_cat: no facts
+ERR metric rev_steam: no facts
+ERR metric coming_releases: no facts
+ERR metric avg_employees: no facts
+ERR metric cap_dev: no facts
+ERR metric licenses: no facts
+ERR metric ar: no facts
+ERR metric prepaid: no facts
+ERR metric cash: no facts
+ERR metric total_assets: no facts
+ERR metric total_equity: no facts
+ERR metric accrued_exp: no facts
+ERR metric equity_ratio: no facts
+ERR metric cfo: no facts
+ERR metric capex_dev: no facts
+ERR metric cfi: no facts
+ERR metric cff: no facts
+ERR metric avg_shares: no facts
+ERR metric buyback_shares: no facts
+ERR metric buyback_amt: no facts
+ERR info.json missing
+paradox: 39 errors
+
+===== pearlabyss rc=1
+ERR metric rev: no facts
+ERR metric opex: no facts
+ERR metric op: no facts
+ERR metric opm: no facts
+ERR metric fin_net: no facts
+ERR metric fin_inc: no facts
+ERR metric fin_cost: no facts
+ERR metric oth_inc: no facts
+ERR metric eq_method: no facts
+ERR metric pbt: no facts
+ERR metric tax: no facts
+ERR metric np_cont: no facts
+ERR metric np_disc: no facts
+ERR metric np: no facts
+ERR metric np_parent: no facts
+ERR metric tci: no facts
+ERR metric rev_guide_fy: no facts
+ERR metric op_guide_fy: no facts
+ERR metric seg_game: no facts
+ERR metric seg_other: no facts
+ERR metric rev_bd: no facts
+ERR metric rev_cd: no facts
+ERR metric overseas_pct: no facts
+ERR metric headcount: no facts
+ERR metric cash: no facts
+ERR metric st_fin: no facts
+ERR metric fvpl: no facts
+ERR metric fvoci: no facts
+ERR metric ar: no facts
+ERR metric st_debt: no facts
+ERR metric lt_debt: no facts
+ERR metric lease_liab: no facts
+ERR metric equity: no facts
+ERR info.json missing
+pearlabyss: 34 errors
+
+===== perfect rc=1
+ERR metric nte_gross_cum: no facts
+ERR metric nte_official_share: no facts
+perfect: 2 errors
+
+===== playtika rc=1
+ERR metric rev: no facts
+ERR metric cost_of_rev: no facts
+ERR metric rnd: no facts
+ERR metric snm: no facts
+ERR metric gna: no facts
+ERR metric impairment: no facts
+ERR metric total_costs: no facts
+ERR metric op_income: no facts
+ERR metric interest_other: no facts
+ERR metric pretax: no facts
+ERR metric tax: no facts
+ERR metric net_income: no facts
+ERR metric adj_ebitda: no facts
+ERR metric adj_ebitda_margin: no facts
+ERR metric adj_net_income: no facts
+ERR metric contingent_consid_chg: no facts
+ERR metric rev_dtc: no facts
+ERR metric rev_bingo_blitz: no facts
+ERR metric rev_disney_solitaire: no facts
+ERR metric rev_junes_journey: no facts
+ERR metric dau: no facts
+ERR metric dpu: no facts
+ERR metric payer_conversion: no facts
+ERR metric arpdau: no facts
+ERR metric mau: no facts
+ERR metric cash: no facts
+ERR metric st_investments: no facts
+ERR metric cash_sti: no facts
+ERR metric total_assets: no facts
+ERR metric goodwill: no facts
+ERR metric contingent_consid_cur: no facts
+ERR metric contingent_consid_nc: no facts
+ERR metric lt_debt: no facts
+ERR metric total_liab: no facts
+ERR metric total_equity: no facts
+ERR metric ocf_9m: no facts
+ERR metric fcf_9m: no facts
+ERR metric contingent_consid_paid_9m: no facts
+ERR metric shares_outstanding: no facts
+ERR metric wavg_shares_diluted: no facts
+ERR info.json missing
+playtika: 41 errors
+
+===== remedy rc=1
+ERR metric rev: no facts
+ERR metric rev_yoy: no facts
+ERR metric rev_dev_fees: no facts
+ERR metric rev_game_sales_royalties: no facts
+ERR metric other_op_income: no facts
+ERR metric materials_services: no facts
+ERR metric personnel_exp: no facts
+ERR metric da: no facts
+ERR metric other_opex: no facts
+ERR metric ebitda: no facts
+ERR metric ebitda_margin: no facts
+ERR metric ebit: no facts
+ERR metric ebit_margin: no facts
+ERR metric pbt: no facts
+ERR metric income_tax: no facts
+ERR metric net_income: no facts
+ERR metric cfo: no facts
+ERR metric cfi: no facts
+ERR metric cff: no facts
+ERR metric net_cash_flow: no facts
+ERR metric capex: no facts
+ERR metric capdev_payments: no facts
+ERR metric total_assets: no facts
+ERR metric cash: no facts
+ERR metric cash_liquid_inv: no facts
+ERR metric net_cash: no facts
+ERR metric receivables: no facts
+ERR metric payables: no facts
+ERR metric convertible_bonds: no facts
+ERR metric total_liabilities: no facts
+ERR metric total_equity: no facts
+ERR metric equity_ratio: no facts
+ERR metric net_gearing: no facts
+ERR metric capdev_balance: no facts
+ERR metric headcount: no facts
+ERR metric fte_avg: no facts
+ERR metric cr_units_sold: no facts
+ERR metric cr_wishlists: no facts
+ERR metric cr_metacritic: no facts
+ERR metric shares_end: no facts
+ERR info.json missing
+remedy: 41 errors
+
+===== roblox rc=0
+roblox: 0 errors
+
+===== sea rc=0
+sea: 0 errors
+
+===== segasammy rc=1
+ERR metric employees: no facts
+segasammy: 1 errors
+
+===== shenzhou rc=1
+ERR metric rev_q: no facts
+ERR metric rev_ytd: no facts
+ERR metric ni_attr_q: no facts
+ERR metric ni_attr_ytd: no facts
+ERR metric ni_adj_q: no facts
+ERR metric ni_adj_ytd: no facts
+ERR metric cogs: no facts
+ERR metric sell_exp: no facts
+ERR metric admin_exp: no facts
+ERR metric rd_exp: no facts
+ERR metric fin_exp: no facts
+ERR metric inv_inc: no facts
+ERR metric fv_chg: no facts
+ERR metric op_profit: no facts
+ERR metric pretax: no facts
+ERR metric tax: no facts
+ERR metric ni: no facts
+ERR metric roe_q: no facts
+ERR metric cash: no facts
+ERR metric trading_fa: no facts
+ERR metric ar: no facts
+ERR metric inventory: no facts
+ERR metric oncfa: no facts
+ERR metric goodwill: no facts
+ERR metric total_assets: no facts
+ERR metric st_debt: no facts
+ERR metric ap: no facts
+ERR metric contract_liab: no facts
+ERR metric lt_debt: no facts
+ERR metric total_liab: no facts
+ERR metric equity_parent: no facts
+ERR metric ocf: no facts
+ERR metric capex: no facts
+ERR metric icf: no facts
+ERR metric fcf_fin: no facts
+ERR metric cash_end: no facts
+ERR metric buyback_shares: no facts
+ERR metric buyback_amt: no facts
+ERR info.json missing
+shenzhou: 39 errors
+
+===== shiftup rc=1
+ERR metric equity_method: no facts
+ERR metric headcount: no facts
+ERR metric fvpl_nc: no facts
+ERR metric associates: no facts
+ERR metric buyback_shares: no facts
+ERR metric cancel_shares: no facts
+shiftup: 6 errors
+
+===== sony rc=0
+sony: 0 errors
+
+===== square rc=1
+ERR metric units_packaged: no facts
+ERR metric units_download: no facts
+ERR metric units_catalog: no facts
+square: 3 errors
+
+===== taketwo rc=0
+taketwo: 0 errors
+
+===== tencent rc=0
+tencent: 0 errors
+
+===== ubisoft rc=0
+ubisoft: 0 errors
+
+===== wemade rc=1
+ERR metric rev: no facts
+ERR metric opex: no facts
+ERR metric op: no facts
+ERR metric oth_inc: no facts
+ERR metric oth_exp: no facts
+ERR metric fin_inc: no facts
+ERR metric fin_exp: no facts
+ERR metric eq_method: no facts
+ERR metric tax: no facts
+ERR metric ni: no facts
+ERR metric ni_parent: no facts
+ERR metric ni_nci: no facts
+ERR metric amort: no facts
+ERR metric intang_impair: no facts
+ERR metric sep_rev: no facts
+ERR metric sep_op: no facts
+ERR metric sep_ni: no facts
+ERR metric sep_div_rev: no facts
+ERR metric cur_assets: no facts
+ERR metric cash: no facts
+ERR metric ar_cur: no facts
+ERR metric ar_nc: no facts
+ERR metric oth_cur_fin: no facts
+ERR metric fvpl_nc: no facts
+ERR metric assoc: no facts
+ERR metric ppe: no facts
+ERR metric intang: no facts
+ERR metric noncur_assets: no facts
+ERR metric total_assets: no facts
+ERR metric cur_liab: no facts
+ERR metric noncur_liab: no facts
+ERR metric total_liab: no facts
+ERR metric borrow_nc: no facts
+ERR metric lease_nc: no facts
+ERR metric equity_parent: no facts
+ERR metric nci: no facts
+ERR metric total_equity: no facts
+ERR metric cfo_gen: no facts
+ERR metric digital_asset_inc: no facts
+ERR metric subs_count: no facts
+ERR info.json missing
+wemade: 41 errors

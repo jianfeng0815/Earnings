@@ -1,0 +1,496 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "7,338",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Total net revenues  6,127  7,003  7,338  20%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "6,127",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Total net revenues  6,127  7,003  7,338  20%"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "(4,662)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Cost of revenues  (4,294)  (4,464)  (4,662)  9%"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "(4,294)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Cost of revenues  (4,294)  (4,464)  (4,662)  9%"
+    },
+    {
+      "m": "rev_share_cost",
+      "period": "current",
+      "raw": "2.97",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "Revenue-sharing costs, a key component of cost of revenues, were RMB2.97 billion (US$414.0 million), representing an increase of 19% from the same\nperiod of 2024, and the increase was in line with the increase of our revenue growth."
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "2,676",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Gross profit  1,833  2,539  2,676  46%"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "1,833",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Gross profit  1,833  2,539  2,676  46%"
+    },
+    {
+      "m": "gpm",
+      "period": "current",
+      "raw": "36.5%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Gross profit margin reached 36.5%, improving from 29.9% in the same period of 2024."
+    },
+    {
+      "m": "gpm",
+      "period": "prior",
+      "raw": "29.9%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Gross profit margin reached 36.5%, improving from 29.9% in the same period of 2024."
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "(2,424)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Total operating expenses  (2,418)  (2,524)  (2,424)  0%"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "(2,418)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Total operating expenses  (2,418)  (2,524)  (2,424)  0%"
+    },
+    {
+      "m": "sm_exp",
+      "period": "current",
+      "raw": "(1,048)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Sales and marketing expenses  (1,036)  (1,167)  (1,048)  1%"
+    },
+    {
+      "m": "sm_exp",
+      "period": "prior",
+      "raw": "(1,036)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Sales and marketing expenses  (1,036)  (1,167)  (1,048)  1%"
+    },
+    {
+      "m": "ga_exp",
+      "period": "current",
+      "raw": "(510)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "General and administrative expenses  (488)  (516)  (510)  4%"
+    },
+    {
+      "m": "ga_exp",
+      "period": "prior",
+      "raw": "(488)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "General and administrative expenses  (488)  (516)  (510)  4%"
+    },
+    {
+      "m": "rd_exp",
+      "period": "current",
+      "raw": "(866)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Research and development expenses  (894)  (841)  (866)  -3%"
+    },
+    {
+      "m": "rd_exp",
+      "period": "prior",
+      "raw": "(894)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Research and development expenses  (894)  (841)  (866)  -3%"
+    },
+    {
+      "m": "op_profit",
+      "period": "current",
+      "raw": "252",
+      "factor": 1,
+      "src": "B26",
+      "quote": "(Loss)/profit from operations  (585)  15  252  NA"
+    },
+    {
+      "m": "op_profit",
+      "period": "prior",
+      "raw": "(585)",
+      "factor": 1,
+      "src": "B26",
+      "quote": "(Loss)/profit from operations  (585)  15  252  NA"
+    },
+    {
+      "m": "adj_op_profit",
+      "period": "current",
+      "raw": "573",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Adjusted (loss)/profit from operations  (284)  342  573  NA"
+    },
+    {
+      "m": "adj_op_profit",
+      "period": "prior",
+      "raw": "(284)",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Adjusted (loss)/profit from operations  (284)  342  573  NA"
+    },
+    {
+      "m": "other_inc",
+      "period": "current",
+      "raw": "7.0",
+      "factor": -1,
+      "src": "A1",
+      "quote": "Total other (expenses)/income, net.\nTotal other expenses were RMB7.0 million (US$1.0\nmillion), compared with total other expenses of RMB29.2 million in the same period of 2024."
+    },
+    {
+      "m": "other_inc",
+      "period": "prior",
+      "raw": "29.2",
+      "factor": -1,
+      "src": "A1",
+      "quote": "Total other (expenses)/income, net.\nTotal other expenses were RMB7.0 million (US$1.0\nmillion), compared with total other expenses of RMB29.2 million in the same period of 2024."
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "245",
+      "factor": 1,
+      "src": "B26",
+      "quote": "(Loss)/profit before income tax  (614)  1  245  NA"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "(614)",
+      "factor": 1,
+      "src": "B26",
+      "quote": "(Loss)/profit before income tax  (614)  1  245  NA"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "(27)",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Income tax benefit/(expense)  6  (12)  (27)  NA"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "6",
+      "factor": -1,
+      "src": "B26",
+      "quote": "Income tax benefit/(expense)  6  (12)  (27)  NA"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "218",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Net (loss)/profit  (608)  (11)  218  NA"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "(608)",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Net (loss)/profit  (608)  (11)  218  NA"
+    },
+    {
+      "m": "np_attr",
+      "period": "current",
+      "raw": "219,002",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders | (608,700 | (9,102 | 219,002 | (1,357,245 | 209,900"
+    },
+    {
+      "m": "np_attr",
+      "period": "prior",
+      "raw": "608,700",
+      "factor": -0.001,
+      "src": "A2",
+      "quote": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders | (608,700 | (9,102 | 219,002 | (1,357,245 | 209,900"
+    },
+    {
+      "m": "adj_net_profit",
+      "period": "current",
+      "raw": "561",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Adjusted net (loss)/profit  (271)  362  561  NA"
+    },
+    {
+      "m": "adj_net_profit",
+      "period": "prior",
+      "raw": "(271)",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Adjusted net (loss)/profit  (271)  362  561  NA"
+    },
+    {
+      "m": "adj_npm",
+      "period": "current",
+      "raw": "7.6%",
+      "factor": 1,
+      "src": "B5",
+      "quote": "  Gross Profit  Net Profit / (Loss) (1)\n  (RMB mn)  46%  (Non-GAAP; RMB mn)\n  YOY\n\n  GPM  NPM (1)\n  36.5%  36.1%  36.3%\n  34.9%  7.6%  5.8%  5.2%\n  3.2%"
+    },
+    {
+      "m": "adj_npm",
+      "period": "prior",
+      "raw": "-4.4%",
+      "factor": 1,
+      "src": "B5",
+      "quote": "  Gross Profit  Net Profit / (Loss) (1)\n  (RMB mn)  46%  (Non-GAAP; RMB mn)\n  YOY\n\n  GPM  NPM (1)\n  36.5%  36.1%  36.3%\n  34.9%  7.6%  5.8%  5.2%\n  3.2%\n\n  29.9%  -4.4%  2,788"
+    },
+    {
+      "m": "rev_vas",
+      "period": "current",
+      "raw": "2,837",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Value-added services  2,566  2,807  2,837  11%"
+    },
+    {
+      "m": "rev_vas",
+      "period": "prior",
+      "raw": "2,566",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Value-added services  2,566  2,807  2,837  11%"
+    },
+    {
+      "m": "rev_ads",
+      "period": "current",
+      "raw": "2,449",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Advertising  2,037  1,998  2,449  20%"
+    },
+    {
+      "m": "rev_ads",
+      "period": "prior",
+      "raw": "2,037",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Advertising  2,037  1,998  2,449  20%"
+    },
+    {
+      "m": "rev_games",
+      "period": "current",
+      "raw": "1,612",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Mobile games  1,007  1,731  1,612  60%"
+    },
+    {
+      "m": "rev_games",
+      "period": "prior",
+      "raw": "1,007",
+      "factor": 1,
+      "src": "B26",
+      "quote": "Mobile games  1,007  1,731  1,612  60%"
+    },
+    {
+      "m": "rev_ip",
+      "period": "current",
+      "raw": "440",
+      "factor": 1,
+      "src": "B26",
+      "quote": "IP derivatives and others  517  467  440  -15%"
+    },
+    {
+      "m": "rev_ip",
+      "period": "prior",
+      "raw": "517",
+      "factor": 1,
+      "src": "B26",
+      "quote": "IP derivatives and others  517  467  440  -15%"
+    },
+    {
+      "m": "dau",
+      "period": "current",
+      "raw": "109.4",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average daily active users (DAUs) were 109.4 million, representing an increase of 7% year\nover year."
+    },
+    {
+      "m": "daily_time",
+      "period": "current",
+      "raw": "105",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average daily time spent was 105 minutes, up 6\nminutes compared to a year ago, demonstrating our growing influence among China’s young generations."
+    },
+    {
+      "m": "mau",
+      "period": "current",
+      "raw": "363",
+      "factor": 1,
+      "src": "B3",
+      "quote": "  109mn  363mn  31mn  105 mins\n  DAUs (1) (2)  MAUs (1) (2)  MPUs (1) (3)  Avg. daily time spent (1) (4)"
+    },
+    {
+      "m": "mpu",
+      "period": "current",
+      "raw": "31",
+      "factor": 1,
+      "src": "B3",
+      "quote": "  109mn  363mn  31mn  105 mins\n  DAUs (1) (2)  MAUs (1) (2)  MPUs (1) (3)  Avg. daily time spent (1) (4)"
+    },
+    {
+      "m": "cash_td_sti",
+      "period": "current",
+      "raw": "22.29",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "Cash and cash equivalents, time deposits and short-term investments.\nAs of\nJune 30, 2025, the Company had cash and cash equivalents, time deposits and short-term investments of RMB22.29 billion (US$3.11 billion)."
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "10,676",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Cash and cash equivalents  10,249  10,676"
+    },
+    {
+      "m": "time_deposits",
+      "period": "current",
+      "raw": "7,396",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Time deposits  3,588  7,396"
+    },
+    {
+      "m": "st_invest",
+      "period": "current",
+      "raw": "4,219",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Short-term investments  2,707  4,219"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "38,794",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Total assets  32,699  38,794"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "24,638",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Total liabilities  18,595  24,638"
+    },
+    {
+      "m": "deferred_rev",
+      "period": "current",
+      "raw": "4,240",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Deferred revenue  3,802  4,240"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "1,735",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Short-term loan and current portion of long-term debt  1,572  1,735"
+    },
+    {
+      "m": "lt_debt",
+      "period": "current",
+      "raw": "8,089",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Long-term debt  3,264  8,089"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "14,156",
+      "factor": 1,
+      "src": "B25",
+      "quote": "Total shareholders’ equity  14,104  14,156"
+    },
+    {
+      "m": "wavg_shares_basic",
+      "period": "current",
+      "raw": "419,443,582",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, basic | 416,287,273 | 420,086,397 | 419,443,582 | 415,780,807 | 419,763,214"
+    },
+    {
+      "m": "wavg_shares_basic",
+      "period": "prior",
+      "raw": "416,287,273",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, basic | 416,287,273 | 420,086,397 | 419,443,582 | 415,780,807 | 419,763,214"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "current",
+      "raw": "437,370,780",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, diluted | 416,287,273 | 420,086,397 | 437,370,780 | 415,780,807 | 431,601,628"
+    },
+    {
+      "m": "wavg_shares_diluted",
+      "period": "prior",
+      "raw": "416,287,273",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "Weighted average number of ordinary shares, diluted | 416,287,273 | 420,086,397 | 437,370,780 | 415,780,807 | 431,601,628"
+    }
+  ],
+  "missing": [
+    "npm",
+    "premium_members"
+  ]
+}

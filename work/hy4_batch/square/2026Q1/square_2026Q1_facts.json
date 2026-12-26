@@ -1,0 +1,234 @@
+{
+  "facts": [
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "438,018",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, total assets were ¥438,018 million, an increase of 5.3％ from the prior fiscal year."
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "368,393",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of March 31, 2026, total current assets were ¥368,393 million, an increase of 6.9％ from the prior"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "74,730",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of March 31, 2026, total current liabilities were ¥74,730 million, an increase of 10.9％ from the prior"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "88,793",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, total liabilities were ¥88,793 million, an increase of 11.3％ from the prior fiscal year."
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "349,224",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As of March 31, 2026, net assets were ¥349,224 million, an increase of 3.8％ from the prior"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "79.6",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2026  438,018  349,224  79.6  966.63"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "324,506",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Net sales  324,506  297,661"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "161,840",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Cost of sales  *1 161,840  *1 138,712"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "162,665",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Gross profit  162,665  158,949"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "122,085",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Total selling, general and administrative expenses  *2 122,085  *2 104,213"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "40,580",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Operating income  40,580  54,736"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "12.5%",
+      "factor": 1,
+      "src": "C4",
+      "quote": "Operating Income Margin  12.5%  18.4%  5.9pt"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "40,939",
+      "factor": 1,
+      "src": "A16",
+      "quote": "Ordinary income  40,939  64,469"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "24,414",
+      "factor": 1,
+      "src": "A30",
+      "quote": "Profit attributable to owners of parent  24,414  29,616"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "206,536",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Total  206,536  71,215  30,752  19,067  327,573  (3,066)  324,506"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "71,215",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Total  206,536  71,215  30,752  19,067  327,573  (3,066)  324,506"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "prior",
+      "raw": "30,752",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Total  206,536  71,215  30,752  19,067  327,573  (3,066)  324,506"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "prior",
+      "raw": "19,067",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Total  206,536  71,215  30,752  19,067  327,573  (3,066)  324,506"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "33,867",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Segment operating income  33,867  7,846  10,977  6,067  58,759  (18,179)  40,580"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "7,846",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Segment operating income  33,867  7,846  10,977  6,067  58,759  (18,179)  40,580"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "prior",
+      "raw": "10,977",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Segment operating income  33,867  7,846  10,977  6,067  58,759  (18,179)  40,580"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "prior",
+      "raw": "6,067",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Segment operating income  33,867  7,846  10,977  6,067  58,759  (18,179)  40,580"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "prior",
+      "raw": "(18,179)",
+      "factor": 1,
+      "src": "A26",
+      "quote": "Segment operating income  33,867  7,846  10,977  6,067  58,759  (18,179)  40,580"
+    },
+    {
+      "m": "sub_mmo_rev",
+      "period": "prior",
+      "raw": "55.5",
+      "factor": 1000,
+      "src": "C11",
+      "quote": "Net Sales: ¥41.0 billion (Prior FY: ¥55.5 billion/ down ¥14.5 billion YoY)"
+    },
+    {
+      "m": "sub_mmo_op",
+      "period": "prior",
+      "raw": "21.9",
+      "factor": 1000,
+      "src": "C11",
+      "quote": "Operating Income: ¥15.1 billion (Prior FY: ¥21.9 billion/ down ¥6.8 billion YoY)"
+    },
+    {
+      "m": "sub_smart_rev",
+      "period": "prior",
+      "raw": "75.8",
+      "factor": 1000,
+      "src": "C12",
+      "quote": "Net Sales: ¥55.2 billion (Prior FY: ¥75.8 billion/ down ¥20.6 billion YoY)"
+    },
+    {
+      "m": "sub_smart_op",
+      "period": "prior",
+      "raw": "8.5",
+      "factor": 1000,
+      "src": "C12",
+      "quote": "Operating Income: ¥14.0 billion (Prior FY: ¥8.5 billion/ up ¥5.5 billion YoY)"
+    }
+  ],
+  "missing": [
+    "pbt",
+    "income_tax",
+    "fy_guide_rev",
+    "fy_guide_op",
+    "fy_guide_ord",
+    "fy_guide_ni",
+    "sub_hd_rev",
+    "sub_hd_op",
+    "units_total",
+    "units_packaged",
+    "units_download",
+    "units_catalog"
+  ]
+}

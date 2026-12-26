@@ -1,0 +1,543 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "3806868",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,821,269 | 519,338 | 435,559 | 30,702 | - | 3,806,868"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "3095660",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,110,551 | 427,940 | 529,397 | 27,772 | - | 3,095,660"
+    },
+    {
+      "m": "goods_rev",
+      "period": "current",
+      "raw": "342592",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales of goods | 243,767 | 342,592 | 40.5"
+    },
+    {
+      "m": "goods_rev",
+      "period": "prior",
+      "raw": "243767",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales of goods | 243,767 | 342,592 | 40.5"
+    },
+    {
+      "m": "cor",
+      "period": "current",
+      "raw": "2222051",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Cost of revenue\nCost of service\nDigital Entertainment | (160,669 | (139,501 | (13.2 | )%\nE-commerce and other services | (1,263,522 | (1,764,815 | 39.7\nCost of goods sold | (220,591 | (317,735 | 44.0\n(1,644,782 | (2,222,051 | 35.1\nGross profit | 1,450,878 | 1,584,817 | 9.2"
+    },
+    {
+      "m": "cor",
+      "period": "prior",
+      "raw": "1644782",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Cost of revenue\nCost of service\nDigital Entertainment | (160,669 | (139,501 | (13.2 | )%\nE-commerce and other services | (1,263,522 | (1,764,815 | 39.7\nCost of goods sold | (220,591 | (317,735 | 44.0\n(1,644,782 | (2,222,051 | 35.1\nGross profit | 1,450,878 | 1,584,817 | 9.2"
+    },
+    {
+      "m": "gp",
+      "period": "current",
+      "raw": "1584817",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Gross profit | 1,450,878 | 1,584,817 | 9.2"
+    },
+    {
+      "m": "gp",
+      "period": "prior",
+      "raw": "1450878",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Gross profit | 1,450,878 | 1,584,817 | 9.2"
+    },
+    {
+      "m": "sm",
+      "period": "current",
+      "raw": "774768",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales and marketing expenses | (493,601 | (774,768 | 57.0"
+    },
+    {
+      "m": "sm",
+      "period": "prior",
+      "raw": "493601",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales and marketing expenses | (493,601 | (774,768 | 57.0"
+    },
+    {
+      "m": "ga",
+      "period": "current",
+      "raw": "303838",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "General and administrative expenses | (295,169 | (303,838 | 2.9"
+    },
+    {
+      "m": "ga",
+      "period": "prior",
+      "raw": "295169",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "General and administrative expenses | (295,169 | (303,838 | 2.9"
+    },
+    {
+      "m": "pcl",
+      "period": "current",
+      "raw": "167415",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Provision for credit losses | (153,001 | (167,415 | 9.4"
+    },
+    {
+      "m": "pcl",
+      "period": "prior",
+      "raw": "153001",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Provision for credit losses | (153,001 | (167,415 | 9.4"
+    },
+    {
+      "m": "rd",
+      "period": "current",
+      "raw": "298465",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Research and development expenses | (283,297 | (298,465 | 5.4"
+    },
+    {
+      "m": "rd",
+      "period": "prior",
+      "raw": "283297",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Research and development expenses | (283,297 | (298,465 | 5.4"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "1501923",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total operating expenses | (1,167,065 | (1,501,923 | 28.7"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "1167065",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total operating expenses | (1,167,065 | (1,501,923 | 28.7"
+    },
+    {
+      "m": "op_inc",
+      "period": "current",
+      "raw": "82894",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Operating income | 283,813 | 82,894 | (70.8 | )%"
+    },
+    {
+      "m": "op_inc",
+      "period": "prior",
+      "raw": "283813",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Operating income | 283,813 | 82,894 | (70.8 | )%"
+    },
+    {
+      "m": "nonop",
+      "period": "current",
+      "raw": "56414",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Non-operating income, net | 107,565 | 56,414 | (47.6 | )%"
+    },
+    {
+      "m": "nonop",
+      "period": "prior",
+      "raw": "107565",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Non-operating income, net | 107,565 | 56,414 | (47.6 | )%"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "60612",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Income tax expense | (62,212 | (60,612 | (2.6 | )%"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "62212",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Income tax expense | (62,212 | (60,612 | (2.6 | )%"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "79911",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Net income | 330,983 | 79,911 | (75.9 | )%"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "330983",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Net income | 330,983 | 79,911 | (75.9 | )%"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "current",
+      "raw": "448473",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total\nadjusted EBITDA (1) | 510,021 | 448,473 | (12.1 | )%"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "prior",
+      "raw": "510021",
+      "factor": 0.001,
+      "src": "A2",
+      "quote": "Total\nadjusted EBITDA (1) | 510,021 | 448,473 | (12.1 | )%"
+    },
+    {
+      "m": "shopee_rev",
+      "period": "current",
+      "raw": "2821269",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,821,269 | 519,338 | 435,559 | 30,702 | - | 3,806,868"
+    },
+    {
+      "m": "shopee_rev",
+      "period": "prior",
+      "raw": "2110551",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,110,551 | 427,940 | 529,397 | 27,772 | - | 3,095,660"
+    },
+    {
+      "m": "monee_rev",
+      "period": "current",
+      "raw": "519338",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,821,269 | 519,338 | 435,559 | 30,702 | - | 3,806,868"
+    },
+    {
+      "m": "monee_rev",
+      "period": "prior",
+      "raw": "427940",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,110,551 | 427,940 | 529,397 | 27,772 | - | 3,095,660"
+    },
+    {
+      "m": "garena_rev",
+      "period": "current",
+      "raw": "435559",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,821,269 | 519,338 | 435,559 | 30,702 | - | 3,806,868"
+    },
+    {
+      "m": "garena_rev",
+      "period": "prior",
+      "raw": "529397",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,110,551 | 427,940 | 529,397 | 27,772 | - | 3,095,660"
+    },
+    {
+      "m": "other_rev",
+      "period": "current",
+      "raw": "30702",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,821,269 | 519,338 | 435,559 | 30,702 | - | 3,806,868"
+    },
+    {
+      "m": "other_rev",
+      "period": "prior",
+      "raw": "27772",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Revenue | 2,110,551 | 427,940 | 529,397 | 27,772 | - | 3,095,660"
+    },
+    {
+      "m": "shopee_op",
+      "period": "current",
+      "raw": "84762",
+      "factor": -0.001,
+      "src": "A3",
+      "quote": "Operating (loss) income | (84,762 | 151,261 | 210,078 | (9,003 | (184,680 | 82,894"
+    },
+    {
+      "m": "shopee_op",
+      "period": "prior",
+      "raw": "65550",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Operating income (loss) | 65,550 | 120,966 | 296,457 | (10,034 | (189,126 | 283,813"
+    },
+    {
+      "m": "monee_op",
+      "period": "current",
+      "raw": "151261",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Operating (loss) income | (84,762 | 151,261 | 210,078 | (9,003 | (184,680 | 82,894"
+    },
+    {
+      "m": "monee_op",
+      "period": "prior",
+      "raw": "120966",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Operating income (loss) | 65,550 | 120,966 | 296,457 | (10,034 | (189,126 | 283,813"
+    },
+    {
+      "m": "garena_op",
+      "period": "current",
+      "raw": "210078",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Operating (loss) income | (84,762 | 151,261 | 210,078 | (9,003 | (184,680 | 82,894"
+    },
+    {
+      "m": "garena_op",
+      "period": "prior",
+      "raw": "296457",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Operating income (loss) | 65,550 | 120,966 | 296,457 | (10,034 | (189,126 | 283,813"
+    },
+    {
+      "m": "shopee_ebitda",
+      "period": "current",
+      "raw": "9180",
+      "factor": -0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | (9,180 | 164,678 | 302,800 | (5,958 | (3,867 | 448,473"
+    },
+    {
+      "m": "shopee_ebitda",
+      "period": "prior",
+      "raw": "150339",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | 150,339 | 136,961 | 239,459 | (7,189 | (9,549 | 510,021"
+    },
+    {
+      "m": "monee_ebitda",
+      "period": "current",
+      "raw": "164678",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | (9,180 | 164,678 | 302,800 | (5,958 | (3,867 | 448,473"
+    },
+    {
+      "m": "monee_ebitda",
+      "period": "prior",
+      "raw": "136961",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | 150,339 | 136,961 | 239,459 | (7,189 | (9,549 | 510,021"
+    },
+    {
+      "m": "garena_ebitda",
+      "period": "current",
+      "raw": "302800",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | (9,180 | 164,678 | 302,800 | (5,958 | (3,867 | 448,473"
+    },
+    {
+      "m": "garena_ebitda",
+      "period": "prior",
+      "raw": "239459",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Adjusted EBITDA | 150,339 | 136,961 | 239,459 | (7,189 | (9,549 | 510,021"
+    },
+    {
+      "m": "garena_def_net",
+      "period": "current",
+      "raw": "86546",
+      "factor": 0.001,
+      "src": "A3",
+      "quote": "Net effect of changes in deferred revenue and its related cost | - | - | 86,546 | - | - | 86,546"
+    },
+    {
+      "m": "garena_def_net",
+      "period": "prior",
+      "raw": "65360",
+      "factor": -0.001,
+      "src": "A3",
+      "quote": "Net effect of changes in deferred revenue and its related cost | - | - | (65,360 | - | - | (65,360"
+    },
+    {
+      "m": "shopee_core_mkt",
+      "period": "current",
+      "raw": "1.8",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "Core\nmarketplace revenue, mainly consisting of transaction-based fees and advertising revenues,\nwas up 41.4% year-on-year to US$1.8 billion."
+    },
+    {
+      "m": "shopee_vas",
+      "period": "current",
+      "raw": "722.3",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Value-added\nservices revenue, mainly consisting of revenues related to logistics services, was up 15.5%\nyear-on-year to US$722.3 million."
+    },
+    {
+      "m": "shopee_goods",
+      "period": "current",
+      "raw": "342592",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales of goods | 243,767 | 342,592 | 40.5"
+    },
+    {
+      "m": "shopee_goods",
+      "period": "prior",
+      "raw": "243767",
+      "factor": 0.001,
+      "src": "A1",
+      "quote": "Sales of goods | 243,767 | 342,592 | 40.5"
+    },
+    {
+      "m": "gross_orders",
+      "period": "current",
+      "raw": "2.5",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "Gross orders totaled 2.5 billion for the\nquarter, increasing by 40.3% year-on-year."
+    },
+    {
+      "m": "gmv",
+      "period": "current",
+      "raw": "23.3",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "GMV was US$23.3 billion for the quarter,\nincreasing by 29.1% year-on-year."
+    },
+    {
+      "m": "bookings",
+      "period": "current",
+      "raw": "536.8",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Bookings 5 were US$536.8 million,\nup 21.1% year-on-year."
+    },
+    {
+      "m": "qau",
+      "period": "current",
+      "raw": "648.0",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Quarterly active users were 648.0 million,\nup 19.0% year-on-year."
+    },
+    {
+      "m": "qpu",
+      "period": "current",
+      "raw": "52.5",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Quarterly paying users were 52.5 million,\nup 21.7% year-on-year."
+    },
+    {
+      "m": "pay_ratio",
+      "period": "current",
+      "raw": "8.1%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Paying user ratio was 8.1%, as compared to 7.9% for the second quarter\nof 2023."
+    },
+    {
+      "m": "pay_ratio",
+      "period": "prior",
+      "raw": "7.9%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Paying user ratio was 8.1%, as compared to 7.9% for the second quarter\nof 2023."
+    },
+    {
+      "m": "abpu",
+      "period": "current",
+      "raw": "0.83",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average bookings per user were US$0.83,\nas compared to US$0.81 for the second quarter of 2023."
+    },
+    {
+      "m": "abpu",
+      "period": "prior",
+      "raw": "0.81",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Average bookings per user were US$0.83,\nas compared to US$0.81 for the second quarter of 2023."
+    },
+    {
+      "m": "loans_os",
+      "period": "current",
+      "raw": "3.5",
+      "factor": 1000,
+      "src": "A1",
+      "quote": "As of\nJune 30, 2024, consumer and SME loans principal outstanding was US$3.5 billion, up 39.5%\nyear-on-year. This consists of US$2.9 billion on-book and US$0.7 billion off-book loans principal\noutstanding 4 ."
+    },
+    {
+      "m": "npl90",
+      "period": "current",
+      "raw": "1.3%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Non-performing loans past due by more\nthan 90 days as a percentage of consumer and SME loans principal outstanding, which includes\nboth on-book and off-book loans principal outstanding 4 , was 1.3%, a slight improvement\nquarter-on-quarter."
+    },
+    {
+      "m": "deferred_rev_cur",
+      "period": "current",
+      "raw": "1298430",
+      "factor": 0.001,
+      "src": "A4",
+      "quote": "Deferred revenue | 1,208,892 | 1,298,430"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "12603743",
+      "factor": 0.001,
+      "src": "A4",
+      "quote": "Total liabilities | 12,185,647 | 12,603,743"
+    }
+  ],
+  "missing": [
+    "svc_rev"
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "647",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Revenue  631  666  585  782  647"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "631",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Revenue  631  666  585  782  647"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "581.8",
+      "factor": 1000,
+      "src": "A7",
+      "quote": "MAJOR COST  [3Q24 Operating Cost] KRW 581.8bn (QoQ 13.3% ▼/ YoY 10.8% ▼)"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "66",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Operating Income  (22)  19  4  111  66"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "(22)",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Operating Income  (22)  19  4  111  66"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "42",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Pre-tax Profit  (33)  (7)  1  217  42"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "(33)",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Pre-tax Profit  (33)  (7)  1  217  42"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "22",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Tax  (5)  178  11  55  22"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "(5)",
+      "factor": -1000,
+      "src": "A9",
+      "quote": "Tax  (5)  178  11  55  22"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "21",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Net Profit  (28)  (186)  (10)  162  21"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "(28)",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Net Profit  (28)  (186)  (10)  162  21"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "current",
+      "raw": "22",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Net Profit (controlling)  (19)  (172)  (0)  170  22"
+    },
+    {
+      "m": "ni_ctrl",
+      "period": "prior",
+      "raw": "(19)",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Net Profit (controlling)  (19)  (172)  (0)  170  22"
+    },
+    {
+      "m": "commission",
+      "period": "current",
+      "raw": "225",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Commission  239  254  227  263  225"
+    },
+    {
+      "m": "commission",
+      "period": "prior",
+      "raw": "239",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Commission  239  254  227  263  225"
+    },
+    {
+      "m": "labor",
+      "period": "current",
+      "raw": "179",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Labor Cost  181  183  180  183  179"
+    },
+    {
+      "m": "labor",
+      "period": "prior",
+      "raw": "181",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Labor Cost  181  183  180  183  179"
+    },
+    {
+      "m": "marketing",
+      "period": "current",
+      "raw": "105",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Marketing Cost  146  128  102  144  105"
+    },
+    {
+      "m": "marketing",
+      "period": "prior",
+      "raw": "146",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Marketing Cost  146  128  102  144  105"
+    },
+    {
+      "m": "other_cost",
+      "period": "current",
+      "raw": "36",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Other Costs (exc. D&A)  41  40  34  42  36"
+    },
+    {
+      "m": "other_cost",
+      "period": "prior",
+      "raw": "41",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Other Costs (exc. D&A)  41  40  34  42  36"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "37",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "D&A  46  43  39  40  37"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "46",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "D&A  46  43  39  40  37"
+    },
+    {
+      "m": "ebitda",
+      "period": "current",
+      "raw": "103",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "EBITDA  25  62  43  151  103"
+    },
+    {
+      "m": "ebitda",
+      "period": "prior",
+      "raw": "25",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "EBITDA  25  62  43  151  103"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "current",
+      "raw": "15.9%",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Margin(%)  3.9%  9.2%  7.3%  19.3%  15.9%"
+    },
+    {
+      "m": "ebitda_margin",
+      "period": "prior",
+      "raw": "3.9%",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Margin(%)  3.9%  9.2%  7.3%  19.3%  15.9%"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "10.1%",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Margin(%)  -3.5%  2.8%  0.6%  14.2%  10.1%"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "-3.5%",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Margin(%)  -3.5%  2.8%  0.6%  14.2%  10.1%"
+    },
+    {
+      "m": "cur_assets",
+      "period": "current",
+      "raw": "1,009",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Current Assets  997  906  1,211  999  1,009"
+    },
+    {
+      "m": "cur_assets",
+      "period": "prior",
+      "raw": "997",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Current Assets  997  906  1,211  999  1,009"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "529",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Cash and Cash Equivalents  511  430  759  473  529"
+    },
+    {
+      "m": "cash",
+      "period": "prior",
+      "raw": "511",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Cash and Cash Equivalents  511  430  759  473  529"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "241",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Accounts Receivable  236  255  221  337  241"
+    },
+    {
+      "m": "ar",
+      "period": "prior",
+      "raw": "236",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Accounts Receivable  236  255  221  337  241"
+    },
+    {
+      "m": "inv_assets",
+      "period": "current",
+      "raw": "2,906",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Investment Assets  3,206  2,996  2,920  2,844  2,906"
+    },
+    {
+      "m": "inv_assets",
+      "period": "prior",
+      "raw": "3,206",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Investment Assets  3,206  2,996  2,920  2,844  2,906"
+    },
+    {
+      "m": "intangibles",
+      "period": "current",
+      "raw": "3,202",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Intangible Assets  3,687  3,229  3,328  3,375  3,202"
+    },
+    {
+      "m": "intangibles",
+      "period": "prior",
+      "raw": "3,687",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Intangible Assets  3,687  3,229  3,328  3,375  3,202"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "7,986",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Assets  8,772  7,916  8,294  8,030  7,986"
+    },
+    {
+      "m": "total_assets",
+      "period": "prior",
+      "raw": "8,772",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Assets  8,772  7,916  8,294  8,030  7,986"
+    },
+    {
+      "m": "cur_liab",
+      "period": "current",
+      "raw": "993",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Current Liabilities  2,397  1,906  1,790  972  993"
+    },
+    {
+      "m": "cur_liab",
+      "period": "prior",
+      "raw": "2,397",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Current Liabilities  2,397  1,906  1,790  972  993"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "405",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Short-term Debt  1,684  1,384  1,300  407  405"
+    },
+    {
+      "m": "st_debt",
+      "period": "prior",
+      "raw": "1,684",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Short-term Debt  1,684  1,384  1,300  407  405"
+    },
+    {
+      "m": "noncur_liab",
+      "period": "current",
+      "raw": "1,725",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Non-Current Liabilities  1,010  931  1,363  1,681  1,725"
+    },
+    {
+      "m": "noncur_liab",
+      "period": "prior",
+      "raw": "1,010",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Non-Current Liabilities  1,010  931  1,363  1,681  1,725"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "2,718",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Liabilities  3,407  2,837  3,153  2,653  2,718"
+    },
+    {
+      "m": "total_liab",
+      "period": "prior",
+      "raw": "3,407",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Liabilities  3,407  2,837  3,153  2,653  2,718"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "5,268",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Equity  5,365  5,079  5,141  5,377  5,268"
+    },
+    {
+      "m": "total_equity",
+      "period": "prior",
+      "raw": "5,365",
+      "factor": 1000,
+      "src": "A9",
+      "quote": "Total Equity  5,365  5,079  5,141  5,377  5,268"
+    }
+  ],
+  "missing": [
+    "fin_inc",
+    "fin_cost",
+    "nonop_inc",
+    "nonop_exp",
+    "equity_pl",
+    "rev_game",
+    "rev_goods",
+    "rev_service",
+    "rev_other",
+    "rev_mobile_ytd",
+    "rev_pc_console_ytd",
+    "rev_other_ytd",
+    "bonds"
+  ]
+}

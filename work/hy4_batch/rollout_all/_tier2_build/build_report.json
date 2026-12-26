@@ -1,0 +1,100 @@
+{
+  "calcs": {
+    "century": {
+      "before": 39,
+      "added": []
+    },
+    "gbits": {
+      "before": 42,
+      "added": []
+    },
+    "perfect": {
+      "before": 41,
+      "added": []
+    },
+    "bilibili": {
+      "before": 43,
+      "added": []
+    },
+    "bandai": {
+      "before": 43,
+      "added": []
+    },
+    "square": {
+      "before": 41,
+      "added": []
+    },
+    "segasammy": {
+      "before": 40,
+      "added": []
+    },
+    "ncsoft": {
+      "before": 39,
+      "added": []
+    },
+    "netmarble": {
+      "before": 42,
+      "added": []
+    },
+    "sea": {
+      "before": 43,
+      "added": []
+    },
+    "cdprojekt": {
+      "before": 42,
+      "added": []
+    },
+    "shiftup": {
+      "before": 37,
+      "added": []
+    },
+    "kakaogames": {
+      "before": 39,
+      "added": []
+    },
+    "dena": {
+      "before": 42,
+      "added": []
+    }
+  },
+  "regression": {
+    "sheets": 12,
+    "formulas": 1235,
+    "comments": 6138,
+    "diffs": [],
+    "n_diffs": 0,
+    "pass": true
+  },
+  "build": {
+    "out": "work\\hy4_batch\\rollout_all\\candidate_tier2_partial.xlsx",
+    "sheets": [
+      "说明",
+      "腾讯",
+      "网易",
+      "Sony",
+      "任天堂",
+      "微软",
+      "EA",
+      "Take-Two",
+      "Roblox",
+      "Krafton",
+      "育碧",
+      "三七互娱",
+      "世纪华通",
+      "吉比特",
+      "完美世界",
+      "哔哩哔哩",
+      "万代南梦宫",
+      "史克威尔艾尼克斯",
+      "世嘉飒美",
+      "NCSOFT",
+      "Netmarble",
+      "Sea(Garena)",
+      "CD Projekt",
+      "Shift Up",
+      "Kakao Games",
+      "DeNA"
+    ],
+    "build_stdout": "tencent: facts=539 info=77 ok=132 chk=0 err=0\nnetease: facts=428 info=86 ok=126 chk=0 err=0\nsony: facts=496 info=82 ok=158 chk=8 err=0\nnintendo: facts=619 info=75 ok=142 chk=0 err=0\nmicrosoft: facts=178 info=54 ok=45 chk=4 err=0\nea: facts=365 info=67 ok=100 chk=0 err=0\ntaketwo: facts=826 info=87 ok=350 chk=7 err=0\nroblox: facts=1094 info=85 ok=436 chk=4 err=0\nkrafton: facts=575 info=88 ok=269 chk=2 err=0\nubisoft: facts=658 info=86 ok=174 chk=9 err=0\n37: facts=406 info=42 ok=142 chk=1 err=0\ncentury: facts=239 info=23 ok=45 chk=1 err=0\ngbits: facts=164 info=39 ok=19 chk=0 err=0\nperfect: facts=261 info=35 ok=20 chk=1 err=0\nbilibili: facts=296 info=40 ok=23 chk=0 err=0\nbandai: facts=267 info=47 ok=0 chk=0 err=0\nsquare: facts=167 info=40 ok=0 chk=0 err=0\nsegasammy: facts=212 info=40 ok=0 chk=0 err=0\nncsoft: facts=130 info=37 ok=9 chk=0 err=0\nnetmarble: facts=185 info=32 ok=15 chk=0 err=0\nsea: facts=252 info=32 ok=0 chk=0 err=0\ncdprojekt: facts=140 info=29 ok=0 chk=0 err=0\nshiftup: facts=112 info=23 ok=0 chk=0 err=0\nkakaogames: facts=236 info=39 ok=9 chk=10 err=0\ndena: facts=144 info=38 ok=0 chk=0 err=0\nsaved D:\\Claude-Workspace\\Earnings\\work\\hy4_batch\\rollout_all\\_tier2_build\\full_11_plus_tier2.xlsx\n"
+  }
+}

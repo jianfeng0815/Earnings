@@ -1,0 +1,28 @@
+{
+  "slug": "cdprojekt",
+  "quarter": "2024Q4",
+  "facts": 29,
+  "info": 7,
+  "metrics": 42,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2024Q4_presentation_CD Projekt_Presentation.txt"
+  ],
+  "info_files": [
+    "2024Q4_presentation_CD Projekt_Presentation.txt",
+    "2024Q4_transcript_CD Projekt_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 3654,
+      "output_tokens": 27781
+    },
+    "info": {
+      "input_tokens": 6492,
+      "output_tokens": 23051,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

@@ -117,30 +117,63 @@ def fact_rows(slug, quarter, fa, cmap):
             problems.append(f"no locatable citation for {m}/{per}/{f.get('src')}"); continue
         kind = "PIT" if m in pit_ids or (not metrics and PIT_HINT.search(str(m))) else "Q"
         # Delivered contract: raw keeps the source's parentheses, and
-        # parse_raw(raw) * factor == value. HY4's "-digits" is normalized back
-        # to parentheses; the factor's magnitude is the unit scale from HY4,
-        # its sign is derived from whether the economic sign matches the source.
+        # parse_raw(raw) * factor == value. That makes raw's parentheses the
+        # authoritative economic sign: a negative prior comparative must stay
+        # negative no matter which sign HY4 put in its factor (HY4 sometimes
+        # emits factor=-1 alongside "(173)", i.e. a double negation). The
+        # factor's magnitude stays the pinned unit scale; its sign is only
+        # used to reconcile a hyphen "-digits" with the source's parentheses.
         raw = str(f["raw"]).strip().replace("\u2212", "-")
-        if raw.startswith("-"):
+        # Some official tables use a space as the thousands separator and a
+        # leading '-' for negatives ("Income tax 10 450 -2 872"). The sealed
+        # answer writes those digits contiguous ("-2872"), which is already
+        # a literal excerpt of the quote once whitespace is ignored. Keep that
+        # raw form (the delivered contract forbids whitespace in raw) rather
+        # than turning the source's hyphen into invented parentheses.
+        spaced_hyphen = False
+        if raw.startswith("-") and "," not in raw and " " not in raw:
+            d = raw.lstrip("-")
+            spaced = f"{int(d):,}".replace(",", " ") if d.isdigit() else None
+            if spaced and re.search(r"(?<![\d\-])-?\s?" + re.escape(spaced) + r"(?!\d)", str(f.get("quote", ""))):
+                spaced_hyphen = True
+        qnorm = norm_quote(str(f.get("quote", "")))
+        # A hyphen "-digits" in the sealed answer is the same number as the
+        # official table's "(2,872)". Restore the exact source
+        # grouping/sign glyph from the quote, never a guessed format.
+        if raw.startswith("-") and not spaced_hyphen:
             digits = raw.lstrip("-")
             if "," not in digits and "." not in digits:
                 digits = f"{int(digits):,}" if digits.isdigit() else digits
             raw = "(" + digits + ")"
         qnorm = norm_quote(str(f.get("quote", "")))
         if raw and norm_quote(raw) not in qnorm:
-            # The delivered contract checks the literal raw against the quote
-            # (norm() removes whitespace only, not thousands separators). HY4
-            # often emits bare digits where the official table prints commas;
-            # restore the exact grouping from the quote, never a guessed format.
             bare = norm_quote(raw.strip("()"), commas=True).replace("%", "")
-            for mt in re.finditer(r"\(?\d[\d,]*\.?\d*%?\)?", str(f.get("quote", ""))):
-                c = norm_quote(mt.group(), commas=True).strip("()").replace("%", "")
-                if c == bare and norm_quote(mt.group()) != norm_quote(raw):
-                    digits = mt.group().strip("()")
-                    raw = "(" + digits + ")" if raw.startswith("(") else digits
+            for mt in re.finditer(r"-?\s?\(?\d[\d, ]*\.?\d*%?\)?", str(f.get("quote", ""))):
+                c = norm_quote(mt.group(), commas=True).strip("()").replace("%", "").lstrip("-")
+                if c == bare:
+                    hit = mt.group().strip()
+                    paren = raw.startswith("(") or hit.startswith("(")
+                    digits = hit.strip("()").lstrip("-").strip().replace(" ", ",")
+                    raw = ("(" + digits + ")") if paren else digits
                     break
-        pnum = -1 if raw.startswith("(") else 1
-        factor = abs(float(f["factor"])) * (1 if (pnum < 0) == (v < 0) else -1)
+        # When the sealed raw has no negative glyph but its factor is negative,
+        # the official table prints the number in parentheses ("US$(225.3)").
+        # Restore THAT exact source form, not an invented sign: the pinned quote
+        # must literally contain the parenthesized digits.
+        if float(f["factor"]) < 0 and not raw.startswith(("(", "-", "\u25b3")):
+            paren_match = re.search(r"\(" + re.escape(raw) + r"\)", str(f.get("quote", "")))
+            if paren_match: raw = paren_match.group()
+        # '(-32)' is official source notation for a negative number; HY4 may
+        # carry that sign again in a negative factor. Keep the source's own
+        # parentheses as the sign, normalize only the factor's magnitude.
+        # Japanese official tables print negatives with △ (triangle minus)
+        # instead of parentheses. Keep that exact source glyph in raw; the
+        # delivered contract's parse_raw understands it as the negative sign.
+        pnum = -1 if raw.startswith(("(", "-", "\u25b3")) else 1
+        # value comes from P.num, which already multiplies HY4's signed factor;
+        # undo only that factor's sign, so the source's parentheses decide sign.
+        v = abs(v) * pnum
+        factor = abs(float(f["factor"]))
         # A metric's unit may be '%' while the official table prints the number
         # bare under a '%' column header; only append the glyph when the source
         # itself prints it with the number.
@@ -155,7 +188,14 @@ def fact_rows(slug, quarter, fa, cmap):
         row = {"m": m, "q": quarter if per == "current" else prevq, "kind": kind,
                "raw": raw, "factor": factor, "value": v,
                "file": file, "page": page, "quote": f["quote"]}
-        if per == "prior": row["restated_in"] = quarter
+        if per == "prior":
+            # A 2023Q1 report's prior-year comparative is 2022Q1, outside the
+            # workbook window (2023Q1 is the folded YoY base). It has no column
+            # and no original value to restate; dropping it is honest, widening
+            # the window or inventing a 2022 row is not.
+            if row["q"] not in CFG.QS:
+                continue
+            row["restated_in"] = quarter
         out.append(row)
     return out, problems
 
@@ -299,6 +339,11 @@ def emit(slug, quarter, apply=False):
     cf, ci = codes(slug, quarter, "facts"), codes(slug, quarter, "info")
     frows, p1 = fact_rows(slug, quarter, fa, cf)
     irows, p2 = info_rows(slug, quarter, ia, ci)
+    if quarter not in CFG.QMAIN:
+        # The delivered workbook's 2023 columns are the folded YoY base: numbers
+        # only, never 本季要点. Keep the sealed base-year answer as evidence of
+        # coverage; emitting those items would break the workbook contract.
+        irows, p2 = [], []
     for tag, rows in (("facts", frows), ("info", irows)):
         fixed, bad = [], []
         for r in rows:
@@ -325,6 +370,7 @@ def emit(slug, quarter, apply=False):
         P.save(parts / f"facts_{quarter}.json", frows)
         P.save(parts / f"info_{quarter}.json", irows)
         report["applied"] = True
+        if quarter not in CFG.QMAIN: report["base_year_info_sealed"] = True
         P.save(d / "conversion_report.json", report)
     return report
 

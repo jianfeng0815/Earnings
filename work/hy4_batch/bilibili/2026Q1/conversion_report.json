@@ -1,0 +1,31 @@
+{
+  "slug": "bilibili",
+  "quarter": "2026Q1",
+  "facts": 64,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q1_earnings_哔哩哔哩_Financial_Results.txt",
+    "2026Q1_presentation_哔哩哔哩_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q1_earnings_哔哩哔哩_Financial_Results.txt",
+    "2026Q1_presentation_哔哩哔哩_Presentation.txt",
+    "2026Q1_transcript_哔哩哔哩_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 9961,
+      "output_tokens": 34843,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 10389,
+      "output_tokens": 31060,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

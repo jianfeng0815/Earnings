@@ -1,0 +1,421 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "3,355",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Net sales, SEK m  3,355  4,893  22,370"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "4,893",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Net sales, SEK m  3,355  4,893  22,370"
+    },
+    {
+      "m": "other_op_inc",
+      "period": "current",
+      "raw": "90",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Other operating income  6  90  115  8,395"
+    },
+    {
+      "m": "other_op_inc",
+      "period": "prior",
+      "raw": "115",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Other operating income  6  90  115  8,395"
+    },
+    {
+      "m": "goods_resale",
+      "period": "current",
+      "raw": "-1,028",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Goods for resale  -1,028  -998  -6,719"
+    },
+    {
+      "m": "goods_resale",
+      "period": "prior",
+      "raw": "-998",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Goods for resale  -1,028  -998  -6,719"
+    },
+    {
+      "m": "other_ext_exp",
+      "period": "current",
+      "raw": "-776",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Other external expenses  7  -776  -1,280  -5,541"
+    },
+    {
+      "m": "other_ext_exp",
+      "period": "prior",
+      "raw": "-1,280",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Other external expenses  7  -776  -1,280  -5,541"
+    },
+    {
+      "m": "personnel_exp",
+      "period": "current",
+      "raw": "-1,462",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Personnel expenses  8  -1,462  -3,002  -8,362"
+    },
+    {
+      "m": "personnel_exp",
+      "period": "prior",
+      "raw": "-3,002",
+      "factor": -1,
+      "src": "A23",
+      "quote": "Personnel expenses  8  -1,462  -3,002  -8,362"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "983",
+      "factor": 1,
+      "src": "A41",
+      "quote": "Depreciation, amortization and impairment  983  1,312  9,234"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "1,312",
+      "factor": 1,
+      "src": "A41",
+      "quote": "Depreciation, amortization and impairment  983  1,312  9,234"
+    },
+    {
+      "m": "ebit",
+      "period": "current",
+      "raw": "-257",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Operating profit/loss (EBIT)  -257  -1,453  3,535"
+    },
+    {
+      "m": "ebit",
+      "period": "prior",
+      "raw": "-1,453",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Operating profit/loss (EBIT)  -257  -1,453  3,535"
+    },
+    {
+      "m": "adj_ebit",
+      "period": "current",
+      "raw": "75",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Adjusted EBIT, SEK m  75  579  3,344"
+    },
+    {
+      "m": "adj_ebit",
+      "period": "prior",
+      "raw": "579",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Adjusted EBIT, SEK m  75  579  3,344"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "current",
+      "raw": "800",
+      "factor": 1,
+      "src": "A41",
+      "quote": "Adjusted EBITDA  800  1,529  6,754"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "prior",
+      "raw": "1,529",
+      "factor": 1,
+      "src": "A41",
+      "quote": "Adjusted EBITDA  800  1,529  6,754"
+    },
+    {
+      "m": "net_fin",
+      "period": "current",
+      "raw": "-279",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Net financial items  10  -279  -278  -888"
+    },
+    {
+      "m": "net_fin",
+      "period": "prior",
+      "raw": "-278",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Net financial items  10  -279  -278  -888"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "-536",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Profit/loss before tax  -536  -1,731  2,648"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "-1,731",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Profit/loss before tax  -536  -1,731  2,648"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "126",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Income tax  126  -134  -105"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "-134",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Income tax  126  -134  -105"
+    },
+    {
+      "m": "np_cont",
+      "period": "current",
+      "raw": "-410",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Profit for the year continuing operations  -410  -1,865  2,543"
+    },
+    {
+      "m": "np_cont",
+      "period": "prior",
+      "raw": "-1,865",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Profit for the year continuing operations  -410  -1,865  2,543"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "raw": "-410",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Net profit/loss for the period  -410  -2,181  5,963"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "raw": "-2,181",
+      "factor": 1,
+      "src": "A23",
+      "quote": "Net profit/loss for the period  -410  -2,181  5,963"
+    },
+    {
+      "m": "pcc_new",
+      "period": "current",
+      "raw": "83",
+      "factor": 1,
+      "src": "A7",
+      "quote": "New releases sales, SEK m  83  146  2,024"
+    },
+    {
+      "m": "pcc_new",
+      "period": "prior",
+      "raw": "146",
+      "factor": 1,
+      "src": "A7",
+      "quote": "New releases sales, SEK m  83  146  2,024"
+    },
+    {
+      "m": "pcc_catalog",
+      "period": "current",
+      "raw": "1,066",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Back catalog sales 2), SEK m  1,066  1,665  5,869"
+    },
+    {
+      "m": "pcc_catalog",
+      "period": "prior",
+      "raw": "1,665",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Back catalog sales 2), SEK m  1,066  1,665  5,869"
+    },
+    {
+      "m": "pcc_other",
+      "period": "current",
+      "raw": "492",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Other1), SEK m  492  846  2,558"
+    },
+    {
+      "m": "pcc_other",
+      "period": "prior",
+      "raw": "846",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Other1), SEK m  492  846  2,558"
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "7,228",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total headcount  7,228  13,712  9,029"
+    },
+    {
+      "m": "headcount",
+      "period": "prior",
+      "raw": "13,712",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total headcount  7,228  13,712  9,029"
+    },
+    {
+      "m": "game_dev_projects",
+      "period": "current",
+      "raw": "116",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total game development projects  116  127  108"
+    },
+    {
+      "m": "game_dev_projects",
+      "period": "prior",
+      "raw": "127",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total game development projects  116  127  108"
+    },
+    {
+      "m": "capex",
+      "period": "current",
+      "raw": "784",
+      "factor": 1,
+      "src": "A44",
+      "quote": "Total  2,210  4,060  6,995  7,372  1,055  926  920  850  3,751  784"
+    },
+    {
+      "m": "capex",
+      "period": "prior",
+      "raw": "1,055",
+      "factor": 1,
+      "src": "A44",
+      "quote": "Total  2,210  4,060  6,995  7,372  1,055  926  920  850  3,751  784"
+    },
+    {
+      "m": "ocf",
+      "period": "current",
+      "raw": "457",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Cash flow from operating activities, SEK m  457  -362  3,492"
+    },
+    {
+      "m": "ocf",
+      "period": "prior",
+      "raw": "-362",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Cash flow from operating activities, SEK m  457  -362  3,492"
+    },
+    {
+      "m": "net_intang_inv",
+      "period": "current",
+      "raw": "750",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Net investments in intangible assets, SEK m  750  999  3,615"
+    },
+    {
+      "m": "net_intang_inv",
+      "period": "prior",
+      "raw": "999",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Net investments in intangible assets, SEK m  750  999  3,615"
+    },
+    {
+      "m": "fcf_after_wc",
+      "period": "current",
+      "raw": "-223",
+      "factor": 1,
+      "src": "A42",
+      "quote": "Free cash flow after working capital  -223  -120  1,351"
+    },
+    {
+      "m": "fcf_after_wc",
+      "period": "prior",
+      "raw": "-120",
+      "factor": 1,
+      "src": "A42",
+      "quote": "Free cash flow after working capital  -223  -120  1,351"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "6,879",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Cash  6,879  3,221"
+    },
+    {
+      "m": "cash",
+      "period": "prior",
+      "raw": "3,221",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Cash  6,879  3,221"
+    },
+    {
+      "m": "net_cash",
+      "period": "current",
+      "raw": "4,926",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Net Debt (-) / Net Cash (+)  4,926  -14,275"
+    },
+    {
+      "m": "net_cash",
+      "period": "prior",
+      "raw": "-14,275",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Net Debt (-) / Net Cash (+)  4,926  -14,275"
+    }
+  ],
+  "missing": [
+    "cash_ebit",
+    "fe_rev",
+    "fe_pd_rev",
+    "fe_lic_rev",
+    "emb_rev",
+    "emb_pcc_rev",
+    "emb_mob_rev",
+    "emb_es_rev",
+    "emb_oth_rev",
+    "fe_cash_ebit",
+    "fe_adj_ebit",
+    "emb_cash_ebit",
+    "emb_adj_ebit",
+    "pd_catalog",
+    "pd_other"
+  ]
+}

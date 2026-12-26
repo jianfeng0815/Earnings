@@ -318,5 +318,37 @@
     "section": "股本",
     "calc": null,
     "source": "A2: 期中平均株式数（中間期）  2027年３月期中間期  641,443,176株"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "销售额同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev"
+    }
+  },
+  {
+    "id": "gm",
+    "label": "毛利率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "gross_profit",
+      "den": "rev"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op",
+      "den": "rev"
+    }
   }
 ]

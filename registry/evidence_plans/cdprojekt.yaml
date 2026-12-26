@@ -828,3 +828,78 @@ quarters:
       system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
       variant: batch_info_final
       generated_by: tools/hy4_plan.py auto
+  2023Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 1
+        - 4
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 27
+        - 29
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 51
+        - 53
+        - 61
+        - 62
+        - 64
+        - 65
+        - 90
+        - 91
+        - 118
+        - 130
+      input_sha256: 3fedc31d74061a87c2fade94580c6554d55c37cc1dd14a1e4a44c73a56bce5da
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      variant: batch_facts_final
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2023Q1_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 10
+        - 11
+        - 19
+        - 51
+        - 52
+        - 53
+        - 54
+        - 55
+        - 59
+        - 61
+        - 64
+        - 75
+        - 84
+        - 89
+        - 112
+        - 134
+        - 136
+        - 141
+      - cat: transcript
+        stem: 2023Q1_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 148
+          - 163
+        - - 171
+          - 213
+        - - 235
+          - 257
+      input_sha256: ba55d7eaf6cda0aa373ed29a2d0f4002cbb2eb261d1a6fcc9ea68d859fea7e15
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

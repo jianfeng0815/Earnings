@@ -1,0 +1,326 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "350,569",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Net sales  350,569  322,316"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "196,769",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Cost of sales  196,769  173,508"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "153,799",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Gross profit  153,799  148,807"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "98,641",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Selling, general and administrative expenses  98,641  105,101"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "55,158",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Operating income  55,158  43,706"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "57,364",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Ordinary income  57,364  49,410"
+    },
+    {
+      "m": "extra_loss",
+      "period": "prior",
+      "raw": "11,718",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Total extraordinary losses  11,718  7,490"
+    },
+    {
+      "m": "pretax_income",
+      "period": "prior",
+      "raw": "46,119",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Income before income taxes  46,119  51,101"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "10,502",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Total income taxes  10,502  9,339"
+    },
+    {
+      "m": "net_income_parent",
+      "period": "prior",
+      "raw": "35,587",
+      "factor": 1,
+      "src": "A11",
+      "quote": "Profit attributable to owners of parent  35,587  41,756"
+    },
+    {
+      "m": "adj_ebitda",
+      "period": "prior",
+      "raw": "54,826",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA※1  54,826  54,518  (307)  (0.6)"
+    },
+    {
+      "m": "comp_income",
+      "period": "prior",
+      "raw": "40,426",
+      "factor": 1,
+      "src": "A1",
+      "quote": "(Note) Comprehensive income\n  Nine months ended December 31, 2024  : ¥44,568 million  (10.2%)\n  Nine months ended December 31, 2023  : ¥40,426 million  ( - %)"
+    },
+    {
+      "m": "ec_rev",
+      "period": "prior",
+      "raw": "220,903",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total net sales  220,903  239,050  18,147  8.2"
+    },
+    {
+      "m": "ec_ord_income",
+      "period": "prior",
+      "raw": "19,904",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Ordinary income  19,904  37,564  17,659  88.7"
+    },
+    {
+      "m": "ec_adj_ebitda",
+      "period": "prior",
+      "raw": "14,542",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Adjusted EBITDA  14,542  40,505  25,963  178.5"
+    },
+    {
+      "m": "pp_rev",
+      "period": "prior",
+      "raw": "118,904",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Total net sales  118,904  76,522  (42,381)  (35.6)"
+    },
+    {
+      "m": "pp_ord_income",
+      "period": "prior",
+      "raw": "46,162",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Ordinary income  46,162  19,756  (26,405)  (57.2)"
+    },
+    {
+      "m": "pp_adj_ebitda",
+      "period": "prior",
+      "raw": "48,101",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Adjusted EBITDA  48,101  22,279  (25,822)  (53.7)"
+    },
+    {
+      "m": "gm_rev",
+      "period": "prior",
+      "raw": "1,012",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Total net sales  1,012  3,118  2,106  208.1"
+    },
+    {
+      "m": "gm_ord_income",
+      "period": "prior",
+      "raw": "(116)",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Ordinary income  (116)  954  1,071  -"
+    },
+    {
+      "m": "gm_adj_ebitda",
+      "period": "prior",
+      "raw": "(155)",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Adjusted EBITDA  (155)  44  199  -"
+    },
+    {
+      "m": "consumer_rev",
+      "period": "prior",
+      "raw": "149.1",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Consumer  149.1  224.0  164.8  235.0  216.5"
+    },
+    {
+      "m": "animation_rev",
+      "period": "prior",
+      "raw": "17.3",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Animation  17.3  23.9  18.8  23.5  28.0"
+    },
+    {
+      "m": "amtoy_rev",
+      "period": "prior",
+      "raw": "54.0",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "AM* & TOY  54.0  71.8  54.8  76.5  75.5"
+    },
+    {
+      "m": "fullgame_rev",
+      "period": "prior",
+      "raw": "53.2",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Full Game Sales  53.2  88.1  59.2  93.0  77.4"
+    },
+    {
+      "m": "f2p_rev",
+      "period": "prior",
+      "raw": "40.1",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "F2P Sales  40.1  53.9  34.7  56.9  46.5"
+    },
+    {
+      "m": "pachislot_rev",
+      "period": "prior",
+      "raw": "81.3",
+      "factor": 1000,
+      "src": "B22",
+      "quote": "Pachislot  81.3  88.7  35.1  49.6  41.1"
+    },
+    {
+      "m": "pachinko_rev",
+      "period": "prior",
+      "raw": "30.6",
+      "factor": 1000,
+      "src": "B22",
+      "quote": "Pachinko  30.6  35.5  33.6  46.4  44.3"
+    },
+    {
+      "m": "fullgame_units",
+      "period": "prior",
+      "raw": "19,100",
+      "factor": 1,
+      "src": "B12",
+      "quote": "Full Game Unit Sales (Thousand)  19,100  27,890  24,810  29,670  31,150"
+    },
+    {
+      "m": "pachislot_units",
+      "period": "prior",
+      "raw": "163,698",
+      "factor": 1,
+      "src": "B22",
+      "quote": "Unit Sales (units)  163,698  180,090  73,437  107,000  86,000"
+    },
+    {
+      "m": "pachinko_units",
+      "period": "prior",
+      "raw": "74,681",
+      "factor": 1,
+      "src": "B22",
+      "quote": "Unit Sales (units)  74,681  88,236  74,040  115,000  97,000"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "645,673",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Total assets as of the end of the nine months ended December 31, 2024 decreased by ¥8,321 million from the end of\n the prior fiscal year to ¥645,673 million."
+    },
+    {
+      "m": "total_liabilities",
+      "period": "current",
+      "raw": "262,588",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Total liabilities as of the end of the nine months ended December 31, 2024 decreased by ¥33,703 million from the\n end of the prior fiscal year to ¥262,588 million."
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "383,084",
+      "factor": 1,
+      "src": "A7",
+      "quote": "Net assets as of the end of the nine months ended December 31, 2024 increased by ¥25,382 million from the end\n of the prior fiscal year to ¥383,084 million."
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "59.3%",
+      "factor": 1,
+      "src": "A7",
+      "quote": "The equity ratio at the end of the nine months ended December 31, 2024 increased by 4.7 percentage points from\n the end of the prior fiscal year to 59.3%."
+    },
+    {
+      "m": "current_ratio",
+      "period": "current",
+      "raw": "370.6%",
+      "factor": 1,
+      "src": "A7",
+      "quote": "The current ratio at the end of the nine months ended December 31, 2024 increased by 79.1 percentage points from\n the end of the prior fiscal year to 370.6%."
+    }
+  ],
+  "missing": [
+    "rev",
+    "cogs",
+    "gross_profit",
+    "sga",
+    "op_income",
+    "ordinary_income",
+    "extra_loss",
+    "pretax_income",
+    "income_tax",
+    "net_income_parent",
+    "adj_ebitda",
+    "comp_income",
+    "ec_rev",
+    "ec_ord_income",
+    "ec_adj_ebitda",
+    "pp_rev",
+    "pp_ord_income",
+    "pp_adj_ebitda",
+    "gm_rev",
+    "gm_ord_income",
+    "gm_adj_ebitda",
+    "consumer_rev",
+    "animation_rev",
+    "amtoy_rev",
+    "fullgame_rev",
+    "f2p_rev",
+    "pachislot_rev",
+    "pachinko_rev",
+    "fullgame_units",
+    "pachislot_units",
+    "pachinko_units",
+    "employees"
+  ]
+}

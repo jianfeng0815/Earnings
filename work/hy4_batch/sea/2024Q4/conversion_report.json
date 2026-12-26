@@ -1,0 +1,29 @@
+{
+  "slug": "sea",
+  "quarter": "2024Q4",
+  "facts": 51,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2024Q4_earnings_Sea_SEC_6K_ex99-1.txt"
+  ],
+  "info_files": [
+    "2024Q4_earnings_Sea_20F.txt",
+    "2024Q4_transcript_Sea_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 16376,
+      "output_tokens": 32801,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 9983,
+      "output_tokens": 25342,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}
