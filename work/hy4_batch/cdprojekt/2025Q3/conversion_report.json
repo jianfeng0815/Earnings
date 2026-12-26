@@ -1,13 +1,11 @@
 {
   "slug": "cdprojekt",
   "quarter": "2025Q3",
-  "facts": 32,
+  "facts": 33,
   "info": 8,
   "metrics": 42,
   "auto_metrics": false,
-  "problems": [
-    "quote not locatable in text cache: 2025Q3_presentation_CD Projekt_Presentation.txt p13 Total cash flow from “ongoing business” during Q3 2025: +221 022k PLN"
-  ],
+  "problems": [],
   "fact_files": [
     "2025Q3_presentation_CD Projekt_Presentation.txt"
   ],
@@ -17,7 +15,7 @@
   "usage": {
     "facts": {
       "input_tokens": 4202,
-      "output_tokens": 26485,
+      "output_tokens": 24736,
       "cache_read_input_tokens": 512
     },
     "info": {
@@ -25,5 +23,6 @@
       "output_tokens": 34418,
       "cache_read_input_tokens": 640
     }
-  }
+  },
+  "applied": true
 }

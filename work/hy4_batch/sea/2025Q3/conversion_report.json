@@ -1,0 +1,31 @@
+{
+  "slug": "sea",
+  "quarter": "2025Q3",
+  "facts": 76,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q3_earnings_Sea_SEC_6K_ex99-1.txt",
+    "2025Q3_presentation_Sea_Presentation.txt",
+    "2025Q3_presentation_Sea_Presentation_2.txt"
+  ],
+  "info_files": [
+    "2025Q3_earnings_Sea_SEC_6K_ex99-1.txt",
+    "2025Q3_presentation_Sea_Presentation.txt",
+    "2025Q3_transcript_Sea_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 14677,
+      "output_tokens": 38491,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 13631,
+      "output_tokens": 34556
+    }
+  },
+  "applied": true
+}

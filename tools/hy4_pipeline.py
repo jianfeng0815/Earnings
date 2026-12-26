@@ -73,7 +73,13 @@ def read(f):
 
 
 def norm(x):
-    return re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
+    # PDF font ligatures are single glyphs in the textify cache ("ﬂow" vs
+    # "flow"). Normalize them before any quote comparison; the printed text,
+    # page and document are unchanged, only the font's encoding is.
+    x = re.sub(r"[\ufb00-\ufb06]", lambda m: {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl",
+                                               "\ufb03": "ffi", "\ufb04": "ffl", "\ufb05": "st",
+                                               "\ufb06": "st"}[m.group()], str(x))
+    return re.sub(r"\s+", "", x).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
 
 
 def num(f):

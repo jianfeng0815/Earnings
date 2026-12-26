@@ -33,3 +33,8 @@ DONE segasammy_2025Q3_info {'usage': {'input_tokens': 8619, 'output_tokens': 286
 [14/56] segasammy 2025Q3 info ok 
 DONE ncsoft_2025Q3_facts {'usage': {'input_tokens': 3894, 'output_tokens': 28977}, 'quote_failures': 0, 'items': 26}
 [15/56] ncsoft 2025Q3 facts ok 
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4722, 'output_tokens': 36942, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 8}
+DONE netmarble_2025Q3_facts {'usage': {'input_tokens': 3863, 'output_tokens': 35282, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 41}
+[16/56] netmarble 2025Q3 facts ok 
+DONE netmarble_2025Q3_info {'usage': {'input_tokens': 5442, 'output_tokens': 25016, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[17/56] netmarble 2025Q3 info ok 
