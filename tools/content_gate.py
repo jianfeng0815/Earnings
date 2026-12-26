@@ -44,7 +44,9 @@ GAME_ANCHOR = re.compile(
     r"公测|CBT|测试|版号|联动|版本|资料片|扩展包|预约|下载|"
     r"DAU|MAU|MPU|流水|销量|玩家|copies|units|bookings|"
     r"付费用户|活跃用户|Pipeline|IP|Steam|PlayStation|Xbox|Nintendo|Switch|"
-    r"iOS|Android|PC/|콘솔|게임", re.I)
+    r"iOS|Android|PC/|콘솔|게임|Mobile game|PC online|"
+    r"发布|发行|推出|同步|多平台|游艺机|pachislot|pachinko|"
+    r"份|套|台|标题组合|工作室|开发资源|作品|项目", re.I)
 
 # Strong game-specific anchors: these may legitimately mention a financial
 # line as the *causation* of a product KPI move (not as the point itself).
