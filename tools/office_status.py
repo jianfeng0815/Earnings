@@ -188,6 +188,21 @@ def build():
             "idle_min": round((now - p.stat().st_mtime) / 60, 1),
         }
 
+    # Recent work is assigned to desks by stage, so the office can show who is
+    # busy and what each desk last touched. Rows ordered by most recent file mtime.
+    recent_work = [
+        {
+            "company_quarter": r["company_quarter"],
+            "slug": r["slug"],
+            "quarter": r["quarter"],
+            "stage": r["stage"],
+            "age_min": r["age_min"],
+            "blockers": r["blockers"],
+        }
+        for r in sorted(rows, key=lambda x: (x["age_min"] if x["age_min"] is not None
+                                             else 10 ** 9, x["company_quarter"]))[:24]
+    ]
+
     return {
         "generated_at": time.strftime("%Y-%m-%d %H:%M"),
         "total": len(rows),
@@ -203,6 +218,8 @@ def build():
             "quarters": dict(collections.Counter(r["quarter"] for r in recent)),
         },
         "active": [r["company_quarter"] for r in sorted(active, key=lambda x: x["age_min"] or 0)],
+        "recent_work": recent_work,
+        "idle_min": min((v["idle_min"] for v in logs.values()), default=None),
         "logs": logs,
         "company_stages": {k: dict(sorted(v.items())) for k, v in sorted(companies.items())},
         "delivered_tier1": DELIVERED_TIER1,

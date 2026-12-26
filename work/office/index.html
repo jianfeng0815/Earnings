@@ -73,12 +73,12 @@ input{flex:1;min-width:130px}
 <div class="wrap">
 <h2 class="sr-only">等距立体办公室：六张工位、实时任务进度、事件流和公司季度明细</h2>
 <div class="head">
-  <div><h1>Agent Office · 等距办公室</h1><p class="sub">46 家游戏公司财报 → Excel｜点工位看在忙什么，拖动画面、左右方向键换楼层｜<span id="stamp">连接中…</span></p></div>
+  <div><h1>Agent Office · 等距办公室</h1><p class="sub">46 家游戏公司财报 → Excel｜看每张桌子在干嘛，点卡片看这摊活｜<span id="stamp">连接中…</span></p></div>
   <div class="head-actions"><span class="live"><span class="dot" id="dot"></span><span id="live-text">实时</span></span><button id="pause" aria-pressed="false" type="button">暂停</button><button id="motion" aria-pressed="false" type="button">动画</button></div>
 </div>
 
 <div class="bezel">
-  <canvas id="scene" width="960" height="600" role="img" aria-label="等距立体办公室动画：六个工位上的 agent 正在处理财报任务，颜色表示进度"></canvas>
+  <canvas id="scene" width="960" height="620" role="img" aria-label="等距立体办公室动画：六个工位上的 agent 正在处理财报任务，颜色表示进度"></canvas>
   <div class="player">
     <button id="play" type="button" aria-label="播放或暂停">▶</button>
     <div class="track"><i id="trackfill"></i></div>
@@ -116,25 +116,24 @@ input{flex:1;min-width:130px}
     <tbody id="tbody"></tbody>
   </table></div>
 </section>
-<p class="foot">每 5 秒自动重新读一遍工作区里的文件，画面上的数字和进度都是真的，没有编的。点某个工位，下面会只显示它负责的活；拖动画面可以挪位置，左右方向键或画面上方箭头换楼层，右下角调远近。</p>
+<p class="foot">每 5 秒自动重新读一遍工作区里的文件：每张桌子的「在干 / 刚干过 / 闲着」由文件最后改动时间和当前在跑的活判断，桌面上的名字是它正在处理或刚处理完的公司季度，手上有多少份、卡在哪也都是从文件算出来的。点卡片，下面会只显示这摊活。</p>
 </div>
 <script>
-const W=960,H=600,S=2;
+const W=960,H=620;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const C={
  bg:'#1c1a2e',bg2:'#25223d',vignette:'#141323',
- floor:'#565272',floorHi:'#676384',grid:'#46415f',edge:'#302c48',edgeHi:'#7b749c',
- wall:'#44405f',wallDark:'#383550',wallEdge:'#8f87b7',wallTrim:'#6a6390',
+ floor:'#565272',floorHi:'#676384',edge:'#302c48',
+ wall:'#44405f',wallDark:'#383550',wallEdge:'#8f87b7',
  frame:'#7e77a5',frameDark:'#4f4a70',glass:'#3a3659',
- desk:'#9c99b4',deskTop:'#c8c5d8',deskSide:'#74718e',deskDark:'#5d5a77',divider:'#d3d0e0',
- screen:'#262440',screenEdge:'#4e4a6e',glow:'#7f7de0',
+ deskTop:'#c8c5d8',deskSide:'#8a86a5',deskFront:'#6e6a8b',divider:'#d3d0e0',
+ screen:'#262440',screenEdge:'#4e4a6e',
  paper:'#eee8d6',paperLine:'#a8a294',
- chair:'#615d80',chairHi:'#837ea4',
- plantPot:'#8c6384',plantDark:'#6a4a67',leaf:'#63bf83',leafHi:'#8ad9a3',leafDark:'#3f8c67',
- skin:'#f0bd8d',skin2:'#c98a5f',hair:'#2d2636',hair2:'#4a3340',hair3:'#7d4a34',
- ink:'#f5f1ff',dim:'#b6b0d0',nameBg:'#232038',nameHi:'#3a3554',
- yellow:'#f2c66d',coral:'#ef7a6b',mint:'#70d3a6',blue:'#7fa9e8',pink:'#e37fa6',violet:'#a884dd',
+ chair:'#575376',plantPot:'#8c6384',leaf:'#63bf83',leafHi:'#8ad9a3',
+ skin:'#f0bd8d',ink:'#f5f1ff',dim:'#b6b0d0',
+ card:'#252141',cardEdge:'#4b466b',nameBg:'#232038',
+ yellow:'#f2c66d',coral:'#ef7a6b',mint:'#70d3a6',blue:'#7fa9e8',
 };
 const STAGES=[
  {id:0,name:'还没开始',color:'#8b85a6'},
@@ -144,42 +143,39 @@ const STAGES=[
  {id:4,name:'核对通过',color:'#70d3a6'},
  {id:5,name:'整理完成',color:'#ef7a6b'},
 ];
-const SHIRTS=['#5bbd9c','#e5a15e','#7d8ee3','#d36a78','#68b0d8','#b27fd0','#8fc06a','#e3c05b'];
-// u,v are floor coordinates in [-1,1]. Back corner = (u=-1,v=-1), front corner = (1,1).
+// One floor, six real desks. stageIds are the stages each desk owns.
 const DESKS=[
- {role:'管事的',agent:'Opus',hint:'定规矩、分工、派活',stageIds:[],u:-.58,v:-.60,shirt:'#5bbd9c',name:'总控',speech:'按手册派活'},
- {role:'找材料',agent:'textify / hy4_plan',hint:'找官网原文，记下该看哪页',stageIds:[1],u:.04,v:-.62,shirt:'#e5a15e',name:'找材料',speech:'记下证据页了'},
- {role:'抄数',agent:'4 路并发',hint:'一路抄数字，一路抄产品消息',stageIds:[2],u:.60,v:-.24,shirt:'#d36a78',name:'抄数',speech:'正在读当季原文'},
- {role:'核对',agent:'hy4_verify',hint:'逐条核引文和数字，不抽查',stageIds:[3,4],u:-.60,v:-.04,shirt:'#b27fd0',name:'核对',speech:'一条条核对'},
- {role:'整理成表',agent:'hy4_to_parts / build_model',hint:'整理成 Excel 能用的文件并比对',stageIds:[5],u:-.06,v:.02,shirt:'#68b0d8',name:'整理',speech:'整理好入库了'},
- {role:'你拍板',agent:'已认可的 11 家',hint:'看内容好坏，决定能不能发布',stageIds:[],u:.60,v:.60,shirt:'#8fc06a',name:'你',speech:'宁缺勿错'},
+ {role:'管事的',tool:'Opus',hint:'定规矩、分工、派活',stageIds:[],u:-.62,v:-.55,shirt:'#5bbd9c',work:'安排谁干哪份活'},
+ {role:'找材料',tool:'textify / hy4_plan',hint:'找官网原文，记下该看哪页',stageIds:[1],u:.04,v:-.62,shirt:'#e5a15e',work:'找官网原文'},
+ {role:'抄数',tool:'4 路并发',hint:'一路抄数字，一路抄产品消息',stageIds:[2],u:.62,v:-.24,shirt:'#d36a78',work:'读原文、抄数字和要点'},
+ {role:'核对',tool:'hy4_verify',hint:'逐条核引文和数字，不抽查',stageIds:[3,4],u:-.62,v:-.04,shirt:'#b27fd0',work:'一条条核对引文和数字'},
+ {role:'整理成表',tool:'hy4_to_parts / build_model',hint:'整理成 Excel 能用的文件并比对',stageIds:[5],u:-.04,v:.02,shirt:'#68b0d8',work:'整理文件、比对表格'},
+ {role:'你拍板',tool:'已认可的 11 家',hint:'看内容好坏，决定能不能发布',stageIds:[],u:.62,v:.60,shirt:'#8fc06a',work:'看内容、决定发布'},
 ];
 const STATIONS=[
- {u:-.34,v:-.30,desk:0},{u:.34,v:-.30,desk:1},{u:-.34,v:.30,desk:3},{u:.34,v:.30,desk:4},
- {u:-.72,v:.54,desk:5},{u:.72,v:-.54,desk:2},
+ {u:-.34,v:-.32,desk:0},{u:.34,v:-.32,desk:1},{u:.72,v:-.54,desk:2},
+ {u:-.34,v:.32,desk:3},{u:.34,v:.32,desk:4},{u:-.72,v:.56,desk:5},
 ];
-const NAMES=['Felix','Alex','Owen','Iris','Lewis','Aria'];
+const DESK_OF_STAGE={1:1,2:2,3:3,4:3,5:4};
 let DATA=null,EVENTS=[],selected=-1,playing=true,animated=true,t=0,last=0,speed=1,hover=-1,feedSig='';
-let zoom=1,panX=0,panY=0,dragging=false,dragX=0,dragY=0,floorIdx=0;
-const FLOORS=3;
+let zoom=1,panX=0,panY=0,dragging=false,dragX=0,dragY=0,dragStart=[0,0];
 const cv=$('#scene'),ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;
 function fpath(pts,fill,stroke,lw){ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();
  if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||2;ctx.stroke()}}
 function text(s,x,y,size,color,align,weight){ctx.fillStyle=color;ctx.font=`${weight||400} ${size}px system-ui,"Microsoft YaHei",sans-serif`;ctx.textAlign=align||'left';ctx.textBaseline='alphabetic';ctx.fillText(s,x,y)}
 function fitText(s,maxW,size,weight){ctx.font=`${weight||400} ${size}px system-ui,"Microsoft YaHei",sans-serif`;
  if(ctx.measureText(s).width<=maxW)return s;let out=s;while(out.length>1&&ctx.measureText(out+'…').width>maxW)out=out.slice(0,-1);return out+'…'}
-function view(){return{cx:480+panX,cy:326+panY,ax:300*zoom,ay:146*zoom,wh:206*zoom,dep:48*zoom}}
+function view(){return{cx:480+panX,cy:344+panY,ax:300*zoom,ay:146*zoom,wh:206*zoom,dep:48*zoom}}
 function proj(u,v){const q=view();return[q.cx+(u+v)*q.ax,q.cy+(v-u)*q.ay]}
-function projZ(u,v,z){const p=proj(u,v);return[p[0],p[1]-z*(qz())]}
-function qz(){return zoom}
-function snap(v){return Math.round(v/S)*S}
+function pz(u,v,z){const p=proj(u,v);return[p[0],p[1]-z*zoom]}
+function snap(v){return Math.round(v/2)*2}
 function box(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(snap(x),snap(y),snap(w),snap(h))}
+function roundRect(x,y,w,h,r,fill,stroke){ctx.beginPath();ctx.roundRect(x,y,w,h,r);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1.5;ctx.stroke()}}
 
 function background(){
  const g=ctx.createRadialGradient(480,300,120,480,300,580);
  g.addColorStop(0,'#383257');g.addColorStop(.45,C.bg2);g.addColorStop(1,C.vignette);
  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- // soft drifting light bloom
  if(animated&&playing){const bx=300+Math.sin(t/2400)*70,by=210+Math.cos(t/3100)*30;
   const b=ctx.createRadialGradient(bx,by,0,bx,by,220);b.addColorStop(0,'rgba(157,113,196,.13)');b.addColorStop(1,'rgba(157,113,196,0)');
   ctx.fillStyle=b;ctx.fillRect(bx-220,by-220,440,440)}
@@ -190,230 +186,207 @@ function sky(x1,y1,x2,y2,seed){
  const sky=ctx.createLinearGradient(0,y1-150,0,y2);
  sky.addColorStop(0,'#362f5c');sky.addColorStop(.45,'#6a4a82');sky.addColorStop(.72,'#ad6a8d');sky.addColorStop(1,'#e59277');
  ctx.save();fpath([[x1,y1],[x2,y2],[x2,y2-142],[x1,y1-142]]);ctx.clip();
- ctx.save();fpath([[x1,y1],[x2,y2],[x2,y2-142],[x1,y1-142]]);ctx.clip();
  ctx.fillStyle=sky;ctx.fillRect(Math.min(x1,x2),Math.min(y1,y2)-150,Math.abs(x2-x1)+4,240);ctx.restore();
- for(let i=0;i<22;i++){const px=(i*47+seed*13)%Math.abs(x2-x1),xx=Math.min(x1,x2)+px;
-  ctx.fillStyle=i%3?'rgba(255,224,190,.3)':'rgba(255,235,205,.5)';ctx.fillRect(xx,y1-100+(i%5)*14,2,2)}
- // distant city silhouette following the wall line
- ctx.fillStyle='#2c2749';
- for(let i=0;i<34;i++){const px=(i*24+seed*7)%Math.abs(x2-x1);const slope=(px/Math.abs(x2-x1))*(y2-y1);
-  const base=y1-142+slope+142,h=14+((i*13+seed)%34);ctx.fillRect(Math.min(x1,x2)+px,base-h,18,h)}
- ctx.restore();
 }
-function windows(seed){
+function windows(){
  const q=view(),dep=q.dep,wh=q.wh;
  const wall=(a,b,wob,wot)=>{
   const [ax,ay]=proj(...a),[bx,by]=proj(...b);
   fpath([[ax,ay],[bx,by],[bx,by-wh-dep],[ax,ay-wh-dep]],wob);
-  fpath([[ax,ay-wh],[bx,by-wh],[bx,by-wh-dep],[ax,ay-wh-dep]],wot, C.wallEdge,2);
+  fpath([[ax,ay-wh],[bx,by-wh],[bx,by-wh-dep],[ax,ay-wh-dep]],wot,C.wallEdge,2);
   fpath([[ax,ay],[bx,by],[bx,by-wh-dep],[ax,ay-wh-dep]],null,C.frame,3);
   const dx=(bx-ax)/7,dy=(by-ay)/7,n=7;
   for(let i=0;i<n;i++){
    const gx=ax+dx*(i+.12),gy=ay+dy*(i+.12),gx2=ax+dx*(i+.88),gy2=ay+dy*(i+.88);
    const top=wh-dep-16,bot=24;
-   fpath([[gx,gy-bot],[gx2,gy2-bot],[gx2,gy2-top],[gx,gx*0+gy-top]],'#2a2647',C.frameDark,2);
-   fpath([[gx+2,gy-bot-2],[gx2-2,gy2-bot-2],[gx2-2,gy2-top+2],[gx+2,gy-top+2]],C.glass);
-   ctx.save();fpath([[gx+2,gy-bot-2],[gx2-2,gy2-bot-2],[gx2-2,gy2-top+2],[gx+2,gy-top+2]]);ctx.clip();
-   sky(gx+3,gy-bot-3,gx2-3,gy2-bot-3,seed+i);ctx.restore();
-   fpath([[gx+3,gy-bot-3],[gx2-3,gy2-bot-3],[gx2-3,gy2-top+2],[gx+3,gy-top+2]],null,'rgba(165,153,214,.5)',1);
+   const quad=[[gx+2,gy-bot-2],[gx2-2,gy2-bot-2],[gx2-2,gy2-top+2],[gx+2,gy-top+2]];
+   fpath(quad,C.glass);ctx.save();fpath(quad);ctx.clip();sky(gx+3,gy-bot-3,gx2-3,gy2-bot-3,i);ctx.restore();
+   fpath(quad,null,'rgba(165,153,214,.5)',1);
    const mx=(gx+gx2)/2;fpath([[mx,gy-bot],[mx,gy2-bot],[mx,gy2-top],[mx,gy-top]],null,C.frameDark,2);
   }
  };
  wall([-1,-1],[1,-1],C.wall,C.wallDark);
  wall([-1,-1],[-1,1],C.wallDark,'#312d4b');
- // corner pillar
  const [cx,cy]=proj(-1,-1);
  fpath([[cx-5,cy],[cx+5,cy],[cx+5,cy-q.wh-q.dep],[cx-5,cy-q.wh-q.dep]],C.frameDark,C.wallEdge,2);
 }
 function floorPlate(){
- const q=view(),a=proj(-1,-1),b=proj(1,-1),c=proj(1,1),d=proj(-1,1);
- const skirt=22*zoom;
+ const a=proj(-1,-1),b=proj(1,-1),c=proj(1,1),d=proj(-1,1),skirt=22*zoom;
  fpath([[a[0],a[1]],[b[0],b[1]],[b[0],b[1]+skirt],[c[0],c[1]+skirt],[d[0],d[1]+skirt],[d[0],d[1]]],C.edge,C.wallEdge,2);
  fpath([[b[0],b[1]],[c[0],c[1]],[c[0],c[1]+skirt],[b[0],b[1]+skirt]],'#3b3757');
  fpath([[c[0],c[1]],[d[0],d[1]],[d[0],d[1]+skirt],[c[0],c[1]+skirt]],'#322e4b');
  fpath([a,b,c,d],C.floor,C.wallEdge,3);
- // floor tiles
  ctx.save();fpath([a,b,c,d]);ctx.clip();
- for(let i=-10;i<=10;i+=.25){
-  const p1=proj(i,-1),p2=proj(i,1),p3=proj(-1,i),p4=proj(1,i);
+ for(let i=-10;i<=10;i+=.25){const p1=proj(i,-1),p2=proj(i,1),p3=proj(-1,i),p4=proj(1,i);
   fpath([[p1[0],p1[1]],[p2[0],p2[1]]],null,'rgba(255,255,255,.035)',1);
-  fpath([[p3[0],p3[1]],[p4[0],p4[1]]],null,'rgba(255,255,255,.035)',1);
- }
+  fpath([[p3[0],p3[1]],[p4[0],p4[1]]],null,'rgba(255,255,255,.035)',1)}
  const sheen=ctx.createLinearGradient(a[0],a[1],c[0],c[1]);
  sheen.addColorStop(0,'rgba(255,255,255,.05)');sheen.addColorStop(.5,'rgba(255,255,255,0)');sheen.addColorStop(1,'rgba(0,0,0,.12)');
  ctx.fillStyle=sheen;ctx.fillRect(0,0,W,H);ctx.restore();
 }
 function cuboid(cu,cv,du,dv,z,h,top,left,right,edge){
- const p=(u,v,zz)=>{const q=proj(u,v);return[q[0],q[1]-zz*qz()]};
+ const p=(u,v,zz)=>pz(u,v,zz);
  const A=p(cu-du,cv-dv,z+h),B=p(cu+du,cv-dv,z+h),D=p(cu+du,cv+dv,z+h),E=p(cu-du,cv+dv,z+h);
  const a=p(cu-du,cv-dv,z),b=p(cu+du,cv-dv,z),d=p(cu+du,cv+dv,z),e=p(cu-du,cv+dv,z);
  fpath([a,b,B,A],left,edge,1);fpath([b,d,D,B],right,edge,1);fpath([A,B,D,E],top,edge,1.5);
- return{A,B,D,E};
 }
-function deskUnit(u,v,rot,shirt,accent,active,i){
- const s=zoom;
- // chair back, behind the desk from camera
- cuboid(u,v,.105,.105,0,16,'#575376','#6f6a94','#4b476b','#221f39');
- // desk body
- cuboid(u,v,.20,.15,0,30,C.deskTop,'#8a86a5','#6e6a8b','#27233e');
- // divider partitions (back two sides of the desk)
- const p=(x,y,z)=>{const q=proj(x,y);return[q[0],q[1]-z*s]};
+function agent(x,y,shirt,accent,i,busy){
+ const s=zoom,bob=animated&&playing?Math.sin(t/420+i*1.7)*1.5*s:0;y+=bob;
+ fpath([[x-9*s,y-20*s],[x+9*s,y-20*s],[x+11*s,y+3*s],[x-11*s,y+3*s]],shirt,'#2c2743',1.5);
+ box(x-13*s,y-16*s,4*s,13*s,shirt);box(x+9*s,y-16*s,4*s,13*s,shirt);
+ box(x-6*s,y-31*s,12*s,12*s,C.skin);
+ fpath([[x-7*s,y-33*s],[x+7*s,y-33*s],[x+6*s,y-40*s],[x-6*s,y-40*s]],i%2?'#4a3340':'#2d2636','#2c2743',1);
+ box(x-7*s,y-34*s,3*s,7*s,'#2d2636');
+ box(x-4*s,y-27*s,2*s,2*s,'#2c2743');box(x+2*s,y-27*s,2*s,2*s,'#2c2743');
+ if(busy){ctx.strokeStyle=accent;ctx.lineWidth=2*s;ctx.beginPath();ctx.arc(x,y-31*s,8*s,Math.PI,0);ctx.stroke();
+  box(x-9*s,y-32*s,3*s,6*s,accent);box(x+6*s,y-32*s,3*s,6*s,accent)}
+ box(x-10*s,y+1*s,4*s,3*s,C.skin);box(x+6*s,y+1*s,4*s,3*s,C.skin);
+}
+function plant(u,v,z,scale){
+ const o=pz(u,v,z),s=zoom*scale;
+ fpath([[o[0]-7*s,o[1]-8*s],[o[0]+7*s,o[1]-8*s],[o[0]+5*s,o[1]+3*s],[o[0]-5*s,o[1]+3*s]],C.plantPot,'#6a4a67',1.5);
+ box(o[0]-8*s,o[1]-10*s,16*s,3*s,'#a8779c');
+ for(const [dx,dy,w,h] of [[-2,-19,5,12],[3,-18,5,11],[-8,-14,7,6],[4,-13,8,6]]){
+  fpath([[o[0]+dx*s,o[1]+dy*s],[o[0]+(dx+w)*s,o[1]+(dy-3)*s],[o[0]+(dx+w)*s,o[1]+(dy+h)*s],[o[0]+dx*s,o[1]+(dy+h+2)*s]],C.leaf,'#2f6b56',1)}
+ box(o[0]-2*s,o[1]-26*s,4*s,12*s,C.leafHi);
+}
+function deskUnit(u,v,shirt,accent,i,busy){
+ const s=zoom,p=(x,y,z)=>pz(x,y,z);
+ cuboid(u,v,.105,.105,0,16,C.chair,'#6f6a94','#4b476b','#221f39');
+ cuboid(u,v,.20,.15,0,30,C.deskTop,C.deskSide,C.deskFront,'#27233e');
  const L=p(u-.20,v-.15,30),M=p(u+.20,v-.15,30),N=p(u-.20,v+.15,30);
  fpath([[L[0],L[1]],[M[0],M[1]],[M[0],M[1]-30*s],[L[0],L[1]-30*s]],C.divider,'#363154',2);
  fpath([[L[0],L[1]],[N[0],N[1]],[N[0],N[1]-30*s],[L[0],L[1]-30*s]],'#a9a5c1','#363154',2);
  fpath([[L[0],L[1]-30*s],[M[0],M[1]-30*s]],null,C.wallEdge,2);
  fpath([[L[0],L[1]-30*s],[N[0],N[1]-30*s]],null,'#807aa3',2);
- // monitor on a small stand, screen tilted toward the camera
- const mon=p(u-.02,v-.08,30),mw=32*s,mh=26*s;
- const sx=mon[0]-mw/2,sy=mon[1]-mh-12*s;
- box(mon[0]-3*s,sy+mh,6*s,8*s,'#5d597c');
- box(mon[0]-9*s,sy+mh+7*s,18*s,3*s,'#77729b');
+ const mon=p(u-.02,v-.08,30),mw=32*s,mh=26*s,sx=mon[0]-mw/2,sy=mon[1]-mh-12*s;
+ box(mon[0]-3*s,sy+mh,6*s,8*s,'#5d597c');box(mon[0]-9*s,sy+mh+7*s,18*s,3*s,'#77729b');
  fpath([[sx,sy],[sx+mw,sy],[sx+mw,sy+mh],[sx,sy+mh]],C.screenEdge,'#27233e',2);
  fpath([[sx+3*s,sy+3*s],[sx+mw-3*s,sy+3*s],[sx+mw-3*s,sy+mh-3*s],[sx+3*s,sy+mh-3*s]],C.screen);
- const on=active>0;
- if(on){const gl=ctx.createLinearGradient(mon[0],sy,mon[0],sy+mh);
+ if(busy){const gl=ctx.createLinearGradient(mon[0],sy,mon[0],sy+mh);
   gl.addColorStop(0,'rgba(127,125,224,.45)');gl.addColorStop(1,'rgba(127,125,224,.04)');
   ctx.fillStyle=gl;ctx.fillRect(sx+3*s,sy+3*s,mw-6*s,mh-6*s);
-  const bx=sx+6*s,by=sy+mh-7*s;
-  ctx.strokeStyle=accent;ctx.lineWidth=2*s;ctx.beginPath();
+  const bx=sx+6*s,by=sy+mh-7*s;ctx.strokeStyle=accent;ctx.lineWidth=2*s;ctx.beginPath();
   for(let k=0;k<5;k++){const xx=bx+k*4*s,yy=by-(4+((k*7+i*3)%10))*s;k?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy)}ctx.stroke();
-  box(bx,by+2*s,14*s,2*s,'rgba(230,225,255,.55)');
- }else box(sx+6*s,sy+mh/2,12*s,2*s,'#5e5984');
- // keyboard + papers
+  box(bx,by+2*s,14*s,2*s,'rgba(230,225,255,.55)')}
+ else box(sx+6*s,sy+mh/2,12*s,2*s,'#5e5984');
  const kb=p(u+.04,v+.07,31);
- fpath([[kb[0]-10*s,kb[1]],[kb[0]+10*s,kb[1]],[kb[0]+13*s,kb[1]+5*s],[kb[0]-13*s,kb[1]+5*s]],C.deskDark,C.frameDark,1);
+ fpath([[kb[0]-10*s,kb[1]],[kb[0]+10*s,kb[1]],[kb[0]+13*s,kb[1]+5*s],[kb[0]-13*s,kb[1]+5*s]],'#5d5a77','#27233e',1);
  const pp=p(u+.14,v-.02,31);
  fpath([[pp[0]-8*s,pp[1]-4*s],[pp[0]+8*s,pp[1]-4*s],[pp[0]+8*s,pp[1]+4*s],[pp[0]-8*s,pp[1]+4*s]],C.paper,C.paperLine,1);
  box(pp[0]-5*s,pp[1]-2*s,10*s,s,C.paperLine);box(pp[0]-5*s,pp[1]+s,7*s,s,C.paperLine);
- // small plant
  plant(u-.16,v+.11,30,.62);
- // seated agent
- agent(p(u+.01,v-.135,32)[0],p(u+.01,v-.135,32)[1],shirt,accent,i,on);
- // status light on desk corner
+ agent(p(u+.01,v-.135,32)[0],p(u+.01,v-.135,32)[1],shirt,accent,i,busy);
  const lamp=p(u+.20,v+.15,32);
  ctx.fillStyle='#27233e';ctx.beginPath();ctx.arc(lamp[0],lamp[1],4*s,0,7);ctx.fill();
  ctx.fillStyle=accent;ctx.beginPath();ctx.arc(lamp[0],lamp[1],2.4*s,0,7);ctx.fill();
 }
-function agent(x,y,shirt,accent,i,on){
- const s=zoom,bob=animated&&playing?Math.sin(t/420+i*1.7)*1.5*s:0;y+=bob;
- // torso / arms
- fpath([[x-9*s,y-20*s],[x+9*s,y-20*s],[x+11*s,y+3*s],[x-11*s,y+3*s]],shirt,'#2c2743',1.5);
- box(x-13*s,y-16*s,4*s,13*s,shirt);box(x+9*s,y-16*s,4*s,13*s,shirt);
- box(x-6*s,y-31*s,12*s,12*s,C.skin);
- // hair
- fpath([[x-7*s,y-33*s],[x+7*s,y-33*s],[x+6*s,y-40*s],[x-6*s,y-40*s]],i%2?C.hair2:C.hair,'#2c2743',1);
- box(x-7*s,y-34*s,3*s,7*s,C.hair);
- // face toward camera
- box(x-4*s,y-27*s,2*s,2*s,'#2c2743');box(x+2*s,y-27*s,2*s,2*s,'#2c2743');
- // headphones on active workers
- if(on){ctx.strokeStyle=accent;ctx.lineWidth=2*s;ctx.beginPath();ctx.arc(x,y-31*s,8*s,Math.PI,0);ctx.stroke();
-  box(x-9*s,y-32*s,3*s,6*s,accent);box(x+6*s,y-32*s,3*s,6*s,accent)}
- // hands on keyboard
- box(x-10*s,y+1*s,4*s,3*s,C.skin);box(x+6*s,y+1*s,4*s,3*s,C.skin);
+function miniBar(x,y,w,h,counts,total){
+ let bx=x;
+ STAGES.forEach(s=>{const n=counts[s.id]||0,seg=Math.max(3,w*n/total);box(bx,y,seg-2,h,s.color);bx+=seg});
 }
-function plant(u,v,z,scale){
- const p=(x,y,zz)=>{const q=proj(x,y);return[q[0],q[1]-zz*qz()]};
- const o=p(u,v,z),s=zoom*scale;
- fpath([[o[0]-7*s,o[1]-8*s],[o[0]+7*s,o[1]-8*s],[o[0]+5*s,o[1]+3*s],[o[0]-5*s,o[1]+3*s]],C.plantPot,C.plantDark,1.5);
- box(o[0]-8*s,o[1]-10*s,16*s,3*s,'#a8779c');
- ctx.fillStyle=C.leafDark;
- for(const [dx,dy,w,h] of [[-2,-19,5,12],[3,-18,5,11],[-8,-14,7,6],[4,-13,8,6]]){
-  fpath([[o[0]+dx*s,o[1]+dy*s],[o[0]+(dx+w)*s,o[1]+(dy-3)*s],[o[0]+(dx+w)*s,o[1]+(dy+h)*s],[o[0]+dx*s,o[1]+(dy+h+2)*s]],C.leaf,'#2f6b56',1)}
- box(o[0]-2*s,o[1]-26*s,4*s,12*s,C.leafHi);
+function card(x,y,w,h,alpha){roundRect(x,y,w,h,8,alpha===0?'rgba(24,22,42,.92)':'rgba(32,29,56,.92)',C.cardEdge)}
+function overallHud(d){
+ const x=24,y=22,w=264,h=102;
+ card(x,y,w,h);
+ text('全部活儿',x+14,y+22,12,C.yellow,'left',600);
+ text(`${d.total} 份`,x+w-14,y+22,12,C.ink,'right',600);
+ miniBar(x+14,y+30,w-28,10,d.stages,d.total);
+ const done=d.stages['5']||0,pct=(done/d.total*100).toFixed(1);
+ text(`整理好 ${done} / ${d.total}（${pct}%）`,x+14,y+62,12,C.ink,'left',600);
+ text(`还差 ${d.total-done} 份`,x+w-14,y+62,11,C.dim,'right',600);
+ const idle=d.idle_min;
+ text(idle===null||idle===undefined?'最近没在跑':`已经 ${idle<60?Math.round(idle)+' 分钟':(idle/60).toFixed(1)+' 小时'}没动静`,x+14,y+84,12,idle!==null&&idle<10?C.mint:C.coral,'left',600);
+ const blocked=Object.values(d.blockers).reduce((a,b)=>a+b,0);
+ text(`卡住 ${blocked} 处`,x+w-14,y+84,11,C.dim,'right',600);
+ const rx=W-24,rw=262,ry=22,rh=126;
+ card(rx-rw,ry,rw,rh);
+ text('刚办完的事',rx-rw+14,ry+22,12,C.yellow,'left',600);
+ text(String(EVENTS.length),rx-14,ry+22,12,C.coral,'right',600);
+ const evs=EVENTS.slice(0,4);
+ evs.forEach((e,i)=>{box(rx-rw+14,ry+35+i*22,5,5,e.blocked?C.coral:STAGES[e.stage].color);
+  text(fitText(e.text,rw-42,10),rx-rw+24,ry+43+i*22,10,C.ink)});
+ if(!evs.length)text('近 90 分钟没动静',rx-rw+14,ry+60,11,C.dim);
 }
-function nameTag(x,y,label,sub,hl){
- const w=Math.max(58,ctx.measureText(label).width+26),h=19;
- ctx.font='600 11px system-ui,"Microsoft YaHei",sans-serif';
- const ww=Math.max(58,ctx.measureText(label).width+26);
- fpath([[x-ww/2,y-h],[x+ww/2,y-h],[x+ww/2+3,y-h+3],[x+ww/2+3,y],[x-ww/2-3,y],[x-ww/2-3,y-h+3]],hl?C.nameHi:C.nameBg,hl?C.yellow:'#5b5580',1.5);
- ctx.fillStyle=hl?C.yellow:'#9d97c5';ctx.beginPath();ctx.arc(x-ww/2+9,y-h/2,3,0,7);ctx.fill();
- text(label,x+4,y-h/2+4,11,C.ink,'center',600);
+function deskCard(cx,cy,d,i,state,w){
+ const cw=178,ch=76,x=cx-cw/2,y=cy-ch/2;
+ const hl=selected===i||hover===i;
+ roundRect(x,y,cw,ch,8,'rgba(24,22,42,.95)',hl?C.yellow:C.cardEdge);
+ if(hl){ctx.strokeStyle=C.yellow;ctx.lineWidth=2;ctx.stroke()}
+ // status badge
+ const badge=w==='busy'?'在干':w==='recent'?'刚干过':'闲着';
+ const bc=w==='busy'?C.mint:w==='recent'?C.yellow:'#8b85a6';
+ roundRect(x+cw-46,y+9,38,18,5,w==='busy'?'rgba(112,211,166,.18)':w==='recent'?'rgba(242,198,109,.18)':'rgba(139,133,166,.18)');
+ text(badge,x+cw-27,y+22,10,bc,'center',600);
+ ctx.fillStyle=bc;ctx.beginPath();ctx.arc(x+14,y+20,4,0,7);ctx.fill();
+ text(fitText(d.role,90,12,600),x+24,y+24,12,C.ink,'left',600);
+ // desk's own workload bar
+ if(d.stageIds.length&&DATA){
+  const own=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
+  miniBar(x+12,y+32,cw-24,6,Object.fromEntries(d.stageIds.map(s=>[s,DATA.stages[s]||0])),Math.max(1,own));
+  text(`手上有 ${own} 份`,x+12,y+52,10,C.dim);
+ }else text(d.work,x+12,y+52,10,C.dim);
+ const line=state.task?`${state.task}${state.age!==null?' · '+state.age+' 分钟前':''}`:nobodyWorking()?'整层都停着':'现在没派活给它';
+ text(fitText(line,cw-24,11,600),x+12,y+68,11,state.task?C.ink:C.dim,'left',600);
+ return{x,y,w:cw,h:ch,cx,cy};
 }
-function statChip(x,y,label,color){text(fitText(label,220,11,600),x,y,11,color,'center',600)}
-function floorRoom(floor){
- const q=view();
- background();
- const [cx,cy]=proj(-1,-1);
-
- // room
- windows(floor);
- floorPlate();
- // big corner plant
- plant(-.92,.92,0,1.5);
- plant(.92,.92,0,1.1);
- // six workstations, back to front for correct overlap
- const order=[...STATIONS].sort((a,b)=>(a.u+a.v)-(b.u+b.v));
- const spots=[];
- order.forEach((st,k)=>{
-  const d=DESKS[st.desk];
-  const active=DATA?d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0):0;
-  const accent=d.stageIds.length?STAGES[d.stageIds[0]].color:C.yellow;
-  const isSel=selected===st.desk||(floor===0&&hover===st.desk);
-  if(isSel){const a=proj(st.u-.26,st.v-.22),b=proj(st.u+.26,st.v-.22),c=proj(st.u+.26,st.v+.22),e=proj(st.u-.26,st.v+.22);
-   fpath([a,b,c,e],'rgba(242,198,109,.16)',C.yellow,2)}
-  deskUnit(st.u,st.v,0,d.shirt,accent,active,st.desk);
-  const np=proj(st.u,st.v+.17),tagY=np[1]+22*zoom;
-  nameTag(np[0],tagY,floor===0?NAMES[st.desk]:`${floor+1}F · ${NAMES[st.desk]}`,'',isSel);
-  spots.push({...st,desk:st.desk,x:np[0],y:tagY,accent,active});
- });
- return spots;
-}
-function drawFloorNav(){
- const x=W/2;
- fpath([[x-92,28],[x+92,28],[x+92,56],[x-92,56]],'rgba(28,26,46,.86)',C.frameDark,1.5);
- text('‹',x-72,49,20,C.dim,'center');text('›',x+72,49,20,C.dim,'center');
- text(`${floorIdx+1} / ${FLOORS}`,x,47,12,C.ink,'center',600);
- ctx.fillStyle='rgba(0,0,0,0)';ctx.fillRect(x-90,28,26,28);ctx.fillRect(x+64,28,26,28);
- text(`-${(zoom*100).toFixed(0)}% +`,W-28,H-22,12,C.dim,'right');
-}
-function drawHud(d){
- const x=24,y=78,w=208;
- fpath([[x,y],[x+w,y],[x+w,y+88],[x,y+88]],'rgba(28,26,46,.82)',C.frameDark,1.5);
- text('活儿干到哪了',x+12,y+20,12,C.yellow,'left',600);
- let bx=x+12;const total=d.total;
- STAGES.forEach(s=>{const n=d.stages[s.id]||0,seg=Math.max(3,(w-24)*n/total);box(bx,y+28,seg-2,9,s.color);bx+=seg});
- text(`一共 ${total} 家公司季度`,x+12,y+54,11,C.ink,'',500);
- text(`整理好 ${d.stages['5']||0} · 核对过 ${d.stages['4']||0}`,x+12,y+72,11,C.dim);
- const rx=W-24,ry=78,rw=216;
- fpath([[rx-rw,ry],[rx,ry],[rx,ry+90],[rx-rw,ry+90]],'rgba(28,26,46,.82)',C.frameDark,1.5);
- text('刚办完的事',rx-rw+12,ry+20,12,C.yellow,'left',600);
- text(String(EVENTS.length),rx-12,ry+20,12,C.coral,'right',600);
- const evs=EVENTS.slice(0,3);
- evs.forEach((e,i)=>{box(rx-rw+12,ry+31+i*19,5,5,e.blocked?C.coral:STAGES[e.stage].color);
-  text(fitText(e.text,rw-34,10),rx-rw+22,ry+39+i*19,10,C.ink)});
- const act=(d.active||[])[0]||'暂时空着';
- text(fitText(`现在在办：${act}`,210,11),W/2,H-22,11,C.dim,'center',600);
-}
-function speechBubble(x,y,label,color){
- ctx.font='600 11px system-ui,"Microsoft YaHei",sans-serif';
- const w=Math.min(230,Math.max(74,ctx.measureText(label).width+30)),h=23;
- fpath([[x-w/2,y-h],[x+w/2,y-h],[x+w/2,y-4],[x+6,y-4],[x,y+4],[x-2,y-4],[x-w/2,y-4]],'#f5f1ff',C.frameDark,1.5);
- box(x-w/2+2,y-h+2,3,h-8,color);
- text(fitText(label,w-16,11,600),x+2,y-7,11,'#2c2743','center',600);
+function leader(x,y,cardBox,accent){
+ ctx.strokeStyle=accent||'#6f6996';ctx.lineWidth=1.5;ctx.setLineDash([4,4]);
+ ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(cardBox.cx,cardBox.cy+cardBox.h/2);ctx.stroke();ctx.setLineDash([]);
 }
 function scene(){
  ctx.clearRect(0,0,W,H);
- let spots=[];
- if(floorIdx===0)spots=floorRoom(0);
- else{
-  
-  const order=[...STATIONS].sort((a,b)=>(a.u+a.v)-(b.u+b.v));
-  order.forEach(st=>{
-   const ci=(st.desk+floorIdx*2)%SHIRTS.length;
-   const share=Math.max(1,Math.round((DATA?DATA.total:0)/(FLOORS*6)));
-   deskUnit(st.u,st.v,0,SHIRTS[ci],C.blue,share,st.desk);
-   const np=proj(st.u,st.v+.17);
-   nameTag(np[0],np[1]+22*zoom,`${floorIdx+1}F · ${NAMES[(st.desk+floorIdx)%6]}`,'',false);
+ background();windows();floorPlate();plant(-.92,.92,0,1.5);plant(.92,.92,0,1.1);
+ const states=DATA?deskStates(DATA):DESKS.map(()=>({work:'busy',task:'',age:null,active:0}));
+ // desks back to front
+ const order=[...STATIONS].sort((a,b)=>(a.u+a.v)-(b.u+b.v));
+ const anchors=[];
+ order.forEach(st=>{
+  const i=st.desk,d=DESKS[i],s=states[i];
+  const accent=d.stageIds.length?STAGES[d.stageIds[0]].color:C.yellow;
+  const isSel=selected===i||hover===i;
+  if(isSel){const a=proj(st.u-.26,st.v-.22),b=proj(st.u+.26,st.v-.22),c=proj(st.u+.26,st.v+.22),e=proj(st.u-.26,st.v+.22);
+   fpath([a,b,c,e],'rgba(242,198,109,.16)',C.yellow,2)}
+  deskUnit(st.u,st.v,d.shirt,accent,i,s.work==='busy');
+  anchors.push({i,accent,x:pz(st.u,st.v,42)[0],y:pz(st.u,st.v,42)[1]});
+ });
+ // one card per desk: left column for the three back desks, right column for front three
+ const layout=[{i:0,x:146,y:204},{i:1,x:480,y:168},{i:2,x:814,y:196},{i:3,x:146,y:510},{i:4,x:480,y:548},{i:5,x:814,y:510}];
+ layout.forEach(L=>{
+  const i=L.i,d=DESKS[i],s=states[i],a=anchors.find(z=>z.i===i);
+  if(a)leader(a.x,a.y,{cx:L.x,cy:L.y,h:76},s.work==='busy'?a.accent:null);
+  const cb=deskCard(L.x,L.y,d,i,s,s.work);
+  cb.i=i;cv._cards=(cv._cards||[]);
+ });
+ cv._cards=layout;
+ if(DATA)overallHud(DATA);
+ const busyN=DATA?deskStates(DATA).filter(s=>s.work==='busy').length:0;
+ if(DATA)text(busyN===0?`现在没人干活（文件已经 ${Math.round((DATA.idle_min||0)/60)} 小时没动过）`:`现在 ${busyN} 张桌子在干活`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
+}
+function nobodyWorking(){return DATA&&(!DATA.active||!DATA.active.length)}
+function deskStates(d){
+ const active=new Set(d.active||[]),idle=d.idle_min;
+ const recent=d.recent_work||[];
+ const states=DESKS.map(x=>({work:'idle',task:'',age:null,active:0}));
+ // currently running work belongs to the desk that owns its stage
+ (d.rows||[]).forEach(r=>{
+  if(!active.has(r.company_quarter))return;
+  const k=DESK_OF_STAGE[r.stage];if(k===undefined)return;
+  const s=states[k];s.work='busy';s.active++;
+  if(!s.task||r.age_min<s.age){s.task=r.company_quarter;s.age=r.age_min}
+ });
+ // otherwise show the last thing each desk touched, but only if work is genuinely recent
+ const running=idle!==null&&idle!==undefined&&idle<=10;
+ if(running){
+  recent.forEach(r=>{
+   const k=DESK_OF_STAGE[r.stage];if(k===undefined)return;
+   const s=states[k];if(s.work!=='busy'){s.work='recent';if(!s.task){s.task=r.company_quarter;s.age=r.age_min}}
   });
  }
- if(DATA)drawHud(DATA);
- drawFloorNav();
- // speech bubble over a hovered/selected desk
- const pick=spots.find(s=>s.desk===selected)||spots.find(s=>s.desk===hover);
- if(pick&&DATA){const d=DESKS[pick.desk];
-  const n=pick.active;const label=d.stageIds.length?`${d.role} · ${n} 份`:d.role;
-  speechBubble(pick.x,pick.y-34,label,pick.accent);
- }
+ DESKS.forEach((x,i)=>{
+  if(x.stageIds.length){states[i].active=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0)}
+ });
+ return states;
 }
 function loop(ts){
  const dt=Math.min(80,ts-last||16);last=ts;
@@ -421,42 +394,35 @@ function loop(ts){
   $('#ptime').textContent=`0:${String(Math.floor(p)).padStart(2,'0')} / 0:48`}
  scene();requestAnimationFrame(loop);
 }
+function mousePos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]}
 function hit(mx,my){
- if(floorIdx!==0)return -1;
  let best=-1,bd=1e9;
- STATIONS.forEach(st=>{const p=proj(st.u,st.v),dx=(mx-p[0])/(58*zoom),dy=(my-(p[1]-16*zoom))/(44*zoom);
-  const dd=dx*dx+dy*dy;if(dd<1&&dd<bd){bd=dd;best=st.desk}});
+ (cv._cards||[]).forEach(L=>{const dx=mx-L.x,dy=my-L.y;
+  if(Math.abs(dx)<=89&&Math.abs(dy)<=38){const dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=L.i}}});
  return best;
 }
-function mousePos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]}
 cv.addEventListener('mousemove',e=>{
  const [mx,my]=mousePos(e);
  if(dragging){panX+=(mx-dragX);panY+=(my-dragY);dragX=mx;dragY=my;return}
  hover=hit(mx,my);cv.style.cursor=hover>=0?'pointer':dragging?'grabbing':'grab';
  const b=$('#bubble');if(hover<0||!DATA){b.style.display='none';return}
- const d=DESKS[hover],n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
- b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.agent)}<br>${esc(d.hint)}<br>负责 ${n} 家公司季度`;
+ const d=DESKS[hover],n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0),s=deskStates(DATA)[hover];
+ b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.tool)}<br>${esc(d.hint)}<br>${esc(d.work)}<br>手上有 ${n} 份活；${s.work==='busy'?'在干 '+esc(s.task):s.task?'刚干过 '+esc(s.task):'现在闲着'}`;
  b.style.display='block';const wrap=document.querySelector('.wrap').getBoundingClientRect();
  b.style.left=Math.min(e.clientX+14,wrap.right-b.offsetWidth)+'px';b.style.top=Math.max(4,e.clientY-b.offsetHeight-12)+'px';
 });
-let dragStart=[0,0];
 cv.addEventListener('mousedown',e=>{const [mx,my]=mousePos(e);dragging=true;dragX=mx;dragY=my;dragStart=[mx,my];cv.style.cursor='grabbing'});
 window.addEventListener('mouseup',()=>{dragging=false});
 cv.addEventListener('mouseleave',()=>{hover=-1;dragging=false;$('#bubble').style.display='none'});
-cv.addEventListener('click',e=>{
- const [mx,my]=mousePos(e);if(Math.abs(mx-dragStart[0])>6||Math.abs(my-dragStart[1])>6)return;
- // floor navigation + zoom
- if(my>=28&&my<=56){if(mx>380&&mx<420){floorIdx=(floorIdx+FLOORS-1)%FLOORS;return}if(mx>540&&mx<580){floorIdx=(floorIdx+1)%FLOORS;return}}
- if(my>H-40&&mx>W-160){if(mx<W-90)zoom=Math.max(.7,zoom-.15);else zoom=Math.min(1.5,zoom+.15);return}
- const i=hit(mx,my);if(i>=0)selectDesk(i);
-});
+cv.addEventListener('click',e=>{const [mx,my]=mousePos(e);if(Math.abs(mx-dragStart[0])>6||Math.abs(my-dragStart[1])>6)return;
+ const i=hit(mx,my);if(i>=0)selectDesk(i)});
 function selectDesk(i){
  selected=selected===i?-1:i;
  document.querySelectorAll('.desk-row').forEach((el,k)=>el.classList.toggle('sel',k===selected));
  const d=DESKS[i];if(!DATA)return;
- const n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
+ const n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0),s=deskStates(DATA)[i];
  const blockers=d.stageIds.map(s=>Object.entries(DATA.blockers).filter(([k])=>k===({1:'还没找好材料',2:'数字或要点缺一份',3:'没核对通过',4:'还没整理好',5:'还没整理好'})[s]).map(([k,v])=>`${k} ${v}`)).flat();
- $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.agent)}）｜${esc(d.hint)}<br>负责 <b>${n}</b> 家公司季度；${d.speech}。${blockers.length?'<br>卡在：'+esc(blockers.join('；')):''}<br>正在办：${esc((DATA.active||[]).slice(0,4).join('、')||'无')}`;
+ $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.tool)}）｜${esc(d.hint)}<br>${s.work==='busy'?'正在干':'上次干的'}：<b>${esc(s.task||'无')}</b>${s.age!==null&&s.task?'（'+s.age+' 分钟前）':''}；手上有 <b>${n}</b> 份活。${blockers.length?'<br>卡在：'+esc(blockers.join('；')):''}`;
  $('#f-stage').value=d.stageIds.length===1?String(d.stageIds[0]):'all';renderTable();
 }
 function renderKpis(d){
@@ -466,10 +432,10 @@ function renderKpis(d){
  $('#total-note').textContent=`${d.total} 家公司季度`;
  $('#legend').innerHTML=STAGES.map(s=>`<span><i class="sw" style="background:${s.color}"></i>${s.name}</span>`).join('');
  $('#desks').innerHTML=DESKS.map((x,i)=>{
-  const ids=x.stageIds.length?x.stageIds:STAGES.map(s=>s.id),max=d.total;
+  const ids=x.stageIds.length?x.stageIds:STAGES.map(s=>s.id),max=d.total,s=deskStates(d)[i];
   const seg=ids.map(s=>`<i style="width:${((d.stages[s]||0)/max*100).toFixed(2)}%;background:${STAGES[s].color}"></i>`).join('');
   const n=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0);
-  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 负责 ${n} 家公司季度"><span class="nm">${esc(x.role)}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${x.stageIds.length?n:'拍板'}</span></div>`;
+  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 手上有 ${n} 份活"><span class="nm">${esc(x.role)} · ${s.work==='busy'?'在干':s.work==='recent'?'刚干过':'闲着'}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${x.stageIds.length?n:'拍板'}</span></div>`;
  }).join('');
  document.querySelectorAll('.desk-row').forEach(el=>{const go=()=>selectDesk(+el.dataset.i);el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
@@ -493,7 +459,7 @@ function renderAll(){
  $('#f-quarter').innerHTML='<option value="all">全部季度</option>'+d.quarters.map(q=>`<option value="${q}">${q}</option>`).join('');
  $('#f-stage').innerHTML='<option value="all">全部进度</option>'+STAGES.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
  renderKpis(d);renderTable();
- cv.setAttribute('aria-label',`等距办公室：一共 ${d.total} 家公司季度，整理好 ${d.stages['5']||0}，核对过 ${d.stages['4']||0}，正在办 ${(d.active||[]).length} 件`);
+ cv.setAttribute('aria-label',`立体办公室：一共 ${d.total} 家公司季度，整理好 ${d.stages['5']||0}，核对过 ${d.stages['4']||0}，正在办 ${(d.active||[]).length} 件`);
 }
 async function poll(){
  try{
@@ -506,7 +472,6 @@ $('#pause').onclick=e=>{playing=!playing;e.currentTarget.setAttribute('aria-pres
 $('#play').onclick=()=>{$('#pause').click()};
 $('#motion').onclick=e=>{animated=!animated;e.currentTarget.setAttribute('aria-pressed',String(animated));e.currentTarget.textContent=animated?'动画':'静止'};
 $('#speed').onclick=e=>{speed=speed===1?2:speed===2?4:1;e.currentTarget.textContent=speed+'×'};
-window.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')floorIdx=(floorIdx+FLOORS-1)%FLOORS;if(e.key==='ArrowRight')floorIdx=(floorIdx+1)%FLOORS});
 ['f-stage','f-quarter','f-block','f-q'].forEach(id=>$('#'+id).addEventListener('input',renderTable));
 poll();setInterval(()=>{if(playing)poll()},5000);requestAnimationFrame(loop);
 </script>
