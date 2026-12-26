@@ -1,0 +1,1130 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "销售额（売上高）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 売上高  643,816  728,471"
+  },
+  {
+   "id": "cogs",
+   "label": "销售成本（売上原価）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 売上原価  381,536  428,384"
+  },
+  {
+   "id": "gross_profit",
+   "label": "毛利（売上総利益）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 売上総利益  262,279  300,086"
+  },
+  {
+   "id": "sga",
+   "label": "销售及一般管理费",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 販売費及び一般管理費  156,798  165,768"
+  },
+  {
+   "id": "op",
+   "label": "营业利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 営業利益  105,481  134,317"
+  },
+  {
+   "id": "ordinary_profit",
+   "label": "经常利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 経常利益  110,196  142,682"
+  },
+  {
+   "id": "pretax",
+   "label": "税前中期净利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 税金等調整前中間純利益  110,572  142,597"
+  },
+  {
+   "id": "tax",
+   "label": "所得税费用（法人税等）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 法人税等  31,514  42,385"
+  },
+  {
+   "id": "ni_parent",
+   "label": "归属母公司股东中期净利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: 親会社株主に帰属する中間純利益  78,909  99,511"
+  },
+  {
+   "id": "comp_income",
+   "label": "中期综合收益",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 中間包括利益  86,518  106,435"
+  },
+  {
+   "id": "seg_toy_rev",
+   "label": "玩具爱好事业销售额",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: トイホビー事業における売上高は412,040百万円（前年同中間期比29.6％増）"
+  },
+  {
+   "id": "seg_toy_op",
+   "label": "玩具爱好事业分部利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: 101,087百万円（前年同中間期比55.4％増）となりました"
+  },
+  {
+   "id": "seg_digital_rev",
+   "label": "数字事业销售额",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: デジタル事業における売上高は217,443百万円（前年同中間期比6.1％減）"
+  },
+  {
+   "id": "seg_digital_op",
+   "label": "数字事业分部利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: セグメント利益は27,834"
+  },
+  {
+   "id": "seg_vm_rev",
+   "label": "影像音乐事业销售额",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 映像音楽事業における売上高は41,800百万円（前年同中間期比1.8％増）"
+  },
+  {
+   "id": "seg_vm_op",
+   "label": "影像音乐事业分部利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: セグメント利益は3,633百"
+  },
+  {
+   "id": "seg_amuse_rev",
+   "label": "娱乐设施事业销售额",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: アミューズメント事業における売上高は83,525百万円（前年同中間期比10.8％増）"
+  },
+  {
+   "id": "seg_amuse_op",
+   "label": "娱乐设施事业分部利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: は7,768百万円（前年同中間期比10.2％増）となりました"
+  },
+  {
+   "id": "seg_other_rev",
+   "label": "其他事业销售额",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: その他事業における売上高は22,352百万円（前年同中間期比21.1％増）"
+  },
+  {
+   "id": "seg_other_op",
+   "label": "其他事业分部利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: セグメント利益は1,586百万円（前年"
+  },
+  {
+   "id": "seg_elim_rev",
+   "label": "分部间抵销（销售额调整额）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A15: 計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "id": "seg_elim_op",
+   "label": "分部利润调整额（抵销及全社费用）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A15: セグメント利益の調整額△7,591百万円には"
+  },
+  {
+   "id": "amuse_sss_yoy",
+   "label": "日本国内娱乐设施既有店销售额同比",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A5: 国内アミューズメント施設の既存店売上高が前年同期比で109.7％"
+  },
+  {
+   "id": "toy_tariff_refund",
+   "label": "北美美国追加关税退还款（上期累计，约数）",
+   "unit": "百万日元",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "C4: 累計では約42億円となりました"
+  },
+  {
+   "id": "console_repeat_units_2h_fcst",
+   "label": "下期家用游戏旧作（Repeat）销量预期",
+   "unit": "百万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "C11: リピートが 1,252万本と安定したビジネス"
+  },
+  {
+   "id": "console_new_units_2h_fcst",
+   "label": "下期家用游戏新作销量预期",
+   "unit": "百万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "C11: 706万本を見込んでいます"
+  },
+  {
+   "id": "fy_rev_guid",
+   "label": "全年销售额预测（修正后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "id": "fy_op_guid",
+   "label": "全年营业利润预测（修正后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "id": "fy_ni_parent_guid",
+   "label": "全年归属母公司净利润预测（修正后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "id": "cash",
+   "label": "现金及存款",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 現金及び預金  433,262  434,680"
+  },
+  {
+   "id": "receivables",
+   "label": "应收票据、应收账款及合同资产",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 受取手形、売掛金及び契約資産  146,181  201,689"
+  },
+  {
+   "id": "inventory_goods",
+   "label": "商品及产成品",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 商品及び製品  55,507  76,472"
+  },
+  {
+   "id": "inv_securities",
+   "label": "投资有价证券",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 投資有価証券  161,418  179,298"
+  },
+  {
+   "id": "total_assets",
+   "label": "资产合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 資産合計  1,190,494  1,293,820"
+  },
+  {
+   "id": "payables",
+   "label": "应付票据及应付账款",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 支払手形及び買掛金  101,717  135,841"
+  },
+  {
+   "id": "total_liab",
+   "label": "负债合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 負債合計  329,069  357,457"
+  },
+  {
+   "id": "net_assets",
+   "label": "净资产合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 純資産合計  861,424  936,363"
+  },
+  {
+   "id": "equity_ratio",
+   "label": "自有资本比率",
+   "unit": "%",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A5: 自己資本比率は前連結会計年度末と同様の72.3％"
+  },
+  {
+   "id": "shares_outstanding",
+   "label": "期末已发行股数（含库存股）",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A2: 期末発行済株式数（自己株式を含む）  2027年３月期中間期  645,000,000株"
+  },
+  {
+   "id": "shares_avg",
+   "label": "期中平均股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A2: 期中平均株式数（中間期）  2027年３月期中間期  641,443,176株"
+  }
+ ],
+ "facts": [
+  {
+   "m": "amuse_sss_yoy",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "103.0%",
+   "factor": 1.0,
+   "value": 103.0,
+   "file": "2024Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8,
+   "quote": "As for the Amusement Business, net sales for existing amusement facilities in Japan increased to 103.0% year on year."
+  },
+  {
+   "m": "fy_rev_guid",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,080,000",
+   "factor": 1.0,
+   "value": 1080000.0,
+   "file": "2024Q1_earnings_Bandai Namco_Financial_Highlights.txt",
+   "page": 1,
+   "quote": "Net Sales  990,089  502,002  548,208  1,050,210  106.1%  515,000  565,000  1,080,000  102.8%"
+  },
+  {
+   "m": "fy_op_guid",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "115,000",
+   "factor": 1.0,
+   "value": 115000.0,
+   "file": "2024Q1_earnings_Bandai Namco_Financial_Highlights.txt",
+   "page": 1,
+   "quote": "Operating Profit  116,472  65,479  25,203  90,682  77.9%  55,000  60,000  115,000  126.8%"
+  },
+  {
+   "m": "fy_ni_parent_guid",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "81,000",
+   "factor": 1.0,
+   "value": 81000.0,
+   "file": "2024Q1_earnings_Bandai Namco_Financial_Highlights.txt",
+   "page": 1,
+   "quote": "Profit Attributable to\n  90,345  52,167  49,326  101,493  112.3%  40,000  41,000  81,000  79.8%\nOwners of Parent"
+  },
+  {
+   "m": "total_assets",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "971,838",
+   "factor": 1.0,
+   "value": 971838.0,
+   "file": "2024Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8,
+   "quote": "At the end of the fiscal year ended March 31, 2024, total assets stood at 971,838 million yen, an increase of 45,480 million yen from the end of the previous fiscal year."
+  },
+  {
+   "m": "total_liab",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "272,014",
+   "factor": 1.0,
+   "value": 272014.0,
+   "file": "2024Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8,
+   "quote": "Total liabilities amounted to 272,014 million yen, a decrease of 2,209 million yen from the end of the previous fiscal year."
+  },
+  {
+   "m": "net_assets",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "699,823",
+   "factor": 1.0,
+   "value": 699823.0,
+   "file": "2024Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8,
+   "quote": "Total net assets stood at 699,823 million yen, an increase of 47,689 million yen from the end of the previous fiscal year."
+  },
+  {
+   "m": "equity_ratio",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "72.0%",
+   "factor": 1.0,
+   "value": 72.0,
+   "file": "2024Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8,
+   "quote": "As a result, the equity ratio became 72.0% compared with 70.4% at the end of the previous fiscal year."
+  },
+  {
+   "m": "rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "728,471",
+   "factor": 1.0,
+   "value": 728471.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上高  643,816  728,471"
+  },
+  {
+   "m": "rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "643,816",
+   "factor": 1.0,
+   "value": 643816.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上高  643,816  728,471",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "cogs",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "428,384",
+   "factor": 1.0,
+   "value": 428384.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上原価  381,536  428,384"
+  },
+  {
+   "m": "cogs",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "381,536",
+   "factor": 1.0,
+   "value": 381536.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上原価  381,536  428,384",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "gross_profit",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "300,086",
+   "factor": 1.0,
+   "value": 300086.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上総利益  262,279  300,086"
+  },
+  {
+   "m": "gross_profit",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "262,279",
+   "factor": 1.0,
+   "value": 262279.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "売上総利益  262,279  300,086",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "sga",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "165,768",
+   "factor": 1.0,
+   "value": 165768.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "販売費及び一般管理費  156,798  165,768"
+  },
+  {
+   "m": "sga",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "156,798",
+   "factor": 1.0,
+   "value": 156798.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "販売費及び一般管理費  156,798  165,768",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "134,317",
+   "factor": 1.0,
+   "value": 134317.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "営業利益  105,481  134,317"
+  },
+  {
+   "m": "op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "105,481",
+   "factor": 1.0,
+   "value": 105481.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "営業利益  105,481  134,317",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "ordinary_profit",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "142,682",
+   "factor": 1.0,
+   "value": 142682.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "経常利益  110,196  142,682"
+  },
+  {
+   "m": "ordinary_profit",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "110,196",
+   "factor": 1.0,
+   "value": 110196.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "経常利益  110,196  142,682",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "pretax",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "142,597",
+   "factor": 1.0,
+   "value": 142597.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "税金等調整前中間純利益  110,572  142,597"
+  },
+  {
+   "m": "pretax",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "110,572",
+   "factor": 1.0,
+   "value": 110572.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "税金等調整前中間純利益  110,572  142,597",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "tax",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "42,385",
+   "factor": 1.0,
+   "value": 42385.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "法人税等  31,514  42,385"
+  },
+  {
+   "m": "tax",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "31,514",
+   "factor": 1.0,
+   "value": 31514.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "法人税等  31,514  42,385",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "ni_parent",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "99,511",
+   "factor": 1.0,
+   "value": 99511.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "親会社株主に帰属する中間純利益  78,909  99,511"
+  },
+  {
+   "m": "ni_parent",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "78,909",
+   "factor": 1.0,
+   "value": 78909.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 12,
+   "quote": "親会社株主に帰属する中間純利益  78,909  99,511",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "comp_income",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "106,435",
+   "factor": 1.0,
+   "value": 106435.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 13,
+   "quote": "中間包括利益  86,518  106,435"
+  },
+  {
+   "m": "comp_income",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "86,518",
+   "factor": 1.0,
+   "value": 86518.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 13,
+   "quote": "中間包括利益  86,518  106,435",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_toy_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "412,040",
+   "factor": 1.0,
+   "value": 412040.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_toy_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "101,087",
+   "factor": 1.0,
+   "value": 101087.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_digital_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "217,443",
+   "factor": 1.0,
+   "value": 217443.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_digital_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "27,834",
+   "factor": 1.0,
+   "value": 27834.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_vm_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "41,800",
+   "factor": 1.0,
+   "value": 41800.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_vm_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "3,633",
+   "factor": 1.0,
+   "value": 3633.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "83,525",
+   "factor": 1.0,
+   "value": 83525.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_amuse_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "7,768",
+   "factor": 1.0,
+   "value": 7768.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_other_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "22,352",
+   "factor": 1.0,
+   "value": 22352.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_other_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,586",
+   "factor": 1.0,
+   "value": 1586.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_elim_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "48,691",
+   "factor": -1.0,
+   "value": -48691.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+   "m": "seg_elim_op",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "7,591",
+   "factor": -1.0,
+   "value": -7591.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 15,
+   "quote": "セグメント利益  101,087  27,834  3,633  7,768  140,323  1,586  141,909  △7,591  134,317"
+  },
+  {
+   "m": "seg_toy_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "317,830",
+   "factor": 1.0,
+   "value": 317830.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_toy_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "65,035",
+   "factor": 1.0,
+   "value": 65035.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_digital_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "231,504",
+   "factor": 1.0,
+   "value": 231504.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_digital_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "37,386",
+   "factor": 1.0,
+   "value": 37386.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_vm_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "41,078",
+   "factor": 1.0,
+   "value": 41078.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_vm_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "5,359",
+   "factor": 1.0,
+   "value": 5359.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "75,380",
+   "factor": 1.0,
+   "value": 75380.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_amuse_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "7,046",
+   "factor": 1.0,
+   "value": 7046.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_other_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "18,457",
+   "factor": 1.0,
+   "value": 18457.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_other_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "1,150",
+   "factor": 1.0,
+   "value": 1150.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_elim_rev",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "40,436",
+   "factor": -1.0,
+   "value": -40436.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "計  317,830  231,504  41,078  75,380  665,794  18,457  684,252  △40,436  643,816",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "seg_elim_op",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "10,495",
+   "factor": -1.0,
+   "value": -10495.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 14,
+   "quote": "セグメント利益  65,035  37,386  5,359  7,046  114,826  1,150  115,976  △10,495  105,481",
+   "restated_in": "2026Q3"
+  },
+  {
+   "m": "amuse_sss_yoy",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "9.7%",
+   "factor": 1.0,
+   "value": 9.7,
+   "file": "2026Q3_presentation_Bandai Namco_2QFY27_1st_Half_Result_Presentation_EN.txt",
+   "page": 4,
+   "quote": "Net sales at existing stores in Japan increased 9.7% year on year"
+  },
+  {
+   "m": "toy_tariff_refund",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "42",
+   "factor": 100.0,
+   "value": 4200.0,
+   "file": "2026Q3_presentation_Bandai Namco_Presentation.txt",
+   "page": 4,
+   "quote": "米国の追加関税に係る還付金は、第１四半期で35億円、上期の累計では約42億円となりました"
+  },
+  {
+   "m": "console_repeat_units_2h_fcst",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,252",
+   "factor": 0.01,
+   "value": 12.52,
+   "file": "2026Q3_presentation_Bandai Namco_Presentation.txt",
+   "page": 11,
+   "quote": "下期の家庭用ゲームについては、リピートが 1,252万本と安定したビジネス"
+  },
+  {
+   "m": "console_new_units_2h_fcst",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "706",
+   "factor": 0.01,
+   "value": 7.06,
+   "file": "2026Q3_presentation_Bandai Namco_Presentation.txt",
+   "page": 11,
+   "quote": "新作タイトルについては一部タイトルの来期以降へのスライドに伴い  706万本を見込んでいます"
+  },
+  {
+   "m": "fy_rev_guid",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,480,000",
+   "factor": 1.0,
+   "value": 1480000.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 9,
+   "quote": "今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "m": "fy_op_guid",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "226,000",
+   "factor": 1.0,
+   "value": 226000.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 9,
+   "quote": "今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "m": "fy_ni_parent_guid",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "162,000",
+   "factor": 1.0,
+   "value": 162000.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 9,
+   "quote": "今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+   "m": "cash",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "434,680",
+   "factor": 1.0,
+   "value": 434680.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 10,
+   "quote": "現金及び預金  433,262  434,680"
+  },
+  {
+   "m": "receivables",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "201,689",
+   "factor": 1.0,
+   "value": 201689.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 10,
+   "quote": "受取手形、売掛金及び契約資産  146,181  201,689"
+  },
+  {
+   "m": "inventory_goods",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "76,472",
+   "factor": 1.0,
+   "value": 76472.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 10,
+   "quote": "商品及び製品  55,507  76,472"
+  },
+  {
+   "m": "inv_securities",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "179,298",
+   "factor": 1.0,
+   "value": 179298.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 10,
+   "quote": "投資有価証券  161,418  179,298"
+  },
+  {
+   "m": "total_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,293,820",
+   "factor": 1.0,
+   "value": 1293820.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 10,
+   "quote": "資産合計  1,190,494  1,293,820"
+  },
+  {
+   "m": "payables",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "135,841",
+   "factor": 1.0,
+   "value": 135841.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 11,
+   "quote": "支払手形及び買掛金  101,717  135,841"
+  },
+  {
+   "m": "total_liab",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "357,457",
+   "factor": 1.0,
+   "value": 357457.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 11,
+   "quote": "負債合計  329,069  357,457"
+  },
+  {
+   "m": "net_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "936,363",
+   "factor": 1.0,
+   "value": 936363.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 11,
+   "quote": "純資産合計  861,424  936,363"
+  },
+  {
+   "m": "equity_ratio",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "72.3",
+   "factor": 1.0,
+   "value": 72.3,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 1,
+   "quote": "2027年３月期中間期  1,293,820  936,363  72.3"
+  },
+  {
+   "m": "shares_outstanding",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "645,000,000",
+   "factor": 1e-06,
+   "value": 645.0,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 2,
+   "quote": "① 期末発行済株式数（自己株式を含む）  2027年３月期中間期  645,000,000株"
+  },
+  {
+   "m": "shares_avg",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "641,443,176",
+   "factor": 1e-06,
+   "value": 641.443176,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 2,
+   "quote": "③ 期中平均株式数（中間期）  2027年３月期中間期  641,443,176株  2026年３月期中間期  647,282,288株"
+  },
+  {
+   "m": "shares_avg",
+   "q": "2025Q3",
+   "kind": "Q",
+   "raw": "647,282,288",
+   "factor": 1e-06,
+   "value": 647.282288,
+   "file": "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+   "page": 2,
+   "quote": "③ 期中平均株式数（中間期）  2027年３月期中間期  641,443,176株  2026年３月期中間期  647,282,288株",
+   "restated_in": "2026Q3"
+  }
+ ]
+}

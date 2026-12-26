@@ -1,0 +1,591 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Netmarble_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 11
+        - 23
+        - 47
+        - 50
+        - 63
+        - 64
+        - 67
+        - 130
+        - 137
+        - 139
+        - 140
+        - 150
+        - 156
+        - 157
+        - 205
+        - 208
+        - 228
+        - 238
+        - 239
+      - cat: earnings
+        stem: 2026Q3_earnings_Netmarble_Earnings_Release_ENG
+        code: C
+        pages:
+        - 3
+        - 4
+        - 7
+        - 9
+      - cat: presentation
+        stem: 2026Q3_presentation_Netmarble_3Q26_실적발표_KOR
+        code: D
+        pages:
+        - 3
+        - 4
+        - 9
+      input_sha256: 7e1b95f366bec3f70920dec7af0cca2f063877277853b206e9b826f29652da65
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Netmarble_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 16
+        - 17
+        - 23
+        - 24
+        - 34
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 255
+      - cat: earnings
+        stem: 2026Q3_earnings_Netmarble_Earnings_Release_ENG
+        code: C
+        pages:
+        - 7
+        - 8
+      - cat: presentation
+        stem: 2026Q3_presentation_Netmarble_3Q26_실적발표_KOR
+        code: D
+        pages:
+        - 3
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2026Q3_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 33
+        - - 98
+          - 133
+        - - 142
+          - 232
+        - - 266
+          - 294
+      input_sha256: dc71256b9522ac82f96dd3d5688d6d556370dd909747daa2c0c7069d1f85cee5
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: 75508ec0e34fe6aa5f876412b93773534565668517f212a6f9eae71b36fe58ae
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2024Q1_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 64
+      input_sha256: 9e32df58ace7f80b8210e0a64a331b4526ecd5923247fe1aab897a3bc70750ee
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: 2bde8083246dc5004e41f501d8bed972dd2c5b63fd609d198b9a8625bec53b3f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2024Q2_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 10
+          - 92
+      input_sha256: a855422f949f48be86dd3d15b21586bbd0d163e076276e2eab447f18744570c0
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: 49e967df0f4c456217dd9dd54c5b9bbd7e73ac78886c9d073f70fa5060f43da4
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2024Q3_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 10
+          - 25
+        - - 86
+          - 156
+      input_sha256: e3774a073c9144a761fbceb0a50eeedee8873d3347f61c58d5fc03583b0ddbb1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      - cat: presentation
+        stem: 2024Q4_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: 7d71af457e4d08876e888b2327d4491c76520634bc3ede8c8e40e0b684fd3be1
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: presentation
+        stem: 2024Q4_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2024Q4_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 10
+          - 12
+      input_sha256: de9bbe4c5fa76642f7742c48a74e2343654bceb249c27c5ec6460f9038f0a22c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: ddc4305c9e18562e44f441c93f5c01da7590babf1d36a4dae55b7dbd8fe2e671
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2025Q1_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 10
+          - 25
+        - - 78
+          - 168
+      input_sha256: 44451853c7a3b96aeb040761eb24a6fc3c6107ad47881abeb45b61318b2e62f2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: 2d126ff1c6a62a0e8ae2f30df88e481109a7dae11a8826a1246cb382a3a2f73b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2025Q2_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 65
+      input_sha256: c4fd2141d505b266d615fc7839aaac28d6518444e8ce2645ed25eee0a2ba8c7f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: ba419d7c17f27eab42f8c8df935505d0a7f37ede480b3c0a43c48058dfaa3ba1
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: transcript
+        stem: 2025Q3_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 50
+      input_sha256: f49a01c59968426b7056ebaf97daedf5b3a845e50009f5fa31457d3918536337
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 11fcdb07606ae982e3b7bd1642b8a9af93d42e2bcd96bbd9b17b7c25efe2a823
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2025Q4_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 33
+        - - 114
+          - 204
+      input_sha256: ee95666dcd3bf7ff95bf6d7299a185f2b691c368818f51c26c79fb45ed7390fc
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: presentation
+        stem: 2026Q1_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: 2cb0bce8a3f361898d2a78f28b0769d043b4ccad59e029238588fd6a2465306a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: presentation
+        stem: 2026Q1_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2026Q1_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 33
+        - - 90
+          - 125
+        - - 142
+          - 173
+        - - 184
+          - 236
+      input_sha256: acc709c23be47eb4cb97f711c42cc88cacf0f59b322a351b6168167b28a70b1d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: presentation
+        stem: 2026Q2_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      input_sha256: 70ce5689f67b2fdcc5ab16cc59eb2241e4e22659abcff87b672c66b1239a95a2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Netmarble_Earnings_Release
+        code: A
+        pages:
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+      - cat: presentation
+        stem: 2026Q2_presentation_Netmarble_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2026Q2_transcript_Netmarble_Transcript
+        code: T
+        lines:
+        - - 8
+          - 33
+        - - 90
+          - 153
+        - - 170
+          - 220
+      input_sha256: 05526558c1fc61a945716ce7c4ca02cc1ec7034208a7fd4a0a10972daeb1686b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

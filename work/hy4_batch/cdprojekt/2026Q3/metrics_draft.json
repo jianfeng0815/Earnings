@@ -1,0 +1,325 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Sales revenue  208 175  302 924  643 483  657 946"
+    },
+    {
+      "id": "rev_products",
+      "label": "产品销售收入",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Sales of products  2  202 756  288 476  623 796  624 552"
+    },
+    {
+      "id": "rev_goods",
+      "label": "商品及材料销售收入",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Sales of goods for resale and materials  2  5 419  14 448  19 687  33 394"
+    },
+    {
+      "id": "cogs",
+      "label": "销售成本",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Cost of sales of products, goods for resale and materials  14 331  23 310  43 721  61 307"
+    },
+    {
+      "id": "gross_profit",
+      "label": "毛利",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Gross profit on sales  193 844  279 614  599 762  596 639"
+    },
+    {
+      "id": "opex",
+      "label": "经营费用合计",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "D13",
+      "quote": "Operating costs  85 674  93 758  8 084  9%"
+    },
+    {
+      "id": "selling_exp",
+      "label": "销售费用",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Selling expenses  3  40 813  31 006  97 911  89 674"
+    },
+    {
+      "id": "admin_exp",
+      "label": "管理费用",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Administrative expenses, including:  3  61 677  61 454  171 186  157 808"
+    },
+    {
+      "id": "research_cost",
+      "label": "研究项目费用(含于管理费用)",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "cost of research projects  3  10 276  10 174  29 276  28 051"
+    },
+    {
+      "id": "other_op_inc",
+      "label": "其他经营收入",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Other operating income  4  10 688  9 141  23 028  17 293"
+    },
+    {
+      "id": "other_op_exp",
+      "label": "其他经营支出",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Other operating expenses  4  1 956  2 299  8 231  6 115"
+    },
+    {
+      "id": "ebit",
+      "label": "营业利润",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Operating profit  100 086  193 940  345 456  360 132"
+    },
+    {
+      "id": "fin_inc",
+      "label": "财务收入",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Finance income  5  20 211  24 762  62 721  90 460"
+    },
+    {
+      "id": "fin_cost",
+      "label": "财务费用",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Finance costs  5  6 030  8 494  19 268  38 539"
+    },
+    {
+      "id": "pbt",
+      "label": "税前利润",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Profit before tax  114 267  210 208  388 909  412 053"
+    },
+    {
+      "id": "tax",
+      "label": "所得税",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Income tax  6  5 755  19 310  31 249  39 545"
+    },
+    {
+      "id": "np_cont",
+      "label": "持续经营净利润",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Net profit on continuing operations  108 512  190 898  357 660  372 508"
+    },
+    {
+      "id": "np_disc",
+      "label": "终止经营净利润",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Net profit on discontinued operations  7  -  2 594  -  1 714"
+    },
+    {
+      "id": "np",
+      "label": "净利润",
+      "unit": "百万PLN",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Net profit  108 512  193 492  357 660  374 222"
+    },
+    {
+      "id": "rev_witcher",
+      "label": "巫师IP自有项目收入",
+      "unit": "百万PLN",
+      "section": "产品",
+      "src": "A33",
+      "quote": "The Witcher - own projects  40 819  28 341  112 545  93 834"
+    },
+    {
+      "id": "rev_cyberpunk",
+      "label": "赛博朋克IP自有项目收入",
+      "unit": "百万PLN",
+      "section": "产品",
+      "src": "A33",
+      "quote": "Cyberpunk - own projects  137 913  263 899  406 512  543 832"
+    },
+    {
+      "id": "rev_ip_licensing",
+      "label": "IP授权收入",
+      "unit": "百万PLN",
+      "section": "产品",
+      "src": "A33",
+      "quote": "Revenue from IP licensing  29 380  10 559  124 196  19 940"
+    },
+    {
+      "id": "rev_box",
+      "label": "游戏实体版收入",
+      "unit": "百万PLN",
+      "section": "分部",
+      "src": "A32",
+      "quote": "Games - box issues  9 482  21 242  37 475  55 823"
+    },
+    {
+      "id": "rev_digital",
+      "label": "游戏数字版收入",
+      "unit": "百万PLN",
+      "section": "分部",
+      "src": "A32",
+      "quote": "Games - digital issues  168 863  271 122  481 337  582 182"
+    },
+    {
+      "id": "rev_channel_other",
+      "label": "其他渠道收入(主要为IP授权)",
+      "unit": "百万PLN",
+      "section": "分部",
+      "src": "A32",
+      "quote": "Other revenue  29 830  10 560  124 671  19 941"
+    },
+    {
+      "id": "w3_steam_ccu",
+      "label": "巫师3重制版Steam同时在线峰值",
+      "unit": "千人",
+      "section": "运营KPI",
+      "src": "A28",
+      "quote": "concurrent players on Steam, at the same time reached 138 thousand"
+    },
+    {
+      "id": "cp2077_steam_ccu",
+      "label": "赛博朋克2077 Steam同时在线峰值(10月)",
+      "unit": "千人",
+      "section": "运营KPI",
+      "src": "C1",
+      "quote": "Cyberpunk 2077 reached  its highest Steam concurrent player figure, at over 187 thousand"
+    },
+    {
+      "id": "cp2077_units",
+      "label": "赛博朋克2077累计销量",
+      "unit": "百万份",
+      "section": "运营KPI",
+      "src": "A28",
+      "quote": "Cyberpunk 2077 had sold 40 million copies"
+    },
+    {
+      "id": "pl_units",
+      "label": "往日之影累计销量",
+      "unit": "百万份",
+      "section": "运营KPI",
+      "src": "A28",
+      "quote": "the sales of Phantom Liberty, the Cyberpunk 2077 expansion, exceeded 15 million copies"
+    },
+    {
+      "id": "cfo_q3",
+      "label": "经营活动现金净流入(Q3)",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A16",
+      "quote": "Net cash inflows from operating activities of PLN 249 735"
+    },
+    {
+      "id": "cfi_ytd",
+      "label": "投资活动现金净额(1-9月)",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A3",
+      "quote": "Net cash from investing activities  (556 197)  (363 044)  (129 953)  (85 694)"
+    },
+    {
+      "id": "net_cash_q3",
+      "label": "现金净流入(Q3)",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A16",
+      "quote": "The total amount of Net cash inflows for the third quarter of the current year was PLN 27 605 thousand."
+    },
+    {
+      "id": "dev_capex_q3",
+      "label": "开发项目现金支出(Q3)",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A16",
+      "quote": "financing of cash outflows related to development projects in progress of PLN 176 851 thousand"
+    },
+    {
+      "id": "cash_reserves",
+      "label": "现金储备(现金+3个月以上存款+债券)",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "C2",
+      "quote": "ourcashreservesgrewby31millionPLN,toover1.3billionPLN"
+    },
+    {
+      "id": "total_assets",
+      "label": "总资产",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A3",
+      "quote": "Total assets  3 953 371  3 503 320  905 242  828 855"
+    },
+    {
+      "id": "noncurrent_liab",
+      "label": "非流动负债",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A3",
+      "quote": "Non-current liabilities  42 611  33 157  9 757  7 845"
+    },
+    {
+      "id": "current_liab",
+      "label": "流动负债",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A3",
+      "quote": "Current liabilities  222 786  180 304  51 013  42 658"
+    },
+    {
+      "id": "equity",
+      "label": "股东权益",
+      "unit": "百万PLN",
+      "section": "资产负债与现金",
+      "src": "A3",
+      "quote": "Equity  3 687 974  3 289 859  844 471  778 352"
+    },
+    {
+      "id": "share_capital",
+      "label": "股本",
+      "unit": "百万PLN",
+      "section": "股本",
+      "src": "A3",
+      "quote": "Share capital  99 911  99 911  22 878  23 638"
+    },
+    {
+      "id": "shares_wavg",
+      "label": "加权平均流通股数",
+      "unit": "百万股",
+      "section": "股本",
+      "src": "A3",
+      "quote": "Weighted average number of outstanding shares"
+    }
+  ],
+  "notes": "财报原文金额单位为千PLN，入表时需除以1000换算为百万PLN。股数原文单位为千股，99 853千股即99.853百万股。A7/A32/A33各行依次为2026Q3、2025Q3、2026年1-9月、2025年1-9月四列，均按单一指标处理。2025年比较数据为重述口径：GOG.COM分部已出售，转入终止经营；另有预提税更正。公司声明业务同质、不划分经营分部，因此'分部'板块仅收录公司自列的分销渠道收入拆分（实体/数字/其他）。产品口径取Note 2的收入类别；'Other'类别金额极小（Q3仅63千PLN），未收录。现金流方面，Q3经营现金流、现金净流入和开发支出取自A16文字披露；投资活动现金净额仅有1-9月累计数（A3）。现金储备为演示稿中的约数（超过13亿PLN，Q3增加约31百万PLN），A16的精确增量为30 885千PLN。赛博朋克Steam在线峰值发生在10月，属期后事件。资产负债表数据为2026-09-30时点，比较期为2025-12-31。根据要求，未收录每股指标、净利率比率、地区收入及费用性质明细，也未收录母公司单体报表数据。"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "kakaogames",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "facts: raw not in quote opex -95379948856",
+    "facts: raw not in quote opex -132914294039",
+    "facts: raw not in quote op_inc -26310439903",
+    "facts: raw not in quote op_inc -5446586386",
+    "facts: raw not in quote other_exp -1555993185",
+    "facts: raw not in quote other_exp -4437109090",
+    "facts: raw not in quote fin_exp -9957258066",
+    "facts: raw not in quote fin_exp -2785425932",
+    "facts: raw not in quote equity_method -507886251",
+    "facts: raw not in quote equity_method -545754123",
+    "facts: raw not in quote pretax -24979699346",
+    "facts: raw not in quote ni_cont -17078419863",
+    "facts: raw not in quote ni -17078419863",
+    "facts: raw not in quote ni_parent -22369217030",
+    "facts: raw not in quote op_inc_sep -8536829695",
+    "facts: raw not in quote ni_sep -17596275681",
+    "info: gateway/usage not sealed on HY4"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 34183,
+      "usage": {
+        "input_tokens": 27901,
+        "output_tokens": 8706,
+        "cache_read_input_tokens": 707
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 35710,
+      "usage": {
+        "input_tokens": 28081,
+        "output_tokens": 5139,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

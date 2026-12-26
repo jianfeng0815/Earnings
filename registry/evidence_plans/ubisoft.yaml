@@ -1,0 +1,77 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Ubisoft_H1_FY27_Earnings_PR
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+      - cat: presentation
+        stem: 2026Q3_presentation_Ubisoft_H1_FY27_Slideshow
+        code: B
+        pages:
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 13
+        - 15
+        - 17
+      input_sha256: b1153bc7f88def9af889b2e220060925fa047476fbbdfe570fe82dc0244e03d9
+      system_sha256: edcf9514c7a8b266781f3fe83e4bfc04d70df1d02047fb883e95a297149ab500
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Ubisoft_H1_FY27_Earnings_PR
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 15
+      - cat: presentation
+        stem: 2026Q3_presentation_Ubisoft_H1_FY27_Slideshow
+        code: B
+        pages:
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+        - 15
+      - cat: transcript
+        stem: 2026Q3_transcript_Ubisoft_H1FY27_EarningsCall_PreparedRemarks_earningscall
+        code: T
+        lines:
+        - - 8
+          - 33
+      input_sha256: ba3f4c6d5031b1325d9493568104ccbc68f698ac55d3794382f2ee5094d2fcef
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

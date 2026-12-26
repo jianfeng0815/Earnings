@@ -32,7 +32,7 @@ def load(slug, quarter, task):
 
 def check_sealed(slug, quarter, task, u, raw, src):
     e = []
-    if u.get("model") != "claude-opus-5.5" or u.get("status") != "completed": e.append(f"{task}: gateway/usage not sealed")
+    if u.get("model") != "hy4-ioa" or u.get("status") != "completed": e.append(f"{task}: gateway/usage not sealed on HY4")
     if u.get("output_sha256") != hashlib.sha256(raw.encode()).hexdigest(): e.append(f"{task}: output hash drift")
     plan = P.load_plan(slug, quarter, task)
     if not plan: e.append(f"{task}: no plan")
@@ -40,28 +40,41 @@ def check_sealed(slug, quarter, task, u, raw, src):
         inp, _ = P.compose(slug, quarter, task, plan)
         if u.get("input_sha256") != plan.get("input_sha256") or hashlib.sha256(inp.encode()).hexdigest() != plan["input_sha256"]:
             e.append(f"{task}: evidence hash drift")
-        sysv = P.derived_info_variant() if plan.get("variant") == "tencent_info_final" else P.SYS[task]
+        sysv = P.derived_info_variant() if plan.get("variant") == "tencent_info_final" else (
+            P.batch_info_variant() if plan.get("variant") == "batch_info_final" else (
+            P.batch_facts_variant() if plan.get("variant") == "batch_facts_final" else P.SYS[task]))
         if u.get("system_sha256") and u["system_sha256"] != plan.get("system_sha256"): e.append(f"{task}: prompt hash drift (usage)")
         if hashlib.sha256(sysv.encode()).hexdigest() != plan["system_sha256"]: e.append(f"{task}: prompt hash drift (code)")
     return e
 
 
-def check_answer(task, answer, src):
+def check_answer(task, answer, src, slug=None):
     e = []
-    for x in P.local_quote_check(task, answer, src): e.append(f"{task}: quote {x[1]} {x[2]}")
+    for x in P.local_quote_check(task, answer, src, slug): e.append(f"{task}: quote {x[1]} {x[2]}")
     if task == "facts":
+        if not answer.get("facts") and not answer.get("missing"):
+            e.append("facts: empty answer without a missing-metric list")
         for f in answer.get("facts", []):
+            raw0 = str(f.get("raw", "")).strip().replace("−", "-")
+            if re.search(r"[\s|;]", raw0) or ("(" in raw0) != (")" in raw0):
+                e.append(f"facts: malformed raw {f.get('m')} {f.get('raw')}")
             if P.num(f) is None: e.append(f"facts: unparseable raw/factor {f.get('m')} {f.get('raw')}")
-            r = str(f.get("raw", "")).strip().replace("−", "-").strip("()").replace(",", "")
-            q = P.norm(str(f.get("quote", "")).replace(",", ""))
+            r = raw0.strip("()").replace(",", "")
+            q = P.norm(str(f.get("quote", "")).replace(",", "").replace(" ", ""))
             n = abs(float(r)) if r.lstrip("-").replace(".", "", 1).isdigit() else None
+            # Space is a thousands separator in some official tables; the quote
+            # must still contain the exact original digits (or parentheses).
             if r and r not in q and ("-" + r) not in q and (n is None or f"({n:g})" not in q):
                 e.append(f"facts: raw not in quote {f.get('m')} {f.get('raw')}")
     else:
+        banned = ["表现强劲", "稳健", "持续发力", "看好", "赋能", "护城河", "用户参与度提升", "亮眼",
+                  "强劲增长", "持续向好", "行稳致远", "高质量发展", "多款长青", "抓手"]
         cnt = defaultdict(int); total = 0
         for i, it in enumerate(answer.get("items", []), 1):
             t = it.get("type"); cnt[t] += 1; total += 1
             if t not in CAPS: e.append(f"info#{i}: bad type {t}")
+            for w in banned:
+                if w in str(it.get("text", "")): e.append(f"info#{i}: banned phrase {w}")
         for t, n in cnt.items():
             if t in CAPS and n > CAPS[t]: e.append(f"info/{t}: {n} > cap {CAPS[t]}")
         if total > 8: e.append(f"info: {total} > total cap 8")
@@ -148,7 +161,7 @@ def main(slug, quarter, bench=None, recalc=None):
         u, a, src, raw = load(slug, quarter, t)
         answers[t] = a
         errs += check_sealed(slug, quarter, t, u, raw, src)
-        errs += check_answer(t, a, src)
+        errs += check_answer(t, a, src, slug)
         stats[t] = {"input_chars": u["input_chars"], "usage": u.get("usage"), "n": len(a.get("facts", a.get("items", [])))}
     review_pts = []
     if bench:

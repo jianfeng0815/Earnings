@@ -1,0 +1,325 @@
+{
+  "metrics": [
+    {
+      "id": "rev_h1",
+      "label": "营业收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Revenue  83,151  76,279"
+    },
+    {
+      "id": "cogs_h1",
+      "label": "营业成本（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Cost of sales  (34,631)  (36,406)"
+    },
+    {
+      "id": "gp_h1",
+      "label": "毛利（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Gross profit  48,521  39,873"
+    },
+    {
+      "id": "sga_h1",
+      "label": "销售及管理费用（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Selling, general and administrative expenses  (24,671)  (25,712)"
+    },
+    {
+      "id": "op_h1",
+      "label": "营业利润（IFRS，上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Operating profit  24,946  14,013"
+    },
+    {
+      "id": "fin_inc_h1",
+      "label": "财务收益（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Finance income  908  1,645"
+    },
+    {
+      "id": "fin_cost_h1",
+      "label": "财务费用（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Finance costs  (471)  (162)"
+    },
+    {
+      "id": "equity_inc_h1",
+      "label": "权益法投资收益（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A5",
+      "quote": "Share of profit of associates accounted for using the equity method was ¥40,792 million, up 835.6% year-on-"
+    },
+    {
+      "id": "pbt_h1",
+      "label": "税前利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Profit before tax  29,743  56,287"
+    },
+    {
+      "id": "tax_h1",
+      "label": "所得税费用（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Income tax expense  (6,928)  (18,719)"
+    },
+    {
+      "id": "np_h1",
+      "label": "期间利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Profit for the period  22,815  37,569"
+    },
+    {
+      "id": "np_parent_h1",
+      "label": "归母净利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Owners of the parent  23,027  37,072"
+    },
+    {
+      "id": "rev_q",
+      "label": "营业收入（单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "Revenue (IFRS)  41.7  41.4  31.3  33.2  37.2  39.1  5%  -6%"
+    },
+    {
+      "id": "op_q",
+      "label": "营业利润（IFRS，单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "Operating profit (IFRS)*  13.8  11.1  -8.1  1.8  7.4  6.6  -11%  -41%"
+    },
+    {
+      "id": "op_ng_q",
+      "label": "营业利润（Non-GAAP，单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "Operating profit (Non-GAAP)*  12.5  11.3  2.1  2.2  7.2  6.3  -12%  -44%"
+    },
+    {
+      "id": "fin_net_q",
+      "label": "财务收益/费用净额（单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "Finance income / costs (net)  0.4  0.1  0.6  -2.8  1.8  -0.3  -  -"
+    },
+    {
+      "id": "equity_inc_q",
+      "label": "权益法投资收益（单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%"
+    },
+    {
+      "id": "pbt_q",
+      "label": "税前利润（单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "Profit before tax  15.9  13.9  -5.5  1.5  49.8  6.5  -87%  -53%"
+    },
+    {
+      "id": "np_parent_q",
+      "label": "归母净利润（单季Q2）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "B3",
+      "quote": "11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%"
+    },
+    {
+      "id": "seg_game_rev",
+      "label": "游戏业务收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A5",
+      "quote": "Revenue of the Game Business was ¥23,897 million, down 28.8% year-on-year"
+    },
+    {
+      "id": "seg_game_op",
+      "label": "游戏业务分部利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A16",
+      "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+    },
+    {
+      "id": "seg_live_rev",
+      "label": "直播业务收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A5",
+      "quote": "Revenue of the Live Streaming Business was ¥19,757 million, down 2.5% year-on-year"
+    },
+    {
+      "id": "seg_live_op",
+      "label": "直播业务分部利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A16",
+      "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+    },
+    {
+      "id": "seg_sports_rev",
+      "label": "体育与智慧城市业务收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A5",
+      "quote": "Revenue of the Sports & Smart City Business was ¥28,011 million, up 14.0% year-on-year"
+    },
+    {
+      "id": "seg_sports_op",
+      "label": "体育与智慧城市业务分部利润（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A16",
+      "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+    },
+    {
+      "id": "seg_health_rev",
+      "label": "医疗健康业务收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A6",
+      "quote": "Revenue of the Healthcare & Medical Business was ¥3,480 million, down 6.4% year-on-year"
+    },
+    {
+      "id": "seg_health_op",
+      "label": "医疗健康业务分部利润（亏损，上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A6",
+      "quote": "loss was ¥1,450 million, compared with segment loss of ¥2,327 million"
+    },
+    {
+      "id": "seg_new_rev",
+      "label": "新业务及其他收入（上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A6",
+      "quote": "Revenue of the New Businesses and Others was ¥1,398 million, up 13.1% year-on-year"
+    },
+    {
+      "id": "seg_new_op",
+      "label": "新业务及其他分部利润（亏损，上半年累计）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A6",
+      "quote": "was ¥1,156 million, compared with segment loss of ¥707 million"
+    },
+    {
+      "id": "ptcgp_mau",
+      "label": "宝可梦TCG Pocket 季度平均MAU",
+      "unit": "百万",
+      "section": "运营KPI",
+      "src": "B6",
+      "quote": "of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
+    },
+    {
+      "id": "ptcgp_overseas_share",
+      "label": "宝可梦TCG Pocket 海外虚拟货币消费占比",
+      "unit": "%",
+      "section": "运营KPI",
+      "src": "B6",
+      "quote": "of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
+    },
+    {
+      "id": "pococha_dl",
+      "label": "Pococha累计下载量（日本）",
+      "unit": "百万",
+      "section": "运营KPI",
+      "src": "B7",
+      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+    },
+    {
+      "id": "iriam_dl",
+      "label": "IRIAM累计下载量（日本）",
+      "unit": "百万",
+      "section": "运营KPI",
+      "src": "B7",
+      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+    },
+    {
+      "id": "join_facilities",
+      "label": "日本使用Join的医疗机构数",
+      "unit": "家",
+      "section": "运营KPI",
+      "src": "B9",
+      "quote": "Medical: Facilities using Join in Japan reached 620 facilities at the end of Q2"
+    },
+    {
+      "id": "home_games_q",
+      "label": "棒球主场比赛场次（单季，含高潮系列赛）",
+      "unit": "场",
+      "section": "运营KPI",
+      "src": "B8",
+      "quote": "the number of home games (incl. Climax Series) held per quarter"
+    },
+    {
+      "id": "cash",
+      "label": "现金及现金等价物（期末）",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A8",
+      "quote": "Cash and cash equivalents  103,046  81,802"
+    },
+    {
+      "id": "total_assets",
+      "label": "总资产（期末）",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A8",
+      "quote": "Total assets  333,244  308,572"
+    },
+    {
+      "id": "total_liab",
+      "label": "总负债（期末）",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "compared to the end of the previous fiscal year to ¥74,739 million."
+    },
+    {
+      "id": "total_equity",
+      "label": "权益合计（期末）",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "to the end of the previous fiscal year to ¥233,833 million."
+    },
+    {
+      "id": "cfo_h1",
+      "label": "经营活动现金流净额（上半年累计）",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Net cash flows from (used in) operating activities  15,055  (1,821)"
+    }
+  ],
+  "notes": "一、期间口径：工作簿期间2026Q3对应DeNA FY2026第二财季（2026年7–9月）。\n\n二、两类数据来源：\n1. 短信（A系列）仅披露上半年累计数（2026年4–9月），已在标签中注明“上半年累计”。\n2. 单季Q2数据来自演示材料B3，原文以十亿日元列示、精确到0.1，已换算为百万日元（如39.1十亿日元=39,100百万日元），精度有限。\n\n三、单季数值读取说明：\n1. B3表格中权益法投资收益与归母净利润两行的项目名称跨行，摘录仅含数值行；读取时取FY2026 Q2列（倒数第三个数）。\n2. 棒球主场场次摘录为表头说明行，FY2026 Q2对应数值为38场（数值行：32  35  2  3  31  36  1  3  30  38）。\n\n四、分部口径：\n1. 分部收入取含分部间收入的“Total”口径。\n2. 分部利润同一表行包含各分部数值，按列取值：游戏6,800、直播1,903、体育与智慧城市9,855、医疗健康-1,450、新业务-1,156。\n3. 2025年同期分部数据已按新分部（智慧城市并入体育）重述。\n\n五、运营KPI说明：\n1. Pococha/IRIAM下载量为截至2026年9月的日本累计值。\n2. MAU和海外消费占比为原文约数（approx. 21 million、nearly 70%）。\n\n六、未纳入项：\n1. 未披露的内容不做推测，包括单季Q2的游戏虚拟货币消费额和各服务收入数值（图表数据未给出）。\n2. 按要求未纳入全年指引、每股指标及股东权益明细。"
+}

@@ -1,0 +1,309 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Revenues  1  456  395"
+    },
+    {
+      "id": "cogs",
+      "label": "销售成本",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Cost of goods sold  2  -269  -203"
+    },
+    {
+      "id": "gross_profit",
+      "label": "毛利",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Gross profit  187  192"
+    },
+    {
+      "id": "selling_exp",
+      "label": "销售费用",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Selling expenses  2  -59  -50"
+    },
+    {
+      "id": "admin_exp",
+      "label": "管理费用",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Administrative expenses  2  -29  -29"
+    },
+    {
+      "id": "other_income",
+      "label": "其他营业收入",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Other income  4  43  2"
+    },
+    {
+      "id": "other_expense",
+      "label": "其他营业费用",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Other expenses  -0  -3"
+    },
+    {
+      "id": "divest_gain",
+      "label": "出售子公司Playrion收益",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A19",
+      "quote": "The disposal resulted in a gain of MSEK 40, which is recognised in other operating income."
+    },
+    {
+      "id": "op_profit",
+      "label": "营业利润",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Operating profit  142  112"
+    },
+    {
+      "id": "op_margin",
+      "label": "营业利润率",
+      "unit": "%",
+      "section": "损益",
+      "src": "A4",
+      "quote": "Operating margin  31%  28%"
+    },
+    {
+      "id": "fin_income",
+      "label": "财务收入",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Financial income  4  5"
+    },
+    {
+      "id": "pbt",
+      "label": "财务项目后利润（税前利润）",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Profit after financial items  146  116"
+    },
+    {
+      "id": "tax",
+      "label": "所得税",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Tax  -19  -23"
+    },
+    {
+      "id": "net_profit",
+      "label": "本期净利润",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Profit for the period  127  93"
+    },
+    {
+      "id": "da",
+      "label": "折旧、摊销及减值合计",
+      "unit": "百万SEK",
+      "section": "损益",
+      "src": "A15",
+      "quote": "Adjustment of depreciation, amortisation and write-downs  112  90"
+    },
+    {
+      "id": "rev_pc",
+      "label": "PC收入",
+      "unit": "百万SEK",
+      "section": "产品",
+      "src": "A18",
+      "quote": "PC  383  349"
+    },
+    {
+      "id": "rev_console",
+      "label": "主机收入",
+      "unit": "百万SEK",
+      "section": "产品",
+      "src": "A18",
+      "quote": "Console  57  32"
+    },
+    {
+      "id": "rev_mobile",
+      "label": "移动端收入",
+      "unit": "百万SEK",
+      "section": "产品",
+      "src": "A18",
+      "quote": "Mobile  10  11"
+    },
+    {
+      "id": "rev_other_cat",
+      "label": "其他品类收入",
+      "unit": "百万SEK",
+      "section": "产品",
+      "src": "A18",
+      "quote": "Other  6  3"
+    },
+    {
+      "id": "rev_steam",
+      "label": "Steam平台收入",
+      "unit": "百万SEK",
+      "section": "运营KPI",
+      "src": "A18",
+      "quote": "MSEK 375 (MSEK 341)"
+    },
+    {
+      "id": "coming_releases",
+      "label": "待发布作品数",
+      "unit": "款",
+      "section": "运营KPI",
+      "src": "A4",
+      "quote": "Coming releases  7  8"
+    },
+    {
+      "id": "avg_employees",
+      "label": "平均员工人数",
+      "unit": "人",
+      "section": "运营KPI",
+      "src": "A4",
+      "quote": "Average number of employees  707  654"
+    },
+    {
+      "id": "cap_dev",
+      "label": "资本化开发支出（期末余额）",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Capitalised development  1,153  1,738"
+    },
+    {
+      "id": "licenses",
+      "label": "许可、商标及类似权利",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Licenses, brands and similar rights  85  115"
+    },
+    {
+      "id": "ar",
+      "label": "应收账款",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Accounts receivable  218  185"
+    },
+    {
+      "id": "prepaid",
+      "label": "预付费用及应计收入",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Prepaid expenses and accrued revenue  206  80"
+    },
+    {
+      "id": "cash",
+      "label": "现金及现金等价物",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Cash and cash equivalents  814  1,020"
+    },
+    {
+      "id": "total_assets",
+      "label": "总资产",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "TOTAL ASSETS  2,825  3,468"
+    },
+    {
+      "id": "total_equity",
+      "label": "股东权益合计",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Total equity  2,165  2,703"
+    },
+    {
+      "id": "accrued_exp",
+      "label": "应计费用及预收收入",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A13",
+      "quote": "Accrued expenses and prepaid revenues  271  304"
+    },
+    {
+      "id": "equity_ratio",
+      "label": "权益资产比率",
+      "unit": "%",
+      "section": "资产负债与现金",
+      "src": "A4",
+      "quote": "Equity/assets ratio  77%  78%"
+    },
+    {
+      "id": "cfo",
+      "label": "经营活动现金流",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A15",
+      "quote": "Cash flow from current operations  197  195"
+    },
+    {
+      "id": "capex_dev",
+      "label": "资本化开发投资",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A15",
+      "quote": "Investments in capitalised development  -166  -182"
+    },
+    {
+      "id": "cfi",
+      "label": "投资活动现金流",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A15",
+      "quote": "Cash flow from investing activities  -160  -182"
+    },
+    {
+      "id": "cff",
+      "label": "筹资活动现金流",
+      "unit": "百万SEK",
+      "section": "资产负债与现金",
+      "src": "A15",
+      "quote": "Cash flow from financing activities  -184  -10"
+    },
+    {
+      "id": "avg_shares",
+      "label": "稀释前平均股数",
+      "unit": "百万股",
+      "section": "股本",
+      "src": "A4",
+      "quote": "Average number of shares before dilution, millions  105  106"
+    },
+    {
+      "id": "buyback_shares",
+      "label": "本季回购股数",
+      "unit": "百万股",
+      "section": "股本",
+      "src": "A9",
+      "quote": "total of 1,221,425 shares were repurchased for an"
+    },
+    {
+      "id": "buyback_amt",
+      "label": "回购金额",
+      "unit": "百万SEK",
+      "section": "股本",
+      "src": "A15",
+      "quote": "Repurchase of own shares  -178  -"
+    }
+  ],
+  "notes": "1. 口径：均为集团口径单季（2026Q3），括号内为上年同期。货币单位为百万瑞典克朗（MSEK）；回购股数1,221,425股折算为1.221425百万股。\n2. 分部与产品：公司仅有一个报告分部（A18），故无分部指标。产品口径采用公司列示的产品类别收入（PC/主机/移动/其他）。Steam收入属单一平台集中度披露，归入运营KPI。\n3. 剔除项：\n- 按要求未列地区收入明细（美国/瑞典/欧洲其他/其他地区）。\n- 未列成本附注明细（已发布游戏摊销94、版税67、非资本化开发66等）。\n- 未列每股收益与权益明细。\n- 未列母公司报表数据。\n- 财务费用为0，未单列。\n- 稀释后平均股数与稀释前相同，未单列。\n4. 关于月活：「每月六百万玩家」出自公司简介（A21），非本期KPI，未纳入。\n5. 关于其他营业收入：其他营业收入43中含出售Playrion收益40，属一次性项目，单列于divest_gain。"
+}

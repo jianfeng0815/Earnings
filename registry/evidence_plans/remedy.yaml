@@ -1,0 +1,758 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Remedy_Q3_2026_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: 2c434b3e3b58f65aa875ec9e1347f243dfa5c753d7e5ed72c52abf9907e4bf38
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Remedy_Q3_2026_Business_Review
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 14
+      - cat: transcript
+        stem: 2026Q3_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 14
+          - 72
+      input_sha256: 78091f9f41c68dec3c16c7d3ce4a16deb820090b1990fb52529181952bc95444
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 7
+      - cat: earnings
+        stem: 2024Q1_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 20
+      input_sha256: 608c7f6f189c453c776bc9f96e29517a5e2580aed4d90579ad38df98c1daefab
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+      - cat: earnings
+        stem: 2024Q1_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 2
+        - 5
+        - 11
+        - 19
+        - 20
+      - cat: transcript
+        stem: 2024Q1_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 26
+          - 41
+        - - 114
+          - 116
+      input_sha256: c5085d46e5303653098492c43cba4067d1bf8ec8c2c607e4d38e4e6f716e3424
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+        - 9
+        - 10
+        - 15
+        - 16
+        - 17
+        - 18
+        - 21
+      - cat: earnings
+        stem: 2024Q2_earnings_Remedy_Half_Year_Report_2
+        code: B
+        pages:
+        - 2
+        - 4
+        - 7
+        - 9
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 23
+      input_sha256: e643e0c60f112e9a8c53c75a740dda8838afe031cbaf73c44ac93559cbd37d0f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 13
+        - 14
+      - cat: earnings
+        stem: 2024Q2_earnings_Remedy_Half_Year_Report_2
+        code: B
+        pages:
+        - 2
+        - 4
+        - 6
+        - 7
+        - 13
+        - 16
+        - 22
+        - 23
+      - cat: transcript
+        stem: 2024Q2_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 26
+          - 41
+        - - 122
+          - 156
+      input_sha256: ad633ae532bada33113c6e7dfd848cfcc039d9e5f66a99fabafe7df4f2299299
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+      input_sha256: 1fd78c6edc44313dd6fa94150c0b03b3ec0e4c553ca26c8d6a70598a27cb11cf
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+      - cat: transcript
+        stem: 2024Q3_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 14
+          - 26
+      input_sha256: 11607e772a2f23f0cc9caff76a4f2c21685f8c1075a0bbb0bb31372e3219d64e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Remedy_Annual_Report
+        code: A
+        pages:
+        - 9
+        - 11
+        - 12
+        - 16
+        - 17
+        - 18
+        - 27
+        - 44
+        - 45
+      - cat: earnings
+        stem: 2024Q4_earnings_Remedy_Annual_Report_2
+        code: B
+        pages:
+        - 2
+        - 4
+        - 5
+        - 13
+        - 14
+        - 15
+        - 17
+        - 20
+        - 21
+        - 22
+        - 23
+        - 36
+        - 54
+        - 56
+        - 58
+      input_sha256: 79fd88976f423b2a47094885edbf15e5cad8dcda95af9bd4fc898917cbb8ef78
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Remedy_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 6
+        - 7
+        - 11
+        - 12
+        - 13
+        - 16
+        - 17
+        - 18
+        - 22
+        - 23
+        - 25
+        - 27
+        - 34
+        - 36
+      - cat: earnings
+        stem: 2024Q4_earnings_Remedy_Annual_Report_2
+        code: B
+        pages:
+        - 5
+        - 37
+        - 69
+      - cat: transcript
+        stem: 2024Q4_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 10
+          - 43
+      input_sha256: c419cfe35e0064e2fdd3494fccb856ef05c809f50d6acd8fe321581f3afe061c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+      input_sha256: afa42dd133e3a64fcf4237a5cc20e189b1d215949b010d920157c0d41574020d
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+      - cat: transcript
+        stem: 2025Q1_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 26
+          - 73
+        - - 114
+          - 132
+      input_sha256: cc9b91933a48e56be79b3317626f2f188b6b14bb0d7ed4c6824486d0d1a6a7af
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: 053814337103025c342c47f38b33d0a14603c11ce16413bc8e235f9454880648
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 13
+      - cat: transcript
+        stem: 2025Q2_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 22
+          - 93
+        - - 118
+          - 157
+        - - 162
+          - 183
+      input_sha256: 4513e7aca196002672b5cc7b0a4e613f5251cbb0de6874e11801ec28ce92cb39
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 13
+        - 14
+        - 15
+        - 17
+        - 19
+        - 20
+      - cat: earnings
+        stem: 2025Q3_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 6
+        - 7
+        - 12
+        - 15
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 26
+      input_sha256: 2f25edd687c0bee06f6688655bf2036ff97cb484884c5ee4a63c01b0076e6767
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 13
+      - cat: earnings
+        stem: 2025Q3_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 3
+        - 5
+        - 7
+        - 9
+        - 10
+        - 13
+        - 14
+        - 15
+        - 27
+        - 28
+      - cat: transcript
+        stem: 2025Q3_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 10
+          - 64
+      input_sha256: d572cceace9f9698a4b47b22649703e9f0aa6e476b1a4de00ff8c226ee80b2ca
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Annual_Report
+        code: A
+        pages:
+        - 3
+        - 11
+        - 19
+        - 43
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Annual_Report_2
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 11
+        - 12
+        - 19
+        - 21
+        - 22
+        - 54
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Financial_Statements_Release
+        code: E
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 9
+        - 10
+        - 25
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Financial_Statements_Release_2
+        code: F
+        pages:
+        - 29
+        - 36
+      input_sha256: df95c16e799328fcb4697838c4dc5ac4d5cb07d650b5abdbeec07e72b28f3bd5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Annual_Report
+        code: A
+        pages:
+        - 6
+        - 8
+        - 9
+        - 13
+        - 15
+        - 18
+        - 19
+        - 20
+        - 22
+        - 27
+        - 29
+        - 36
+        - 37
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Annual_Report_2
+        code: B
+        pages:
+        - 3
+        - 5
+        - 33
+        - 65
+      - cat: earnings
+        stem: 2025Q4_earnings_Remedy_Financial_Statements_Release
+        code: E
+        pages:
+        - 6
+      - cat: transcript
+        stem: 2025Q4_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 10
+          - 25
+        - - 34
+          - 49
+        - - 178
+          - 220
+      input_sha256: d48f08efeceb12fa92aa9b26e5755242439f2855186523c2c4d2c805954baca2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 14
+        - 15
+        - 17
+        - 19
+        - 20
+      - cat: earnings
+        stem: 2026Q1_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 3
+        - 7
+        - 9
+        - 10
+        - 14
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 28
+      input_sha256: 13ae445ca78a2c1e24740996f2926a1e55f483749d1ab933b3abe110f604e64e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Remedy_Business_Review
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 13
+      - cat: earnings
+        stem: 2026Q1_earnings_Remedy_Business_Review_2
+        code: B
+        pages:
+        - 3
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 14
+        - 15
+        - 17
+        - 24
+        - 25
+        - 30
+      - cat: transcript
+        stem: 2026Q1_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 10
+          - 66
+      input_sha256: c60c37cd05648a9d97beba6f1c424d9b022fad4cd93abe6115c52cbd598fcec6
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 14
+        - 15
+        - 16
+        - 18
+        - 20
+        - 22
+      - cat: earnings
+        stem: 2026Q2_earnings_Remedy_Half_Year_Report_2
+        code: B
+        pages:
+        - 2
+        - 4
+        - 12
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 26
+      input_sha256: 6142920b3321a9610a894811ec07e472899db7157dde9e513d072fce5b93d2a2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Remedy_Half_Year_Report
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 11
+        - 14
+      - cat: earnings
+        stem: 2026Q2_earnings_Remedy_Half_Year_Report_2
+        code: B
+        pages:
+        - 2
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 16
+        - 17
+        - 18
+        - 28
+      - cat: transcript
+        stem: 2026Q2_transcript_Remedy_Transcript
+        code: T
+        lines:
+        - - 10
+          - 25
+        - - 34
+          - 49
+        - - 98
+          - 141
+        - - 162
+          - 187
+      input_sha256: 3201590f52b41992325c045258296c8b13c84e725f3fc5a88c38205e96c157bb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

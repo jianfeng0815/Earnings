@@ -1,0 +1,56 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Microsoft_10Q
+        code: A
+        pages:
+        - 4
+        - 35
+        - 43
+      - cat: earnings
+        stem: 2026Q3_earnings_Microsoft_Earnings_Release
+        code: B
+        pages:
+        - 2
+        - 3
+        - 5
+        - 12
+      - cat: earnings
+        stem: 2026Q3_earnings_Microsoft_FY27Q1_Press_Release_8K_EX99-1
+        code: C
+        pages:
+        - 1
+        - 2
+      input_sha256: b59d1cacfb3da896cb9bbed3e807f499ff5bf807ec5f5fecc203d37251532296
+      system_sha256: edcf9514c7a8b266781f3fe83e4bfc04d70df1d02047fb883e95a297149ab500
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Microsoft_10Q
+        code: A
+        pages:
+        - 54
+        - 73
+      - cat: earnings
+        stem: 2026Q3_earnings_Microsoft_Earnings_Release
+        code: B
+        pages:
+        - 1
+        - 2
+        - 5
+        - 12
+      - cat: transcript
+        stem: 2026Q3_transcript_Microsoft_TranscriptQandAFY27Q1
+        code: T
+        lines:
+        - - 7
+          - 22
+        - - 175
+          - 233
+      input_sha256: da9b678762c178d6f1997803abcf4f7127a13b1ae5b7eb799d4d7c36bc20dcd5
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

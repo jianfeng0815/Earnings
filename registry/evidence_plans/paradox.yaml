@@ -1,0 +1,715 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Paradox_Interim_Report_Jan-Sep_2026
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: c14c83f16659b73c512a811ca2e6362d332d4bfaae1105d127be3bc74ad62836
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Paradox_Interim_Report_Jan-Sep_2026
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 18
+        - 19
+        - 20
+        - 21
+      - cat: transcript
+        stem: 2026Q3_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 234
+          - 277
+        - - 346
+          - 361
+        - - 510
+          - 525
+        - - 558
+          - 589
+      input_sha256: 5d4623243c6768a71eabf5c2ddc358860669280b06f8083c16d7354b8cada303
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+      input_sha256: d2f79143c9a50f72ee521624485fd4653312bd208c7fc9981e77cd3f9e29648e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 18
+      - cat: transcript
+        stem: 2024Q1_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 26
+          - 41
+        - - 134
+          - 161
+        - - 166
+          - 181
+        - - 190
+          - 205
+        - - 214
+          - 229
+        - - 266
+          - 281
+      input_sha256: 5fea77ec98d3291f5cb76d08daca311d1d12ee5c7c2e9cb2018cc1b982a1cc1f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+      input_sha256: f494d289726ab9ec8a973d80f9453de14e84576d780b9303ccfd4a495b5e1fc2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 19
+      - cat: transcript
+        stem: 2024Q2_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 34
+          - 49
+        - - 74
+          - 130
+      input_sha256: 1a3ff07ab4a2260626f98e8f4a52201dfe40d8f66748029805bc212095888f99
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+      input_sha256: 05f2156b7ab78743902c56734ddfa238709f36387b2d3680633d93b195cfa0be
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 19
+      - cat: transcript
+        stem: 2024Q3_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 154
+          - 201
+        - - 230
+          - 249
+        - - 254
+          - 281
+        - - 366
+          - 381
+        - - 410
+          - 445
+      input_sha256: fed0616e95921a8ec5eff6ef2a6a4cb2e87e18d8e771c928cfefc4c98458f82c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Paradox_Annual_Report
+        code: A
+        pages:
+        - 8
+        - 15
+        - 19
+        - 31
+        - 32
+        - 48
+        - 62
+        - 63
+        - 65
+        - 71
+        - 72
+      - cat: earnings
+        stem: 2024Q4_earnings_Paradox_Year_End_Report
+        code: B
+        pages:
+        - 2
+        - 4
+        - 10
+        - 11
+        - 12
+        - 21
+      input_sha256: fddf22ad4429d5354a541989a51e39f2c98ea7da4d6a965160b753155f9f4762
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Paradox_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 6
+        - 8
+        - 12
+        - 15
+        - 16
+        - 18
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 28
+        - 30
+      - cat: earnings
+        stem: 2024Q4_earnings_Paradox_Year_End_Report
+        code: B
+        pages:
+        - 4
+        - 5
+        - 6
+      - cat: transcript
+        stem: 2024Q4_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 26
+          - 41
+        - - 326
+          - 361
+        - - 374
+          - 389
+        - - 422
+          - 437
+        - - 470
+          - 553
+        - - 574
+          - 589
+        - - 610
+          - 637
+        - - 642
+          - 657
+      input_sha256: 698bc3a16f3742d46b5295e98ed38495f5c1962c8314e8fac8223cc57a5455c1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+      input_sha256: 543b63cdfad087c468a09cb6206f94936a4a7f6c0073e37852545f9c094fb84f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 19
+      - cat: transcript
+        stem: 2025Q1_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 146
+          - 161
+        - - 598
+          - 613
+        - - 686
+          - 701
+        - - 722
+          - 737
+        - - 754
+          - 769
+        - - 790
+          - 805
+        - - 834
+          - 849
+        - - 854
+          - 869
+      input_sha256: cd31b3810aba4dca8b40e8437e68eef040540f6aa6fb673c72a6b127fef51479
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 9
+        - 10
+        - 11
+        - 12
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: cbcae429ca6a66cec7ad12d7346ac31fbc0dfe353a50fa02f66084f767891163
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 21
+      - cat: transcript
+        stem: 2025Q2_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 110
+          - 141
+        - - 210
+          - 237
+        - - 254
+          - 269
+        - - 282
+          - 297
+        - - 322
+          - 354
+      input_sha256: cf92cc50a3513a14a0b253373eef8fa8a8ba00fbc9dff8dde85c850d15ce6081
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+      input_sha256: e191648f01f15a0e29908667c5faa3459a415ff9453bd2c90efb3b81eec1910b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 19
+        - 20
+      - cat: transcript
+        stem: 2025Q3_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 18
+          - 33
+        - - 42
+          - 61
+        - - 66
+          - 77
+      input_sha256: 70e1dc87c9a5a4cae363db5846373dff906e11aee2b15ac55b7b019549620d1d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Paradox_Annual_Report
+        code: A
+        pages:
+        - 6
+        - 7
+        - 29
+        - 30
+        - 47
+        - 58
+        - 62
+        - 67
+        - 68
+        - 69
+      - cat: earnings
+        stem: 2025Q4_earnings_Paradox_Year_End_Report
+        code: B
+        pages:
+        - 2
+        - 4
+        - 10
+        - 11
+        - 12
+        - 22
+        - 23
+      input_sha256: a6fd4442d588c2ac7f7f0aa79f17765715c67b8336690e6c476640726fab362a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Paradox_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 6
+        - 8
+        - 11
+        - 12
+        - 15
+        - 18
+        - 21
+        - 22
+        - 23
+        - 25
+        - 27
+        - 28
+        - 43
+      - cat: earnings
+        stem: 2025Q4_earnings_Paradox_Year_End_Report
+        code: B
+        pages:
+        - 3
+        - 4
+        - 8
+      - cat: transcript
+        stem: 2025Q4_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 330
+          - 345
+        - - 398
+          - 413
+        - - 478
+          - 493
+        - - 510
+          - 525
+        - - 606
+          - 621
+        - - 638
+          - 653
+        - - 662
+          - 681
+      input_sha256: 63f6e6d2dea76932869dc19303e5a52ea533827669f84c091dee17b70c4413db
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 8
+        - 9
+        - 10
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: 7fb6faed92fcc05e7e9cfbcf4026816e9d97ce54297934838ac293cadb61c814
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 20
+        - 21
+      - cat: transcript
+        stem: 2026Q1_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 18
+          - 33
+        - - 702
+          - 737
+        - - 798
+          - 825
+        - - 830
+          - 845
+        - - 862
+          - 877
+        - - 1022
+          - 1037
+        - - 1042
+          - 1057
+      input_sha256: e74010b89e5ac63dd6aeec61f7466aeb29bf7262fe1e53a8c35c682699d2e9e8
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+      input_sha256: 3c4cd7f1bae8b9273169bcb16848888d7359776142c7d1bda76c343edb58eb17
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Paradox_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 10
+        - 18
+        - 19
+        - 20
+      - cat: transcript
+        stem: 2026Q2_transcript_Paradox_Transcript
+        code: T
+        lines:
+        - - 26
+          - 41
+        - - 438
+          - 465
+        - - 542
+          - 581
+        - - 590
+          - 605
+        - - 774
+          - 789
+        - - 854
+          - 869
+        - - 894
+          - 917
+        - - 926
+          - 941
+      input_sha256: 3e13b1797311aa62b33ca50a66c03ef4b1f52ef94f1ae3c0fea0e91743b478fa
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

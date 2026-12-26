@@ -1,0 +1,325 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入（净销售额）",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A1",
+      "quote": "Net sales increased by 14% (20% organic growth) to SEK 4,127 million (3,628)."
+    },
+    {
+      "id": "other_op_inc",
+      "label": "其他经营收入",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Other operating income  6  89  102"
+    },
+    {
+      "id": "goods_resale",
+      "label": "转售商品成本",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Goods for resale  -1,726  -1,255"
+    },
+    {
+      "id": "other_ext_exp",
+      "label": "其他外部费用",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Other external expenses  7  -1,001  -884"
+    },
+    {
+      "id": "personnel_exp",
+      "label": "人员费用",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Personnel expenses  -1,096  -1,087"
+    },
+    {
+      "id": "da",
+      "label": "折旧、摊销及减值",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Depreciation, amortization and impairment  -766  -1,143"
+    },
+    {
+      "id": "ebit",
+      "label": "营业利润（EBIT）",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Operating profit/loss (EBIT)  121  -141"
+    },
+    {
+      "id": "cash_ebit",
+      "label": "现金EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A1",
+      "quote": "Cash EBIT, SEK m  203  -66"
+    },
+    {
+      "id": "adj_ebit",
+      "label": "调整后EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A1",
+      "quote": "Adjusted EBIT, SEK m  307  -1"
+    },
+    {
+      "id": "adj_ebitda",
+      "label": "调整后EBITDA",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A1",
+      "quote": "Adjusted EBITDA SEKm  933  806"
+    },
+    {
+      "id": "net_fin",
+      "label": "净财务收支",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Net financial items amounted to SEK 132 million (127) in the quarter."
+    },
+    {
+      "id": "pbt",
+      "label": "税前利润",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Profit/loss before tax  252  -13"
+    },
+    {
+      "id": "tax",
+      "label": "所得税",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Income tax amounted to SEK -103 million (-66) in the quarter."
+    },
+    {
+      "id": "np_cont",
+      "label": "持续经营净利润",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A10",
+      "quote": "Net profit/loss for the quarter, continuing operations amounted to SEK 149 million (-79)"
+    },
+    {
+      "id": "np",
+      "label": "本期净利润",
+      "unit": "百万瑞典克朗",
+      "section": "损益",
+      "src": "A21",
+      "quote": "Net profit/loss for the period  149  -23"
+    },
+    {
+      "id": "fe_rev",
+      "label": "Fellowship Entertainment分部净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Fellowship Entertainment  1,045  1,072  -3%"
+    },
+    {
+      "id": "fe_pd_rev",
+      "label": "Fellowship-发行与开发净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Publishing & Development  727  988  -26%"
+    },
+    {
+      "id": "fe_lic_rev",
+      "label": "Fellowship-授权净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Licensing  317  84  277%"
+    },
+    {
+      "id": "emb_rev",
+      "label": "Embracer分部净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Embracer  3,082  2,555  21%"
+    },
+    {
+      "id": "emb_pcc_rev",
+      "label": "Embracer-PC/主机净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "PC/Console  644  630  2%"
+    },
+    {
+      "id": "emb_mob_rev",
+      "label": "Embracer-移动端净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Mobile  759  535  42%"
+    },
+    {
+      "id": "emb_es_rev",
+      "label": "Embracer-娱乐与服务净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Entertainment & Services  1,663  1,196  39%"
+    },
+    {
+      "id": "emb_oth_rev",
+      "label": "Embracer-其他净销售额",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A4",
+      "quote": "Other  17  195  -91%"
+    },
+    {
+      "id": "fe_cash_ebit",
+      "label": "Fellowship分部现金EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A6",
+      "quote": "Cash EBIT, SEK m  124  97"
+    },
+    {
+      "id": "fe_adj_ebit",
+      "label": "Fellowship分部调整后EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A6",
+      "quote": "Adjusted EBIT, SEK m  387  249"
+    },
+    {
+      "id": "emb_cash_ebit",
+      "label": "Embracer分部现金EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A8",
+      "quote": "Cash EBIT, SEK m  128  -109"
+    },
+    {
+      "id": "emb_adj_ebit",
+      "label": "Embracer分部调整后EBIT",
+      "unit": "百万瑞典克朗",
+      "section": "分部",
+      "src": "A8",
+      "quote": "Adjusted EBIT, SEK m  -30  -195"
+    },
+    {
+      "id": "pd_catalog",
+      "label": "发行与开发-存量作品销售额",
+      "unit": "百万瑞典克朗",
+      "section": "产品",
+      "src": "A6",
+      "quote": "Revenue from catalog titles amounted to SEK 511 million (564)"
+    },
+    {
+      "id": "pd_other",
+      "label": "发行与开发-其他收入（外包开发等）",
+      "unit": "百万瑞典克朗",
+      "section": "产品",
+      "src": "A6",
+      "quote": "Other net sales amounted to SEK 217 million (425) in the quarter"
+    },
+    {
+      "id": "pcc_new",
+      "label": "PC/主机-新作销售额",
+      "unit": "百万瑞典克朗",
+      "section": "产品",
+      "src": "A8",
+      "quote": "New releases sales 2), SEK m  191  252"
+    },
+    {
+      "id": "pcc_catalog",
+      "label": "PC/主机-存量作品销售额",
+      "unit": "百万瑞典克朗",
+      "section": "产品",
+      "src": "A8",
+      "quote": "Catalog sales within the PC/Console business area amounted to SEK 383 million (314)"
+    },
+    {
+      "id": "pcc_other",
+      "label": "PC/主机-其他收入",
+      "unit": "百万瑞典克朗",
+      "section": "产品",
+      "src": "A8",
+      "quote": "Other 3), SEK m  70  64"
+    },
+    {
+      "id": "headcount",
+      "label": "员工人数",
+      "unit": "人",
+      "section": "运营KPI",
+      "src": "A1",
+      "quote": "Headcount  4,936  6,165"
+    },
+    {
+      "id": "game_dev_projects",
+      "label": "在研游戏项目数",
+      "unit": "个",
+      "section": "运营KPI",
+      "src": "A44",
+      "quote": "Total Game development projects  141  94  106  98  87  79  79  72  61"
+    },
+    {
+      "id": "capex",
+      "label": "资本开支",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "A27",
+      "quote": "Capex  350  331  681"
+    },
+    {
+      "id": "ocf",
+      "label": "经营活动现金流",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "A1",
+      "quote": "Cash flow from operating activities amounted to SEK 731 million (249)."
+    },
+    {
+      "id": "net_intang_inv",
+      "label": "无形资产净投资",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "A1",
+      "quote": "Net investments in intangible assets, SEK m  658  793"
+    },
+    {
+      "id": "fcf_after_wc",
+      "label": "营运资本后自由现金流",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "B18",
+      "quote": "Positive FCF of 55 SEKm"
+    },
+    {
+      "id": "cash",
+      "label": "现金",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "B18",
+      "quote": "Cash  4,830  6,127"
+    },
+    {
+      "id": "net_cash",
+      "label": "净现金",
+      "unit": "百万瑞典克朗",
+      "section": "资产负债与现金",
+      "src": "B18",
+      "quote": "Net Cash  3,267  4,237"
+    }
+  ],
+  "notes": "1. 期间口径：所给材料为Embracer FY2026/27第二财季报告，覆盖2026年7-9月，对应请求中的自然年2026Q3。表中取值均为单季（Jul-Sep）口径，括号或第二列为上年同期。\n2. 币种与单位：原文金额均为百万瑞典克朗（SEK m），无需换算。\n3. 资本开支：Capex 681取自Note 3的集团合计列，原文以正数列示；B18中同项以-681列示。\n4. 未纳入项：\n- 利润率、每股指标、股本数据、终止经营及母公司报表均未纳入。\n- 分部EBIT、分部毛利、UAC等次要项因40条上限未纳入。\n- 发行与开发的新作销售额本季原文为'—'，未单列。\n5. 自由现金流口径：自本期起，自由现金流定义已改为包含租赁付款（见B18脚注）。"
+}

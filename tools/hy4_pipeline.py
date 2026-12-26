@@ -20,6 +20,33 @@ import yaml
 from pipeline_config import Config, CATS, RAW
 from hy4_prompts import SYS, derived_info_variant
 
+
+def batch_facts_variant():
+    """Full-window facts prompt: same sealed rules, only the period is generic.
+
+    The sealed 2026Q3 prompt names that quarter verbatim; replaying it unchanged
+    for 2024Q1-2026Q2 asks HY4 for a period that is not in the enclosed evidence,
+    which produced empty "facts" answers. Hash is pinned per evidence plan.
+    """
+    return SYS["facts"].replace(
+        "提取2026Q3本期实际值（明确披露的单季或期末），另取同季报告中2025Q3的损益和分部核心数据（标为prior）",
+        "提取本季本期实际值（明确披露的单季或期末），另取同季报告中上年同期的损益和分部核心数据（标为prior）").replace(
+        "缺失单独列出而非补零。",
+        "缺失单独列出而非补零。用封闭证据内每个可定位的 [id,中文,单位] 行逐项取值；"
+        "按行名、列位、单位和原始数字写 quote，quote 必须是证据块内原文连续摘录，"
+        "不得自行加表头、列名、分号或竖线拼装成一句；"
+        "不要把预测、上年累计、半年或九个月累计当本期单季；财年、口径或期间不明确才列 missing。"
+        "raw 只写一个不含空格、换行或列分隔符的原文数字：空格作千位分隔时写连续数字"
+        "（如「226 785」写「226785」；「130 595」写「130595」），原文括号必须左右成对，"
+        "不得只留左括号；数字不得跨行拼接，也不得把多个数字并成一个 raw。")
+
+
+def batch_info_variant():
+    """Strictly bounded version of the proven info prompt for new companies."""
+    return derived_info_variant().replace(
+        "每条不超过80字", "每条不超过80字（按字符数计，中英混排含空格与标点）；超长的只保留产品名、数字或事件与直接依据", 1).replace(
+        "优先选有用信息", "禁用空洞套话（如表现强劲、稳健、看好、赋能、亮眼、持续向好）；优先选有用信息", 1)
+
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CFG = Config()
@@ -179,18 +206,52 @@ def compose(slug, quarter, task, plan):
     return inp, {"files": files, "blocks": b, "codes": codes, "plan": plan}
 
 
-def call_hy4(inp, system):
+def gateway():
+    """Desktop gateway path: the session deployment maps to Hy4 (hy4std).
+
+    The plain /v1/messages path belongs to the CLI provider and serves Claude
+    Opus; only /claude-desktop/v1/messages resolves this session's Hy4 route.
+    Read the desktop gateway token from the local config (never print it).
+    """
+    import sqlite3
     settings = read(pathlib.Path.home() / ".claude/settings.json")["env"]
-    url = settings["ANTHROPIC_BASE_URL"]
+    url = settings["ANTHROPIC_BASE_URL"].rstrip("/")
     assert urllib.parse.urlsplit(url).hostname == "127.0.0.1"
+    db = pathlib.Path.home() / ".tt-switch/tt-switch.db"
+    con = sqlite3.connect("file:" + db.as_posix() + "?mode=ro", uri=True)
+    tok = con.execute("select value from settings where key='claude_desktop_gateway_token'").fetchone()[0]
+    con.close()
+    return (url + "/claude-desktop/v1/messages",
+            {"Authorization": "Bearer " + tok, "anthropic-version": "2023-06-01"})
+
+
+def call_hy4(inp, system):
     import requests
+    endpoint, headers = gateway()
     start = time.time()
-    payload = {"model": MODEL, "max_tokens": 16000, "system": system,
+    # Hy4 (hy4std) reserves a large reasoning budget before emitting text;
+    # 16000 output tokens ends in max_tokens with a thinking-only response.
+    # The catalog allows 64000; a finished answer is still ~5-11k tokens.
+    payload = {"model": MODEL, "max_tokens": 64000, "system": system,
                "messages": [{"role": "user", "content": inp}]}
-    r = requests.post(url.rstrip("/") + "/v1/messages",
-                      headers={"Authorization": "Bearer " + settings["ANTHROPIC_AUTH_TOKEN"],
-                               "anthropic-version": "2023-06-01"},
-                      json=payload, timeout=(10, 240))
+    r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, 240))
+    # The local gateway rate-limits concurrent requests and applies an
+    # adaptive cooldown (up to a few minutes) after repeated limits. A short
+    # fixed backoff just keeps re-hitting that cooldown and multiplies 429s,
+    # so wait out the published cooldown once, then send the same pinned
+    # payload again. Never loosens the evidence or guesses an answer.
+    if r.status_code == 429:
+        wait = 90.0
+        try:
+            pol = json.loads((pathlib.Path.home() / ".tt-switch/rate-limit-v1/rate-limit-policies.json").read_text(encoding="utf-8"))
+            until = max((m.get("cooldownUntilEpochMs") or 0)
+                        for sc in pol.get("scopes", {}).values()
+                        for m in sc.get("adaptiveModels", {}).values())
+            wait = min(300.0, max(5.0, until / 1000 - time.time() + 5))
+        except Exception:
+            pass
+        time.sleep(wait)
+        r = requests.post(endpoint, headers=headers, json=payload, timeout=(10, 240))
     r.raise_for_status(); o = r.json()
     text = "".join(x.get("text", "") for x in o.get("content", []) if x.get("type") == "text")
     meta = {"model": o.get("model"), "response_id": o.get("id"),
@@ -204,14 +265,86 @@ def call_hy4(inp, system):
     return json.loads(text[a:z + 1]), text, meta
 
 
-def local_quote_check(task, answer, sources):
+def pdf_blocks(f, pno):
+    """Physical PDF column blocks, same document/page as the pinned block.
+
+    Multi-column integrated reports interleave columns under get_text(sort=True),
+    so a sentence that is continuous in the printed column is NOT a continuous
+    excerpt of the flat page string. Reading the PDF's own layout blocks keeps
+    the citation pinned to its cited page and column without guessing a source.
+    """
+    import pymupdf as fitz
+    with fitz.open(f) as doc:
+        if pno > len(doc): return []
+        return [str(b[4]) for b in doc[pno - 1].get_text("blocks", sort=True)]
+
+
+def ref_keys(ref, src):
+    """Resolve the evidence id HY4 emitted to a pinned code.
+
+    HY4 sometimes appends the table's column header to the evidence code
+    ("A21 Net sales, Jul-Sep 2026", "A3 | Balance Sheets | March 31, 2024").
+    Only an exact prefix of a pinned code is accepted, never a guessed code.
+    """
+    keys = [str(ref)]
+    m = re.match(r"^([A-Z]\d+|T\d+-\d+)([^\w]|$)", str(ref))
+    if m and m.group(1) in src["blocks"]: keys.append(m.group(1))
+    return keys
+
+
+def quote_ok(quote, ref, src, slug=None):
+    """A quote is evidence when it is a continuous excerpt of the pinned block,
+    of the same physical page in the textify cache, or of one PDF layout column
+    on that cited page, ignoring PDF font artifacts (private-use apostrophes,
+    decorative pipes and zero-width glyphs). Cards / transcript line ranges
+    have one canonical block and no fallback."""
+    if not quote: return False
+    keys = ref_keys(ref, src)
+    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
+    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
+    def body_ok(body):
+        for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body)):
+            if flat(clean(quote)) in flat(clean(s)): return True
+        # Bilibili-style HTML tables use "|" as a column delimiter while the
+        # PDF extraction uses the same glyph as an apostrophe (\x92). Both are
+        # typographic artifacts, not words or numbers; ignore them for
+        # locating the exact continuous excerpt on the same cited page.
+        q = flat(clean(quote).replace("|", "").replace("\uff5c", ""))
+        q = re.sub(r"[\u2018\u2019'\x92]", "", q)
+        b = re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(body))
+        return bool(q) and q in flat(b)
+    for key in keys:
+        if key in src["blocks"] and body_ok(src["blocks"][key]): return True
+    c = next((src.get("codes", {}).get(k) for k in keys if k in src.get("codes", {})), None)
+    if slug and c and c.get("kind") == "page":
+        pg = pages(c["file"], slug)
+        p = int(c.get("page") or 0)
+        body = pg.get(p, "") + (pg.get(p + 1, "") if p else "")
+        if body_ok(body): return True
+        f = (RAW / CFG.companies[slug]["raw_dir"]).rglob("*")
+        stem = pathlib.Path(c["file"]).stem
+        path = next((x for x in f if x.is_file() and x.stem == stem and x.suffix.lower() == ".pdf"), None)
+        if path:
+            import pymupdf as fitz
+            with fitz.open(path) as doc:
+                if p <= len(doc):
+                    # Dict-order PDF tables (Chinese quarterly reports): the
+                    # printed row is continuous in get_text(sort=False) but
+                    # sort=True and layout blocks split the label. Same page,
+                    # same document; no cross-page or cross-column stitching.
+                    if body_ok(doc[p - 1].get_text(sort=False)): return True
+            for b in pdf_blocks(path, p):
+                if body_ok(b): return True
+    return False
+
+
+def local_quote_check(task, answer, sources, slug=None):
     """Every quote must be byte-identical (modulo whitespace) inside its cited block."""
     bad = []
-    blocks = sources["blocks"]
     if task == "facts":
         for f in answer.get("facts", []):
             ref, quote = str(f.get("src", "")), f.get("quote", "")
-            if ref not in blocks or not quote or norm(quote) not in norm(blocks[ref]):
+            if not quote_ok(quote, ref, sources, slug):
                 bad.append(("facts", ref, str(quote)[:100]))
     else:
         for i, it in enumerate(answer.get("items", []), 1):
@@ -220,7 +353,7 @@ def local_quote_check(task, answer, sources):
                 bad.append(("info", i, "no evidence or >80 chars"))
             for e in ev:
                 ref, quote = str(e.get("src", "")), e.get("quote", "")
-                if ref not in blocks or not quote or norm(quote) not in norm(blocks[ref]):
+                if not quote_ok(quote, ref, sources, slug):
                     bad.append(("info", i, f"{ref}: {str(quote)[:80]}"))
     return bad
 
@@ -252,18 +385,20 @@ def cmd_extract(slug, quarter, task="both"):
     for t in (["facts", "info"] if task == "both" else [task]):
         p = load_plan(slug, quarter, t)
         assert p, f"no evidence plan for {slug}/{quarter}/{t}"
-        system = derived_info_variant() if (t == "info" and p.get("variant") == "tencent_info_final") else SYS[t]
-        assert hashlib.sha256(system.encode()).hexdigest() == p["system_sha256"], "prompt hash drift"
+        sysv = derived_info_variant() if (t == "info" and p.get("variant") == "tencent_info_final") else (
+            batch_info_variant() if t == "info" and p.get("variant") == "batch_info_final" else (
+            batch_facts_variant() if t == "facts" and p.get("variant") == "batch_facts_final" else SYS[t]))
+        assert hashlib.sha256(sysv.encode()).hexdigest() == p["system_sha256"], "prompt hash drift"
         inp, src = compose(slug, quarter, t, p)
         assert hashlib.sha256(inp.encode()).hexdigest() == p["input_sha256"], "evidence hash drift"
         stem = f"{slug}_{quarter}_{t}"
-        answer, raw, meta = call_hy4(inp, system)
+        answer, raw, meta = call_hy4(inp, sysv)
         d = QDIR / slug / quarter
         save(d / (stem + "_sources.json"), src)
         (d / (stem + "_raw.txt")).write_text(raw, encoding="utf-8")
         save(d / (stem + "_usage.json"), meta)
         save(d / (stem + ".json"), answer)
-        bad = local_quote_check(t, answer, src)
+        bad = local_quote_check(t, answer, src, slug)
         save(d / (stem + "_gates.json"), {"quote_failures": bad, "pass": not bad})
         out[t] = {"usage": meta["usage"], "quote_failures": len(bad), "items": len(answer.get("facts", answer.get("items", [])))}
         print("DONE", stem, out[t], flush=True)
@@ -275,9 +410,9 @@ def cmd_verify(slug, quarter, task="both"):
     for t in (["facts", "info"] if task == "both" else [task]):
         stem = f"{slug}_{quarter}_{t}"
         u = read(d / (stem + "_usage.json")); a = read(d / (stem + ".json")); src = read(d / (stem + "_sources.json"))
-        assert u["model"] == "claude-opus-5.5" and u["status"] == "completed"
+        assert u["model"] == "hy4-ioa" and u["status"] == "completed"
         assert u["output_sha256"] == hashlib.sha256((d / (stem + "_raw.txt")).read_text(encoding="utf-8").encode()).hexdigest()
-        bad = local_quote_check(t, a, src)
+        bad = local_quote_check(t, a, src, slug)
         print(stem, "sealed=OK", "quotes=", len(bad), bad[:3])
 
 

@@ -1,0 +1,557 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_神州泰岳_2026年三季度报告
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 3f3af3debdec1f0909535dcafbba74ae8fd658e6d888953dabd14cd2fa40fdca
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_神州泰岳_2026年三季度报告
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+      input_sha256: 7fcb64ab6a8b25bc33b4947dbf509ca92b9f27532f10314f9e07208d0474c346
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_神州泰岳_shenzhou_2024年一季度报告_巨潮
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 10565c723887edab0317853963b1e290436f13fae6c22a13156f0218f0523cf0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_神州泰岳_shenzhou_2024年一季度报告_巨潮
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 10
+      input_sha256: 4cd32ce5d1bba09d338d16c182d508891354c0b80bcec42642356f91a2d1efcb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 9
+        - 16
+        - 28
+        - 29
+        - 30
+        - 31
+        - 37
+        - 63
+        - 64
+        - 65
+        - 80
+        - 83
+        - 91
+        - 94
+        - 95
+        - 100
+        - 101
+        - 102
+        - 103
+        - 108
+        - 140
+        - 150
+        - 171
+        - 179
+        - 180
+      input_sha256: 4027d8a4601128fb3b74118116f3c5d6baeb7f9b790155e972f223914c3aa3ea
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 5
+        - 16
+        - 17
+        - 21
+        - 22
+        - 23
+        - 28
+        - 31
+        - 37
+        - 40
+        - 41
+        - 42
+        - 45
+        - 46
+        - 77
+        - 78
+        - 168
+      input_sha256: 0d8e0fde9fc6aaf8ddf90a7a5a88707181cde0415a7d993a0b6bdf887ec577fb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_神州泰岳_shenzhou_2024年三季度报告_巨潮
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      input_sha256: d48958fe491207e8d0fa6882f13870a43f1dfa98aff1748be647a1e4621eea70
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_神州泰岳_shenzhou_2024年三季度报告_巨潮
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+        - 11
+      input_sha256: 8db09ee3fcfa96862a4771dfe19a7ccf9dfcc58a6cdbb6ae116b651088c274c3
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_神州泰岳_Annual_Report
+        code: A
+        pages:
+        - 9
+        - 12
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 42
+        - 43
+        - 45
+        - 66
+        - 89
+        - 90
+        - 98
+        - 99
+        - 100
+        - 116
+        - 127
+        - 135
+        - 136
+        - 137
+        - 143
+        - 179
+        - 192
+        - 220
+        - 221
+      input_sha256: b631369ec07396999d407fa85dc417cb986fcaec94c80cc3a5196979fa899a96
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_神州泰岳_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 5
+        - 12
+        - 18
+        - 29
+        - 36
+        - 41
+        - 43
+        - 50
+        - 51
+        - 52
+        - 55
+        - 64
+        - 66
+        - 73
+        - 74
+        - 81
+        - 113
+      input_sha256: fd229f4417970c3de630ebb848da3a8adf374cd285d28f439c8fd2eaa9eed48b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_神州泰岳_shenzhou_2025年一季度报告_巨潮
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      input_sha256: e7a7dad90964d8c4fe0766fbdc08ab03ce1019592f615d548b0d6b12ebca90ef
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_神州泰岳_shenzhou_2025年一季度报告_巨潮
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 10
+      input_sha256: 785eb48af4ac2f04669dfdef53e251f92a1ca94011adc809a3d49e05ebe68319
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 7
+        - 10
+        - 11
+        - 18
+        - 27
+        - 28
+        - 29
+        - 35
+        - 57
+        - 58
+        - 59
+        - 73
+        - 74
+        - 77
+        - 85
+        - 87
+        - 93
+        - 94
+        - 95
+        - 97
+        - 101
+        - 135
+        - 146
+        - 168
+        - 177
+      input_sha256: 89efda2c73ce047cea811d10a39a9acfc10b58b3f34c7db34aa10b28cf7119a8
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 5
+        - 10
+        - 11
+        - 13
+        - 17
+        - 18
+        - 23
+        - 28
+        - 29
+        - 35
+        - 37
+        - 38
+        - 41
+        - 70
+        - 71
+        - 83
+        - 165
+      input_sha256: 1746c30538a2df8a348aba7431c2db403a182283fa2bac81bc7440bd09e93df7
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_神州泰岳_shenzhou_2025年三季度报告_巨潮
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 3298940a0265e9e52108f42d0f5b20f6ecb6df8c7d3805caf2ca3d61f834f0fd
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_神州泰岳_shenzhou_2025年三季度报告_巨潮
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 10
+      input_sha256: ce9d7fcdbf50447565f1aa4d3037039afd0ad784d12849279a354df1af903cc3
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_神州泰岳_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 8
+        - 22
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 37
+        - 46
+        - 82
+        - 83
+        - 91
+        - 92
+        - 93
+        - 94
+        - 110
+        - 130
+        - 132
+        - 174
+        - 180
+        - 186
+        - 188
+        - 209
+        - 217
+        - 218
+      input_sha256: 7ec0cb3240bd4de42e59b4d3a2cb7cbbee4619dc2215919292b317bacade2dcd
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_神州泰岳_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 5
+        - 10
+        - 14
+        - 16
+        - 19
+        - 21
+        - 23
+        - 30
+        - 35
+        - 37
+        - 44
+        - 45
+        - 46
+        - 48
+        - 49
+        - 60
+        - 107
+      input_sha256: 6a8e9471ffaaffe0d7d4764fe5a334a8abe59bdb1b3800d4f3b1d6980d9e2fbe
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_神州泰岳_shenzhou_2026年一季度报告_巨潮
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: ac54d340e6feb123e4ef354f942e4d5080d2f10247a1d52ccf562df33d951ff3
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_神州泰岳_shenzhou_2026年一季度报告_巨潮
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 9
+      input_sha256: ea8ca174f4da25e4cb0cc344ecaedfb330bfb66487330aab775a2c4b3ccc316f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 7
+        - 10
+        - 11
+        - 24
+        - 25
+        - 26
+        - 27
+        - 54
+        - 55
+        - 56
+        - 71
+        - 82
+        - 87
+        - 91
+        - 92
+        - 93
+        - 94
+        - 98
+        - 135
+        - 140
+        - 146
+        - 148
+        - 167
+        - 176
+        - 177
+      input_sha256: 88f5db94b577500e947a62cbe798475380a74c4b5b801ac9e9bb61e2daccc1cf
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_神州泰岳_Semi_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 5
+        - 10
+        - 11
+        - 12
+        - 15
+        - 16
+        - 17
+        - 19
+        - 20
+        - 21
+        - 23
+        - 26
+        - 27
+        - 32
+        - 34
+        - 35
+        - 68
+      input_sha256: b97268716ad0cf17f7b88ef86f7193ea01ac4edba72f699c928109e22f27e897
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

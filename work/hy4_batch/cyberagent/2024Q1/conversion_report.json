@@ -1,0 +1,30 @@
+{
+  "slug": "cyberagent",
+  "quarter": "2024Q1",
+  "facts": 40,
+  "info": 8,
+  "metrics": 40,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2024Q1_earnings_CyberAgent_Financial_Results.txt",
+    "2024Q1_presentation_CyberAgent_Presentation.txt",
+    "2024Q1_presentation_CyberAgent_Presentation_2.txt"
+  ],
+  "info_files": [
+    "2024Q1_earnings_CyberAgent_Financial_Results.txt",
+    "2024Q1_presentation_CyberAgent_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 15302,
+      "output_tokens": 29886,
+      "cache_read_input_tokens": 256
+    },
+    "info": {
+      "input_tokens": 9573,
+      "output_tokens": 31709
+    }
+  },
+  "applied": true
+}

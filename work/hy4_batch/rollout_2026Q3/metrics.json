@@ -1,0 +1,321 @@
+{
+  "quarter": "2026Q3",
+  "done": [
+    {
+      "slug": "bilibili",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 13639,
+        "output_tokens": 5163,
+        "cache_creation_input_tokens": 573
+      }
+    },
+    {
+      "slug": "cdprojekt",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 20193,
+        "output_tokens": 7137,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "century",
+      "metrics": 37,
+      "usage": {
+        "input_tokens": 10299,
+        "output_tokens": 6072,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "cyberagent",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 24609,
+        "output_tokens": 8460,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "dena",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 15535,
+        "output_tokens": 7477,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "embracer",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 24718,
+        "output_tokens": 6406,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "gbits",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 15956,
+        "output_tokens": 6424,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "giant",
+      "metrics": 39,
+      "usage": {
+        "input_tokens": 10015,
+        "output_tokens": 6071,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "gungho",
+      "metrics": 39,
+      "usage": {
+        "input_tokens": 9573,
+        "output_tokens": 4146,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "kaiying",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 11992,
+        "output_tokens": 6241,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "koeitecmo",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 19514,
+        "output_tokens": 5472,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "konami",
+      "metrics": 39,
+      "usage": {
+        "input_tokens": 17893,
+        "output_tokens": 6309,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "mixi",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 17834,
+        "output_tokens": 6541,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "ncsoft",
+      "metrics": 37,
+      "usage": {
+        "input_tokens": 33443,
+        "output_tokens": 7698,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "neowiz",
+      "metrics": 28,
+      "usage": {
+        "input_tokens": 25961,
+        "output_tokens": 6076,
+        "cache_creation_input_tokens": 573
+      }
+    },
+    {
+      "slug": "paradox",
+      "metrics": 38,
+      "usage": {
+        "input_tokens": 15308,
+        "output_tokens": 6097,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "perfect",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 10779,
+        "output_tokens": 7266,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "playtika",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 8373,
+        "output_tokens": 4875,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "remedy",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 14382,
+        "output_tokens": 6741,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "sea",
+      "metrics": 40,
+      "usage": {
+        "input_tokens": 15882,
+        "output_tokens": 7346,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "segasammy",
+      "metrics": 37,
+      "usage": {
+        "input_tokens": 32841,
+        "output_tokens": 5742,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "shenzhou",
+      "metrics": 38,
+      "usage": {
+        "input_tokens": 11608,
+        "output_tokens": 5671,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "shiftup",
+      "metrics": 35,
+      "usage": {
+        "input_tokens": 27202,
+        "output_tokens": 5741,
+        "cache_read_input_tokens": 573
+      }
+    },
+    {
+      "slug": "square",
+      "metrics": 39,
+      "usage": {
+        "input_tokens": 13969,
+        "output_tokens": 6680,
+        "cache_read_input_tokens": 573
+      }
+    }
+  ],
+  "failed": [
+    {
+      "slug": "kakaogames",
+      "errors": [
+        "metric#34: bad section 资产负债与现금"
+      ]
+    },
+    {
+      "slug": "netmarble",
+      "errors": [
+        "metric#39: quote not locatable in D9"
+      ]
+    },
+    {
+      "slug": "pearlabyss",
+      "errors": [
+        "metric#30: quote not locatable in B42"
+      ]
+    },
+    {
+      "slug": "wemade",
+      "errors": [
+        "metric#29: quote not locatable in A118"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "37",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "bandai",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "capcom",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "cmge",
+      "reason": "no pinned facts plan"
+    },
+    {
+      "slug": "ea",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "igg",
+      "reason": "no pinned facts plan"
+    },
+    {
+      "slug": "kingsoft",
+      "reason": "no pinned facts plan"
+    },
+    {
+      "slug": "krafton",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "microsoft",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "netease",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "nexon",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "nintendo",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "roblox",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "sony",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "taketwo",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "tencent",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "ubisoft",
+      "reason": "metric contract exists"
+    },
+    {
+      "slug": "xindong",
+      "reason": "no pinned facts plan"
+    }
+  ]
+}

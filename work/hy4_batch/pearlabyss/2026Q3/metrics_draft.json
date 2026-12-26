@@ -1,0 +1,277 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入（持续经营）",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Revenue  85,973  68,132  328,498  192,610  101,503"
+    },
+    {
+      "id": "opex",
+      "label": "营业费用",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Operating Expenses  63,260  67,387  116,402  124,985  80,838"
+    },
+    {
+      "id": "op",
+      "label": "营业利润",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Operating Profit(Loss)  22,713  745  212,096  67,625  20,665"
+    },
+    {
+      "id": "opm",
+      "label": "营业利润率",
+      "unit": "%",
+      "section": "损益",
+      "src": "A5",
+      "quote": "(OPM%)  44.4~46.4  64.6  35.1  20.4  17.3~37.0"
+    },
+    {
+      "id": "fin_net",
+      "label": "金融损益净额",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Financial Income(Loss)  11,577  6,728  16,114  12,165  (45,297)"
+    },
+    {
+      "id": "fin_inc",
+      "label": "金融收益",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "금융수익  (3,660,532,818)  35,205,558,728"
+    },
+    {
+      "id": "fin_cost",
+      "label": "金融费用",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "금융비용  41,636,749,318  52,224,427,200"
+    },
+    {
+      "id": "oth_inc",
+      "label": "其他损益",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Other Income(Loss)  (108)  (481)  (48)  (40)  (322)"
+    },
+    {
+      "id": "eq_method",
+      "label": "权益法损益",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Income(Loss) from Equity Method  (158)  (396)  (165)  (135)  (143)"
+    },
+    {
+      "id": "pbt",
+      "label": "税前利润（持续经营）",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Income(Loss) before Income Tax  34,024  6,596  227,997  79,615  (25,097)"
+    },
+    {
+      "id": "tax",
+      "label": "所得税费用（收益）",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Income(Loss) Tax Expenses  (3,274)  10,773  57,949  8,732  (35,904)"
+    },
+    {
+      "id": "np_cont",
+      "label": "持续经营净利润",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "계속영업이익(손실)  10,807,119,099  251,738,857,514"
+    },
+    {
+      "id": "np_disc",
+      "label": "终止经营净利润",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "중단영업이익(손실)  0  16,579,577,159"
+    },
+    {
+      "id": "np",
+      "label": "净利润",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Net Profit(Loss)  28,995  (15,209)  157,969  99,542  10,807"
+    },
+    {
+      "id": "np_parent",
+      "label": "归属母公司净利润",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "지배기업의 소유주에게 귀속되는 당기순이익(손실)  10,807,119,099"
+    },
+    {
+      "id": "tci",
+      "label": "综合收益总额",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "B42",
+      "quote": "총포괄손익  (3,599,634,818)  257,509,578,985"
+    },
+    {
+      "id": "rev_guide_fy",
+      "label": "2026全年营业收入指引",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A5",
+      "quote": "2026 operating revenue is expected to come in at KRW 709.8~743.8 billion."
+    },
+    {
+      "id": "op_guide_fy",
+      "label": "2026全年营业利润指引",
+      "unit": "百万KRW",
+      "section": "损益",
+      "src": "A5",
+      "quote": "2026 operating profit is expected to record KRW 315.5~345.2 billion."
+    },
+    {
+      "id": "seg_game",
+      "label": "游戏业务收入（游戏销售）",
+      "unit": "百万KRW",
+      "section": "分部",
+      "src": "B52",
+      "quote": "게임매출  101,607,779  652,477,623"
+    },
+    {
+      "id": "seg_other",
+      "label": "其他业务收入",
+      "unit": "百万KRW",
+      "section": "分部",
+      "src": "B52",
+      "quote": "기타매출  (104,800)  1,730,568"
+    },
+    {
+      "id": "rev_bd",
+      "label": "黑色沙漠收入",
+      "unit": "百万KRW",
+      "section": "产品",
+      "src": "A5",
+      "quote": "Black Desert  239.0~244.6  61.6  55.0  61.0  61.4~67.0"
+    },
+    {
+      "id": "rev_cd",
+      "label": "红色沙漠收入",
+      "unit": "百万KRW",
+      "section": "产品",
+      "src": "A5",
+      "quote": "Crimson Desert  468.9~497.3  266.5  136.1  40.6  25.7~54.1"
+    },
+    {
+      "id": "overseas_pct",
+      "label": "海外收入占比",
+      "unit": "%",
+      "section": "运营KPI",
+      "src": "A5",
+      "quote": "high proportion of overseas revenue (86% as of 3Q26)"
+    },
+    {
+      "id": "headcount",
+      "label": "员工总数",
+      "unit": "人",
+      "section": "运营KPI",
+      "src": "A9",
+      "quote": "Total headcount stood at 996"
+    },
+    {
+      "id": "cash",
+      "label": "现金及现金等价物",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B63",
+      "quote": "현금및현금성자산  238,585,790"
+    },
+    {
+      "id": "st_fin",
+      "label": "短期金融商品",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B54",
+      "quote": "단기금융상품  333,908,194"
+    },
+    {
+      "id": "fvpl",
+      "label": "以公允价值计量且变动计入损益的金融资产",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B54",
+      "quote": "당기손익-공정가치측정금융자산  113,779,500"
+    },
+    {
+      "id": "fvoci",
+      "label": "以公允价值计量且变动计入其他综合收益的金融资产",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B54",
+      "quote": "기타포괄손익-공정가치측정금융자산  13,590,255"
+    },
+    {
+      "id": "ar",
+      "label": "应收账款及其他应收款",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B54",
+      "quote": "매출채권 및 기타채권  66,309,432"
+    },
+    {
+      "id": "st_debt",
+      "label": "短期借款",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B95",
+      "quote": "단기차입부채  0  15,000,000  0  0  0  15,000,000"
+    },
+    {
+      "id": "lt_debt",
+      "label": "长期借款",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B95",
+      "quote": "장기차입부채  56,200,000  15,000,000  0  0  0  71,200,000"
+    },
+    {
+      "id": "lease_liab",
+      "label": "租赁负债",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B95",
+      "quote": "리스부채  18,528,609  (2,830,629)  2,107,620  181,561  (11,560,665)  6,426,496"
+    },
+    {
+      "id": "equity",
+      "label": "期末权益总额（合并）",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B43",
+      "quote": "2026.09.30 (기말자본)  6,623,450,000  801,211,828,216  (99,346,098,871)  36,003,603,407  965,493,402,596"
+    },
+    {
+      "id": "ocf_ytd",
+      "label": "经营活动现金流（前三季度累计）",
+      "unit": "百万KRW",
+      "section": "资产负债与现金",
+      "src": "B42",
+      "quote": "영업활동현금흐름  259,772,651,353  12,335,428,075"
+    }
+  ],
+  "notes": "1) 全部采用合并报表、持续经营口径；CCP ehf.（现Fenris Creation）已于2026-05-06出售，列为终止经营，本季度终止经营损益为0。2) 原文单位换算到百万KRW：A7已为百万韩元；B系列注释为千韩元，需除以1,000；B42、B43为韩元，需除以1,000,000；A5为十亿韩元，需乘以1,000。3) B42中前一列为第三季度单季（3개월）数值，其后为前三季度累计。经营活动现金流仅披露前三季度累计数（259,773百万KRW），没有单季数。4) 产品口径（黑色沙漠61.0、红色沙漠40.6，单位十亿韩元）以及全年指引来自A5 Guidance表，FY与4Q列为预测值。A5表中Others为-0.1十亿韩元，与分部「其他收入」(-105百万KRW)口径一致，因此未单列。A9中Revenue by IP 101.6十亿韩元等同于游戏收入，也未重复列出。5) 金融资产类余额取自信用风险最大敞口表（B54），借款与租赁负债取自融资活动负债变动表（B95）期末数。6) 以下内容未列入：单体（别途）报表、地区收入明细、成本环比变化（人工费、营销费、手续费）、每股指标、股东权益明细（含库存股取得100,000百万KRW）。股本板块因此为空。7) 同比、环比增幅可由多期数据推导，未单列。C1初步业绩与A7一致，仅作交叉核对。"
+}

@@ -1,0 +1,84 @@
+{
+  "pending": 616,
+  "done": 10,
+  "states": {
+    "ok": 6,
+    "gate_failed": 2,
+    "hash_drift": 0,
+    "error": 2
+  },
+  "results": [
+    {
+      "slug": "bandai",
+      "quarter": "2024Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "gate_failed",
+      "attempt": 2
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2024Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q1",
+      "task": "facts",
+      "state": "gate_failed",
+      "attempt": 2
+    },
+    {
+      "slug": "capcom",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "error",
+      "reason": "HTTPError: 429 Client Error: Too Many Requests for url: http://127.0.0.1:15721/v1/messages",
+      "attempt": 0
+    },
+    {
+      "slug": "century",
+      "quarter": "2024Q1",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2024Q1",
+      "task": "facts",
+      "state": "error",
+      "reason": "HTTPError: 429 Client Error: Too Many Requests for url: http://127.0.0.1:15721/v1/messages",
+      "attempt": 0
+    }
+  ]
+}

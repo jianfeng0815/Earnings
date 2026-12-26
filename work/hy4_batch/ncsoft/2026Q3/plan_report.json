@@ -12,15 +12,29 @@
       "pages": 219
     },
     {
+      "file": "2026Q3_earnings_NCSOFT_DART_연결영업잠정실적_공정공시.html",
+      "pages": 1
+    },
+    {
+      "file": "2026Q3_earnings_NCSOFT_DART_영업실적전망_공정공시_2027.html",
+      "pages": 1
+    },
+    {
+      "file": "2026Q3_earnings_NCSOFT_IR_FactSheet_ENG_3QFY26.xlsx",
+      "pages": 8
+    },
+    {
       "file": "2026Q3_presentation_NCSOFT_3Q26_PT_ENG.pdf",
       "pages": 12
     }
   ],
   "facts": {
-    "input_chars": 39611,
+    "input_chars": 46747,
     "blocks": 26,
     "files": {
-      "A": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.pdf"
+      "A": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.pdf",
+      "B": "2026Q3_earnings_NCSOFT_DART_연결영업잠정실적_공정공시.html",
+      "D": "2026Q3_earnings_NCSOFT_IR_FactSheet_ENG_3QFY26.xlsx"
     },
     "top_pages": [
       [
@@ -84,6 +98,11 @@
         60
       ],
       [
+        "B",
+        1,
+        59
+      ],
+      [
         "A",
         29,
         56
@@ -124,6 +143,11 @@
         48
       ],
       [
+        "D",
+        4,
+        48
+      ],
+      [
         "A",
         18,
         45
@@ -142,25 +166,18 @@
         "A",
         48,
         45
-      ],
-      [
-        "A",
-        50,
-        45
-      ],
-      [
-        "A",
-        67,
-        45
       ]
     ]
   },
   "info": {
-    "input_chars": 33256,
-    "blocks": 18,
+    "input_chars": 48373,
+    "blocks": 23,
     "files": {
       "A": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.pdf",
-      "B": "2026Q3_presentation_NCSOFT_3Q26_PT_ENG.pdf"
+      "B": "2026Q3_earnings_NCSOFT_DART_연결영업잠정실적_공정공시.html",
+      "D": "2026Q3_earnings_NCSOFT_IR_FactSheet_ENG_3QFY26.xlsx",
+      "E": "2026Q3_presentation_NCSOFT_3Q26_PT_ENG.pdf",
+      "T": "2026Q3_transcript_NCSOFT_Transcript.txt"
     },
     "top_pages": [
       [
@@ -224,12 +241,17 @@
         24
       ],
       [
+        "B",
+        1,
+        24
+      ],
+      [
         "A",
         216,
         23
       ],
       [
-        "B",
+        "E",
         7,
         22
       ],
@@ -244,14 +266,9 @@
         21
       ],
       [
-        "B",
+        "D",
         5,
         21
-      ],
-      [
-        "A",
-        218,
-        20
       ]
     ]
   }

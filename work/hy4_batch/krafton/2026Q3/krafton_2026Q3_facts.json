@@ -1,0 +1,435 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "row": "Revenue",
+      "col": "Earnings (Q3 2026)",
+      "raw": "9,714",
+      "factor": 0.1,
+      "src": "A1",
+      "quote": "Revenue | 9,714 | 8,706 | +11.6%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "row": "Revenue",
+      "col": "Earnings (Q3 2025)",
+      "raw": "8,706",
+      "factor": 0.1,
+      "src": "A1",
+      "quote": "Revenue | 9,714 | 8,706 | +11.6%"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "row": "Operating Expenses",
+      "col": "3Q 2026",
+      "raw": "746.4",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Operating Expenses  522.0  879.3  746.4  +43.0%  -15.1%"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "row": "Operating Expenses",
+      "col": "3Q 2025",
+      "raw": "522.0",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Operating Expenses  522.0  879.3  746.4  +43.0%  -15.1%"
+    },
+    {
+      "m": "personnel",
+      "period": "current",
+      "row": "Personnel",
+      "col": "3Q 2026",
+      "raw": "209.7",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Personnel  155.5  237.4  209.7  +34.9%  -11.7%"
+    },
+    {
+      "m": "personnel",
+      "period": "prior",
+      "row": "Personnel",
+      "col": "3Q 2025",
+      "raw": "155.5",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Personnel  155.5  237.4  209.7  +34.9%  -11.7%"
+    },
+    {
+      "m": "platform_fee",
+      "period": "current",
+      "row": "Platform Fees/Cost of Revenue",
+      "col": "3Q 2026",
+      "raw": "102.8",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Platform Fees/Cost of Revenue1)  128.6  166.5  102.8  -20.0%  -38.2%"
+    },
+    {
+      "m": "platform_fee",
+      "period": "prior",
+      "row": "Platform Fees/Cost of Revenue",
+      "col": "3Q 2025",
+      "raw": "128.6",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Platform Fees/Cost of Revenue1)  128.6  166.5  102.8  -20.0%  -38.2%"
+    },
+    {
+      "m": "commission",
+      "period": "current",
+      "row": "Paid Commissions",
+      "col": "3Q 2026",
+      "raw": "284.6",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Paid Commissions  141.6  342.5  284.6  +101.0%  -16.9%"
+    },
+    {
+      "m": "commission",
+      "period": "prior",
+      "row": "Paid Commissions",
+      "col": "3Q 2025",
+      "raw": "141.6",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Paid Commissions  141.6  342.5  284.6  +101.0%  -16.9%"
+    },
+    {
+      "m": "marketing",
+      "period": "current",
+      "row": "Marketing",
+      "col": "3Q 2026",
+      "raw": "65.0",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Marketing  43.3  44.9  65.0  +50.2%  +44.8%"
+    },
+    {
+      "m": "marketing",
+      "period": "prior",
+      "row": "Marketing",
+      "col": "3Q 2025",
+      "raw": "43.3",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Marketing  43.3  44.9  65.0  +50.2%  +44.8%"
+    },
+    {
+      "m": "sbc",
+      "period": "current",
+      "row": "Share-based Compensation",
+      "col": "3Q 2026",
+      "raw": "9.3",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Share-based Compensation  5.4  14.0  9.3  +73.6%  -33.7%"
+    },
+    {
+      "m": "sbc",
+      "period": "prior",
+      "row": "Share-based Compensation",
+      "col": "3Q 2025",
+      "raw": "5.4",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Share-based Compensation  5.4  14.0  9.3  +73.6%  -33.7%"
+    },
+    {
+      "m": "opex_other",
+      "period": "current",
+      "row": "Others",
+      "col": "3Q 2026",
+      "raw": "75.0",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Others  47.6  74.0  75.0  +57.1%  +1.3%"
+    },
+    {
+      "m": "opex_other",
+      "period": "prior",
+      "row": "Others",
+      "col": "3Q 2025",
+      "raw": "47.6",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Others  47.6  74.0  75.0  +57.1%  +1.3%"
+    },
+    {
+      "m": "rd",
+      "period": "current",
+      "row": "연구개발비용 계",
+      "col": "제20기 3분기 (2026년 3분기, 누적)",
+      "raw": "653,085",
+      "factor": 0.001,
+      "src": "B35",
+      "quote": "연구개발비용 계  653,085  612,280  424,798  -"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "row": "Operating Profit",
+      "col": "3Q 2026",
+      "raw": "225.0",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Operating Profit  348.6  410.9  225.0  -35.5%  -45.2%"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "row": "Operating Profit",
+      "col": "3Q 2025",
+      "raw": "348.6",
+      "factor": 1,
+      "src": "D12",
+      "quote": "Operating Profit  348.6  410.9  225.0  -35.5%  -45.2%"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "row": "Profit before Income Tax",
+      "col": "3Q 2026",
+      "raw": "80.8",
+      "factor": -1,
+      "src": "D13",
+      "quote": "Profit before Income Tax  486.7  94.2  (80.8)  T/D1)  T/D1)"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "row": "Profit before Income Tax",
+      "col": "3Q 2025",
+      "raw": "486.7",
+      "factor": 1,
+      "src": "D13",
+      "quote": "Profit before Income Tax  486.7  94.2  (80.8)  T/D1)  T/D1)"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "row": "Net Profit",
+      "col": "3Q 2026",
+      "raw": "68.4",
+      "factor": -1,
+      "src": "D13",
+      "quote": "Net Profit  369.4  (29.9)  (68.4)  T/D1)  C/D1)"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "row": "Net Profit",
+      "col": "3Q 2025",
+      "raw": "369.4",
+      "factor": 1,
+      "src": "D13",
+      "quote": "Net Profit  369.4  (29.9)  (68.4)  T/D1)  C/D1)"
+    },
+    {
+      "m": "pc",
+      "period": "current",
+      "row": "고객과의 계약에서 생기는 수익 - PC",
+      "col": "당분기 3개월 (천원)",
+      "raw": "238,925,072",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "238,925,072  1,163,158,354  504,281,543  1,657,977,600  8,572,774  46,246,251"
+    },
+    {
+      "m": "pc",
+      "period": "prior",
+      "row": "고객과의 계약에서 생기는 수익 - PC",
+      "col": "전분기 3개월 (천원)",
+      "raw": "353,930,867",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "353,930,867  897,151,694  488,465,622  1,448,447,107  10,195,824  33,088,369"
+    },
+    {
+      "m": "mobile",
+      "period": "current",
+      "row": "고객과의 계약에서 생기는 수익 - 모바일",
+      "col": "당분기 3개월 (천원)",
+      "raw": "504,281,543",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "238,925,072  1,163,158,354  504,281,543  1,657,977,600  8,572,774  46,246,251"
+    },
+    {
+      "m": "mobile",
+      "period": "prior",
+      "row": "고객과의 계약에서 생기는 수익 - 모바일",
+      "col": "전분기 3개월 (천원)",
+      "raw": "488,465,622",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "353,930,867  897,151,694  488,465,622  1,448,447,107  10,195,824  33,088,369"
+    },
+    {
+      "m": "console",
+      "period": "current",
+      "row": "고객과의 계약에서 생기는 수익 - 콘솔",
+      "col": "당분기 3개월 (천원)",
+      "raw": "8,572,774",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "238,925,072  1,163,158,354  504,281,543  1,657,977,600  8,572,774  46,246,251"
+    },
+    {
+      "m": "console",
+      "period": "prior",
+      "row": "고객과의 계약에서 생기는 수익 - 콘솔",
+      "col": "전분기 3개월 (천원)",
+      "raw": "10,195,824",
+      "factor": 1e-06,
+      "src": "B116",
+      "quote": "353,930,867  897,151,694  488,465,622  1,448,447,107  10,195,824  33,088,369"
+    },
+    {
+      "m": "other",
+      "period": "current",
+      "row": "Q3 revenue breakdown - others",
+      "col": "Q3 2026",
+      "raw": "219.6",
+      "factor": 1,
+      "src": "A1",
+      "quote": "KRW 219.6 billion from others"
+    },
+    {
+      "m": "adk_rev",
+      "period": "current",
+      "row": "Other revenue - ADK Group advertising and content",
+      "col": "Q3 2026",
+      "raw": "198.4",
+      "factor": 1,
+      "src": "A1",
+      "quote": "included KRW 198.4 billion in advertising and content revenue from ADK Group"
+    },
+    {
+      "m": "seg_ad",
+      "period": "current",
+      "row": "수익 - 광고 및 콘텐츠",
+      "col": "당분기 누적 (천원)",
+      "raw": "746,617,478",
+      "factor": 1e-06,
+      "src": "B129",
+      "quote": "수익  1,163,158,354  1,657,977,600  46,246,251  19,016,955  2,886,399,160  746,617,478  746,617,478  3,633,016,638"
+    },
+    {
+      "m": "seg_ad",
+      "period": "prior",
+      "row": "수익 - 광고 및 콘텐츠",
+      "col": "전분기 누적 (천원)",
+      "raw": "5,891,687",
+      "factor": 1e-06,
+      "src": "B129",
+      "quote": "수익  897,151,694  1,448,447,107  33,088,369  22,277,289  2,400,964,459  5,891,687  5,891,687  2,406,856,146"
+    },
+    {
+      "m": "reg_kr",
+      "period": "current",
+      "row": "게임 - 대한민국",
+      "col": "제20기 3분기 (누적, 백만원)",
+      "raw": "218,184",
+      "factor": 0.001,
+      "src": "B23",
+      "quote": "대한민국  218,184  274,655  195,355"
+    },
+    {
+      "m": "reg_kr",
+      "period": "prior",
+      "row": "게임 - 대한민국",
+      "col": "전분기 누적 (천원)",
+      "raw": "189,128,086",
+      "factor": 1e-06,
+      "src": "B117",
+      "quote": "고객과의 계약에서 생기는 수익  672,777,734  1,980,669,830  109,833,621  189,128,086  75,547,240  209,043,806  5,398,321  18,942,127"
+    },
+    {
+      "m": "reg_asia",
+      "period": "current",
+      "row": "게임 - 아시아",
+      "col": "제20기 3분기 (누적, 백만원)",
+      "raw": "2,274,867",
+      "factor": 0.001,
+      "src": "B23",
+      "quote": "아시아  2,274,867  2,425,245  2,294,220"
+    },
+    {
+      "m": "reg_asia",
+      "period": "prior",
+      "row": "게임 - 아시아",
+      "col": "전분기 누적 (천원)",
+      "raw": "1,980,669,830",
+      "factor": 1e-06,
+      "src": "B117",
+      "quote": "고객과의 계약에서 생기는 수익  672,777,734  1,980,669,830  109,833,621  189,128,086  75,547,240  209,043,806  5,398,321  18,942,127"
+    },
+    {
+      "m": "reg_ameu",
+      "period": "current",
+      "row": "게임 - 아메리카/유럽",
+      "col": "제20기 3분기 (누적, 백만원)",
+      "raw": "370,991",
+      "factor": 0.001,
+      "src": "B23",
+      "quote": "아메리카/유럽  370,991  279,044  203,023"
+    },
+    {
+      "m": "reg_ameu",
+      "period": "prior",
+      "row": "게임 - 아메리카/유럽",
+      "col": "전분기 누적 (천원)",
+      "raw": "209,043,806",
+      "factor": 1e-06,
+      "src": "B117",
+      "quote": "고객과의 계약에서 생기는 수익  672,777,734  1,980,669,830  109,833,621  189,128,086  75,547,240  209,043,806  5,398,321  18,942,127"
+    },
+    {
+      "m": "reg_oth",
+      "period": "current",
+      "row": "게임 - 기타",
+      "col": "제20기 3분기 (누적, 백만원)",
+      "raw": "22,357",
+      "factor": 0.001,
+      "src": "B23",
+      "quote": "기타  22,357  24,431  17,176"
+    },
+    {
+      "m": "reg_oth",
+      "period": "prior",
+      "row": "게임 - 기타 국가",
+      "col": "전분기 누적 (천원)",
+      "raw": "18,942,127",
+      "factor": 1e-06,
+      "src": "B117",
+      "quote": "고객과의 계약에서 생기는 수익  672,777,734  1,980,669,830  109,833,621  189,128,086  75,547,240  209,043,806  5,398,321  18,942,127"
+    }
+  ],
+  "missing": [
+    "adk_opex",
+    "oneoff",
+    "adj_ebitda",
+    "np_attr",
+    "cash",
+    "shares_out",
+    "rd:prior",
+    "other:prior",
+    "adk_rev:prior"
+  ],
+  "notes": [
+    "adk_opex/oneoff：D12图表中ADK营业费用与一次性费用的季度数值标签与季度对应关系无法可靠判定，因此未取数。",
+    "np_attr：仅有9个月累计归母净利润423,322百万韩元（B205），未披露单季数，故列为缺失，未将累计数填作本期。",
+    "other（prior）：仅披露同比+1,117.8%，未披露2025Q3绝对值。",
+    "Subnautica 2累计销量突破500万份，Steam好评率91%，愿望单445万。",
+    "BGMI Air预约数突破1,400万，将于12月10日上线。",
+    "Mobile收入同比+3%、环比+12%；PUBG IP前三季度累计收入同比+11%；PUBG: BATTLEGROUNDS在PC及主机端的MAU实现两位数增长。",
+    "股东回报：截至Q3回购库存股约4,000亿韩元，支付减资分红996亿韩元，注销库存股合计5,176亿韩元（占已发行股份的4.4%）；11月3日董事会决议追加回购3,000亿韩元并全部注销；2026年股东回报总额为9,172亿韩元。",
+    "本报告不涉及分部毛利、社交网络收入及剔除新AI产品经营盈利等口径，无对应数据。"
+  ]
+}

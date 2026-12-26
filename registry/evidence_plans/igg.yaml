@@ -1,0 +1,428 @@
+quarters:
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_IGG_2024-H1
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 7
+      - cat: earnings
+        stem: 2024Q2_earnings_IGG_2024中期業績公告_H1-2024
+        code: B
+        pages:
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 14
+        - 15
+        - 54
+        - 64
+        - 65
+        - 66
+        - 67
+        - 68
+        - 84
+        - 88
+        - 90
+      - cat: presentation
+        stem: 2024Q2_presentation_IGG_Presentation
+        code: C
+        pages:
+        - 6
+        - 8
+        - 10
+        - 11
+        - 17
+      input_sha256: 694436c3af542c6b9d6f96a69b7e113a8ce621a1e3475367a2d99218e5e7baef
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_IGG_2024-H1
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      - cat: earnings
+        stem: 2024Q2_earnings_IGG_2024中期業績公告_H1-2024
+        code: B
+        pages:
+        - 7
+        - 8
+        - 17
+        - 20
+        - 22
+        - 24
+      - cat: presentation
+        stem: 2024Q2_presentation_IGG_Presentation
+        code: C
+        pages:
+        - 5
+        - 10
+        - 11
+        - 15
+      - cat: transcript
+        stem: 2024Q2_transcript_IGG_Transcript
+        code: T
+        lines:
+        - - 8
+          - 59
+      input_sha256: 9821be4383757f0d41dc8ef8b96d379829378c7b5460a93ac336fa7b41689adb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_2024-H2
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_Annual_Results
+        code: B
+        pages:
+        - 6
+        - 10
+        - 11
+        - 12
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_FY2024年度業績公告
+        code: C
+        pages:
+        - 5
+        - 8
+        - 11
+        - 12
+        - 14
+        - 16
+        - 100
+        - 119
+        - 124
+        - 150
+        - 156
+        - 157
+        - 180
+        - 193
+        - 214
+      input_sha256: 8eeaaaade787685fec9df5aa936c13858805ee7f2f2ad39e7f30db2202ab32d5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_2024-H2
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_Annual_Results
+        code: B
+        pages:
+        - 5
+        - 9
+        - 11
+        - 12
+      - cat: earnings
+        stem: 2024Q4_earnings_IGG_FY2024年度業績公告
+        code: C
+        pages:
+        - 8
+        - 49
+        - 53
+        - 54
+        - 66
+      - cat: transcript
+        stem: 2024Q4_transcript_IGG_Transcript
+        code: T
+        lines:
+        - - 18
+          - 82
+      input_sha256: 57e6b1dcc73d3bac5e942ba092ecf87902d1951c19abec1db2ca191ec83c5f7b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_IGG_2025-H1
+        code: A
+        pages:
+        - 2
+        - 3
+        - 6
+        - 7
+        - 9
+      - cat: earnings
+        stem: 2025Q2_earnings_IGG_2025中期業績公告_H1-2025
+        code: B
+        pages:
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 15
+        - 16
+        - 17
+        - 58
+        - 67
+        - 68
+        - 69
+        - 70
+        - 81
+        - 89
+        - 94
+      - cat: presentation
+        stem: 2025Q2_presentation_IGG_Presentation
+        code: C
+        pages:
+        - 6
+        - 10
+        - 13
+      input_sha256: 0621b2396a23ace8f15a9566f05dac5a0e3773fa24fe2d53591812498e29bb49
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_IGG_2025-H1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 10
+      - cat: earnings
+        stem: 2025Q2_earnings_IGG_2025中期業績公告_H1-2025
+        code: B
+        pages:
+        - 8
+        - 9
+        - 24
+      - cat: presentation
+        stem: 2025Q2_presentation_IGG_Presentation
+        code: C
+        pages:
+        - 5
+        - 9
+        - 11
+        - 12
+        - 13
+        - 17
+      - cat: transcript
+        stem: 2025Q2_transcript_IGG_Transcript
+        code: T
+        lines:
+        - - 34
+          - 86
+      input_sha256: dc12884ced7f974f5e6b6c0c60f14099920fbc87a51637a13309ac4ae6496b7f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_2025-H2
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 9
+        - 10
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_Annual_Results
+        code: B
+        pages:
+        - 6
+        - 11
+        - 13
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_FY2025年度業績公告
+        code: C
+        pages:
+        - 5
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 18
+        - 136
+        - 141
+        - 167
+        - 168
+        - 173
+        - 174
+        - 175
+        - 197
+        - 210
+        - 231
+      input_sha256: 338438091463335ab6b5028b3e1aa1f5e662f2ff97e11fc394d036418aa8534e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_2025-H2
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 13
+        - 15
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_Annual_Results
+        code: B
+        pages:
+        - 5
+        - 9
+        - 13
+      - cat: earnings
+        stem: 2025Q4_earnings_IGG_FY2025年度業績公告
+        code: C
+        pages:
+        - 5
+        - 8
+        - 51
+        - 55
+      - cat: transcript
+        stem: 2025Q4_transcript_IGG_Transcript
+        code: T
+        lines:
+        - - 26
+          - 110
+      input_sha256: 0e008e62bb00fa0acfc61cc792e09693dd762ba9fe33ca7b852d68b54146d85a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_IGG_2026中期業績公告_H1-2026
+        code: A
+        pages:
+        - 5
+        - 6
+        - 7
+        - 8
+        - 10
+        - 11
+        - 15
+        - 16
+        - 17
+        - 34
+        - 41
+        - 42
+        - 44
+        - 60
+        - 69
+        - 70
+        - 71
+        - 72
+        - 73
+        - 91
+        - 97
+        - 99
+        - 101
+      - cat: presentation
+        stem: 2026Q2_presentation_IGG_Presentation
+        code: B
+        pages:
+        - 6
+        - 10
+        - 12
+      input_sha256: 7d729e9d1d87b8068eb81feea32be583735012c0e254b1ac10f910d73ce293fb
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_IGG_2026中期業績公告_H1-2026
+        code: A
+        pages:
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 20
+        - 26
+        - 30
+        - 34
+        - 70
+        - 77
+      - cat: presentation
+        stem: 2026Q2_presentation_IGG_Presentation
+        code: B
+        pages:
+        - 5
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 16
+      - cat: transcript
+        stem: 2026Q2_transcript_IGG_Transcript
+        code: T
+        lines:
+        - - 34
+          - 124
+      input_sha256: ffc7105acde5ec2497235052a163b4bf744deab142a6101bcbf7efaf8a8ed800
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

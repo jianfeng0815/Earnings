@@ -1,0 +1,32 @@
+{
+  "slug": "nexon",
+  "quarter": "2026Q3",
+  "facts": 62,
+  "info": 8,
+  "metrics": 37,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_Nexon_Financial_Results.txt",
+    "2026Q3_earnings_Nexon_Q3_2026_Press_Release.txt",
+    "2026Q3_presentation_Nexon_Presentation.txt",
+    "2026Q3_presentation_Nexon_Q3_2026_Earnings_Letter.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_Nexon_Q3_2026_Press_Release.txt",
+    "2026Q3_presentation_Nexon_Presentation.txt",
+    "2026Q3_presentation_Nexon_Q3_2026_Earnings_Letter.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 24190,
+      "output_tokens": 6373,
+      "cache_read_input_tokens": 707
+    },
+    "info": {
+      "input_tokens": 16443,
+      "output_tokens": 8640,
+      "cache_read_input_tokens": 1104
+    }
+  }
+}

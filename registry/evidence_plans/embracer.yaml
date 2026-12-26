@@ -1,0 +1,868 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 8
+        - 10
+        - 21
+        - 27
+        - 28
+        - 29
+        - 34
+        - 36
+        - 39
+        - 40
+        - 42
+        - 43
+        - 44
+      - cat: presentation
+        stem: 2026Q3_presentation_Embracer_Q2_FY2627_Presentation
+        code: B
+        pages:
+        - 6
+        - 7
+        - 8
+        - 12
+        - 13
+        - 14
+        - 17
+        - 18
+      input_sha256: fcdfc25bb76f69d50670f6121fabef41ed872130f82d2a7909446482ad5e8554
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 26
+        - 31
+        - 32
+        - 40
+        - 43
+      - cat: presentation
+        stem: 2026Q3_presentation_Embracer_Q2_FY2627_Presentation
+        code: B
+        pages:
+        - 7
+        - 9
+        - 12
+        - 14
+        - 15
+      - cat: transcript
+        stem: 2026Q3_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 7
+          - 37
+      input_sha256: 8a840eb24d52b713a437b859a0d9f817736cb23b0776d239af1a5bab61314ab5
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Embracer_and_Full_Year_24
+        code: A
+        pages:
+        - 1
+        - 2
+        - 9
+        - 13
+        - 14
+        - 18
+        - 34
+        - 55
+        - 56
+      - cat: earnings
+        stem: 2024Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 22
+        - 26
+        - 99
+        - 118
+        - 169
+        - 170
+      - cat: presentation
+        stem: 2024Q1_presentation_Embracer_Presentation_3
+        code: E
+        pages:
+        - 3
+        - 4
+        - 9
+        - 14
+      input_sha256: b8f58ddd34724522d330f6aa1e903a808ad7f4ffe00144c934c85cf41cbe0d19
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Embracer_and_Full_Year_24
+        code: A
+        pages:
+        - 2
+        - 3
+        - 10
+        - 59
+      - cat: earnings
+        stem: 2024Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 7
+        - 8
+        - 9
+        - 11
+        - 12
+        - 21
+        - 104
+      - cat: presentation
+        stem: 2024Q1_presentation_Embracer_Presentation
+        code: C
+        pages:
+        - 7
+      - cat: presentation
+        stem: 2024Q1_presentation_Embracer_Presentation_2
+        code: D
+        pages:
+        - 7
+      - cat: transcript
+        stem: 2024Q1_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 14
+      input_sha256: 232de4006ec8d2c557c4296677a3a1d9428e701ac7ea9475531623eb9db10a58
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 7
+        - 8
+        - 11
+        - 12
+        - 14
+        - 16
+        - 29
+        - 36
+        - 45
+        - 48
+        - 49
+        - 51
+        - 52
+      - cat: presentation
+        stem: 2024Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 1
+        - 4
+        - 5
+        - 9
+        - 10
+        - 15
+        - 17
+      input_sha256: ebcfff1745802e4421104fb71b77f7e8db4061ac78286fc28416b881f0e82018
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 38
+        - 52
+      - cat: presentation
+        stem: 2024Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 6
+        - 9
+        - 21
+      - cat: transcript
+        stem: 2024Q2_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 18
+        - - 26
+          - 38
+      input_sha256: 85e14be7e39e7779aa448fd9d04e344dda862dc900e38a24262400be2c2e6a59
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 7
+        - 8
+        - 12
+        - 13
+        - 15
+        - 17
+        - 29
+        - 42
+        - 45
+        - 46
+        - 48
+        - 49
+      - cat: presentation
+        stem: 2024Q3_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 1
+        - 4
+        - 5
+        - 9
+        - 10
+        - 14
+        - 15
+        - 18
+        - 22
+      input_sha256: a4797b4f5790f4e5ce34ade91eced20c6425c3ca272176f3a4b9cde622c1930f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 49
+      - cat: presentation
+        stem: 2024Q3_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 5
+        - 6
+        - 8
+        - 9
+      - cat: transcript
+        stem: 2024Q3_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 49
+      input_sha256: 045698730dc8832f65bc13f2977ace26379c3ba093cd2074f334673f899d69ca
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 7
+        - 8
+        - 12
+        - 13
+        - 14
+        - 25
+        - 31
+        - 32
+        - 38
+        - 40
+        - 43
+        - 44
+        - 46
+        - 47
+      - cat: presentation
+        stem: 2024Q4_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 1
+        - 4
+        - 9
+        - 13
+        - 14
+        - 16
+        - 17
+        - 24
+        - 25
+      input_sha256: 93b975f78c34f316fb93fab0eed5da1231f320c58a36f797960d5e81cbb51729
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 7
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+        - 44
+        - 47
+      - cat: presentation
+        stem: 2024Q4_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 3
+        - 9
+        - 10
+        - 12
+        - 13
+        - 19
+        - 20
+      - cat: transcript
+        stem: 2024Q4_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 18
+        - - 26
+          - 57
+      input_sha256: 76c4df744837f01b3c517765a88eac8db41412fa21f089b4d2cd3dd58bb752d3
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Embracer_and_Year-End_25
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 7
+        - 11
+        - 26
+        - 40
+        - 45
+        - 46
+        - 48
+      - cat: earnings
+        stem: 2025Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 8
+        - 20
+        - 105
+        - 112
+        - 123
+        - 156
+        - 174
+      - cat: presentation
+        stem: 2025Q1_presentation_Embracer_Presentation
+        code: C
+        pages:
+        - 1
+        - 4
+        - 13
+        - 22
+      input_sha256: 49584676f0dce5ceecfd1f52f0c52ebf0c79ba36338d91f1ded8603563872ca1
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Embracer_and_Year-End_25
+        code: A
+        pages:
+        - 2
+        - 3
+        - 7
+        - 8
+        - 11
+        - 49
+      - cat: earnings
+        stem: 2025Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 8
+        - 9
+        - 17
+        - 19
+        - 20
+        - 110
+        - 177
+      - cat: presentation
+        stem: 2025Q1_presentation_Embracer_Presentation
+        code: C
+        pages:
+        - 8
+        - 11
+        - 20
+      - cat: transcript
+        stem: 2025Q1_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 37
+      input_sha256: e3185a5fa31bfb8a20e95c52d5aab006ab1fb6772a57bf2a3ee3e41a722a376d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 7
+        - 10
+        - 11
+        - 12
+        - 23
+        - 29
+        - 30
+        - 31
+        - 34
+        - 36
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+      - cat: presentation
+        stem: 2025Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 4
+        - 6
+        - 7
+        - 9
+        - 10
+        - 12
+        - 13
+      input_sha256: f0bdc8edd946d7c84d64f1433fe1efe3d4c0a6d391e9b6e46a8b3e6f1e798df3
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 31
+        - 40
+        - 43
+        - 44
+      - cat: presentation
+        stem: 2025Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 6
+        - 7
+        - 8
+        - 16
+      - cat: transcript
+        stem: 2025Q2_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 47
+      input_sha256: a2432c9d9e98d86ff1a1995287ea5fc3af42bc16d95442a5e888b62097cc3291
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 6
+        - 9
+        - 10
+        - 11
+        - 24
+        - 30
+        - 31
+        - 32
+        - 33
+        - 36
+        - 38
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+      - cat: presentation
+        stem: 2025Q3_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 6
+        - 9
+        - 10
+        - 12
+        - 13
+      input_sha256: aee09e4827e338ecd61c13c36a163100d1d86aec38801796b7b6dd4fa90a2e15
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 33
+        - 42
+        - 45
+        - 46
+      - cat: presentation
+        stem: 2025Q3_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 3
+        - 6
+        - 7
+        - 8
+        - 15
+      - cat: transcript
+        stem: 2025Q3_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 2
+          - 48
+      input_sha256: ce119e2439f7da773d241c3bdefee1c990c49a58a4b2bdb2f84d58dde3cc335c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 6
+        - 9
+        - 10
+        - 22
+        - 28
+        - 29
+        - 30
+        - 35
+        - 37
+        - 40
+        - 41
+        - 43
+        - 44
+        - 45
+      - cat: presentation
+        stem: 2025Q4_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 1
+        - 6
+        - 7
+        - 8
+        - 11
+        - 12
+        - 14
+        - 15
+      input_sha256: 0c1ff132c1b0d7e418968b49254c55822fbc6a04ffd15597b629b61c48f5108f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 30
+        - 41
+        - 44
+        - 45
+      - cat: presentation
+        stem: 2025Q4_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 3
+        - 8
+        - 9
+        - 10
+        - 11
+      - cat: transcript
+        stem: 2025Q4_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 11
+          - 89
+      input_sha256: 0c603005f78b71399e0e0aa2dd98881732d14a6bc63b0997687864cf209d012e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Embracer_and_Full_Year_26
+        code: A
+        pages:
+        - 1
+        - 10
+        - 23
+        - 37
+        - 42
+        - 43
+        - 45
+        - 46
+      - cat: earnings
+        stem: 2026Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 22
+        - 132
+        - 141
+        - 144
+        - 177
+        - 194
+      - cat: presentation
+        stem: 2026Q1_presentation_Embracer_Presentation
+        code: C
+        pages:
+        - 1
+        - 3
+        - 12
+        - 28
+        - 49
+      input_sha256: c459390e52f90f03adddab1171e569a538b50caf739d0ec3e9a843aff71ddba1
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Embracer_and_Full_Year_26
+        code: A
+        pages:
+        - 2
+        - 8
+        - 10
+        - 46
+      - cat: earnings
+        stem: 2026Q1_earnings_Embracer_Annual_Report
+        code: B
+        pages:
+        - 6
+        - 8
+        - 10
+        - 14
+        - 17
+        - 19
+        - 21
+        - 198
+      - cat: presentation
+        stem: 2026Q1_presentation_Embracer_Presentation
+        code: C
+        pages:
+        - 3
+        - 8
+      - cat: transcript
+        stem: 2026Q1_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 33
+          - 119
+      input_sha256: 4fd792425881621dea74f293a252e34800a173ef48f726d0541ff77f985ada02
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 20
+        - 26
+        - 27
+        - 31
+        - 33
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+      - cat: presentation
+        stem: 2026Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 8
+        - 9
+        - 10
+        - 13
+        - 14
+        - 15
+        - 18
+        - 19
+      input_sha256: edd67f6e1b3d913bae9b2853477bd79cbab46532b94672e315ec1b9d8802ba59
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Embracer_Interim_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 25
+        - 28
+        - 29
+        - 37
+        - 40
+      - cat: presentation
+        stem: 2026Q2_presentation_Embracer_Presentation
+        code: B
+        pages:
+        - 9
+        - 11
+        - 13
+        - 15
+        - 16
+        - 23
+      - cat: transcript
+        stem: 2026Q2_transcript_Embracer_Transcript
+        code: T
+        lines:
+        - - 9
+          - 79
+      input_sha256: bb10484ab7fb2bf4e65fbdd1df5c02774f2c88a05a2cbe6604e142f07b4ccd44
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

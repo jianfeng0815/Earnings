@@ -1,0 +1,12 @@
+pending tasks 678 workers 6
+DONE capcom_2024Q1_facts {'usage': {'input_tokens': 4320, 'output_tokens': 5763, 'cache_read_input_tokens': 384}, 'quote_failures': 0, 'items': 0}
+[1/678] capcom 2024Q1 facts ok 
+DONE bilibili_2024Q1_facts {'usage': {'input_tokens': 6839, 'output_tokens': 25957}, 'quote_failures': 0, 'items': 58}
+[2/678] bilibili 2024Q1 facts ok 
+DONE bilibili_2024Q1_info {'usage': {'input_tokens': 7150, 'output_tokens': 25679}, 'quote_failures': 0, 'items': 8}
+[3/678] bilibili 2024Q1 info ok 
+DONE capcom_2024Q1_info {'usage': {'input_tokens': 3550, 'output_tokens': 26217}, 'quote_failures': 0, 'items': 8}
+[4/678] capcom 2024Q1 info ok 
+DONE bandai_2024Q1_info {'usage': {'input_tokens': 12550, 'output_tokens': 28863}, 'quote_failures': 4, 'items': 8}
+DONE bandai_2024Q1_facts {'usage': {'input_tokens': 17887, 'output_tokens': 29501}, 'quote_failures': 0, 'items': 53}
+[5/678] bandai 2024Q1 facts ok 

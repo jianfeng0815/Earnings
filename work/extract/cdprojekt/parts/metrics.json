@@ -1,0 +1,322 @@
+[
+  {
+    "id": "rev",
+    "label": "营业收入",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Sales revenue  208 175  302 924  643 483  657 946"
+  },
+  {
+    "id": "rev_products",
+    "label": "产品销售收入",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Sales of products  2  202 756  288 476  623 796  624 552"
+  },
+  {
+    "id": "rev_goods",
+    "label": "商品及材料销售收入",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Sales of goods for resale and materials  2  5 419  14 448  19 687  33 394"
+  },
+  {
+    "id": "cogs",
+    "label": "销售成本",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Cost of sales of products, goods for resale and materials  14 331  23 310  43 721  61 307"
+  },
+  {
+    "id": "gross_profit",
+    "label": "毛利",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Gross profit on sales  193 844  279 614  599 762  596 639"
+  },
+  {
+    "id": "opex",
+    "label": "经营费用合计",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "D13: Operating costs  85 674  93 758  8 084  9%"
+  },
+  {
+    "id": "selling_exp",
+    "label": "销售费用",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Selling expenses  3  40 813  31 006  97 911  89 674"
+  },
+  {
+    "id": "admin_exp",
+    "label": "管理费用",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Administrative expenses, including:  3  61 677  61 454  171 186  157 808"
+  },
+  {
+    "id": "research_cost",
+    "label": "研究项目费用(含于管理费用)",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: cost of research projects  3  10 276  10 174  29 276  28 051"
+  },
+  {
+    "id": "other_op_inc",
+    "label": "其他经营收入",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Other operating income  4  10 688  9 141  23 028  17 293"
+  },
+  {
+    "id": "other_op_exp",
+    "label": "其他经营支出",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Other operating expenses  4  1 956  2 299  8 231  6 115"
+  },
+  {
+    "id": "ebit",
+    "label": "营业利润",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Operating profit  100 086  193 940  345 456  360 132"
+  },
+  {
+    "id": "fin_inc",
+    "label": "财务收入",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Finance income  5  20 211  24 762  62 721  90 460"
+  },
+  {
+    "id": "fin_cost",
+    "label": "财务费用",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Finance costs  5  6 030  8 494  19 268  38 539"
+  },
+  {
+    "id": "pbt",
+    "label": "税前利润",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Profit before tax  114 267  210 208  388 909  412 053"
+  },
+  {
+    "id": "tax",
+    "label": "所得税",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Income tax  6  5 755  19 310  31 249  39 545"
+  },
+  {
+    "id": "np_cont",
+    "label": "持续经营净利润",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Net profit on continuing operations  108 512  190 898  357 660  372 508"
+  },
+  {
+    "id": "np_disc",
+    "label": "终止经营净利润",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Net profit on discontinued operations  7  -  2 594  -  1 714"
+  },
+  {
+    "id": "np",
+    "label": "净利润",
+    "unit": "百万PLN",
+    "section": "损益",
+    "calc": null,
+    "source": "A7: Net profit  108 512  193 492  357 660  374 222"
+  },
+  {
+    "id": "rev_witcher",
+    "label": "巫师IP自有项目收入",
+    "unit": "百万PLN",
+    "section": "产品",
+    "calc": null,
+    "source": "A33: The Witcher - own projects  40 819  28 341  112 545  93 834"
+  },
+  {
+    "id": "rev_cyberpunk",
+    "label": "赛博朋克IP自有项目收入",
+    "unit": "百万PLN",
+    "section": "产品",
+    "calc": null,
+    "source": "A33: Cyberpunk - own projects  137 913  263 899  406 512  543 832"
+  },
+  {
+    "id": "rev_ip_licensing",
+    "label": "IP授权收入",
+    "unit": "百万PLN",
+    "section": "产品",
+    "calc": null,
+    "source": "A33: Revenue from IP licensing  29 380  10 559  124 196  19 940"
+  },
+  {
+    "id": "rev_box",
+    "label": "游戏实体版收入",
+    "unit": "百万PLN",
+    "section": "分部",
+    "calc": null,
+    "source": "A32: Games - box issues  9 482  21 242  37 475  55 823"
+  },
+  {
+    "id": "rev_digital",
+    "label": "游戏数字版收入",
+    "unit": "百万PLN",
+    "section": "分部",
+    "calc": null,
+    "source": "A32: Games - digital issues  168 863  271 122  481 337  582 182"
+  },
+  {
+    "id": "rev_channel_other",
+    "label": "其他渠道收入(主要为IP授权)",
+    "unit": "百万PLN",
+    "section": "分部",
+    "calc": null,
+    "source": "A32: Other revenue  29 830  10 560  124 671  19 941"
+  },
+  {
+    "id": "w3_steam_ccu",
+    "label": "巫师3重制版Steam同时在线峰值",
+    "unit": "千人",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A28: concurrent players on Steam, at the same time reached 138 thousand"
+  },
+  {
+    "id": "cp2077_steam_ccu",
+    "label": "赛博朋克2077 Steam同时在线峰值(10月)",
+    "unit": "千人",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "C1: Cyberpunk 2077 reached  its highest Steam concurrent player figure, at over 187 thousand"
+  },
+  {
+    "id": "cp2077_units",
+    "label": "赛博朋克2077累计销量",
+    "unit": "百万份",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A28: Cyberpunk 2077 had sold 40 million copies"
+  },
+  {
+    "id": "pl_units",
+    "label": "往日之影累计销量",
+    "unit": "百万份",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A28: the sales of Phantom Liberty, the Cyberpunk 2077 expansion, exceeded 15 million copies"
+  },
+  {
+    "id": "cfo_q3",
+    "label": "经营活动现金净流入(Q3)",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A16: Net cash inflows from operating activities of PLN 249 735"
+  },
+  {
+    "id": "cfi_ytd",
+    "label": "投资活动现金净额(1-9月)",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A3: Net cash from investing activities  (556 197)  (363 044)  (129 953)  (85 694)"
+  },
+  {
+    "id": "net_cash_q3",
+    "label": "现金净流入(Q3)",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A16: The total amount of Net cash inflows for the third quarter of the current year was PLN 27 605 thousand."
+  },
+  {
+    "id": "dev_capex_q3",
+    "label": "开发项目现金支出(Q3)",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A16: financing of cash outflows related to development projects in progress of PLN 176 851 thousand"
+  },
+  {
+    "id": "cash_reserves",
+    "label": "现金储备(现金+3个月以上存款+债券)",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "C2: ourcashreservesgrewby31millionPLN,toover1.3billionPLN"
+  },
+  {
+    "id": "total_assets",
+    "label": "总资产",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A3: Total assets  3 953 371  3 503 320  905 242  828 855"
+  },
+  {
+    "id": "noncurrent_liab",
+    "label": "非流动负债",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A3: Non-current liabilities  42 611  33 157  9 757  7 845"
+  },
+  {
+    "id": "current_liab",
+    "label": "流动负债",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A3: Current liabilities  222 786  180 304  51 013  42 658"
+  },
+  {
+    "id": "equity",
+    "label": "股东权益",
+    "unit": "百万PLN",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A3: Equity  3 687 974  3 289 859  844 471  778 352"
+  },
+  {
+    "id": "share_capital",
+    "label": "股本",
+    "unit": "百万PLN",
+    "section": "股本",
+    "calc": null,
+    "source": "A3: Share capital  99 911  99 911  22 878  23 638"
+  },
+  {
+    "id": "shares_wavg",
+    "label": "加权平均流通股数",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A3: Weighted average number of outstanding shares"
+  }
+]

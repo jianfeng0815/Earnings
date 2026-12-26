@@ -1,0 +1,32 @@
+{
+  "slug": "gungho",
+  "quarter": "2026Q3",
+  "facts": 19,
+  "info": 8,
+  "metrics": 39,
+  "auto_metrics": false,
+  "problems": [
+    "raw not in quote: pipeline_titles 9 / We are currently developing nine new titles in our pipeline",
+    "quote not locatable in text cache: 2026Q3_earnings_GungHo_Q3_FY2026_Financial_Results.txt p1 September 30, 2026  174,931  150,842  67.5"
+  ],
+  "fact_files": [
+    "2026Q3_earnings_GungHo_Q3_FY2026_Financial_Results.txt",
+    "2026Q3_presentation_GungHo_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_GungHo_Q3_FY2026_Financial_Results.txt",
+    "2026Q3_presentation_GungHo_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 10451,
+      "output_tokens": 5745,
+      "cache_read_input_tokens": 707
+    },
+    "info": {
+      "input_tokens": 8608,
+      "output_tokens": 6220,
+      "cache_read_input_tokens": 1104
+    }
+  }
+}

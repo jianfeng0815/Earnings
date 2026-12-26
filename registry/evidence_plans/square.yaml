@@ -1,0 +1,895 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_2QFY27_Press_Release
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_Financial_Results
+        code: B
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+        - 10
+        - 12
+        - 13
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice
+        code: C
+        pages:
+        - 1
+      - cat: presentation
+        stem: 2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides
+        code: D
+        pages:
+        - 4
+        - 5
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 17
+      - cat: presentation
+        stem: 2026Q3_presentation_Square Enix_Medium-Term_Plan_Progress_Report
+        code: E
+        pages:
+        - 6
+        - 9
+        - 10
+        - 17
+        - 18
+      input_sha256: 908fe6a81212f7b1be2b3b503b8564d00e164820a005d44b6e3791630d356593
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_2QFY27_Press_Release
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_Financial_Results
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 6
+        - 7
+      - cat: earnings
+        stem: 2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice
+        code: C
+        pages:
+        - 1
+      - cat: presentation
+        stem: 2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides
+        code: D
+        pages:
+        - 9
+        - 10
+        - 11
+        - 12
+      - cat: presentation
+        stem: 2026Q3_presentation_Square Enix_Medium-Term_Plan_Progress_Report
+        code: E
+        pages:
+        - 4
+        - 6
+        - 7
+        - 8
+        - 14
+      - cat: transcript
+        stem: 2026Q3_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 1081
+          - 1096
+        - - 1109
+          - 1124
+        - - 1157
+          - 1172
+        - - 1179
+          - 1194
+      input_sha256: 0afcfa1a8370abc7aa8b4195e6c70b2058dab260dcc62d8b514be829b82d9f36
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Square Enix_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 6
+        - 14
+        - 15
+        - 16
+        - 17
+        - 47
+        - 53
+        - 61
+        - 63
+        - 79
+        - 80
+        - 81
+      - cat: earnings
+        stem: 2024Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2024-
+        code: B
+        pages:
+        - 5
+        - 6
+        - 17
+        - 27
+        - 28
+      - cat: presentation
+        stem: 2024Q1_presentation_Square Enix_Presentation
+        code: C
+        pages:
+        - 2
+        - 3
+      input_sha256: 6643f5e42499aac6a02318fc99fc469e90476a0bad73941ca6330ba3538f2cb9
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Square Enix_Annual_Report
+        code: A
+        pages:
+        - 6
+        - 10
+        - 15
+        - 62
+      - cat: earnings
+        stem: 2024Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2024-
+        code: B
+        pages:
+        - 5
+        - 11
+        - 12
+      - cat: presentation
+        stem: 2024Q1_presentation_Square Enix_Presentation
+        code: C
+        pages:
+        - 2
+        - 3
+        - 8
+        - 9
+        - 10
+        - 14
+        - 15
+        - 16
+      - cat: transcript
+        stem: 2024Q1_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 630
+          - 667
+        - - 676
+          - 717
+        - - 724
+          - 748
+      input_sha256: 7abe6e4ecf9f619605a973aaade11b0f8f7f25ed54773d89d73fa05eae1e5a8f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2024-06
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2024Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+      input_sha256: f95f04b46aaa0d3eaf7400b11a205979794523ec91c09250afebc4db9b4bb09d
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2024-06
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 12
+      - cat: presentation
+        stem: 2024Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: transcript
+        stem: 2024Q2_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 197
+          - 219
+        - - 239
+          - 278
+      input_sha256: 5411614ab7f2352b4c3459aa7ec30242ddf10db848df002891f3fc3e76cbb3fe
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Square Enix_Square_Enix_square_Half_ended_2024-09
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2024Q3_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      input_sha256: cdab5bd545b1cfd192e1d866ab6210adc1b192b381d23e4d1fc068a2f4ca030f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Square Enix_Square_Enix_square_Half_ended_2024-09
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 12
+      - cat: presentation
+        stem: 2024Q3_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: transcript
+        stem: 2024Q3_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 202
+          - 232
+        - - 244
+          - 270
+      input_sha256: 53c247fe11d3eaac008a1be840a41d3ef8c870e3947f1003c26c4d7508b76456
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2024-12
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2024Q4_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+      input_sha256: d0ea6ec3b203719ab6c08e6584d68261eb1c750d164b4c6f4177904bb65460ca
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2024-12
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 12
+      - cat: presentation
+        stem: 2024Q4_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+      - cat: transcript
+        stem: 2024Q4_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 209
+          - 249
+      input_sha256: afd3a87e5ed255e4136ec363aa8476b371aa8dcc5ca4ea0225e115d74197349e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Square Enix_Annual_Report
+        code: A
+        pages:
+        - 3
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: earnings
+        stem: 2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-
+        code: B
+        pages:
+        - 2
+        - 5
+        - 6
+        - 11
+        - 16
+        - 23
+        - 26
+        - 27
+        - 28
+      - cat: presentation
+        stem: 2025Q1_presentation_Square Enix_Presentation
+        code: C
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2025Q1_presentation_Square Enix_Presentation_2
+        code: D
+        pages:
+        - 4
+        - 5
+        - 8
+        - 12
+      input_sha256: 78650bef106217746d550b0058059c193a17f239d7445ebdb9c2e5ec08497b1e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Square Enix_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 10
+      - cat: earnings
+        stem: 2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-
+        code: B
+        pages:
+        - 5
+        - 10
+        - 11
+      - cat: presentation
+        stem: 2025Q1_presentation_Square Enix_Presentation
+        code: C
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 7
+        - 14
+        - 15
+        - 16
+        - 17
+        - 25
+      - cat: presentation
+        stem: 2025Q1_presentation_Square Enix_Presentation_2
+        code: D
+        pages:
+        - 11
+      input_sha256: 1a975b486e71e63c685012075de3e43f54d35233671fbd2aa469a3cc0be37361
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2025-06
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2025Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: f503605774013f9e410c20f3c37d449a6f99bd390865448072eb410ba22802eb
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Square Enix_Square_Enix_square_1Q_ended_2025-06
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2025Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      - cat: transcript
+        stem: 2025Q2_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 332
+          - 347
+        - - 353
+          - 368
+        - - 379
+          - 424
+        - - 431
+          - 476
+        - - 482
+          - 511
+      input_sha256: 96774783f3352f44ab8cbc480a8e0fdab2537d97f11f9658559853f6f76f0daf
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Square Enix_Square_Enix_square_Half_ended_2025-09
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2025Q3_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 17
+      input_sha256: 3888ca6e94a501d5f27ca6822f7103ea293ea981258a1afad97b765e89e158c0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Square Enix_Square_Enix_square_Half_ended_2025-09
+        code: A
+        pages:
+        - 5
+        - 7
+      - cat: presentation
+        stem: 2025Q3_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 16
+        - 17
+      - cat: transcript
+        stem: 2025Q3_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 711
+          - 737
+        - - 754
+          - 780
+      input_sha256: 0cc1d1106761d5f00b3a4f2f5557ab773696a2c5bca4ad119e317b59bacf9241
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2025Q4_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: b17241ad422fee36d2498d5b2463cb11200eb902c46a7b450f9bd9dda008f588
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12
+        code: A
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2025Q4_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      - cat: transcript
+        stem: 2025Q4_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 377
+          - 392
+        - - 414
+          - 429
+        - - 433
+          - 448
+        - - 463
+          - 478
+        - - 482
+          - 500
+        - - 514
+          - 529
+      input_sha256: 144c46d975af2d948c299484a5a765bc713011d3e1bc09af54f48459e30f0f2b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2026-
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+        - 11
+        - 16
+        - 23
+        - 26
+        - 27
+        - 28
+        - 30
+      - cat: presentation
+        stem: 2026Q1_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+      - cat: presentation
+        stem: 2026Q1_presentation_Square Enix_Presentation_2
+        code: C
+        pages:
+        - 4
+        - 5
+        - 8
+        - 9
+        - 11
+        - 12
+        - 14
+        - 15
+        - 17
+      input_sha256: 5a4e58abfda63a56296ec9ef1791fcb2de9a59c55882bc033344ca918807578e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2026-
+        code: A
+        pages:
+        - 10
+        - 11
+      - cat: presentation
+        stem: 2026Q1_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 7
+        - 8
+        - 9
+        - 13
+        - 14
+        - 15
+        - 22
+        - 23
+      - cat: presentation
+        stem: 2026Q1_presentation_Square Enix_Presentation_2
+        code: C
+        pages:
+        - 10
+        - 11
+      - cat: transcript
+        stem: 2026Q1_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 1034
+          - 1065
+        - - 1076
+          - 1106
+      input_sha256: e3812b54372466193422d4e44825fe9f32efc6c368dd14f8c4e72450a490440c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Square Enix_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+      - cat: presentation
+        stem: 2026Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 4
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+      input_sha256: 83c61088afc23dd528889aef96c43d06c93e45ba212dfc66a5a19f6349380f63
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Square Enix_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2026Q2_presentation_Square Enix_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 14
+        - 15
+        - 17
+      - cat: transcript
+        stem: 2026Q2_transcript_Square Enix_Briefing
+        code: T
+        lines:
+        - - 344
+          - 370
+        - - 383
+          - 416
+      input_sha256: 0e6ef79971cd4c29a18e73c7b31b9e30422b37f2ece847860f0d052b336f3215
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

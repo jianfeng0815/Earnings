@@ -1,0 +1,322 @@
+[
+  {
+    "id": "rev",
+    "label": "销售额（売上高）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 売上高  643,816  728,471"
+  },
+  {
+    "id": "cogs",
+    "label": "销售成本（売上原価）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 売上原価  381,536  428,384"
+  },
+  {
+    "id": "gross_profit",
+    "label": "毛利（売上総利益）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 売上総利益  262,279  300,086"
+  },
+  {
+    "id": "sga",
+    "label": "销售及一般管理费",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 販売費及び一般管理費  156,798  165,768"
+  },
+  {
+    "id": "op",
+    "label": "营业利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 営業利益  105,481  134,317"
+  },
+  {
+    "id": "ordinary_profit",
+    "label": "经常利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 経常利益  110,196  142,682"
+  },
+  {
+    "id": "pretax",
+    "label": "税前中期净利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 税金等調整前中間純利益  110,572  142,597"
+  },
+  {
+    "id": "tax",
+    "label": "所得税费用（法人税等）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 法人税等  31,514  42,385"
+  },
+  {
+    "id": "ni_parent",
+    "label": "归属母公司股东中期净利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A12: 親会社株主に帰属する中間純利益  78,909  99,511"
+  },
+  {
+    "id": "comp_income",
+    "label": "中期综合收益",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: 中間包括利益  86,518  106,435"
+  },
+  {
+    "id": "seg_toy_rev",
+    "label": "玩具爱好事业销售额",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: トイホビー事業における売上高は412,040百万円（前年同中間期比29.6％増）"
+  },
+  {
+    "id": "seg_toy_op",
+    "label": "玩具爱好事业分部利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: 101,087百万円（前年同中間期比55.4％増）となりました"
+  },
+  {
+    "id": "seg_digital_rev",
+    "label": "数字事业销售额",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: デジタル事業における売上高は217,443百万円（前年同中間期比6.1％減）"
+  },
+  {
+    "id": "seg_digital_op",
+    "label": "数字事业分部利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: セグメント利益は27,834"
+  },
+  {
+    "id": "seg_vm_rev",
+    "label": "影像音乐事业销售额",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: 映像音楽事業における売上高は41,800百万円（前年同中間期比1.8％増）"
+  },
+  {
+    "id": "seg_vm_op",
+    "label": "影像音乐事业分部利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: セグメント利益は3,633百"
+  },
+  {
+    "id": "seg_amuse_rev",
+    "label": "娱乐设施事业销售额",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: アミューズメント事業における売上高は83,525百万円（前年同中間期比10.8％増）"
+  },
+  {
+    "id": "seg_amuse_op",
+    "label": "娱乐设施事业分部利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: は7,768百万円（前年同中間期比10.2％増）となりました"
+  },
+  {
+    "id": "seg_other_rev",
+    "label": "其他事业销售额",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: その他事業における売上高は22,352百万円（前年同中間期比21.1％増）"
+  },
+  {
+    "id": "seg_other_op",
+    "label": "其他事业分部利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: セグメント利益は1,586百万円（前年"
+  },
+  {
+    "id": "seg_elim_rev",
+    "label": "分部间抵销（销售额调整额）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A15: 計  412,040  217,443  41,800  83,525  754,809  22,352  777,162  △48,691  728,471"
+  },
+  {
+    "id": "seg_elim_op",
+    "label": "分部利润调整额（抵销及全社费用）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A15: セグメント利益の調整額△7,591百万円には"
+  },
+  {
+    "id": "amuse_sss_yoy",
+    "label": "日本国内娱乐设施既有店销售额同比",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A5: 国内アミューズメント施設の既存店売上高が前年同期比で109.7％"
+  },
+  {
+    "id": "toy_tariff_refund",
+    "label": "北美美国追加关税退还款（上期累计，约数）",
+    "unit": "百万日元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "C4: 累計では約42億円となりました"
+  },
+  {
+    "id": "console_repeat_units_2h_fcst",
+    "label": "下期家用游戏旧作（Repeat）销量预期",
+    "unit": "百万本",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "C11: リピートが 1,252万本と安定したビジネス"
+  },
+  {
+    "id": "console_new_units_2h_fcst",
+    "label": "下期家用游戏新作销量预期",
+    "unit": "百万本",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "C11: 706万本を見込んでいます"
+  },
+  {
+    "id": "fy_rev_guid",
+    "label": "全年销售额预测（修正后）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+    "id": "fy_op_guid",
+    "label": "全年营业利润预测（修正后）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+    "id": "fy_ni_parent_guid",
+    "label": "全年归属母公司净利润预测（修正后）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: 今回修正予想 （Ｂ）  1,480,000  226,000  237,000  162,000  252.54"
+  },
+  {
+    "id": "cash",
+    "label": "现金及存款",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A10: 現金及び預金  433,262  434,680"
+  },
+  {
+    "id": "receivables",
+    "label": "应收票据、应收账款及合同资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A10: 受取手形、売掛金及び契約資産  146,181  201,689"
+  },
+  {
+    "id": "inventory_goods",
+    "label": "商品及产成品",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A10: 商品及び製品  55,507  76,472"
+  },
+  {
+    "id": "inv_securities",
+    "label": "投资有价证券",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A10: 投資有価証券  161,418  179,298"
+  },
+  {
+    "id": "total_assets",
+    "label": "资产合计",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A10: 資産合計  1,190,494  1,293,820"
+  },
+  {
+    "id": "payables",
+    "label": "应付票据及应付账款",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A11: 支払手形及び買掛金  101,717  135,841"
+  },
+  {
+    "id": "total_liab",
+    "label": "负债合计",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A11: 負債合計  329,069  357,457"
+  },
+  {
+    "id": "net_assets",
+    "label": "净资产合计",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A11: 純資産合計  861,424  936,363"
+  },
+  {
+    "id": "equity_ratio",
+    "label": "自有资本比率",
+    "unit": "%",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A5: 自己資本比率は前連結会計年度末と同様の72.3％"
+  },
+  {
+    "id": "shares_outstanding",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A2: 期末発行済株式数（自己株式を含む）  2027年３月期中間期  645,000,000株"
+  },
+  {
+    "id": "shares_avg",
+    "label": "期中平均股数",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A2: 期中平均株式数（中間期）  2027年３月期中間期  641,443,176株"
+  }
+]

@@ -1,0 +1,87 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Krafton_Announces_Third_Quarter_2026_Results_Press
+        code: A
+        pages:
+        - 1
+      - cat: earnings
+        stem: 2026Q3_earnings_Krafton_DART_분기보고서_2026.09
+        code: B
+        pages:
+        - 20
+        - 23
+        - 29
+        - 35
+        - 45
+        - 49
+        - 66
+        - 68
+        - 72
+        - 73
+        - 74
+        - 82
+        - 116
+        - 117
+        - 126
+        - 129
+        - 140
+        - 147
+        - 171
+        - 201
+        - 205
+        - 216
+        - 262
+      - cat: presentation
+        stem: 2026Q3_presentation_Krafton_3Q26_Earnings_Release_ENG
+        code: D
+        pages:
+        - 12
+        - 13
+      input_sha256: d7a1b1f3924da7dd78f07b7a47d7271922a367b590066480d3f42f586e87f6e8
+      system_sha256: edcf9514c7a8b266781f3fe83e4bfc04d70df1d02047fb883e95a297149ab500
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Krafton_Announces_Third_Quarter_2026_Results_Press
+        code: A
+        pages:
+        - 1
+      - cat: earnings
+        stem: 2026Q3_earnings_Krafton_DART_분기보고서_2026.09
+        code: B
+        pages:
+        - 12
+        - 20
+        - 25
+        - 39
+        - 40
+        - 41
+        - 129
+        - 241
+        - 276
+        - 294
+        - 296
+      - cat: presentation
+        stem: 2026Q3_presentation_Krafton_3Q26_Earnings_Release_ENG
+        code: D
+        pages:
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+      - cat: transcript
+        stem: 2026Q3_transcript_Krafton_Transcript
+        code: T
+        lines:
+        - - 10
+          - 66
+      input_sha256: 11274537b5b00628707a91b5136e1c9e26afa832e6c9dc64f4bdda79475c2ba6
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

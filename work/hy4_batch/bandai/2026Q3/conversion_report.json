@@ -1,0 +1,31 @@
+{
+  "slug": "bandai",
+  "quarter": "2026Q3",
+  "facts": 63,
+  "info": 8,
+  "metrics": 40,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+    "2026Q3_presentation_Bandai Namco_2QFY27_1st_Half_Result_Presentation_EN.txt",
+    "2026Q3_presentation_Bandai Namco_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_Bandai Namco_Financial_Results.txt",
+    "2026Q3_presentation_Bandai Namco_2QFY27_1st_Half_Result_Presentation_EN.txt",
+    "2026Q3_presentation_Bandai Namco_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 20884,
+      "output_tokens": 7006,
+      "cache_creation_input_tokens": 707
+    },
+    "info": {
+      "input_tokens": 14612,
+      "output_tokens": 5241,
+      "cache_creation_input_tokens": 1104
+    }
+  }
+}

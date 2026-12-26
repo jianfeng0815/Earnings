@@ -1,0 +1,317 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入（前三季度累计）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Net sales  73,595  83,096"
+    },
+    {
+      "id": "cogs",
+      "label": "营业成本",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Cost of sales  39,721  47,818"
+    },
+    {
+      "id": "gross_profit",
+      "label": "毛利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Gross profit  33,874  35,278"
+    },
+    {
+      "id": "sga",
+      "label": "销售及管理费用",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Selling, general and administrative expenses  28,005  25,957"
+    },
+    {
+      "id": "op",
+      "label": "营业利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Operating profit  5,868  9,321"
+    },
+    {
+      "id": "non_op_income",
+      "label": "营业外收入合计",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Total non-operating income  1,428  1,664"
+    },
+    {
+      "id": "interest_income",
+      "label": "利息收入",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Interest income  1,331  1,595"
+    },
+    {
+      "id": "non_op_exp",
+      "label": "营业外费用合计",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Total non-operating expenses  328  98"
+    },
+    {
+      "id": "fx_loss",
+      "label": "汇兑损失",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Foreign exchange losses  300  63"
+    },
+    {
+      "id": "ordinary_profit",
+      "label": "经常利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Ordinary profit  6,968  10,887"
+    },
+    {
+      "id": "impairment",
+      "label": "减值损失（特别损失）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Impairment losses  60  81"
+    },
+    {
+      "id": "pbt",
+      "label": "税前利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Profit before income taxes  6,907  10,837"
+    },
+    {
+      "id": "income_tax",
+      "label": "所得税合计",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Total income taxes  1,661  3,068"
+    },
+    {
+      "id": "profit",
+      "label": "净利润（含少数股东）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Profit  5,246  7,768"
+    },
+    {
+      "id": "np_nci",
+      "label": "归属于非控股股东的净利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Profit attributable to non-controlling interests  2,353  3,341"
+    },
+    {
+      "id": "np_parent",
+      "label": "归属于母公司股东的净利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A7",
+      "quote": "Profit attributable to owners of parent  2,892  4,427"
+    },
+    {
+      "id": "comprehensive_income",
+      "label": "综合收益",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A8",
+      "quote": "Comprehensive income  4,552  10,695"
+    },
+    {
+      "id": "rev_gravity",
+      "label": "Gravity贡献营收（季度）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "B27",
+      "quote": "■ Consolidated Sales Transition (Units: Millions of Yen)  Excluding Gravity  Gravity"
+    },
+    {
+      "id": "rev_ex_gravity",
+      "label": "除Gravity外营收（季度）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "B27",
+      "quote": "■ Consolidated Sales Transition (Units: Millions of Yen)  Excluding Gravity  Gravity"
+    },
+    {
+      "id": "overseas_ratio",
+      "label": "海外营收占比",
+      "unit": "%",
+      "section": "运营KPI",
+      "src": "B9",
+      "quote": "FY2026 3Q\n  North America and Europe by  Overseas Net Sales Ratio: Approx. 71%"
+    },
+    {
+      "id": "pipeline_titles",
+      "label": "在研新作数量",
+      "unit": "个",
+      "section": "产品",
+      "src": "A5",
+      "quote": "We are currently\n  developing nine new titles in our pipeline"
+    },
+    {
+      "id": "cash",
+      "label": "现金及存款",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Cash and deposits  130,474  127,993"
+    },
+    {
+      "id": "ar",
+      "label": "应收账款及合同资产",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Accounts  receivable  -  trade, and  contract  10,130  14,960"
+    },
+    {
+      "id": "securities",
+      "label": "有价证券",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Securities  5,775  6,835"
+    },
+    {
+      "id": "current_assets",
+      "label": "流动资产合计",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total current assets  153,750  154,053"
+    },
+    {
+      "id": "invest_other",
+      "label": "投资及其他资产",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Investments and other assets  13,743  19,284"
+    },
+    {
+      "id": "total_assets",
+      "label": "总资产",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total assets  169,474  174,931"
+    },
+    {
+      "id": "ap",
+      "label": "应付账款",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Accounts payable - trade  5,817  9,812"
+    },
+    {
+      "id": "tax_payable",
+      "label": "应交所得税",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Income taxes payable  592  2,321"
+    },
+    {
+      "id": "current_liab",
+      "label": "流动负债合计",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total current liabilities  15,368  22,615"
+    },
+    {
+      "id": "total_liab",
+      "label": "负债合计",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total liabilities  18,141  24,089"
+    },
+    {
+      "id": "nci",
+      "label": "非控股股东权益",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Non-controlling interests  28,315  31,447"
+    },
+    {
+      "id": "net_assets",
+      "label": "净资产合计",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total net assets  151,333  150,842"
+    },
+    {
+      "id": "equity_ratio",
+      "label": "自有资本比率",
+      "unit": "%",
+      "section": "资产负债与现金",
+      "src": "A1",
+      "quote": "174,931  150,842  67.5"
+    },
+    {
+      "id": "da",
+      "label": "折旧摊销",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A9",
+      "quote": "Depreciation and amortization  743  744"
+    },
+    {
+      "id": "buyback_amt",
+      "label": "回购库存股金额",
+      "unit": "百万日元",
+      "section": "股本",
+      "src": "A9",
+      "quote": "Treasury shares increased by 4,999 million yen during this period"
+    },
+    {
+      "id": "shares_issued",
+      "label": "期末已发行股数（含库存股）",
+      "unit": "股",
+      "section": "股本",
+      "src": "A3",
+      "quote": "53,161,416 Fiscal year ended  69,161,416"
+    },
+    {
+      "id": "treasury_shares",
+      "label": "期末库存股数",
+      "unit": "股",
+      "section": "股本",
+      "src": "A3",
+      "quote": "788,982 Fiscal year ended  14,818,472"
+    },
+    {
+      "id": "avg_shares",
+      "label": "期内平均股数",
+      "unit": "股",
+      "section": "股本",
+      "src": "A3",
+      "quote": "52,965,124 As of September 30,  54,656,507"
+    }
+  ],
+  "notes": "财报为日本GAAP，前三季度累计（2026年1-9月）口径，A1注明金额四舍五入至百万日元；损益表同一行含上年同期，按单一指标处理。公司为单一分部，分部信息省略（A5/A9）；分部板块仅收录演示页B27自列的Gravity/除Gravity营收拆分，但PDF抽取后图表数值顺序错乱，无法可靠对应到具体季度，需对照原图人工取数。B28的单季营收/营业利润以亿日元列示，同样因数值排序错乱未收录。B7的Gravity年度业绩以韩元计且为年度口径，未收录。B9地区占比按要求不做逐项拆分，仅保留海外营收占比（约71%）。未提供现金流量表（A9）。按要求未收录每股指标及股东权益明细。"
+}

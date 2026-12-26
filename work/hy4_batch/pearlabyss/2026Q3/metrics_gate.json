@@ -1,0 +1,21 @@
+{
+  "slug": "pearlabyss",
+  "quarter": "2026Q3",
+  "metrics": 33,
+  "errors": [],
+  "usage": {
+    "input_tokens": 28698,
+    "output_tokens": 7417,
+    "cache_read_input_tokens": 573
+  },
+  "pass": true,
+  "dropped_unlocatable": [
+    {
+      "id": "ocf_ytd",
+      "errors": [
+        "metric#34: quote not locatable in B42"
+      ]
+    }
+  ],
+  "applied": true
+}

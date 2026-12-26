@@ -1,0 +1,607 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      - cat: presentation
+        stem: 2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+        - 14
+        - 15
+        - 16
+        - 17
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+      input_sha256: 4860689cdbde61e75e2b8c08338eb6051c8af5fef7316392abcdec2d22450338
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 7
+      - cat: presentation
+        stem: 2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 13
+        - 17
+        - 18
+        - 20
+        - 24
+      - cat: transcript
+        stem: 2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript
+        code: T
+        lines:
+        - - 3
+          - 28
+        - - 257
+          - 260
+      input_sha256: e4f2562ce6556b0f284c05d87ee7b8e88f28ba193b5c83c1e7c61aa9e26f7124
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: 390ac03a10187219f2917862c126ac0e81179146f95aa59e63b207b911b6ca10
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: transcript
+        stem: 2024Q1_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 46
+      input_sha256: 40a49ad2775d2b6248335609b6c4ef4ea1aa26cdba094ffbabb51057e7d1277c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: 2699edb262c4c0ea12c38acfa14aea68b276c766d56c678fd6aa210d0492e2f6
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: transcript
+        stem: 2024Q2_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 46
+      input_sha256: c6d50ad33e76a97f34bafa794cf79fbac717eaff329db0333b9e07fb5226b5b2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: d34f54ac8e1aaba9a904cd08770a23521042d0f4429b1812ca4e6b201abcc2d5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: transcript
+        stem: 2024Q3_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 51
+      input_sha256: 9cee28f3b23f66a9b795314af42b77d97f7ab7c72f7e9c9cec358cb466ec3610
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_哔哩哔哩_20F
+        code: A
+        pages:
+        - 9
+        - 25
+        - 26
+        - 34
+        - 40
+      - cat: earnings
+        stem: 2024Q4_earnings_哔哩哔哩_Annual_Results
+        code: B
+        pages:
+        - 1
+        - 3
+      input_sha256: 76390c1bc125c4a5bc49a11deb138128c8ae1219e67ed1fe2fa043429d53e311
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_哔哩哔哩_20F
+        code: A
+        pages:
+        - 15
+        - 18
+        - 20
+        - 27
+        - 34
+      - cat: transcript
+        stem: 2024Q4_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 46
+      input_sha256: 7a1204df464fbc745fbd9c168f111baada078e18dd282da787a44cd15e7fa06b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: a2ccfffff0f04d0017d98c81c7fbc7973e4b34451be4b69c84c2c770964f55fc
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: transcript
+        stem: 2025Q1_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 46
+      input_sha256: c2cca2466ee7650ceef188dbc042d0bf29fc285bc77a6f0556bc5ed05bd7d442
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2025Q2_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+        - 14
+        - 17
+        - 18
+        - 20
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+      input_sha256: 548d3ed399167fd9ec38c4bbda7f8b1cefc288936af8b17a3ab760dbc75a664c
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2025Q2_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 15
+        - 18
+        - 20
+        - 22
+        - 23
+        - 26
+      - cat: transcript
+        stem: 2025Q2_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 53
+      input_sha256: 5c1fe711784f917c7c787d5219e4f90b71dc76eeba0a8fef42a04c72f48b80f8
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2025Q3_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+        - 14
+        - 17
+        - 18
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+      input_sha256: 0826b518326f5f6c97ae1cb221589a7ca1bc7c8aed06d1f4ac35c68862548dd2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2025Q3_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 15
+        - 18
+        - 19
+        - 21
+        - 22
+        - 25
+      - cat: transcript
+        stem: 2025Q3_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 49
+      input_sha256: 5a75eba0b9d60191f3d0de86a6fcbc684cba5d0d8ee8193e5073764b69e501c6
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_哔哩哔哩_20F
+        code: A
+        pages:
+        - 25
+        - 26
+        - 40
+        - 47
+      - cat: earnings
+        stem: 2025Q4_earnings_哔哩哔哩_Annual_Results
+        code: B
+        pages:
+        - 1
+        - 3
+      - cat: presentation
+        stem: 2025Q4_presentation_哔哩哔哩_Presentation
+        code: C
+        pages:
+        - 5
+        - 14
+        - 16
+        - 22
+        - 23
+        - 25
+      input_sha256: a6a5caa1d826e5084073cb555e1f69dd60abdbee35074794a40b5a8dd751a40f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_哔哩哔哩_20F
+        code: A
+        pages:
+        - 12
+        - 16
+        - 20
+        - 27
+        - 34
+      - cat: presentation
+        stem: 2025Q4_presentation_哔哩哔哩_Presentation
+        code: C
+        pages:
+        - 3
+        - 4
+        - 19
+        - 21
+      - cat: transcript
+        stem: 2025Q4_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 26
+        - - 31
+          - 61
+        - - 146
+          - 236
+        - - 421
+          - 430
+      input_sha256: 28664ed7a83cfad4ec152b6573212b99ccfd6bd9bccf28551a877cacc2a3e5bf
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2026Q1_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+        - 13
+        - 14
+        - 16
+        - 17
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+      input_sha256: de8a93573e095fdd0cb3ee765c04721ee9b46d56c552a70e7fb15dd5fdfb7568
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_哔哩哔哩_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q1_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 15
+        - 17
+        - 18
+        - 20
+        - 21
+        - 24
+      - cat: transcript
+        stem: 2026Q1_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 8
+          - 50
+      input_sha256: f9c68be1ed299e53950f810d2c41252e522b99208151e2b352f2eb1315842e64
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_哔哩哔哩_bilibili_Inc._Announces_Second_Quarter_F
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2026Q2_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 10
+        - 11
+        - 14
+        - 15
+        - 16
+        - 17
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+      input_sha256: 579376fff0554bc1b10bd9954e23d8eb80bbc339eb01431029b4bcb4ba98242a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_哔哩哔哩_bilibili_Inc._Announces_Second_Quarter_F
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q2_presentation_哔哩哔哩_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 17
+        - 18
+        - 20
+        - 21
+        - 24
+      - cat: transcript
+        stem: 2026Q2_transcript_哔哩哔哩_Transcript
+        code: T
+        lines:
+        - - 3
+          - 28
+        - - 239
+          - 242
+      input_sha256: 461082a01681899c0947e69d5e449bb4789a85ddf2716fb5604bbc5675639bbf
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

@@ -1,0 +1,31 @@
+{
+  "slug": "giant",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "info: gateway/usage not sealed on HY4"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 14423,
+      "usage": {
+        "input_tokens": 10997,
+        "output_tokens": 2681,
+        "cache_read_input_tokens": 707
+      },
+      "n": 18
+    },
+    "info": {
+      "input_chars": 5533,
+      "usage": {
+        "input_tokens": 4458,
+        "output_tokens": 1355,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 2
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

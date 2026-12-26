@@ -1,0 +1,325 @@
+{
+  "metrics": [
+    {
+      "id": "rev",
+      "label": "营业收入",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Revenue  118,719  138,383"
+    },
+    {
+      "id": "cogs",
+      "label": "营业成本",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Cost of sales  (45,822)  (52,833)"
+    },
+    {
+      "id": "gross_profit",
+      "label": "毛利",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Gross profit  72,897  85,550"
+    },
+    {
+      "id": "sga",
+      "label": "销售及一般管理费用",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Selling, general and administrative expenses  (38,024)  (43,819)"
+    },
+    {
+      "id": "op",
+      "label": "营业利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Operating profit  37,528  41,788"
+    },
+    {
+      "id": "fin_income",
+      "label": "财务收益",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Finance income  25,688  12,422"
+    },
+    {
+      "id": "fin_costs",
+      "label": "财务费用",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Finance costs  (2,718)  (2,942)"
+    },
+    {
+      "id": "pbt",
+      "label": "税前利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Profit before tax  54,418  50,992"
+    },
+    {
+      "id": "tax",
+      "label": "所得税费用",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Income tax expense  (16,696)  (14,087)"
+    },
+    {
+      "id": "profit",
+      "label": "净利润（含少数股东）",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Profit  37,722  36,905"
+    },
+    {
+      "id": "ni_parent",
+      "label": "归属母公司所有者净利润",
+      "unit": "百万日元",
+      "section": "损益",
+      "src": "A12",
+      "quote": "Owners of parent  38,165  38,133"
+    },
+    {
+      "id": "rev_pc_console",
+      "label": "PC/主机收入",
+      "unit": "百万日元",
+      "section": "产品",
+      "src": "C32",
+      "quote": "PC/Console  77,596  84,482  85,191  91,588  117,566  87,498  104,391  23%"
+    },
+    {
+      "id": "rev_mobile",
+      "label": "移动端收入",
+      "unit": "百万日元",
+      "section": "产品",
+      "src": "C32",
+      "quote": "Mobile  36,338  34,368  33,528  32,011  34,668  33,578  33,992  1%"
+    },
+    {
+      "id": "seg_rev_japan",
+      "label": "日本分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_rev_korea",
+      "label": "韩国分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_rev_china",
+      "label": "中国分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_rev_na",
+      "label": "北美分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_rev_europe",
+      "label": "欧洲分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_rev_other",
+      "label": "其他分部外部收入",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "1,412  118,737  515  12,479  5,053  187  138,383"
+    },
+    {
+      "id": "seg_op_japan",
+      "label": "日本分部利润（亏损）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "seg_op_korea",
+      "label": "韩国分部利润",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "seg_op_china",
+      "label": "中国分部利润",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "seg_op_na",
+      "label": "北美分部利润",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "seg_op_europe",
+      "label": "欧洲分部利润（亏损）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "seg_op_other",
+      "label": "其他分部利润（亏损）",
+      "unit": "百万日元",
+      "section": "分部",
+      "src": "A24",
+      "quote": "(3,376)  41,858  13  3,701  (0)  (356)  41,840"
+    },
+    {
+      "id": "pc_mau",
+      "label": "PC/主机月活跃用户",
+      "unit": "百万",
+      "section": "运营KPI",
+      "src": "C32",
+      "quote": "MAU (millions)  12.9  13.4  13.3  11.1  10.9  10.7  11.2  (16%)"
+    },
+    {
+      "id": "pc_pu",
+      "label": "PC/主机付费用户",
+      "unit": "百万",
+      "section": "运营KPI",
+      "src": "C32",
+      "quote": "PU (millions)  2.4  2.6  2.6  1.9  2.0  2.2  2.4  (8%)"
+    },
+    {
+      "id": "pc_pay_rate",
+      "label": "PC/主机付费率",
+      "unit": "%",
+      "section": "运营KPI",
+      "src": "C32",
+      "quote": "Pay Rate  18.6%  19.7%  19.9%  17.5%  18.4%  20.1%  21.0%"
+    },
+    {
+      "id": "pc_arppu",
+      "label": "PC/主机每付费用户平均收入",
+      "unit": "日元",
+      "section": "运营KPI",
+      "src": "C32",
+      "quote": "ARPPU  16,137  12,472  13,705  10,732  18,692  12,486  18,269  33%"
+    },
+    {
+      "id": "maple_franchise_yoy",
+      "label": "MapleStory系列收入同比增速",
+      "unit": "%",
+      "section": "产品",
+      "src": "C10",
+      "quote": "MapleStory franchise: 72% Y/Y growth"
+    },
+    {
+      "id": "arc_raiders_units",
+      "label": "ARC Raiders累计销量",
+      "unit": "百万份",
+      "section": "产品",
+      "src": "A5",
+      "quote": "The title’s cumulative unit sales surpassed 17 million."
+    },
+    {
+      "id": "dave_diver_units",
+      "label": "DAVE THE DIVER累计销量",
+      "unit": "百万份",
+      "section": "产品",
+      "src": "B1",
+      "quote": "DAVE THE DIVER surpassed 10 million units sold"
+    },
+    {
+      "id": "total_assets",
+      "label": "总资产",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total assets as of September 30, 2026 amounted to ¥1,375,120 million"
+    },
+    {
+      "id": "total_liabilities",
+      "label": "总负债",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A6",
+      "quote": "Total liabilities as of September 30, 2026 amounted to ¥568,915 million"
+    },
+    {
+      "id": "total_equity",
+      "label": "权益合计",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "Equity as of September 30, 2026 totaled ¥806,205 million"
+    },
+    {
+      "id": "cash",
+      "label": "现金及现金等价物",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "as of September 30, 2026 was ¥622,358 million"
+    },
+    {
+      "id": "equity_ratio",
+      "label": "归母权益占总资产比率",
+      "unit": "%",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "ratio of equity attributable to owners of parent to total assets was 58.0%"
+    },
+    {
+      "id": "cfo",
+      "label": "经营活动现金流净额",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "Net cash provided by operating activities was ¥60,519 million"
+    },
+    {
+      "id": "cfi",
+      "label": "投资活动现金流净额",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "Net cash provided by investing activities was ¥153,714 million"
+    },
+    {
+      "id": "cff",
+      "label": "筹资活动现金流净额",
+      "unit": "百万日元",
+      "section": "资产负债与现金",
+      "src": "A7",
+      "quote": "Net cash used in financing activities was ¥81,733 million"
+    }
+  ],
+  "notes": "损益行与分部行均取2026Q3单季（2026年7-9月）数据。损益行来自A12季度损益表；平台收入与KPI来自C32；分部数据来自A24。A24表头列序因排版错乱，按A22/A6口径确认的列序为日本、韩国、中国、北美、欧洲、其他，Q3数值依次为：外部收入1,412/118,737/515/12,479/5,053/187，分部利润(3,376)/41,858/13/3,701/(0)/(356)。分部收入采用对外部客户收入口径，与A6所述分部收入一致。平台口径中，演示页PC/Console 104,391与财报分部表PC online 103,247存在差异，本表采用公司演示页列示的PC/Console口径。PC/主机KPI仅覆盖免费游戏。ARPPU单位为日元，未换算为百万。资产负债项目为2026年9月30日时点数；三项现金流为2026年1-9月累计数，财报未单独披露Q3单季现金流。筹资活动现金流为净流出，入表时记为-81,733。MapleStory系列72%为公司披露的同比增速，未披露绝对收入。ARC Raiders累计销量17百万份为前九个月财报口径，DAVE THE DIVER累计销量10百万份截至9月。地区收入明细、成本逐项明细、每股指标、业绩指引及汇率假设按要求未列入。"
+}

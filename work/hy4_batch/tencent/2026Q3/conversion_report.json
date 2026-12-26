@@ -1,0 +1,30 @@
+{
+  "slug": "tencent",
+  "quarter": "2026Q3",
+  "facts": 50,
+  "info": 8,
+  "metrics": 36,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_腾讯_HKEX_3Q_Results.txt",
+    "2026Q3_presentation_腾讯_Earnings_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_腾讯_HKEX_3Q_Results.txt",
+    "2026Q3_presentation_腾讯_Earnings_Presentation.txt",
+    "2026Q3_transcript_腾讯_Q3_2026_Earnings_Call_Q&A.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 14919,
+      "output_tokens": 5338,
+      "cache_read_input_tokens": 707
+    },
+    "info": {
+      "input_tokens": 5439,
+      "output_tokens": 4312,
+      "cache_creation_input_tokens": 1065
+    }
+  }
+}

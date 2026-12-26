@@ -1,0 +1,626 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "19,959",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上高",
+      "col": "FY26 2Q",
+      "quote": "Sales 売上高 … 14,800  16,468  20,461  36,664  17,368  19,959  -  -"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "16,468",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上高",
+      "col": "FY25 2Q",
+      "quote": "Sales 売上高 … 14,800  16,468  20,461  36,664  17,368  19,959  -  -"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "9,263",
+      "factor": 1,
+      "src": "B1",
+      "row": "Cost of Sales 売上原価",
+      "col": "FY26 2Q",
+      "quote": "Cost of Sales 売上原価 … 6,793  7,237  8,640  8,661  7,676  9,263  -  -"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "7,237",
+      "factor": 1,
+      "src": "B1",
+      "row": "Cost of Sales 売上原価",
+      "col": "FY25 2Q",
+      "quote": "Cost of Sales 売上原価 … 6,793  7,237  8,640  8,661  7,676  9,263  -  -"
+    },
+    {
+      "m": "gp",
+      "period": "current",
+      "raw": "10,696",
+      "factor": 1,
+      "src": "B1",
+      "row": "Gross Profit 売上総利益",
+      "col": "FY26 2Q",
+      "quote": "Gross Profit 売上総利益 … 8,006  9,232  11,820  28,004  9,692  10,696  -  -"
+    },
+    {
+      "m": "gp",
+      "period": "prior",
+      "raw": "9,232",
+      "factor": 1,
+      "src": "B1",
+      "row": "Gross Profit 売上総利益",
+      "col": "FY25 2Q",
+      "quote": "Gross Profit 売上総利益 … 8,006  9,232  11,820  28,004  9,692  10,696  -  -"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "4,360",
+      "factor": 1,
+      "src": "B1",
+      "row": "SG&A 販管費",
+      "col": "FY26 2Q",
+      "quote": "SG&A 販管費 … 4,432  4,841  5,214  5,407  4,285  4,360  -  -"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "4,841",
+      "factor": 1,
+      "src": "B1",
+      "row": "SG&A 販管費",
+      "col": "FY25 2Q",
+      "quote": "SG&A 販管費 … 4,432  4,841  5,214  5,407  4,285  4,360  -  -"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "6,336",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益",
+      "col": "FY26 2Q",
+      "quote": "Operating Profit 営業利益 … 3,574  4,390  6,607  22,597  5,407  6,336  -  -"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "4,390",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益",
+      "col": "FY25 2Q",
+      "quote": "Operating Profit 営業利益 … 3,574  4,390  6,607  22,597  5,407  6,336  -  -"
+    },
+    {
+      "m": "ord_profit",
+      "period": "current",
+      "raw": "9,804",
+      "factor": 1,
+      "src": "B1",
+      "row": "Ordinary Profit 経常利益",
+      "col": "FY26 2Q",
+      "quote": "Ordinary Profit 経常利益 … 8,769  9,026  13,304  25,901  15,719  9,804  -  -"
+    },
+    {
+      "m": "ord_profit",
+      "period": "prior",
+      "raw": "9,026",
+      "factor": 1,
+      "src": "B1",
+      "row": "Ordinary Profit 経常利益",
+      "col": "FY25 2Q",
+      "quote": "Ordinary Profit 経常利益 … 8,769  9,026  13,304  25,901  15,719  9,804  -  -"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "raw": "7,248",
+      "factor": 1,
+      "src": "B1",
+      "row": "Net Profit 純利益",
+      "col": "FY26 2Q",
+      "quote": "Net Profit　純利益 … 6,072  7,393  10,315  19,050  11,348  7,248  -  -"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "raw": "7,393",
+      "factor": 1,
+      "src": "B1",
+      "row": "Net Profit 純利益",
+      "col": "FY25 2Q",
+      "quote": "Net Profit　純利益 … 6,072  7,393  10,315  19,050  11,348  7,248  -  -"
+    },
+    {
+      "m": "seg_ent_rev",
+      "period": "current",
+      "raw": "18,279",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Entertainment エンタテインメント",
+      "col": "FY26 2Q",
+      "quote": "Entertainment エンタテインメント … 13,583  14,920  19,040  34,998  15,930  18,279  -  -  28,503  34,209"
+    },
+    {
+      "m": "seg_ent_rev",
+      "period": "prior",
+      "raw": "14,920",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Entertainment エンタテインメント",
+      "col": "FY25 2Q",
+      "quote": "Entertainment エンタテインメント … 13,583  14,920  19,040  34,998  15,930  18,279  -  -  28,503  34,209"
+    },
+    {
+      "m": "seg_ent_op",
+      "period": "current",
+      "raw": "6,178",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Entertainment エンタテインメント",
+      "col": "FY26 2Q",
+      "quote": "Entertainment エンタテインメント … 3,706  4,041  6,401  22,494  5,288  6,178  -  -  7,747  11,467"
+    },
+    {
+      "m": "seg_ent_op",
+      "period": "prior",
+      "raw": "4,041",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Entertainment エンタテインメント",
+      "col": "FY25 2Q",
+      "quote": "Entertainment エンタテインメント … 3,706  4,041  6,401  22,494  5,288  6,178  -  -  7,747  11,467"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "current",
+      "raw": "1,326",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Amusument アミューズメント",
+      "col": "FY26 2Q",
+      "quote": "Amusument　アミューズメント … 1,054  1,240  1,142  1,346  1,120  1,326  -  -  2,294  2,446"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "1,240",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Amusument アミューズメント",
+      "col": "FY25 2Q",
+      "quote": "Amusument　アミューズメント … 1,054  1,240  1,142  1,346  1,120  1,326  -  -  2,294  2,446"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "current",
+      "raw": "220",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Amusument アミューズメント",
+      "col": "FY26 2Q",
+      "quote": "Amusument　アミューズメント … 103  281  175  243  165  220  -  -  384  386"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "281",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Amusument アミューズメント",
+      "col": "FY25 2Q",
+      "quote": "Amusument　アミューズメント … 103  281  175  243  165  220  -  -  384  386"
+    },
+    {
+      "m": "seg_re_rev",
+      "period": "current",
+      "raw": "357",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Real estate 不動産",
+      "col": "FY26 2Q",
+      "quote": "Real estate　不動産 … 312  323  337  327  334  357  -  -  635  691"
+    },
+    {
+      "m": "seg_re_rev",
+      "period": "prior",
+      "raw": "323",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Real estate 不動産",
+      "col": "FY25 2Q",
+      "quote": "Real estate　不動産 … 312  323  337  327  334  357  -  -  635  691"
+    },
+    {
+      "m": "seg_re_op",
+      "period": "current",
+      "raw": "85",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Real estate 不動産",
+      "col": "FY26 2Q",
+      "quote": "Real estate　不動産 … 75  78  93  81  75  85  -  -  153  160"
+    },
+    {
+      "m": "seg_re_op",
+      "period": "prior",
+      "raw": "78",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Real estate 不動産",
+      "col": "FY25 2Q",
+      "quote": "Real estate　不動産 … 75  78  93  81  75  85  -  -  153  160"
+    },
+    {
+      "m": "seg_oth_rev",
+      "period": "current",
+      "raw": "97",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Other その他",
+      "col": "FY26 2Q",
+      "quote": "Other　その他 … 77  100  88  129  82  97  -  -  177  179"
+    },
+    {
+      "m": "seg_oth_rev",
+      "period": "prior",
+      "raw": "100",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / Other その他",
+      "col": "FY25 2Q",
+      "quote": "Other　その他 … 77  100  88  129  82  97  -  -  177  179"
+    },
+    {
+      "m": "seg_oth_op",
+      "period": "current",
+      "raw": "-148",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Other その他",
+      "col": "FY26 2Q",
+      "quote": "Other　その他 … -310  -10  -62  -222  -122  -148  -  -  -320  -270"
+    },
+    {
+      "m": "seg_oth_op",
+      "period": "prior",
+      "raw": "-10",
+      "factor": 1,
+      "src": "B1",
+      "row": "Operating Profit 営業利益 / Other その他",
+      "col": "FY25 2Q",
+      "quote": "Other　その他 … -310  -10  -62  -222  -122  -148  -  -  -320  -270"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "current",
+      "raw": "-100",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / elimination or corporate 消去・全社",
+      "col": "FY26 2Q",
+      "quote": "elimination or corporate 消去・全社 … -226  -115  -148  -135  -99  -100  -  -  -341  -199"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "prior",
+      "raw": "-115",
+      "factor": 1,
+      "src": "B1",
+      "row": "Sales 売上 / elimination or corporate 消去・全社",
+      "col": "FY25 2Q",
+      "quote": "elimination or corporate 消去・全社 … -226  -115  -148  -135  -99  -100  -  -  -341  -199"
+    },
+    {
+      "m": "cpc_rev",
+      "period": "current",
+      "raw": "9,489",
+      "factor": 1,
+      "src": "B2",
+      "row": "Console/PC Sum 計",
+      "col": "FY26 2Q",
+      "quote": "Console/PC  Sum 計 … 6,053  6,469  9,699  24,689  7,550  9,489  -  -  12,522  17,039"
+    },
+    {
+      "m": "cpc_rev",
+      "period": "prior",
+      "raw": "6,469",
+      "factor": 1,
+      "src": "B2",
+      "row": "Console/PC Sum 計",
+      "col": "FY25 2Q",
+      "quote": "Console/PC  Sum 計 … 6,053  6,469  9,699  24,689  7,550  9,489  -  -  12,522  17,039"
+    },
+    {
+      "m": "cpc_pkg_rev",
+      "period": "current",
+      "raw": "4,695",
+      "factor": 1,
+      "src": "B2",
+      "row": "Package and others パッケージ等",
+      "col": "FY26 2Q",
+      "quote": "Package and others パッケージ等 … 2,163  2,946  5,263  9,246  2,126  4,695  -  -  5,109  6,821"
+    },
+    {
+      "m": "cpc_pkg_rev",
+      "period": "prior",
+      "raw": "2,946",
+      "factor": 1,
+      "src": "B2",
+      "row": "Package and others パッケージ等",
+      "col": "FY25 2Q",
+      "quote": "Package and others パッケージ等 … 2,163  2,946  5,263  9,246  2,126  4,695  -  -  5,109  6,821"
+    },
+    {
+      "m": "cpc_dl_rev",
+      "period": "current",
+      "raw": "3,786",
+      "factor": 1,
+      "src": "B2",
+      "row": "Digital ダウンロード",
+      "col": "FY26 2Q",
+      "quote": "Digital　ダウンロード … 3,510  3,169  4,047  14,192  4,847  3,786  -  -  6,679  8,633"
+    },
+    {
+      "m": "cpc_dl_rev",
+      "period": "prior",
+      "raw": "3,169",
+      "factor": 1,
+      "src": "B2",
+      "row": "Digital ダウンロード",
+      "col": "FY25 2Q",
+      "quote": "Digital　ダウンロード … 3,510  3,169  4,047  14,192  4,847  3,786  -  -  6,679  8,633"
+    },
+    {
+      "m": "cpc_dlc_rev",
+      "period": "current",
+      "raw": "1,008",
+      "factor": 1,
+      "src": "B2",
+      "row": "DLC ダウンロードコンテンツ",
+      "col": "FY26 2Q",
+      "quote": "DLC　ダウンロードコンテンツ … 380  354  389  1,251  577  1,008  -  -  734  1,585"
+    },
+    {
+      "m": "cpc_dlc_rev",
+      "period": "prior",
+      "raw": "354",
+      "factor": 1,
+      "src": "B2",
+      "row": "DLC ダウンロードコンテンツ",
+      "col": "FY25 2Q",
+      "quote": "DLC　ダウンロードコンテンツ … 380  354  389  1,251  577  1,008  -  -  734  1,585"
+    },
+    {
+      "m": "om_rev",
+      "period": "current",
+      "raw": "8,590",
+      "factor": 1,
+      "src": "B2",
+      "row": "Online/Mobile Sum 計",
+      "col": "FY26 2Q",
+      "quote": "Online/Mobile  Sum 計 … 7,430  8,350  8,740  9,810  8,280  8,590  -  -  15,780  16,870"
+    },
+    {
+      "m": "om_rev",
+      "period": "prior",
+      "raw": "8,350",
+      "factor": 1,
+      "src": "B2",
+      "row": "Online/Mobile Sum 計",
+      "col": "FY25 2Q",
+      "quote": "Online/Mobile  Sum 計 … 7,430  8,350  8,740  9,810  8,280  8,590  -  -  15,780  16,870"
+    },
+    {
+      "m": "online_rev",
+      "period": "current",
+      "raw": "70",
+      "factor": 1,
+      "src": "B2",
+      "row": "Online オンライン",
+      "col": "FY26 2Q",
+      "quote": "Online オンライン … 80  80  70  70  60  70  -  -  160  130"
+    },
+    {
+      "m": "online_rev",
+      "period": "prior",
+      "raw": "80",
+      "factor": 1,
+      "src": "B2",
+      "row": "Online オンライン",
+      "col": "FY25 2Q",
+      "quote": "Online オンライン … 80  80  70  70  60  70  -  -  160  130"
+    },
+    {
+      "m": "mobile_rev",
+      "period": "current",
+      "raw": "8,520",
+      "factor": 1,
+      "src": "B2",
+      "row": "Mobile モバイル",
+      "col": "FY26 2Q",
+      "quote": "Mobile　モバイル … 7,350  8,270  8,670  9,740  8,220  8,520  -  -  15,620  16,740"
+    },
+    {
+      "m": "mobile_rev",
+      "period": "prior",
+      "raw": "8,270",
+      "factor": 1,
+      "src": "B2",
+      "row": "Mobile モバイル",
+      "col": "FY25 2Q",
+      "quote": "Mobile　モバイル … 7,350  8,270  8,670  9,740  8,220  8,520  -  -  15,620  16,740"
+    },
+    {
+      "m": "goods_rev",
+      "period": "current",
+      "raw": "200",
+      "factor": 1,
+      "src": "B2",
+      "row": "Goods グッズ Sum 計",
+      "col": "FY26 2Q",
+      "quote": "Goods グッズ  Sum 計 … 100  100  600  500  100  200  -  -  200  300"
+    },
+    {
+      "m": "goods_rev",
+      "period": "prior",
+      "raw": "100",
+      "factor": 1,
+      "src": "B2",
+      "row": "Goods グッズ Sum 計",
+      "col": "FY25 2Q",
+      "quote": "Goods グッズ  Sum 計 … 100  100  600  500  100  200  -  -  200  300"
+    },
+    {
+      "m": "headcount",
+      "period": "current",
+      "raw": "3,014",
+      "factor": 1,
+      "src": "B2",
+      "row": "Consolidated 連結 (Headcount 人員数)",
+      "col": "FY26 2Q",
+      "quote": "Consolidated 連結 … 2,873  2,871  2,849  2,835  3,011  3,014  -  -"
+    },
+    {
+      "m": "units_total",
+      "period": "current",
+      "raw": "2,400",
+      "factor": 1,
+      "src": "B2",
+      "row": "Sales Units 販売本数 Sum 計",
+      "col": "FY26 2Q",
+      "quote": "Sum 計 … 1,560  1,360  3,140  8,040  2,450  2,400  -  -  2,920  4,850"
+    },
+    {
+      "m": "units_digital",
+      "period": "current",
+      "raw": "1,270",
+      "factor": 1,
+      "src": "B2",
+      "row": "Sum of sales unit through DL ratio デジタル本数",
+      "col": "FY26 2Q",
+      "quote": "Sum of sales unit through DL ratio デジタル本数 … 1,380  1,130  1,610  4,600  1,650  1,270  -  -"
+    },
+    {
+      "m": "digital_ratio",
+      "period": "current",
+      "raw": "52.9",
+      "factor": 1,
+      "src": "B2",
+      "row": "Digital ratio デジタル比率",
+      "col": "FY26 2Q",
+      "quote": "Digital ratio デジタル比率 … 88.5%  83.1%  51.3%  57.2%  67.3%  52.9%  -  -"
+    },
+    {
+      "m": "units_overseas_ratio",
+      "period": "current",
+      "raw": "70.0",
+      "factor": 1,
+      "src": "B2",
+      "row": "Oversea ratio 海外比率 (Sales Units)",
+      "col": "FY26 2Q",
+      "quote": "Oversea ratio 海外比率 … 71.2%  72.1%  79.9%  66.0%  73.9%  70.0%  -  -"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "46,317",
+      "factor": 1,
+      "src": "A3",
+      "row": "Cash and deposits",
+      "col": "As of September 30, 2026",
+      "quote": "Cash and deposits  61,275  46,317"
+    },
+    {
+      "m": "securities",
+      "period": "current",
+      "raw": "94,463",
+      "factor": 1,
+      "src": "A3",
+      "row": "Securities",
+      "col": "As of September 30, 2026",
+      "quote": "Securities  53,882  94,463"
+    },
+    {
+      "m": "inv_securities",
+      "period": "current",
+      "raw": "127,672",
+      "factor": 1,
+      "src": "A3",
+      "row": "Investment securities",
+      "col": "As of September 30, 2026",
+      "quote": "Investment securities  101,687  127,672"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "360,762",
+      "factor": 1,
+      "src": "A3",
+      "row": "Total assets",
+      "col": "As of September 30, 2026",
+      "quote": "Total assets  313,662  360,762"
+    },
+    {
+      "m": "st_borrowings",
+      "period": "current",
+      "raw": "10,000",
+      "factor": 1,
+      "src": "A4",
+      "row": "Short-term borrowings",
+      "col": "As of September 30, 2026",
+      "quote": "Short-term borrowings  -  10,000"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "70,744",
+      "factor": 1,
+      "src": "A4",
+      "row": "Total liabilities",
+      "col": "As of September 30, 2026",
+      "quote": "Total liabilities  41,125  70,744"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "290,017",
+      "factor": 1,
+      "src": "A4",
+      "row": "Total net assets",
+      "col": "As of September 30, 2026",
+      "quote": "Total net assets  272,536  290,017"
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "336,096,924",
+      "factor": 1e-06,
+      "src": "A2",
+      "row": "Total number of issued shares at the end of the period (including treasury shares)",
+      "col": "As of September 30, 2026",
+      "quote": "As of September 30, 2026  336,096,924 shares"
+    }
+  ],
+  "missing": [
+    "nonop_inc",
+    "nonop_exp",
+    "tax"
+  ],
+  "notes": [
+    "公司财年为4月至次年3月；2026Q3（2026年7–9月）对应FY26 2Q单季，prior取FY25 2Q单季（2025年7–9月）。6个月累计值（如营业收入37,327）未作为本期值使用。",
+    "nonop_inc、nonop_exp、tax：原文只披露6个月累计值，并提供单季营业外收支净额（FY26 2Q为3,468、FY25 2Q为4,636），未分别披露单季营业外收入合计、营业外费用合计和所得税，因此列为缺失。",
+    "产品KPI（表外）：FY26 2Q单季分地区销售套数为日本720千套、北美910千套、欧洲320千套、亚洲（不含日本）450千套。",
+    "产品KPI（表外）：各系列累计销量为真・三國無双超过2,400万套，信長の野望、DEAD OR ALIVE各超过1,100万套，仁王超过1,000万套，三國志超过950万套，戦国無双超过850万套，アトリエ超过800万套（其中「秘密」系列超过250万套），NINJA GAIDEN超过750万套，Wo Long: Fallen Dynasty超过800万用户；合作标题超过40个。",
+    "其他表外信息：FY26 2Q单季地区收入为日本10,927、北美2,762、欧洲1,120、亚洲5,150（百万日元），收入海外比率为45.3%。内部AIChat用户超过2,700人。"
+  ]
+}

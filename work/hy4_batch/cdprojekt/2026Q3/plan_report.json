@@ -12,6 +12,10 @@
       "pages": 96
     },
     {
+      "file": "2026Q3_earnings_CD Projekt_Current_Report_12-2026_Name_Change.html",
+      "pages": 1
+    },
+    {
       "file": "2026Q3_earnings_CD Projekt_Press_Release.pdf",
       "pages": 2
     },
@@ -21,12 +25,12 @@
     }
   ],
   "facts": {
-    "input_chars": 58082,
+    "input_chars": 59526,
     "blocks": 22,
     "files": {
       "A": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.pdf",
-      "B": "2026Q3_earnings_CD Projekt_Press_Release.pdf",
-      "C": "2026Q3_presentation_CD Projekt_Presentation.pdf"
+      "C": "2026Q3_earnings_CD Projekt_Press_Release.pdf",
+      "D": "2026Q3_presentation_CD Projekt_Presentation.pdf"
     },
     "top_pages": [
       [
@@ -60,12 +64,12 @@
         56
       ],
       [
-        "C",
+        "D",
         13,
         54
       ],
       [
-        "C",
+        "D",
         14,
         54
       ],
@@ -95,7 +99,7 @@
         40
       ],
       [
-        "B",
+        "C",
         1,
         38
       ],
@@ -105,7 +109,7 @@
         37
       ],
       [
-        "C",
+        "D",
         15,
         37
       ],
@@ -120,7 +124,7 @@
         34
       ],
       [
-        "B",
+        "C",
         2,
         33
       ],
@@ -142,12 +146,13 @@
     ]
   },
   "info": {
-    "input_chars": 45049,
-    "blocks": 18,
+    "input_chars": 51062,
+    "blocks": 22,
     "files": {
       "A": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.pdf",
-      "B": "2026Q3_earnings_CD Projekt_Press_Release.pdf",
-      "C": "2026Q3_presentation_CD Projekt_Presentation.pdf"
+      "C": "2026Q3_earnings_CD Projekt_Press_Release.pdf",
+      "D": "2026Q3_presentation_CD Projekt_Presentation.pdf",
+      "T": "2026Q3_transcript_CD Projekt_Transcript.txt"
     },
     "top_pages": [
       [
@@ -156,12 +161,12 @@
         73
       ],
       [
-        "B",
+        "C",
         1,
         45
       ],
       [
-        "C",
+        "D",
         5,
         42
       ],
@@ -176,7 +181,7 @@
         27
       ],
       [
-        "B",
+        "C",
         2,
         27
       ],
@@ -196,17 +201,17 @@
         23
       ],
       [
-        "C",
+        "D",
         4,
         18
       ],
       [
-        "C",
+        "D",
         3,
         17
       ],
       [
-        "C",
+        "D",
         10,
         17
       ],
@@ -236,8 +241,8 @@
         12
       ],
       [
-        "C",
-        23,
+        "B",
+        1,
         11
       ]
     ]

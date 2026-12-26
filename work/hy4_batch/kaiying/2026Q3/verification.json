@@ -1,0 +1,31 @@
+{
+  "slug": "kaiying",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "info: gateway/usage not sealed on HY4"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 16841,
+      "usage": {
+        "input_tokens": 13236,
+        "output_tokens": 5481,
+        "cache_read_input_tokens": 707
+      },
+      "n": 54
+    },
+    "info": {
+      "input_chars": 8790,
+      "usage": {
+        "input_tokens": 7158,
+        "output_tokens": 3650,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

@@ -1,0 +1,716 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_WeMade_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 20
+        - 21
+        - 23
+        - 32
+        - 33
+        - 42
+        - 47
+        - 62
+        - 108
+        - 118
+        - 119
+        - 121
+        - 124
+        - 129
+        - 130
+        - 131
+        - 135
+        - 143
+        - 152
+        - 186
+        - 187
+        - 188
+        - 189
+        - 190
+        - 192
+        - 197
+      input_sha256: 84ae0949f72447cbdab876db1952d2a310d89aebceaf5bf2d6bef01c8e59ceb5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_WeMade_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 6
+        - 7
+        - 8
+        - 10
+        - 15
+        - 18
+        - 19
+        - 37
+        - 43
+        - 66
+        - 67
+        - 70
+        - 117
+        - 132
+        - 202
+        - 206
+        - 216
+        - 224
+      input_sha256: dac2316cd9baa9d702dbc80f159d7f9611082682b7129eefe2da74e73f82228f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_WeMade_DART_분기보고서_2024.03
+        code: A
+        pages:
+        - 7
+        - 13
+        - 15
+        - 18
+        - 28
+        - 35
+        - 37
+        - 39
+        - 40
+        - 53
+        - 55
+        - 90
+        - 100
+        - 106
+        - 110
+        - 111
+        - 114
+        - 117
+        - 149
+        - 152
+        - 158
+        - 161
+        - 168
+        - 170
+        - 171
+        - 215
+      input_sha256: 6c09c42e43827602f9df49649363c2784433d2afdf10144d16faa94092133d12
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_WeMade_DART_분기보고서_2024.03
+        code: A
+        pages:
+        - 5
+        - 6
+        - 9
+        - 10
+        - 13
+        - 22
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 31
+        - 66
+        - 71
+        - 128
+        - 180
+        - 213
+        - 214
+      input_sha256: fefc8ef785e8efb3ae726ddcb6dfccc5f2c2f97401008dbf76c6f8d9040868a9
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_WeMade_DART_반기보고서_2024.06
+        code: A
+        pages:
+        - 17
+        - 23
+        - 26
+        - 29
+        - 38
+        - 39
+        - 42
+        - 45
+        - 46
+        - 47
+        - 48
+        - 49
+        - 59
+        - 79
+        - 80
+        - 112
+        - 117
+        - 127
+        - 128
+        - 136
+        - 179
+        - 183
+        - 190
+        - 193
+        - 194
+        - 255
+      input_sha256: 715766669c4b02fee1cc88ff7af23181e6168c972f672b30b861c52b429741c8
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_WeMade_DART_반기보고서_2024.06
+        code: A
+        pages:
+        - 6
+        - 16
+        - 19
+        - 21
+        - 23
+        - 24
+        - 33
+        - 34
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 80
+        - 85
+        - 147
+      input_sha256: 92d8e90d4eb0bb705a0ab50353d5bdd3eee37bf8f7620f95eb9bc196cfd3586b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_WeMade_DART_분기보고서_2024.09
+        code: A
+        pages:
+        - 7
+        - 32
+        - 34
+        - 35
+        - 37
+        - 53
+        - 55
+        - 66
+        - 74
+        - 89
+        - 103
+        - 104
+        - 109
+        - 110
+        - 113
+        - 119
+        - 120
+        - 121
+        - 156
+        - 161
+        - 166
+        - 170
+        - 177
+        - 179
+        - 180
+        - 226
+      input_sha256: 4fa82ad4adc08b559a85baea28801258137939f6c2520bee68934116a1b44186
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_WeMade_DART_분기보고서_2024.09
+        code: A
+        pages:
+        - 5
+        - 6
+        - 9
+        - 11
+        - 13
+        - 22
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 30
+        - 31
+        - 51
+        - 67
+        - 71
+        - 132
+        - 189
+      input_sha256: 17819d641391027557ffc8a8c50a23931d14696182723ff8227ac1c2c0bbff7c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_WeMade_DART_사업보고서_2024.12
+        code: A
+        pages:
+        - 1
+        - 2
+        - 27
+        - 43
+        - 49
+        - 50
+        - 84
+        - 85
+        - 135
+        - 207
+        - 219
+        - 223
+        - 233
+        - 252
+        - 253
+        - 353
+        - 356
+        - 365
+        - 366
+        - 372
+        - 375
+        - 380
+        - 381
+        - 384
+        - 387
+        - 388
+      input_sha256: cce086bcbe22f0542859c6ecb0097aad09d01f4cb5a5e9100069ded987d4dab5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_WeMade_DART_사업보고서_2024.12
+        code: A
+        pages:
+        - 19
+        - 22
+        - 26
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 46
+        - 47
+        - 71
+        - 236
+        - 379
+        - 380
+        - 381
+        - 388
+        - 394
+        - 416
+      input_sha256: 64801197080b47e0d74ef39633653c098efaa51e7a08eba75cc3ef8d0b4d6c0a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_WeMade_DART_분기보고서_2025.03
+        code: A
+        pages:
+        - 8
+        - 18
+        - 27
+        - 33
+        - 34
+        - 36
+        - 37
+        - 49
+        - 50
+        - 52
+        - 53
+        - 54
+        - 86
+        - 102
+        - 120
+        - 124
+        - 133
+        - 135
+        - 141
+        - 145
+        - 146
+        - 148
+        - 208
+        - 209
+        - 215
+        - 222
+      input_sha256: 8dd562a892e93ef4d88f8bc1b611e2d4a1184b070cbea693cd71c5aa62a2e5b9
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_WeMade_DART_분기보고서_2025.03
+        code: A
+        pages:
+        - 6
+        - 7
+        - 8
+        - 10
+        - 14
+        - 22
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 47
+        - 50
+        - 74
+        - 132
+        - 133
+        - 230
+        - 263
+      input_sha256: a5be1fe7b6fa9136858d219719cd3016513eda488a19a5807cc37f3b9ad99029
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_WeMade_DART_반기보고서_2025.06
+        code: A
+        pages:
+        - 1
+        - 18
+        - 27
+        - 35
+        - 38
+        - 40
+        - 41
+        - 43
+        - 44
+        - 52
+        - 61
+        - 133
+        - 141
+        - 144
+        - 149
+        - 153
+        - 212
+        - 216
+        - 220
+        - 222
+        - 223
+        - 226
+        - 227
+        - 232
+        - 234
+        - 235
+      input_sha256: 08f0c09238dd479c200913c8c20f63c1b5fabde40104d5893aec90c664b5fcc8
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_WeMade_DART_반기보고서_2025.06
+        code: A
+        pages:
+        - 7
+        - 17
+        - 18
+        - 19
+        - 20
+        - 23
+        - 28
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 39
+        - 54
+        - 82
+        - 141
+        - 154
+      input_sha256: b7a2e24db4176415686caecad80b258f54ab93f3a0ad9adb6a38c28c5a0b44d1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_WeMade_DART_분기보고서_2025.09
+        code: A
+        pages:
+        - 17
+        - 30
+        - 31
+        - 33
+        - 34
+        - 43
+        - 47
+        - 48
+        - 49
+        - 50
+        - 52
+        - 102
+        - 120
+        - 124
+        - 125
+        - 134
+        - 136
+        - 142
+        - 146
+        - 150
+        - 196
+        - 208
+        - 213
+        - 215
+        - 219
+        - 225
+      input_sha256: 34d4543f80a3af569a66127b21fe75d4b467733d2311809132ccaff845d7811f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_WeMade_DART_분기보고서_2025.09
+        code: A
+        pages:
+        - 6
+        - 7
+        - 8
+        - 9
+        - 12
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 45
+        - 73
+        - 133
+        - 147
+        - 233
+        - 270
+      input_sha256: 090bee6fbc48ce2cf9a38da0c63d58ac731d5979a97568cbb8eb9ea2e74f4ee4
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_WeMade_DART_사업보고서_2025.12
+        code: A
+        pages:
+        - 1
+        - 2
+        - 32
+        - 40
+        - 44
+        - 45
+        - 62
+        - 80
+        - 81
+        - 128
+        - 214
+        - 224
+        - 225
+        - 241
+        - 242
+        - 259
+        - 271
+        - 344
+        - 346
+        - 351
+        - 352
+        - 358
+        - 362
+        - 364
+        - 368
+        - 369
+      input_sha256: 6ea90f4e602dceac382e173a3f16908ffccfd5c4e5454364fa22ebe6bf21e7f6
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_WeMade_DART_사업보고서_2025.12
+        code: A
+        pages:
+        - 19
+        - 21
+        - 24
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 72
+        - 73
+        - 173
+        - 235
+        - 236
+        - 362
+        - 363
+        - 369
+        - 394
+      input_sha256: dce7815ab6780c419c05b53e59e852d7eab0312849a2704e482f8d371bca03da
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_WeMade_DART_분기보고서_2026.03
+        code: A
+        pages:
+        - 12
+        - 22
+        - 24
+        - 25
+        - 27
+        - 36
+        - 37
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+        - 47
+        - 78
+        - 107
+        - 123
+        - 127
+        - 128
+        - 132
+        - 140
+        - 165
+        - 188
+        - 190
+        - 193
+        - 195
+        - 200
+      input_sha256: a79e5a30f20fbaacb4a65e9c983c51317c0005d02b84d065c508bc92bbd2104c
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_WeMade_DART_분기보고서_2026.03
+        code: A
+        pages:
+        - 6
+        - 7
+        - 9
+        - 12
+        - 18
+        - 20
+        - 21
+        - 22
+        - 36
+        - 37
+        - 40
+        - 43
+        - 66
+        - 115
+        - 127
+        - 129
+        - 205
+        - 229
+      input_sha256: 2fb844a204d9254c17956eb86ab70aaf41fdc61baa465f4392af98814723c2a1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_WeMade_DART_반기보고서_2026.06
+        code: A
+        pages:
+        - 35
+        - 36
+        - 37
+        - 39
+        - 48
+        - 49
+        - 62
+        - 78
+        - 94
+        - 133
+        - 134
+        - 136
+        - 139
+        - 143
+        - 144
+        - 145
+        - 149
+        - 167
+        - 182
+        - 195
+        - 199
+        - 201
+        - 203
+        - 205
+        - 211
+        - 212
+      input_sha256: 128c61200ea0c70a59287b3ca5f3437a50a61aaf380a46a5db36672a607c4a00
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_WeMade_DART_반기보고서_2026.06
+        code: A
+        pages:
+        - 15
+        - 17
+        - 20
+        - 22
+        - 25
+        - 30
+        - 33
+        - 34
+        - 35
+        - 49
+        - 50
+        - 53
+        - 83
+        - 87
+        - 132
+        - 143
+        - 146
+        - 215
+      input_sha256: d951853bfb046c6dc884d8d0fba3d9e8938c225803a08976e90a8a5181cbbdfe
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

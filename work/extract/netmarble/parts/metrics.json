@@ -1,0 +1,314 @@
+[
+  {
+    "id": "rev",
+    "label": "营业收入（合并，3个月）",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: Ⅰ.영업수익  634,624,740,751  2,035,566,629,391"
+  },
+  {
+    "id": "opex",
+    "label": "营业费用",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: Ⅱ.영업비용  584,281,509,410  1,852,014,890,014"
+  },
+  {
+    "id": "op",
+    "label": "营业利润",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: Ⅲ.영업이익  50,343,231,341  183,551,739,377"
+  },
+  {
+    "id": "fin_inc",
+    "label": "金融收益",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 금융수익  25,624,009,121  87,185,359,875"
+  },
+  {
+    "id": "fin_cost",
+    "label": "金融费用",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 금융비용  71,089,466,002  254,349,600,014"
+  },
+  {
+    "id": "nonop_inc",
+    "label": "营业外收益",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 영업외수익  1,504,138,091  548,260,131,853"
+  },
+  {
+    "id": "nonop_exp",
+    "label": "营业外费用",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 영업외비용  4,439,831,255  22,921,446,450"
+  },
+  {
+    "id": "equity_pl",
+    "label": "权益法损益",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 지분법손익  17,704,780,352  20,654,726,344"
+  },
+  {
+    "id": "pretax",
+    "label": "税前利润",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: Ⅳ.법인세비용차감전순이익  19,646,861,648  562,380,910,985"
+  },
+  {
+    "id": "tax",
+    "label": "所得税费用（收益）",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 법인세비용(수익)  (2,573,784,850)  125,363,908,203"
+  },
+  {
+    "id": "ni",
+    "label": "季度净利润",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: V.분기순이익  22,220,646,498  437,017,002,782"
+  },
+  {
+    "id": "ni_ctrl",
+    "label": "归属母公司净利润",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "A50: 지배기업순이익  20,131,686,973  427,420,377,057"
+  },
+  {
+    "id": "commission",
+    "label": "支付手续费",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 지급수수료  2,249  2,524  2,009  2,356  2,093"
+  },
+  {
+    "id": "labor",
+    "label": "人工费",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 인건비  1,704  1,820  1,676  1,825  1,700"
+  },
+  {
+    "id": "marketing",
+    "label": "营销费",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 마케팅비  1,453  1,787  1,682  1,835  1,427"
+  },
+  {
+    "id": "other_cost",
+    "label": "其他费用（不含折旧摊销）",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 기타 (감가상각비 제외)  330  356  311  356  327"
+  },
+  {
+    "id": "da",
+    "label": "折旧摊销",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 감가상각비  315  381  308  319  296"
+  },
+  {
+    "id": "ebitda",
+    "label": "EBITDA",
+    "unit": "百万韩元",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: EBITDA  1,224  1,489  839  1,120  800"
+  },
+  {
+    "id": "ebitda_margin",
+    "label": "EBITDA利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": null,
+    "source": "D3: EBITDA 이익율은 12.6% (D&A 296억) 기록"
+  },
+  {
+    "id": "op_margin",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": null,
+    "source": "D9: 마진율(%)  13.1%  13.9%  8.1%  10.7%  7.9%"
+  },
+  {
+    "id": "rev_game",
+    "label": "游戏收入",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A63: 게임수익  603,646,741  1,935,366,389"
+  },
+  {
+    "id": "rev_goods",
+    "label": "商品/产品收入",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A63: 상품/제품수익  233,911  601,089"
+  },
+  {
+    "id": "rev_service",
+    "label": "劳务收入",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A63: 용역수익  2,009,446  8,209,048"
+  },
+  {
+    "id": "rev_other",
+    "label": "其他收入",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A63: 기타수익  28,734,643  91,390,103"
+  },
+  {
+    "id": "rev_mobile_ytd",
+    "label": "移动游戏收入（1-9月累计）",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A11: 모바일게임  1,632,290  80.19"
+  },
+  {
+    "id": "rev_pc_console_ytd",
+    "label": "PC/主机游戏收入（1-9月累计）",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A11: PC/콘솔  304,368  14.95"
+  },
+  {
+    "id": "rev_other_ytd",
+    "label": "其他品类收入（1-9月累计）",
+    "unit": "百万韩元",
+    "section": "产品",
+    "calc": null,
+    "source": "A11: 기타  98,909  4.86"
+  },
+  {
+    "id": "cur_assets",
+    "label": "流动资产",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 유동자산  11,191  12,565  13,418  12,922  10,512"
+  },
+  {
+    "id": "cash",
+    "label": "现金及现金等价物",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A238: 현금및현금성자산  현금및현금성자산  659,859,223  659,859,223  688,942,929  688,942,929"
+  },
+  {
+    "id": "ar",
+    "label": "应收账款",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 매출채권  2,579  2,806  2,599  2,975  2,197"
+  },
+  {
+    "id": "inv_assets",
+    "label": "投资资产",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 투자자산  30,275  30,524  30,748  31,719  30,627"
+  },
+  {
+    "id": "intangibles",
+    "label": "无形资产",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 무형자산  29,366  28,583  29,774  29,926  26,549"
+  },
+  {
+    "id": "total_assets",
+    "label": "资产总计",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 자산총계  79,797  80,936  83,216  81,770  75,100"
+  },
+  {
+    "id": "cur_liab",
+    "label": "流动负债",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 유동부채  17,701  19,006  19,552  15,179  13,288"
+  },
+  {
+    "id": "st_debt",
+    "label": "短期借款",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 단기차입금  7,358  7,613  7,625  3,059  3,070"
+  },
+  {
+    "id": "bonds",
+    "label": "公司债",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A238: 사채  149,925,704  150,245,049  399,725,648  402,991,806"
+  },
+  {
+    "id": "noncur_liab",
+    "label": "非流动负债",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 비유동부채  7,507  7,006  5,547  6,373  6,188"
+  },
+  {
+    "id": "total_liab",
+    "label": "负债总计",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 부채총계  25,208  26,012  25,099  21,552  19,476"
+  },
+  {
+    "id": "total_equity",
+    "label": "权益总计",
+    "unit": "百万韩元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "D9: 자본총계  54,589  54,924  58,117  60,218  55,624"
+  }
+]

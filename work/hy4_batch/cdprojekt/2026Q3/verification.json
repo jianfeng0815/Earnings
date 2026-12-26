@@ -1,0 +1,33 @@
+{
+  "slug": "cdprojekt",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "facts: raw not in quote np_disc 0",
+    "info: gateway/usage not sealed on HY4",
+    "info: quote 4 no evidence or >80 chars"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 59526,
+      "usage": {
+        "input_tokens": 21230,
+        "output_tokens": 6222,
+        "cache_read_input_tokens": 707
+      },
+      "n": 63
+    },
+    "info": {
+      "input_chars": 51062,
+      "usage": {
+        "input_tokens": 18637,
+        "output_tokens": 6292,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

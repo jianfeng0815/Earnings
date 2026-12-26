@@ -1,0 +1,83 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Take-Two_10Q_2QFY27
+        code: A
+        pages:
+        - 9
+        - 13
+        - 14
+        - 15
+        - 16
+      - cat: earnings
+        stem: 2026Q3_earnings_Take-Two_Earnings_Release
+        code: C
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+        - 10
+        - 12
+      - cat: presentation
+        stem: 2026Q3_presentation_Take-Two_Q2FY27_Earnings_Presentation
+        code: E
+        pages:
+        - 10
+      input_sha256: 84907f1c7202b5a184f91835026c764ef77726ad47aa71d7cd125faea62459d3
+      system_sha256: edcf9514c7a8b266781f3fe83e4bfc04d70df1d02047fb883e95a297149ab500
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Take-Two_10Q_2QFY27
+        code: A
+        pages:
+        - 13
+        - 14
+        - 15
+      - cat: earnings
+        stem: 2026Q3_earnings_Take-Two_Earnings_Release
+        code: C
+        pages:
+        - 1
+        - 4
+      - cat: presentation
+        stem: 2026Q3_presentation_Take-Two_Investor_Presentation_Nov2026
+        code: D
+        pages:
+        - 11
+        - 16
+        - 17
+        - 19
+        - 20
+        - 22
+        - 26
+        - 27
+      - cat: presentation
+        stem: 2026Q3_presentation_Take-Two_Q2FY27_Earnings_Presentation
+        code: E
+        pages:
+        - 4
+        - 8
+        - 10
+        - 11
+        - 12
+      - cat: transcript
+        stem: 2026Q3_transcript_Take-Two_Q2FY27_Prepared_Remarks
+        code: T
+        lines:
+        - - 11
+          - 26
+      - cat: transcript
+        stem: 2026Q3_transcript_Take-Two_Transcript
+        code: U
+        lines:
+        - - 7
+          - 59
+      input_sha256: 18ac456dfc3560031cc6d4ab34e3f56f92e93aea1b9b851b69e5b03107043090
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

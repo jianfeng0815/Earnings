@@ -1,0 +1,87 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sony_Financial_Statements
+        code: A
+        pages:
+        - 7
+        - 9
+        - 15
+        - 22
+      - cat: earnings
+        stem: 2026Q3_earnings_Sony_Supplemental_Materials
+        code: B
+        pages:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 13
+        - 14
+        - 15
+        - 19
+        - 20
+      - cat: presentation
+        stem: 2026Q3_presentation_Sony_Presentation
+        code: C
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 10
+        - 11
+        - 12
+        - 18
+      input_sha256: ee3933c56823f1dd6141ee54b675d7a6b44b851daa42f1ff4f596d02fe23b6bd
+      system_sha256: edcf9514c7a8b266781f3fe83e4bfc04d70df1d02047fb883e95a297149ab500
+      generated_by: tools/hy4_plan.py auto
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sony_Financial_Statements
+        code: A
+        pages:
+        - 2
+        - 3
+        - 19
+        - 23
+      - cat: earnings
+        stem: 2026Q3_earnings_Sony_Supplemental_Materials
+        code: B
+        pages:
+        - 1
+        - 11
+        - 12
+        - 14
+        - 16
+        - 17
+        - 18
+        - 21
+      - cat: presentation
+        stem: 2026Q3_presentation_Sony_Presentation
+        code: C
+        pages:
+        - 6
+        - 9
+        - 11
+        - 13
+        - 15
+        - 19
+      - cat: transcript
+        stem: 2026Q3_transcript_Sony_Transcript
+        code: T
+        lines:
+        - - 6
+          - 96
+      input_sha256: 40219036d7a7617f6b406a86e7a3190ddfbe8c5b0d183d481f4366e2c78bbb77
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

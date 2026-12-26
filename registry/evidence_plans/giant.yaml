@@ -1,0 +1,548 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_巨人网络_2026年三季度报告
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: 6b99f7a14140c8172bf04176c81108a7799eaa86a72be61bb82a5cb3179edf1e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_巨人网络_2026年三季度报告
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 9
+      input_sha256: 657990336fb09ca194b7224a6498b8e7f973b42055cbe6576409f99e44ef9af2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: c93a9cc9fe319df2419ecb3b7fc99c9d4abfec90591230a99856384544b644af
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+      input_sha256: 26b9cd610e8474053f3b35dd7f67633de6ca059a0e28074a78659540ca7eff2d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 7
+        - 9
+        - 10
+        - 11
+        - 13
+        - 14
+        - 18
+        - 19
+        - 43
+        - 44
+        - 45
+        - 58
+        - 60
+        - 61
+        - 63
+        - 67
+        - 68
+        - 69
+        - 73
+        - 116
+        - 117
+        - 123
+        - 135
+        - 151
+        - 159
+      input_sha256: 80083dffcb0dcb3f30eeaa8ee84810b90a71f4e4e8dc142548432bb3cb9f583f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 22
+        - 28
+        - 29
+        - 64
+        - 65
+        - 67
+        - 68
+        - 69
+        - 73
+        - 95
+        - 112
+        - 117
+        - 148
+      input_sha256: 2e81e6c6a27f1e32be120dce8f5a83f157c59b103005fd3c5091a49ed0271ef4
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 9c9a780d95ffc1f91bfcdcc904cd665c48208d6fc4cd9e8b41f82025b3e44d4a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+      input_sha256: 6a1ea1925b191254ad329fd9591f2ed1fe4236a8edbd5769d7403ab5146a28fc
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_巨人网络_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 8
+        - 10
+        - 11
+        - 13
+        - 15
+        - 16
+        - 18
+        - 19
+        - 25
+        - 26
+        - 64
+        - 71
+        - 72
+        - 73
+        - 74
+        - 91
+        - 93
+        - 94
+        - 100
+        - 101
+        - 102
+        - 106
+        - 151
+        - 152
+        - 196
+      input_sha256: 9c6c732b3cb24f4268438d4dd17efd1e9595d83a529da41479493486d54e4468
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_巨人网络_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 26
+        - 28
+        - 34
+        - 56
+        - 65
+        - 101
+        - 102
+        - 106
+        - 131
+        - 147
+        - 152
+      input_sha256: d7322b261c59110529ff87aae802dd2f57ada311a4f54a20bb0b1129c5c6c7a8
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: 3206b2a5a6b6104c2027c4a9c78297102e7d7d5e333b214882dd646a61d0127b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 9
+      input_sha256: 8ba37bbb2eee4257ce68145c9c318ce30e678090800bdc5e16cf13b97692484d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 9
+        - 12
+        - 13
+        - 19
+        - 21
+        - 39
+        - 40
+        - 41
+        - 42
+        - 54
+        - 55
+        - 56
+        - 57
+        - 58
+        - 63
+        - 64
+        - 65
+        - 67
+        - 69
+        - 111
+        - 112
+        - 122
+        - 129
+        - 152
+        - 153
+      input_sha256: ad455e2e7c4c14e930822d87e8f18ce1dbc6e029b4d22001d28b56b6a91ba610
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 19
+        - 21
+        - 22
+        - 64
+        - 65
+        - 68
+        - 69
+        - 90
+        - 92
+        - 108
+        - 109
+        - 112
+        - 143
+      input_sha256: ad922ba1a93bb62d3f1fb18d713606ee090447fb3758cde292c5c2dd9ed7987b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: 6c87f7201293b3db1022e133fc6e1e87e41ebacb9f68e4c6453bfbbf4518fe43
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 9
+      input_sha256: ca12b7c858be0009579039b784eaaec5ca7581ab1dd5dfdb394a5e65b523eeff
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_巨人网络_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 8
+        - 10
+        - 11
+        - 13
+        - 15
+        - 17
+        - 18
+        - 20
+        - 21
+        - 28
+        - 29
+        - 30
+        - 70
+        - 71
+        - 72
+        - 89
+        - 91
+        - 92
+        - 100
+        - 104
+        - 148
+        - 149
+        - 166
+        - 182
+        - 190
+      input_sha256: 51dbedb622628265501b8b25ef30c09d94787e74bd45265089c3f63d5ce968ad
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_巨人网络_Annual_Report
+        code: A
+        pages:
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 30
+        - 35
+        - 63
+        - 99
+        - 100
+        - 104
+        - 128
+        - 144
+        - 149
+        - 179
+        - 181
+      input_sha256: c84ffa8c801e7d371a2b0a7877f0dcf5822fd8f1266c6bd38bf31d81f07e584a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 89378ac514815beebf433a3eeaae57d45d0b7fd7eefbc92d84e13e0d7f87dbac
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_巨人网络_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 9
+      input_sha256: 2c71b022e79cb89506bceeb514ccbcaa4991c046209a14a8e55192bc2fe6b4f6
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 18
+        - 20
+        - 21
+        - 40
+        - 41
+        - 42
+        - 55
+        - 57
+        - 58
+        - 60
+        - 64
+        - 65
+        - 66
+        - 70
+        - 111
+        - 112
+        - 128
+        - 144
+        - 152
+      input_sha256: c845caf4e96ca468edff82e44179e580a8201f979aed016c07baa78a6424adad
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_巨人网络_Semi_Annual_Report
+        code: A
+        pages:
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 19
+        - 21
+        - 22
+        - 27
+        - 62
+        - 63
+        - 65
+        - 66
+        - 70
+        - 91
+        - 92
+        - 107
+        - 112
+      input_sha256: 6da1fcb235e7917db57c572470b5f5326dbb85aa8d20726b55d8137996694002
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

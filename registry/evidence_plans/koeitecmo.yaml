@@ -1,0 +1,885 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2026Q3_presentation_Koei Tecmo_FY2026_2Q_Data_Appendix
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 7
+      - cat: presentation
+        stem: 2026Q3_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 13
+        - 16
+        - 17
+        - 18
+        - 19
+        - 27
+        - 28
+        - 29
+      input_sha256: a6e35d741770ec9f4004971c2484cf8c2b0b203e8b364f176b70247a2303e016
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2026Q3_presentation_Koei Tecmo_FY2026_2Q_Data_Appendix
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2026Q3_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 4
+        - 5
+        - 8
+        - 9
+        - 10
+        - 14
+        - 15
+        - 16
+        - 24
+        - 25
+        - 27
+        - 31
+      input_sha256: ae69f92a3e63e409e359ed0ea2dcc3fcaf15c3060e1823d82c65cc45a1fa7d9d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 6
+        - 8
+        - 9
+        - 10
+      - cat: presentation
+        stem: 2024Q1_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+        - 9
+        - 10
+        - 12
+        - 16
+        - 17
+        - 20
+        - 26
+        - 27
+        - 34
+        - 37
+        - 42
+        - 43
+        - 47
+        - 48
+        - 51
+      input_sha256: 0f6c50bdff9d160a77767c257cf7501dda097cd17f413173a8bc7e73db3994f5
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2024Q1_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 7
+        - 8
+        - 10
+        - 12
+        - 14
+        - 20
+        - 21
+        - 22
+        - 26
+        - 27
+        - 35
+        - 36
+        - 37
+        - 45
+        - 50
+        - 51
+      input_sha256: 702daac6a61d63b6420b9bd08ca47d0012ba7242ff2e5f722cae747ed95f2893
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2024Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+      input_sha256: 33a6a8b135234cae3620e461d94f19a5f3951b29ff767524ec1bce709f034b70
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2024Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 13
+        - 14
+        - 15
+        - 16
+        - 20
+      - cat: transcript
+        stem: 2024Q2_transcript_Koei Tecmo_Presentation
+        code: T
+        lines:
+        - - 486
+          - 506
+        - - 522
+          - 539
+      input_sha256: f684e22d8a6abb9a960090ee887d1333110f26d5a35dec0ae4fecd784c964fa8
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+      - cat: presentation
+        stem: 2024Q3_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 10
+        - 11
+        - 13
+        - 14
+        - 15
+        - 17
+        - 19
+        - 21
+        - 25
+        - 26
+        - 32
+        - 36
+        - 37
+        - 43
+        - 45
+        - 46
+        - 49
+      input_sha256: 759dc97cfa3f94b8a347e33ff332b0f4e49ed2017965914eecccfe5210472738
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2024Q3_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 8
+        - 10
+        - 19
+        - 20
+        - 21
+        - 24
+        - 25
+        - 26
+        - 27
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 48
+        - 49
+      input_sha256: 7a13fd97d4b28d76eb418d7166af83709403d843c3ba232fc585ab8a7330f378
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+      - cat: presentation
+        stem: 2024Q4_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2024Q4_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 3
+        - 4
+        - 6
+        - 7
+        - 8
+        - 10
+        - 11
+        - 12
+        - 16
+        - 17
+        - 18
+        - 19
+        - 25
+        - 26
+        - 27
+        - 37
+        - 38
+        - 42
+        - 43
+        - 46
+        - 47
+      input_sha256: 59ef53e8a7b973a79ce921881bace0a4c3a3f47e30c9f6789ff2e9470af1c892
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2024Q4_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2024Q4_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 3
+        - 5
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 17
+        - 18
+        - 26
+        - 38
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+      - cat: transcript
+        stem: 2024Q4_transcript_Koei Tecmo_Presentation
+        code: T
+        lines:
+        - - 689
+          - 704
+      input_sha256: e7e06297d82cab6000fd9a8029f7692003be5d53053d15489dd145591a391cc2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 6
+      - cat: earnings
+        stem: 2025Q1_earnings_Koei Tecmo_Integrated_Report
+        code: B
+        pages:
+        - 5
+        - 14
+        - 18
+        - 23
+        - 28
+        - 29
+        - 31
+        - 35
+        - 56
+        - 57
+      - cat: presentation
+        stem: 2025Q1_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2025Q1_presentation_Koei Tecmo_Presentation_2
+        code: D
+        pages:
+        - 4
+        - 21
+        - 25
+        - 33
+        - 34
+        - 49
+      input_sha256: d3f5a2ba642c3a54045e177fbbd3ecee8142dd17f0e88742229b4b3b5a8ffda2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Koei Tecmo_Integrated_Report
+        code: B
+        pages:
+        - 5
+        - 7
+        - 18
+        - 22
+        - 23
+        - 26
+        - 28
+        - 40
+        - 54
+      - cat: presentation
+        stem: 2025Q1_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2025Q1_presentation_Koei Tecmo_Presentation_2
+        code: D
+        pages:
+        - 17
+        - 27
+        - 49
+      input_sha256: b05392f50a263d55c1c2d02ccee55b34ee1fb8e7afcbb71d2958a2f8b109a504
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2025Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2025Q2_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 3
+        - 4
+        - 5
+        - 8
+        - 9
+        - 12
+        - 14
+        - 20
+        - 23
+        - 24
+        - 25
+        - 26
+        - 33
+        - 34
+        - 35
+        - 40
+        - 41
+        - 43
+        - 44
+        - 46
+      input_sha256: 162ad67a1b257f770b9801d1fb142d84adeca1c83cdae60ebca1bf755a48b76a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2025Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+      - cat: presentation
+        stem: 2025Q2_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 8
+        - 9
+        - 12
+        - 15
+        - 16
+        - 17
+        - 20
+        - 21
+        - 24
+        - 34
+        - 35
+        - 37
+        - 40
+        - 42
+        - 43
+        - 45
+      - cat: transcript
+        stem: 2025Q2_transcript_Koei Tecmo_Presentation
+        code: T
+        lines:
+        - - 35
+          - 50
+        - - 290
+          - 305
+        - - 464
+          - 510
+        - - 553
+          - 568
+        - - 587
+          - 602
+        - - 614
+          - 629
+        - - 665
+          - 680
+        - - 787
+          - 802
+      input_sha256: 81cadbb37252841dab22070288dee3f315a6f8ac610fbaaaffdd3669a94e6136
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2025Q3_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2025Q3_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 12
+        - 15
+        - 16
+        - 17
+        - 19
+        - 20
+        - 22
+      input_sha256: 2c1bb15e4876163bb4bf1edccc9051ea57384b0f402279c06383acea537358b4
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2025Q3_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+      - cat: presentation
+        stem: 2025Q3_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 2
+        - 6
+        - 8
+        - 9
+        - 13
+        - 15
+        - 16
+        - 18
+        - 19
+        - 20
+        - 22
+        - 23
+      input_sha256: 32f9407a35d6fdc33f415f95af70352f1ee4ed5260bf6e7b1fbf3adb8d63c623
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2025Q4_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 7
+        - 8
+      - cat: presentation
+        stem: 2025Q4_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 20
+      input_sha256: aef442f649a112fee80ae6e7162d2c16e2cc5b79702261a19c101f2140432f24
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2025Q4_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 7
+      - cat: presentation
+        stem: 2025Q4_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 2
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 21
+      - cat: transcript
+        stem: 2025Q4_transcript_Koei Tecmo_Presentation
+        code: T
+        lines:
+        - - 34
+          - 49
+        - - 342
+          - 357
+        - - 517
+          - 552
+        - - 782
+          - 787
+      input_sha256: 7c63609e21928de937265c81460c18e88aa1c71257553459bfa6707c376c2f13
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 6
+      - cat: earnings
+        stem: 2026Q1_earnings_Koei Tecmo_Integrated_Report
+        code: B
+        pages:
+        - 4
+        - 25
+        - 26
+        - 31
+        - 34
+        - 35
+        - 36
+        - 69
+        - 71
+      - cat: presentation
+        stem: 2026Q1_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q1_presentation_Koei Tecmo_Presentation_2
+        code: D
+        pages:
+        - 3
+        - 4
+        - 11
+      input_sha256: c158cf76942f17de196d974043166782f49a811a3d9e015b8c5ab5ce21aca04a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Koei Tecmo_Integrated_Report
+        code: B
+        pages:
+        - 10
+        - 20
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 45
+        - 52
+        - 53
+      - cat: presentation
+        stem: 2026Q1_presentation_Koei Tecmo_Presentation
+        code: C
+        pages:
+        - 4
+      - cat: presentation
+        stem: 2026Q1_presentation_Koei Tecmo_Presentation_2
+        code: D
+        pages:
+        - 2
+        - 10
+        - 22
+      input_sha256: 1afe925542b00014921feb383e3027cdde62c249aa33c5c70010b272fdc5a293
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      - cat: presentation
+        stem: 2026Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 7
+      - cat: presentation
+        stem: 2026Q2_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 3
+        - 4
+        - 5
+        - 7
+        - 12
+        - 13
+        - 14
+        - 15
+        - 21
+        - 22
+        - 23
+        - 24
+      input_sha256: 65cbfccef6e1370396142810151e191de0ef5dc225c819d331c9e81d603f84c1
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Koei Tecmo_Financial_Highlights
+        code: A
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2026Q2_presentation_Koei Tecmo_Presentation
+        code: B
+        pages:
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+      - cat: presentation
+        stem: 2026Q2_presentation_Koei Tecmo_Presentation_2
+        code: C
+        pages:
+        - 2
+        - 4
+        - 5
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 15
+        - 16
+        - 18
+        - 22
+      - cat: transcript
+        stem: 2026Q2_transcript_Koei Tecmo_Presentation
+        code: T
+        lines:
+        - - 33
+          - 48
+        - - 233
+          - 248
+        - - 406
+          - 454
+        - - 500
+          - 515
+        - - 576
+          - 591
+        - - 641
+          - 656
+        - - 695
+          - 710
+        - - 722
+          - 737
+      input_sha256: bc2a0f77f90f3c14a3a8e204b5307519d7823f7304c2a7439475c7c523bfb50b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

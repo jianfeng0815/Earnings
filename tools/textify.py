@@ -35,7 +35,9 @@ for p in sorted(raw.rglob("*")):
     try:
         if ext == ".pdf":
             doc = fitz.open(p)
-            txt = "\n".join(f"=== PAGE {i+1} ===\n{pg.get_text()}" for i, pg in enumerate(doc))
+            # sort=True matches the pinned evidence blocks in tools/hy4_plan.py;
+            # unsorted extraction interleaves multi-column presentation slides.
+            txt = "\n".join(f"=== PAGE {i+1} ===\n{pg.get_text(sort=True)}" for i, pg in enumerate(doc))
         elif ext in (".html", ".htm"):
             txt = html_text(p)
         elif ext in (".md", ".txt"):

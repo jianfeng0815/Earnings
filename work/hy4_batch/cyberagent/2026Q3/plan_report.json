@@ -12,6 +12,10 @@
       "pages": 18
     },
     {
+      "file": "2026Q3_earnings_CyberAgent_FY2026_Results_Data_4Q.xls",
+      "pages": 4
+    },
+    {
       "file": "2026Q3_presentation_CyberAgent_FY2026_4Q_Slides.pdf",
       "pages": 58
     },
@@ -21,14 +25,20 @@
     }
   ],
   "facts": {
-    "input_chars": 52473,
-    "blocks": 25,
+    "input_chars": 59293,
+    "blocks": 24,
     "files": {
       "A": "2026Q3_earnings_CyberAgent_FY2026_Consolidated_Financial_Results.pdf",
-      "B": "2026Q3_presentation_CyberAgent_FY2026_4Q_Slides.pdf",
-      "C": "2026Q3_presentation_CyberAgent_FY2026_4Q_Supplement.pdf"
+      "B": "2026Q3_earnings_CyberAgent_FY2026_Results_Data_4Q.xls",
+      "C": "2026Q3_presentation_CyberAgent_FY2026_4Q_Slides.pdf",
+      "D": "2026Q3_presentation_CyberAgent_FY2026_4Q_Supplement.pdf"
     },
     "top_pages": [
+      [
+        "B",
+        2,
+        127
+      ],
       [
         "A",
         4,
@@ -43,6 +53,11 @@
         "A",
         14,
         61
+      ],
+      [
+        "B",
+        4,
+        57
       ],
       [
         "A",
@@ -60,12 +75,12 @@
         54
       ],
       [
-        "C",
+        "D",
         1,
         52
       ],
       [
-        "B",
+        "C",
         56,
         51
       ],
@@ -75,7 +90,7 @@
         50
       ],
       [
-        "B",
+        "C",
         10,
         43
       ],
@@ -88,6 +103,11 @@
         "A",
         16,
         32
+      ],
+      [
+        "B",
+        3,
+        30
       ],
       [
         "A",
@@ -115,12 +135,12 @@
         16
       ],
       [
-        "B",
+        "C",
         11,
         11
       ],
       [
-        "B",
+        "C",
         57,
         11
       ],
@@ -133,35 +153,17 @@
         "A",
         7,
         6
-      ],
-      [
-        "A",
-        9,
-        6
-      ],
-      [
-        "A",
-        18,
-        6
-      ],
-      [
-        "B",
-        58,
-        5
-      ],
-      [
-        "B",
-        44,
-        2
       ]
     ]
   },
   "info": {
-    "input_chars": 37475,
-    "blocks": 18,
+    "input_chars": 48285,
+    "blocks": 19,
     "files": {
       "A": "2026Q3_earnings_CyberAgent_FY2026_Consolidated_Financial_Results.pdf",
-      "B": "2026Q3_presentation_CyberAgent_FY2026_4Q_Slides.pdf"
+      "B": "2026Q3_earnings_CyberAgent_FY2026_Results_Data_4Q.xls",
+      "C": "2026Q3_presentation_CyberAgent_FY2026_4Q_Slides.pdf",
+      "T": "2026Q3_transcript_CyberAgent_Transcript.txt"
     },
     "top_pages": [
       [
@@ -175,7 +177,7 @@
         27
       ],
       [
-        "B",
+        "C",
         45,
         25
       ],
@@ -185,12 +187,12 @@
         19
       ],
       [
-        "B",
+        "C",
         58,
         18
       ],
       [
-        "B",
+        "C",
         3,
         15
       ],
@@ -210,7 +212,7 @@
         12
       ],
       [
-        "B",
+        "C",
         10,
         12
       ],
@@ -226,11 +228,16 @@
       ],
       [
         "B",
+        1,
+        8
+      ],
+      [
+        "C",
         56,
         8
       ],
       [
-        "B",
+        "C",
         57,
         8
       ],
@@ -247,11 +254,6 @@
       [
         "A",
         18,
-        5
-      ],
-      [
-        "B",
-        44,
         5
       ]
     ]

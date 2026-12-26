@@ -1,0 +1,891 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 4
+        - 7
+        - 8
+        - 11
+        - 14
+        - 15
+      - cat: earnings
+        stem: 2026Q3_earnings_Sega Sammy_FY2027_Q2_Tanshin_EN
+        code: B
+        pages:
+        - 1
+        - 4
+        - 6
+        - 7
+        - 11
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2026Q3_presentation_Sega Sammy_FY2027_Q2_Data_Appendix_JA
+        code: C
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 8
+      - cat: presentation
+        stem: 2026Q3_presentation_Sega Sammy_Presentation
+        code: D
+        pages:
+        - 3
+        - 5
+        - 6
+        - 11
+        - 12
+        - 15
+        - 20
+      input_sha256: d9b77e6ad9ad5300a6e949269d86e20f070b0bf1dfbada7fba9138a9737dcb2d
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 5
+      - cat: earnings
+        stem: 2026Q3_earnings_Sega Sammy_FY2027_Q2_Tanshin_EN
+        code: B
+        pages:
+        - 2
+        - 4
+        - 5
+      - cat: presentation
+        stem: 2026Q3_presentation_Sega Sammy_FY2027_Q2_Data_Appendix_JA
+        code: C
+        pages:
+        - 3
+        - 4
+        - 13
+      - cat: presentation
+        stem: 2026Q3_presentation_Sega Sammy_Presentation
+        code: D
+        pages:
+        - 3
+        - 6
+        - 11
+        - 12
+        - 14
+        - 15
+        - 26
+        - 27
+        - 28
+        - 33
+        - 34
+      - cat: transcript
+        stem: 2026Q3_transcript_Sega Sammy_Major_QA_JP
+        code: T
+        lines:
+        - - 18
+          - 33
+      input_sha256: 1eba118cb00f546760386368bb918835e8f8516a31f46b65eb02760547bb0e07
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 6
+        - 7
+        - 8
+        - 9
+        - 13
+        - 15
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+      - cat: presentation
+        stem: 2024Q1_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 6
+        - 8
+        - 9
+        - 21
+        - 22
+        - 25
+        - 27
+        - 28
+        - 29
+        - 39
+      input_sha256: 0f4201d5f4038a4bead6b2082ae1813206a5193f07605a3ef73067ca71087c5e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 23
+      - cat: presentation
+        stem: 2024Q1_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 9
+        - 14
+        - 15
+        - 27
+        - 28
+        - 29
+        - 38
+        - 53
+        - 55
+        - 56
+        - 57
+      - cat: transcript
+        stem: 2024Q1_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 41
+          - 131
+        - - 159
+          - 184
+      input_sha256: 0b27686862d2157e4ed5aa0895d2a78ff48b24cee5c80ae56ee4c4f75e5020e0
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2024Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 13
+        - 14
+        - 19
+        - 21
+        - 22
+        - 24
+      input_sha256: 533f247e48d648a0dceb081bef5d61066742e17e3e13b11ce09bd208cccf0939
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+        - 13
+      - cat: presentation
+        stem: 2024Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 1
+        - 5
+        - 7
+        - 9
+        - 10
+        - 11
+        - 13
+        - 14
+        - 16
+        - 17
+        - 19
+        - 22
+      - cat: transcript
+        stem: 2024Q2_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 36
+          - 126
+      input_sha256: 292ebf6ce2aab2573463396abd1ea2599880af0fe0b746b6c7b084bbd8d76b53
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 7
+        - 8
+        - 12
+        - 14
+        - 15
+        - 16
+      - cat: presentation
+        stem: 2024Q3_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 17
+        - 18
+        - 19
+        - 22
+        - 40
+        - 43
+      input_sha256: 1c5d73aea28cd0d07216fe241af0a8a5a7fa5c56e486896b569b881be972dc25
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+        - 14
+      - cat: presentation
+        stem: 2024Q3_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 8
+        - 9
+        - 12
+        - 13
+        - 15
+        - 16
+        - 17
+        - 24
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+      - cat: transcript
+        stem: 2024Q3_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 23
+          - 113
+      input_sha256: 6d7fb6c6c673b34c765bd160974ff57de4251615cc47c0d2f2b63c87cf1722bb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 6
+        - 7
+        - 11
+        - 13
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2024Q4_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 15
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 26
+        - 27
+      input_sha256: 67803d878f54689695293b95a2fdb606808514a93ade7a71392ae130d921f08f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+        - 13
+      - cat: presentation
+        stem: 2024Q4_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 17
+        - 19
+        - 20
+        - 22
+        - 24
+      - cat: transcript
+        stem: 2024Q4_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 26
+          - 116
+      input_sha256: aa75e8b4ba674457a179707313f1a6a8cd714295cc1f037f9110034b3dc1e5e2
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 4
+        - 6
+        - 13
+        - 22
+      - cat: earnings
+        stem: 2025Q1_earnings_Sega Sammy_Integrated_Report
+        code: B
+        pages:
+        - 6
+        - 16
+        - 18
+        - 28
+        - 47
+        - 53
+        - 69
+      - cat: presentation
+        stem: 2025Q1_presentation_Sega Sammy_Presentation
+        code: C
+        pages:
+        - 14
+      input_sha256: ea102b415b8c9e19835a4ae3c69a19522946d7a3fd9477a68cc7c9137317ef64
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Sega Sammy_Integrated_Report
+        code: B
+        pages:
+        - 6
+        - 14
+        - 15
+        - 19
+        - 22
+        - 23
+      - cat: presentation
+        stem: 2025Q1_presentation_Sega Sammy_Presentation
+        code: C
+        pages:
+        - 43
+        - 44
+      - cat: transcript
+        stem: 2025Q1_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 205
+          - 220
+      input_sha256: 5cf42a0103c5d0113979f0df6f6a5336c0f77ff792f257d2e46599adfbc33ac1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2025Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 11
+        - 12
+        - 13
+        - 20
+        - 21
+        - 23
+        - 25
+        - 27
+      input_sha256: 6720f37e6e6300963963656c9a288eb68a4f3ae6a0d3a54fdb21229d1fc6d123
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+      - cat: presentation
+        stem: 2025Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 7
+        - 8
+        - 9
+        - 12
+        - 13
+        - 15
+        - 16
+        - 17
+        - 19
+        - 20
+        - 22
+        - 23
+      - cat: transcript
+        stem: 2025Q2_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 126
+          - 155
+      input_sha256: 7cfb3e972cdba9064f438b3f2480db11a9c457f3a736539b3a27e9934df35a47
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2025Q3_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 11
+        - 12
+        - 18
+        - 19
+        - 21
+        - 22
+        - 27
+        - 30
+        - 34
+        - 37
+        - 38
+      input_sha256: ad5d7ff9a0b05d652af79b1fefbad8206297bbc4847a8bcc3e3adaf168e9d52e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 4
+        - 5
+      - cat: presentation
+        stem: 2025Q3_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 6
+        - 7
+        - 11
+        - 12
+        - 14
+        - 15
+        - 16
+        - 17
+        - 19
+        - 24
+        - 26
+        - 27
+        - 35
+        - 39
+      - cat: transcript
+        stem: 2025Q3_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+      input_sha256: c0c40b69d0acc2917d0e39e87d9a7f77d9aabf08d2fb13a94ef39d9d0cf4c930
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 11
+        - 14
+        - 15
+        - 16
+      - cat: presentation
+        stem: 2025Q4_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 13
+        - 15
+        - 16
+        - 17
+        - 22
+        - 26
+        - 28
+        - 32
+        - 39
+        - 40
+        - 52
+      input_sha256: 646d2aea4590abacd670c1c82a65e8644b5b76be786f4a81cac916573d70acb2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 4
+      - cat: presentation
+        stem: 2025Q4_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 6
+        - 10
+        - 15
+        - 16
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 25
+        - 32
+        - 33
+        - 47
+        - 49
+        - 50
+      - cat: transcript
+        stem: 2025Q4_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+      input_sha256: 805c3a833d5ac5b538ec3d08f4fe17fae0dbd8fc1955b529822e742c2d44cae8
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 13
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+      - cat: presentation
+        stem: 2026Q1_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 5
+        - 7
+        - 14
+        - 15
+        - 19
+        - 22
+        - 29
+        - 30
+        - 37
+        - 52
+        - 57
+      input_sha256: 09b285d9259990f9d614411030f8b33e87f0746649af7443e14cb7dfea447568
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 4
+        - 5
+        - 9
+      - cat: presentation
+        stem: 2026Q1_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 7
+        - 14
+        - 15
+        - 17
+        - 18
+        - 19
+        - 30
+        - 35
+        - 36
+        - 39
+        - 43
+        - 49
+        - 54
+        - 58
+        - 59
+      - cat: transcript
+        stem: 2026Q1_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+        - - 188
+          - 216
+      input_sha256: e2618f011829bed1009ad2e8c539ce627b9cc6e03fae0bf49cf2233115cefbc4
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+        - 12
+        - 14
+        - 15
+      - cat: presentation
+        stem: 2026Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 11
+        - 12
+        - 13
+        - 17
+        - 18
+        - 20
+        - 22
+        - 24
+        - 28
+      - cat: presentation
+        stem: 2026Q2_presentation_Sega Sammy_Presentation_2
+        code: C
+        pages:
+        - 4
+        - 15
+      input_sha256: cb1bbc7f83953d3e3bc39d4061158dd42d6731a65913556c95413f3e62a49b7f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Sega Sammy_Financial_Results
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+      - cat: presentation
+        stem: 2026Q2_presentation_Sega Sammy_Presentation
+        code: B
+        pages:
+        - 3
+        - 6
+        - 11
+        - 12
+        - 14
+        - 17
+        - 20
+        - 22
+        - 24
+        - 25
+        - 26
+      - cat: presentation
+        stem: 2026Q2_presentation_Sega Sammy_Presentation_2
+        code: C
+        pages:
+        - 5
+        - 8
+        - 10
+      - cat: transcript
+        stem: 2026Q2_transcript_Sega Sammy_Transcript
+        code: T
+        lines:
+        - - 1
+          - 16
+      input_sha256: 7ccc1c2d6efea64cedd16a059fe8ca53f2503fe9fb24a1403d5154dd416b5372
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

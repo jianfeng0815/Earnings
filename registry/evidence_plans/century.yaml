@@ -1,0 +1,545 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_世纪华通_2026年三季度报告
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: 59059668fe06eaf05d3a5e769ed7f8ac279ee45af42b94564eaa81a8bc143856
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_世纪华通_2026年三季度报告
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 8
+      input_sha256: 015f2ad4120b31e3e4b19d40089cf3020a318e3d4d4c97e4ccdbf27b64ced9ae
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: bc5bf4af1facc74d558c99e5ece47a4f4e047f146c38409cec232128cfc018fd
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 4
+        - 5
+        - 8
+      input_sha256: b7425149eafeddb04d9825d5bbd7d8e3fbbbe3b385ec3a6e8c6c5256381064ae
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 7
+        - 9
+        - 10
+        - 12
+        - 13
+        - 53
+        - 55
+        - 73
+        - 74
+        - 75
+        - 77
+        - 81
+        - 82
+        - 83
+        - 84
+        - 85
+        - 86
+        - 128
+        - 129
+        - 135
+        - 142
+        - 169
+        - 174
+        - 175
+        - 180
+        - 181
+      input_sha256: 7ef6714a084e5d9ec05058eee0c2aa3ada8d963c989b7c42f939b4ee32e7ff5f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 2
+        - 9
+        - 10
+        - 11
+        - 19
+        - 20
+        - 22
+        - 24
+        - 39
+        - 78
+        - 79
+        - 80
+        - 82
+        - 85
+        - 105
+        - 110
+        - 174
+        - 180
+      input_sha256: 8071a46a26a27e5e2247e0a0951a8ad647d55941ecc2b04f47525455746ab7d9
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+      input_sha256: 19ebdcad9b2fdc6d32ccce1e05f4a8ff05902e1c0419feadd261adb469a3126a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 3
+        - 5
+        - 9
+      input_sha256: 45f42728e6f5316b238fe74b5f744a342c9e2c88ed1b5d6a01edaad5b706e8f3
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_世纪华通_Annual_Report
+        code: A
+        pages:
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+        - 17
+        - 18
+        - 21
+        - 23
+        - 94
+        - 102
+        - 104
+        - 127
+        - 128
+        - 129
+        - 130
+        - 136
+        - 137
+        - 140
+        - 185
+        - 186
+        - 187
+        - 193
+        - 223
+        - 230
+        - 244
+      input_sha256: ae6ed7b03ef2b16aefade86f52d4a4f6163358d120224b188400d724769d27fa
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_世纪华通_Annual_Report
+        code: A
+        pages:
+        - 3
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 32
+        - 33
+        - 51
+        - 55
+        - 56
+        - 84
+        - 94
+        - 95
+        - 96
+        - 134
+        - 136
+        - 169
+      input_sha256: a8220e3093ceae7919593da6af9fff24501a93444276a2946e48fbaba4947796
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: be993686bb7b8c9a6630dc8bf53345f3b45fa4b7a7782b26b8657e30f54f0eb0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+      input_sha256: 2312676e43dda23f1b60efd06d79eb62e289e66cc6f0395e225025528b206f20
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 15
+        - 16
+        - 29
+        - 50
+        - 51
+        - 52
+        - 69
+        - 70
+        - 71
+        - 75
+        - 76
+        - 77
+        - 78
+        - 79
+        - 119
+        - 120
+        - 121
+        - 132
+        - 150
+        - 155
+        - 164
+      input_sha256: 134fa164f1443f9d35c325eb60325f6b1cb90565074ecf1d2c53d573be165e9f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 3
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 21
+        - 22
+        - 23
+        - 41
+        - 74
+        - 75
+        - 76
+        - 77
+        - 78
+        - 98
+        - 99
+        - 114
+      input_sha256: 200fd1ea1f667274e845da8bd5bbdc665ae84d6937f61882ef18d9933ad77ccc
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 9feeff8c8c36c90fbf8fb04d01462cef1d10ead2702fe4a51968d0482fae692c
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+      input_sha256: 1c61dd3d7553db2d759d0f2168a09c52d5b1912df76e5b06da13d803c1cfa63a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_世纪华通_Annual_Report
+        code: A
+        pages:
+        - 10
+        - 12
+        - 14
+        - 15
+        - 17
+        - 18
+        - 20
+        - 21
+        - 22
+        - 46
+        - 89
+        - 99
+        - 100
+        - 102
+        - 103
+        - 127
+        - 129
+        - 130
+        - 136
+        - 137
+        - 188
+        - 189
+        - 197
+        - 236
+        - 242
+        - 252
+      input_sha256: bb760e63a29a5c59c93feaa6b28bc04e0e0330f8d3ad63a319bcb7bbdffc11a3
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_世纪华通_Annual_Report
+        code: A
+        pages:
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 21
+        - 30
+        - 31
+        - 47
+        - 76
+        - 80
+        - 89
+        - 90
+        - 91
+        - 92
+        - 134
+        - 136
+        - 186
+      input_sha256: b57a032a4b3282ad2a9f432a08560000cc67663bab4079e9aae8dfe48ba16aee
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+      input_sha256: c954e212f048956fdafef7a1631c5179d15daac51bb731bc789df754581311fd
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_世纪华通_Quarterly_Report
+        code: A
+        pages:
+        - 2
+        - 3
+        - 4
+        - 8
+      input_sha256: b94a46ed815de8bfa30ed759a58c7332a0c297dec2c9f627bb6236472ccb4f91
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 10
+        - 11
+        - 12
+        - 13
+        - 15
+        - 16
+        - 56
+        - 58
+        - 75
+        - 76
+        - 77
+        - 78
+        - 79
+        - 85
+        - 86
+        - 87
+        - 89
+        - 133
+        - 134
+        - 135
+        - 141
+        - 171
+        - 176
+        - 177
+        - 184
+        - 185
+      input_sha256: 2955ca33b0c56fa11bab198466ed51c5c195dcae683c25c32fcdad757ab853a4
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_世纪华通_Semi_Annual_Report
+        code: A
+        pages:
+        - 3
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 22
+        - 24
+        - 25
+        - 26
+        - 41
+        - 82
+        - 83
+        - 84
+        - 85
+        - 86
+        - 122
+        - 184
+      input_sha256: 7c6c1566add0ffe2101187b8e0376b5bd28ca0447c58a07942f375f9eb88f948
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

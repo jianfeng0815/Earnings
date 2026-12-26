@@ -1,0 +1,31 @@
+{
+  "slug": "cyberagent",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "info: gateway/usage not sealed on HY4"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 59293,
+      "usage": {
+        "input_tokens": 25623,
+        "output_tokens": 9658,
+        "cache_read_input_tokens": 707
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 48285,
+      "usage": {
+        "input_tokens": 18535,
+        "output_tokens": 4144,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

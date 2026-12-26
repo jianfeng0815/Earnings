@@ -1,0 +1,38 @@
+{
+  "slug": "bilibili",
+  "quarter": "2024Q1",
+  "errors": [
+    "facts: raw not in quote op_profit -818,596",
+    "facts: raw not in quote op_profit -1,374,661",
+    "facts: raw not in quote adj_op_profit -512,234",
+    "facts: raw not in quote adj_op_profit -1,065,776",
+    "facts: raw not in quote pbt -763,069",
+    "facts: raw not in quote pbt -597,913",
+    "facts: raw not in quote net_profit -764,631",
+    "facts: raw not in quote net_profit -629,645",
+    "facts: raw not in quote np_attr -748,545",
+    "facts: raw not in quote np_attr -627,686",
+    "facts: raw not in quote adj_net_profit -455,882",
+    "facts: raw not in quote adj_net_profit -1,030,790"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 22399,
+      "usage": {
+        "input_tokens": 6764,
+        "output_tokens": 22766
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 27042,
+      "usage": {
+        "input_tokens": 7128,
+        "output_tokens": 28710
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

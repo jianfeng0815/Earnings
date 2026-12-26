@@ -1,0 +1,435 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Playtika_Earnings_Release
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 3851fd543b4b0bb01a78fa40f2b052bb36bd7a6bfb88ba6d6d9afca89c500eec
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Playtika_Earnings_Release
+        code: A
+        pages:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 12
+      - cat: transcript
+        stem: 2026Q3_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 55
+      input_sha256: 121a89c504c37b3d8d2f30c8993c02a294084720573e61e57750edf642b33f7a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 2
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+      input_sha256: c2bb8d4cf5cb6e8e5a427dca593a12f50964db0ab0500424bb0df3560d20cc8b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 5
+        - 8
+        - 9
+        - 10
+        - 11
+      - cat: transcript
+        stem: 2024Q1_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 72
+      input_sha256: 78bd74b228b52b65a9e462890b04587beab4470193df34d2412a9d11d5a25a2e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 3
+        - 7
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+      input_sha256: 8aff5fb738c64b04601cc08b53f33b7204aeb7fd3d9c5592ac5213fee21b2396
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 7
+        - 9
+        - 11
+        - 12
+        - 13
+      - cat: transcript
+        stem: 2024Q2_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 74
+      input_sha256: b1121c2b645735e7dba55c6ff78733c8d6c4885c31ef3f3e8ff103534bb02415
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 4
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+        - 14
+      input_sha256: 1236509d9db91f199286c47c54185001165ab3131a57b6338e17ee0f8425d975
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 8
+        - 10
+        - 12
+        - 13
+        - 14
+      - cat: transcript
+        stem: 2024Q3_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 84
+      input_sha256: 3045f8388e2979472a2d4a9aa14deb192361b8aef630bb82c473a69b6eaeec29
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Playtika_10K
+        code: A
+        pages:
+        - 6
+        - 12
+        - 14
+        - 17
+        - 18
+        - 21
+        - 22
+      input_sha256: b933fc20948f7e1755da41e268bda4ca206b1615fb6bfb1c88e334609aa6d51f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Playtika_10K
+        code: A
+        pages:
+        - 11
+        - 14
+        - 15
+        - 17
+        - 21
+      - cat: transcript
+        stem: 2024Q4_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 68
+      input_sha256: b3a4495ee074e5db907e7ff008fa0e5b0facbce09153e10be05a8b87bf293e73
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 2
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: af9468f8ecda4d2442744c6aa5cbbac67f01a7109792a129a9bd4ca8a327a538
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 6
+        - 7
+        - 10
+        - 11
+        - 12
+      - cat: transcript
+        stem: 2025Q1_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 52
+      input_sha256: 8b3af63a10aed43791c69e22ecf76c98cc07490a05500947835267e274256e7e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 3
+        - 8
+        - 9
+        - 12
+        - 13
+        - 14
+        - 15
+      input_sha256: 257e0036b879c507e5edcdff500416883a7e699103e7cc83f18d6730556ec38e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 8
+        - 12
+        - 13
+        - 14
+        - 15
+      - cat: transcript
+        stem: 2025Q2_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 78
+      input_sha256: a25bc8215595e7167ad8574f9ffb0f0c4dff4ee95f554a8767d89940d3f41074
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 4
+        - 9
+        - 10
+        - 13
+        - 14
+        - 15
+        - 16
+      input_sha256: 24812dfcf7cf525832ed381e9be5eec46d569140f9d01913a3ef6310d4d4af4b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 8
+        - 14
+        - 15
+        - 16
+        - 17
+      - cat: transcript
+        stem: 2025Q3_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 79
+      input_sha256: 8ac7b215a379a20af930dd523a9f84a7a056d3702aec931a4074c45c1740f8f0
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Playtika_10K
+        code: A
+        pages:
+        - 5
+        - 11
+        - 13
+        - 17
+        - 18
+        - 22
+        - 29
+      input_sha256: 2bde390dd60ef013f164836ff50a2e15a81f28404b665b02ad653e4bb853a674
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Playtika_10K
+        code: A
+        pages:
+        - 11
+        - 12
+        - 13
+        - 14
+        - 17
+      - cat: transcript
+        stem: 2025Q4_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 67
+      input_sha256: 2181feff52b5e05f42a61d99bc3cf5c65eb2f4fbba6b07472ea33ac77b70964b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 2
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+      input_sha256: 8d621ec34c07c66b00f52265e9b73a7e21c266b7b9653cd5a90630fc814c4e90
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 6
+        - 7
+        - 10
+        - 11
+        - 12
+      - cat: transcript
+        stem: 2026Q1_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 50
+      input_sha256: c0433d371bff5e86569f24a659af65fd868c331c51053aa997944ffdacdf7006
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 3
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+        - 14
+      input_sha256: 3b17c9a29df91e565355ccd3a132ead7b8a2ad6dd0be9a8ae9988e1603ce61d9
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Playtika_10Q
+        code: A
+        pages:
+        - 7
+        - 9
+        - 12
+        - 13
+        - 14
+      - cat: transcript
+        stem: 2026Q2_transcript_Playtika_Transcript
+        code: T
+        lines:
+        - - 7
+          - 38
+      input_sha256: 81bf86eec95fe9b0119ed1a8ffe29af145dbd22941bfb05db77879106dd6d11e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

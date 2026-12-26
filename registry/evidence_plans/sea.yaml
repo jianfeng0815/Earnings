@@ -1,0 +1,603 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sea_Material
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+        - 11
+        - 12
+        - 14
+        - 17
+        - 18
+      - cat: presentation
+        stem: 2026Q3_presentation_Sea_Third_Quarter_2026_Results_Deck
+        code: B
+        pages:
+        - 2
+        - 4
+        - 6
+        - 7
+        - 9
+        - 11
+        - 12
+        - 13
+        - 15
+        - 16
+        - 17
+        - 18
+        - 20
+        - 21
+      input_sha256: 8d59383cbcfcf8e26a4eca66cf7d093475ed4c7533f022558c45a904292baf0a
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Sea_Material
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+      - cat: presentation
+        stem: 2026Q3_presentation_Sea_Third_Quarter_2026_Results_Deck
+        code: B
+        pages:
+        - 2
+        - 4
+        - 6
+        - 7
+        - 9
+        - 13
+        - 16
+        - 17
+        - 18
+      - cat: transcript
+        stem: 2026Q3_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 20
+          - 35
+        - - 375
+          - 383
+      input_sha256: 902e5cac033b363db13324d102aa4f43330fc785fd9985cc55f65b8d490a5312
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      input_sha256: 03aa3ddf750e1c1faadf50a14fb62493c27c0b3bee09f1f8a36ea86d63caef7b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: transcript
+        stem: 2024Q1_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 41
+        - - 96
+          - 157
+      input_sha256: 1500fff09f77a5c9c9f2a027b581d7a81ce4d3984d2a93e1bc14cdf5b22fe4d1
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      input_sha256: 150b9765b6231a25eed14c453e2649132828665732a99f3572b4e5aeb742d79c
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      - cat: transcript
+        stem: 2024Q2_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 73
+      input_sha256: 7318b65349ba421cff2e810f9564d3febfc8aa66ef7da71a2d3cac3fc48b5c1e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      input_sha256: cd4cd22484c70b8130d51901e86a8dfcb6178ed046ec41d93222400497e3eda0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: transcript
+        stem: 2024Q3_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 31
+        - - 71
+          - 136
+      input_sha256: c6a5350be4e4506ef1aac1f7a7c4b51a6e0669e61eff707f39190101a832b037
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Sea_20F
+        code: A
+        pages:
+        - 7
+        - 25
+        - 26
+        - 27
+        - 47
+      - cat: earnings
+        stem: 2024Q4_earnings_Sea_SEC_6K_ex99-1
+        code: B
+        pages:
+        - 1
+        - 2
+        - 5
+      input_sha256: 96c199c8471c4cc397629625fee216ea30db92f7e2dbab4086417ec18c91fbd2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Sea_20F
+        code: A
+        pages:
+        - 14
+        - 15
+        - 16
+        - 17
+        - 19
+      - cat: transcript
+        stem: 2024Q4_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 45
+      input_sha256: 04bac8f0003e1b0fd787a447a2c014752ba4ea0c0f30f680b82f9476d4c4602e
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      input_sha256: c06b688350d72afb0dca0c25bd0c0be30b9e8096535469086f40eb5cb49a65d0
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: transcript
+        stem: 2025Q1_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 44
+      input_sha256: aa27038c73dfe9b21148ac721565714f716676890d59d88ce3038592077e5691
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      input_sha256: 499e230465361cecfe9b0d0809e4892c3a86eb30a03579486fdb9e88f4e1e8a3
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: transcript
+        stem: 2025Q2_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 49
+      input_sha256: 79f56071d328b79848afb351a3b9421cad25a7c7c849b385d37c6f278db52324
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      - cat: presentation
+        stem: 2025Q3_presentation_Sea_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 20
+        - 21
+      - cat: presentation
+        stem: 2025Q3_presentation_Sea_Presentation_2
+        code: C
+        pages:
+        - 1
+      input_sha256: 5a41af3b10d74966416bef8be3c42893255a8919be152978809e093151465af2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Sea_SEC_6K_ex99-1
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+      - cat: presentation
+        stem: 2025Q3_presentation_Sea_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+        - 9
+        - 13
+        - 16
+        - 17
+        - 18
+      - cat: presentation
+        stem: 2025Q3_presentation_Sea_Presentation_2
+        code: C
+        pages:
+        - 1
+      - cat: transcript
+        stem: 2025Q3_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 43
+      input_sha256: 96d04c076ccd88531715c173624d13e70c7db35469c8a8b6d9f86fc5a0143258
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Sea_20F
+        code: A
+        pages:
+        - 32
+        - 33
+        - 34
+      - cat: earnings
+        stem: 2025Q4_earnings_Sea_SEC_6K_ex99-1
+        code: B
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+      - cat: presentation
+        stem: 2025Q4_presentation_Sea_Presentation
+        code: C
+        pages:
+        - 19
+      input_sha256: d854822a4315dfcb7813753025eeceae9fd910a4dc66feb0e5cf4a4f28d97cfe
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Sea_20F
+        code: A
+        pages:
+        - 14
+        - 18
+        - 19
+        - 22
+        - 23
+        - 60
+      - cat: presentation
+        stem: 2025Q4_presentation_Sea_Presentation
+        code: C
+        pages:
+        - 21
+      - cat: transcript
+        stem: 2025Q4_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 39
+      input_sha256: 2206e5f77121424688cb7a1623fc04adfcdfadebfac48be77de5440368cbbea0
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Sea_First_Quarter
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 11
+        - 12
+        - 13
+        - 18
+        - 19
+      - cat: earnings
+        stem: 2026Q1_earnings_Sea_SEC_6K_ex99-1
+        code: B
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+      - cat: presentation
+        stem: 2026Q1_presentation_Sea_Presentation
+        code: C
+        pages:
+        - 4
+        - 7
+        - 9
+        - 18
+      - cat: presentation
+        stem: 2026Q1_presentation_Sea_Presentation_2
+        code: D
+        pages:
+        - 1
+      input_sha256: e9e93ba736483316224a08b1cda0e3c6ee8064d4c9fdccd1aed35dc8de0df995
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Sea_First_Quarter
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+        - 7
+        - 10
+      - cat: earnings
+        stem: 2026Q1_earnings_Sea_SEC_6K_ex99-1
+        code: B
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q1_presentation_Sea_Presentation
+        code: C
+        pages:
+        - 2
+        - 4
+        - 9
+        - 13
+        - 16
+        - 17
+        - 18
+      - cat: presentation
+        stem: 2026Q1_presentation_Sea_Presentation_2
+        code: D
+        pages:
+        - 1
+      - cat: transcript
+        stem: 2026Q1_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 47
+      input_sha256: cbfcdcf5c8f597f90bd904db15e49a54d4c2ae2e33ea91702b399bfd4b642a87
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Sea_Second_Quarter
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+        - 11
+        - 12
+        - 17
+        - 18
+      - cat: presentation
+        stem: 2026Q2_presentation_Sea_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+        - 6
+        - 7
+        - 9
+        - 11
+        - 12
+        - 13
+        - 15
+        - 16
+        - 17
+        - 18
+        - 20
+        - 21
+      - cat: presentation
+        stem: 2026Q2_presentation_Sea_Presentation_2
+        code: C
+        pages:
+        - 1
+      input_sha256: 8ab9dbd25e3571908119406dd217a6a4d7de2059e8976da5ec9f772bb36ba025
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Sea_Second_Quarter
+        code: A
+        pages:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+      - cat: presentation
+        stem: 2026Q2_presentation_Sea_Presentation
+        code: B
+        pages:
+        - 2
+        - 4
+        - 6
+        - 7
+        - 9
+        - 13
+        - 16
+        - 17
+        - 18
+      - cat: presentation
+        stem: 2026Q2_presentation_Sea_Presentation_2
+        code: C
+        pages:
+        - 1
+      - cat: transcript
+        stem: 2026Q2_transcript_Sea_Transcript
+        code: T
+        lines:
+        - - 8
+          - 48
+      input_sha256: 0806b5782edb9363d126a6d8dba63b116b494444119407fd59e1019c2b2fc397
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

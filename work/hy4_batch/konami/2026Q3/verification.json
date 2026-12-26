@@ -1,0 +1,33 @@
+{
+  "slug": "konami",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "facts: quote A6 \"Pilates Mirror,\" a machine Pilates studio featuring mirrors on the ceiling, has expanded to a total",
+    "info: gateway/usage not sealed on HY4",
+    "info: quote 6 no evidence or >80 chars"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 36038,
+      "usage": {
+        "input_tokens": 18906,
+        "output_tokens": 2086,
+        "cache_read_input_tokens": 707
+      },
+      "n": 9
+    },
+    "info": {
+      "input_chars": 34996,
+      "usage": {
+        "input_tokens": 19073,
+        "output_tokens": 6490,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

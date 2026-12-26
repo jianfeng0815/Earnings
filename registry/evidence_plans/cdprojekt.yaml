@@ -1,0 +1,830 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements
+        code: A
+        pages:
+        - 3
+        - 4
+        - 7
+        - 8
+        - 16
+        - 23
+        - 24
+        - 28
+        - 30
+        - 32
+        - 33
+        - 39
+        - 71
+        - 78
+        - 79
+      - cat: earnings
+        stem: 2026Q3_earnings_CD Projekt_Press_Release
+        code: C
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q3_presentation_CD Projekt_Presentation
+        code: D
+        pages:
+        - 4
+        - 9
+        - 13
+        - 14
+        - 15
+      input_sha256: cd4467034e45daf2d0c8711d3bf20a734eab633efeda19cb17578797444a64c2
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements
+        code: A
+        pages:
+        - 7
+        - 8
+        - 10
+        - 28
+        - 29
+        - 40
+        - 42
+        - 43
+        - 52
+        - 68
+        - 89
+      - cat: earnings
+        stem: 2026Q3_earnings_CD Projekt_Press_Release
+        code: C
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2026Q3_presentation_CD Projekt_Presentation
+        code: D
+        pages:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 10
+      - cat: transcript
+        stem: 2026Q3_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 284
+          - 299
+        - - 307
+          - 353
+        - - 361
+          - 383
+        - - 402
+          - 407
+      input_sha256: 839d81e080f8895189daa2efa0f1953677a451601e727bc65ab273c8e381d41d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 1
+        - 2
+        - 5
+        - 6
+        - 9
+        - 10
+        - 11
+        - 27
+        - 30
+        - 36
+        - 38
+        - 39
+        - 41
+        - 42
+        - 43
+        - 44
+        - 54
+        - 66
+        - 67
+        - 91
+        - 92
+        - 118
+        - 128
+        - 140
+      - cat: presentation
+        stem: 2024Q1_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 9
+        - 12
+      input_sha256: 111a50f7502091e0e72aab3148bc6c155943ffcdd9f76cff56c84f33b00e5ffe
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 1
+        - 11
+        - 19
+        - 54
+        - 55
+        - 56
+        - 57
+        - 60
+        - 61
+        - 62
+        - 63
+        - 66
+        - 69
+        - 84
+        - 85
+        - 133
+      - cat: presentation
+        stem: 2024Q1_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 12
+        - 17
+      - cat: transcript
+        stem: 2024Q1_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 158
+          - 248
+        - - 287
+          - 305
+        - - 311
+          - 346
+        - - 364
+          - 392
+        - - 414
+          - 418
+      input_sha256: 1c78a329bc586e10116b5f5e28568d9095c157ccfb5d401331966ab4aa1bef68
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact
+        code: A
+        pages:
+        - 1
+        - 3
+        - 4
+        - 7
+        - 8
+        - 20
+        - 25
+        - 26
+        - 27
+        - 28
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 51
+        - 61
+        - 62
+        - 63
+        - 64
+        - 85
+        - 91
+        - 105
+        - 106
+      - cat: presentation
+        stem: 2024Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 5
+        - 8
+      input_sha256: 4e065e70e1f93642b8d46fc51b16b33691ce37f4756238a7ed34279b13d392d3
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact
+        code: A
+        pages:
+        - 41
+        - 42
+        - 45
+        - 47
+        - 56
+        - 57
+        - 61
+        - 62
+        - 69
+        - 74
+        - 78
+        - 98
+        - 99
+        - 105
+        - 106
+      - cat: presentation
+        stem: 2024Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 8
+        - 11
+      - cat: transcript
+        stem: 2024Q2_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 153
+          - 185
+        - - 283
+          - 289
+      input_sha256: b4d1d94bec7553b17f80c69652bde49e7ff2660ec5aba63edf18f5a766003ebe
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 4
+        - 5
+        - 10
+        - 11
+        - 12
+        - 39
+        - 41
+        - 42
+        - 47
+        - 49
+        - 50
+        - 51
+        - 52
+        - 53
+        - 54
+        - 55
+        - 74
+        - 77
+        - 78
+        - 105
+        - 107
+        - 144
+      - cat: presentation
+        stem: 2024Q3_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 9
+        - 10
+        - 13
+        - 14
+      input_sha256: 1a7dfd84d9915bdf8cb7a7dc4e4a04a811c3c6b79d4227a43258a363f0fc83ab
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_CD Projekt_Consolidated_Financial_Report
+        code: A
+        pages:
+        - 10
+        - 11
+        - 19
+        - 66
+        - 67
+        - 68
+        - 69
+        - 70
+        - 71
+        - 72
+        - 73
+        - 74
+        - 76
+        - 77
+        - 104
+        - 125
+        - 170
+      - cat: presentation
+        stem: 2024Q3_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 17
+      - cat: transcript
+        stem: 2024Q3_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 186
+          - 227
+        - - 263
+          - 298
+        - - 315
+          - 330
+        - - 340
+          - 344
+      input_sha256: d1fcf857afba0d9cb4802b3296fe7fb687f28c5b6f2c0f56bd739492866c1a49
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_CD Projekt_Annual_Report
+        code: A
+        pages:
+        - 2
+      - cat: earnings
+        stem: 2024Q4_earnings_CD Projekt_Annual_Report
+        code: B
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2024Q4_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 13
+        - 18
+        - 19
+      input_sha256: d451e0c10b079eec929754b903b6b6e3c07df25720ebb69665ae1d8e272fac31
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_CD Projekt_Annual_Report
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: earnings
+        stem: 2024Q4_earnings_CD Projekt_Annual_Report
+        code: B
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2024Q4_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 8
+        - 9
+        - 19
+        - 23
+      - cat: transcript
+        stem: 2024Q4_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 265
+          - 297
+        - - 330
+          - 345
+        - - 385
+          - 400
+        - - 417
+          - 435
+      input_sha256: 541dba7d539f53767225619147321f938c239611efcae9eabec7ef991e20944d
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for
+        code: A
+        pages:
+        - 4
+        - 7
+        - 8
+        - 9
+        - 10
+        - 16
+        - 24
+        - 31
+        - 32
+        - 33
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 49
+        - 56
+        - 58
+        - 59
+        - 84
+        - 85
+        - 86
+        - 116
+        - 138
+      - cat: presentation
+        stem: 2025Q1_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 10
+        - 13
+      input_sha256: 778f0ed1ddec2e0972de31559235d7308b73215d35ad59c95b9b22b8602cf974
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for
+        code: A
+        pages:
+        - 9
+        - 49
+        - 50
+        - 51
+        - 52
+        - 53
+        - 54
+        - 56
+        - 57
+        - 60
+        - 67
+        - 78
+        - 79
+        - 84
+        - 130
+        - 138
+      - cat: presentation
+        stem: 2025Q1_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 13
+        - 17
+      input_sha256: ca7014c813f25a09a18ef6d0d96eaac47812f0efd956f2e35c26def073d0b356
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_CD Projekt_cdprojekt_Consolidated
+        code: A
+        pages:
+        - 4
+        - 6
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 22
+        - 23
+        - 25
+      - cat: presentation
+        stem: 2025Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 10
+        - 13
+      input_sha256: 0d3434239b04ab59eea2d82cf8dab05cc8153332bb85d399a636db57506443e6
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_CD Projekt_cdprojekt_Consolidated
+        code: A
+        pages:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 9
+        - 10
+        - 11
+        - 12
+        - 17
+        - 22
+        - 25
+        - 32
+      - cat: presentation
+        stem: 2025Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 13
+      - cat: transcript
+        stem: 2025Q2_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 224
+          - 239
+        - - 259
+          - 264
+      input_sha256: 6664b5ac316d82d7af00b6bae6b225553292d6b96747c342a968508d82b662be
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_CD Projekt_cdprojekt_Consolidated_extracted
+        code: A
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2025Q3_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 1
+        - 7
+        - 8
+        - 10
+        - 12
+        - 13
+        - 14
+      input_sha256: 6ccf3284b9a31cb649a1225878422819ae2af29fcba88581001dd86bbb3c1a85
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: presentation
+        stem: 2025Q3_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 12
+        - 16
+      - cat: transcript
+        stem: 2025Q3_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 207
+          - 240
+        - - 289
+          - 321
+        - - 366
+          - 371
+      input_sha256: afb63b6438d3e56f70d1ed0c32dfc4bdaf5363a8df9bce42f605d5fd49bd8638
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_CD Projekt_Annual_Report
+        code: A
+        pages:
+        - 2
+      - cat: presentation
+        stem: 2025Q4_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 20
+      input_sha256: 74edd3f1523aa0febaa7dcb474b9009da6ce36ef77069c83cf47df7f10e1512f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_CD Projekt_Annual_Report
+        code: A
+        pages:
+        - 1
+        - 2
+      - cat: presentation
+        stem: 2025Q4_presentation_CD Projekt_Presentation
+        code: B
+        pages:
+        - 14
+        - 15
+        - 20
+        - 24
+      - cat: transcript
+        stem: 2025Q4_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 249
+          - 264
+        - - 312
+          - 366
+        - - 370
+          - 388
+        - - 461
+          - 478
+      input_sha256: 37fb3896b016c86e5cd6acba04392c7513aca70fdc3c45819fcd03dba539262a
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_CD Projekt_Financial_Statements
+        code: A
+        pages:
+        - 1
+        - 7
+        - 8
+        - 10
+        - 32
+        - 38
+        - 42
+        - 43
+        - 44
+        - 51
+        - 98
+        - 110
+      - cat: earnings
+        stem: 2026Q1_earnings_CD Projekt_Financial_Statements_2
+        code: B
+        pages:
+        - 1
+        - 7
+        - 8
+        - 10
+        - 32
+        - 38
+        - 42
+        - 43
+        - 44
+        - 51
+        - 98
+        - 110
+      - cat: presentation
+        stem: 2026Q1_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 9
+        - 12
+      input_sha256: a40975aed32609aae9fedf2ba8ad03de3a29732540d0429029f1cf04c2d4dd67
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_CD Projekt_Financial_Statements
+        code: A
+        pages:
+        - 9
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 58
+        - 69
+        - 70
+        - 73
+        - 122
+        - 125
+      - cat: earnings
+        stem: 2026Q1_earnings_CD Projekt_Financial_Statements_2
+        code: B
+        pages:
+        - 9
+        - 39
+        - 40
+        - 41
+        - 58
+      - cat: presentation
+        stem: 2026Q1_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 16
+      - cat: transcript
+        stem: 2026Q1_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 207
+          - 222
+        - - 231
+          - 246
+        - - 273
+          - 289
+        - - 297
+          - 338
+      input_sha256: 3378cd82f447cc4fd8e024e7796f2143821b4f7a43c695928cab65e5e79d5d32
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_CD Projekt_cdprojekt_Consolidated
+        code: A
+        pages:
+        - 4
+        - 7
+        - 20
+        - 27
+        - 32
+        - 33
+        - 40
+        - 61
+        - 84
+        - 85
+        - 92
+        - 97
+      - cat: earnings
+        stem: 2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact
+        code: B
+        pages:
+        - 4
+        - 7
+        - 20
+        - 27
+        - 32
+        - 33
+        - 40
+        - 84
+        - 85
+        - 92
+        - 97
+      - cat: presentation
+        stem: 2026Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 16
+        - 17
+        - 20
+      input_sha256: 8d2525d281e05ff577b0c7a3f051e17315c49577145474ce0011b99c211675cf
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_CD Projekt_cdprojekt_Consolidated
+        code: A
+        pages:
+        - 43
+        - 47
+        - 57
+        - 58
+        - 61
+        - 107
+        - 109
+      - cat: earnings
+        stem: 2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact
+        code: B
+        pages:
+        - 47
+        - 57
+        - 58
+        - 61
+        - 107
+        - 109
+      - cat: presentation
+        stem: 2026Q2_presentation_CD Projekt_Presentation
+        code: C
+        pages:
+        - 9
+        - 10
+        - 12
+        - 20
+        - 24
+      - cat: transcript
+        stem: 2026Q2_transcript_CD Projekt_Transcript
+        code: T
+        lines:
+        - - 233
+          - 268
+        - - 300
+          - 315
+        - - 348
+          - 363
+        - - 391
+          - 426
+      input_sha256: dcf8d969ceacbedc92ad75e3d626f6f8f8068dbfa91792422575a9215208b532
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

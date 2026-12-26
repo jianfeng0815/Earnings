@@ -43,6 +43,17 @@ INFO_KW = [
 QA_LINE = re.compile(r"analyst|分析师|提问|question|Q\s*[:：]|質疑|질문|operator|主持人", re.I)
 MAX_PAGES = {"facts": 26, "info": 18}
 BUDGET = {"facts": 58000, "info": 46000}
+MAX_LINE_CHARS = 9000
+MAX_TRANSCRIPT_CHARS = 16000
+
+# The trial's info prompt has been proven on the delivered 11-company quality
+# bar. For new companies its deterministic version adds explicit length caps;
+# any edit creates a new hash and must be reviewed before batch use.
+def derived_info_variant_batch():
+    s = derived_info_variant()
+    return s.replace("每条不超过80字", "每条不超过80字（按字符数计，中英混排含空格与标点）；超长的只保留产品名、数字或事件与直接依据", 1)
+
+SYS_INFO_BATCH = derived_info_variant_batch()
 
 
 def score(text, kws):
@@ -72,17 +83,39 @@ def pdf_texts(slug, quarter, cats):
 def transcript_ranges(slug, quarter):
     """Bounded Q&A line windows, never the whole transcript."""
     out = []
+    lines_by_stem = {}
     for f in P.qtext(slug, quarter, "transcript"):
         lines = f.read_text(encoding="utf-8", errors="replace").splitlines()
+        lines_by_stem[f.stem] = lines
         hits = [i for i, l in enumerate(lines, 1) if QA_LINE.search(l)]
         merged = []
         for h in hits:
             a, z = max(1, h - 2), min(len(lines), h + 13)
             if merged and a <= merged[-1][1] + 3: merged[-1] = (merged[-1][0], max(merged[-1][1], z))
             else: merged.append((a, z))
-        merged = [x for x in merged if x[1] - x[0] >= 2][:8]
-        if merged: out.append({"stem": f.stem, "lines": [list(x) for x in merged]})
-    return out
+        # Keep each block bounded. A very long merged window is trimmed to the
+        # question neighbourhood rather than sending thousands of lines.
+        if merged:
+            merged = [(a, min(z, a + 90)) for a, z in merged if z - a >= 2][:8]
+            lines_chars = [sum(len(lines[i - 1]) for i in range(a, z + 1)) for a, z in merged]
+            out.append({"stem": f.stem, "lines": [list(x) for x in merged], "block_chars": lines_chars})
+    # Cap total transcript characters so compose() stays under the proven input budget.
+    keep, used = [], 0
+    for tr in out:
+        lines = lines_by_stem[tr["stem"]]
+        ls = []
+        for (a, z), c in zip(tr["lines"], tr["block_chars"]):
+            if used + c > MAX_TRANSCRIPT_CHARS:
+                # keep a bounded tail of the block instead of dropping it entirely
+                room = MAX_TRANSCRIPT_CHARS - used
+                if room < 500: break
+                c = min(c, room)
+                n = max(2, int((z - a + 1) * c / max(1, sum(len(lines[i - 1]) for i in range(a, z + 1)))))
+                z = min(z, a + n)
+                c = sum(len(lines[i - 1]) for i in range(a, z + 1))
+            ls.append([a, z]); used += c
+        if ls: keep.append({"stem": tr["stem"], "lines": ls})
+    return keep
 
 
 def make_plan(slug, quarter):
@@ -94,7 +127,7 @@ def make_plan(slug, quarter):
     report = {"slug": slug, "quarter": quarter, "fact_categories": factcats,
               "locator_only_transcript": CFG.expect(slug, "transcript") and not CFG.source_ok(slug, "transcript"),
               "documents": [{"file": d["file"].name, "pages": len(d["pages"])} for d in docs]}
-    for task, kws, cards in (("facts", FACTS_KW, False), ("info", INFO_KW, True)):
+    for task, kws, cards in (("facts", FACTS_KW, True), ("info", INFO_KW, True)):
         ranked = []
         for di, d in enumerate(docs):
             code = code_for(di)
@@ -120,10 +153,10 @@ def make_plan(slug, quarter):
         assert srcs, f"no evidence selected for {slug}/{quarter}/{task}"
         tmp = {"sources": srcs}
         inp, comp = P.compose(slug, quarter, task, tmp)
-        sysv = derived_info_variant() if (task == "info" and P.card_plan(slug, quarter)) else SYS[task]
+        sysv = P.batch_info_variant() if task == "info" else P.batch_facts_variant()
         tmp["input_sha256"] = hashlib.sha256(inp.encode()).hexdigest()
         tmp["system_sha256"] = hashlib.sha256(sysv.encode()).hexdigest()
-        if task == "info" and sysv != SYS[task]: tmp["variant"] = "tencent_info_final"
+        tmp["variant"] = "batch_info_final" if task == "info" else "batch_facts_final"
         tmp["generated_by"] = "tools/hy4_plan.py auto"
         plan["quarters"][quarter][task] = tmp
         report[task] = {"input_chars": len(inp), "blocks": len(comp["blocks"]),

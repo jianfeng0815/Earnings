@@ -1,0 +1,826 @@
+quarters:
+  2026Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Kakao_Games_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 22
+        - 30
+        - 46
+        - 53
+        - 54
+        - 57
+        - 58
+        - 61
+        - 62
+        - 63
+        - 64
+        - 77
+        - 81
+        - 89
+        - 94
+        - 98
+        - 103
+        - 104
+        - 105
+        - 106
+        - 110
+        - 111
+        - 124
+        - 127
+        - 143
+        - 149
+      input_sha256: 90ee4b5f075a0508e6657bd9bbc2b1cd25fa4616671ef8d337aca0c56d801586
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q3_earnings_Kakao_Games_DART_분기보고서_2026.09
+        code: A
+        pages:
+        - 11
+        - 20
+        - 23
+        - 24
+        - 29
+        - 31
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 54
+        - 94
+        - 104
+        - 174
+      - cat: presentation
+        stem: 2026Q3_presentation_Kakao_Games_Presentation
+        code: B
+        pages:
+        - 4
+      - cat: transcript
+        stem: 2026Q3_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 114
+          - 161
+        - - 178
+          - 193
+        - - 242
+          - 281
+        - - 306
+          - 356
+      input_sha256: a65dbece378fc3305db0151cccf95c9d0b7daa99a73ef8033abb302d535e2cdb
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03
+        code: A
+        pages:
+        - 22
+        - 25
+        - 28
+        - 29
+        - 31
+        - 36
+        - 41
+        - 50
+        - 58
+        - 71
+        - 75
+        - 76
+        - 91
+        - 92
+        - 95
+        - 104
+        - 106
+        - 113
+        - 120
+        - 123
+        - 134
+        - 138
+        - 144
+        - 145
+        - 153
+        - 165
+      input_sha256: 5de227db3cb54c9d0e1aa76f093707c86af7fbece2693c814562e7bae709fc00
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03
+        code: A
+        pages:
+        - 13
+        - 14
+        - 23
+        - 24
+        - 29
+        - 30
+        - 31
+        - 37
+        - 38
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+        - 47
+        - 48
+        - 51
+      - cat: transcript
+        stem: 2024Q1_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 8
+          - 23
+        - - 58
+          - 148
+        - - 194
+          - 212
+      input_sha256: 2e176f5136d15f5b0ce9ead709b76ceeacc19357c472efc353f48d7f9c2ba0ec
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Kakao_Games_DART_반기보고서_2024.06
+        code: A
+        pages:
+        - 21
+        - 24
+        - 27
+        - 28
+        - 30
+        - 35
+        - 36
+        - 40
+        - 42
+        - 46
+        - 49
+        - 55
+        - 57
+        - 70
+        - 74
+        - 75
+        - 94
+        - 104
+        - 111
+        - 123
+        - 139
+        - 145
+        - 152
+        - 164
+        - 165
+        - 170
+      input_sha256: 8fc214099c407162ed92e932bb07e694da5fa66a90ab7bf150de0c0efdb8c49f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q2_earnings_Kakao_Games_DART_반기보고서_2024.06
+        code: A
+        pages:
+        - 12
+        - 13
+        - 22
+        - 23
+        - 28
+        - 29
+        - 30
+        - 34
+        - 36
+        - 37
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+        - 47
+      - cat: transcript
+        stem: 2024Q2_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 42
+          - 132
+        - - 154
+          - 185
+        - - 194
+          - 248
+      input_sha256: cd5b5b0cab62bec9f58e410872c247258dba97217fd3a096c6ed1a32bcb4513b
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Kakao_Games_DART_분기보고서_2024.09
+        code: A
+        pages:
+        - 19
+        - 22
+        - 25
+        - 26
+        - 34
+        - 46
+        - 54
+        - 69
+        - 73
+        - 74
+        - 90
+        - 91
+        - 96
+        - 100
+        - 101
+        - 106
+        - 108
+        - 112
+        - 120
+        - 124
+        - 142
+        - 147
+        - 155
+        - 164
+        - 171
+        - 172
+      input_sha256: 652abff45a7051dc64c5896107a3438adf40494cc43333d03b53889fede187a9
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q3_earnings_Kakao_Games_DART_분기보고서_2024.09
+        code: A
+        pages:
+        - 6
+        - 11
+        - 12
+        - 20
+        - 21
+        - 26
+        - 27
+        - 28
+        - 32
+        - 35
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+      - cat: transcript
+        stem: 2024Q3_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 54
+          - 144
+        - - 196
+          - 252
+      input_sha256: 06491e8e3ce470f746b03a3d80ef503716c3ae9e3c3fb5ea5eedeb40064b15f5
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2024Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Kakao_Games_DART_사업보고서_2024.12
+        code: A
+        pages:
+        - 2
+        - 25
+        - 28
+        - 40
+        - 57
+        - 82
+        - 88
+        - 108
+        - 110
+        - 113
+        - 130
+        - 202
+        - 204
+        - 226
+        - 227
+        - 232
+        - 245
+        - 298
+        - 299
+        - 318
+        - 324
+        - 332
+        - 343
+        - 344
+        - 345
+        - 347
+      input_sha256: 3ff709f35527be54287e78b426adc99f51dbf9498e974fbe17f944ad6fb5b047
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2024Q4_earnings_Kakao_Games_DART_사업보고서_2024.12
+        code: A
+        pages:
+        - 16
+        - 17
+        - 24
+        - 28
+        - 29
+        - 30
+        - 41
+        - 44
+        - 45
+        - 46
+        - 47
+        - 48
+        - 49
+        - 50
+        - 78
+        - 340
+        - 341
+        - 344
+      - cat: transcript
+        stem: 2024Q4_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 42
+          - 77
+        - - 94
+          - 129
+        - - 146
+          - 177
+      input_sha256: 35104e94af4de6308c9bcb949fc11f8f20bd3504dd53a09137c02677e0c0bce9
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03
+        code: A
+        pages:
+        - 21
+        - 24
+        - 30
+        - 48
+        - 60
+        - 64
+        - 65
+        - 71
+        - 72
+        - 73
+        - 75
+        - 100
+        - 112
+        - 116
+        - 118
+        - 119
+        - 123
+        - 129
+        - 134
+        - 135
+        - 156
+        - 158
+        - 173
+        - 179
+        - 181
+        - 188
+      input_sha256: 5c30c36c70d5980a13795d01c289d9c444f9f4da691ad43f1431f6a08bb15e67
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03
+        code: A
+        pages:
+        - 12
+        - 13
+        - 20
+        - 24
+        - 25
+        - 26
+        - 31
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 59
+        - 63
+        - 71
+        - 207
+      - cat: transcript
+        stem: 2025Q1_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 44
+          - 89
+        - - 98
+          - 185
+        - - 198
+          - 224
+      input_sha256: e5482c7b653e64943449a7de43f31a61efb9d21516cc32d37334ce87de2f5018
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Kakao_Games_DART_반기보고서_2025.06
+        code: A
+        pages:
+        - 21
+        - 23
+        - 24
+        - 30
+        - 36
+        - 43
+        - 58
+        - 59
+        - 61
+        - 62
+        - 63
+        - 69
+        - 70
+        - 71
+        - 73
+        - 99
+        - 115
+        - 128
+        - 133
+        - 156
+        - 157
+        - 173
+        - 179
+        - 181
+        - 187
+        - 214
+      input_sha256: f4030d0e0bfa4ebaaa918125d56a9bad973d329f6ba0b444150711f80328041e
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q2_earnings_Kakao_Games_DART_반기보고서_2025.06
+        code: A
+        pages:
+        - 12
+        - 13
+        - 20
+        - 24
+        - 25
+        - 26
+        - 31
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 57
+        - 61
+        - 69
+        - 208
+      - cat: transcript
+        stem: 2025Q2_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 44
+          - 81
+        - - 90
+          - 129
+      input_sha256: 213600b24cda1e7770d73fc3106d2163ba5f6ef48238039557e5c21836dcc94c
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q3:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Kakao_Games_DART_분기보고서_2025.09
+        code: A
+        pages:
+        - 22
+        - 24
+        - 25
+        - 31
+        - 49
+        - 61
+        - 62
+        - 64
+        - 65
+        - 73
+        - 74
+        - 109
+        - 113
+        - 115
+        - 116
+        - 120
+        - 127
+        - 128
+        - 133
+        - 152
+        - 153
+        - 162
+        - 170
+        - 176
+        - 178
+        - 184
+      input_sha256: 06f7752072aed05310a5aa100151201220137eca30b46bf6c78ff93f00a25e6f
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q3_earnings_Kakao_Games_DART_분기보고서_2025.09
+        code: A
+        pages:
+        - 14
+        - 21
+        - 25
+        - 26
+        - 27
+        - 30
+        - 32
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 60
+        - 64
+        - 72
+        - 204
+      - cat: transcript
+        stem: 2025Q3_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 42
+          - 77
+        - - 86
+          - 136
+      input_sha256: 545850ff4efe238cd197d8b126b3e4a6a10ba68d625c0ce3e5493242e1b9c0af
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2025Q4:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Kakao_Games_DART_사업보고서_2025.12
+        code: A
+        pages:
+        - 2
+        - 25
+        - 27
+        - 31
+        - 37
+        - 54
+        - 73
+        - 74
+        - 82
+        - 93
+        - 95
+        - 110
+        - 111
+        - 149
+        - 172
+        - 194
+        - 195
+        - 203
+        - 211
+        - 254
+        - 271
+        - 277
+        - 284
+        - 292
+        - 295
+        - 297
+      input_sha256: 1ab73265a571676d8fe34a0cc91574b0e0ed9543ee22df59e19dca257e583c8b
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2025Q4_earnings_Kakao_Games_DART_사업보고서_2025.12
+        code: A
+        pages:
+        - 13
+        - 24
+        - 28
+        - 29
+        - 38
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+        - 47
+        - 70
+        - 192
+        - 269
+        - 292
+        - 295
+        - 296
+      - cat: transcript
+        stem: 2025Q4_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 8
+          - 25
+        - - 58
+          - 113
+        - - 122
+          - 186
+        - - 202
+          - 220
+      input_sha256: 5554fb9412a5d975db74bb22252adc977939902538fc344a98dd654ccb246f3f
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q1:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Kakao_Games_DART_분기보고서_2026.03
+        code: A
+        pages:
+        - 20
+        - 27
+        - 44
+        - 52
+        - 53
+        - 56
+        - 61
+        - 62
+        - 63
+        - 75
+        - 77
+        - 87
+        - 91
+        - 95
+        - 99
+        - 100
+        - 101
+        - 102
+        - 106
+        - 107
+        - 118
+        - 121
+        - 129
+        - 137
+        - 142
+        - 147
+      input_sha256: 9297386ac6a22bddd1afae4f1c9819d5d434d593158065c7b2143887ca6d1320
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q1_earnings_Kakao_Games_DART_분기보고서_2026.03
+        code: A
+        pages:
+        - 11
+        - 12
+        - 17
+        - 21
+        - 22
+        - 26
+        - 28
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 53
+        - 100
+        - 128
+        - 167
+      input_sha256: 6d97d618cb5c8e1a97b3078e0f377f0c8f3864f209849e36d844f74cd667a573
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto
+  2026Q2:
+    facts:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Kakao_Games_DART_반기보고서_2026.06
+        code: A
+        pages:
+        - 21
+        - 23
+        - 30
+        - 43
+        - 56
+        - 59
+        - 60
+        - 65
+        - 66
+        - 82
+        - 99
+        - 103
+        - 108
+        - 109
+        - 110
+        - 111
+        - 116
+        - 134
+        - 141
+        - 143
+        - 150
+        - 155
+        - 159
+        - 160
+        - 168
+      - cat: presentation
+        stem: 2026Q2_presentation_Kakao_Games_Presentation
+        code: B
+        pages:
+        - 9
+      input_sha256: bc0f2c50e11795635d5641dcf70ddd700cded35dd9549314a46059d39c842519
+      system_sha256: b4f98093f03a439537495845d61a31e03f6b555a0ddece79db2af494d0368191
+      generated_by: tools/hy4_plan.py auto
+      variant: batch_facts_final
+    info:
+      sources:
+      - cat: earnings
+        stem: 2026Q2_earnings_Kakao_Games_DART_반기보고서_2026.06
+        code: A
+        pages:
+        - 12
+        - 15
+        - 24
+        - 25
+        - 29
+        - 31
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 56
+        - 109
+        - 149
+        - 180
+      - cat: presentation
+        stem: 2026Q2_presentation_Kakao_Games_Presentation
+        code: B
+        pages:
+        - 8
+      - cat: transcript
+        stem: 2026Q2_transcript_Kakao_Games_Transcript
+        code: T
+        lines:
+        - - 18
+          - 33
+        - - 138
+          - 228
+        - - 260
+          - 340
+      input_sha256: e9d86cecbfbbd9909756b8b4a8f80f8d57a6b4c1cbdf96f2b319e9e9d5777494
+      system_sha256: 16ebb49d436adb842073f71e1ac44ab42066aa4dab54d62b8a287e926069b2f1
+      variant: batch_info_final
+      generated_by: tools/hy4_plan.py auto

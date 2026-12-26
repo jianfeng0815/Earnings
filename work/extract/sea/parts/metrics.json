@@ -1,0 +1,322 @@
+[
+  {
+    "id": "rev",
+    "label": "总营收",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A4: Total revenue  5,986,024  8,582,284  43.4%"
+  },
+  {
+    "id": "svc_rev",
+    "label": "服务收入",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Service revenue  5,468,374  7,833,693  43.3%"
+  },
+  {
+    "id": "goods_rev",
+    "label": "商品销售收入",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Sales of goods  517,650  748,591  44.6%"
+  },
+  {
+    "id": "cor",
+    "label": "营业成本合计",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A5: Total cost of revenue  3,386,670  4,646,843  37.2%"
+  },
+  {
+    "id": "gp",
+    "label": "毛利",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Gross profit  2,599,354  3,935,441  51.4%"
+  },
+  {
+    "id": "sm",
+    "label": "销售及市场费用",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Sales and marketing expenses  (1,150,299)  (1,886,748)  64.0%"
+  },
+  {
+    "id": "ga",
+    "label": "管理费用",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: General and administrative expenses  (340,027)  (425,217)  25.1%"
+  },
+  {
+    "id": "pcl",
+    "label": "信贷损失拨备",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Provision for credit losses  (373,825)  (681,519)  82.3%"
+  },
+  {
+    "id": "rd",
+    "label": "研发费用",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Research and development expenses  (286,275)  (301,675)  5.4%"
+  },
+  {
+    "id": "opex",
+    "label": "营业费用合计",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Total operating expenses  (2,123,408)  (3,271,270)  54.1%"
+  },
+  {
+    "id": "op_inc",
+    "label": "经营利润",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Operating income  475,946  664,171  39.5%"
+  },
+  {
+    "id": "nonop",
+    "label": "营业外收益净额",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Non-operating income, net  61,170  123,313  101.6%"
+  },
+  {
+    "id": "tax",
+    "label": "所得税费用",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Income tax expense  (161,096)  (280,386)  74.0%"
+  },
+  {
+    "id": "ni",
+    "label": "净利润",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Net income  374,988  502,458  34.0%"
+  },
+  {
+    "id": "adj_ebitda",
+    "label": "调整后EBITDA合计",
+    "unit": "百万美元",
+    "section": "损益",
+    "calc": null,
+    "source": "A3: Total adjusted EBITDA (1)  722,339  931,283  28.9%"
+  },
+  {
+    "id": "shopee_rev",
+    "label": "Shopee分部营收",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Total Shopee revenue  4,294,756  6,070,168  41.3%"
+  },
+  {
+    "id": "monee_rev",
+    "label": "Monee分部营收",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Monee  989,861  1,621,938  63.9%"
+  },
+  {
+    "id": "garena_rev",
+    "label": "Garena分部营收",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Garena  653,033  840,105  28.6%"
+  },
+  {
+    "id": "other_rev",
+    "label": "其他业务营收",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A17: Revenue  6,070,168  1,621,938  840,105  50,073  8,582,284"
+  },
+  {
+    "id": "shopee_op",
+    "label": "Shopee分部经营利润",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A11: Operating income (loss)  155,421  288,487  453,205  (90,371)  (142,571)  664,171"
+  },
+  {
+    "id": "monee_op",
+    "label": "Monee分部经营利润",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A11: Operating income (loss)  155,421  288,487  453,205  (90,371)  (142,571)  664,171"
+  },
+  {
+    "id": "garena_op",
+    "label": "Garena分部经营利润",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A11: Operating income (loss)  155,421  288,487  453,205  (90,371)  (142,571)  664,171"
+  },
+  {
+    "id": "shopee_ebitda",
+    "label": "Shopee调整后EBITDA",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A3: Adjusted EBITDA for Shopee (1)  186,055  269,171  44.7%"
+  },
+  {
+    "id": "monee_ebitda",
+    "label": "Monee调整后EBITDA",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A3: Adjusted EBITDA for Monee (1)  258,312  298,256  15.5%"
+  },
+  {
+    "id": "garena_ebitda",
+    "label": "Garena调整后EBITDA",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A3: Adjusted EBITDA for Garena (1)  314,029  458,161  45.9%"
+  },
+  {
+    "id": "garena_def_net",
+    "label": "Garena递延收入及相关成本变动净影响",
+    "unit": "百万美元",
+    "section": "分部",
+    "calc": null,
+    "source": "A2: The net effect of changes in deferred revenue and its related cost was US$52.0 million"
+  },
+  {
+    "id": "shopee_core_mkt",
+    "label": "Shopee核心市场收入",
+    "unit": "百万美元",
+    "section": "产品",
+    "calc": null,
+    "source": "A18: Core marketplace(1)  3,055,120  4,599,637  50.6%"
+  },
+  {
+    "id": "shopee_vas",
+    "label": "Shopee增值服务收入",
+    "unit": "百万美元",
+    "section": "产品",
+    "calc": null,
+    "source": "A18: Value-added services(2)  723,560  724,383  0.1%"
+  },
+  {
+    "id": "shopee_goods",
+    "label": "Shopee商品销售收入",
+    "unit": "百万美元",
+    "section": "产品",
+    "calc": null,
+    "source": "A18: Sales of goods(3)  516,076  746,148  44.6%"
+  },
+  {
+    "id": "gross_orders",
+    "label": "Shopee总订单量",
+    "unit": "百万单",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A1: Gross orders totaled 4.5 billion for the quarter, increasing by 25.5% year-on-year."
+  },
+  {
+    "id": "gmv",
+    "label": "Shopee GMV",
+    "unit": "百万美元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A1: GMV was US$39.7 billion for the quarter, increasing by 23.3% year-on-year."
+  },
+  {
+    "id": "bookings",
+    "label": "Garena流水(Bookings)",
+    "unit": "百万美元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A2: Bookings3 were US$890.0 million, up 5.9% year-on-year."
+  },
+  {
+    "id": "qau",
+    "label": "Garena季度活跃用户",
+    "unit": "百万",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A2: Quarterly active users were 671.7 million"
+  },
+  {
+    "id": "qpu",
+    "label": "Garena季度付费用户",
+    "unit": "百万",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A2: Quarterly paying users were 68.6 million, up 4.1% year-on-year."
+  },
+  {
+    "id": "pay_ratio",
+    "label": "Garena付费用户比例",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A2: was 10.2%, as compared to 9.8% for the third quarter of 2025."
+  },
+  {
+    "id": "abpu",
+    "label": "Garena每用户平均流水",
+    "unit": "美元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A2: Average bookings per user were US$1.33"
+  },
+  {
+    "id": "loans_os",
+    "label": "消费及中小企业贷款本金余额(表内+表外)",
+    "unit": "百万美元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B13: Loans principal outstanding reached $12.6 billion at the end of"
+  },
+  {
+    "id": "npl90",
+    "label": "逾期90天以上不良贷款率",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B13: NPL 90+ ratio1 at 1.3% at the end of 3Q26"
+  },
+  {
+    "id": "deferred_rev_cur",
+    "label": "递延收入(流动)",
+    "unit": "百万美元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A14: Deferred revenue  1,967,678  2,317,999"
+  },
+  {
+    "id": "total_liab",
+    "label": "负债合计",
+    "unit": "百万美元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A14: Total liabilities  16,722,651  19,747,135"
+  }
+]

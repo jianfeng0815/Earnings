@@ -1,0 +1,31 @@
+{
+  "slug": "nexon",
+  "quarter": "2026Q3",
+  "errors": [
+    "facts: gateway/usage not sealed on HY4",
+    "facts: prompt hash drift (usage)",
+    "info: gateway/usage not sealed on HY4"
+  ],
+  "stats": {
+    "facts": {
+      "input_chars": 58659,
+      "usage": {
+        "input_tokens": 24190,
+        "output_tokens": 6373,
+        "cache_read_input_tokens": 707
+      },
+      "n": 62
+    },
+    "info": {
+      "input_chars": 42974,
+      "usage": {
+        "input_tokens": 16443,
+        "output_tokens": 8640,
+        "cache_read_input_tokens": 1104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": false
+}

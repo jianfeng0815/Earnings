@@ -1,0 +1,28 @@
+{
+  "slug": "netease",
+  "quarter": "2026Q3",
+  "facts": 37,
+  "info": 8,
+  "metrics": 28,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_网易_Earnings_Release.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_网易_Earnings_Release.txt",
+    "2026Q3_transcript_网易_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 9437,
+      "output_tokens": 5972,
+      "cache_read_input_tokens": 707
+    },
+    "info": {
+      "input_tokens": 8300,
+      "output_tokens": 4840,
+      "cache_creation_input_tokens": 925
+    }
+  }
+}
