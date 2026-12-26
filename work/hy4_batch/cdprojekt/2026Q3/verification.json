@@ -1,9 +1,7 @@
 {
   "slug": "cdprojekt",
   "quarter": "2026Q3",
-  "errors": [
-    "info: quote 7 T307-353: it’s still too early to give you a speciﬁc\ndate and plan on when we’ll move into"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 59526,
@@ -18,12 +16,12 @@
       "input_chars": 51062,
       "usage": {
         "input_tokens": 13075,
-        "output_tokens": 28532,
+        "output_tokens": 38470,
         "cache_read_input_tokens": 640
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

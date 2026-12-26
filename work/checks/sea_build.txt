@@ -1,3 +1,31 @@
+OK  对照一致 ('rev', '2023Q1', 'Q') = 3041.104 (复核于 2024Q1)
+OK  对照一致 ('goods_rev', '2023Q1', 'Q') = 241.841 (复核于 2024Q1)
+OK  对照一致 ('cor', '2023Q1', 'Q') = 1624.414 (复核于 2024Q1)
+OK  对照一致 ('gp', '2023Q1', 'Q') = 1416.69 (复核于 2024Q1)
+OK  对照一致 ('sm', '2023Q1', 'Q') = 400.143 (复核于 2024Q1)
+OK  对照一致 ('ga', '2023Q1', 'Q') = 333.377 (复核于 2024Q1)
+OK  对照一致 ('pcl', '2023Q1', 'Q') = 177.439 (复核于 2024Q1)
+OK  对照一致 ('rd', '2023Q1', 'Q') = 320.512 (复核于 2024Q1)
+OK  对照一致 ('opex', '2023Q1', 'Q') = 1291.466 (复核于 2024Q1)
+OK  对照一致 ('op_inc', '2023Q1', 'Q') = 125.224 (复核于 2024Q1)
+OK  对照一致 ('nonop', '2023Q1', 'Q') = 22.522 (复核于 2024Q1)
+OK  对照一致 ('tax', '2023Q1', 'Q') = 61.898 (复核于 2024Q1)
+OK  对照一致 ('ni', '2023Q1', 'Q') = 87.292 (复核于 2024Q1)
+OK  对照一致 ('adj_ebitda', '2023Q1', 'Q') = 507.172 (复核于 2024Q1)
+OK  对照一致 ('shopee_rev', '2023Q1', 'Q') = 2067.071 (复核于 2024Q1)
+OK  对照一致 ('monee_rev', '2023Q1', 'Q') = 412.844 (复核于 2024Q1)
+OK  对照一致 ('garena_rev', '2023Q1', 'Q') = 539.686 (复核于 2024Q1)
+OK  对照一致 ('other_rev', '2023Q1', 'Q') = 21.503 (复核于 2024Q1)
+OK  对照一致 ('shopee_op', '2023Q1', 'Q') = 115.844 (复核于 2024Q1)
+OK  对照一致 ('monee_op', '2023Q1', 'Q') = 84.568 (复核于 2024Q1)
+OK  对照一致 ('garena_op', '2023Q1', 'Q') = 274.594 (复核于 2024Q1)
+OK  对照一致 ('shopee_ebitda', '2023Q1', 'Q') = 207.714 (复核于 2024Q1)
+OK  对照一致 ('monee_ebitda', '2023Q1', 'Q') = 98.938 (复核于 2024Q1)
+OK  对照一致 ('garena_ebitda', '2023Q1', 'Q') = 230.055 (复核于 2024Q1)
+CHK 对照不一致 ('garena_def_net', '2023Q1', 'Q'): 原报 55.003 (2023Q1_earnings_Sea_SEC_6K_ex99-1.txt p3) vs 2024Q1 报告 77.431 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  舍入差 ('shopee_goods', '2023Q1', 'Q'): 原报 241.841 vs 2024Q1 报告 241.8
+OK  对照一致 ('pay_ratio', '2023Q1', 'Q') = 7.7 (复核于 2024Q1)
+OK  舍入差 ('abpu', '2023Q1', 'Q'): 原报 0.9 vs 2024Q1 报告 0.94
 WARN 仅有对照值 ('rev', '2023Q2', 'Q') 来自 2024Q2（无本期原值）
 WARN 仅有对照值 ('goods_rev', '2023Q2', 'Q') 来自 2024Q2（无本期原值）
 WARN 仅有对照值 ('cor', '2023Q2', 'Q') 来自 2024Q2（无本期原值）
@@ -73,33 +101,236 @@ WARN 仅有对照值 ('shopee_ebitda', '2023Q4', 'Q') 来自 2024Q4（无本期�
 WARN 仅有对照值 ('shopee_goods', '2023Q4', 'Q') 来自 2024Q4（无本期原值）
 WARN 仅有对照值 ('pay_ratio', '2023Q4', 'Q') 来自 2024Q4（无本期原值）
 WARN 仅有对照值 ('abpu', '2023Q4', 'Q') 来自 2024Q4（无本期原值）
-WARN 仅有对照值 ('rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
+OK  对照一致 ('rev', '2024Q1', 'Q') = 3734.329 (复核于 2025Q1)
 WARN 仅有对照值 ('svc_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('goods_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('cor', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('gp', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('sm', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('ga', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('pcl', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('rd', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('opex', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('op_inc', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('nonop', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('tax', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('ni', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('adj_ebitda', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('shopee_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('monee_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('garena_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('other_rev', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('shopee_op', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('monee_op', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('garena_op', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('shopee_ebitda', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('monee_ebitda', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('garena_ebitda', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('garena_def_net', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('shopee_goods', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('pay_ratio', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 仅有对照值 ('abpu', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
-WARN 无价格数据
+OK  对照一致 ('goods_rev', '2024Q1', 'Q') = 326.19 (复核于 2025Q1)
+OK  对照一致 ('cor', '2024Q1', 'Q') = 2180.579 (复核于 2025Q1)
+OK  对照一致 ('gp', '2024Q1', 'Q') = 1553.75 (复核于 2025Q1)
+CHK 对照不一致 ('sm', '2024Q1', 'Q'): 原报 769.635 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -769.635 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('ga', '2024Q1', 'Q'): 原报 290.854 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -290.854 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('pcl', '2024Q1', 'Q'): 原报 161.767 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -161.767 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('rd', '2024Q1', 'Q'): 原报 304.379 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -304.379 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('opex', '2024Q1', 'Q'): 原报 1482.658 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -1482.658 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('op_inc', '2024Q1', 'Q') = 71.092 (复核于 2025Q1)
+CHK 对照不一致 ('nonop', '2024Q1', 'Q'): 原报 17.541 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -17.541 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('tax', '2024Q1', 'Q'): 原报 78.76 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -78.76 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('ni', '2024Q1', 'Q'): 原报 23.0 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -23.0 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('adj_ebitda', '2024Q1', 'Q') = 401.149 (复核于 2025Q1)
+OK  对照一致 ('shopee_rev', '2024Q1', 'Q') = 2747.768 (复核于 2025Q1)
+OK  对照一致 ('monee_rev', '2024Q1', 'Q') = 499.364 (复核于 2025Q1)
+OK  对照一致 ('garena_rev', '2024Q1', 'Q') = 458.119 (复核于 2025Q1)
+OK  对照一致 ('other_rev', '2024Q1', 'Q') = 29.078 (复核于 2025Q1)
+CHK 对照不一致 ('shopee_op', '2024Q1', 'Q'): 原报 97.335 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p3) vs 2025Q1 报告 -97.335 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p4)
+OK  对照一致 ('monee_op', '2024Q1', 'Q') = 134.443 (复核于 2025Q1)
+OK  对照一致 ('garena_op', '2024Q1', 'Q') = 236.198 (复核于 2025Q1)
+CHK 对照不一致 ('shopee_ebitda', '2024Q1', 'Q'): 原报 21.7 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 -21.7 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('monee_ebitda', '2024Q1', 'Q') = 148.658 (复核于 2025Q1)
+OK  对照一致 ('garena_ebitda', '2024Q1', 'Q') = 292.208 (复核于 2025Q1)
+CHK 对照不一致 ('garena_def_net', '2024Q1', 'Q'): 原报 54.029 (2024Q1_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q1 报告 46.701 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p3)
+OK  舍入差 ('shopee_goods', '2024Q1', 'Q'): 原报 326.2 vs 2025Q1 报告 326.19
+OK  对照一致 ('pay_ratio', '2024Q1', 'Q') = 8.2 (复核于 2025Q1)
+OK  对照一致 ('abpu', '2024Q1', 'Q') = 0.86 (复核于 2025Q1)
+OK  对照一致 ('rev', '2024Q2', 'Q') = 3806.868 (复核于 2025Q2)
+WARN 仅有对照值 ('svc_rev', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+OK  对照一致 ('goods_rev', '2024Q2', 'Q') = 342.592 (复核于 2025Q2)
+CHK 对照不一致 ('cor', '2024Q2', 'Q'): 原报 -2222.051 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q2 报告 2222.051 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p2)
+OK  对照一致 ('gp', '2024Q2', 'Q') = 1584.817 (复核于 2025Q2)
+CHK 对照不一致 ('sm', '2024Q2', 'Q'): 原报 -774.768 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q2 报告 774.768 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('ga', '2024Q2', 'Q'): 原报 -303.838 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q2 报告 303.838 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('pcl', '2024Q2', 'Q'): 原报 -167.415 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p2) vs 2025Q2 报告 167.415 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('rd', '2024Q2', 'Q'): 原报 -298.465 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p2) vs 2025Q2 报告 298.465 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('opex', '2024Q2', 'Q'): 原报 -1501.923 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p2) vs 2025Q2 报告 1501.923 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('op_inc', '2024Q2', 'Q') = 82.894 (复核于 2025Q2)
+OK  对照一致 ('nonop', '2024Q2', 'Q') = 56.414 (复核于 2025Q2)
+CHK 对照不一致 ('tax', '2024Q2', 'Q'): 原报 -60.612 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p2) vs 2025Q2 报告 60.612 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('ni', '2024Q2', 'Q') = 79.911 (复核于 2025Q2)
+OK  对照一致 ('adj_ebitda', '2024Q2', 'Q') = 448.473 (复核于 2025Q2)
+OK  对照一致 ('shopee_rev', '2024Q2', 'Q') = 2821.269 (复核于 2025Q2)
+OK  对照一致 ('monee_rev', '2024Q2', 'Q') = 519.338 (复核于 2025Q2)
+OK  对照一致 ('garena_rev', '2024Q2', 'Q') = 435.559 (复核于 2025Q2)
+OK  对照一致 ('other_rev', '2024Q2', 'Q') = 30.702 (复核于 2025Q2)
+CHK 对照不一致 ('shopee_op', '2024Q2', 'Q'): 原报 -84.762 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p3) vs 2025Q2 报告 84.762 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p4)
+OK  对照一致 ('monee_op', '2024Q2', 'Q') = 151.261 (复核于 2025Q2)
+OK  对照一致 ('garena_op', '2024Q2', 'Q') = 210.078 (复核于 2025Q2)
+CHK 对照不一致 ('shopee_ebitda', '2024Q2', 'Q'): 原报 -9.18 (2024Q2_earnings_Sea_SEC_6K_ex99-1.txt p3) vs 2025Q2 报告 9.18 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('monee_ebitda', '2024Q2', 'Q') = 164.678 (复核于 2025Q2)
+OK  对照一致 ('garena_ebitda', '2024Q2', 'Q') = 302.8 (复核于 2025Q2)
+OK  对照一致 ('garena_def_net', '2024Q2', 'Q') = 86.546 (复核于 2025Q2)
+OK  对照一致 ('shopee_goods', '2024Q2', 'Q') = 342.592 (复核于 2025Q2)
+OK  对照一致 ('pay_ratio', '2024Q2', 'Q') = 8.1 (复核于 2025Q2)
+OK  对照一致 ('abpu', '2024Q2', 'Q') = 0.83 (复核于 2025Q2)
+OK  对照一致 ('rev', '2024Q3', 'Q') = 4328.233 (复核于 2025Q3)
+WARN 仅有对照值 ('svc_rev', '2024Q3', 'Q') 来自 2025Q3（无本期原值）
+OK  对照一致 ('goods_rev', '2024Q3', 'Q') = 418.024 (复核于 2025Q3)
+OK  对照一致 ('cor', '2024Q3', 'Q') = 2467.172 (复核于 2025Q3)
+OK  对照一致 ('gp', '2024Q3', 'Q') = 1861.061 (复核于 2025Q3)
+OK  对照一致 ('sm', '2024Q3', 'Q') = 878.557 (复核于 2025Q3)
+OK  对照一致 ('ga', '2024Q3', 'Q') = 306.755 (复核于 2025Q3)
+OK  对照一致 ('pcl', '2024Q3', 'Q') = 211.991 (复核于 2025Q3)
+OK  对照一致 ('rd', '2024Q3', 'Q') = 301.99 (复核于 2025Q3)
+OK  对照一致 ('opex', '2024Q3', 'Q') = 1658.646 (复核于 2025Q3)
+OK  对照一致 ('op_inc', '2024Q3', 'Q') = 202.415 (复核于 2025Q3)
+OK  对照一致 ('nonop', '2024Q3', 'Q') = 49.536 (复核于 2025Q3)
+OK  对照一致 ('tax', '2024Q3', 'Q') = 92.598 (复核于 2025Q3)
+OK  对照一致 ('ni', '2024Q3', 'Q') = 153.324 (复核于 2025Q3)
+OK  对照一致 ('adj_ebitda', '2024Q3', 'Q') = 521.337 (复核于 2025Q3)
+OK  对照一致 ('shopee_rev', '2024Q3', 'Q') = 3183.558 (复核于 2025Q3)
+OK  对照一致 ('monee_rev', '2024Q3', 'Q') = 615.711 (复核于 2025Q3)
+OK  对照一致 ('garena_rev', '2024Q3', 'Q') = 497.847 (复核于 2025Q3)
+OK  对照一致 ('other_rev', '2024Q3', 'Q') = 31.117 (复核于 2025Q3)
+OK  对照一致 ('shopee_op', '2024Q3', 'Q') = 36.818 (复核于 2025Q3)
+OK  对照一致 ('monee_op', '2024Q3', 'Q') = 173.942 (复核于 2025Q3)
+OK  对照一致 ('garena_op', '2024Q3', 'Q') = 262.402 (复核于 2025Q3)
+OK  对照一致 ('shopee_ebitda', '2024Q3', 'Q') = 34.446 (复核于 2025Q3)
+OK  对照一致 ('monee_ebitda', '2024Q3', 'Q') = 187.927 (复核于 2025Q3)
+OK  对照一致 ('garena_ebitda', '2024Q3', 'Q') = 314.428 (复核于 2025Q3)
+WARN 仅有对照值 ('garena_def_net', '2024Q3', 'Q') 来自 2025Q3（无本期原值）
+OK  对照一致 ('shopee_goods', '2024Q3', 'Q') = 418.024 (复核于 2025Q3)
+OK  对照一致 ('gross_orders', '2024Q3', 'Q') = 2800.0 (复核于 2025Q3)
+OK  对照一致 ('gmv', '2024Q3', 'Q') = 25100.0 (复核于 2025Q3)
+OK  对照一致 ('bookings', '2024Q3', 'Q') = 556.5 (复核于 2025Q3)
+OK  对照一致 ('qau', '2024Q3', 'Q') = 628.5 (复核于 2025Q3)
+OK  对照一致 ('qpu', '2024Q3', 'Q') = 50.2 (复核于 2025Q3)
+OK  对照一致 ('pay_ratio', '2024Q3', 'Q') = 8.0 (复核于 2025Q3)
+OK  对照一致 ('abpu', '2024Q3', 'Q') = 0.89 (复核于 2025Q3)
+OK  对照一致 ('loans_os', '2024Q3', 'Q') = 4600.0 (复核于 2025Q3)
+OK  对照一致 ('npl90', '2024Q3', 'Q') = 1.2 (复核于 2025Q3)
+OK  对照一致 ('rev', '2024Q4', 'Q') = 4950.436 (复核于 2025Q4)
+WARN 仅有对照值 ('svc_rev', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+OK  对照一致 ('goods_rev', '2024Q4', 'Q') = 471.797 (复核于 2025Q4)
+OK  对照一致 ('cor', '2024Q4', 'Q') = 2744.976 (复核于 2025Q4)
+OK  对照一致 ('gp', '2024Q4', 'Q') = 2205.46 (复核于 2025Q4)
+CHK 对照不一致 ('sm', '2024Q4', 'Q'): 原报 1049.726 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -1049.726 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('ga', '2024Q4', 'Q'): 原报 366.259 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -366.259 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('pcl', '2024Q4', 'Q'): 原报 235.764 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -235.764 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('rd', '2024Q4', 'Q'): 原报 301.216 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -301.216 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+CHK 对照不一致 ('opex', '2024Q4', 'Q'): 原报 1899.709 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -1899.709 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('op_inc', '2024Q4', 'Q') = 305.751 (复核于 2025Q4)
+OK  对照一致 ('nonop', '2024Q4', 'Q') = 28.222 (复核于 2025Q4)
+CHK 对照不一致 ('tax', '2024Q4', 'Q'): 原报 89.198 (2024Q4_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2025Q4 报告 -89.198 (2025Q4_earnings_Sea_SEC_6K_ex99-1.txt p1)
+OK  对照一致 ('ni', '2024Q4', 'Q') = 237.592 (复核于 2025Q4)
+OK  舍入差 ('adj_ebitda', '2024Q4', 'Q'): 原报 590.9 vs 2025Q4 报告 590.921
+OK  舍入差 ('shopee_rev', '2024Q4', 'Q'): 原报 3700.0 vs 2025Q4 报告 3662.636
+OK  舍入差 ('monee_rev', '2024Q4', 'Q'): 原报 733.3 vs 2025Q4 报告 733.326
+OK  舍入差 ('garena_rev', '2024Q4', 'Q'): 原报 519.1 vs 2025Q4 报告 519.064
+WARN 仅有对照值 ('other_rev', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+WARN 仅有对照值 ('shopee_op', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+WARN 仅有对照值 ('monee_op', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+WARN 仅有对照值 ('garena_op', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+OK  舍入差 ('shopee_ebitda', '2024Q4', 'Q'): 原报 152.2 vs 2025Q4 报告 152.209
+OK  舍入差 ('monee_ebitda', '2024Q4', 'Q'): 原报 211.0 vs 2025Q4 报告 210.979
+OK  舍入差 ('garena_ebitda', '2024Q4', 'Q'): 原报 289.7 vs 2025Q4 报告 289.73
+WARN 仅有对照值 ('garena_def_net', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+OK  对照一致 ('shopee_goods', '2024Q4', 'Q') = 471.797 (复核于 2025Q4)
+OK  对照一致 ('pay_ratio', '2024Q4', 'Q') = 8.2 (复核于 2025Q4)
+OK  对照一致 ('abpu', '2024Q4', 'Q') = 0.88 (复核于 2025Q4)
+WARN 仅有对照值 ('deferred_rev_cur', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+WARN 仅有对照值 ('total_liab', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
+OK  对照一致 ('rev', '2025Q1', 'Q') = 4841.1 (复核于 2026Q1)
+OK  对照一致 ('svc_rev', '2025Q1', 'Q') = 4434.537 (复核于 2026Q1)
+OK  对照一致 ('goods_rev', '2025Q1', 'Q') = 406.563 (复核于 2026Q1)
+CHK 对照不一致 ('cor', '2025Q1', 'Q'): 原报 2604.907 (2025Q1_earnings_Sea_SEC_6K_ex99-1.txt p2) vs 2026Q1 报告 -2604.907 (2026Q1_earnings_Sea_First_Quarter.txt p13)
+OK  对照一致 ('gp', '2025Q1', 'Q') = 2236.193 (复核于 2026Q1)
+OK  对照一致 ('sm', '2025Q1', 'Q') = -929.699 (复核于 2026Q1)
+OK  对照一致 ('ga', '2025Q1', 'Q') = -307.189 (复核于 2026Q1)
+OK  对照一致 ('pcl', '2025Q1', 'Q') = -281.944 (复核于 2026Q1)
+OK  对照一致 ('rd', '2025Q1', 'Q') = -295.858 (复核于 2026Q1)
+OK  对照一致 ('opex', '2025Q1', 'Q') = -1779.789 (复核于 2026Q1)
+OK  对照一致 ('op_inc', '2025Q1', 'Q') = 456.404 (复核于 2026Q1)
+OK  对照一致 ('nonop', '2025Q1', 'Q') = 89.208 (复核于 2026Q1)
+OK  对照一致 ('tax', '2025Q1', 'Q') = -136.315 (复核于 2026Q1)
+OK  对照一致 ('ni', '2025Q1', 'Q') = 410.825 (复核于 2026Q1)
+OK  对照一致 ('adj_ebitda', '2025Q1', 'Q') = 946.509 (复核于 2026Q1)
+OK  对照一致 ('shopee_rev', '2025Q1', 'Q') = 3524.186 (复核于 2026Q1)
+OK  对照一致 ('monee_rev', '2025Q1', 'Q') = 787.117 (复核于 2026Q1)
+OK  对照一致 ('garena_rev', '2025Q1', 'Q') = 495.589 (复核于 2026Q1)
+OK  对照一致 ('other_rev', '2025Q1', 'Q') = 34.208 (复核于 2026Q1)
+OK  对照一致 ('shopee_op', '2025Q1', 'Q') = 195.002 (复核于 2026Q1)
+OK  对照一致 ('monee_op', '2025Q1', 'Q') = 228.612 (复核于 2026Q1)
+OK  对照一致 ('garena_op', '2025Q1', 'Q') = 220.031 (复核于 2026Q1)
+OK  对照一致 ('shopee_ebitda', '2025Q1', 'Q') = 264.417 (复核于 2026Q1)
+OK  对照一致 ('monee_ebitda', '2025Q1', 'Q') = 241.439 (复核于 2026Q1)
+OK  对照一致 ('garena_ebitda', '2025Q1', 'Q') = 458.206 (复核于 2026Q1)
+WARN 仅有对照值 ('garena_def_net', '2025Q1', 'Q') 来自 2026Q1（无本期原值）
+OK  对照一致 ('shopee_goods', '2025Q1', 'Q') = 406.563 (复核于 2026Q1)
+OK  对照一致 ('gross_orders', '2025Q1', 'Q') = 3100.0 (复核于 2026Q1)
+OK  对照一致 ('gmv', '2025Q1', 'Q') = 28600.0 (复核于 2026Q1)
+OK  对照一致 ('bookings', '2025Q1', 'Q') = 775.4 (复核于 2026Q1)
+OK  对照一致 ('qau', '2025Q1', 'Q') = 661.8 (复核于 2026Q1)
+OK  对照一致 ('qpu', '2025Q1', 'Q') = 64.6 (复核于 2026Q1)
+OK  对照一致 ('pay_ratio', '2025Q1', 'Q') = 9.8 (复核于 2026Q1)
+OK  对照一致 ('abpu', '2025Q1', 'Q') = 1.17 (复核于 2026Q1)
+OK  对照一致 ('loans_os', '2025Q1', 'Q') = 5800.0 (复核于 2026Q1)
+OK  对照一致 ('rev', '2025Q2', 'Q') = 5259.477 (复核于 2026Q2)
+OK  对照一致 ('svc_rev', '2025Q2', 'Q') = 4798.913 (复核于 2026Q2)
+OK  对照一致 ('goods_rev', '2025Q2', 'Q') = 460.564 (复核于 2026Q2)
+OK  对照一致 ('cor', '2025Q2', 'Q') = 2849.667 (复核于 2026Q2)
+OK  对照一致 ('gp', '2025Q2', 'Q') = 2409.81 (复核于 2026Q2)
+CHK 对照不一致 ('sm', '2025Q2', 'Q'): 原报 1009.495 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -1009.495 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+CHK 对照不一致 ('ga', '2025Q2', 'Q'): 原报 323.342 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -323.342 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+CHK 对照不一致 ('pcl', '2025Q2', 'Q'): 原报 323.729 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -323.729 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+CHK 对照不一致 ('rd', '2025Q2', 'Q'): 原报 297.428 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -297.428 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+CHK 对照不一致 ('opex', '2025Q2', 'Q'): 原报 1922.091 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -1922.091 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+OK  对照一致 ('op_inc', '2025Q2', 'Q') = 487.719 (复核于 2026Q2)
+OK  对照一致 ('nonop', '2025Q2', 'Q') = 83.299 (复核于 2026Q2)
+CHK 对照不一致 ('tax', '2025Q2', 'Q'): 原报 144.056 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 -144.056 (2026Q2_earnings_Sea_Second_Quarter.txt p3)
+OK  对照一致 ('ni', '2025Q2', 'Q') = 414.204 (复核于 2026Q2)
+OK  对照一致 ('adj_ebitda', '2025Q2', 'Q') = 829.244 (复核于 2026Q2)
+OK  对照一致 ('shopee_rev', '2025Q2', 'Q') = 3771.076 (复核于 2026Q2)
+OK  对照一致 ('monee_rev', '2025Q2', 'Q') = 882.808 (复核于 2026Q2)
+OK  对照一致 ('garena_rev', '2025Q2', 'Q') = 559.118 (复核于 2026Q2)
+OK  对照一致 ('other_rev', '2025Q2', 'Q') = 46.475 (复核于 2026Q2)
+OK  对照一致 ('shopee_op', '2025Q2', 'Q') = 154.851 (复核于 2026Q2)
+OK  对照一致 ('monee_op', '2025Q2', 'Q') = 243.115 (复核于 2026Q2)
+OK  对照一致 ('garena_op', '2025Q2', 'Q') = 275.465 (复核于 2026Q2)
+OK  对照一致 ('shopee_ebitda', '2025Q2', 'Q') = 227.694 (复核于 2026Q2)
+OK  对照一致 ('monee_ebitda', '2025Q2', 'Q') = 255.263 (复核于 2026Q2)
+OK  对照一致 ('garena_ebitda', '2025Q2', 'Q') = 368.19 (复核于 2026Q2)
+WARN 仅有对照值 ('garena_def_net', '2025Q2', 'Q') 来自 2026Q2（无本期原值）
+OK  舍入差 ('shopee_core_mkt', '2025Q2', 'Q'): 原报 2600.0 vs 2026Q2 报告 2569.07
+OK  舍入差 ('shopee_vas', '2025Q2', 'Q'): 原报 743.0 vs 2026Q2 报告 743.085
+CHK 对照不一致 ('shopee_goods', '2025Q2', 'Q'): 原报 460.564 (2025Q2_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q2 报告 458.921 (2026Q2_earnings_Sea_Second_Quarter.txt p18)
+OK  对照一致 ('gross_orders', '2025Q2', 'Q') = 3300.0 (复核于 2026Q2)
+OK  对照一致 ('gmv', '2025Q2', 'Q') = 29800.0 (复核于 2026Q2)
+OK  对照一致 ('bookings', '2025Q2', 'Q') = 661.3 (复核于 2026Q2)
+OK  对照一致 ('qau', '2025Q2', 'Q') = 664.8 (复核于 2026Q2)
+OK  对照一致 ('qpu', '2025Q2', 'Q') = 61.8 (复核于 2026Q2)
+OK  对照一致 ('pay_ratio', '2025Q2', 'Q') = 9.3 (复核于 2026Q2)
+OK  对照一致 ('abpu', '2025Q2', 'Q') = 0.99 (复核于 2026Q2)
+OK  对照一致 ('loans_os', '2025Q2', 'Q') = 6900.0 (复核于 2026Q2)
+OK  对照一致 ('rev', '2025Q3', 'Q') = 5986.024 (复核于 2026Q3)
+OK  对照一致 ('svc_rev', '2025Q3', 'Q') = 5468.374 (复核于 2026Q3)
+OK  对照一致 ('goods_rev', '2025Q3', 'Q') = 517.65 (复核于 2026Q3)
+OK  对照一致 ('cor', '2025Q3', 'Q') = 3386.67 (复核于 2026Q3)
+OK  对照一致 ('gp', '2025Q3', 'Q') = 2599.354 (复核于 2026Q3)
+CHK 对照不一致 ('sm', '2025Q3', 'Q'): 原报 1150.299 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -1150.299 (2026Q3_earnings_Sea_Material.txt p3)
+CHK 对照不一致 ('ga', '2025Q3', 'Q'): 原报 340.027 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -340.027 (2026Q3_earnings_Sea_Material.txt p3)
+CHK 对照不一致 ('pcl', '2025Q3', 'Q'): 原报 373.825 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -373.825 (2026Q3_earnings_Sea_Material.txt p3)
+CHK 对照不一致 ('rd', '2025Q3', 'Q'): 原报 286.275 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -286.275 (2026Q3_earnings_Sea_Material.txt p3)
+CHK 对照不一致 ('opex', '2025Q3', 'Q'): 原报 2123.408 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -2123.408 (2026Q3_earnings_Sea_Material.txt p3)
+OK  对照一致 ('op_inc', '2025Q3', 'Q') = 475.946 (复核于 2026Q3)
+OK  对照一致 ('nonop', '2025Q3', 'Q') = 61.17 (复核于 2026Q3)
+CHK 对照不一致 ('tax', '2025Q3', 'Q'): 原报 161.096 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 -161.096 (2026Q3_earnings_Sea_Material.txt p3)
+OK  对照一致 ('ni', '2025Q3', 'Q') = 374.988 (复核于 2026Q3)
+CHK 对照不一致 ('adj_ebitda', '2025Q3', 'Q'): 原报 874.254 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 722.339 (2026Q3_earnings_Sea_Material.txt p3)
+OK  对照一致 ('shopee_rev', '2025Q3', 'Q') = 4294.756 (复核于 2026Q3)
+OK  对照一致 ('monee_rev', '2025Q3', 'Q') = 989.861 (复核于 2026Q3)
+OK  对照一致 ('garena_rev', '2025Q3', 'Q') = 653.033 (复核于 2026Q3)
+OK  对照一致 ('other_rev', '2025Q3', 'Q') = 48.374 (复核于 2026Q3)
+OK  对照一致 ('shopee_op', '2025Q3', 'Q') = 110.117 (复核于 2026Q3)
+OK  对照一致 ('monee_op', '2025Q3', 'Q') = 248.177 (复核于 2026Q3)
+OK  对照一致 ('garena_op', '2025Q3', 'Q') = 309.811 (复核于 2026Q3)
+OK  对照一致 ('shopee_ebitda', '2025Q3', 'Q') = 186.055 (复核于 2026Q3)
+OK  对照一致 ('monee_ebitda', '2025Q3', 'Q') = 258.312 (复核于 2026Q3)
+CHK 对照不一致 ('garena_ebitda', '2025Q3', 'Q'): 原报 465.944 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 314.029 (2026Q3_earnings_Sea_Material.txt p3)
+OK  对照一致 ('garena_def_net', '2025Q3', 'Q') = 151.915 (复核于 2026Q3)
+OK  舍入差 ('shopee_core_mkt', '2025Q3', 'Q'): 原报 3100.0 vs 2026Q3 报告 3055.12
+OK  舍入差 ('shopee_vas', '2025Q3', 'Q'): 原报 723.6 vs 2026Q3 报告 723.56
+CHK 对照不一致 ('shopee_goods', '2025Q3', 'Q'): 原报 517.65 (2025Q3_earnings_Sea_SEC_6K_ex99-1.txt p1) vs 2026Q3 报告 516.076 (2026Q3_earnings_Sea_Material.txt p18)
+OK  对照一致 ('bookings', '2025Q3', 'Q') = 840.7 (复核于 2026Q3)
+OK  对照一致 ('qau', '2025Q3', 'Q') = 670.8 (复核于 2026Q3)
+OK  对照一致 ('pay_ratio', '2025Q3', 'Q') = 9.8 (复核于 2026Q3)
+OK  对照一致 ('abpu', '2025Q3', 'Q') = 1.25 (复核于 2026Q3)
+OK  对照一致 ('loans_os', '2025Q3', 'Q') = 7900.0 (复核于 2026Q3)
+OK  对照一致 ('npl90', '2025Q3', 'Q') = 1.1 (复核于 2026Q3)
+WARN 无股本数据，未计算市值

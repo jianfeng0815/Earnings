@@ -1,148 +1,401 @@
 {
-  "pending": 28,
-  "done": 20,
+  "pending": 56,
+  "done": 56,
   "states": {
-    "ok": 19,
-    "gate_failed": 1
+    "ok": 54,
+    "gate_failed": 2
   },
   "results": [
     {
-      "slug": "century",
-      "quarter": "2026Q3",
-      "task": "info",
+      "slug": "gbits",
+      "quarter": "2025Q3",
+      "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "century",
-      "quarter": "2026Q3",
-      "task": "facts",
+      "quarter": "2025Q3",
+      "task": "info",
       "state": "ok",
-      "attempt": 0
+      "attempt": 1
     },
     {
       "slug": "gbits",
-      "quarter": "2026Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "gbits",
-      "quarter": "2026Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "perfect",
-      "quarter": "2026Q3",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2026Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "bilibili",
-      "quarter": "2026Q3",
+      "quarter": "2025Q3",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "perfect",
-      "quarter": "2026Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 2
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2026Q3",
+      "quarter": "2025Q3",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "bandai",
-      "quarter": "2026Q3",
+      "slug": "perfect",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q3",
       "task": "facts",
       "state": "gate_failed",
       "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "square",
-      "quarter": "2026Q3",
+      "slug": "bilibili",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q3",
       "task": "facts",
       "state": "ok",
-      "attempt": 1
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
     },
     {
       "slug": "square",
-      "quarter": "2026Q3",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q3",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "segasammy",
-      "quarter": "2026Q3",
+      "quarter": "2025Q3",
       "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q3",
+      "task": "info",
       "state": "ok",
       "attempt": 1
     },
     {
       "slug": "segasammy",
-      "quarter": "2026Q3",
+      "quarter": "2025Q3",
       "task": "info",
       "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "ncsoft",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "gate_failed",
+      "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "ncsoft",
-      "quarter": "2026Q3",
+      "slug": "sea",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q3",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q3",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "century",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gbits",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "perfect",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "bandai",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "square",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 1
+    },
+    {
+      "slug": "segasammy",
+      "quarter": "2025Q4",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
       "slug": "ncsoft",
-      "quarter": "2026Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2026Q3",
+      "quarter": "2025Q4",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "sea",
-      "quarter": "2026Q3",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "netmarble",
-      "quarter": "2026Q3",
+      "slug": "ncsoft",
+      "quarter": "2025Q4",
       "task": "info",
       "state": "ok",
-      "attempt": 1
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "netmarble",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
     },
     {
       "slug": "sea",
-      "quarter": "2026Q3",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "sea",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "cdprojekt",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "shiftup",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "kakaogames",
+      "quarter": "2025Q4",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "dena",
+      "quarter": "2025Q4",
       "task": "info",
       "state": "ok",
       "attempt": 0

@@ -45,3 +45,44 @@ DONE capcom_2025Q3_info {'usage': {'input_tokens': 10049, 'output_tokens': 26995
 DONE cyberagent_2025Q3_info {'usage': {'input_tokens': 16276, 'output_tokens': 23696, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 8}
 DONE dena_2025Q3_info {'usage': {'input_tokens': 6576, 'output_tokens': 33595, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
 [17/272] dena 2025Q3 info ok 
+DONE embracer_2025Q3_info {'usage': {'input_tokens': 15590, 'output_tokens': 33088}, 'quote_failures': 0, 'items': 8}
+[18/272] embracer 2025Q3 info ok 
+DONE cyberagent_2025Q3_info {'usage': {'input_tokens': 16276, 'output_tokens': 31002, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 8}
+[19/272] cyberagent 2025Q3 info gate_failed gate_failed
+DONE embracer_2025Q3_facts {'usage': {'input_tokens': 17710, 'output_tokens': 45905, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 56}
+[20/272] embracer 2025Q3 facts ok 
+DONE giant_2025Q3_facts {'usage': {'input_tokens': 7987, 'output_tokens': 31391, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 42}
+[21/272] giant 2025Q3 facts ok 
+DONE giant_2025Q3_info {'usage': {'input_tokens': 3260, 'output_tokens': 12484, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 2}
+[22/272] giant 2025Q3 info ok 
+DONE kaiying_2025Q3_info {'usage': {'input_tokens': 3243, 'output_tokens': 12881, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 2}
+[23/272] kaiying 2025Q3 info ok 
+DONE gungho_2025Q3_info {'usage': {'input_tokens': 5902, 'output_tokens': 33001, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[24/272] gungho 2025Q3 info ok 
+DONE kaiying_2025Q3_facts {'usage': {'input_tokens': 8260, 'output_tokens': 33483, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 52}
+[25/272] kaiying 2025Q3 facts ok 
+DONE kakaogames_2025Q3_info {'usage': {'input_tokens': 18559, 'output_tokens': 30799, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[26/272] kakaogames 2025Q3 info ok 
+DONE koeitecmo_2025Q3_facts {'usage': {'input_tokens': 13901, 'output_tokens': 27112, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 66}
+[27/272] koeitecmo 2025Q3 facts ok 
+DONE koeitecmo_2025Q3_info {'usage': {'input_tokens': 9651, 'output_tokens': 26653, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[28/272] koeitecmo 2025Q3 info ok 
+DONE konami_2025Q3_facts {'usage': {'input_tokens': 13826, 'output_tokens': 30544, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 36}
+[29/272] konami 2025Q3 facts ok 
+DONE konami_2025Q3_info {'usage': {'input_tokens': 9476, 'output_tokens': 31165, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[30/272] konami 2025Q3 info ok 
+DONE mixi_2025Q3_facts {'usage': {'input_tokens': 12911, 'output_tokens': 35919, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 45}
+[31/272] mixi 2025Q3 facts ok 
+DONE mixi_2025Q3_info {'usage': {'input_tokens': 7505, 'output_tokens': 27979, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[32/272] mixi 2025Q3 info ok 
+DONE neowiz_2025Q3_info {'usage': {'input_tokens': 17440, 'output_tokens': 20945, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+[33/272] neowiz 2025Q3 info ok 
+DONE neowiz_2025Q3_facts {'usage': {'input_tokens': 22903, 'output_tokens': 44228, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 42}
+[34/272] neowiz 2025Q3 facts ok 
+DONE nexon_2025Q3_facts {'usage': {'input_tokens': 15513, 'output_tokens': 33485, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 36}
+[35/272] nexon 2025Q3 facts ok 
+DONE paradox_2025Q3_facts {'usage': {'input_tokens': 11062, 'output_tokens': 27458, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 61}
+[36/272] paradox 2025Q3 facts ok 
+DONE nexon_2025Q3_info {'usage': {'input_tokens': 8356, 'output_tokens': 34854, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 8}
+DONE gungho_2025Q3_facts {'usage': {'input_tokens': 6973, 'output_tokens': 60747, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 55}
+[37/272] gungho 2025Q3 facts gate_failed gate_failed

@@ -9,30 +9,6 @@
       "quote": "Sales revenue  355 021  435 308  80 287  23%"
     },
     {
-      "m": "rev_witcher",
-      "period": "prior",
-      "raw": "65499",
-      "factor": 0.001,
-      "src": "C16",
-      "quote": "– Witcher IP - own projects  65 499  71 726  6 227  10%"
-    },
-    {
-      "m": "rev_cyberpunk",
-      "period": "prior",
-      "raw": "279933",
-      "factor": 0.001,
-      "src": "C16",
-      "quote": "– Cyberpunk IP - own projects  279 933  268 598  -11 335  -4%"
-    },
-    {
-      "m": "rev_ip_licensing",
-      "period": "prior",
-      "raw": "9375",
-      "factor": 0.001,
-      "src": "C16",
-      "quote": "– Revenues from IP licensing  9 375  94 817  85 442  911%"
-    },
-    {
       "m": "cogs",
       "period": "prior",
       "raw": "37996",
@@ -85,8 +61,16 @@
       "period": "prior",
       "raw": "9088",
       "factor": 0.001,
-      "src": "B7",
+      "src": "A7",
       "quote": "Other ope\nrating income\n4\n12\n980\n9 088"
+    },
+    {
+      "m": "other_op_exp",
+      "period": "prior",
+      "raw": "4753",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Other op\nerati\nng exp\nenses\n4\n6 900\n4\n753"
     },
     {
       "m": "ebit",
@@ -95,6 +79,30 @@
       "factor": 0.001,
       "src": "C16",
       "quote": "EBIT  166 208  245 339  79 131  48%"
+    },
+    {
+      "m": "fin_inc",
+      "period": "prior",
+      "raw": "75026",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance incom\ne\n5\n42\n531\n75\n0\n26"
+    },
+    {
+      "m": "fin_cost",
+      "period": "prior",
+      "raw": "39371",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance costs\n5\n13\n258\n39\n371"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "201863",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Profit before ta\nx\n274\n612\n201\n863"
     },
     {
       "m": "tax",
@@ -115,38 +123,71 @@
     {
       "m": "np_disc",
       "period": "prior",
-      "raw": "(879)",
+      "raw": "-879",
       "factor": 0.001,
-      "src": "B7",
+      "src": "A7",
       "quote": "Net loss on discon\ntinued op\nerations\n7\n-\n(879\n)"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "raw": "180748",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Net profit\n249\n107\n180\n748"
+    },
+    {
+      "m": "rev_witcher",
+      "period": "prior",
+      "raw": "65499",
+      "factor": 0.001,
+      "src": "C16",
+      "quote": "– Witcher IP - own projects  65 499  71 726  6 227  10%"
+    },
+    {
+      "m": "rev_cyberpunk",
+      "period": "prior",
+      "raw": "279933",
+      "factor": 0.001,
+      "src": "C16",
+      "quote": "– Cyberpunk IP - own projects  279 933  268 598  -11 335  -4%"
+    },
+    {
+      "m": "rev_ip_licensing",
+      "period": "prior",
+      "raw": "9375",
+      "factor": 0.001,
+      "src": "C16",
+      "quote": "– Revenues from IP licensing  9 375  94 817  85 442  911%"
+    },
+    {
+      "m": "rev_box",
+      "period": "prior",
+      "raw": "34581",
+      "factor": 0.001,
+      "src": "A32",
+      "quote": "Games\n–\nbox\nissues\n27\n993\n34\n581"
+    },
+    {
+      "m": "rev_digital",
+      "period": "prior",
+      "raw": "311060",
+      "factor": 0.001,
+      "src": "A32",
+      "quote": "Games\n–\ndigital\nissues\n312\n473\n311\n060"
+    },
+    {
+      "m": "rev_channel_other",
+      "period": "prior",
+      "raw": "9380",
+      "factor": 0.001,
+      "src": "A32",
+      "quote": "Other revenue\n94\n842\n9\n380"
     }
   ],
   "missing": [
-    "rev",
     "rev_products",
     "rev_goods",
-    "cogs",
-    "gross_profit",
-    "opex",
-    "selling_exp",
-    "admin_exp",
-    "research_cost",
-    "other_op_inc",
-    "other_op_exp",
-    "ebit",
-    "fin_inc",
-    "fin_cost",
-    "pbt",
-    "tax",
-    "np_cont",
-    "np_disc",
-    "np",
-    "rev_witcher",
-    "rev_cyberpunk",
-    "rev_ip_licensing",
-    "rev_box",
-    "rev_digital",
-    "rev_channel_other",
     "w3_steam_ccu",
     "cp2077_steam_ccu",
     "cp2077_units",

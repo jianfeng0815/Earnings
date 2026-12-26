@@ -1,7 +1,7 @@
 {
   "slug": "square",
   "quarter": "2026Q3",
-  "facts": 66,
+  "facts": 39,
   "info": 8,
   "metrics": 41,
   "auto_metrics": false,
@@ -9,7 +9,8 @@
   "fact_files": [
     "2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice.txt",
     "2026Q3_earnings_Square Enix_Financial_Results.txt",
-    "2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides.txt"
+    "2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides.txt",
+    "2026Q3_presentation_Square Enix_Medium-Term_Plan_Progress_Report.txt"
   ],
   "info_files": [
     "2026Q3_earnings_Square Enix_2QFY27_Press_Release.txt",
@@ -21,7 +22,7 @@
   "usage": {
     "facts": {
       "input_tokens": 10430,
-      "output_tokens": 34732,
+      "output_tokens": 40228,
       "cache_read_input_tokens": 512
     },
     "info": {

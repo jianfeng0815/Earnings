@@ -62,7 +62,7 @@
       "raw": "12,982",
       "factor": 1,
       "src": "A10",
-      "quote": " Total income taxes  12,982  15,365"
+      "quote": "  Total income taxes  12,982  15,365"
     },
     {
       "m": "ni_parent",
@@ -181,70 +181,52 @@
       "period": "current",
       "raw": "423,370",
       "factor": 1,
-      "src": "A8",
-      "quote": "  Total assets  416,160  423,370"
+      "src": "A6",
+      "quote": "As a result, Total assets were ¥423,370 million, an increase of ¥7,209 million compared to March 31, 2025."
     },
     {
       "m": "current_assets",
       "period": "current",
       "raw": "356,854",
       "factor": 1,
-      "src": "A8",
-      "quote": "  Total current assets  344,515  356,854"
+      "src": "A6",
+      "quote": "As of December 31, 2025, Total current assets were ¥356,854 million, an increase of ¥12,339 million"
     },
     {
       "m": "current_liab",
       "period": "current",
       "raw": "66,429",
       "factor": 1,
-      "src": "A9",
-      "quote": "  Total current liabilities  67,360  66,429"
+      "src": "A6",
+      "quote": "As of December 31, 2025, Total current liabilities were ¥66,429 million"
     },
     {
       "m": "total_liab",
       "period": "current",
       "raw": "81,134",
       "factor": 1,
-      "src": "A9",
-      "quote": "  Total liabilities  79,792  81,134"
+      "src": "A6",
+      "quote": "As a result, Total liabilities were ¥81,134 million, an increase of ¥1,342 million compared to March 31, 2025."
     },
     {
       "m": "net_assets",
       "period": "current",
       "raw": "342,235",
       "factor": 1,
-      "src": "A9",
-      "quote": "  Total net assets  336,368  342,235"
+      "src": "A6",
+      "quote": "As of December 31, 2025, net assets were ¥342,235 million"
     },
     {
       "m": "equity_ratio",
       "period": "current",
-      "raw": "80.7％",
+      "raw": "80.7",
       "factor": 1,
       "src": "A6",
       "quote": "As a result, the consolidated equity ratio stood at 80.7％ (80.7％ as of March 31, 2025)."
     }
   ],
   "missing": [
-    "rev",
-    "cogs",
-    "gross_profit",
-    "sga",
-    "op_income",
     "op_margin",
-    "ordinary_income",
-    "pbt",
-    "income_tax",
-    "ni_parent",
-    "seg_de_rev",
-    "seg_de_op",
-    "seg_am_rev",
-    "seg_am_op",
-    "seg_pub_rev",
-    "seg_pub_op",
-    "seg_md_rev",
-    "seg_md_op",
-    "seg_adj_op",
     "sub_hd_rev",
     "sub_hd_op",
     "sub_mmo_rev",

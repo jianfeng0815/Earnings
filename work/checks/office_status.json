@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 18:01",
+ "generated_at": "2026-12-26 18:06",
  "total": 397,
  "companies": 35,
  "quarters": [
@@ -26,16 +26,17 @@
  },
  "stages": {
   "0": 31,
-  "1": 89,
-  "2": 8,
-  "3": 14,
+  "1": 85,
+  "2": 12,
+  "3": 13,
   "4": 88,
-  "5": 167
+  "5": 168
  },
  "blockers": {
   "待转 parts": 88,
-  "门禁未过": 16,
-  "取证计划缺口": 31
+  "门禁未过": 15,
+  "取证计划缺口": 31,
+  "封存答案缺一路": 2
  },
  "by_quarter": {
   "2023Q1": {
@@ -83,8 +84,8 @@
   },
   "2025Q3": {
    "0": 4,
-   "1": 15,
-   "2": 2,
+   "1": 11,
+   "2": 6,
    "5": 14
   },
   "2025Q4": {
@@ -106,8 +107,8 @@
   "2026Q3": {
    "0": 4,
    "1": 8,
-   "3": 9,
-   "5": 14
+   "3": 8,
+   "5": 15
   }
  },
  "recent_15min": {
@@ -120,8 +121,11 @@
    "century",
    "cyberagent",
    "dena",
+   "embracer",
    "gbits",
+   "giant",
    "gungho",
+   "kaiying",
    "kakaogames",
    "ncsoft",
    "netmarble",
@@ -134,43 +138,44 @@
    "wemade"
   ],
   "quarters": {
-   "2025Q3": 8,
-   "2025Q4": 9,
+   "2025Q3": 11,
+   "2025Q4": 10,
    "2026Q2": 14,
-   "2026Q3": 14,
-   "2026Q1": 7,
+   "2026Q3": 11,
+   "2026Q1": 6,
    "2023Q1": 2,
    "2025Q2": 11
   }
  },
  "active": [
   "segasammy · 2026Q2",
-  "cdprojekt · 2026Q3",
+  "gungho · 2025Q3",
+  "kaiying · 2025Q3",
   "cdprojekt · 2025Q2",
-  "capcom · 2025Q3",
-  "cyberagent · 2025Q3",
-  "wemade · 2025Q2"
+  "giant · 2025Q3",
+  "embracer · 2025Q3",
+  "cyberagent · 2025Q3"
  ],
  "logs": {
   "tier2_extract_q1q2_26.log": {
-   "done": 37,
+   "done": 41,
    "total": 56,
-   "idle_min": 2.0
+   "idle_min": 0.4
   },
   "tier2_extract_q3q4.log": {
-   "done": 38,
+   "done": 41,
    "total": 56,
-   "idle_min": 1.1
+   "idle_min": 1.7
   },
   "tier2_2026Q3_extract.log": {
-   "done": 22,
+   "done": 24,
    "total": 28,
-   "idle_min": 1.5
+   "idle_min": 0.6
   },
   "extract_run.log": {
-   "done": 17,
+   "done": 24,
    "total": 272,
-   "idle_min": 1.0
+   "idle_min": 0.3
   }
  },
  "company_stages": {
@@ -188,8 +193,8 @@
    "5": 1
   },
   "cdprojekt": {
-   "3": 2,
-   "5": 10
+   "3": 1,
+   "5": 11
   },
   "century": {
    "5": 12
@@ -209,7 +214,8 @@
    "5": 12
   },
   "embracer": {
-   "1": 4,
+   "1": 3,
+   "2": 1,
    "3": 2,
    "4": 4,
    "5": 1
@@ -218,14 +224,15 @@
    "5": 12
   },
   "giant": {
-   "1": 4,
+   "1": 3,
+   "2": 1,
    "3": 1,
    "4": 5,
    "5": 1
   },
   "gungho": {
-   "1": 4,
-   "2": 4,
+   "1": 3,
+   "2": 5,
    "3": 1,
    "4": 2
   },
@@ -234,7 +241,8 @@
    "1": 5
   },
   "kaiying": {
-   "1": 4,
+   "1": 3,
+   "2": 1,
    "3": 1,
    "4": 5,
    "5": 1
@@ -371,7 +379,7 @@
     "待转 parts"
    ],
    "mtime": 1798276943.9675274,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "nexon",
@@ -405,7 +413,7 @@
     "待转 parts"
    ],
    "mtime": 1798276963.9624445,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "nexon",
@@ -439,7 +447,7 @@
     "待转 parts"
    ],
    "mtime": 1798276980.6956296,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "nexon",
@@ -473,7 +481,7 @@
     "待转 parts"
    ],
    "mtime": 1798277009.1319263,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "nexon",
@@ -507,7 +515,7 @@
     "待转 parts"
    ],
    "mtime": 1798277053.6560798,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "nexon",
@@ -541,7 +549,7 @@
     "待转 parts"
    ],
    "mtime": 1798277088.3574207,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "nexon",
@@ -659,7 +667,7 @@
     "门禁未过"
    ],
    "mtime": 1798277106.5442336,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "capcom",
@@ -691,7 +699,7 @@
    },
    "blockers": [],
    "mtime": 1798276922.308184,
-   "age_min": 40
+   "age_min": 44
   },
   {
    "slug": "capcom",
@@ -725,7 +733,7 @@
     "待转 parts"
    ],
    "mtime": 1798276952.190446,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "capcom",
@@ -759,7 +767,7 @@
     "待转 parts"
    ],
    "mtime": 1798276971.9321184,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "capcom",
@@ -793,7 +801,7 @@
     "待转 parts"
    ],
    "mtime": 1798276988.072185,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "capcom",
@@ -827,7 +835,7 @@
     "待转 parts"
    ],
    "mtime": 1798277025.6224425,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "capcom",
@@ -861,7 +869,7 @@
     "待转 parts"
    ],
    "mtime": 1798277070.4407985,
-   "age_min": 37
+   "age_min": 42
   },
   {
    "slug": "capcom",
@@ -893,7 +901,7 @@
    },
    "blockers": [],
    "mtime": 1798279170.174531,
-   "age_min": 2
+   "age_min": 7
   },
   {
    "slug": "capcom",
@@ -990,7 +998,7 @@
     "门禁未过"
    ],
    "mtime": 1798277093.591478,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "xindong",
@@ -1265,7 +1273,7 @@
    },
    "blockers": [],
    "mtime": 1798277206.9489193,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "century",
@@ -1297,7 +1305,7 @@
    },
    "blockers": [],
    "mtime": 1798277207.2972548,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "century",
@@ -1329,7 +1337,7 @@
    },
    "blockers": [],
    "mtime": 1798277209.644213,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "century",
@@ -1361,7 +1369,7 @@
    },
    "blockers": [],
    "mtime": 1798277542.2556965,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "century",
@@ -1393,7 +1401,7 @@
    },
    "blockers": [],
    "mtime": 1798277557.3253367,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "century",
@@ -1425,7 +1433,7 @@
    },
    "blockers": [],
    "mtime": 1798277213.84872,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "century",
@@ -1457,7 +1465,7 @@
    },
    "blockers": [],
    "mtime": 1798277215.4141562,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "century",
@@ -1489,7 +1497,7 @@
    },
    "blockers": [],
    "mtime": 1798277556.1133437,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "century",
@@ -1521,7 +1529,7 @@
    },
    "blockers": [],
    "mtime": 1798278662.3207881,
-   "age_min": 11
+   "age_min": 15
   },
   {
    "slug": "century",
@@ -1553,7 +1561,7 @@
    },
    "blockers": [],
    "mtime": 1798277911.5760188,
-   "age_min": 23
+   "age_min": 28
   },
   {
    "slug": "century",
@@ -1584,8 +1592,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278564.7254453,
-   "age_min": 12
+   "mtime": 1798279375.2276218,
+   "age_min": 3
   },
   {
    "slug": "century",
@@ -1616,8 +1624,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278425.8785443,
-   "age_min": 15
+   "mtime": 1798279441.997168,
+   "age_min": 2
   },
   {
    "slug": "gbits",
@@ -1649,7 +1657,7 @@
    },
    "blockers": [],
    "mtime": 1798277215.8853178,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1681,7 +1689,7 @@
    },
    "blockers": [],
    "mtime": 1798277216.2425594,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1713,7 +1721,7 @@
    },
    "blockers": [],
    "mtime": 1798277217.551048,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1745,7 +1753,7 @@
    },
    "blockers": [],
    "mtime": 1798277542.0267115,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "gbits",
@@ -1777,7 +1785,7 @@
    },
    "blockers": [],
    "mtime": 1798277557.1495066,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "gbits",
@@ -1809,7 +1817,7 @@
    },
    "blockers": [],
    "mtime": 1798277219.879376,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1841,7 +1849,7 @@
    },
    "blockers": [],
    "mtime": 1798277221.152238,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1873,7 +1881,7 @@
    },
    "blockers": [],
    "mtime": 1798277221.4436927,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "gbits",
@@ -1905,7 +1913,7 @@
    },
    "blockers": [],
    "mtime": 1798278800.5378387,
-   "age_min": 8
+   "age_min": 13
   },
   {
    "slug": "gbits",
@@ -1937,7 +1945,7 @@
    },
    "blockers": [],
    "mtime": 1798279227.691645,
-   "age_min": 1
+   "age_min": 6
   },
   {
    "slug": "gbits",
@@ -1968,8 +1976,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278863.2257981,
-   "age_min": 7
+   "mtime": 1798279422.605265,
+   "age_min": 2
   },
   {
    "slug": "gbits",
@@ -2001,7 +2009,7 @@
    },
    "blockers": [],
    "mtime": 1798278452.5038848,
-   "age_min": 14
+   "age_min": 19
   },
   {
    "slug": "perfect",
@@ -2033,7 +2041,7 @@
    },
    "blockers": [],
    "mtime": 1798278831.1658812,
-   "age_min": 8
+   "age_min": 12
   },
   {
    "slug": "perfect",
@@ -2065,7 +2073,7 @@
    },
    "blockers": [],
    "mtime": 1798277222.3437855,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "perfect",
@@ -2097,7 +2105,7 @@
    },
    "blockers": [],
    "mtime": 1798277223.4493878,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "perfect",
@@ -2129,7 +2137,7 @@
    },
    "blockers": [],
    "mtime": 1798277542.5348256,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "perfect",
@@ -2161,7 +2169,7 @@
    },
    "blockers": [],
    "mtime": 1798277559.0113168,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "perfect",
@@ -2193,7 +2201,7 @@
    },
    "blockers": [],
    "mtime": 1798277226.9328508,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "perfect",
@@ -2225,7 +2233,7 @@
    },
    "blockers": [],
    "mtime": 1798278949.7955568,
-   "age_min": 6
+   "age_min": 10
   },
   {
    "slug": "perfect",
@@ -2257,7 +2265,7 @@
    },
    "blockers": [],
    "mtime": 1798277229.1225688,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "perfect",
@@ -2289,7 +2297,7 @@
    },
    "blockers": [],
    "mtime": 1798279083.91309,
-   "age_min": 4
+   "age_min": 8
   },
   {
    "slug": "perfect",
@@ -2321,7 +2329,7 @@
    },
    "blockers": [],
    "mtime": 1798279260.1964912,
-   "age_min": 1
+   "age_min": 5
   },
   {
    "slug": "perfect",
@@ -2353,7 +2361,7 @@
    },
    "blockers": [],
    "mtime": 1798278860.7966015,
-   "age_min": 7
+   "age_min": 12
   },
   {
    "slug": "perfect",
@@ -2385,7 +2393,7 @@
    },
    "blockers": [],
    "mtime": 1798279052.065457,
-   "age_min": 4
+   "age_min": 9
   },
   {
    "slug": "bilibili",
@@ -2417,7 +2425,7 @@
    },
    "blockers": [],
    "mtime": 1798278851.4907978,
-   "age_min": 8
+   "age_min": 12
   },
   {
    "slug": "bilibili",
@@ -2449,7 +2457,7 @@
    },
    "blockers": [],
    "mtime": 1798277229.2540922,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bilibili",
@@ -2481,7 +2489,7 @@
    },
    "blockers": [],
    "mtime": 1798277229.336594,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bilibili",
@@ -2513,7 +2521,7 @@
    },
    "blockers": [],
    "mtime": 1798277543.1673286,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "bilibili",
@@ -2545,7 +2553,7 @@
    },
    "blockers": [],
    "mtime": 1798277559.0087254,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "bilibili",
@@ -2577,7 +2585,7 @@
    },
    "blockers": [],
    "mtime": 1798277229.6684396,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bilibili",
@@ -2609,7 +2617,7 @@
    },
    "blockers": [],
    "mtime": 1798277229.9055004,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bilibili",
@@ -2641,7 +2649,7 @@
    },
    "blockers": [],
    "mtime": 1798277361.421502,
-   "age_min": 32
+   "age_min": 37
   },
   {
    "slug": "bilibili",
@@ -2673,7 +2681,7 @@
    },
    "blockers": [],
    "mtime": 1798279161.3508606,
-   "age_min": 2
+   "age_min": 7
   },
   {
    "slug": "bilibili",
@@ -2705,7 +2713,7 @@
    },
    "blockers": [],
    "mtime": 1798279286.088068,
-   "age_min": 0
+   "age_min": 5
   },
   {
    "slug": "bilibili",
@@ -2736,8 +2744,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279050.0792704,
-   "age_min": 4
+   "mtime": 1798279457.3455532,
+   "age_min": 2
   },
   {
    "slug": "bilibili",
@@ -2768,8 +2776,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278510.8621733,
-   "age_min": 13
+   "mtime": 1798279465.714177,
+   "age_min": 2
   },
   {
    "slug": "bandai",
@@ -2801,7 +2809,7 @@
    },
    "blockers": [],
    "mtime": 1798277230.6706438,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bandai",
@@ -2833,7 +2841,7 @@
    },
    "blockers": [],
    "mtime": 1798277234.5487566,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bandai",
@@ -2865,7 +2873,7 @@
    },
    "blockers": [],
    "mtime": 1798277235.1917913,
-   "age_min": 35
+   "age_min": 39
   },
   {
    "slug": "bandai",
@@ -2897,7 +2905,7 @@
    },
    "blockers": [],
    "mtime": 1798277544.0349822,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "bandai",
@@ -2929,7 +2937,7 @@
    },
    "blockers": [],
    "mtime": 1798277559.622573,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "bandai",
@@ -2961,7 +2969,7 @@
    },
    "blockers": [],
    "mtime": 1798277240.857717,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "bandai",
@@ -2993,7 +3001,7 @@
    },
    "blockers": [],
    "mtime": 1798277241.5013857,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "bandai",
@@ -3025,7 +3033,7 @@
    },
    "blockers": [],
    "mtime": 1798277585.9178612,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "bandai",
@@ -3056,8 +3064,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279243.9012983,
-   "age_min": 1
+   "mtime": 1798279324.4089932,
+   "age_min": 4
   },
   {
    "slug": "bandai",
@@ -3088,8 +3096,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798277990.892924,
-   "age_min": 22
+   "mtime": 1798279346.0323882,
+   "age_min": 4
   },
   {
    "slug": "bandai",
@@ -3120,8 +3128,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279185.164979,
-   "age_min": 2
+   "mtime": 1798279325.7163942,
+   "age_min": 4
   },
   {
    "slug": "bandai",
@@ -3153,7 +3161,7 @@
    },
    "blockers": [],
    "mtime": 1798278512.1061792,
-   "age_min": 13
+   "age_min": 18
   },
   {
    "slug": "square",
@@ -3185,7 +3193,7 @@
    },
    "blockers": [],
    "mtime": 1798277242.698141,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "square",
@@ -3217,7 +3225,7 @@
    },
    "blockers": [],
    "mtime": 1798277245.5575655,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "square",
@@ -3249,7 +3257,7 @@
    },
    "blockers": [],
    "mtime": 1798277245.9391732,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "square",
@@ -3281,7 +3289,7 @@
    },
    "blockers": [],
    "mtime": 1798277544.379459,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "square",
@@ -3313,7 +3321,7 @@
    },
    "blockers": [],
    "mtime": 1798277560.6164625,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "square",
@@ -3345,7 +3353,7 @@
    },
    "blockers": [],
    "mtime": 1798277248.7317107,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "square",
@@ -3377,7 +3385,7 @@
    },
    "blockers": [],
    "mtime": 1798277502.5833693,
-   "age_min": 30
+   "age_min": 34
   },
   {
    "slug": "square",
@@ -3409,7 +3417,7 @@
    },
    "blockers": [],
    "mtime": 1798277567.1477897,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "square",
@@ -3440,8 +3448,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278080.2616036,
-   "age_min": 20
+   "mtime": 1798279465.1853442,
+   "age_min": 2
   },
   {
    "slug": "square",
@@ -3473,7 +3481,7 @@
    },
    "blockers": [],
    "mtime": 1798277971.7486925,
-   "age_min": 22
+   "age_min": 27
   },
   {
    "slug": "square",
@@ -3504,8 +3512,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279248.8650382,
-   "age_min": 1
+   "mtime": 1798279478.9436798,
+   "age_min": 2
   },
   {
    "slug": "square",
@@ -3536,8 +3544,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278532.3928325,
-   "age_min": 13
+   "mtime": 1798279491.9492748,
+   "age_min": 1
   },
   {
    "slug": "segasammy",
@@ -3569,7 +3577,7 @@
    },
    "blockers": [],
    "mtime": 1798277249.8475878,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "segasammy",
@@ -3601,7 +3609,7 @@
    },
    "blockers": [],
    "mtime": 1798277250.933997,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "segasammy",
@@ -3633,7 +3641,7 @@
    },
    "blockers": [],
    "mtime": 1798277251.522509,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "segasammy",
@@ -3665,7 +3673,7 @@
    },
    "blockers": [],
    "mtime": 1798277544.6708572,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "segasammy",
@@ -3697,7 +3705,7 @@
    },
    "blockers": [],
    "mtime": 1798277560.64416,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "segasammy",
@@ -3729,7 +3737,7 @@
    },
    "blockers": [],
    "mtime": 1798277257.6711423,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "segasammy",
@@ -3761,7 +3769,7 @@
    },
    "blockers": [],
    "mtime": 1798279112.3641617,
-   "age_min": 3
+   "age_min": 8
   },
   {
    "slug": "segasammy",
@@ -3793,7 +3801,7 @@
    },
    "blockers": [],
    "mtime": 1798279122.1049008,
-   "age_min": 3
+   "age_min": 7
   },
   {
    "slug": "segasammy",
@@ -3824,8 +3832,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798277906.1569345,
-   "age_min": 23
+   "mtime": 1798279393.356353,
+   "age_min": 3
   },
   {
    "slug": "segasammy",
@@ -3857,7 +3865,7 @@
    },
    "blockers": [],
    "mtime": 1798277976.2384949,
-   "age_min": 22
+   "age_min": 27
   },
   {
    "slug": "segasammy",
@@ -3890,7 +3898,7 @@
    "blockers": [
     "门禁未过"
    ],
-   "mtime": 1798279279.8300326,
+   "mtime": 1798279545.8471723,
    "age_min": 0
   },
   {
@@ -3922,8 +3930,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278546.1552658,
-   "age_min": 13
+   "mtime": 1798279468.5633008,
+   "age_min": 2
   },
   {
    "slug": "ncsoft",
@@ -3955,7 +3963,7 @@
    },
    "blockers": [],
    "mtime": 1798277257.8758917,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "ncsoft",
@@ -3987,7 +3995,7 @@
    },
    "blockers": [],
    "mtime": 1798277258.0597837,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "ncsoft",
@@ -4019,7 +4027,7 @@
    },
    "blockers": [],
    "mtime": 1798277544.633724,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "ncsoft",
@@ -4051,7 +4059,7 @@
    },
    "blockers": [],
    "mtime": 1798277560.6226225,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "ncsoft",
@@ -4083,7 +4091,7 @@
    },
    "blockers": [],
    "mtime": 1798277258.6512358,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "ncsoft",
@@ -4115,7 +4123,7 @@
    },
    "blockers": [],
    "mtime": 1798278961.2864885,
-   "age_min": 6
+   "age_min": 10
   },
   {
    "slug": "ncsoft",
@@ -4147,7 +4155,7 @@
    },
    "blockers": [],
    "mtime": 1798278132.7181098,
-   "age_min": 20
+   "age_min": 24
   },
   {
    "slug": "ncsoft",
@@ -4178,8 +4186,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279292.5581374,
-   "age_min": 0
+   "mtime": 1798279341.485582,
+   "age_min": 4
   },
   {
    "slug": "ncsoft",
@@ -4211,7 +4219,7 @@
    },
    "blockers": [],
    "mtime": 1798277975.3757336,
-   "age_min": 22
+   "age_min": 27
   },
   {
    "slug": "ncsoft",
@@ -4242,8 +4250,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278629.0862336,
-   "age_min": 11
+   "mtime": 1798279526.663416,
+   "age_min": 1
   },
   {
    "slug": "ncsoft",
@@ -4275,7 +4283,7 @@
    },
    "blockers": [],
    "mtime": 1798278586.3706133,
-   "age_min": 12
+   "age_min": 16
   },
   {
    "slug": "netmarble",
@@ -4307,7 +4315,7 @@
    },
    "blockers": [],
    "mtime": 1798277258.9799395,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "netmarble",
@@ -4339,7 +4347,7 @@
    },
    "blockers": [],
    "mtime": 1798277259.1297438,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "netmarble",
@@ -4371,7 +4379,7 @@
    },
    "blockers": [],
    "mtime": 1798277259.2965655,
-   "age_min": 34
+   "age_min": 39
   },
   {
    "slug": "netmarble",
@@ -4403,7 +4411,7 @@
    },
    "blockers": [],
    "mtime": 1798277544.8379576,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "netmarble",
@@ -4435,7 +4443,7 @@
    },
    "blockers": [],
    "mtime": 1798277561.1612308,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "netmarble",
@@ -4467,7 +4475,7 @@
    },
    "blockers": [],
    "mtime": 1798277259.5844765,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "netmarble",
@@ -4499,7 +4507,7 @@
    },
    "blockers": [],
    "mtime": 1798278969.1693027,
-   "age_min": 6
+   "age_min": 10
   },
   {
    "slug": "netmarble",
@@ -4531,7 +4539,7 @@
    },
    "blockers": [],
    "mtime": 1798279083.3409247,
-   "age_min": 4
+   "age_min": 8
   },
   {
    "slug": "netmarble",
@@ -4563,7 +4571,7 @@
    },
    "blockers": [],
    "mtime": 1798278181.0752501,
-   "age_min": 19
+   "age_min": 23
   },
   {
    "slug": "netmarble",
@@ -4595,7 +4603,7 @@
    },
    "blockers": [],
    "mtime": 1798277997.4758036,
-   "age_min": 22
+   "age_min": 26
   },
   {
    "slug": "netmarble",
@@ -4627,7 +4635,7 @@
    },
    "blockers": [],
    "mtime": 1798278808.8412583,
-   "age_min": 8
+   "age_min": 13
   },
   {
    "slug": "netmarble",
@@ -4659,7 +4667,7 @@
    },
    "blockers": [],
    "mtime": 1798278802.5183897,
-   "age_min": 8
+   "age_min": 13
   },
   {
    "slug": "sea",
@@ -4691,7 +4699,7 @@
    },
    "blockers": [],
    "mtime": 1798277300.4104497,
-   "age_min": 33
+   "age_min": 38
   },
   {
    "slug": "sea",
@@ -4723,7 +4731,7 @@
    },
    "blockers": [],
    "mtime": 1798277973.4877572,
-   "age_min": 22
+   "age_min": 27
   },
   {
    "slug": "sea",
@@ -4755,7 +4763,7 @@
    },
    "blockers": [],
    "mtime": 1798277259.8622227,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "sea",
@@ -4787,7 +4795,7 @@
    },
    "blockers": [],
    "mtime": 1798277546.186082,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "sea",
@@ -4819,7 +4827,7 @@
    },
    "blockers": [],
    "mtime": 1798277793.2876115,
-   "age_min": 25
+   "age_min": 30
   },
   {
    "slug": "sea",
@@ -4851,7 +4859,7 @@
    },
    "blockers": [],
    "mtime": 1798277260.1778085,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "sea",
@@ -4883,7 +4891,7 @@
    },
    "blockers": [],
    "mtime": 1798278959.585507,
-   "age_min": 6
+   "age_min": 10
   },
   {
    "slug": "sea",
@@ -4915,7 +4923,7 @@
    },
    "blockers": [],
    "mtime": 1798279209.683926,
-   "age_min": 2
+   "age_min": 6
   },
   {
    "slug": "sea",
@@ -4947,7 +4955,7 @@
    },
    "blockers": [],
    "mtime": 1798278069.8358457,
-   "age_min": 21
+   "age_min": 25
   },
   {
    "slug": "sea",
@@ -4979,7 +4987,7 @@
    },
    "blockers": [],
    "mtime": 1798278168.3989441,
-   "age_min": 19
+   "age_min": 23
   },
   {
    "slug": "sea",
@@ -5011,7 +5019,7 @@
    },
    "blockers": [],
    "mtime": 1798278684.0634935,
-   "age_min": 10
+   "age_min": 15
   },
   {
    "slug": "sea",
@@ -5043,7 +5051,7 @@
    },
    "blockers": [],
    "mtime": 1798278960.792471,
-   "age_min": 6
+   "age_min": 10
   },
   {
    "slug": "cdprojekt",
@@ -5075,7 +5083,7 @@
    },
    "blockers": [],
    "mtime": 1798277523.311914,
-   "age_min": 30
+   "age_min": 34
   },
   {
    "slug": "cdprojekt",
@@ -5107,7 +5115,7 @@
    },
    "blockers": [],
    "mtime": 1798277450.8758285,
-   "age_min": 31
+   "age_min": 35
   },
   {
    "slug": "cdprojekt",
@@ -5139,7 +5147,7 @@
    },
    "blockers": [],
    "mtime": 1798277260.6307685,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "cdprojekt",
@@ -5171,7 +5179,7 @@
    },
    "blockers": [],
    "mtime": 1798277546.2444203,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "cdprojekt",
@@ -5203,7 +5211,7 @@
    },
    "blockers": [],
    "mtime": 1798277562.2663727,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "cdprojekt",
@@ -5235,7 +5243,7 @@
    },
    "blockers": [],
    "mtime": 1798278243.146603,
-   "age_min": 18
+   "age_min": 22
   },
   {
    "slug": "cdprojekt",
@@ -5252,7 +5260,7 @@
     "parts_info": false
    },
    "ver_pass": false,
-   "ver_errors": 17,
+   "ver_errors": 2,
    "usage": {
     "facts": {
      "in": null,
@@ -5268,8 +5276,8 @@
    "blockers": [
     "门禁未过"
    ],
-   "mtime": 1798279248.5089786,
-   "age_min": 1
+   "mtime": 1798279467.321007,
+   "age_min": 2
   },
   {
    "slug": "cdprojekt",
@@ -5301,7 +5309,7 @@
    },
    "blockers": [],
    "mtime": 1798278314.3514721,
-   "age_min": 17
+   "age_min": 21
   },
   {
    "slug": "cdprojekt",
@@ -5332,8 +5340,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278404.0917106,
-   "age_min": 15
+   "mtime": 1798279416.2637606,
+   "age_min": 3
   },
   {
    "slug": "cdprojekt",
@@ -5365,7 +5373,7 @@
    },
    "blockers": [],
    "mtime": 1798278419.3687165,
-   "age_min": 15
+   "age_min": 19
   },
   {
    "slug": "cdprojekt",
@@ -5397,24 +5405,24 @@
    },
    "blockers": [],
    "mtime": 1798278698.6667123,
-   "age_min": 10
+   "age_min": 15
   },
   {
    "slug": "cdprojekt",
    "quarter": "2026Q3",
    "company_quarter": "cdprojekt · 2026Q3",
    "tier2": true,
-   "stage": 3,
+   "stage": 5,
    "both_plans": true,
    "files": {
     "facts": true,
     "info": true,
     "verify": true,
-    "parts_facts": false,
-    "parts_info": false
+    "parts_facts": true,
+    "parts_info": true
    },
-   "ver_pass": false,
-   "ver_errors": 1,
+   "ver_pass": true,
+   "ver_errors": 0,
    "usage": {
     "facts": {
      "in": null,
@@ -5427,11 +5435,9 @@
      "model": "hy4-ioa"
     }
    },
-   "blockers": [
-    "门禁未过"
-   ],
-   "mtime": 1798279278.7188282,
-   "age_min": 0
+   "blockers": [],
+   "mtime": 1798279482.811195,
+   "age_min": 1
   },
   {
    "slug": "giant",
@@ -5463,7 +5469,7 @@
    },
    "blockers": [],
    "mtime": 1798276934.4609299,
-   "age_min": 40
+   "age_min": 44
   },
   {
    "slug": "giant",
@@ -5497,7 +5503,7 @@
     "待转 parts"
    ],
    "mtime": 1798276957.5705943,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "giant",
@@ -5531,7 +5537,7 @@
     "待转 parts"
    ],
    "mtime": 1798276974.699957,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "giant",
@@ -5565,7 +5571,7 @@
     "待转 parts"
    ],
    "mtime": 1798276994.6182976,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "giant",
@@ -5599,7 +5605,7 @@
     "待转 parts"
    ],
    "mtime": 1798277038.0317988,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "giant",
@@ -5633,28 +5639,39 @@
     "待转 parts"
    ],
    "mtime": 1798277077.0947137,
-   "age_min": 37
+   "age_min": 42
   },
   {
    "slug": "giant",
    "quarter": "2025Q3",
    "company_quarter": "giant · 2025Q3",
    "tier2": false,
-   "stage": 1,
+   "stage": 2,
    "both_plans": true,
    "files": {
-    "facts": false,
-    "info": false,
+    "facts": true,
+    "info": true,
     "verify": false,
     "parts_facts": false,
     "parts_info": false
    },
    "ver_pass": false,
    "ver_errors": 0,
-   "usage": {},
+   "usage": {
+    "facts": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    },
+    "info": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    }
+   },
    "blockers": [],
-   "mtime": 0.0,
-   "age_min": null
+   "mtime": 1798279424.1995904,
+   "age_min": 2
   },
   {
    "slug": "giant",
@@ -5751,7 +5768,7 @@
     "门禁未过"
    ],
    "mtime": 1798277098.6823604,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "kaiying",
@@ -5783,7 +5800,7 @@
    },
    "blockers": [],
    "mtime": 1798276936.1606767,
-   "age_min": 40
+   "age_min": 44
   },
   {
    "slug": "kaiying",
@@ -5817,7 +5834,7 @@
     "待转 parts"
    ],
    "mtime": 1798276957.9110906,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "kaiying",
@@ -5851,7 +5868,7 @@
     "待转 parts"
    ],
    "mtime": 1798276974.7009623,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "kaiying",
@@ -5885,7 +5902,7 @@
     "待转 parts"
    ],
    "mtime": 1798276995.278428,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "kaiying",
@@ -5919,7 +5936,7 @@
     "待转 parts"
    ],
    "mtime": 1798277038.908637,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "kaiying",
@@ -5953,28 +5970,36 @@
     "待转 parts"
    ],
    "mtime": 1798277079.3977447,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "kaiying",
    "quarter": "2025Q3",
    "company_quarter": "kaiying · 2025Q3",
    "tier2": false,
-   "stage": 1,
+   "stage": 2,
    "both_plans": true,
    "files": {
     "facts": false,
-    "info": false,
+    "info": true,
     "verify": false,
     "parts_facts": false,
     "parts_info": false
    },
    "ver_pass": false,
    "ver_errors": 0,
-   "usage": {},
-   "blockers": [],
-   "mtime": 0.0,
-   "age_min": null
+   "usage": {
+    "info": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    }
+   },
+   "blockers": [
+    "封存答案缺一路"
+   ],
+   "mtime": 1798279511.2321117,
+   "age_min": 1
   },
   {
    "slug": "kaiying",
@@ -6071,7 +6096,7 @@
     "门禁未过"
    ],
    "mtime": 1798277100.5823293,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "shenzhou",
@@ -6105,7 +6130,7 @@
     "待转 parts"
    ],
    "mtime": 1798276944.5364594,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "shenzhou",
@@ -6139,7 +6164,7 @@
     "待转 parts"
    ],
    "mtime": 1798276967.1202393,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "shenzhou",
@@ -6173,7 +6198,7 @@
     "待转 parts"
    ],
    "mtime": 1798276982.1332986,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "shenzhou",
@@ -6207,7 +6232,7 @@
     "待转 parts"
    ],
    "mtime": 1798277014.2712004,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "shenzhou",
@@ -6241,7 +6266,7 @@
     "待转 parts"
    ],
    "mtime": 1798277055.011672,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "shenzhou",
@@ -6273,7 +6298,7 @@
    },
    "blockers": [],
    "mtime": 1798278684.4133966,
-   "age_min": 10
+   "age_min": 15
   },
   {
    "slug": "shenzhou",
@@ -6378,7 +6403,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257715.1882348,
-   "age_min": 360
+   "age_min": 364
   },
   {
    "slug": "cmge",
@@ -6896,7 +6921,7 @@
    },
    "blockers": [],
    "mtime": 1798276931.5129652,
-   "age_min": 40
+   "age_min": 44
   },
   {
    "slug": "cyberagent",
@@ -6930,7 +6955,7 @@
     "待转 parts"
    ],
    "mtime": 1798276959.2713807,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "cyberagent",
@@ -6964,7 +6989,7 @@
     "待转 parts"
    ],
    "mtime": 1798276976.3851957,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "cyberagent",
@@ -6998,7 +7023,7 @@
     "待转 parts"
    ],
    "mtime": 1798276995.3410804,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "cyberagent",
@@ -7032,7 +7057,7 @@
     "待转 parts"
    ],
    "mtime": 1798277033.4835038,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "cyberagent",
@@ -7066,7 +7091,7 @@
     "待转 parts"
    ],
    "mtime": 1798277074.3774405,
-   "age_min": 37
+   "age_min": 42
   },
   {
    "slug": "cyberagent",
@@ -7097,8 +7122,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279183.8171449,
-   "age_min": 2
+   "mtime": 1798279356.5063725,
+   "age_min": 4
   },
   {
    "slug": "cyberagent",
@@ -7195,7 +7220,7 @@
     "门禁未过"
    ],
    "mtime": 1798277098.681355,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "konami",
@@ -7229,7 +7254,7 @@
     "待转 parts"
    ],
    "mtime": 1798276942.4135902,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "konami",
@@ -7263,7 +7288,7 @@
     "待转 parts"
    ],
    "mtime": 1798276961.2513912,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "konami",
@@ -7297,7 +7322,7 @@
     "待转 parts"
    ],
    "mtime": 1798276978.1669745,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "konami",
@@ -7331,7 +7356,7 @@
     "待转 parts"
    ],
    "mtime": 1798277000.5464063,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "konami",
@@ -7365,7 +7390,7 @@
     "待转 parts"
    ],
    "mtime": 1798277049.8335443,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "konami",
@@ -7399,7 +7424,7 @@
     "待转 parts"
    ],
    "mtime": 1798277082.495534,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "konami",
@@ -7517,7 +7542,7 @@
     "门禁未过"
    ],
    "mtime": 1798277104.6492782,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "koeitecmo",
@@ -7551,7 +7576,7 @@
     "待转 parts"
    ],
    "mtime": 1798276938.9820783,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "koeitecmo",
@@ -7585,7 +7610,7 @@
     "待转 parts"
    ],
    "mtime": 1798276961.3383095,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "koeitecmo",
@@ -7619,7 +7644,7 @@
     "待转 parts"
    ],
    "mtime": 1798276978.151239,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "koeitecmo",
@@ -7653,7 +7678,7 @@
     "待转 parts"
    ],
    "mtime": 1798277003.0416954,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "koeitecmo",
@@ -7687,7 +7712,7 @@
     "待转 parts"
    ],
    "mtime": 1798277054.005438,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "koeitecmo",
@@ -7721,7 +7746,7 @@
     "待转 parts"
    ],
    "mtime": 1798277083.0421736,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "koeitecmo",
@@ -7839,7 +7864,7 @@
     "门禁未过"
    ],
    "mtime": 1798277108.0856922,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "embracer",
@@ -7871,7 +7896,7 @@
    },
    "blockers": [],
    "mtime": 1798277457.1396978,
-   "age_min": 31
+   "age_min": 35
   },
   {
    "slug": "embracer",
@@ -7905,7 +7930,7 @@
     "待转 parts"
    ],
    "mtime": 1798276957.9904776,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "embracer",
@@ -7939,7 +7964,7 @@
     "待转 parts"
    ],
    "mtime": 1798276974.7527854,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "embracer",
@@ -7973,7 +7998,7 @@
     "待转 parts"
    ],
    "mtime": 1798276995.3650317,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "embracer",
@@ -8007,7 +8032,7 @@
     "门禁未过"
    ],
    "mtime": 1798278198.4175649,
-   "age_min": 18
+   "age_min": 23
   },
   {
    "slug": "embracer",
@@ -8041,28 +8066,39 @@
     "待转 parts"
    ],
    "mtime": 1798277078.8140652,
-   "age_min": 37
+   "age_min": 42
   },
   {
    "slug": "embracer",
    "quarter": "2025Q3",
    "company_quarter": "embracer · 2025Q3",
    "tier2": false,
-   "stage": 1,
+   "stage": 2,
    "both_plans": true,
    "files": {
-    "facts": false,
-    "info": false,
+    "facts": true,
+    "info": true,
     "verify": false,
     "parts_facts": false,
     "parts_info": false
    },
    "ver_pass": false,
    "ver_errors": 0,
-   "usage": {},
+   "usage": {
+    "facts": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    },
+    "info": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    }
+   },
    "blockers": [],
-   "mtime": 0.0,
-   "age_min": null
+   "mtime": 1798279370.4956758,
+   "age_min": 3
   },
   {
    "slug": "embracer",
@@ -8159,7 +8195,7 @@
     "门禁未过"
    ],
    "mtime": 1798277098.485054,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "pearlabyss",
@@ -8193,7 +8229,7 @@
     "待转 parts"
    ],
    "mtime": 1798276943.6927655,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "pearlabyss",
@@ -8227,7 +8263,7 @@
     "待转 parts"
    ],
    "mtime": 1798276965.380831,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "pearlabyss",
@@ -8261,7 +8297,7 @@
     "待转 parts"
    ],
    "mtime": 1798276981.5157957,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "pearlabyss",
@@ -8295,7 +8331,7 @@
     "待转 parts"
    ],
    "mtime": 1798277007.937419,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "pearlabyss",
@@ -8329,7 +8365,7 @@
     "待转 parts"
    ],
    "mtime": 1798277053.581784,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "pearlabyss",
@@ -8363,7 +8399,7 @@
     "待转 parts"
    ],
    "mtime": 1798277089.087931,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "pearlabyss",
@@ -8468,7 +8504,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798258681.8928373,
-   "age_min": 344
+   "age_min": 348
   },
   {
    "slug": "wemade",
@@ -8502,7 +8538,7 @@
     "待转 parts"
    ],
    "mtime": 1798276948.3878312,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "wemade",
@@ -8536,7 +8572,7 @@
     "待转 parts"
    ],
    "mtime": 1798276970.2806792,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "wemade",
@@ -8570,7 +8606,7 @@
     "待转 parts"
    ],
    "mtime": 1798276985.154051,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "wemade",
@@ -8604,7 +8640,7 @@
     "待转 parts"
    ],
    "mtime": 1798277021.179087,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "wemade",
@@ -8638,7 +8674,7 @@
     "待转 parts"
    ],
    "mtime": 1798277062.4622755,
-   "age_min": 37
+   "age_min": 42
   },
   {
    "slug": "wemade",
@@ -8670,7 +8706,7 @@
    },
    "blockers": [],
    "mtime": 1798279131.0482028,
-   "age_min": 3
+   "age_min": 7
   },
   {
    "slug": "wemade",
@@ -8775,7 +8811,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798258523.1509798,
-   "age_min": 346
+   "age_min": 351
   },
   {
    "slug": "neowiz",
@@ -8809,7 +8845,7 @@
     "待转 parts"
    ],
    "mtime": 1798276942.5289733,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "neowiz",
@@ -8843,7 +8879,7 @@
     "待转 parts"
    ],
    "mtime": 1798276963.715254,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "neowiz",
@@ -8877,7 +8913,7 @@
     "待转 parts"
    ],
    "mtime": 1798276980.4832382,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "neowiz",
@@ -8911,7 +8947,7 @@
     "待转 parts"
    ],
    "mtime": 1798277005.251666,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "neowiz",
@@ -8945,7 +8981,7 @@
     "待转 parts"
    ],
    "mtime": 1798277051.719944,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "neowiz",
@@ -8979,7 +9015,7 @@
     "待转 parts"
    ],
    "mtime": 1798277086.362977,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "neowiz",
@@ -9084,7 +9120,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257212.4956234,
-   "age_min": 368
+   "age_min": 373
   },
   {
    "slug": "gungho",
@@ -9118,7 +9154,7 @@
     "待转 parts"
    ],
    "mtime": 1798276935.0256343,
-   "age_min": 40
+   "age_min": 44
   },
   {
    "slug": "gungho",
@@ -9150,7 +9186,7 @@
    },
    "blockers": [],
    "mtime": 1798278024.8015697,
-   "age_min": 21
+   "age_min": 26
   },
   {
    "slug": "gungho",
@@ -9182,7 +9218,7 @@
    },
    "blockers": [],
    "mtime": 1798278004.6893954,
-   "age_min": 22
+   "age_min": 26
   },
   {
    "slug": "gungho",
@@ -9214,7 +9250,7 @@
    },
    "blockers": [],
    "mtime": 1798278005.3204696,
-   "age_min": 22
+   "age_min": 26
   },
   {
    "slug": "gungho",
@@ -9248,7 +9284,7 @@
     "待转 parts"
    ],
    "mtime": 1798277038.9014637,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "gungho",
@@ -9280,28 +9316,36 @@
    },
    "blockers": [],
    "mtime": 1798278844.7738483,
-   "age_min": 8
+   "age_min": 12
   },
   {
    "slug": "gungho",
    "quarter": "2025Q3",
    "company_quarter": "gungho · 2025Q3",
    "tier2": false,
-   "stage": 1,
+   "stage": 2,
    "both_plans": true,
    "files": {
     "facts": false,
-    "info": false,
+    "info": true,
     "verify": false,
     "parts_facts": false,
     "parts_info": false
    },
    "ver_pass": false,
    "ver_errors": 0,
-   "usage": {},
-   "blockers": [],
-   "mtime": 0.0,
-   "age_min": null
+   "usage": {
+    "info": {
+     "in": null,
+     "out": null,
+     "model": "hy4-ioa"
+    }
+   },
+   "blockers": [
+    "封存答案缺一路"
+   ],
+   "mtime": 1798279551.058929,
+   "age_min": 0
   },
   {
    "slug": "gungho",
@@ -9398,7 +9442,7 @@
     "门禁未过"
    ],
    "mtime": 1798277102.6740706,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "mixi",
@@ -9432,7 +9476,7 @@
     "待转 parts"
    ],
    "mtime": 1798276942.563153,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "mixi",
@@ -9466,7 +9510,7 @@
     "待转 parts"
    ],
    "mtime": 1798276962.6938453,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "mixi",
@@ -9500,7 +9544,7 @@
     "待转 parts"
    ],
    "mtime": 1798276978.3379388,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "mixi",
@@ -9534,7 +9578,7 @@
     "待转 parts"
    ],
    "mtime": 1798277000.7050571,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "mixi",
@@ -9568,7 +9612,7 @@
     "待转 parts"
    ],
    "mtime": 1798277051.5731668,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "mixi",
@@ -9602,7 +9646,7 @@
     "待转 parts"
    ],
    "mtime": 1798277084.72977,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "mixi",
@@ -9707,7 +9751,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257009.3800576,
-   "age_min": 372
+   "age_min": 376
   },
   {
    "slug": "paradox",
@@ -9741,7 +9785,7 @@
     "待转 parts"
    ],
    "mtime": 1798276943.3915324,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "paradox",
@@ -9775,7 +9819,7 @@
     "待转 parts"
    ],
    "mtime": 1798276964.6233084,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "paradox",
@@ -9809,7 +9853,7 @@
     "待转 parts"
    ],
    "mtime": 1798276981.1427228,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "paradox",
@@ -9843,7 +9887,7 @@
     "门禁未过"
    ],
    "mtime": 1798277365.9825375,
-   "age_min": 32
+   "age_min": 37
   },
   {
    "slug": "paradox",
@@ -9877,7 +9921,7 @@
     "待转 parts"
    ],
    "mtime": 1798277053.4697995,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "paradox",
@@ -9911,7 +9955,7 @@
     "待转 parts"
    ],
    "mtime": 1798277088.993372,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "paradox",
@@ -10016,7 +10060,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257324.964538,
-   "age_min": 366
+   "age_min": 371
   },
   {
    "slug": "remedy",
@@ -10050,7 +10094,7 @@
     "待转 parts"
    ],
    "mtime": 1798276944.8344991,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "remedy",
@@ -10084,7 +10128,7 @@
     "待转 parts"
    ],
    "mtime": 1798276967.2874687,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "remedy",
@@ -10118,7 +10162,7 @@
     "待转 parts"
    ],
    "mtime": 1798276981.8356035,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "remedy",
@@ -10152,7 +10196,7 @@
     "门禁未过"
    ],
    "mtime": 1798277178.2713535,
-   "age_min": 35
+   "age_min": 40
   },
   {
    "slug": "remedy",
@@ -10186,7 +10230,7 @@
     "待转 parts"
    ],
    "mtime": 1798277054.9475698,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "remedy",
@@ -10220,7 +10264,7 @@
     "待转 parts"
    ],
    "mtime": 1798277090.2657213,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "remedy",
@@ -10325,7 +10369,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257552.2469597,
-   "age_min": 363
+   "age_min": 367
   },
   {
    "slug": "playtika",
@@ -10359,7 +10403,7 @@
     "待转 parts"
    ],
    "mtime": 1798276943.9269326,
-   "age_min": 39
+   "age_min": 44
   },
   {
    "slug": "playtika",
@@ -10393,7 +10437,7 @@
     "待转 parts"
    ],
    "mtime": 1798276965.1101892,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "playtika",
@@ -10427,7 +10471,7 @@
     "待转 parts"
    ],
    "mtime": 1798276981.3372023,
-   "age_min": 39
+   "age_min": 43
   },
   {
    "slug": "playtika",
@@ -10461,7 +10505,7 @@
     "待转 parts"
    ],
    "mtime": 1798277008.812672,
-   "age_min": 38
+   "age_min": 43
   },
   {
    "slug": "playtika",
@@ -10495,7 +10539,7 @@
     "待转 parts"
    ],
    "mtime": 1798277054.1903632,
-   "age_min": 38
+   "age_min": 42
   },
   {
    "slug": "playtika",
@@ -10529,7 +10573,7 @@
     "待转 parts"
    ],
    "mtime": 1798277089.5656736,
-   "age_min": 37
+   "age_min": 41
   },
   {
    "slug": "playtika",
@@ -10634,7 +10678,7 @@
    "usage": {},
    "blockers": [],
    "mtime": 1798257494.9025714,
-   "age_min": 364
+   "age_min": 368
   },
   {
    "slug": "shiftup",
@@ -10712,7 +10756,7 @@
    },
    "blockers": [],
    "mtime": 1798277547.3073022,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "shiftup",
@@ -10744,7 +10788,7 @@
    },
    "blockers": [],
    "mtime": 1798277568.2086947,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "shiftup",
@@ -10776,7 +10820,7 @@
    },
    "blockers": [],
    "mtime": 1798277264.6567006,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "shiftup",
@@ -10808,7 +10852,7 @@
    },
    "blockers": [],
    "mtime": 1798279057.97101,
-   "age_min": 4
+   "age_min": 9
   },
   {
    "slug": "shiftup",
@@ -10840,7 +10884,7 @@
    },
    "blockers": [],
    "mtime": 1798279212.2982807,
-   "age_min": 2
+   "age_min": 6
   },
   {
    "slug": "shiftup",
@@ -10872,7 +10916,7 @@
    },
    "blockers": [],
    "mtime": 1798278401.8638813,
-   "age_min": 15
+   "age_min": 19
   },
   {
    "slug": "shiftup",
@@ -10904,7 +10948,7 @@
    },
    "blockers": [],
    "mtime": 1798278567.0985036,
-   "age_min": 12
+   "age_min": 17
   },
   {
    "slug": "shiftup",
@@ -10936,7 +10980,7 @@
    },
    "blockers": [],
    "mtime": 1798278813.492947,
-   "age_min": 8
+   "age_min": 13
   },
   {
    "slug": "shiftup",
@@ -10967,8 +11011,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279134.4520073,
-   "age_min": 3
+   "mtime": 1798279533.167112,
+   "age_min": 1
   },
   {
    "slug": "kakaogames",
@@ -11000,7 +11044,7 @@
    },
    "blockers": [],
    "mtime": 1798277579.036823,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "kakaogames",
@@ -11032,7 +11076,7 @@
    },
    "blockers": [],
    "mtime": 1798277266.6991115,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "kakaogames",
@@ -11064,7 +11108,7 @@
    },
    "blockers": [],
    "mtime": 1798277268.963106,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "kakaogames",
@@ -11096,7 +11140,7 @@
    },
    "blockers": [],
    "mtime": 1798277551.5403223,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "kakaogames",
@@ -11128,7 +11172,7 @@
    },
    "blockers": [],
    "mtime": 1798277568.9828086,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "kakaogames",
@@ -11160,7 +11204,7 @@
    },
    "blockers": [],
    "mtime": 1798277278.159638,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "kakaogames",
@@ -11193,8 +11237,8 @@
    "blockers": [
     "门禁未过"
    ],
-   "mtime": 1798279201.5366907,
-   "age_min": 2
+   "mtime": 1798279496.1470926,
+   "age_min": 1
   },
   {
    "slug": "kakaogames",
@@ -11226,7 +11270,7 @@
    },
    "blockers": [],
    "mtime": 1798278524.77878,
-   "age_min": 13
+   "age_min": 17
   },
   {
    "slug": "kakaogames",
@@ -11257,8 +11301,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279207.6398463,
-   "age_min": 2
+   "mtime": 1798279387.5975237,
+   "age_min": 3
   },
   {
    "slug": "kakaogames",
@@ -11289,8 +11333,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278386.831797,
-   "age_min": 15
+   "mtime": 1798279429.5634525,
+   "age_min": 2
   },
   {
    "slug": "kakaogames",
@@ -11322,7 +11366,7 @@
    },
    "blockers": [],
    "mtime": 1798278833.060304,
-   "age_min": 8
+   "age_min": 12
   },
   {
    "slug": "kakaogames",
@@ -11353,8 +11397,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279210.7813506,
-   "age_min": 2
+   "mtime": 1798279391.7508247,
+   "age_min": 3
   },
   {
    "slug": "dena",
@@ -11386,7 +11430,7 @@
    },
    "blockers": [],
    "mtime": 1798277736.7514737,
-   "age_min": 26
+   "age_min": 31
   },
   {
    "slug": "dena",
@@ -11418,7 +11462,7 @@
    },
    "blockers": [],
    "mtime": 1798277281.628018,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "dena",
@@ -11450,7 +11494,7 @@
    },
    "blockers": [],
    "mtime": 1798277281.9486547,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "dena",
@@ -11482,7 +11526,7 @@
    },
    "blockers": [],
    "mtime": 1798277552.4652982,
-   "age_min": 29
+   "age_min": 34
   },
   {
    "slug": "dena",
@@ -11514,7 +11558,7 @@
    },
    "blockers": [],
    "mtime": 1798277568.6122408,
-   "age_min": 29
+   "age_min": 33
   },
   {
    "slug": "dena",
@@ -11546,7 +11590,7 @@
    },
    "blockers": [],
    "mtime": 1798277283.5434153,
-   "age_min": 34
+   "age_min": 38
   },
   {
    "slug": "dena",
@@ -11578,7 +11622,7 @@
    },
    "blockers": [],
    "mtime": 1798278176.4227097,
-   "age_min": 19
+   "age_min": 23
   },
   {
    "slug": "dena",
@@ -11610,7 +11654,7 @@
    },
    "blockers": [],
    "mtime": 1798279249.1603642,
-   "age_min": 1
+   "age_min": 5
   },
   {
    "slug": "dena",
@@ -11642,7 +11686,7 @@
    },
    "blockers": [],
    "mtime": 1798278253.5232663,
-   "age_min": 18
+   "age_min": 22
   },
   {
    "slug": "dena",
@@ -11673,8 +11717,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798278670.541453,
-   "age_min": 11
+   "mtime": 1798279365.89234,
+   "age_min": 3
   },
   {
    "slug": "dena",
@@ -11705,8 +11749,8 @@
     }
    },
    "blockers": [],
-   "mtime": 1798279170.651086,
-   "age_min": 2
+   "mtime": 1798279566.024186,
+   "age_min": 0
   },
   {
    "slug": "dena",
@@ -11738,7 +11782,7 @@
    },
    "blockers": [],
    "mtime": 1798278993.822622,
-   "age_min": 5
+   "age_min": 10
   },
   {
    "slug": "kingsoft",

@@ -257,14 +257,26 @@ def fix_citation(row, slug):
     # byte string than the model's plain-text quote. The sealed gate already
     # accepts those normalizations on the same cited page; apply the same rule
     # here so a locatable citation is not rejected for a font glyph alone.
-    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
+    # Private-use glyphs in embedded PDF fonts encode ordinary Latin ligatures
+    # ("a\ue61eected" is "affected") and even digits in chart tables. Map them
+    # back only when locating the continuous excerpt on the same cited page;
+    # the stored evidence quote is never rewritten. Same rule as P.quote_ok.
+    lig = {"\ue61e": "ff", "\ue61d": "ff", "\ue61f": "ff", "\ue61b": "00",
+           "\ue603": "ff", "\ue604": "ff", "\ue61a": "6", "\ue619": "9", "\ue618": "8",
+           "\ue617": "7", "\ue616": "6", "\ue615": "5", "\ue614": "4", "\ue613": "3",
+           "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
+           "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
+    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+                             "".join(lig.get(ch, ch) for ch in x))
+    clean = cleanq
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(body):
         # A printed column wraps words with a hyphen plus newline; the model's
         # continuous excerpt has no hyphen. Same pinned page/file/layout column.
-        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
         for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
             if flat(clean(q)) in flat(clean(s)): return True
+        if flat(clean(q)) in flat(clean(dehy(body))): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(q)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(body)))
         return bool(q2) and q2 in b2

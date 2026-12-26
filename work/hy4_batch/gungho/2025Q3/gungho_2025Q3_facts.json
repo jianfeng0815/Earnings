@@ -1,0 +1,449 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "73,595",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Net sales  76,484  73,595"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "76,484",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Net sales  76,484  73,595"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "39,721",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Cost of sales  36,946  39,721"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "36,946",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Cost of sales  36,946  39,721"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "33,874",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Gross profit  39,537  33,874"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "39,537",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Gross profit  39,537  33,874"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "28,005",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Selling, general and administrative expenses  23,715  28,005"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "23,715",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Selling, general and administrative expenses  23,715  28,005"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "5,868",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Operating profit  15,822  5,868"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "15,822",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Operating profit  15,822  5,868"
+    },
+    {
+      "m": "non_op_income",
+      "period": "current",
+      "raw": "1,428",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total non-operating income  1,535  1,428"
+    },
+    {
+      "m": "non_op_income",
+      "period": "prior",
+      "raw": "1,535",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total non-operating income  1,535  1,428"
+    },
+    {
+      "m": "interest_income",
+      "period": "current",
+      "raw": "1,331",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Interest income  1,388  1,331"
+    },
+    {
+      "m": "interest_income",
+      "period": "prior",
+      "raw": "1,388",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Interest income  1,388  1,331"
+    },
+    {
+      "m": "non_op_exp",
+      "period": "current",
+      "raw": "328",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total non-operating expenses  110  328"
+    },
+    {
+      "m": "non_op_exp",
+      "period": "prior",
+      "raw": "110",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total non-operating expenses  110  328"
+    },
+    {
+      "m": "fx_loss",
+      "period": "current",
+      "raw": "300",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Foreign exchange losses  83  300"
+    },
+    {
+      "m": "fx_loss",
+      "period": "prior",
+      "raw": "83",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Foreign exchange losses  83  300"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "current",
+      "raw": "6,968",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Ordinary profit  17,247  6,968"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "prior",
+      "raw": "17,247",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Ordinary profit  17,247  6,968"
+    },
+    {
+      "m": "impairment",
+      "period": "current",
+      "raw": "60",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Impairment losses  65  60"
+    },
+    {
+      "m": "impairment",
+      "period": "prior",
+      "raw": "65",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Impairment losses  65  60"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "6,907",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit before income taxes  17,181  6,907"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "17,181",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit before income taxes  17,181  6,907"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "1,661",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total income taxes  4,679  1,661"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "4,679",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total income taxes  4,679  1,661"
+    },
+    {
+      "m": "profit",
+      "period": "current",
+      "raw": "5,246",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit  12,501  5,246"
+    },
+    {
+      "m": "profit",
+      "period": "prior",
+      "raw": "12,501",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit  12,501  5,246"
+    },
+    {
+      "m": "np_nci",
+      "period": "current",
+      "raw": "2,353",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit attributable to non-controlling interests  2,809  2,353"
+    },
+    {
+      "m": "np_nci",
+      "period": "prior",
+      "raw": "2,809",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit attributable to non-controlling interests  2,809  2,353"
+    },
+    {
+      "m": "np_parent",
+      "period": "current",
+      "raw": "2,892",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit attributable to owners of parent  9,691  2,892"
+    },
+    {
+      "m": "np_parent",
+      "period": "prior",
+      "raw": "9,691",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Profit attributable to owners of parent  9,691  2,892"
+    },
+    {
+      "m": "comprehensive_income",
+      "period": "current",
+      "raw": "4,552",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Comprehensive income  12,445  4,552"
+    },
+    {
+      "m": "comprehensive_income",
+      "period": "prior",
+      "raw": "12,445",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Comprehensive income  12,445  4,552"
+    },
+    {
+      "m": "overseas_ratio",
+      "period": "current",
+      "raw": "66％",
+      "factor": 1,
+      "src": "B6",
+      "quote": "  Plan to increase\n  the net sales especially in  FY2025 3Q  North America and Europe\n  by launching new titles  Overseas Net Sales Ratio: 66％"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "130,192",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Cash and deposits  99,598  130,192"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "10,263",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Accounts receivable - trade, and contract  13,515  10,263\n  assets"
+    },
+    {
+      "m": "securities",
+      "period": "current",
+      "raw": "5,778",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Securities  5,018  5,778"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "152,411",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total current assets  120,875  152,411"
+    },
+    {
+      "m": "invest_other",
+      "period": "current",
+      "raw": "13,405",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total investments and other assets  52,513  13,405"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "167,909",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total assets  175,464  167,909"
+    },
+    {
+      "m": "ap",
+      "period": "current",
+      "raw": "6,463",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Accounts payable - trade  5,861  6,463"
+    },
+    {
+      "m": "tax_payable",
+      "period": "current",
+      "raw": "697",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Income taxes payable  2,989  697"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "15,457",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total current liabilities  19,453  15,457"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "18,039",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total liabilities  21,929  18,039"
+    },
+    {
+      "m": "nci",
+      "period": "current",
+      "raw": "26,831",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Non-controlling interests  24,759  26,831"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "149,870",
+      "factor": 1,
+      "src": "A6",
+      "quote": "Total net assets  153,535  149,870"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "72.6",
+      "factor": 1,
+      "src": "A1",
+      "quote": "(2) Consolidated financial position\n  Shareholder’s\n  Total assets  Net assets\n  equity ratio\n  Millions of yen  Millions of yen  %\nNine months ended\n  167,909  149,870  72.6\nSeptember 30, 2025"
+    },
+    {
+      "m": "da",
+      "period": "current",
+      "raw": "743",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Quarterly consolidated cash flow statements have not been prepared for the nine months ended September 30,\n  2025. The amount of depreciation and amortization, including amortization of intangible assets, for the nine months\n  ended September 30, 2025, is as follows.\n\n\n  (Millions of yen)\n\n  Nine months ended  Nine months ended\n  September 30, 2024  September 30, 2025\n\n\n  Depreciation and amortization  692  743"
+    },
+    {
+      "m": "da",
+      "period": "prior",
+      "raw": "692",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  Quarterly consolidated cash flow statements have not been prepared for the nine months ended September 30,\n  2025. The amount of depreciation and amortization, including amortization of intangible assets, for the nine months\n  ended September 30, 2025, is as follows.\n\n\n  (Millions of yen)\n\n  Nine months ended  Nine months ended\n  September 30, 2024  September 30, 2025\n\n\n  Depreciation and amortization  692  743"
+    },
+    {
+      "m": "buyback_amt",
+      "period": "current",
+      "raw": "4,999",
+      "factor": 1,
+      "src": "A10",
+      "quote": "  (The acquisition of treasury shares)\n  The Company acquired 1,638,900 treasury shares based on the resolutions at the Board of Directors meeting held\n  on February 14, 2025.\n  Treasury shares increased by JPY4,999 million during this period due to the acquisition of treasury shares\n  mentioned above."
+    },
+    {
+      "m": "shares_issued",
+      "period": "current",
+      "raw": "69,161,416",
+      "factor": 1,
+      "src": "A3",
+      "quote": "  1)  Number of shares of common stock  As of September  69,161,416 Fiscal year ended  83,161,416  outstanding at the end of the period  30, 2025  shares December 31, 2024  Shares  (including treasury shares)"
+    },
+    {
+      "m": "treasury_shares",
+      "period": "current",
+      "raw": "14,818,252",
+      "factor": 1,
+      "src": "A3",
+      "quote": "  2)  Number of treasury shares at the end of  As of September  14,818,252 Fiscal year ended  27,341,332\n  the period  30, 2025  shares December 31, 2024  shares"
+    },
+    {
+      "m": "avg_shares",
+      "period": "current",
+      "raw": "54,656,507",
+      "factor": 1,
+      "src": "A3",
+      "quote": "  3)  Average number of shares during the 3rd  As of September  54,656,507 As of September 30,  60,201,227\n  quarter  30, 2025  shares 2024  shares"
+    },
+    {
+      "m": "avg_shares",
+      "period": "prior",
+      "raw": "60,201,227",
+      "factor": 1,
+      "src": "A3",
+      "quote": "  3)  Average number of shares during the 3rd  As of September  54,656,507 As of September 30,  60,201,227\n  quarter  30, 2025  shares 2024  shares"
+    }
+  ],
+  "missing": [
+    "rev_gravity",
+    "rev_ex_gravity",
+    "pipeline_titles"
+  ]
+}

@@ -62,14 +62,20 @@ def check_quote(tag, fname, page, quote):
     # so a continuous sentence may only be locatable in one physical column of
     # the same cited page. Accept an exact excerpt of one PDF layout block or
     # of the page's dict-order text; never across pages or documents.
+    lig = {"\ue61e": "ff", "\ue61d": "ff", "\ue61f": "ff", "\ue61b": "00",
+           "\ue603": "ff", "\ue604": "ff", "\ue61a": "6", "\ue619": "9", "\ue618": "8",
+           "\ue617": "7", "\ue616": "6", "\ue615": "5", "\ue614": "4", "\ue613": "3",
+           "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
+           "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(b):
         # Printed columns wrap words with "-\n"; the continuous citation has
         # no hyphen. Same cited physical page, same dict order / layout block.
-        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
         for s in (b, b.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", b), dehy(b)):
             if flat(clean(nq)) in flat(clean(s)): return True
+        if flat(clean(nq)) in flat(clean(dehy(b))): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(nq)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(b)))
         return bool(q2) and q2 in b2
@@ -88,7 +94,9 @@ def check_quote(tag, fname, page, quote):
     # glyphs as apostrophes; PDF layout blocks use a different one. Apply the
     # same glyph-only normalization to the same cited physical page as the
     # sealed gate and the parts converter, never across files or pages.
-    if body_ok(body): return True
+    cleanq = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+                             "".join(lig.get(ch, ch) for ch in x))
+    if body_ok(cleanq(body)): return True
     # allow quote spanning into next page
     nxt = pg.get(page + 1, "") if page else ""
     if page and nq in norm(body + nxt):

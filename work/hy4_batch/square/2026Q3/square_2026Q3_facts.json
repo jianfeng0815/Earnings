@@ -2,27 +2,11 @@
   "facts": [
     {
       "m": "rev",
-      "period": "current",
-      "raw": "163,179",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Net sales  133,895  163,179"
-    },
-    {
-      "m": "rev",
       "period": "prior",
       "raw": "133,895",
       "factor": 1,
       "src": "B10",
-      "quote": " Net sales  133,895  163,179"
-    },
-    {
-      "m": "cogs",
-      "period": "current",
-      "raw": "69,625",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Cost of sales  56,757  69,625"
+      "quote": "Net sales  133,895  163,179"
     },
     {
       "m": "cogs",
@@ -30,15 +14,7 @@
       "raw": "56,757",
       "factor": 1,
       "src": "B10",
-      "quote": " Cost of sales  56,757  69,625"
-    },
-    {
-      "m": "gross_profit",
-      "period": "current",
-      "raw": "93,553",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Gross profit  77,137  93,553"
+      "quote": "Cost of sales  56,757  69,625"
     },
     {
       "m": "gross_profit",
@@ -46,15 +22,7 @@
       "raw": "77,137",
       "factor": 1,
       "src": "B10",
-      "quote": " Gross profit  77,137  93,553"
-    },
-    {
-      "m": "sga",
-      "period": "current",
-      "raw": "54,760",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Selling, general and administrative expenses  49,859  54,760"
+      "quote": "Gross profit  77,137  93,553"
     },
     {
       "m": "sga",
@@ -62,15 +30,7 @@
       "raw": "49,859",
       "factor": 1,
       "src": "B10",
-      "quote": " Selling, general and administrative expenses  49,859  54,760"
-    },
-    {
-      "m": "op_income",
-      "period": "current",
-      "raw": "38,793",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Operating income  27,278  38,793"
+      "quote": "Selling, general and administrative expenses  49,859  54,760"
     },
     {
       "m": "op_income",
@@ -78,31 +38,15 @@
       "raw": "27,278",
       "factor": 1,
       "src": "B10",
-      "quote": " Operating income  27,278  38,793"
-    },
-    {
-      "m": "op_margin",
-      "period": "current",
-      "raw": "23.8",
-      "factor": 1,
-      "src": "D5",
-      "quote": "Operating income margin  20.4%  23.8%  3.4pt"
+      "quote": "Operating income  27,278  38,793"
     },
     {
       "m": "op_margin",
       "period": "prior",
-      "raw": "20.4",
+      "raw": "20.4%",
       "factor": 1,
       "src": "D5",
       "quote": "Operating income margin  20.4%  23.8%  3.4pt"
-    },
-    {
-      "m": "ordinary_income",
-      "period": "current",
-      "raw": "40,336",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Ordinary income  28,553  40,336"
     },
     {
       "m": "ordinary_income",
@@ -110,15 +54,7 @@
       "raw": "28,553",
       "factor": 1,
       "src": "B10",
-      "quote": " Ordinary income  28,553  40,336"
-    },
-    {
-      "m": "pbt",
-      "period": "current",
-      "raw": "40,339",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Profit before income taxes  18,496  40,339"
+      "quote": "Ordinary income  28,553  40,336"
     },
     {
       "m": "pbt",
@@ -126,15 +62,7 @@
       "raw": "18,496",
       "factor": 1,
       "src": "B10",
-      "quote": " Profit before income taxes  18,496  40,339"
-    },
-    {
-      "m": "income_tax",
-      "period": "current",
-      "raw": "11,750",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Total income taxes  8,430  11,750"
+      "quote": "Profit before income taxes  18,496  40,339"
     },
     {
       "m": "income_tax",
@@ -142,15 +70,7 @@
       "raw": "8,430",
       "factor": 1,
       "src": "B10",
-      "quote": " Total income taxes  8,430  11,750"
-    },
-    {
-      "m": "ni_parent",
-      "period": "current",
-      "raw": "28,566",
-      "factor": 1,
-      "src": "B10",
-      "quote": " Profit attributable to owners of parent  10,052  28,566"
+      "quote": "Total income taxes  8,430  11,750"
     },
     {
       "m": "ni_parent",
@@ -158,7 +78,7 @@
       "raw": "10,052",
       "factor": 1,
       "src": "B10",
-      "quote": " Profit attributable to owners of parent  10,052  28,566"
+      "quote": "Profit attributable to owners of parent  10,052  28,566"
     },
     {
       "m": "fy_guide_rev",
@@ -166,7 +86,7 @@
       "raw": "310,000",
       "factor": 1,
       "src": "C1",
-      "quote": "  Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+      "quote": "Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
     },
     {
       "m": "fy_guide_op",
@@ -174,7 +94,7 @@
       "raw": "59,000",
       "factor": 1,
       "src": "C1",
-      "quote": "  Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+      "quote": "Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
     },
     {
       "m": "fy_guide_ord",
@@ -182,7 +102,7 @@
       "raw": "59,000",
       "factor": 1,
       "src": "C1",
-      "quote": "  Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+      "quote": "Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
     },
     {
       "m": "fy_guide_ni",
@@ -190,15 +110,7 @@
       "raw": "37,000",
       "factor": 1,
       "src": "C1",
-      "quote": "  Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
-    },
-    {
-      "m": "seg_de_rev",
-      "period": "current",
-      "raw": "97,681",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Total  97,681  39,147  15,844  11,489  164,162  (982)  163,179"
+      "quote": "Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
     },
     {
       "m": "seg_de_rev",
@@ -206,15 +118,7 @@
       "raw": "73,058",
       "factor": 1,
       "src": "B12",
-      "quote": " Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
-    },
-    {
-      "m": "seg_de_op",
-      "period": "current",
-      "raw": "32,854",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Segment operating income  32,854  5,446  5,393  4,111  47,805  (9,012)  38,793"
+      "quote": "Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
     },
     {
       "m": "seg_de_op",
@@ -222,15 +126,7 @@
       "raw": "20,090",
       "factor": 1,
       "src": "B12",
-      "quote": "  Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
-    },
-    {
-      "m": "seg_am_rev",
-      "period": "current",
-      "raw": "39,147",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Total  97,681  39,147  15,844  11,489  164,162  (982)  163,179"
+      "quote": "Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
     },
     {
       "m": "seg_am_rev",
@@ -238,15 +134,7 @@
       "raw": "34,578",
       "factor": 1,
       "src": "B12",
-      "quote": " Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
-    },
-    {
-      "m": "seg_am_op",
-      "period": "current",
-      "raw": "5,446",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Segment operating income  32,854  5,446  5,393  4,111  47,805  (9,012)  38,793"
+      "quote": "Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
     },
     {
       "m": "seg_am_op",
@@ -254,15 +142,7 @@
       "raw": "4,217",
       "factor": 1,
       "src": "B12",
-      "quote": "  Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
-    },
-    {
-      "m": "seg_pub_rev",
-      "period": "current",
-      "raw": "15,844",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Total  97,681  39,147  15,844  11,489  164,162  (982)  163,179"
+      "quote": "Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
     },
     {
       "m": "seg_pub_rev",
@@ -270,15 +150,7 @@
       "raw": "14,420",
       "factor": 1,
       "src": "B12",
-      "quote": " Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
-    },
-    {
-      "m": "seg_pub_op",
-      "period": "current",
-      "raw": "5,393",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Segment operating income  32,854  5,446  5,393  4,111  47,805  (9,012)  38,793"
+      "quote": "Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
     },
     {
       "m": "seg_pub_op",
@@ -286,15 +158,7 @@
       "raw": "4,786",
       "factor": 1,
       "src": "B12",
-      "quote": "  Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
-    },
-    {
-      "m": "seg_md_rev",
-      "period": "current",
-      "raw": "11,489",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Total  97,681  39,147  15,844  11,489  164,162  (982)  163,179"
+      "quote": "Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
     },
     {
       "m": "seg_md_rev",
@@ -302,15 +166,7 @@
       "raw": "12,707",
       "factor": 1,
       "src": "B12",
-      "quote": " Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
-    },
-    {
-      "m": "seg_md_op",
-      "period": "current",
-      "raw": "4,111",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Segment operating income  32,854  5,446  5,393  4,111  47,805  (9,012)  38,793"
+      "quote": "Total  73,058  34,578  14,420  12,707  134,764  (868)  133,895"
     },
     {
       "m": "seg_md_op",
@@ -318,15 +174,7 @@
       "raw": "6,793",
       "factor": 1,
       "src": "B12",
-      "quote": "  Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
-    },
-    {
-      "m": "seg_adj_op",
-      "period": "current",
-      "raw": "(9,012)",
-      "factor": 1,
-      "src": "B13",
-      "quote": " Segment operating income  32,854  5,446  5,393  4,111  47,805  (9,012)  38,793"
+      "quote": "Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
     },
     {
       "m": "seg_adj_op",
@@ -334,15 +182,7 @@
       "raw": "(8,609)",
       "factor": 1,
       "src": "B12",
-      "quote": "  Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
-    },
-    {
-      "m": "sub_hd_rev",
-      "period": "current",
-      "raw": "35.6",
-      "factor": 1000,
-      "src": "D10",
-      "quote": " Net Sales: ¥35.6 billion (Prior FY: ¥24.0 billion/ up ¥11.6 billion YoY)"
+      "quote": "Segment operating\n  20,090  4,217  4,786  6,793  35,887  (8,609)  27,278\n  income"
     },
     {
       "m": "sub_hd_rev",
@@ -350,15 +190,7 @@
       "raw": "24.0",
       "factor": 1000,
       "src": "D10",
-      "quote": " Net Sales: ¥35.6 billion (Prior FY: ¥24.0 billion/ up ¥11.6 billion YoY)"
-    },
-    {
-      "m": "sub_hd_op",
-      "period": "current",
-      "raw": "13.0",
-      "factor": 1000,
-      "src": "D10",
-      "quote": " Operating Income: ¥13.0 billion (Prior FY: ¥5.0 billion/ up ¥8.0 billion YoY)"
+      "quote": "Net Sales: ¥35.6 billion (Prior FY: ¥24.0 billion/ up ¥11.6 billion YoY)"
     },
     {
       "m": "sub_hd_op",
@@ -366,15 +198,7 @@
       "raw": "5.0",
       "factor": 1000,
       "src": "D10",
-      "quote": " Operating Income: ¥13.0 billion (Prior FY: ¥5.0 billion/ up ¥8.0 billion YoY)"
-    },
-    {
-      "m": "sub_mmo_rev",
-      "period": "current",
-      "raw": "25.7",
-      "factor": 1000,
-      "src": "D11",
-      "quote": "Net Sales: ¥25.7 billion (Prior FY: ¥19.9 billion/ up ¥5.8 billion YoY)"
+      "quote": "Operating Income: ¥13.0 billion (Prior FY: ¥5.0 billion/ up ¥8.0 billion YoY)"
     },
     {
       "m": "sub_mmo_rev",
@@ -386,27 +210,11 @@
     },
     {
       "m": "sub_mmo_op",
-      "period": "current",
-      "raw": "8.9",
-      "factor": 1000,
-      "src": "D11",
-      "quote": "Operating Income: ¥8.9 billion (Prior FY: ¥7.8 billion/ up ¥1.1 billion YoY)"
-    },
-    {
-      "m": "sub_mmo_op",
       "period": "prior",
       "raw": "7.8",
       "factor": 1000,
       "src": "D11",
       "quote": "Operating Income: ¥8.9 billion (Prior FY: ¥7.8 billion/ up ¥1.1 billion YoY)"
-    },
-    {
-      "m": "sub_smart_rev",
-      "period": "current",
-      "raw": "36.3",
-      "factor": 1000,
-      "src": "D12",
-      "quote": "Net Sales: ¥36.3 billion (Prior FY: ¥29.0 billion/ up ¥7.3 billion YoY)"
     },
     {
       "m": "sub_smart_rev",
@@ -418,14 +226,6 @@
     },
     {
       "m": "sub_smart_op",
-      "period": "current",
-      "raw": "10.8",
-      "factor": 1000,
-      "src": "D12",
-      "quote": "Operating Income: ¥10.8 billion (Prior FY: ¥7.1 billion/ up ¥3.7 billion YoY)"
-    },
-    {
-      "m": "sub_smart_op",
       "period": "prior",
       "raw": "7.1",
       "factor": 1000,
@@ -434,27 +234,11 @@
     },
     {
       "m": "units_total",
-      "period": "current",
-      "raw": "14.87",
-      "factor": 1,
-      "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
-    },
-    {
-      "m": "units_total",
       "period": "prior",
       "raw": "9.93",
       "factor": 1,
       "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
-    },
-    {
-      "m": "units_packaged",
-      "period": "current",
-      "raw": "1.52",
-      "factor": 1,
-      "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
+      "quote": "Total  1.38  8.55  9.93  1.52  13.35  14.87"
     },
     {
       "m": "units_packaged",
@@ -462,15 +246,7 @@
       "raw": "1.38",
       "factor": 1,
       "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
-    },
-    {
-      "m": "units_download",
-      "period": "current",
-      "raw": "13.35",
-      "factor": 1,
-      "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
+      "quote": "Total  1.38  8.55  9.93  1.52  13.35  14.87"
     },
     {
       "m": "units_download",
@@ -478,7 +254,7 @@
       "raw": "8.55",
       "factor": 1,
       "src": "D13",
-      "quote": "  Total  1.38  8.55  9.93  1.52  13.35  14.87"
+      "quote": "Total  1.38  8.55  9.93  1.52  13.35  14.87"
     },
     {
       "m": "total_assets",
@@ -494,7 +270,7 @@
       "raw": "388,559",
       "factor": 1,
       "src": "B6",
-      "quote": "As of September 30, 2026, total current assets were ¥388,559 million, an increase of ¥20,165 million"
+      "quote": "As of September 30, 2026, total current assets were ¥388,559 million, an increase of ¥20,165 million\ncompared to March 31, 2026."
     },
     {
       "m": "current_liab",
@@ -502,7 +278,7 @@
       "raw": "75,259",
       "factor": 1,
       "src": "B6",
-      "quote": "As of September 30, 2026, total current liabilities were ¥75,259 million, an increase of ¥529 million compared"
+      "quote": "As of September 30, 2026, total current liabilities were ¥75,259 million, an increase of ¥529 million compared\nto March 31, 2026."
     },
     {
       "m": "total_liab",
@@ -518,18 +294,16 @@
       "raw": "367,848",
       "factor": 1,
       "src": "B6",
-      "quote": "As of September 30, 2026, total net assets were ¥367,848 million, an increase of ¥18,623 million compared"
+      "quote": "As of September 30, 2026, total net assets were ¥367,848 million, an increase of ¥18,623 million\ncompared to March 31, 2026."
     },
     {
       "m": "equity_ratio",
       "period": "current",
-      "raw": "80.3",
+      "raw": "80.3％",
       "factor": 1,
       "src": "B6",
       "quote": "As a result, the equity ratio was 80.3％ (79.6％ as of March 31, 2026)."
     }
   ],
-  "missing": [
-    "units_catalog"
-  ]
+  "missing": []
 }

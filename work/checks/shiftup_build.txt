@@ -32,4 +32,86 @@ WARN 仅有对照值 ('ni', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
 WARN 仅有对照值 ('ebitda', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
 WARN 仅有对照值 ('rev_nikke', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
 WARN 仅有对照值 ('rev_other', '2024Q1', 'Q') 来自 2025Q1（无本期原值）
+WARN 仅有对照值 ('rev', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('opex', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('op', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('opm', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('nonop_net', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('nonop_inc', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('fin_inc', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('oth_inc', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('pbt', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('ni', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('ebitda', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('rev_nikke', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('rev_stellar', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+WARN 仅有对照值 ('rev_other', '2024Q2', 'Q') 来自 2025Q2（无本期原值）
+OK  舍入差 ('rev', '2024Q3', 'Q'): 原报 58017.726621 vs 2025Q3 报告 58018.0
+OK  舍入差 ('opex', '2024Q3', 'Q'): 原报 22440.533226 vs 2025Q3 报告 22441.0
+OK  舍入差 ('op', '2024Q3', 'Q'): 原报 35577.193395 vs 2025Q3 报告 35577.0
+OK  对照一致 ('opm', '2024Q3', 'Q') = 61.3 (复核于 2025Q3)
+WARN 仅有对照值 ('nonop_net', '2024Q3', 'Q') 来自 2025Q3（无本期原值）
+OK  舍入差 ('nonop_inc', '2024Q3', 'Q'): 原报 3640.093163 vs 2025Q3 报告 3640.0
+OK  对照一致 ('fin_inc', '2024Q3', 'Q') = 3574.506019 (复核于 2025Q3)
+OK  对照一致 ('oth_inc', '2024Q3', 'Q') = 65.587144 (复核于 2025Q3)
+OK  舍入差 ('pbt', '2024Q3', 'Q'): 原报 31823.681425 vs 2025Q3 报告 31824.0
+OK  舍入差 ('ni', '2024Q3', 'Q'): 原报 23483.647246 vs 2025Q3 报告 23484.0
+WARN 仅有对照值 ('ebitda', '2024Q3', 'Q') 来自 2025Q3（无本期原值）
+OK  舍入差 ('rev_nikke', '2024Q3', 'Q'): 原报 34231.387845 vs 2025Q3 报告 34231.0
+OK  舍入差 ('rev_stellar', '2024Q3', 'Q'): 原报 22584.130972 vs 2025Q3 报告 22584.0
+OK  舍入差 ('rev_other', '2024Q3', 'Q'): 原报 1202.207804 vs 2025Q3 报告 1202.0
+CHK 对照不一致 ('rev', '2024Q4', 'Q'): 原报 59258.0 (2024Q4_presentation_Shift_Up_Presentation.txt p8) vs 2025Q4 报告 63490.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('opex', '2024Q4', 'Q'): 原报 17196.0 (2024Q4_presentation_Shift_Up_Presentation.txt p8) vs 2025Q4 报告 17332.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('op', '2024Q4', 'Q'): 原报 42062.0 (2024Q4_presentation_Shift_Up_Presentation.txt p11) vs 2025Q4 报告 46157.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('opm', '2024Q4', 'Q'): 原报 71.0 (2024Q4_presentation_Shift_Up_Presentation.txt p11) vs 2025Q4 报告 72.7 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('nonop_net', '2024Q4', 'Q'): 原报 22290.0 (2024Q4_presentation_Shift_Up_Presentation.txt p11) vs 2025Q4 报告 24466.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('nonop_inc', '2024Q4', 'Q'): 原报 23938.0 (2024Q4_presentation_Shift_Up_Presentation.txt p15) vs 2025Q4 报告 23927.0 (2025Q4_presentation_Shift_Up_Presentation.txt p12)
+CHK 对照不一致 ('pbt', '2024Q4', 'Q'): 原报 64353.0 (2024Q4_presentation_Shift_Up_Presentation.txt p11) vs 2025Q4 报告 70623.0 (2025Q4_presentation_Shift_Up_Presentation.txt p8)
+CHK 对照不一致 ('ni', '2024Q4', 'Q'): 原报 54168.0 (2024Q4_presentation_Shift_Up_Presentation.txt p11) vs 2025Q4 报告 59530.0 (2025Q4_presentation_Shift_Up_Presentation.txt p8)
+CHK 对照不一致 ('ebitda', '2024Q4', 'Q'): 原报 43400.0 (2024Q4_presentation_Shift_Up_Presentation.txt p9) vs 2025Q4 报告 47504.0 (2025Q4_presentation_Shift_Up_Presentation.txt p6)
+CHK 对照不一致 ('rev_nikke', '2024Q4', 'Q'): 原报 43899.0 (2024Q4_presentation_Shift_Up_Presentation.txt p8) vs 2025Q4 报告 42356.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('rev_stellar', '2024Q4', 'Q'): 原报 14348.0 (2024Q4_presentation_Shift_Up_Presentation.txt p8) vs 2025Q4 报告 19615.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+CHK 对照不一致 ('rev_other', '2024Q4', 'Q'): 原报 1011.0 (2024Q4_presentation_Shift_Up_Presentation.txt p8) vs 2025Q4 报告 1519.0 (2025Q4_presentation_Shift_Up_Presentation.txt p5)
+OK  对照一致 ('rev', '2025Q1', 'Q') = 42235.0 (复核于 2026Q1)
+OK  对照一致 ('opex', '2025Q1', 'Q') = 15983.0 (复核于 2026Q1)
+OK  对照一致 ('op', '2025Q1', 'Q') = 26251.0 (复核于 2026Q1)
+OK  对照一致 ('opm', '2025Q1', 'Q') = 62.2 (复核于 2026Q1)
+OK  对照一致 ('nonop_net', '2025Q1', 'Q') = 5395.0 (复核于 2026Q1)
+OK  舍入差 ('nonop_inc', '2025Q1', 'Q'): 原报 9458.0 vs 2026Q1 报告 9457.774154
+OK  对照一致 ('fin_inc', '2025Q1', 'Q') = 8107.56196 (复核于 2026Q1)
+OK  对照一致 ('oth_inc', '2025Q1', 'Q') = 1350.212194 (复核于 2026Q1)
+OK  对照一致 ('pbt', '2025Q1', 'Q') = 31646.0 (复核于 2026Q1)
+OK  对照一致 ('ni', '2025Q1', 'Q') = 26846.0 (复核于 2026Q1)
+OK  对照一致 ('ebitda', '2025Q1', 'Q') = 27603.0 (复核于 2026Q1)
+OK  对照一致 ('rev_nikke', '2025Q1', 'Q') = 32311.0 (复核于 2026Q1)
+OK  对照一致 ('rev_stellar', '2025Q1', 'Q') = 7012.0 (复核于 2026Q1)
+OK  舍入差 ('rev_other', '2025Q1', 'Q'): 原报 2913.0 vs 2026Q1 报告 2912.0
+OK  对照一致 ('rev', '2025Q2', 'Q') = 112383.0 (复核于 2026Q2)
+OK  对照一致 ('opex', '2025Q2', 'Q') = 44167.0 (复核于 2026Q2)
+OK  对照一致 ('op', '2025Q2', 'Q') = 68215.0 (复核于 2026Q2)
+OK  对照一致 ('opm', '2025Q2', 'Q') = 60.7 (复核于 2026Q2)
+OK  对照一致 ('nonop_net', '2025Q2', 'Q') = -5629.0 (复核于 2026Q2)
+OK  对照一致 ('nonop_inc', '2025Q2', 'Q') = 8165.0 (复核于 2026Q2)
+OK  对照一致 ('fin_inc', '2025Q2', 'Q') = 8877.627109 (复核于 2026Q2)
+OK  对照一致 ('oth_inc', '2025Q2', 'Q') = -712.517953 (复核于 2026Q2)
+OK  对照一致 ('pbt', '2025Q2', 'Q') = 62586.0 (复核于 2026Q2)
+OK  对照一致 ('ni', '2025Q2', 'Q') = 51306.0 (复核于 2026Q2)
+OK  对照一致 ('ebitda', '2025Q2', 'Q') = 69529.0 (复核于 2026Q2)
+OK  对照一致 ('rev_nikke', '2025Q2', 'Q') = 45112.0 (复核于 2026Q2)
+OK  对照一致 ('rev_stellar', '2025Q2', 'Q') = 65719.0 (复核于 2026Q2)
+OK  对照一致 ('rev_other', '2025Q2', 'Q') = 1552.0 (复核于 2026Q2)
+OK  对照一致 ('rev', '2025Q3', 'Q') = 75499.0 (复核于 2026Q3)
+OK  对照一致 ('opex', '2025Q3', 'Q') = 25952.0 (复核于 2026Q3)
+OK  对照一致 ('op', '2025Q3', 'Q') = 49548.0 (复核于 2026Q3)
+OK  对照一致 ('opm', '2025Q3', 'Q') = 65.6 (复核于 2026Q3)
+OK  对照一致 ('nonop_net', '2025Q3', 'Q') = 18512.0 (复核于 2026Q3)
+OK  舍入差 ('nonop_inc', '2025Q3', 'Q'): 原报 17094.0 vs 2026Q3 报告 17094.188818
+OK  对照一致 ('fin_inc', '2025Q3', 'Q') = 12290.056898 (复核于 2026Q3)
+OK  对照一致 ('oth_inc', '2025Q3', 'Q') = 4804.13192 (复核于 2026Q3)
+OK  对照一致 ('pbt', '2025Q3', 'Q') = 68059.0 (复核于 2026Q3)
+OK  对照一致 ('ni', '2025Q3', 'Q') = 54628.0 (复核于 2026Q3)
+OK  对照一致 ('ebitda', '2025Q3', 'Q') = 50882.0 (复核于 2026Q3)
+OK  对照一致 ('rev_nikke', '2025Q3', 'Q') = 44463.0 (复核于 2026Q3)
+OK  对照一致 ('rev_stellar', '2025Q3', 'Q') = 27693.0 (复核于 2026Q3)
+OK  对照一致 ('rev_other', '2025Q3', 'Q') = 3343.0 (复核于 2026Q3)
 WARN 无价格数据

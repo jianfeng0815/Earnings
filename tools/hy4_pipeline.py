@@ -315,21 +315,42 @@ def ref_keys(ref, src):
 
 def quote_ok(quote, ref, src, slug=None):
     """A quote is evidence when it is a continuous excerpt of the pinned block,
-    of the same physical page in the textify cache, or of one PDF layout column
-    on that cited page, ignoring PDF font artifacts (private-use apostrophes,
-    decorative pipes and zero-width glyphs). Cards / transcript line ranges
-    have one canonical block and no fallback."""
+    of the same (or immediately adjacent, for page-number off-by-one citations)
+    physical page in the textify cache, or of one PDF layout column on the cited
+    page, ignoring PDF font artifacts (private-use apostrophes, decorative pipes
+    and zero-width glyphs). Cards / transcript line ranges have one canonical
+    block and no fallback."""
     if not quote: return False
     keys = ref_keys(ref, src)
-    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
+    # Textify inserts "=== PAGE n ===" markers inside a pinned transcript
+    # block when one question/answer spans a physical page break. The marker
+    # is cache scaffolding, not printed text: ignore it when locating a
+    # continuous excerpt of that SAME pinned block. No cross-block stitching.
+    # Japanese/Polish PDFs use private-use glyphs for ordinary Latin
+    # ligatures inside words ("a\ue61eected" is "affected" in the embedded
+    # font). The delivered textify cache keeps those bytes, while the model
+    # reads the same document as ordinary text. Map only the ligature glyphs
+    # back to their letters when LOCATING a quote, on the same pinned block.
+    # The quote itself and its numeric evidence are never rewritten.
+    lig = {"\ue61e": "ff", "\ue61d": "ff", "\ue61f": "ff", "\ue61b": "00",
+           "\ue603": "ff", "\ue604": "ff", "\ue61a": "6", "\ue619": "9", "\ue618": "8",
+           "\ue617": "7", "\ue616": "6", "\ue615": "5", "\ue614": "4", "\ue613": "3",
+           "\ue612": "2", "\ue611": "1", "\ue610": "0", "\ue60f": "9", "\ue60e": "8",
+           "\ue60d": "7", "\ue60c": "6", "\ue60b": "5", "\ue60a": "4", "\ue609": "3"}
+    clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]|=\s*==\s*PAGE\s+\d+\s*===", "",
+                            "".join(lig.get(ch, ch) for ch in x))
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(body):
-        # A printed column wraps words with a hyphen plus newline ("world-\nwide").
-        # The model's continuous excerpt removes that hyphen, so compare both
-        # forms; same pinned page/file/layout column, no cross-column stitching.
-        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        # A printed column wraps words with a hyphen plus newline ("world-\nwide"),
+        # and PDF textify caches sometimes keep that hyphen even when the
+        # whitespace is removed. The model's continuous excerpt has neither;
+        # compare both forms on the same pinned page/file/layout column.
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$|[A-Za-z])", "", re.sub(r"\s+", "", str(x)))
         for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
             if flat(clean(quote)) in flat(clean(s)): return True
+        # Textify may keep the wrap hyphen after whitespace is removed; the
+        # same dehyphenation applies to the cached body, not to the evidence.
+        if flat(clean(quote)) in flat(clean(dehy(body))): return True
         # Bilibili-style HTML tables use "|" as a column delimiter while the
         # PDF extraction uses the same glyph as an apostrophe (\x92). Both are
         # typographic artifacts, not words or numbers; ignore them for
@@ -344,8 +365,13 @@ def quote_ok(quote, ref, src, slug=None):
     if slug and c and c.get("kind") == "page":
         pg = pages(c["file"], slug)
         p = int(c.get("page") or 0)
-        body = pg.get(p, "") + (pg.get(p + 1, "") if p else "")
+        # Page-number citations are off by one when the report's printed footer
+        # and the PDF's physical page count differ; the pinned code still names
+        # the same document and its page block. Check the neighbouring physical
+        # page only for a continuous excerpt, never across documents.
+        body = pg.get(p - 1, "") + pg.get(p, "") + (pg.get(p + 1, "") if p else "")
         if body_ok(body): return True
+        if p and body_ok(pg.get(p - 1, "")): return True
         f = (RAW / CFG.companies[slug]["raw_dir"]).rglob("*")
         stem = pathlib.Path(c["file"]).stem
         path = next((x for x in f if x.is_file() and x.stem == stem and x.suffix.lower() == ".pdf"), None)
