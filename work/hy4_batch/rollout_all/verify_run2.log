@@ -1,1 +1,1036 @@
 verify candidates 339 workers 4
+{
+  "slug": "capcom",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 11696,
+      "usage": {
+        "input_tokens": 4320,
+        "output_tokens": 5763,
+        "cache_read_input_tokens": 384
+      },
+      "n": 0
+    },
+    "info": {
+      "input_chars": 9675,
+      "usage": {
+        "input_tokens": 3550,
+        "output_tokens": 26217
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 22399,
+      "usage": {
+        "input_tokens": 6839,
+        "output_tokens": 25957
+      },
+      "n": 58
+    },
+    "info": {
+      "input_chars": 27042,
+      "usage": {
+        "input_tokens": 7150,
+        "output_tokens": 25679
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cdprojekt",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 55576,
+      "usage": {
+        "input_tokens": 18465,
+        "output_tokens": 32784
+      },
+      "n": 46
+    },
+    "info": {
+      "input_chars": 49783,
+      "usage": {
+        "input_tokens": 14984,
+        "output_tokens": 39349
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "century",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14426,
+      "usage": {
+        "input_tokens": 8365,
+        "output_tokens": 22496
+      },
+      "n": 62
+    },
+    "info": {
+      "input_chars": 5596,
+      "usage": {
+        "input_tokens": 3795,
+        "output_tokens": 16473
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "dena",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59328,
+      "usage": {
+        "input_tokens": 15089,
+        "output_tokens": 15526,
+        "cache_read_input_tokens": 384
+      },
+      "n": 4
+    },
+    "info": {
+      "input_chars": 46080,
+      "usage": {
+        "input_tokens": 10307,
+        "output_tokens": 32066
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cyberagent",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 46616,
+      "usage": {
+        "input_tokens": 15377,
+        "output_tokens": 31759,
+        "cache_read_input_tokens": 256
+      },
+      "n": 40
+    },
+    "info": {
+      "input_chars": 35306,
+      "usage": {
+        "input_tokens": 9595,
+        "output_tokens": 27564
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 22246,
+      "usage": {
+        "input_tokens": 12559,
+        "output_tokens": 28944
+      },
+      "n": 43
+    },
+    "info": {
+      "input_chars": 7829,
+      "usage": {
+        "input_tokens": 5008,
+        "output_tokens": 32314
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "giant",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14726,
+      "usage": {
+        "input_tokens": 8601,
+        "output_tokens": 22894
+      },
+      "n": 65
+    },
+    "info": {
+      "input_chars": 6598,
+      "usage": {
+        "input_tokens": 4439,
+        "output_tokens": 15287
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58963,
+      "usage": {
+        "input_tokens": 17894,
+        "output_tokens": 35294
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 47225,
+      "usage": {
+        "input_tokens": 11910,
+        "output_tokens": 26293,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "kaiying",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 13764,
+      "usage": {
+        "input_tokens": 7693,
+        "output_tokens": 28294,
+        "cache_read_input_tokens": 384
+      },
+      "n": 59
+    },
+    "info": {
+      "input_chars": 5044,
+      "usage": {
+        "input_tokens": 3483,
+        "output_tokens": 20799
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gungho",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 22699,
+      "usage": {
+        "input_tokens": 7111,
+        "output_tokens": 39544
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 18338,
+      "usage": {
+        "input_tokens": 5748,
+        "output_tokens": 27967
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "embracer",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59698,
+      "usage": {
+        "input_tokens": 17087,
+        "output_tokens": 26632
+      },
+      "n": 42
+    },
+    "info": {
+      "input_chars": 55110,
+      "usage": {
+        "input_tokens": 13755,
+        "output_tokens": 40108
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "kakaogames",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33641,
+      "usage": {
+        "input_tokens": 21296,
+        "output_tokens": 30409,
+        "cache_read_input_tokens": 512
+      },
+      "n": 46
+    },
+    "info": {
+      "input_chars": 39166,
+      "usage": {
+        "input_tokens": 20400,
+        "output_tokens": 31881,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "ncsoft",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 7876,
+      "usage": {
+        "input_tokens": 3745,
+        "output_tokens": 22533
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 13883,
+      "usage": {
+        "input_tokens": 4468,
+        "output_tokens": 26788
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "koeitecmo",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 30853,
+      "usage": {
+        "input_tokens": 10206,
+        "output_tokens": 20609
+      },
+      "n": 4
+    },
+    "info": {
+      "input_chars": 13169,
+      "usage": {
+        "input_tokens": 3858,
+        "output_tokens": 32966,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "konami",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58780,
+      "usage": {
+        "input_tokens": 16245,
+        "output_tokens": 34409
+      },
+      "n": 65
+    },
+    "info": {
+      "input_chars": 45970,
+      "usage": {
+        "input_tokens": 12023,
+        "output_tokens": 27370
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "netmarble",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 9438,
+      "usage": {
+        "input_tokens": 4060,
+        "output_tokens": 34097,
+        "cache_read_input_tokens": 512
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 15137,
+      "usage": {
+        "input_tokens": 5430,
+        "output_tokens": 32381
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "neowiz",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 32039,
+      "usage": {
+        "input_tokens": 20049,
+        "output_tokens": 30856
+      },
+      "n": 25
+    },
+    "info": {
+      "input_chars": 25907,
+      "usage": {
+        "input_tokens": 16806,
+        "output_tokens": 25104
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "mixi",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 47194,
+      "usage": {
+        "input_tokens": 14311,
+        "output_tokens": 35829,
+        "cache_read_input_tokens": 384
+      },
+      "n": 38
+    },
+    "info": {
+      "input_chars": 31578,
+      "usage": {
+        "input_tokens": 8745,
+        "output_tokens": 29933,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "perfect",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 15968,
+      "usage": {
+        "input_tokens": 9124,
+        "output_tokens": 30917
+      },
+      "n": 57
+    },
+    "info": {
+      "input_chars": 8841,
+      "usage": {
+        "input_tokens": 4945,
+        "output_tokens": 14070,
+        "cache_read_input_tokens": 640
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[20/339] {'ok': 20, 'gate_failed': 0, 'failed': 0, 'gate_not_passed': 0, 'no_sealed': 0, 'error': 0}
+{
+  "slug": "paradox",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 26020,
+      "usage": {
+        "input_tokens": 8208,
+        "output_tokens": 25862,
+        "cache_read_input_tokens": 512
+      },
+      "n": 68
+    },
+    "info": {
+      "input_chars": 31066,
+      "usage": {
+        "input_tokens": 8601,
+        "output_tokens": 33203
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "pearlabyss",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 25439,
+      "usage": {
+        "input_tokens": 7705,
+        "output_tokens": 40352
+      },
+      "n": 27
+    },
+    "info": {
+      "input_chars": 32569,
+      "usage": {
+        "input_tokens": 8636,
+        "output_tokens": 29960
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "nexon",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 51196,
+      "usage": {
+        "input_tokens": 15387,
+        "output_tokens": 28225,
+        "cache_read_input_tokens": 512
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 48939,
+      "usage": {
+        "input_tokens": 13289,
+        "output_tokens": 34216
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "playtika",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58351,
+      "usage": {
+        "input_tokens": 14716,
+        "output_tokens": 31272
+      },
+      "n": 32
+    },
+    "info": {
+      "input_chars": 54062,
+      "usage": {
+        "input_tokens": 12285,
+        "output_tokens": 25677
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "shenzhou",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 15005,
+      "usage": {
+        "input_tokens": 8696,
+        "output_tokens": 25075
+      },
+      "n": 58
+    },
+    "info": {
+      "input_chars": 6068,
+      "usage": {
+        "input_tokens": 3810,
+        "output_tokens": 17526,
+        "cache_read_input_tokens": 256
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "sea",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 27343,
+      "usage": {
+        "input_tokens": 8042,
+        "output_tokens": 37561,
+        "cache_read_input_tokens": 256
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 40458,
+      "usage": {
+        "input_tokens": 10153,
+        "output_tokens": 28723,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "remedy",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 16460,
+      "usage": {
+        "input_tokens": 5336,
+        "output_tokens": 30881,
+        "cache_read_input_tokens": 512
+      },
+      "n": 36
+    },
+    "info": {
+      "input_chars": 10339,
+      "usage": {
+        "input_tokens": 3285,
+        "output_tokens": 32443
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "wemade",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 39652,
+      "usage": {
+        "input_tokens": 25416,
+        "output_tokens": 34291
+      },
+      "n": 55
+    },
+    "info": {
+      "input_chars": 25427,
+      "usage": {
+        "input_tokens": 16490,
+        "output_tokens": 24793,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "segasammy",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59263,
+      "usage": {
+        "input_tokens": 16276,
+        "output_tokens": 19745,
+        "cache_read_input_tokens": 512
+      },
+      "n": 5
+    },
+    "info": {
+      "input_chars": 42045,
+      "usage": {
+        "input_tokens": 11272,
+        "output_tokens": 38675
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bilibili",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 23237,
+      "usage": {
+        "input_tokens": 7319,
+        "output_tokens": 28962
+      },
+      "n": 55
+    },
+    "info": {
+      "input_chars": 27042,
+      "usage": {
+        "input_tokens": 6605,
+        "output_tokens": 22665,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "bandai",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 54360,
+      "usage": {
+        "input_tokens": 16360,
+        "output_tokens": 36258,
+        "cache_read_input_tokens": 512
+      },
+      "n": 58
+    },
+    "info": {
+      "input_chars": 43145,
+      "usage": {
+        "input_tokens": 12572,
+        "output_tokens": 29909,
+        "cache_read_input_tokens": 640
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "square",
+  "quarter": "2024Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59217,
+      "usage": {
+        "input_tokens": 15418,
+        "output_tokens": 28894,
+        "cache_read_input_tokens": 512
+      },
+      "n": 50
+    },
+    "info": {
+      "input_chars": 54391,
+      "usage": {
+        "input_tokens": 12168,
+        "output_tokens": 35261
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "century",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 40287,
+      "usage": {
+        "input_tokens": 21831,
+        "output_tokens": 21122,
+        "cache_read_input_tokens": 512
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 24204,
+      "usage": {
+        "input_tokens": 13601,
+        "output_tokens": 17770
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "capcom",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 50151,
+      "usage": {
+        "input_tokens": 16483,
+        "output_tokens": 44183
+      },
+      "n": 73
+    },
+    "info": {
+      "input_chars": 34366,
+      "usage": {
+        "input_tokens": 10815,
+        "output_tokens": 29828
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cdprojekt",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 44537,
+      "usage": {
+        "input_tokens": 15907,
+        "output_tokens": 27619,
+        "cache_read_input_tokens": 512
+      },
+      "n": 22
+    },
+    "info": {
+      "input_chars": 28009,
+      "usage": {
+        "input_tokens": 9996,
+        "output_tokens": 21245
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "gbits",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 28175,
+      "usage": {
+        "input_tokens": 15384,
+        "output_tokens": 21263,
+        "cache_read_input_tokens": 512
+      },
+      "n": 11
+    },
+    "info": {
+      "input_chars": 16870,
+      "usage": {
+        "input_tokens": 9330,
+        "output_tokens": 34217,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "dena",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 34899,
+      "usage": {
+        "input_tokens": 10249,
+        "output_tokens": 28792
+      },
+      "n": 61
+    },
+    "info": {
+      "input_chars": 18175,
+      "usage": {
+        "input_tokens": 5090,
+        "output_tokens": 17906
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "giant",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33889,
+      "usage": {
+        "input_tokens": 18318,
+        "output_tokens": 27639,
+        "cache_read_input_tokens": 384
+      },
+      "n": 25
+    },
+    "info": {
+      "input_chars": 23368,
+      "usage": {
+        "input_tokens": 13158,
+        "output_tokens": 24902,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "cyberagent",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 48820,
+      "usage": {
+        "input_tokens": 15292,
+        "output_tokens": 24198
+      },
+      "n": 39
+    },
+    "info": {
+      "input_chars": 39251,
+      "usage": {
+        "input_tokens": 10075,
+        "output_tokens": 24549,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "embracer",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59678,
+      "usage": {
+        "input_tokens": 16737,
+        "output_tokens": 23370,
+        "cache_read_input_tokens": 256
+      },
+      "n": 37
+    },
+    "info": {
+      "input_chars": 58170,
+      "usage": {
+        "input_tokens": 15335,
+        "output_tokens": 37539,
+        "cache_read_input_tokens": 256
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[40/339] {'ok': 40, 'gate_failed': 0, 'failed': 0, 'gate_not_passed': 0, 'no_sealed': 0, 'error': 0}
