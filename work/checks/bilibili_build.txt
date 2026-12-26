@@ -169,26 +169,28 @@ OK  舍入差 ('rev_games', '2024Q3', 'Q'): 原报 1822.609 vs 2025Q3 报告 182
 OK  舍入差 ('rev_ip', '2024Q3', 'Q'): 原报 567.315 vs 2025Q3 报告 567.0
 OK  舍入差 ('rev', '2024Q4', 'Q'): 原报 7734.161 vs 2025Q4 报告 7734.0
 CHK 对照不一致 ('cogs', '2024Q4', 'Q'): 原报 4945.945 (2024Q4_earnings_哔哩哔哩_Annual_Results.txt p3) vs 2025Q4 报告 -4946.0 (2025Q4_presentation_哔哩哔哩_Presentation.txt p25)
-OK  对照一致 ('gross_profit', '2024Q4', 'Q') = 2788.216 (复核于 2025Q4)
+OK  舍入差 ('gross_profit', '2024Q4', 'Q'): 原报 2788.216 vs 2025Q4 报告 2788.0
 OK  对照一致 ('gpm', '2024Q4', 'Q') = 36.1 (复核于 2025Q4)
 CHK 对照不一致 ('opex', '2024Q4', 'Q'): 原报 2661.775 (2024Q4_earnings_哔哩哔哩_Annual_Results.txt p3) vs 2025Q4 报告 -2662.0 (2025Q4_presentation_哔哩哔哩_Presentation.txt p25)
 CHK 对照不一致 ('sm_exp', '2024Q4', 'Q'): 原报 1236.593 (2024Q4_earnings_哔哩哔哩_Annual_Results.txt p3) vs 2025Q4 报告 -1237.0 (2025Q4_presentation_哔哩哔哩_Presentation.txt p25)
 CHK 对照不一致 ('ga_exp', '2024Q4', 'Q'): 原报 505.861 (2024Q4_earnings_哔哩哔哩_Annual_Results.txt p3) vs 2025Q4 报告 -506.0 (2025Q4_presentation_哔哩哔哩_Presentation.txt p25)
 CHK 对照不一致 ('rd_exp', '2024Q4', 'Q'): 原报 919.321 (2024Q4_earnings_哔哩哔哩_Annual_Results.txt p3) vs 2025Q4 报告 -919.0 (2025Q4_presentation_哔哩哔哩_Presentation.txt p25)
-OK  对照一致 ('op_profit', '2024Q4', 'Q') = 126.441 (复核于 2025Q4)
-OK  对照一致 ('adj_op_profit', '2024Q4', 'Q') = 463.058 (复核于 2025Q4)
-OK  舍入差 ('other_inc', '2024Q4', 'Q'): 原报 61.04 vs 2025Q4 报告 61.0
-OK  对照一致 ('pbt', '2024Q4', 'Q') = 65.401 (复核于 2025Q4)
-OK  对照一致 ('tax', '2024Q4', 'Q') = 23.533 (复核于 2025Q4)
-OK  对照一致 ('net_profit', '2024Q4', 'Q') = 88.934 (复核于 2025Q4)
+OK  舍入差 ('op_profit', '2024Q4', 'Q'): 原报 126.441 vs 2025Q4 报告 126.0
+OK  舍入差 ('adj_op_profit', '2024Q4', 'Q'): 原报 463.058 vs 2025Q4 报告 463.0
+OK  对照一致 ('other_inc', '2024Q4', 'Q') = 61.04 (复核于 2025Q4)
+OK  舍入差 ('pbt', '2024Q4', 'Q'): 原报 65.401 vs 2025Q4 报告 65.0
+OK  舍入差 ('tax', '2024Q4', 'Q'): 原报 23.533 vs 2025Q4 报告 24.0
+OK  舍入差 ('net_profit', '2024Q4', 'Q'): 原报 88.934 vs 2025Q4 报告 89.0
 OK  对照一致 ('np_attr', '2024Q4', 'Q') = 89.96 (复核于 2025Q4)
-OK  对照一致 ('adj_net_profit', '2024Q4', 'Q') = 452.019 (复核于 2025Q4)
+OK  舍入差 ('adj_net_profit', '2024Q4', 'Q'): 原报 452.019 vs 2025Q4 报告 452.0
 WARN 仅有对照值 ('npm', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
 WARN 仅有对照值 ('adj_npm', '2024Q4', 'Q') 来自 2025Q4（无本期原值）
 OK  舍入差 ('rev_vas', '2024Q4', 'Q'): 原报 3083.071 vs 2025Q4 报告 3083.0
 OK  舍入差 ('rev_ads', '2024Q4', 'Q'): 原报 2388.673 vs 2025Q4 报告 2389.0
 OK  舍入差 ('rev_games', '2024Q4', 'Q'): 原报 1797.537 vs 2025Q4 报告 1798.0
 OK  舍入差 ('rev_ip', '2024Q4', 'Q'): 原报 464.88 vs 2025Q4 报告 464.0
+OK  对照一致 ('dau', '2024Q4', 'Q') = 103.0 (复核于 2025Q4)
+OK  舍入差 ('mau', '2024Q4', 'Q'): 原报 340.0 vs 2025Q4 报告 339.6
 OK  对照一致 ('wavg_shares_basic', '2024Q4', 'Q') = 417.829038 (复核于 2025Q4)
 OK  对照一致 ('wavg_shares_diluted', '2024Q4', 'Q') = 424.208294 (复核于 2025Q4)
 OK  对照一致 ('rev', '2025Q1', 'Q') = 7003.248 (复核于 2026Q1)

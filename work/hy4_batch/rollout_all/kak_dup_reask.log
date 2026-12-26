@@ -1,0 +1,32 @@
+DONE kakaogames_2026Q1_info {'usage': {'input_tokens': 15941, 'output_tokens': 24518, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+--- attempt 0 {'slug': 'kakaogames', 'quarter': '2026Q1', 'task': 'info', 'state': 'ok', 'attempt': 0}
+{
+  "slug": "kakaogames",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 33626,
+      "usage": {
+        "input_tokens": 22022,
+        "output_tokens": 28403,
+        "cache_read_input_tokens": 512
+      },
+      "n": 49
+    },
+    "info": {
+      "input_chars": 24727,
+      "usage": {
+        "input_tokens": 15941,
+        "output_tokens": 24518,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+verify {'slug': 'kakaogames', 'quarter': '2026Q1', 'state': 'ok', 'errors': []}
+parts {'slug': 'kakaogames', 'quarter': '2026Q1', 'state': 'ok', 'problems': [], 'facts': 49, 'info': 8}
+validate rc 0 kakaogames: 0 errors
