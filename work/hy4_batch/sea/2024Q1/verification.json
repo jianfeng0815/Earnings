@@ -1,9 +1,7 @@
 {
   "slug": "sea",
   "quarter": "2024Q1",
-  "errors": [
-    "info: quote 6 A1: He pointed to Shopee’s integrated logistics capability as a key differentiating "
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 27343,
@@ -17,12 +15,13 @@
     "info": {
       "input_chars": 40458,
       "usage": {
-        "input_tokens": 10793,
-        "output_tokens": 41747
+        "input_tokens": 10153,
+        "output_tokens": 28723,
+        "cache_read_input_tokens": 640
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

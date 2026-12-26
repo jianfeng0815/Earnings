@@ -1,0 +1,406 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "191107",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Sales revenue  180 091  191 107  11 016  6%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "180091",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Sales revenue  180 091  191 107  11 016  6%"
+    },
+    {
+      "m": "rev_products",
+      "period": "current",
+      "raw": "184935",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Sales of products  178 069  184 935  6 866  4%"
+    },
+    {
+      "m": "rev_products",
+      "period": "prior",
+      "raw": "178069",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Sales of products  178 069  184 935  6 866  4%"
+    },
+    {
+      "m": "rev_goods",
+      "period": "current",
+      "raw": "6172",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Sales of goods for resale and materials  2 022  6 172  4 150  205%"
+    },
+    {
+      "m": "rev_goods",
+      "period": "prior",
+      "raw": "2022",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Sales of goods for resale and materials  2 022  6 172  4 150  205%"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "13854",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Cost of sales  13 989  13 854  -135  -1%"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "13989",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Cost of sales  13 989  13 854  -135  -1%"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "177253",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Gross proﬁt on sales  166 102  177 253  11 151  7%"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "166102",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Gross proﬁt on sales  166 102  177 253  11 151  7%"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "80186",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Operating costs  72 089  80 186  8 097  11%"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "72089",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Operating costs  72 089  80 186  8 097  11%"
+    },
+    {
+      "m": "selling_exp",
+      "period": "current",
+      "raw": "23989",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Selling expenses  22 051  23 989  1 938  9%"
+    },
+    {
+      "m": "selling_exp",
+      "period": "prior",
+      "raw": "22051",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Selling expenses  22 051  23 989  1 938  9%"
+    },
+    {
+      "m": "admin_exp",
+      "period": "current",
+      "raw": "56964",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Administrative expenses  49 930  56 964  7 034  14%"
+    },
+    {
+      "m": "admin_exp",
+      "period": "prior",
+      "raw": "49930",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Administrative expenses  49 930  56 964  7 034  14%"
+    },
+    {
+      "m": "research_cost",
+      "period": "current",
+      "raw": "8945",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Research works costs  8 186  8 945  759  9%"
+    },
+    {
+      "m": "research_cost",
+      "period": "prior",
+      "raw": "8186",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Research works costs  8 186  8 945  759  9%"
+    },
+    {
+      "m": "other_op_inc",
+      "period": "current",
+      "raw": "3602",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Other ope\nrating income\n4\n3 602\n3\n133"
+    },
+    {
+      "m": "other_op_inc",
+      "period": "prior",
+      "raw": "3133",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Other ope\nrating income\n4\n3 602\n3\n133"
+    },
+    {
+      "m": "other_op_exp",
+      "period": "current",
+      "raw": "2832",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Other op\nerati\nng exp\nenses\n4\n2\n832\n3\n248"
+    },
+    {
+      "m": "other_op_exp",
+      "period": "prior",
+      "raw": "3248",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Other op\nerati\nng exp\nenses\n4\n2\n832\n3\n248"
+    },
+    {
+      "m": "ebit",
+      "period": "current",
+      "raw": "97067",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " EBIT  94 013  97 067  3 054  3%"
+    },
+    {
+      "m": "ebit",
+      "period": "prior",
+      "raw": "94013",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " EBIT  94 013  97 067  3 054  3%"
+    },
+    {
+      "m": "fin_inc",
+      "period": "current",
+      "raw": "26107",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance incom\ne\n5\n26\n107\n39\n104"
+    },
+    {
+      "m": "fin_inc",
+      "period": "prior",
+      "raw": "39104",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance incom\ne\n5\n26\n107\n39\n104"
+    },
+    {
+      "m": "fin_cost",
+      "period": "current",
+      "raw": "10292",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance costs\n5\n10\n292\n20\n578"
+    },
+    {
+      "m": "fin_cost",
+      "period": "prior",
+      "raw": "20578",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Finance costs\n5\n10\n292\n20\n578"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "112882",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Profit before ta\nx\n112\n882\n112\n539"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "112539",
+      "factor": 0.001,
+      "src": "A7",
+      "quote": "Profit before ta\nx\n112\n882\n112\n539"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "6682",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Income tax  1 324  6 682  5 358  405%"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "1324",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  Income tax  1 324  6 682  5 358  405%"
+    },
+    {
+      "m": "np_cont",
+      "period": "current",
+      "raw": "106200",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt on continuing operations  111 215  106 200  -5 015  -5%"
+    },
+    {
+      "m": "np_cont",
+      "period": "prior",
+      "raw": "111215",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt on continuing operations  111 215  106 200  -5 015  -5%"
+    },
+    {
+      "m": "np_disc",
+      "period": "current",
+      "raw": "0",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt on discontinued operations  580  0  -580  -100%"
+    },
+    {
+      "m": "np_disc",
+      "period": "prior",
+      "raw": "580",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt on discontinued operations  580  0  -580  -100%"
+    },
+    {
+      "m": "np",
+      "period": "current",
+      "raw": "106200",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt  111 795  106 200  -5 595  -5%"
+    },
+    {
+      "m": "np",
+      "period": "prior",
+      "raw": "111795",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": " Net proﬁt  111 795  106 200  -5 595  -5%"
+    },
+    {
+      "m": "rev_witcher",
+      "period": "current",
+      "raw": "44723",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Witcher IP  32 852  44 723  11 871  36%"
+    },
+    {
+      "m": "rev_witcher",
+      "period": "prior",
+      "raw": "32852",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Witcher IP  32 852  44 723  11 871  36%"
+    },
+    {
+      "m": "rev_cyberpunk",
+      "period": "current",
+      "raw": "140113",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Cyberpunk IP  145 196  140 113  -5 083  -4%"
+    },
+    {
+      "m": "rev_cyberpunk",
+      "period": "prior",
+      "raw": "145196",
+      "factor": 0.001,
+      "src": "C9",
+      "quote": "  – Cyberpunk IP  145 196  140 113  -5 083  -4%"
+    },
+    {
+      "m": "rev_box",
+      "period": "current",
+      "raw": "13141",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Games\n-\nbox issues\n13\n141\n6\n794"
+    },
+    {
+      "m": "rev_box",
+      "period": "prior",
+      "raw": "6794",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Games\n-\nbox issues\n13\n141\n6\n794"
+    },
+    {
+      "m": "rev_digital",
+      "period": "current",
+      "raw": "167866",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Games\n-\ndigital issues\n167\n8\n66\n168\n506"
+    },
+    {
+      "m": "rev_digital",
+      "period": "prior",
+      "raw": "168506",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Games\n-\ndigital issues\n167\n8\n66\n168\n506"
+    },
+    {
+      "m": "rev_channel_other",
+      "period": "current",
+      "raw": "10100",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Other revenue\n10\n100\n4\n791"
+    },
+    {
+      "m": "rev_channel_other",
+      "period": "prior",
+      "raw": "4791",
+      "factor": 0.001,
+      "src": "A44",
+      "quote": "Other revenue\n10\n100\n4\n791"
+    }
+  ],
+  "missing": [
+    "rev_ip_licensing",
+    "w3_steam_ccu",
+    "cp2077_steam_ccu",
+    "cp2077_units",
+    "pl_units",
+    "cfo_q3",
+    "cfi_ytd",
+    "net_cash_q3",
+    "dev_capex_q3",
+    "cash_reserves",
+    "total_assets",
+    "noncurrent_liab",
+    "current_liab",
+    "equity",
+    "share_capital",
+    "shares_wavg"
+  ]
+}

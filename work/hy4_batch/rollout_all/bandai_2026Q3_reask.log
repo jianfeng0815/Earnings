@@ -1,3 +1,5 @@
 before gate_failed
 DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 28140, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 40}
 DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 27277, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 40}
+DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 23327, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
+attempt 0 -> {'slug': 'bandai', 'quarter': '2026Q3', 'task': 'facts', 'state': 'gate_failed', 'reason': 'gate_failed', 'attempt': 2}
