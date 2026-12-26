@@ -1,16 +1,13 @@
 {
   "slug": "paradox",
   "quarter": "2024Q4",
-  "errors": [
-    "facts: quote B10 Administrative expenses for the period amounted tobecause of The Lamplighters League amortisations\n ",
-    "facts: quote B10 Administrative expenses for the period amounted tobecause of The Lamplighters League amortisations\n "
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 59221,
       "usage": {
         "input_tokens": 15458,
-        "output_tokens": 37926,
+        "output_tokens": 39393,
         "cache_read_input_tokens": 512
       },
       "n": 55
@@ -26,5 +23,5 @@
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

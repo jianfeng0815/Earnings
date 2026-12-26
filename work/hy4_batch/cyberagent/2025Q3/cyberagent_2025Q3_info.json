@@ -1,21 +1,51 @@
 {
   "items": [
     {
+      "type": "新品管线",
+      "text": "FY2025已发布七款新游，维持高成功率；页内出现Worldwide、Eng.version、Release标签。",
+      "speaker": "",
+      "evidence": [
+        {
+          "src": "C38",
+          "quote": "[New Game] Seven new games have been released in FY 2025 and"
+        },
+        {
+          "src": "C38",
+          "quote": "maintain a high success rate"
+        },
+        {
+          "src": "C38",
+          "quote": "Worldwide  Worldwide  Eng.version"
+        },
+        {
+          "src": "C38",
+          "quote": "Release  Release  Release"
+        }
+      ]
+    },
+    {
+      "type": "新品管线",
+      "text": "FY2025新游列SD Gundam G Generation ETERNAL、Shadowverse: Worlds Beyond等。",
+      "speaker": "",
+      "evidence": [
+        {
+          "src": "C38",
+          "quote": "[New Game] Seven new games have been released in FY 2025 and"
+        },
+        {
+          "src": "C36",
+          "quote": "SD Gundam  G  Generation  ETERNAL,  Shadowverse:  Worlds Beyond,  Hello  Kitty Merch  Match"
+        }
+      ]
+    },
+    {
       "type": "产品数据",
-      "text": "ABEMA综艺节目本财年表现佳，WAU同比翻倍；近月重点为原创节目。",
+      "text": "ABEMA上线10年后Media&IP首次营业利润转正；综艺WAU同比翻倍。",
       "speaker": "",
       "evidence": [
         {
           "src": "A4",
-          "quote": "The Media & IP Business includes \"ABEMA\" and \"WINTICKET\", etc."
-        },
-        {
-          "src": "T10-12",
-          "quote": "Moving on to the individual businesses. First, starting with media and IP business."
-        },
-        {
-          "src": "T10-12",
-          "quote": "These are the trends in WAU. In recent months, we have focused on original programs."
+          "quote": "The Media & IP Business have returned to profitability for the first time in 10 years\n  after the launch of ABEMA, the new TV of the future."
         },
         {
           "src": "T10-12",
@@ -25,52 +55,22 @@
     },
     {
       "type": "产品数据",
-      "text": "Media&IP在ABEMA上线10年来首次盈利；多层收入使销售增长。",
+      "text": "游戏海外销售单季达JPY 20 billion（JPY口径）。",
       "speaker": "",
       "evidence": [
         {
-          "src": "A4",
-          "quote": "Building revenue in multiple layers, net sales grew and amounted to ¥231,543 million for the period, a 15.7%\n  year-on-year increase."
+          "src": "T10-12",
+          "quote": "Moving on to the game business."
         },
         {
-          "src": "A4",
-          "quote": "The Media & IP Business have returned to profitability for the first time in 10 years\n  after the launch of ABEMA, the new TV of the future."
-        }
-      ]
-    },
-    {
-      "type": "新品管线",
-      "text": "FY2025七款新作上线：Jujutsu Kaisen Phantom Parade、Gakuen iDOLM@STER、Chiikawa Pocket。",
-      "speaker": "",
-      "evidence": [
-        {
-          "src": "C38",
-          "quote": "[New Game] Seven new games have been released in FY 2025 and\n  maintain a high success rate"
-        },
-        {
-          "src": "C36",
-          "quote": "*  Released  after FY2024:  Jujutsu  Kaisen  Phantom  Parade,  Gakuen iDOLM@STER,  Chiikawa  Pocket,  SAKAMOTO  DAYS  FY2021  FY2022  FY2023  FY2024  FY2025  35Dangerous  Puzzle,  SD Gundam  G  Generation  ETERNAL,  Shadowverse:  Worlds Beyond,  Hello  Kitty Merch  Match"
-        }
-      ]
-    },
-    {
-      "type": "新品管线",
-      "text": "C38标注Worldwide Release、Eng.version Release；名单另含Shadowverse: Worlds Beyond。",
-      "speaker": "",
-      "evidence": [
-        {
-          "src": "C38",
-          "quote": "  Worldwide  Worldwide  Eng.version\n  Release  Release  Release"
-        },
-        {
-          "src": "C36",
-          "quote": "*  Released  after FY2024:  Jujutsu  Kaisen  Phantom  Parade,  Gakuen iDOLM@STER,  Chiikawa  Pocket,  SAKAMOTO  DAYS  FY2021  FY2022  FY2023  FY2024  FY2025  35Dangerous  Puzzle,  SD Gundam  G  Generation  ETERNAL,  Shadowverse:  Worlds Beyond,  Hello  Kitty Merch  Match"
+          "src": "T10-12",
+          "quote": "Overseas sales has gotten to JPY 20 billion in one quarter."
         }
       ]
     },
     {
       "type": "战略指引",
-      "text": "报告称IP多媒体战略在日本和全球增长、与ABEMA亲和性高，故加强IP业务。",
+      "text": "因多媒体IP业务在日本及全球快速增长且与ABEMA亲和度高，集团强化IP业务。",
       "speaker": "",
       "evidence": [
         {
@@ -81,34 +81,58 @@
     },
     {
       "type": "战略指引",
-      "text": "FY2026销售预计¥880 billion、+0.7%，因广告与Media&IP增收；游戏波动大，OP给¥50~60 billion区间。",
+      "text": "因游戏业务业绩波动性显著，2026年9月止财年营业利润按¥50~60 billion（日元口径）区间指引。",
       "speaker": "",
       "evidence": [
         {
           "src": "A5",
-          "quote": "With respect to earnings forecasts for the next fiscal year (ending September 2026), due to increased revenue in\n  Internet Advertisement Business and Media & IP Business, consolidated sales are expected to be ¥880 billion (up 0.7%\n  from the previous fiscal year). Considering the characteristics of the Game Business which have a significant volatility\n  in performance inherent, Consolidated operating income is expected to be in the range of ¥50~60 billion. And,"
+          "quote": "With respect to earnings forecasts for the next fiscal year (ending September 2026)"
+        },
+        {
+          "src": "A5",
+          "quote": "Considering the characteristics of the Game Business which have a significant volatility\n  in performance inherent, Consolidated operating income is expected to be in the range of ¥50~60 billion."
         }
       ]
     },
     {
       "type": "分析",
-      "text": "A4称游戏销售同比+10.6%受多款新热作和海外扩张成功带动；外部支付使OP同比+96.5%。",
+      "text": "依据C36/A4，FY2025Q4游戏销售76.3 Billion Yen（日元口径）、同比+70.0%，归因新热游和海外扩张。",
       "speaker": "",
       "evidence": [
         {
+          "src": "C36",
+          "quote": "FY2025"
+        },
+        {
+          "src": "C36",
+          "quote": "Q4 76.3"
+        },
+        {
+          "src": "C36",
+          "quote": "+70.0%"
+        },
+        {
+          "src": "C36",
+          "quote": "Billion Yen"
+        },
+        {
           "src": "A4",
-          "quote": "Thanks to several major new hit games and the success of overseas expansion, net sales amounted to ¥216,710\n  million, a 10.6% year-on-year increase. The transition to an external payment method has had a positive effect,\n  resulting in operating income amounted to ¥60,063 million, a 96.5% year-on-year increase."
+          "quote": "Thanks to several major new hit games and the success of overseas expansion"
         }
       ]
     },
     {
       "type": "分析",
-      "text": "A4称广告业务下半年失大客户仍同比+6.1%；AI等新业务投资致OP同比-14.0%。",
+      "text": "依据A4，广告业务下半年流失大客户，AI新业务投资令OP同比降14.0%。",
       "speaker": "",
       "evidence": [
         {
           "src": "A4",
-          "quote": "Despite losing some major clients during the second half, Internet Advertisement Business sustained ¥461,220\n  million of net sales, up 6.1% year-on-year. Due to investing in new business using AI. etc, operating income\n  amounted to ¥17,602 million, a 14.0% year-on-year decrease."
+          "quote": "Despite losing some major clients during the second half"
+        },
+        {
+          "src": "A4",
+          "quote": "Due to investing in new business using AI. etc, operating income\n  amounted to ¥17,602 million, a 14.0% year-on-year decrease."
         }
       ]
     }
