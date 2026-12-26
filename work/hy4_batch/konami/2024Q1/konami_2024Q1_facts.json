@@ -1,0 +1,529 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "360314",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Total revenue  314,321  360,314"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "314321",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Total revenue  314,321  360,314"
+    },
+    {
+      "m": "rev_product",
+      "period": "current",
+      "raw": "116807",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Product sales revenue  ¥106,833  ¥116,807"
+    },
+    {
+      "m": "rev_product",
+      "period": "prior",
+      "raw": "106833",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Product sales revenue  ¥106,833  ¥116,807"
+    },
+    {
+      "m": "rev_service",
+      "period": "current",
+      "raw": "243507",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Service and other revenue  207,488  243,507"
+    },
+    {
+      "m": "rev_service",
+      "period": "prior",
+      "raw": "207488",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Service and other revenue  207,488  243,507"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "(200277)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Total cost of revenue  (191,930)  (200,277)"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "(191930)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Total cost of revenue  (191,930)  (200,277)"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "160037",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Gross profit  122,391  160,037"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "122391",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Gross profit  122,391  160,037"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "(71825)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Selling, general and administrative expenses  (65,780)  (71,825)"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "(65780)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Selling, general and administrative expenses  (65,780)  (71,825)"
+    },
+    {
+      "m": "biz_profit",
+      "period": "current",
+      "raw": "88212",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  Year ended March 31, 2024  360,314  88,212  80,262  82,685  59,172  59,171"
+    },
+    {
+      "m": "biz_profit",
+      "period": "prior",
+      "raw": "56611",
+      "factor": 1,
+      "src": "A1",
+      "quote": "  Year ended March 31, 2023  314,321  56,611  46,185  47,120  34,895  34,895"
+    },
+    {
+      "m": "other_inc_exp",
+      "period": "current",
+      "raw": "(7950)",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Other income and other expenses, net  (10,426)  (7,950)"
+    },
+    {
+      "m": "other_inc_exp",
+      "period": "prior",
+      "raw": "(10426)",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Other income and other expenses, net  (10,426)  (7,950)"
+    },
+    {
+      "m": "op_profit",
+      "period": "current",
+      "raw": "80262",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Operating profit  46,185  80,262"
+    },
+    {
+      "m": "op_profit",
+      "period": "prior",
+      "raw": "46185",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Operating profit  46,185  80,262"
+    },
+    {
+      "m": "fin_income",
+      "period": "current",
+      "raw": "2814",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Finance income  1,550  2,814"
+    },
+    {
+      "m": "fin_income",
+      "period": "prior",
+      "raw": "1550",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Finance income  1,550  2,814"
+    },
+    {
+      "m": "fin_costs",
+      "period": "current",
+      "raw": "(665)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Finance costs  (752)  (665)"
+    },
+    {
+      "m": "fin_costs",
+      "period": "prior",
+      "raw": "(752)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Finance costs  (752)  (665)"
+    },
+    {
+      "m": "equity_method",
+      "period": "current",
+      "raw": "274",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Reference: Profit from investments accounted for using the equity method\n  Year ended March 31, 2024: ¥ 274 million\n  Year ended March 31, 2023: ¥ 137 million"
+    },
+    {
+      "m": "equity_method",
+      "period": "prior",
+      "raw": "137",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Reference: Profit from investments accounted for using the equity method\n  Year ended March 31, 2024: ¥ 274 million\n  Year ended March 31, 2023: ¥ 137 million"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "82685",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Profit before income taxes  47,120  82,685"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "47120",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Profit before income taxes  47,120  82,685"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "(23513)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Income taxes  (12,225)  (23,513)"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "(12225)",
+      "factor": -1,
+      "src": "A15",
+      "quote": "  Income taxes  (12,225)  (23,513)"
+    },
+    {
+      "m": "net_profit",
+      "period": "current",
+      "raw": "59172",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Profit for the year  34,895  59,172"
+    },
+    {
+      "m": "net_profit",
+      "period": "prior",
+      "raw": "34895",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Profit for the year  34,895  59,172"
+    },
+    {
+      "m": "np_parent",
+      "period": "current",
+      "raw": "59171",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Owners of the parent  34,895  59,171"
+    },
+    {
+      "m": "np_parent",
+      "period": "prior",
+      "raw": "34895",
+      "factor": 1,
+      "src": "A15",
+      "quote": "  Owners of the parent  34,895  59,171"
+    },
+    {
+      "m": "total_ci",
+      "period": "current",
+      "raw": "67917",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total comprehensive income for the year:  Year ended March 31, 2024: ¥67,917 million; 70.5%\n  Year ended March 31, 2023: ¥39,834 million; (32.9)%"
+    },
+    {
+      "m": "total_ci",
+      "period": "prior",
+      "raw": "39834",
+      "factor": 1,
+      "src": "A1",
+      "quote": "Total comprehensive income for the year:  Year ended March 31, 2024: ¥67,917 million; 70.5%\n  Year ended March 31, 2023: ¥39,834 million; (32.9)%"
+    },
+    {
+      "m": "guide_rev_fy",
+      "period": "current",
+      "raw": "380000",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Projected consolidated results for the fiscal year ending March 31, 2025 are as follows: total revenue of\n  ¥380,000 million; business profit of ¥92,500 million; operating profit of ¥84,500 million; profit before"
+    },
+    {
+      "m": "guide_bp_fy",
+      "period": "current",
+      "raw": "92500",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  Projected consolidated results for the fiscal year ending March 31, 2025 are as follows: total revenue of\n  ¥380,000 million; business profit of ¥92,500 million; operating profit of ¥84,500 million; profit before"
+    },
+    {
+      "m": "guide_np_fy",
+      "period": "current",
+      "raw": "59500",
+      "factor": 1,
+      "src": "A8",
+      "quote": "  income tax of ¥84,500 million; and profit attributable to owners of the parent of ¥59,500 million."
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "249121",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Digital Entertainment  ¥213,432  ¥249,121  16.7"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "213432",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Digital Entertainment  ¥213,432  ¥249,121  16.7"
+    },
+    {
+      "m": "seg_arcade_rev",
+      "period": "current",
+      "raw": "26427",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Amusement  19,533  26,427  35.3"
+    },
+    {
+      "m": "seg_arcade_rev",
+      "period": "prior",
+      "raw": "19533",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Amusement  19,533  26,427  35.3"
+    },
+    {
+      "m": "seg_gs_rev",
+      "period": "current",
+      "raw": "39729",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Gaming & Systems  38,573  39,729  3.0"
+    },
+    {
+      "m": "seg_gs_rev",
+      "period": "prior",
+      "raw": "38573",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Gaming & Systems  38,573  39,729  3.0"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "current",
+      "raw": "47631",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Sports  45,473  47,631  4.7"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "prior",
+      "raw": "45473",
+      "factor": 1,
+      "src": "A5",
+      "quote": "  Sports  45,473  47,631  4.7"
+    },
+    {
+      "m": "seg_de_bp",
+      "period": "current",
+      "raw": "79363",
+      "factor": 1,
+      "src": "A20",
+      "quote": "Business profit  ¥79,363  ¥5,187  ¥6,213  ¥2,328  ¥93,091  ¥(4,879)  88,212"
+    },
+    {
+      "m": "seg_de_bp",
+      "period": "prior",
+      "raw": "53009",
+      "factor": 1,
+      "src": "A19",
+      "quote": "Business profit  ¥53,009  ¥2,782  ¥5,169  ¥451  ¥61,411  ¥(4,800)  56,611"
+    },
+    {
+      "m": "seg_arcade_bp",
+      "period": "current",
+      "raw": "5187",
+      "factor": 1,
+      "src": "A20",
+      "quote": "Business profit  ¥79,363  ¥5,187  ¥6,213  ¥2,328  ¥93,091  ¥(4,879)  88,212"
+    },
+    {
+      "m": "seg_arcade_bp",
+      "period": "prior",
+      "raw": "2782",
+      "factor": 1,
+      "src": "A19",
+      "quote": "Business profit  ¥53,009  ¥2,782  ¥5,169  ¥451  ¥61,411  ¥(4,800)  56,611"
+    },
+    {
+      "m": "seg_gs_bp",
+      "period": "current",
+      "raw": "6213",
+      "factor": 1,
+      "src": "A20",
+      "quote": "Business profit  ¥79,363  ¥5,187  ¥6,213  ¥2,328  ¥93,091  ¥(4,879)  88,212"
+    },
+    {
+      "m": "seg_gs_bp",
+      "period": "prior",
+      "raw": "5169",
+      "factor": 1,
+      "src": "A19",
+      "quote": "Business profit  ¥53,009  ¥2,782  ¥5,169  ¥451  ¥61,411  ¥(4,800)  56,611"
+    },
+    {
+      "m": "seg_sports_bp",
+      "period": "current",
+      "raw": "2328",
+      "factor": 1,
+      "src": "A20",
+      "quote": "Business profit  ¥79,363  ¥5,187  ¥6,213  ¥2,328  ¥93,091  ¥(4,879)  88,212"
+    },
+    {
+      "m": "seg_sports_bp",
+      "period": "prior",
+      "raw": "451",
+      "factor": 1,
+      "src": "A19",
+      "quote": "Business profit  ¥53,009  ¥2,782  ¥5,169  ¥451  ¥61,411  ¥(4,800)  56,611"
+    },
+    {
+      "m": "seg_adj_bp",
+      "period": "current",
+      "raw": "(4879)",
+      "factor": 1,
+      "src": "A20",
+      "quote": "Business profit  ¥79,363  ¥5,187  ¥6,213  ¥2,328  ¥93,091  ¥(4,879)  88,212"
+    },
+    {
+      "m": "seg_adj_bp",
+      "period": "prior",
+      "raw": "(4800)",
+      "factor": 1,
+      "src": "A19",
+      "quote": "Business profit  ¥53,009  ¥2,782  ¥5,169  ¥451  ¥61,411  ¥(4,800)  56,611"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "current",
+      "raw": "71.6",
+      "factor": 1000,
+      "src": "C12",
+      "quote": "  Operating profit  46.6  71.6  25.0  +53.5%  72.5"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "46.6",
+      "factor": 1000,
+      "src": "C12",
+      "quote": "  Operating profit  46.6  71.6  25.0  +53.5%  72.5"
+    },
+    {
+      "m": "seg_sports_op",
+      "period": "current",
+      "raw": "2.0",
+      "factor": 1000,
+      "src": "C15",
+      "quote": "  Operating profit  0.2  2.0  1.8  +913.2%  2.0"
+    },
+    {
+      "m": "seg_sports_op",
+      "period": "prior",
+      "raw": "0.2",
+      "factor": 1000,
+      "src": "C15",
+      "quote": "  Operating profit  0.2  2.0  1.8  +913.2%  2.0"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "605850",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2024  605,850  427,378  427,362  70.5%  3,152.62"
+    },
+    {
+      "m": "total_assets",
+      "period": "prior",
+      "raw": "547223",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2023  547,223  376,279  376,264  68.8%  2,775.65"
+    },
+    {
+      "m": "total_equity",
+      "period": "current",
+      "raw": "427378",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2024  605,850  427,378  427,362  70.5%  3,152.62"
+    },
+    {
+      "m": "total_equity",
+      "period": "prior",
+      "raw": "376279",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2023  547,223  376,279  376,264  68.8%  2,775.65"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "70.5%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2024  605,850  427,378  427,362  70.5%  3,152.62"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "prior",
+      "raw": "68.8%",
+      "factor": 1,
+      "src": "A1",
+      "quote": "March 31, 2023  547,223  376,279  376,264  68.8%  2,775.65"
+    }
+  ],
+  "missing": [
+    "seg_other_rev",
+    "seg_other_bp",
+    "synkros_machines"
+  ]
+}

@@ -1,0 +1,809 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入（净销售额）",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: Net sales increased by 14% (20% organic growth) to SEK 4,127 million (3,628)."
+  },
+  {
+   "id": "other_op_inc",
+   "label": "其他经营收入",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Other operating income  6  89  102"
+  },
+  {
+   "id": "goods_resale",
+   "label": "转售商品成本",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Goods for resale  -1,726  -1,255"
+  },
+  {
+   "id": "other_ext_exp",
+   "label": "其他外部费用",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Other external expenses  7  -1,001  -884"
+  },
+  {
+   "id": "personnel_exp",
+   "label": "人员费用",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Personnel expenses  -1,096  -1,087"
+  },
+  {
+   "id": "da",
+   "label": "折旧、摊销及减值",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Depreciation, amortization and impairment  -766  -1,143"
+  },
+  {
+   "id": "ebit",
+   "label": "营业利润（EBIT）",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Operating profit/loss (EBIT)  121  -141"
+  },
+  {
+   "id": "cash_ebit",
+   "label": "现金EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: Cash EBIT, SEK m  203  -66"
+  },
+  {
+   "id": "adj_ebit",
+   "label": "调整后EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: Adjusted EBIT, SEK m  307  -1"
+  },
+  {
+   "id": "adj_ebitda",
+   "label": "调整后EBITDA",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: Adjusted EBITDA SEKm  933  806"
+  },
+  {
+   "id": "net_fin",
+   "label": "净财务收支",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A10: Net financial items amounted to SEK 132 million (127) in the quarter."
+  },
+  {
+   "id": "pbt",
+   "label": "税前利润",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Profit/loss before tax  252  -13"
+  },
+  {
+   "id": "tax",
+   "label": "所得税",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A10: Income tax amounted to SEK -103 million (-66) in the quarter."
+  },
+  {
+   "id": "np_cont",
+   "label": "持续经营净利润",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A10: Net profit/loss for the quarter, continuing operations amounted to SEK 149 million (-79)"
+  },
+  {
+   "id": "np",
+   "label": "本期净利润",
+   "unit": "百万瑞典克朗",
+   "section": "损益",
+   "calc": null,
+   "source": "A21: Net profit/loss for the period  149  -23"
+  },
+  {
+   "id": "fe_rev",
+   "label": "Fellowship Entertainment分部净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Fellowship Entertainment  1,045  1,072  -3%"
+  },
+  {
+   "id": "fe_pd_rev",
+   "label": "Fellowship-发行与开发净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Publishing & Development  727  988  -26%"
+  },
+  {
+   "id": "fe_lic_rev",
+   "label": "Fellowship-授权净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Licensing  317  84  277%"
+  },
+  {
+   "id": "emb_rev",
+   "label": "Embracer分部净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Embracer  3,082  2,555  21%"
+  },
+  {
+   "id": "emb_pcc_rev",
+   "label": "Embracer-PC/主机净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: PC/Console  644  630  2%"
+  },
+  {
+   "id": "emb_mob_rev",
+   "label": "Embracer-移动端净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Mobile  759  535  42%"
+  },
+  {
+   "id": "emb_es_rev",
+   "label": "Embracer-娱乐与服务净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Entertainment & Services  1,663  1,196  39%"
+  },
+  {
+   "id": "emb_oth_rev",
+   "label": "Embracer-其他净销售额",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: Other  17  195  -91%"
+  },
+  {
+   "id": "fe_cash_ebit",
+   "label": "Fellowship分部现金EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A6: Cash EBIT, SEK m  124  97"
+  },
+  {
+   "id": "fe_adj_ebit",
+   "label": "Fellowship分部调整后EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A6: Adjusted EBIT, SEK m  387  249"
+  },
+  {
+   "id": "emb_cash_ebit",
+   "label": "Embracer分部现金EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A8: Cash EBIT, SEK m  128  -109"
+  },
+  {
+   "id": "emb_adj_ebit",
+   "label": "Embracer分部调整后EBIT",
+   "unit": "百万瑞典克朗",
+   "section": "分部",
+   "calc": null,
+   "source": "A8: Adjusted EBIT, SEK m  -30  -195"
+  },
+  {
+   "id": "pd_catalog",
+   "label": "发行与开发-存量作品销售额",
+   "unit": "百万瑞典克朗",
+   "section": "产品",
+   "calc": null,
+   "source": "A6: Revenue from catalog titles amounted to SEK 511 million (564)"
+  },
+  {
+   "id": "pd_other",
+   "label": "发行与开发-其他收入（外包开发等）",
+   "unit": "百万瑞典克朗",
+   "section": "产品",
+   "calc": null,
+   "source": "A6: Other net sales amounted to SEK 217 million (425) in the quarter"
+  },
+  {
+   "id": "pcc_new",
+   "label": "PC/主机-新作销售额",
+   "unit": "百万瑞典克朗",
+   "section": "产品",
+   "calc": null,
+   "source": "A8: New releases sales 2), SEK m  191  252"
+  },
+  {
+   "id": "pcc_catalog",
+   "label": "PC/主机-存量作品销售额",
+   "unit": "百万瑞典克朗",
+   "section": "产品",
+   "calc": null,
+   "source": "A8: Catalog sales within the PC/Console business area amounted to SEK 383 million (314)"
+  },
+  {
+   "id": "pcc_other",
+   "label": "PC/主机-其他收入",
+   "unit": "百万瑞典克朗",
+   "section": "产品",
+   "calc": null,
+   "source": "A8: Other 3), SEK m  70  64"
+  },
+  {
+   "id": "headcount",
+   "label": "员工人数",
+   "unit": "人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A1: Headcount  4,936  6,165"
+  },
+  {
+   "id": "game_dev_projects",
+   "label": "在研游戏项目数",
+   "unit": "个",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A44: Total Game development projects  141  94  106  98  87  79  79  72  61"
+  },
+  {
+   "id": "capex",
+   "label": "资本开支",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A27: Capex  350  331  681"
+  },
+  {
+   "id": "ocf",
+   "label": "经营活动现金流",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A1: Cash flow from operating activities amounted to SEK 731 million (249)."
+  },
+  {
+   "id": "net_intang_inv",
+   "label": "无形资产净投资",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A1: Net investments in intangible assets, SEK m  658  793"
+  },
+  {
+   "id": "fcf_after_wc",
+   "label": "营运资本后自由现金流",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B18: Positive FCF of 55 SEKm"
+  },
+  {
+   "id": "cash",
+   "label": "现金",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B18: Cash  4,830  6,127"
+  },
+  {
+   "id": "net_cash",
+   "label": "净现金",
+   "unit": "百万瑞典克朗",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B18: Net Cash  3,267  4,237"
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "8,875",
+   "factor": 1.0,
+   "value": 8875.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Net sales, SEK m  8,875  9,356  42,206  37,665"
+  },
+  {
+   "m": "rev",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "9,356",
+   "factor": 1.0,
+   "value": 9356.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Net sales, SEK m  8,875  9,356  42,206  37,665",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "other_op_inc",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "211",
+   "factor": 1.0,
+   "value": 211.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Other operating income  211  117  575  409"
+  },
+  {
+   "m": "other_op_inc",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "117",
+   "factor": 1.0,
+   "value": 117.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Other operating income  211  117  575  409",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "goods_resale",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(3,675)",
+   "factor": -1.0,
+   "value": 3675.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Goods for resale  -3,675  -3,905  -16,773  -14,768"
+  },
+  {
+   "m": "goods_resale",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(3,905)",
+   "factor": -1.0,
+   "value": 3905.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Goods for resale  -3,675  -3,905  -16,773  -14,768",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "other_ext_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(1,881)",
+   "factor": -1.0,
+   "value": 1881.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Other external expenses  9  -1,881  -2,250  -8,998  -8,704"
+  },
+  {
+   "m": "other_ext_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(2,250)",
+   "factor": -1.0,
+   "value": 2250.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Other external expenses  9  -1,881  -2,250  -8,998  -8,704",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "personnel_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(3,743)",
+   "factor": -1.0,
+   "value": 3743.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Personnel expenses  10  -3,743  -2,676  -14,237  -12,449"
+  },
+  {
+   "m": "personnel_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(2,676)",
+   "factor": -1.0,
+   "value": 2676.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Personnel expenses  10  -3,743  -2,676  -14,237  -12,449",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "da",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(14,578)",
+   "factor": -1.0,
+   "value": 14578.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Depreciation, amortization and impairment  5  -14,578  -2,122  -21,738  -6,523"
+  },
+  {
+   "m": "da",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(2,122)",
+   "factor": -1.0,
+   "value": 2122.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Depreciation, amortization and impairment  5  -14,578  -2,122  -21,738  -6,523",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "ebit",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(20,378)",
+   "factor": 1.0,
+   "value": -20378.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Operating profit/loss (EBIT)  -20,378  -95  -20,519  194"
+  },
+  {
+   "m": "ebit",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(95)",
+   "factor": 1.0,
+   "value": -95.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Operating profit/loss (EBIT)  -20,378  -95  -20,519  194",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "adj_ebit",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,426",
+   "factor": 1.0,
+   "value": 1426.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Adjusted EBIT, SEK m  1,426  915  7,063  6,366"
+  },
+  {
+   "m": "adj_ebit",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "915",
+   "factor": 1.0,
+   "value": 915.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Adjusted EBIT, SEK m  1,426  915  7,063  6,366",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "net_fin",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,509",
+   "factor": 1.0,
+   "value": 1509.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Net financial items  12  1,509  753  1,784  4,822"
+  },
+  {
+   "m": "net_fin",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "753",
+   "factor": 1.0,
+   "value": 753.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Net financial items  12  1,509  753  1,784  4,822",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pbt",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(18,869)",
+   "factor": 1.0,
+   "value": -18869.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Profit/loss before tax  -18,869  658  -18,735  5,015"
+  },
+  {
+   "m": "pbt",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "658",
+   "factor": 1.0,
+   "value": 658.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Profit/loss before tax  -18,869  658  -18,735  5,015",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "tax",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "744",
+   "factor": 1.0,
+   "value": 744.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Income tax  744  112  558  -553"
+  },
+  {
+   "m": "tax",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "112",
+   "factor": 1.0,
+   "value": 112.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Income tax  744  112  558  -553",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "np",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(18,125)",
+   "factor": 1.0,
+   "value": -18125.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Net profit/loss for the period  -18,125  770  -18,177  4,462"
+  },
+  {
+   "m": "np",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "770",
+   "factor": 1.0,
+   "value": 770.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 34,
+   "quote": "Net profit/loss for the period  -18,125  770  -18,177  4,462",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pcc_new",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "692",
+   "factor": 1.0,
+   "value": 692.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "New releases sales, SEK m  692  544  4,185  2,894"
+  },
+  {
+   "m": "pcc_new",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "544",
+   "factor": 1.0,
+   "value": 544.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "New releases sales, SEK m  692  544  4,185  2,894",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pcc_catalog",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,648",
+   "factor": 1.0,
+   "value": 1648.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "Back catalog sales 2), SEK m  1,648  1,693  6,914  7,134"
+  },
+  {
+   "m": "pcc_catalog",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1,693",
+   "factor": 1.0,
+   "value": 1693.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "Back catalog sales 2), SEK m  1,648  1,693  6,914  7,134",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pcc_other",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "787",
+   "factor": 1.0,
+   "value": 787.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "Other1), SEK m  787  1,241  3,311  3,417"
+  },
+  {
+   "m": "pcc_other",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1,241",
+   "factor": 1.0,
+   "value": 1241.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 9,
+   "quote": "Other1), SEK m  787  1,241  3,311  3,417",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "headcount",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "12,069",
+   "factor": 1.0,
+   "value": 12069.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Total headcount  12,069  16,601  12,069  16,601"
+  },
+  {
+   "m": "headcount",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "16,601",
+   "factor": 1.0,
+   "value": 16601.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Total headcount  12,069  16,601  12,069  16,601",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "game_dev_projects",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "141",
+   "factor": 1.0,
+   "value": 141.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Total game development projects  141  221  141  221"
+  },
+  {
+   "m": "game_dev_projects",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "221",
+   "factor": 1.0,
+   "value": 221.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Total game development projects  141  221  141  221",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "ocf",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,801",
+   "factor": 1.0,
+   "value": 1801.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Cash flow from operating activities, SEK m  1,801  1,643  7,888  5,383"
+  },
+  {
+   "m": "ocf",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1,643",
+   "factor": 1.0,
+   "value": 1643.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Cash flow from operating activities, SEK m  1,801  1,643  7,888  5,383",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "net_intang_inv",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,516",
+   "factor": 1.0,
+   "value": 1516.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Net investments in intangible assets, SEK m  1,516  1,807  7,009  5,996"
+  },
+  {
+   "m": "net_intang_inv",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1,807",
+   "factor": 1.0,
+   "value": 1807.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 1,
+   "quote": "Net investments in intangible assets, SEK m  1,516  1,807  7,009  5,996",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "fcf_after_wc",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "488",
+   "factor": 1.0,
+   "value": 488.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 18,
+   "quote": "Free cash flow after changes in working capital amounted to SEK 488 million (-32) (see page 58)."
+  },
+  {
+   "m": "fcf_after_wc",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "(-32)",
+   "factor": -1.0,
+   "value": 32.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 18,
+   "quote": "Free cash flow after changes in working capital amounted to SEK 488 million (-32) (see page 58).",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "cash",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "3,507",
+   "factor": 1.0,
+   "value": 3507.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 18,
+   "quote": "Cash and cash equivalents at the end of period  3,507  4,662  3,507  4,662"
+  },
+  {
+   "m": "cash",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "4,662",
+   "factor": 1.0,
+   "value": 4662.0,
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 18,
+   "quote": "Cash and cash equivalents at the end of period  3,507  4,662  3,507  4,662",
+   "restated_in": "2024Q1"
+  }
+ ]
+}

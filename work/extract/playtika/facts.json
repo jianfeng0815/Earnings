@@ -1,0 +1,325 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Revenues  $  673.8  $  674.6"
+  },
+  {
+   "id": "cost_of_rev",
+   "label": "营业成本",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Cost of revenue  175.0  178.4"
+  },
+  {
+   "id": "rnd",
+   "label": "研发费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Research and development  86.8  98.8"
+  },
+  {
+   "id": "snm",
+   "label": "销售及营销费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Sales and marketing  167.8  206.3"
+  },
+  {
+   "id": "gna",
+   "label": "一般及行政费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: General and administrative  123.9  91.2"
+  },
+  {
+   "id": "impairment",
+   "label": "减值费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Impairment charges  4.1  1.5"
+  },
+  {
+   "id": "total_costs",
+   "label": "总成本及费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Total costs and expenses  557.6  576.2"
+  },
+  {
+   "id": "op_income",
+   "label": "经营利润",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Income from operations  116.2  98.4"
+  },
+  {
+   "id": "interest_other",
+   "label": "利息及其他净额",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Interest and other, net  23.8  40.3"
+  },
+  {
+   "id": "pretax",
+   "label": "税前利润",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Income before income taxes  92.4  58.1"
+  },
+  {
+   "id": "tax",
+   "label": "所得税费用",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A8: Provision for income taxes  52.0  19.0"
+  },
+  {
+   "id": "net_income",
+   "label": "净利润",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A3: Net income  $  40.4  $  39.1"
+  },
+  {
+   "id": "adj_ebitda",
+   "label": "调整后EBITDA",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A3: Adjusted EBITDA  $  252.1  $  217.5"
+  },
+  {
+   "id": "adj_ebitda_margin",
+   "label": "调整后EBITDA利润率",
+   "unit": "%",
+   "section": "损益",
+   "calc": null,
+   "source": "A3: Adjusted EBITDA margin  37.4 %  32.2 %"
+  },
+  {
+   "id": "adj_net_income",
+   "label": "调整后净利润",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Adjusted Net Income  $  120.7  $  65.8"
+  },
+  {
+   "id": "contingent_consid_chg",
+   "label": "或有对价估值变动",
+   "unit": "百万美元",
+   "section": "损益",
+   "calc": null,
+   "source": "A10: Changes in estimated value of contingent\n  consideration  80.0  30.8"
+  },
+  {
+   "id": "rev_dtc",
+   "label": "直营(DTC)平台收入",
+   "unit": "百万美元",
+   "section": "分部",
+   "calc": null,
+   "source": "A1: DTC platforms revenue of $275.1 million decreased (4.1)% sequentially and increased 31.4% year over year."
+  },
+  {
+   "id": "rev_bingo_blitz",
+   "label": "Bingo Blitz收入",
+   "unit": "百万美元",
+   "section": "产品",
+   "calc": null,
+   "source": "A1: Bingo Blitz revenue of $133.0 million decreased (8.3)% sequentially and (18.2)% year over year."
+  },
+  {
+   "id": "rev_disney_solitaire",
+   "label": "Disney Solitaire收入",
+   "unit": "百万美元",
+   "section": "产品",
+   "calc": null,
+   "source": "A1: Disney Solitaire revenue of $111.2 million decreased (21.9)% sequentially and increased 88.4% year over year."
+  },
+  {
+   "id": "rev_junes_journey",
+   "label": "June's Journey收入",
+   "unit": "百万美元",
+   "section": "产品",
+   "calc": null,
+   "source": "A1: June’s Journey revenue of $76.6 million increased 2.4% sequentially and 12.1% year over year."
+  },
+  {
+   "id": "dau",
+   "label": "平均日活跃用户(DAU)",
+   "unit": "百万",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: Average DAUs  7.1  8.2"
+  },
+  {
+   "id": "dpu",
+   "label": "平均日付费用户(DPU)",
+   "unit": "千",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: Average DPUs (in thousands)  333  354"
+  },
+  {
+   "id": "payer_conversion",
+   "label": "平均日付费转化率",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: Average Daily Payer Conversion  4.7 %  4.3 %"
+  },
+  {
+   "id": "arpdau",
+   "label": "每日活跃用户平均收入(ARPDAU)",
+   "unit": "美元",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: ARPDAU  $  1.03  $  0.89"
+  },
+  {
+   "id": "mau",
+   "label": "平均月活跃用户(MAU)",
+   "unit": "百万",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: Average MAUs  21.5  26.4"
+  },
+  {
+   "id": "cash",
+   "label": "现金及现金等价物",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Cash and cash equivalents  $  574.9  $  684.2"
+  },
+  {
+   "id": "st_investments",
+   "label": "短期投资",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Short-term investments  19.7  136.0"
+  },
+  {
+   "id": "cash_sti",
+   "label": "现金、现金等价物及短期投资合计",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A1: Cash, cash equivalents, and short-term investments totaled $594.6 million as of September 30, 2026."
+  },
+  {
+   "id": "total_assets",
+   "label": "总资产",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Total assets  $  3,350.9  $  3,718.9"
+  },
+  {
+   "id": "goodwill",
+   "label": "商誉",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Goodwill  1,695.7  1,695.7"
+  },
+  {
+   "id": "contingent_consid_cur",
+   "label": "或有对价(流动)",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Contingent consideration  320.0  454.0"
+  },
+  {
+   "id": "contingent_consid_nc",
+   "label": "或有对价(非流动)",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Contingent consideration  130.0  280.0"
+  },
+  {
+   "id": "lt_debt",
+   "label": "长期债务",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Long-term debt  2,370.3  2,378.0"
+  },
+  {
+   "id": "total_liab",
+   "label": "总负债",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Total liabilities  3,709.2  4,130.3"
+  },
+  {
+   "id": "total_equity",
+   "label": "股东权益(亏绌)合计",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A6: Total stockholders' deficit  (358.3)  (411.4)"
+  },
+  {
+   "id": "ocf_9m",
+   "label": "经营活动现金流(前九个月累计)",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: Cash flows from operating activities  $  224.4  $  281.8"
+  },
+  {
+   "id": "fcf_9m",
+   "label": "自由现金流(前九个月累计)",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: Free Cash Flow  $  177.5  $  217.9"
+  },
+  {
+   "id": "contingent_consid_paid_9m",
+   "label": "支付或有对价(前九个月累计)",
+   "unit": "百万美元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: Payment of contingent consideration  (350.0)  —"
+  },
+  {
+   "id": "shares_outstanding",
+   "label": "流通股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A6: 382.7 and 377.0 shares outstanding"
+  },
+  {
+   "id": "wavg_shares_diluted",
+   "label": "加权平均股数(稀释)",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A8: diluted  382.9  368.2"
+  }
+ ],
+ "facts": []
+}

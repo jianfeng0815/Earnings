@@ -303,7 +303,11 @@ def quote_ok(quote, ref, src, slug=None):
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(body):
-        for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body)):
+        # A printed column wraps words with a hyphen plus newline ("world-\nwide").
+        # The model's continuous excerpt removes that hyphen, so compare both
+        # forms; same pinned page/file/layout column, no cross-column stitching.
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
             if flat(clean(quote)) in flat(clean(s)): return True
         # Bilibili-style HTML tables use "|" as a column delimiter while the
         # PDF extraction uses the same glyph as an apostrophe (\x92). Both are

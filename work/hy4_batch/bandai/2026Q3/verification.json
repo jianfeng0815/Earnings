@@ -3,9 +3,11 @@
   "quarter": "2026Q3",
   "errors": [
     "facts: gateway/usage not sealed on HY4",
+    "facts: evidence hash drift",
     "facts: prompt hash drift (usage)",
     "info: gateway/usage not sealed on HY4",
-    "info: evidence hash drift"
+    "info: evidence hash drift",
+    "info: prompt hash drift (usage)"
   ],
   "stats": {
     "facts": {

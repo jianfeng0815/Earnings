@@ -1,0 +1,855 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Sales revenue  208 175  302 924  643 483  657 946"
+  },
+  {
+   "id": "rev_products",
+   "label": "产品销售收入",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Sales of products  2  202 756  288 476  623 796  624 552"
+  },
+  {
+   "id": "rev_goods",
+   "label": "商品及材料销售收入",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Sales of goods for resale and materials  2  5 419  14 448  19 687  33 394"
+  },
+  {
+   "id": "cogs",
+   "label": "销售成本",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Cost of sales of products, goods for resale and materials  14 331  23 310  43 721  61 307"
+  },
+  {
+   "id": "gross_profit",
+   "label": "毛利",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Gross profit on sales  193 844  279 614  599 762  596 639"
+  },
+  {
+   "id": "opex",
+   "label": "经营费用合计",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "D13: Operating costs  85 674  93 758  8 084  9%"
+  },
+  {
+   "id": "selling_exp",
+   "label": "销售费用",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Selling expenses  3  40 813  31 006  97 911  89 674"
+  },
+  {
+   "id": "admin_exp",
+   "label": "管理费用",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Administrative expenses, including:  3  61 677  61 454  171 186  157 808"
+  },
+  {
+   "id": "research_cost",
+   "label": "研究项目费用(含于管理费用)",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: cost of research projects  3  10 276  10 174  29 276  28 051"
+  },
+  {
+   "id": "other_op_inc",
+   "label": "其他经营收入",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Other operating income  4  10 688  9 141  23 028  17 293"
+  },
+  {
+   "id": "other_op_exp",
+   "label": "其他经营支出",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Other operating expenses  4  1 956  2 299  8 231  6 115"
+  },
+  {
+   "id": "ebit",
+   "label": "营业利润",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Operating profit  100 086  193 940  345 456  360 132"
+  },
+  {
+   "id": "fin_inc",
+   "label": "财务收入",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Finance income  5  20 211  24 762  62 721  90 460"
+  },
+  {
+   "id": "fin_cost",
+   "label": "财务费用",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Finance costs  5  6 030  8 494  19 268  38 539"
+  },
+  {
+   "id": "pbt",
+   "label": "税前利润",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Profit before tax  114 267  210 208  388 909  412 053"
+  },
+  {
+   "id": "tax",
+   "label": "所得税",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Income tax  6  5 755  19 310  31 249  39 545"
+  },
+  {
+   "id": "np_cont",
+   "label": "持续经营净利润",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Net profit on continuing operations  108 512  190 898  357 660  372 508"
+  },
+  {
+   "id": "np_disc",
+   "label": "终止经营净利润",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Net profit on discontinued operations  7  -  2 594  -  1 714"
+  },
+  {
+   "id": "np",
+   "label": "净利润",
+   "unit": "百万PLN",
+   "section": "损益",
+   "calc": null,
+   "source": "A7: Net profit  108 512  193 492  357 660  374 222"
+  },
+  {
+   "id": "rev_witcher",
+   "label": "巫师IP自有项目收入",
+   "unit": "百万PLN",
+   "section": "产品",
+   "calc": null,
+   "source": "A33: The Witcher - own projects  40 819  28 341  112 545  93 834"
+  },
+  {
+   "id": "rev_cyberpunk",
+   "label": "赛博朋克IP自有项目收入",
+   "unit": "百万PLN",
+   "section": "产品",
+   "calc": null,
+   "source": "A33: Cyberpunk - own projects  137 913  263 899  406 512  543 832"
+  },
+  {
+   "id": "rev_ip_licensing",
+   "label": "IP授权收入",
+   "unit": "百万PLN",
+   "section": "产品",
+   "calc": null,
+   "source": "A33: Revenue from IP licensing  29 380  10 559  124 196  19 940"
+  },
+  {
+   "id": "rev_box",
+   "label": "游戏实体版收入",
+   "unit": "百万PLN",
+   "section": "分部",
+   "calc": null,
+   "source": "A32: Games - box issues  9 482  21 242  37 475  55 823"
+  },
+  {
+   "id": "rev_digital",
+   "label": "游戏数字版收入",
+   "unit": "百万PLN",
+   "section": "分部",
+   "calc": null,
+   "source": "A32: Games - digital issues  168 863  271 122  481 337  582 182"
+  },
+  {
+   "id": "rev_channel_other",
+   "label": "其他渠道收入(主要为IP授权)",
+   "unit": "百万PLN",
+   "section": "分部",
+   "calc": null,
+   "source": "A32: Other revenue  29 830  10 560  124 671  19 941"
+  },
+  {
+   "id": "w3_steam_ccu",
+   "label": "巫师3重制版Steam同时在线峰值",
+   "unit": "千人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A28: concurrent players on Steam, at the same time reached 138 thousand"
+  },
+  {
+   "id": "cp2077_steam_ccu",
+   "label": "赛博朋克2077 Steam同时在线峰值(10月)",
+   "unit": "千人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "C1: Cyberpunk 2077 reached  its highest Steam concurrent player figure, at over 187 thousand"
+  },
+  {
+   "id": "cp2077_units",
+   "label": "赛博朋克2077累计销量",
+   "unit": "百万份",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A28: Cyberpunk 2077 had sold 40 million copies"
+  },
+  {
+   "id": "pl_units",
+   "label": "往日之影累计销量",
+   "unit": "百万份",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A28: the sales of Phantom Liberty, the Cyberpunk 2077 expansion, exceeded 15 million copies"
+  },
+  {
+   "id": "cfo_q3",
+   "label": "经营活动现金净流入(Q3)",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A16: Net cash inflows from operating activities of PLN 249 735"
+  },
+  {
+   "id": "cfi_ytd",
+   "label": "投资活动现金净额(1-9月)",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A3: Net cash from investing activities  (556 197)  (363 044)  (129 953)  (85 694)"
+  },
+  {
+   "id": "net_cash_q3",
+   "label": "现金净流入(Q3)",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A16: The total amount of Net cash inflows for the third quarter of the current year was PLN 27 605 thousand."
+  },
+  {
+   "id": "dev_capex_q3",
+   "label": "开发项目现金支出(Q3)",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A16: financing of cash outflows related to development projects in progress of PLN 176 851 thousand"
+  },
+  {
+   "id": "cash_reserves",
+   "label": "现金储备(现金+3个月以上存款+债券)",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "C2: ourcashreservesgrewby31millionPLN,toover1.3billionPLN"
+  },
+  {
+   "id": "total_assets",
+   "label": "总资产",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A3: Total assets  3 953 371  3 503 320  905 242  828 855"
+  },
+  {
+   "id": "noncurrent_liab",
+   "label": "非流动负债",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A3: Non-current liabilities  42 611  33 157  9 757  7 845"
+  },
+  {
+   "id": "current_liab",
+   "label": "流动负债",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A3: Current liabilities  222 786  180 304  51 013  42 658"
+  },
+  {
+   "id": "equity",
+   "label": "股东权益",
+   "unit": "百万PLN",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A3: Equity  3 687 974  3 289 859  844 471  778 352"
+  },
+  {
+   "id": "share_capital",
+   "label": "股本",
+   "unit": "百万PLN",
+   "section": "股本",
+   "calc": null,
+   "source": "A3: Share capital  99 911  99 911  22 878  23 638"
+  },
+  {
+   "id": "shares_wavg",
+   "label": "加权平均流通股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A3: Weighted average number of outstanding shares"
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "226785",
+   "factor": 0.001,
+   "value": 226.785,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Sales revenue  174 757  226 785  187 238  44 234  -4 687  52 028  30%"
+  },
+  {
+   "m": "rev",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "174757",
+   "factor": 0.001,
+   "value": 174.757,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Sales revenue  174 757  226 785  187 238  44 234  -4 687  52 028  30%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_products",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "185591",
+   "factor": 0.001,
+   "value": 185.591,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Sales of prod\nucts\n17\n185 591\n130\n595"
+  },
+  {
+   "m": "rev_products",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "130595",
+   "factor": 0.001,
+   "value": 130.595,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Sales of prod\nucts\n17\n185 591\n130\n595",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_goods",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "40566",
+   "factor": 0.001,
+   "value": 40.566,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Sales of goods for resale and materials  43 734  40 566  2 897  44 132  -6 463  -3 168  -7%"
+  },
+  {
+   "m": "rev_goods",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "43734",
+   "factor": 0.001,
+   "value": 43.734,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Sales of goods for resale and materials  43 734  40 566  2 897  44 132  -6 463  -3 168  -7%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "cogs",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "62053",
+   "factor": 0.001,
+   "value": 62.053,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Cost of sales  54 252  62 053  34 644  32 188  -4 779  7 801  14%"
+  },
+  {
+   "m": "cogs",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "54252",
+   "factor": 0.001,
+   "value": 54.252,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Cost of sales  54 252  62 053  34 644  32 188  -4 779  7 801  14%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "gross_profit",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "164732",
+   "factor": 0.001,
+   "value": 164.732,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 43,
+   "quote": "Gross profit/(lo\nss) on sales\n152 594\n12 04\n6\n92\n164 732"
+  },
+  {
+   "m": "gross_profit",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "120505",
+   "factor": 0.001,
+   "value": 120.505,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 44,
+   "quote": "Gross profit/(lo\nss) on sales\n108 111\n1\n2 470\n(7\n6)\n120 5\n05",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "opex",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "83436",
+   "factor": 0.001,
+   "value": 83.436,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Operating costs  49 480  83 436  71 451  11 945  40  33 956  69%"
+  },
+  {
+   "m": "opex",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "49480",
+   "factor": 0.001,
+   "value": 49.48,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Operating costs  49 480  83 436  71 451  11 945  40  33 956  69%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "selling_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "31229",
+   "factor": 0.001,
+   "value": 31.229,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Selling expenses  39 048  31 229  21 487  9 788  -46  -7 819  -20%"
+  },
+  {
+   "m": "selling_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "39048",
+   "factor": 0.001,
+   "value": 39.048,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Selling expenses  39 048  31 229  21 487  9 788  -46  -7 819  -20%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "admin_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "54359",
+   "factor": 0.001,
+   "value": 54.359,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Administrative expenses  30 328  54 359  52 183  2 167  9  24 031  79%"
+  },
+  {
+   "m": "admin_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "30328",
+   "factor": 0.001,
+   "value": 30.328,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Administrative expenses  30 328  54 359  52 183  2 167  9  24 031  79%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "research_cost",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "20643",
+   "factor": 0.001,
+   "value": 20.643,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– Research works costs  1 430  20 643  20 643  19 213  1 344%"
+  },
+  {
+   "m": "research_cost",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1430",
+   "factor": 0.001,
+   "value": 1.43,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– Research works costs  1 430  20 643  20 643  19 213  1 344%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "other_op_inc",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "3524",
+   "factor": 0.001,
+   "value": 3.524,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Other ope\nrating income\n19\n3 524\n25 791"
+  },
+  {
+   "m": "other_op_inc",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "25791",
+   "factor": 0.001,
+   "value": 25.791,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Other ope\nrating income\n19\n3 524\n25 791",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "other_op_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1371",
+   "factor": 0.001,
+   "value": 1.371,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Other op\neratin\ng expens\nes\n19\n1 371\n5 897"
+  },
+  {
+   "m": "other_op_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "5897",
+   "factor": 0.001,
+   "value": 5.897,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Other op\neratin\ng expens\nes\n19\n1 371\n5 897",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "ebit",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "81296",
+   "factor": 0.001,
+   "value": 81.296,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "EBIT  71 025  81 296  81 143  101  52  10 271  14%"
+  },
+  {
+   "m": "ebit",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "71025",
+   "factor": 0.001,
+   "value": 71.025,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "EBIT  71 025  81 296  81 143  101  52  10 271  14%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "fin_inc",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "20107",
+   "factor": 0.001,
+   "value": 20.107,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Finance incom\ne\n20\n20 107\n19\n286"
+  },
+  {
+   "m": "fin_inc",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "19286",
+   "factor": 0.001,
+   "value": 19.286,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Finance incom\ne\n20\n20 107\n19\n286",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "fin_cost",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "4213",
+   "factor": 0.001,
+   "value": 4.213,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 44,
+   "quote": "Finance costs\n2 428\n1 818\n(33)\n4 213"
+  },
+  {
+   "m": "fin_cost",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "10461",
+   "factor": 0.001,
+   "value": 10.461,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Finance costs\n20\n4 2\n13\n10 461",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pbt",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "97190",
+   "factor": 0.001,
+   "value": 97.19,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Profit/(loss) b\nefore tax\n97 190\n79\n850"
+  },
+  {
+   "m": "pbt",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "79850",
+   "factor": 0.001,
+   "value": 79.85,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 9,
+   "quote": "Profit/(loss) b\nefore tax\n97 190\n79\n850",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "tax",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(2,872)",
+   "factor": -0.001,
+   "value": 2.872,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Income tax  10 450  -2 872  -2 950  79  -1  -13 322  -127%"
+  },
+  {
+   "m": "tax",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "10450",
+   "factor": 0.001,
+   "value": 10.45,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Income tax  10 450  -2 872  -2 950  79  -1  -13 322  -127%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "np_cont",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "100062",
+   "factor": 0.001,
+   "value": 100.062,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
+  },
+  {
+   "m": "np_cont",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "69400",
+   "factor": 0.001,
+   "value": 69.4,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "np",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "100062",
+   "factor": 0.001,
+   "value": 100.062,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
+  },
+  {
+   "m": "np",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "69400",
+   "factor": 0.001,
+   "value": 69.4,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_witcher",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "28226",
+   "factor": 0.001,
+   "value": 28.226,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– The Witcher 1, 2, 3 + expansions *  48 065  28 226  28 061  -19 840  -41%"
+  },
+  {
+   "m": "rev_witcher",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "48065",
+   "factor": 0.001,
+   "value": 48.065,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– The Witcher 1, 2, 3 + expansions *  48 065  28 226  28 061  -19 840  -41%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_cyberpunk",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "146235",
+   "factor": 0.001,
+   "value": 146.235,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– CP 2077 + expansion *  75 396  146 235  144 524  70 839  94%"
+  },
+  {
+   "m": "rev_cyberpunk",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "75396",
+   "factor": 0.001,
+   "value": 75.396,
+   "file": "2024Q1_presentation_CD Projekt_Presentation.txt",
+   "page": 9,
+   "quote": "– CP 2077 + expansion *  75 396  146 235  144 524  70 839  94%",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_box",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "10820",
+   "factor": 0.001,
+   "value": 10.82,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 42,
+   "quote": "Games\n-\nbox issues\n10 820\n-\n-\n1\n0 820"
+  },
+  {
+   "m": "rev_box",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "12287",
+   "factor": 0.001,
+   "value": 12.287,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 42,
+   "quote": "Games\n-\nbox issues\n12 287\n-\n-\n12 287",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_digital",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "205857",
+   "factor": 0.001,
+   "value": 205.857,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 92,
+   "quote": "Games\n-\ndigital issues\n20\n5 857\n156 3\n26"
+  },
+  {
+   "m": "rev_digital",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "156326",
+   "factor": 0.001,
+   "value": 156.326,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 42,
+   "quote": "Games\n-\ndigital issues\n116 812\n41 445\n(1 93\n1)\n156 326",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rev_channel_other",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "10108",
+   "factor": 0.001,
+   "value": 10.108,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 92,
+   "quote": "Other revenue\n10 108\n6 144"
+  },
+  {
+   "m": "rev_channel_other",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "6144",
+   "factor": 0.001,
+   "value": 6.144,
+   "file": "2024Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+   "page": 92,
+   "quote": "Other revenue\n10 108\n6 144",
+   "restated_in": "2024Q1"
+  }
+ ]
+}

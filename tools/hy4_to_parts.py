@@ -148,6 +148,10 @@ def fact_rows(slug, quarter, fa, cmap):
             cand = raw + "%" if not raw.startswith("(") else raw[:-1] + "%)"
             if norm_quote(cand.strip("()")) in qnorm:
                 raw = cand
+        # Bandai's "increased to 103.0% year on year" is an index (prior year
+        # = 100), not a +103% change. The delivered contract has no index unit;
+        # keep the official number, store it as a plain index and let the
+        # metric-contract review rename/label it, rather than editing sources.
         row = {"m": m, "q": quarter if per == "current" else prevq, "kind": kind,
                "raw": raw, "factor": factor, "value": v,
                "file": file, "page": page, "quote": f["quote"]}
@@ -206,7 +210,10 @@ def fix_citation(row, slug):
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-")
     def body_ok(body):
-        for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body)):
+        # A printed column wraps words with a hyphen plus newline; the model's
+        # continuous excerpt has no hyphen. Same pinned page/file/layout column.
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        for s in (body, body.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", body), dehy(body)):
             if flat(clean(q)) in flat(clean(s)): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(q)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(body)))
@@ -238,8 +245,9 @@ def fix_citation(row, slug):
                  if x.is_file() and x.stem == stem and x.suffix.lower() == ".pdf"), None)
     if path and row["page"]:
         for b in P.pdf_blocks(path, int(row["page"])):
-            clean = re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", b)
-            if q in norm_quote(clean) or q in re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", norm_quote(clean)):
+            cleanb = re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", b)
+            cleanb = re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", cleanb)
+            if q in norm_quote(cleanb) or q in re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", norm_quote(cleanb)):
                 return row, None
     return row, f"quote not locatable in text cache: {row['file']} p{row['page']} {row['quote'][:90]}"
 

@@ -4,18 +4,19 @@
   "errors": [],
   "stats": {
     "facts": {
-      "input_chars": 58952,
+      "input_chars": 58963,
       "usage": {
-        "input_tokens": 17812,
-        "output_tokens": 25398
+        "input_tokens": 17894,
+        "output_tokens": 35294
       },
-      "n": 8
+      "n": 52
     },
     "info": {
       "input_chars": 47225,
       "usage": {
-        "input_tokens": 12528,
-        "output_tokens": 26989
+        "input_tokens": 12294,
+        "output_tokens": 32351,
+        "cache_read_input_tokens": 256
       },
       "n": 8
     }

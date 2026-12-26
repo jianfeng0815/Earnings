@@ -15,12 +15,13 @@
   ],
   "usage": {
     "facts": {
-      "input_tokens": 15398,
-      "output_tokens": 13722
+      "input_tokens": 15089,
+      "output_tokens": 15526,
+      "cache_read_input_tokens": 384
     },
     "info": {
-      "input_tokens": 10285,
-      "output_tokens": 22810
+      "input_tokens": 10307,
+      "output_tokens": 32066
     }
   },
   "applied": true

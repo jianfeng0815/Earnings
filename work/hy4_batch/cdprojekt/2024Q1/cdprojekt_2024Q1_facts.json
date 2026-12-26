@@ -3,7 +3,7 @@
     {
       "m": "rev",
       "period": "current",
-      "raw": "226 785",
+      "raw": "226785",
       "factor": 0.001,
       "src": "B9",
       "quote": "Sales revenue  174 757  226 785  187 238  44 234  -4 687  52 028  30%"
@@ -11,7 +11,7 @@
     {
       "m": "rev",
       "period": "prior",
-      "raw": "174 757",
+      "raw": "174757",
       "factor": 0.001,
       "src": "B9",
       "quote": "Sales revenue  174 757  226 785  187 238  44 234  -4 687  52 028  30%"
@@ -19,7 +19,7 @@
     {
       "m": "rev_products",
       "period": "current",
-      "raw": "185 591",
+      "raw": "185591",
       "factor": 0.001,
       "src": "A9",
       "quote": "Sales of prod\nucts\n17\n185 591\n130\n595"
@@ -27,7 +27,7 @@
     {
       "m": "rev_products",
       "period": "prior",
-      "raw": "130\n595",
+      "raw": "130595",
       "factor": 0.001,
       "src": "A9",
       "quote": "Sales of prod\nucts\n17\n185 591\n130\n595"
@@ -35,7 +35,7 @@
     {
       "m": "rev_goods",
       "period": "current",
-      "raw": "40 566",
+      "raw": "40566",
       "factor": 0.001,
       "src": "B9",
       "quote": "Sales of goods for resale and materials  43 734  40 566  2 897  44 132  -6 463  -3 168  -7%"
@@ -43,7 +43,7 @@
     {
       "m": "rev_goods",
       "period": "prior",
-      "raw": "43 734",
+      "raw": "43734",
       "factor": 0.001,
       "src": "B9",
       "quote": "Sales of goods for resale and materials  43 734  40 566  2 897  44 132  -6 463  -3 168  -7%"
@@ -51,7 +51,7 @@
     {
       "m": "cogs",
       "period": "current",
-      "raw": "62 053",
+      "raw": "62053",
       "factor": 0.001,
       "src": "B9",
       "quote": "Cost of sales  54 252  62 053  34 644  32 188  -4 779  7 801  14%"
@@ -59,7 +59,7 @@
     {
       "m": "cogs",
       "period": "prior",
-      "raw": "54 252",
+      "raw": "54252",
       "factor": 0.001,
       "src": "B9",
       "quote": "Cost of sales  54 252  62 053  34 644  32 188  -4 779  7 801  14%"
@@ -67,23 +67,23 @@
     {
       "m": "gross_profit",
       "period": "current",
-      "raw": "164 732",
+      "raw": "164732",
       "factor": 0.001,
-      "src": "B9",
-      "quote": "Gross proﬁt on sales  120 505  164 732  152 594  12 046  92  44 227  37%"
+      "src": "A43",
+      "quote": "Gross profit/(lo\nss) on sales\n152 594\n12 04\n6\n92\n164 732"
     },
     {
       "m": "gross_profit",
       "period": "prior",
-      "raw": "120 505",
+      "raw": "120505",
       "factor": 0.001,
-      "src": "B9",
-      "quote": "Gross proﬁt on sales  120 505  164 732  152 594  12 046  92  44 227  37%"
+      "src": "A44",
+      "quote": "Gross profit/(lo\nss) on sales\n108 111\n1\n2 470\n(7\n6)\n120 5\n05"
     },
     {
       "m": "opex",
       "period": "current",
-      "raw": "83 436",
+      "raw": "83436",
       "factor": 0.001,
       "src": "B9",
       "quote": "Operating costs  49 480  83 436  71 451  11 945  40  33 956  69%"
@@ -91,7 +91,7 @@
     {
       "m": "opex",
       "period": "prior",
-      "raw": "49 480",
+      "raw": "49480",
       "factor": 0.001,
       "src": "B9",
       "quote": "Operating costs  49 480  83 436  71 451  11 945  40  33 956  69%"
@@ -99,7 +99,7 @@
     {
       "m": "selling_exp",
       "period": "current",
-      "raw": "31 229",
+      "raw": "31229",
       "factor": 0.001,
       "src": "B9",
       "quote": "Selling expenses  39 048  31 229  21 487  9 788  -46  -7 819  -20%"
@@ -107,7 +107,7 @@
     {
       "m": "selling_exp",
       "period": "prior",
-      "raw": "39 048",
+      "raw": "39048",
       "factor": 0.001,
       "src": "B9",
       "quote": "Selling expenses  39 048  31 229  21 487  9 788  -46  -7 819  -20%"
@@ -115,7 +115,7 @@
     {
       "m": "admin_exp",
       "period": "current",
-      "raw": "54 359",
+      "raw": "54359",
       "factor": 0.001,
       "src": "B9",
       "quote": "Administrative expenses  30 328  54 359  52 183  2 167  9  24 031  79%"
@@ -123,7 +123,7 @@
     {
       "m": "admin_exp",
       "period": "prior",
-      "raw": "30 328",
+      "raw": "30328",
       "factor": 0.001,
       "src": "B9",
       "quote": "Administrative expenses  30 328  54 359  52 183  2 167  9  24 031  79%"
@@ -131,7 +131,7 @@
     {
       "m": "research_cost",
       "period": "current",
-      "raw": "20 643",
+      "raw": "20643",
       "factor": 0.001,
       "src": "B9",
       "quote": "– Research works costs  1 430  20 643  20 643  19 213  1 344%"
@@ -139,7 +139,7 @@
     {
       "m": "research_cost",
       "period": "prior",
-      "raw": "1 430",
+      "raw": "1430",
       "factor": 0.001,
       "src": "B9",
       "quote": "– Research works costs  1 430  20 643  20 643  19 213  1 344%"
@@ -147,7 +147,7 @@
     {
       "m": "other_op_inc",
       "period": "current",
-      "raw": "3 524",
+      "raw": "3524",
       "factor": 0.001,
       "src": "A9",
       "quote": "Other ope\nrating income\n19\n3 524\n25 791"
@@ -155,7 +155,7 @@
     {
       "m": "other_op_inc",
       "period": "prior",
-      "raw": "25 791",
+      "raw": "25791",
       "factor": 0.001,
       "src": "A9",
       "quote": "Other ope\nrating income\n19\n3 524\n25 791"
@@ -163,7 +163,7 @@
     {
       "m": "other_op_exp",
       "period": "current",
-      "raw": "1 371",
+      "raw": "1371",
       "factor": 0.001,
       "src": "A9",
       "quote": "Other op\neratin\ng expens\nes\n19\n1 371\n5 897"
@@ -171,7 +171,7 @@
     {
       "m": "other_op_exp",
       "period": "prior",
-      "raw": "5 897",
+      "raw": "5897",
       "factor": 0.001,
       "src": "A9",
       "quote": "Other op\neratin\ng expens\nes\n19\n1 371\n5 897"
@@ -179,7 +179,7 @@
     {
       "m": "ebit",
       "period": "current",
-      "raw": "81 296",
+      "raw": "81296",
       "factor": 0.001,
       "src": "B9",
       "quote": "EBIT  71 025  81 296  81 143  101  52  10 271  14%"
@@ -187,7 +187,7 @@
     {
       "m": "ebit",
       "period": "prior",
-      "raw": "71 025",
+      "raw": "71025",
       "factor": 0.001,
       "src": "B9",
       "quote": "EBIT  71 025  81 296  81 143  101  52  10 271  14%"
@@ -195,7 +195,7 @@
     {
       "m": "fin_inc",
       "period": "current",
-      "raw": "20 107",
+      "raw": "20107",
       "factor": 0.001,
       "src": "A9",
       "quote": "Finance incom\ne\n20\n20 107\n19\n286"
@@ -203,7 +203,7 @@
     {
       "m": "fin_inc",
       "period": "prior",
-      "raw": "19\n286",
+      "raw": "19286",
       "factor": 0.001,
       "src": "A9",
       "quote": "Finance incom\ne\n20\n20 107\n19\n286"
@@ -211,15 +211,15 @@
     {
       "m": "fin_cost",
       "period": "current",
-      "raw": "4 2\n13",
+      "raw": "4213",
       "factor": 0.001,
-      "src": "A9",
-      "quote": "Finance costs\n20\n4 2\n13\n10 461"
+      "src": "A44",
+      "quote": "Finance costs\n2 428\n1 818\n(33)\n4 213"
     },
     {
       "m": "fin_cost",
       "period": "prior",
-      "raw": "10 461",
+      "raw": "10461",
       "factor": 0.001,
       "src": "A9",
       "quote": "Finance costs\n20\n4 2\n13\n10 461"
@@ -227,7 +227,7 @@
     {
       "m": "pbt",
       "period": "current",
-      "raw": "97 190",
+      "raw": "97190",
       "factor": 0.001,
       "src": "A9",
       "quote": "Profit/(loss) b\nefore tax\n97 190\n79\n850"
@@ -235,7 +235,7 @@
     {
       "m": "pbt",
       "period": "prior",
-      "raw": "79\n850",
+      "raw": "79850",
       "factor": 0.001,
       "src": "A9",
       "quote": "Profit/(loss) b\nefore tax\n97 190\n79\n850"
@@ -243,7 +243,7 @@
     {
       "m": "tax",
       "period": "current",
-      "raw": "-2 872",
+      "raw": "-2872",
       "factor": -0.001,
       "src": "B9",
       "quote": "Income tax  10 450  -2 872  -2 950  79  -1  -13 322  -127%"
@@ -251,7 +251,7 @@
     {
       "m": "tax",
       "period": "prior",
-      "raw": "10 450",
+      "raw": "10450",
       "factor": 0.001,
       "src": "B9",
       "quote": "Income tax  10 450  -2 872  -2 950  79  -1  -13 322  -127%"
@@ -259,23 +259,23 @@
     {
       "m": "np_cont",
       "period": "current",
-      "raw": "10\n0\n062",
+      "raw": "100062",
       "factor": 0.001,
-      "src": "A39",
-      "quote": "Net profit/(loss) of the segment\n99 938\n38\n86\n10\n0\n062"
+      "src": "B9",
+      "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
     },
     {
       "m": "np_cont",
       "period": "prior",
-      "raw": "69 4\n00",
+      "raw": "69400",
       "factor": 0.001,
-      "src": "A39",
-      "quote": "Net profit/(loss) of the segment\n69 182\n248\n(30)\n69 4\n00"
+      "src": "B9",
+      "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
     },
     {
       "m": "np",
       "period": "current",
-      "raw": "100 062",
+      "raw": "100062",
       "factor": 0.001,
       "src": "B9",
       "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
@@ -283,7 +283,7 @@
     {
       "m": "np",
       "period": "prior",
-      "raw": "69 400",
+      "raw": "69400",
       "factor": 0.001,
       "src": "B9",
       "quote": "Net proﬁt  69 400  100 062  99 938  38  86  30 662  44%"
@@ -291,7 +291,7 @@
     {
       "m": "rev_witcher",
       "period": "current",
-      "raw": "28 226",
+      "raw": "28226",
       "factor": 0.001,
       "src": "B9",
       "quote": "– The Witcher 1, 2, 3 + expansions *  48 065  28 226  28 061  -19 840  -41%"
@@ -299,7 +299,7 @@
     {
       "m": "rev_witcher",
       "period": "prior",
-      "raw": "48 065",
+      "raw": "48065",
       "factor": 0.001,
       "src": "B9",
       "quote": "– The Witcher 1, 2, 3 + expansions *  48 065  28 226  28 061  -19 840  -41%"
@@ -307,7 +307,7 @@
     {
       "m": "rev_cyberpunk",
       "period": "current",
-      "raw": "146 235",
+      "raw": "146235",
       "factor": 0.001,
       "src": "B9",
       "quote": "– CP 2077 + expansion *  75 396  146 235  144 524  70 839  94%"
@@ -315,7 +315,7 @@
     {
       "m": "rev_cyberpunk",
       "period": "prior",
-      "raw": "75 396",
+      "raw": "75396",
       "factor": 0.001,
       "src": "B9",
       "quote": "– CP 2077 + expansion *  75 396  146 235  144 524  70 839  94%"
@@ -323,23 +323,23 @@
     {
       "m": "rev_box",
       "period": "current",
-      "raw": "1\n0 820",
+      "raw": "10820",
       "factor": 0.001,
-      "src": "A92",
-      "quote": "Games\n-\nbox issues\n1\n0 820\n12 287"
+      "src": "A42",
+      "quote": "Games\n-\nbox issues\n10 820\n-\n-\n1\n0 820"
     },
     {
       "m": "rev_box",
       "period": "prior",
-      "raw": "12 287",
+      "raw": "12287",
       "factor": 0.001,
-      "src": "A92",
-      "quote": "Games\n-\nbox issues\n1\n0 820\n12 287"
+      "src": "A42",
+      "quote": "Games\n-\nbox issues\n12 287\n-\n-\n12 287"
     },
     {
       "m": "rev_digital",
       "period": "current",
-      "raw": "20\n5 857",
+      "raw": "205857",
       "factor": 0.001,
       "src": "A92",
       "quote": "Games\n-\ndigital issues\n20\n5 857\n156 3\n26"
@@ -347,15 +347,15 @@
     {
       "m": "rev_digital",
       "period": "prior",
-      "raw": "156 3\n26",
+      "raw": "156326",
       "factor": 0.001,
-      "src": "A92",
-      "quote": "Games\n-\ndigital issues\n20\n5 857\n156 3\n26"
+      "src": "A42",
+      "quote": "Games\n-\ndigital issues\n116 812\n41 445\n(1 93\n1)\n156 326"
     },
     {
       "m": "rev_channel_other",
       "period": "current",
-      "raw": "10 108",
+      "raw": "10108",
       "factor": 0.001,
       "src": "A92",
       "quote": "Other revenue\n10 108\n6 144"
@@ -363,7 +363,7 @@
     {
       "m": "rev_channel_other",
       "period": "prior",
-      "raw": "6 144",
+      "raw": "6144",
       "factor": 0.001,
       "src": "A92",
       "quote": "Other revenue\n10 108\n6 144"

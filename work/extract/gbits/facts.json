@@ -1,0 +1,812 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A2: 营业收入  1,769,626,194.48  -10.07  5,496,468,492.26  22.53"
+  },
+  {
+   "id": "cogs",
+   "label": "营业成本",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 其中：营业成本  337,517,563.55  299,918,370.10"
+  },
+  {
+   "id": "selling_exp",
+   "label": "销售费用",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 销售费用  1,941,295,783.01  1,443,500,742.31"
+  },
+  {
+   "id": "admin_exp",
+   "label": "管理费用",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 管理费用  254,533,694.36  320,359,626.05"
+  },
+  {
+   "id": "rnd_exp",
+   "label": "研发费用",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 研发费用  670,067,693.61  639,273,647.12"
+  },
+  {
+   "id": "fin_exp",
+   "label": "财务费用",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 财务费用  38,194,867.78  -39,800,437.31"
+  },
+  {
+   "id": "inv_income",
+   "label": "投资收益",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A13: 投资收益（损失以“-”号填列）  62,464,363.35  78,388,603.05"
+  },
+  {
+   "id": "op_profit",
+   "label": "营业利润",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A14: 三、营业利润（亏损以“-”号填列）  2,264,788,783.43"
+  },
+  {
+   "id": "pbt",
+   "label": "利润总额",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A2: 利润总额  737,847,848.31  -14.78  2,268,503,774.35  24.92"
+  },
+  {
+   "id": "tax",
+   "label": "所得税费用",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A14: 减：所得税费用  379,538,496.79  308,205,951.69"
+  },
+  {
+   "id": "net_income",
+   "label": "净利润",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A14: 五、净利润（净亏损以“-”号填列）  1,888,965,277.56"
+  },
+  {
+   "id": "minority_np",
+   "label": "少数股东损益",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A14: 2.少数股东损益（净亏损以“-”号填列）  303,957,834.62"
+  },
+  {
+   "id": "np_attr",
+   "label": "归属于上市公司股东的净利润",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A2: 归属于上市公司股东的净利润  493,470,947.55  -13.34"
+  },
+  {
+   "id": "np_attr_ex",
+   "label": "归母扣非净利润",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A2: 479,173,178.40  -14.98  1,565,881,034.37  29.27"
+  },
+  {
+   "id": "roe_wavg",
+   "label": "加权平均净资产收益率",
+   "unit": "%",
+   "section": "损益",
+   "calc": null,
+   "source": "A3: 加权平均净资产收益率（%）  8.14 减少2.37 个百分点"
+  },
+  {
+   "id": "overseas_rev",
+   "label": "境外游戏业务营业收入（1-9月）",
+   "unit": "百万人民币",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: 本年1-9 月公司境外营业收入合计10.95 亿元，同比增加86.27%"
+  },
+  {
+   "id": "invest_biz_gain",
+   "label": "投资业务财务收益合计（1-9月）",
+   "unit": "百万人民币",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: 合计  20,143,154.09  21,337,129.78"
+  },
+  {
+   "id": "gb_wendao_m",
+   "label": "《问道手游》总流水（1-9月）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "A3: 《问道手游》  14.06  14.99  -6.17  2016 年4 月"
+  },
+  {
+   "id": "gb_daoyou",
+   "label": "《道友来挖宝》总流水（1-9月）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "A3: 《道友来挖宝》  8.32  3.16  163.47"
+  },
+  {
+   "id": "gb_zhangjian_cn",
+   "label": "《杖剑传说》大陆版总流水（1-9月）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "A3: 大陆版  12.44  11.66  6.70"
+  },
+  {
+   "id": "gb_zhangjian_hmtjp",
+   "label": "《杖剑传说》港澳台版、日本版总流水（1-9月）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "A3: 《杖剑传说》 港澳台版、日本版  4.72  4.78  -1.30"
+  },
+  {
+   "id": "gb_zhangjian_west",
+   "label": "《杖剑传说》欧美版总流水（1-9月）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "A3: 欧美版  5.97  不适用"
+  },
+  {
+   "id": "deferred_bal",
+   "label": "尚未摊销的充值及道具余额",
+   "unit": "百万人民币",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A5: 公司尚未摊销的充值及道具余额共7.53 亿元"
+  },
+  {
+   "id": "fx_loss",
+   "label": "汇率变动损失（1-9月）",
+   "unit": "百万人民币",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A4: 本年1-9 月因汇率变动产生的损失为1.01 亿元"
+  },
+  {
+   "id": "cash",
+   "label": "货币资金",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: 货币资金  4,889,630,033.73  4,390,006,860.32"
+  },
+  {
+   "id": "trading_fa",
+   "label": "交易性金融资产",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: 交易性金融资产  728,225,372.53  878,376,052.05"
+  },
+  {
+   "id": "ar",
+   "label": "应收账款",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A9: 应收账款  373,000,931.59  333,298,807.89"
+  },
+  {
+   "id": "lt_equity_inv",
+   "label": "长期股权投资",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 长期股权投资  959,915,255.29  991,001,609.39"
+  },
+  {
+   "id": "oncfa",
+   "label": "其他非流动金融资产",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A10: 其他非流动金融资产  699,531,873.66  689,786,464.30"
+  },
+  {
+   "id": "total_assets",
+   "label": "资产总计",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 资产总计  9,044,321,793.77  8,622,142,841.81"
+  },
+  {
+   "id": "contract_liab",
+   "label": "合同负债",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 合同负债  634,344,280.22  671,965,343.83"
+  },
+  {
+   "id": "total_liab",
+   "label": "负债合计",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A12: 负债合计  2,019,430,021.14  2,082,967,914.66"
+  },
+  {
+   "id": "equity_attr",
+   "label": "归属于母公司所有者权益合计",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A12: 归属于母公司所有者权益（或股东权益）合计  5,819,207,004.79"
+  },
+  {
+   "id": "ocf",
+   "label": "经营活动产生的现金流量净额",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A2: 经营活动产生的现金流量净额  642,343,024.64  -17.89  1,915,211,488.27  3.02"
+  },
+  {
+   "id": "cfi",
+   "label": "投资活动产生的现金流量净额",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A16: 投资活动产生的现金流量净额  56,304,865.22  593,013,519.34"
+  },
+  {
+   "id": "cff",
+   "label": "筹资活动产生的现金流量净额",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A17: 筹资活动产生的现金流量净额  -1,346,680,007.88  -734,944,927.81"
+  },
+  {
+   "id": "div_paid",
+   "label": "分配股利、利润或偿付利息支付的现金",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A17: 分配股利、利润或偿付利息支付的现金  1,335,857,117.00  724,738,640.10"
+  },
+  {
+   "id": "cash_eq_end",
+   "label": "期末现金及现金等价物余额",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A17: 六、期末现金及现金等价物余额  4,887,216,621.20  3,944,906,541.83"
+  },
+  {
+   "id": "shareholders",
+   "label": "报告期末普通股股东总数",
+   "unit": "户",
+   "section": "股本",
+   "calc": null,
+   "source": "A7: 报告期末普通股股东总数  31,294"
+  },
+  {
+   "id": "treasury_shares",
+   "label": "回购专用账户持股数量",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A8: 为284,800 股，占公司总股本的比例为0.40%"
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "927,265,003.93",
+   "factor": 1e-06,
+   "value": 927.26500393,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "其中：营业收入  927,265,003.93  1,144,370,036.56"
+  },
+  {
+   "m": "rev",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "1,144,370,036.56",
+   "factor": 1e-06,
+   "value": 1144.37003656,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "其中：营业收入  927,265,003.93  1,144,370,036.56",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "cogs",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "99,735,744.13",
+   "factor": 1e-06,
+   "value": 99.73574413,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "其中：营业成本  99,735,744.13  134,138,562.76"
+  },
+  {
+   "m": "cogs",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "134,138,562.76",
+   "factor": 1e-06,
+   "value": 134.13856276,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "其中：营业成本  99,735,744.13  134,138,562.76",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "selling_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "293,654,313.14",
+   "factor": 1e-06,
+   "value": 293.65431314,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "销售费用  293,654,313.14  354,391,066.60"
+  },
+  {
+   "m": "selling_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "354,391,066.60",
+   "factor": 1e-06,
+   "value": 354.3910666,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "销售费用  293,654,313.14  354,391,066.60",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "admin_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "93,427,615.79",
+   "factor": 1e-06,
+   "value": 93.42761579,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "管理费用  93,427,615.79  89,795,959.81"
+  },
+  {
+   "m": "admin_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "89,795,959.81",
+   "factor": 1e-06,
+   "value": 89.79595981,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "管理费用  93,427,615.79  89,795,959.81",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "rnd_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "185,749,976.17",
+   "factor": 1e-06,
+   "value": 185.74997617,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "研发费用  185,749,976.17  174,402,217.35"
+  },
+  {
+   "m": "rnd_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "174,402,217.35",
+   "factor": 1e-06,
+   "value": 174.40221735,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "研发费用  185,749,976.17  174,402,217.35",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "fin_exp",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(30,828,477.63)",
+   "factor": 1e-06,
+   "value": -30.82847763,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "财务费用  -30,828,477.63  7,332,300.34"
+  },
+  {
+   "m": "fin_exp",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "7,332,300.34",
+   "factor": 1e-06,
+   "value": 7.33230034,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "财务费用  -30,828,477.63  7,332,300.34",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "inv_income",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "58,507,258.44",
+   "factor": 1e-06,
+   "value": 58.50725844,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "投资收益（损失以“-”号填列）  58,507,258.44  43,416,905.54"
+  },
+  {
+   "m": "inv_income",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "43,416,905.54",
+   "factor": 1e-06,
+   "value": 43.41690554,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "投资收益（损失以“-”号填列）  58,507,258.44  43,416,905.54",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "op_profit",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "350,099,319.91",
+   "factor": 1e-06,
+   "value": 350.09931991,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "三、营业利润（亏损以“-”号填列）  350,099,319.91  457,269,364.84"
+  },
+  {
+   "m": "op_profit",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "457,269,364.84",
+   "factor": 1e-06,
+   "value": 457.26936484,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "三、营业利润（亏损以“-”号填列）  350,099,319.91  457,269,364.84",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "pbt",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "350,238,881.54",
+   "factor": 1e-06,
+   "value": 350.23888154,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "四、利润总额（亏损总额以“-”号填列）  350,238,881.54  456,674,841.02"
+  },
+  {
+   "m": "pbt",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "456,674,841.02",
+   "factor": 1e-06,
+   "value": 456.67484102,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "四、利润总额（亏损总额以“-”号填列）  350,238,881.54  456,674,841.02",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "tax",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "51,308,050.17",
+   "factor": 1e-06,
+   "value": 51.30805017,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "减：所得税费用  51,308,050.17  75,750,995.31"
+  },
+  {
+   "m": "tax",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "75,750,995.31",
+   "factor": 1e-06,
+   "value": 75.75099531,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "减：所得税费用  51,308,050.17  75,750,995.31",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "net_income",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "298,930,831.37",
+   "factor": 1e-06,
+   "value": 298.93083137,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "五、净利润（净亏损以“-”号填列）  298,930,831.37  380,923,845.71"
+  },
+  {
+   "m": "net_income",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "380,923,845.71",
+   "factor": 1e-06,
+   "value": 380.92384571,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "五、净利润（净亏损以“-”号填列）  298,930,831.37  380,923,845.71",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "minority_np",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "45,567,824.05",
+   "factor": 1e-06,
+   "value": 45.56782405,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "2.少数股东损益（净亏损以“-”号填列）  45,567,824.05  74,371,071.08"
+  },
+  {
+   "m": "minority_np",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "74,371,071.08",
+   "factor": 1e-06,
+   "value": 74.37107108,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 15,
+   "quote": "2.少数股东损益（净亏损以“-”号填列）  45,567,824.05  74,371,071.08",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "np_attr",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "253,363,007.32",
+   "factor": 1e-06,
+   "value": 253.36300732,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 5,
+   "quote": "一、归属于上市公司股东的净利润  253,363,007.32  306,552,774.63  -17.35"
+  },
+  {
+   "m": "np_attr",
+   "q": "2023Q1",
+   "kind": "Q",
+   "raw": "306,552,774.63",
+   "factor": 1e-06,
+   "value": 306.55277463,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 5,
+   "quote": "一、归属于上市公司股东的净利润  253,363,007.32  306,552,774.63  -17.35",
+   "restated_in": "2024Q1"
+  },
+  {
+   "m": "np_attr_ex",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "197,973,093.10",
+   "factor": 1e-06,
+   "value": 197.9730931,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 2,
+   "quote": "归属于上市公司股东的扣除非经常性\n  197,973,093.10  -29.45\n损益的净利润"
+  },
+  {
+   "m": "roe_wavg",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "5.53",
+   "factor": 1.0,
+   "value": 5.53,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 2,
+   "quote": "加权平均净资产收益率（%）  5.53  减少1.89 个百分点"
+  },
+  {
+   "m": "deferred_bal",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "5.29",
+   "factor": 100.0,
+   "value": 529.0,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 4,
+   "quote": "截至2024 年3 月31 日，公司尚未摊销的充值及道具余额共5.29 亿元"
+  },
+  {
+   "m": "cash",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "2,332,338,242.26",
+   "factor": 1e-06,
+   "value": 2332.33824226,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 10,
+   "quote": "货币资金  2,332,338,242.26  2,397,018,382.09"
+  },
+  {
+   "m": "trading_fa",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,409,115,284.66",
+   "factor": 1e-06,
+   "value": 1409.11528466,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 11,
+   "quote": "交易性金融资产  1,409,115,284.66  1,125,621,695.38"
+  },
+  {
+   "m": "ar",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "313,455,343.32",
+   "factor": 1e-06,
+   "value": 313.45534332,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 11,
+   "quote": "应收账款  313,455,343.32  238,756,746.14"
+  },
+  {
+   "m": "lt_equity_inv",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,170,855,961.39",
+   "factor": 1e-06,
+   "value": 1170.85596139,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 11,
+   "quote": "长期股权投资  1,170,855,961.39  1,164,814,123.76"
+  },
+  {
+   "m": "oncfa",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "625,086,373.43",
+   "factor": 1e-06,
+   "value": 625.08637343,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 11,
+   "quote": "其他非流动金融资产  625,086,373.43  620,273,547.42"
+  },
+  {
+   "m": "total_assets",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "7,008,738,260.96",
+   "factor": 1e-06,
+   "value": 7008.73826096,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 12,
+   "quote": "资产总计  7,008,738,260.96  6,636,771,238.42"
+  },
+  {
+   "m": "contract_liab",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "507,590,546.89",
+   "factor": 1e-06,
+   "value": 507.59054689,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 12,
+   "quote": "合同负债  507,590,546.89  417,007,621.68"
+  },
+  {
+   "m": "total_liab",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "1,472,962,732.57",
+   "factor": 1e-06,
+   "value": 1472.96273257,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 13,
+   "quote": "负债合计  1,472,962,732.57  1,389,162,790.66"
+  },
+  {
+   "m": "equity_attr",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "4,706,365,226.48",
+   "factor": 1e-06,
+   "value": 4706.36522648,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 14,
+   "quote": "归属于母公司所有者权益（或股东权益）合计  4,706,365,226.48  4,463,842,027.96"
+  },
+  {
+   "m": "ocf",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "230,570,533.67",
+   "factor": 1e-06,
+   "value": 230.57053367,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 17,
+   "quote": "经营活动产生的现金流量净额  230,570,533.67  245,586,232.47"
+  },
+  {
+   "m": "cfi",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(287,984,114.19)",
+   "factor": 1e-06,
+   "value": -287.98411419,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 17,
+   "quote": "投资活动产生的现金流量净额  -287,984,114.19  -320,808,524.32"
+  },
+  {
+   "m": "cff",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "(17,831,443.22)",
+   "factor": 1e-06,
+   "value": -17.83144322,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 18,
+   "quote": "筹资活动产生的现金流量净额  -17,831,443.22  -10,624,977.96"
+  },
+  {
+   "m": "cash_eq_end",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "2,330,270,081.05",
+   "factor": 1e-06,
+   "value": 2330.27008105,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 18,
+   "quote": "六、期末现金及现金等价物余额  2,330,270,081.05  2,509,344,583.76"
+  },
+  {
+   "m": "shareholders",
+   "q": "2024Q1",
+   "kind": "Q",
+   "raw": "29,757",
+   "factor": 1.0,
+   "value": 29757.0,
+   "file": "2024Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 8,
+   "quote": "报告期末普通股股东总数  29,757  -"
+  }
+ ]
+}

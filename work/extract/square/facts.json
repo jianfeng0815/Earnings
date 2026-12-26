@@ -1,0 +1,317 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Net sales  133,895  163,179"
+  },
+  {
+   "id": "cogs",
+   "label": "营业成本",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Cost of sales  56,757  69,625"
+  },
+  {
+   "id": "gross_profit",
+   "label": "毛利",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Gross profit  77,137  93,553"
+  },
+  {
+   "id": "sga",
+   "label": "销售及一般管理费用",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Selling, general and administrative expenses  49,859  54,760"
+  },
+  {
+   "id": "op_income",
+   "label": "营业利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Operating income  27,278  38,793"
+  },
+  {
+   "id": "op_margin",
+   "label": "营业利润率",
+   "unit": "%",
+   "section": "损益",
+   "calc": null,
+   "source": "D5: Operating income margin  20.4%  23.8%  3.4pt"
+  },
+  {
+   "id": "ordinary_income",
+   "label": "经常利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Ordinary income  28,553  40,336"
+  },
+  {
+   "id": "pbt",
+   "label": "税前利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Profit before income taxes  18,496  40,339"
+  },
+  {
+   "id": "income_tax",
+   "label": "所得税合计",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Total income taxes  8,430  11,750"
+  },
+  {
+   "id": "ni_parent",
+   "label": "归属于母公司股东净利润",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "B10: Profit attributable to owners of parent  10,052  28,566"
+  },
+  {
+   "id": "fy_guide_rev",
+   "label": "全年营收指引（修订后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "C1: Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+  },
+  {
+   "id": "fy_guide_op",
+   "label": "全年营业利润指引（修订后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "C1: Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+  },
+  {
+   "id": "fy_guide_ord",
+   "label": "全年经常利润指引（修订后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "C1: Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+  },
+  {
+   "id": "fy_guide_ni",
+   "label": "全年归母净利润指引（修订后）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "C1: Revised forecasts  (B)  310,000  59,000  59,000  37,000  102.58"
+  },
+  {
+   "id": "seg_de_rev",
+   "label": "数字娱乐分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B5: Net sales and operating income in the Digital Entertainment segment totaled ¥97,681 million"
+  },
+  {
+   "id": "seg_de_op",
+   "label": "数字娱乐分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B5: and ¥32,854 million (an increase of 63.5％"
+  },
+  {
+   "id": "seg_am_rev",
+   "label": "游乐分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B5: Net sales and operating income in the Amusement segment totaled ¥39,147 million"
+  },
+  {
+   "id": "seg_am_op",
+   "label": "游乐分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B5: and ¥5,446 million (an increase of 29.1％"
+  },
+  {
+   "id": "seg_pub_rev",
+   "label": "出版分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B6: Net sales and operating income in the Publication segment totaled ¥15,844 million"
+  },
+  {
+   "id": "seg_pub_op",
+   "label": "出版分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B6: and ¥5,393 million (an increase of 12.7％"
+  },
+  {
+   "id": "seg_md_rev",
+   "label": "周边商品分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B6: Net sales and operating income in the Merchandising segment totaled ¥11,489 million"
+  },
+  {
+   "id": "seg_md_op",
+   "label": "周边商品分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B6: and ¥4,111 million (a decrease of 39.5％"
+  },
+  {
+   "id": "seg_adj_op",
+   "label": "分部调整（含未分配公司费用）营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "B13: Segment adjustments (¥9,012) million include unallocated corporate operating expenses (¥9,035) million."
+  },
+  {
+   "id": "sub_hd_rev",
+   "label": "HD游戏子分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D10: Net Sales: ¥35.6 billion (Prior FY: ¥24.0 billion/ up ¥11.6 billion YoY)"
+  },
+  {
+   "id": "sub_hd_op",
+   "label": "HD游戏子分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D10: Operating Income: ¥13.0 billion (Prior FY: ¥5.0 billion/ up ¥8.0 billion YoY)"
+  },
+  {
+   "id": "sub_mmo_rev",
+   "label": "MMO子分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D11: Net Sales: ¥25.7 billion (Prior FY: ¥19.9 billion/ up ¥5.8 billion YoY)"
+  },
+  {
+   "id": "sub_mmo_op",
+   "label": "MMO子分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D11: Operating Income: ¥8.9 billion (Prior FY: ¥7.8 billion/ up ¥1.1 billion YoY)"
+  },
+  {
+   "id": "sub_smart_rev",
+   "label": "智能设备/PC浏览器游戏子分部营收",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D12: Net Sales: ¥36.3 billion (Prior FY: ¥29.0 billion/ up ¥7.3 billion YoY)"
+  },
+  {
+   "id": "sub_smart_op",
+   "label": "智能设备/PC浏览器游戏子分部营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "D12: Operating Income: ¥10.8 billion (Prior FY: ¥7.1 billion/ up ¥3.7 billion YoY)"
+  },
+  {
+   "id": "units_total",
+   "label": "HD游戏及MMO销量合计",
+   "unit": "百万套",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "D13: Total  1.38  8.55  9.93  1.52  13.35  14.87"
+  },
+  {
+   "id": "units_packaged",
+   "label": "实体版销量",
+   "unit": "百万套",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "D13: Total  1.38  8.55  9.93  1.52  13.35  14.87"
+  },
+  {
+   "id": "units_download",
+   "label": "下载版销量",
+   "unit": "百万套",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "D13: Total  1.38  8.55  9.93  1.52  13.35  14.87"
+  },
+  {
+   "id": "units_catalog",
+   "label": "旧作（Catalog）销量",
+   "unit": "百万套",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "E9: 1,300  1,259"
+  },
+  {
+   "id": "total_assets",
+   "label": "总资产",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: total assets were ¥457,167 million"
+  },
+  {
+   "id": "current_assets",
+   "label": "流动资产合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: total current assets were ¥388,559 million"
+  },
+  {
+   "id": "current_liab",
+   "label": "流动负债合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: total current liabilities were ¥75,259 million"
+  },
+  {
+   "id": "total_liab",
+   "label": "总负债",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: total liabilities were ¥89,319 million"
+  },
+  {
+   "id": "net_assets",
+   "label": "净资产",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: total net assets were ¥367,848 million"
+  },
+  {
+   "id": "equity_ratio",
+   "label": "自有资本比率",
+   "unit": "%",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B6: the equity ratio was 80.3％"
+  }
+ ],
+ "facts": []
+}

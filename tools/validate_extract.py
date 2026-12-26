@@ -62,7 +62,10 @@ def check_quote(tag, fname, page, quote):
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
     flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(b):
-        for s in (b, b.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", b)):
+        # Printed columns wrap words with "-\n"; the continuous citation has
+        # no hyphen. Same cited physical page, same dict order / layout block.
+        dehy = lambda x: re.sub(r"(?<=[A-Za-z])-(?=\s|$)", "", x)
+        for s in (b, b.replace("\u2019", "\x92"), re.sub(r"[|\uff5c]", "", b), dehy(b)):
             if flat(clean(nq)) in flat(clean(s)): return True
         q2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(nq)))
         b2 = flat(re.sub(r"[\u2018\u2019'\x92|\uff5c]", "", clean(b)))
@@ -74,9 +77,9 @@ def check_quote(tag, fname, page, quote):
         import pymupdf as fitz
         with fitz.open(path) as doc:
             if page <= len(doc):
-                pg = doc[page - 1]
-                if body_ok(pg.get_text(sort=False)): return True
-                for b in pg.get_text("blocks", sort=True):
+                pdfpg = doc[page - 1]
+                if body_ok(pdfpg.get_text(sort=False)): return True
+                for b in pdfpg.get_text("blocks", sort=True):
                     if body_ok(str(b[4])): return True
     # allow quote spanning into next page
     nxt = pg.get(page + 1, "") if page else ""

@@ -1,7 +1,7 @@
 {
   "slug": "bandai",
   "quarter": "2024Q1",
-  "facts": 8,
+  "facts": 52,
   "info": 8,
   "metrics": 40,
   "auto_metrics": false,
@@ -16,12 +16,13 @@
   ],
   "usage": {
     "facts": {
-      "input_tokens": 17812,
-      "output_tokens": 25398
+      "input_tokens": 17894,
+      "output_tokens": 35294
     },
     "info": {
-      "input_tokens": 12528,
-      "output_tokens": 26989
+      "input_tokens": 12294,
+      "output_tokens": 32351,
+      "cache_read_input_tokens": 256
     }
   },
   "applied": true

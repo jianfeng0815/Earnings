@@ -1,9 +1,17 @@
 {
   "results": [
     {
-      "slug": "bilibili",
+      "slug": "bandai",
       "quarter": "2024Q1",
       "state": "gate_not_passed"
+    },
+    {
+      "slug": "bilibili",
+      "quarter": "2024Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 58,
+      "info": 8
     },
     {
       "slug": "capcom",
@@ -16,14 +24,9 @@
     {
       "slug": "cdprojekt",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
-    },
-    {
-      "slug": "bandai",
-      "quarter": "2024Q1",
       "state": "ok",
       "problems": [],
-      "facts": 8,
+      "facts": 46,
       "info": 8
     },
     {
@@ -32,7 +35,15 @@
       "state": "ok",
       "problems": [],
       "facts": 62,
-      "info": 6
+      "info": 4
+    },
+    {
+      "slug": "cyberagent",
+      "quarter": "2024Q1",
+      "state": "ok",
+      "problems": [],
+      "facts": 40,
+      "info": 8
     },
     {
       "slug": "dena",
@@ -43,19 +54,20 @@
       "info": 8
     },
     {
-      "slug": "embracer",
-      "quarter": "2024Q1",
-      "state": "gate_not_passed"
-    },
-    {
       "slug": "gbits",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 43,
+      "info": 8
     },
     {
-      "slug": "giant",
+      "slug": "embracer",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 42,
+      "info": 8
     },
     {
       "slug": "gungho",
@@ -63,14 +75,20 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "kaiying",
+      "slug": "giant",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 65,
+      "info": 4
     },
     {
-      "slug": "kakaogames",
+      "slug": "kaiying",
       "quarter": "2024Q1",
-      "state": "gate_not_passed"
+      "state": "ok",
+      "problems": [],
+      "facts": 59,
+      "info": 7
     },
     {
       "slug": "koeitecmo",
@@ -158,16 +176,16 @@
       "state": "gate_not_passed"
     },
     {
-      "slug": "cyberagent",
+      "slug": "kakaogames",
       "quarter": "2024Q1",
       "state": "ok",
       "problems": [],
-      "facts": 40,
+      "facts": 46,
       "info": 8
     }
   ],
   "states": {
-    "gate_not_passed": 25,
-    "ok": 5
+    "gate_not_passed": 19,
+    "ok": 11
   }
 }
