@@ -1,7 +1,7 @@
 {
   "slug": "sea",
   "quarter": "2025Q3",
-  "facts": 76,
+  "facts": 75,
   "info": 8,
   "metrics": 43,
   "auto_metrics": false,
@@ -19,13 +19,13 @@
   "usage": {
     "facts": {
       "input_tokens": 14677,
-      "output_tokens": 38491,
+      "output_tokens": 33075,
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 13631,
-      "output_tokens": 34556
+      "input_tokens": 12991,
+      "output_tokens": 37920,
+      "cache_read_input_tokens": 640
     }
-  },
-  "applied": true
+  }
 }

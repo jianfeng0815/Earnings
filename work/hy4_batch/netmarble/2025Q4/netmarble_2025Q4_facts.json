@@ -3,10 +3,10 @@
     {
       "m": "rev",
       "period": "current",
-      "raw": "797.6",
+      "raw": "798",
       "factor": 1000,
-      "src": "A4",
-      "quote": "  [Revenue] KRW 797.6bn (QoQ 14.6% ▲/ YoY 22.9% ▲)4Q25"
+      "src": "A11",
+      "quote": " Revenue  649  624  718  696  798  2,664  2,835"
     },
     {
       "m": "rev",
@@ -14,7 +14,7 @@
       "raw": "649",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Revenue  649  624  718  696  798  2,664  2,835"
+      "quote": " Revenue  649  624  718  696  798  2,664  2,835"
     },
     {
       "m": "opex",
@@ -30,15 +30,15 @@
       "raw": "614",
       "factor": 1000,
       "src": "A8",
-      "quote": "  (Unit: KRW bn)\n\n\n  지급수수료Commission  인건비Labor  마케팅비Marketing 기타(상각비포함)Other (Inc. D&A)\n  <Key Factors in Major Cost Changes>\n\n  689\n\n  74\n  614  617  605  (9.3%)  738  738  738"
+      "quote": " (Unit: KRW bn)\n\n\n  지급수수료Commission  인건비Labor  마케팅비Marketing 기타(상각비포함)Other (Inc. D&A)\n  <Key Factors in Major Cost Changes>\n\n  689\n\n  74\n  614  617  605  (9.3%)  738  738  738"
     },
     {
       "m": "op",
       "period": "current",
-      "raw": "110.8",
+      "raw": "111",
       "factor": 1000,
-      "src": "A5",
-      "quote": "4Q25  [Profit] Operating Profit KRW 110.8bn, Net Loss KRW 35.9bn,\n  Net Loss (Controlling) KRW 34.1bn"
+      "src": "A11",
+      "quote": " Operating Income  35  50  101  91  111  216  353"
     },
     {
       "m": "op",
@@ -46,7 +46,7 @@
       "raw": "35",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Operating Income  35  50  101  91  111  216  353"
+      "quote": " Operating Income  35  50  101  91  111  216  353"
     },
     {
       "m": "pretax",
@@ -54,7 +54,7 @@
       "raw": "20",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Pre-tax Profit  (184)  98  190  56  20  76  363"
+      "quote": " Pre-tax Profit  (184)  98  190  56  20  76  363"
     },
     {
       "m": "pretax",
@@ -62,7 +62,7 @@
       "raw": "(184)",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Pre-tax Profit  (184)  98  190  56  20  76  363"
+      "quote": " Pre-tax Profit  (184)  98  190  56  20  76  363"
     },
     {
       "m": "tax",
@@ -70,23 +70,23 @@
       "raw": "56",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Tax  (14)  17  30  15  56  73  118"
+      "quote": " Tax  (14)  17  30  15  56  73  118"
     },
     {
       "m": "tax",
       "period": "prior",
       "raw": "(14)",
-      "factor": 1000,
+      "factor": -1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Tax  (14)  17  30  15  56  73  118"
+      "quote": " Tax  (14)  17  30  15  56  73  118"
     },
     {
       "m": "ni",
       "period": "current",
-      "raw": "35.9",
-      "factor": -1000,
-      "src": "A5",
-      "quote": "4Q25  [Profit] Operating Profit KRW 110.8bn, Net Loss KRW 35.9bn,\n  Net Loss (Controlling) KRW 34.1bn"
+      "raw": "(36)",
+      "factor": 1000,
+      "src": "A11",
+      "quote": " Net Profit  (170)  80  160  41  (36)  3  245"
     },
     {
       "m": "ni",
@@ -94,15 +94,15 @@
       "raw": "(170)",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Net Profit  (170)  80  160  41  (36)  3  245"
+      "quote": " Net Profit  (170)  80  160  41  (36)  3  245"
     },
     {
       "m": "ni_ctrl",
       "period": "current",
-      "raw": "34.1",
-      "factor": -1000,
-      "src": "A5",
-      "quote": "4Q25  [Profit] Operating Profit KRW 110.8bn, Net Loss KRW 35.9bn,\n  Net Loss (Controlling) KRW 34.1bn"
+      "raw": "(34)",
+      "factor": 1000,
+      "src": "A11",
+      "quote": " Net Profit (controlling)  (166)  76  160  38  (34)  26  239"
     },
     {
       "m": "ni_ctrl",
@@ -110,15 +110,15 @@
       "raw": "(166)",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Net Profit (controlling)  (166)  76  160  38  (34)  26  239"
+      "quote": " Net Profit (controlling)  (166)  76  160  38  (34)  26  239"
     },
     {
       "m": "commission",
       "period": "current",
-      "raw": "252.3",
+      "raw": "252",
       "factor": 1000,
-      "src": "A8",
-      "quote": "  •  Commission KRW 252.3bn (QoQ 12.2% ▲/ YoY 8.9% ▲)"
+      "src": "A11",
+      "quote": " Commission  232  219  242  225  252  947  939"
     },
     {
       "m": "commission",
@@ -126,15 +126,15 @@
       "raw": "232",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Commission  232  219  242  225  252  947  939"
+      "quote": " Commission  232  219  242  225  252  947  939"
     },
     {
       "m": "labor",
       "period": "current",
-      "raw": "182.0",
+      "raw": "182",
       "factor": 1000,
-      "src": "A8",
-      "quote": "  •  Labor Costs KRW 182.0bn (QoQ 6.8% ▲/ YoY 1.8% ▲)"
+      "src": "A11",
+      "quote": " Labor Cost  179  172  175  170  182  720  699"
     },
     {
       "m": "labor",
@@ -142,15 +142,15 @@
       "raw": "179",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Labor Cost  179  172  175  170  182  720  699"
+      "quote": " Labor Cost  179  172  175  170  182  720  699"
     },
     {
       "m": "marketing",
       "period": "current",
-      "raw": "178.7",
+      "raw": "179",
       "factor": 1000,
-      "src": "A8",
-      "quote": "  •  Marketing Costs KRW 178.7bn (QoQ 23.0% ▲/ YoY 48.3% ▲)"
+      "src": "A11",
+      "quote": " Marketing Cost  121  114  135  145  179  470  574"
     },
     {
       "m": "marketing",
@@ -158,15 +158,15 @@
       "raw": "121",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Marketing Cost  121  114  135  145  179  470  574"
+      "quote": " Marketing Cost  121  114  135  145  179  470  574"
     },
     {
       "m": "other_cost",
       "period": "current",
-      "raw": "35.7",
+      "raw": "36",
       "factor": 1000,
-      "src": "A8",
-      "quote": "  ※ 4Q25 Other Cost: D&A KRW 38.1bn, Other fees KRW 35.7bn"
+      "src": "A11",
+      "quote": " Other Costs (exc. D&A)  45  37  34  33  36  157  140"
     },
     {
       "m": "other_cost",
@@ -174,15 +174,15 @@
       "raw": "45",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n Other Costs (exc. D&A)  45  37  34  33  36  157  140"
+      "quote": " Other Costs (exc. D&A)  45  37  34  33  36  157  140"
     },
     {
       "m": "da",
       "period": "current",
-      "raw": "38.1",
+      "raw": "38",
       "factor": 1000,
-      "src": "A8",
-      "quote": "  ※ 4Q25 Other Cost: D&A KRW 38.1bn, Other fees KRW 35.7bn"
+      "src": "A11",
+      "quote": " D&A  38  32  30  32  38  154  132"
     },
     {
       "m": "da",
@@ -190,15 +190,15 @@
       "raw": "38",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n D&A  38  32  30  32  38  154  132"
+      "quote": " D&A  38  32  30  32  38  154  132"
     },
     {
       "m": "ebitda",
       "period": "current",
-      "raw": "148.9",
+      "raw": "149",
       "factor": 1000,
-      "src": "A4",
-      "quote": "  [Revenue] KRW 797.6bn (QoQ 14.6% ▲/ YoY 22.9% ▲)4Q25\n  [EBITDA] KRW 148.9bn (QoQ 21.7% ▲/ YoY 102.9% ▲)"
+      "src": "A11",
+      "quote": " EBITDA  73  82  131  122  149  370  484"
     },
     {
       "m": "ebitda",
@@ -206,7 +206,7 @@
       "raw": "73",
       "factor": 1000,
       "src": "A11",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n EBITDA  73  82  131  122  149  370  484"
+      "quote": " EBITDA  73  82  131  122  149  370  484"
     },
     {
       "m": "ebitda_margin",
@@ -246,7 +246,15 @@
       "raw": "1,257",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Current Assets  1,115  1,091  1,110  1,119  1,257  1,115  1,257"
+      "quote": "  Current Assets  1,115  1,091  1,110  1,119  1,257  1,115  1,257"
+    },
+    {
+      "m": "cur_assets",
+      "period": "prior",
+      "raw": "1,115",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Current Assets  1,115  1,091  1,110  1,119  1,257  1,115  1,257"
     },
     {
       "m": "cash",
@@ -254,7 +262,15 @@
       "raw": "688",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Cash and Cash Equivalents  578  593  513  591  688  578  688"
+      "quote": "  Cash and Cash Equivalents  578  593  513  591  688  578  688"
+    },
+    {
+      "m": "cash",
+      "period": "prior",
+      "raw": "578",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Cash and Cash Equivalents  578  593  513  591  688  578  688"
     },
     {
       "m": "ar",
@@ -262,7 +278,15 @@
       "raw": "281",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Accounts Receivable  277  241  271  258  281  277  281"
+      "quote": "  Accounts Receivable  277  241  271  258  281  277  281"
+    },
+    {
+      "m": "ar",
+      "period": "prior",
+      "raw": "277",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Accounts Receivable  277  241  271  258  281  277  281"
     },
     {
       "m": "inv_assets",
@@ -270,7 +294,15 @@
       "raw": "3,057",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Investment Assets  2,918  2,889  2,963  3,028  3,057  2,918  3,057"
+      "quote": "  Investment Assets  2,918  2,889  2,963  3,028  3,057  2,918  3,057"
+    },
+    {
+      "m": "inv_assets",
+      "period": "prior",
+      "raw": "2,918",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Investment Assets  2,918  2,889  2,963  3,028  3,057  2,918  3,057"
     },
     {
       "m": "intangibles",
@@ -278,7 +310,15 @@
       "raw": "2,858",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Intangible Assets  3,245  3,085  2,863  2,937  2,858  3,245  2,858"
+      "quote": "  Intangible Assets  3,245  3,085  2,863  2,937  2,858  3,245  2,858"
+    },
+    {
+      "m": "intangibles",
+      "period": "prior",
+      "raw": "3,245",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Intangible Assets  3,245  3,085  2,863  2,937  2,858  3,245  2,858"
     },
     {
       "m": "total_assets",
@@ -286,7 +326,15 @@
       "raw": "8,098",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Total Assets  8,177  7,971  7,825  7,980  8,098  8,177  8,098"
+      "quote": "  Total Assets  8,177  7,971  7,825  7,980  8,098  8,177  8,098"
+    },
+    {
+      "m": "total_assets",
+      "period": "prior",
+      "raw": "8,177",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Total Assets  8,177  7,971  7,825  7,980  8,098  8,177  8,098"
     },
     {
       "m": "cur_liab",
@@ -294,7 +342,15 @@
       "raw": "1,901",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Current Liabilities  1,348  1,527  1,617  1,770  1,901  1,348  1,901"
+      "quote": "  Current Liabilities  1,348  1,527  1,617  1,770  1,901  1,348  1,901"
+    },
+    {
+      "m": "cur_liab",
+      "period": "prior",
+      "raw": "1,348",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Current Liabilities  1,348  1,527  1,617  1,770  1,901  1,348  1,901"
     },
     {
       "m": "st_debt",
@@ -302,7 +358,15 @@
       "raw": "761",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Short-term Debt  617  607  750  736  761  617  761"
+      "quote": "  Short-term Debt  617  607  750  736  761  617  761"
+    },
+    {
+      "m": "st_debt",
+      "period": "prior",
+      "raw": "617",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Short-term Debt  617  607  750  736  761  617  761"
     },
     {
       "m": "noncur_liab",
@@ -310,7 +374,15 @@
       "raw": "701",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Non-Current Liabilities  1,355  983  748  751  701  1,355  701"
+      "quote": "  Non-Current Liabilities  1,355  983  748  751  701  1,355  701"
+    },
+    {
+      "m": "noncur_liab",
+      "period": "prior",
+      "raw": "1,355",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Non-Current Liabilities  1,355  983  748  751  701  1,355  701"
     },
     {
       "m": "total_liab",
@@ -318,7 +390,15 @@
       "raw": "2,602",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Total Liabilities  2,703  2,510  2,365  2,521  2,602  2,703  2,602"
+      "quote": "  Total Liabilities  2,703  2,510  2,365  2,521  2,602  2,703  2,602"
+    },
+    {
+      "m": "total_liab",
+      "period": "prior",
+      "raw": "2,703",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Total Liabilities  2,703  2,510  2,365  2,521  2,602  2,703  2,602"
     },
     {
       "m": "total_equity",
@@ -326,7 +406,15 @@
       "raw": "5,496",
       "factor": 1000,
       "src": "A12",
-      "quote": "(KRW bn)  4Q24  1Q25  2Q25  3Q25  4Q25  FY2024  FY2025\n\n  Total Equity  5,474  5,461  5,460  5,459  5,496  5,474  5,496"
+      "quote": "  Total Equity  5,474  5,461  5,460  5,459  5,496  5,474  5,496"
+    },
+    {
+      "m": "total_equity",
+      "period": "prior",
+      "raw": "5,474",
+      "factor": 1000,
+      "src": "A12",
+      "quote": "  Total Equity  5,474  5,461  5,460  5,459  5,496  5,474  5,496"
     }
   ],
   "missing": [

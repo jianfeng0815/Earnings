@@ -1,0 +1,30 @@
+{
+  "slug": "shiftup",
+  "quarter": "2025Q4",
+  "facts": 40,
+  "info": 8,
+  "metrics": 37,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+    "2025Q4_presentation_Shift_Up_Presentation.txt"
+  ],
+  "info_files": [
+    "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+    "2025Q4_presentation_Shift_Up_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 22904,
+      "output_tokens": 37898,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 15722,
+      "output_tokens": 26514,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

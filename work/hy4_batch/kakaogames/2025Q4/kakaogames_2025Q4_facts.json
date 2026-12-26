@@ -1,0 +1,428 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "465,019",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅰ. 영업수익  465,019  627,227  -25.9%"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "627,227",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅰ. 영업수익  465,019  627,227  -25.9%"
+    },
+    {
+      "m": "opex",
+      "period": "current",
+      "raw": "504,609",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅱ. 영업비용  504,609  608,079  -17.0%"
+    },
+    {
+      "m": "opex",
+      "period": "prior",
+      "raw": "608,079",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅱ. 영업비용  504,609  608,079  -17.0%"
+    },
+    {
+      "m": "op_inc",
+      "period": "current",
+      "raw": "(39,591)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅲ. 영업이익  (39,591)  19,149  적자전환"
+    },
+    {
+      "m": "op_inc",
+      "period": "prior",
+      "raw": "19,149",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅲ. 영업이익  (39,591)  19,149  적자전환"
+    },
+    {
+      "m": "other_inc",
+      "period": "current",
+      "raw": "5,627",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅳ. 기타수익  5,627  8,542  -34.1%"
+    },
+    {
+      "m": "other_inc",
+      "period": "prior",
+      "raw": "8,542",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅳ. 기타수익  5,627  8,542  -34.1%"
+    },
+    {
+      "m": "other_exp",
+      "period": "current",
+      "raw": "145,199",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅴ. 기타비용  145,199  53,541  171.2%"
+    },
+    {
+      "m": "other_exp",
+      "period": "prior",
+      "raw": "53,541",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅴ. 기타비용  145,199  53,541  171.2%"
+    },
+    {
+      "m": "fin_inc",
+      "period": "current",
+      "raw": "53,924",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅵ. 금융수익  53,924  43,275  24.6%"
+    },
+    {
+      "m": "fin_inc",
+      "period": "prior",
+      "raw": "43,275",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅵ. 금융수익  53,924  43,275  24.6%"
+    },
+    {
+      "m": "fin_exp",
+      "period": "current",
+      "raw": "55,579",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅶ. 금융비용  55,579  109,089  -49.1%"
+    },
+    {
+      "m": "fin_exp",
+      "period": "prior",
+      "raw": "109,089",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅶ. 금융비용  55,579  109,089  -49.1%"
+    },
+    {
+      "m": "equity_method",
+      "period": "current",
+      "raw": "(3,022)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅷ. 지분법손실  (3,022)  (16,005)  81.1%"
+    },
+    {
+      "m": "equity_method",
+      "period": "prior",
+      "raw": "(16,005)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅷ. 지분법손실  (3,022)  (16,005)  81.1%"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "(183,840)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅸ. 법인세비용차감전순이익(손실)  (183,840)  (107,668)  -70.7%"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "(107,668)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅸ. 법인세비용차감전순이익(손실)  (183,840)  (107,668)  -70.7%"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "44,236",
+      "factor": 1,
+      "src": "A295",
+      "quote": "Ⅹ. 법인세수익(비용)  44,236  (5,230)  -"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "(5,230)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "Ⅹ. 법인세수익(비용)  44,236  (5,230)  -"
+    },
+    {
+      "m": "ni_cont",
+      "period": "current",
+      "raw": "(139,604)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩI. 계속영업순이익(손실)  (139,604)  (112,898)  -23.7%"
+    },
+    {
+      "m": "ni_cont",
+      "period": "prior",
+      "raw": "(112,898)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩI. 계속영업순이익(손실)  (139,604)  (112,898)  -23.7%"
+    },
+    {
+      "m": "ni_disc",
+      "period": "current",
+      "raw": "(3,481)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩⅡ. 중단영업순이익(손실)  (3,481)  (15,191)  77.1%"
+    },
+    {
+      "m": "ni_disc",
+      "period": "prior",
+      "raw": "(15,191)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩⅡ. 중단영업순이익(손실)  (3,481)  (15,191)  77.1%"
+    },
+    {
+      "m": "ni",
+      "period": "current",
+      "raw": "(143,085)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩⅢ. 당기순이익(손실)  (143,085)  (128,089)  -11.7%"
+    },
+    {
+      "m": "ni",
+      "period": "prior",
+      "raw": "(128,089)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "ⅩⅢ. 당기순이익(손실)  (143,085)  (128,089)  -11.7%"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "(100,043)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "지배주주지분순이익(손실)  (100,043)  (108,917)  8.1%"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "(108,917)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "지배주주지분순이익(손실)  (100,043)  (108,917)  8.1%"
+    },
+    {
+      "m": "ni_nci",
+      "period": "current",
+      "raw": "(43,042)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "비지배주주지분순이익(손실)  (43,042)  (19,172)  -124.5%"
+    },
+    {
+      "m": "ni_nci",
+      "period": "prior",
+      "raw": "(19,172)",
+      "factor": -1,
+      "src": "A295",
+      "quote": "비지배주주지분순이익(손실)  (43,042)  (19,172)  -124.5%"
+    },
+    {
+      "m": "rev_pc",
+      "period": "current",
+      "raw": "114,150,245",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "  PC  114,150,245"
+    },
+    {
+      "m": "rev_pc",
+      "period": "prior",
+      "raw": "86,748,615",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "  PC  86,748,615"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "current",
+      "raw": "344,219,668",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "부문  게임사업  모바일  344,219,668"
+    },
+    {
+      "m": "rev_mobile",
+      "period": "prior",
+      "raw": "531,575,763",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "부문  게임사업  모바일  531,575,763"
+    },
+    {
+      "m": "rev_other",
+      "period": "current",
+      "raw": "6,648,653",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "  기타  6,648,653"
+    },
+    {
+      "m": "rev_other",
+      "period": "prior",
+      "raw": "8,903,106",
+      "factor": 0.001,
+      "src": "A93",
+      "quote": "  기타  8,903,106"
+    },
+    {
+      "m": "rd_exp",
+      "period": "current",
+      "raw": "160,998",
+      "factor": 1,
+      "src": "A37",
+      "quote": "연구개발비용 계  160,998  168,830  149,218"
+    },
+    {
+      "m": "rd_exp",
+      "period": "prior",
+      "raw": "168,830",
+      "factor": 1,
+      "src": "A37",
+      "quote": "연구개발비용 계  160,998  168,830  149,218"
+    },
+    {
+      "m": "rd_ratio",
+      "period": "current",
+      "raw": "34.6%",
+      "factor": 1,
+      "src": "A37",
+      "quote": "연구개발비 / 매출액 비율\n  34.6%  26.9%  20.6%"
+    },
+    {
+      "m": "rd_ratio",
+      "period": "prior",
+      "raw": "26.9%",
+      "factor": 1,
+      "src": "A37",
+      "quote": "연구개발비 / 매출액 비율\n  34.6%  26.9%  20.6%"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "492,159,413",
+      "factor": 0.001,
+      "src": "A284",
+      "quote": "현금및현금성자산  492,159,413  492,159,413  604,968,708  604,968,708"
+    },
+    {
+      "m": "st_fin",
+      "period": "current",
+      "raw": "297,143,984",
+      "factor": 0.001,
+      "src": "A284",
+      "quote": "단기금융상품  297,143,984  297,143,984  30,000,000  30,000,000"
+    },
+    {
+      "m": "ar",
+      "period": "current",
+      "raw": "24,657,726",
+      "factor": 0.001,
+      "src": "A82",
+      "quote": "  매출채권  24,657,726"
+    },
+    {
+      "m": "st_debt",
+      "period": "current",
+      "raw": "147,000,000",
+      "factor": 0.001,
+      "src": "A95",
+      "quote": "단기차입금  　  147,000,000  　"
+    },
+    {
+      "m": "lt_debt",
+      "period": "current",
+      "raw": "645,144,400",
+      "factor": 0.001,
+      "src": "A95",
+      "quote": "장기차입금  　  645,144,400  　"
+    },
+    {
+      "m": "eb",
+      "period": "current",
+      "raw": "143,113,688",
+      "factor": 0.001,
+      "src": "A95",
+      "quote": "교환사채  　  143,113,688  　"
+    },
+    {
+      "m": "cb",
+      "period": "current",
+      "raw": "0",
+      "factor": 0.001,
+      "src": "A95",
+      "quote": "전환사채  　  0  　"
+    },
+    {
+      "m": "contract_liab_game",
+      "period": "current",
+      "raw": "31,876,051",
+      "factor": 0.001,
+      "src": "A149",
+      "quote": "  게임  1,787,887  31,876,051"
+    },
+    {
+      "m": "rev_sep",
+      "period": "current",
+      "raw": "433,572",
+      "factor": 1,
+      "src": "A25",
+      "quote": "  합계  433,572  100.0%  594,262  100.0%  685,952  100.0%"
+    },
+    {
+      "m": "rev_sep",
+      "period": "prior",
+      "raw": "594,262",
+      "factor": 1,
+      "src": "A25",
+      "quote": "  합계  433,572  100.0%  594,262  100.0%  685,952  100.0%"
+    },
+    {
+      "m": "ni_sep",
+      "period": "current",
+      "raw": "-195,281",
+      "factor": 1,
+      "src": "A271",
+      "quote": "  (별도)당기순이익(백만원)  -195,281  -95,842  -459,574"
+    },
+    {
+      "m": "ni_sep",
+      "period": "prior",
+      "raw": "-95,842",
+      "factor": 1,
+      "src": "A271",
+      "quote": "  (별도)당기순이익(백만원)  -195,281  -95,842  -459,574"
+    }
+  ],
+  "missing": [
+    "total_liab",
+    "equity_parent",
+    "total_equity",
+    "total_liab_eq",
+    "op_inc_sep",
+    "options_out"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "square",
+  "quarter": "2026Q2",
+  "facts": 66,
+  "info": 8,
+  "metrics": 41,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q2_earnings_Square Enix_Financial_Results.txt",
+    "2026Q2_presentation_Square Enix_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q2_earnings_Square Enix_Financial_Results.txt",
+    "2026Q2_presentation_Square Enix_Presentation.txt",
+    "2026Q2_transcript_Square Enix_Briefing.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 9569,
+      "output_tokens": 26346,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 7374,
+      "output_tokens": 32109,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

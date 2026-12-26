@@ -1,0 +1,33 @@
+{
+  "slug": "segasammy",
+  "quarter": "2026Q3",
+  "facts": 54,
+  "info": 8,
+  "metrics": 40,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_Sega Sammy_Financial_Results.txt",
+    "2026Q3_presentation_Sega Sammy_FY2027_Q2_Data_Appendix_JA.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_Sega Sammy_FY2027_Q2_Tanshin_EN.txt",
+    "2026Q3_earnings_Sega Sammy_Financial_Results.txt",
+    "2026Q3_presentation_Sega Sammy_FY2027_Q2_Data_Appendix_JA.txt",
+    "2026Q3_presentation_Sega Sammy_Presentation.txt",
+    "2026Q3_transcript_Sega Sammy_Major_QA_JP.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 27291,
+      "output_tokens": 34812,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 14538,
+      "output_tokens": 37600,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

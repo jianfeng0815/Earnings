@@ -65,9 +65,9 @@ def check_answer(task, answer, src, slug=None):
             if re.search(r"[\s|;]", raw0) or ("(" in raw0) != (")" in raw0):
                 e.append(f"facts: malformed raw {f.get('m')} {f.get('raw')}")
             if P.num(f) is None: e.append(f"facts: unparseable raw/factor {f.get('m')} {f.get('raw')}")
-            r = raw0.strip("()").replace(",", "").replace("\u25b3", "-")
-            q = P.norm(str(f.get("quote", "")).replace(",", "").replace(" ", "").replace("\u25b3", "-"))
-            n = abs(float(r)) if r.lstrip("-").replace(".", "", 1).isdigit() else None
+            r = raw0.strip("()").replace(",", "").replace("\u25b3", "-").replace("％", "%")
+            q = P.norm(str(f.get("quote", "")).replace(",", "").replace(" ", "").replace("\u25b3", "-").replace("％", "%"))
+            n = abs(float(r.replace("%", ""))) if r.lstrip("-").replace("%", "").replace(".", "", 1).isdigit() else None
             # Space is a thousands separator in some official tables; the quote
             # must still contain the exact original digits (or parentheses).
             if r and r not in q and ("-" + r) not in q and (n is None or f"({n:g})" not in q):

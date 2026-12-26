@@ -1,0 +1,31 @@
+{
+  "slug": "sea",
+  "quarter": "2026Q1",
+  "facts": 75,
+  "info": 8,
+  "metrics": 43,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q1_earnings_Sea_First_Quarter.txt",
+    "2026Q1_earnings_Sea_SEC_6K_ex99-1.txt",
+    "2026Q1_presentation_Sea_Presentation_2.txt"
+  ],
+  "info_files": [
+    "2026Q1_earnings_Sea_First_Quarter.txt",
+    "2026Q1_presentation_Sea_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 17623,
+      "output_tokens": 33332,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 14322,
+      "output_tokens": 27840,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

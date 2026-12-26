@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财报流水线 · Agent 办公区监督台</title>
+<style>
+:root{
+  color-scheme:light;
+  --surface-1:#ffffff; --surface-2:#ffffff; --page:#f9f9f9;
+  --text-primary:#191919; --text-secondary:#666666; --text-muted:#878787;
+  --border:rgba(11,11,11,.10); --border-strong:rgba(11,11,11,.22);
+  --grid:#e7e7e7; --axis:#c2c2c2;
+  --blue:#257de0; --blue-soft:#e6f1fb; --blue-ink:#0c447c;
+  --teal:#00b894; --teal-soft:#e1f5ee; --teal-ink:#085041;
+  --amber:#f2a600; --amber-soft:#faeeda; --amber-ink:#633806;
+  --violet:#6a4ce2; --violet-soft:#eeedfe; --violet-ink:#3c3489;
+  --red:#ec4647; --red-soft:#fcebeb; --red-ink:#791f1f;
+  --gray-soft:#efefef; --gray-ink:#444444;
+  --good:#0aac23; --warning:#fbb315; --serious:#f18a59; --critical:#dc3c3d;
+  --font-sans:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){
+  color-scheme:dark;
+  --surface-1:#191919; --surface-2:#1f1f1f; --page:#0b0b0b;
+  --text-primary:#efefef; --text-secondary:#9c9c9c; --text-muted:#878787;
+  --border:rgba(255,255,255,.10); --border-strong:rgba(255,255,255,.28);
+  --grid:#303030; --axis:#474747;
+  --blue:#338ced; --blue-soft:#042c53; --blue-ink:#b5d4f4;
+  --teal:#00a888; --teal-soft:#04342c; --teal-ink:#9fe1cb;
+  --amber:#d28e05; --amber-soft:#412402; --amber-ink:#fac775;
+  --violet:#9887ef; --violet-soft:#26215c; --violet-ink:#cecbf6;
+  --red:#eb6263; --red-soft:#501313; --red-ink:#f7c1c1;
+  --gray-soft:#2c2c2c; --gray-ink:#d1d1d1;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface-1:#191919; --surface-2:#1f1f1f; --page:#0b0b0b;
+  --text-primary:#efefef; --text-secondary:#9c9c9c; --text-muted:#878787;
+  --border:rgba(255,255,255,.10); --border-strong:rgba(255,255,255,.28);
+  --grid:#303030; --axis:#474747;
+  --blue:#338ced; --blue-soft:#042c53; --blue-ink:#b5d4f4;
+  --teal:#00a888; --teal-soft:#04342c; --teal-ink:#9fe1cb;
+  --amber:#d28e05; --amber-soft:#412402; --amber-ink:#fac775;
+  --violet:#9887ef; --violet-soft:#26215c; --violet-ink:#cecbf6;
+  --red:#eb6263; --red-soft:#501313; --red-ink:#f7c1c1;
+  --gray-soft:#2c2c2c; --gray-ink:#d1d1d1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text-primary);font-family:var(--font-sans);font-size:14px;line-height:1.6}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 56px}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+h2{font-size:18px;font-weight:500;margin:0}
+h3{font-size:16px;font-weight:500;margin:0}
+p{margin:0}
+.sub{color:var(--text-secondary);font-size:13px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.head-actions{display:flex;gap:8px;align-items:center}
+button{font-family:inherit;font-size:13px;padding:7px 12px;border:0.5px solid var(--border-strong);border-radius:8px;background:var(--surface-2);color:var(--text-primary);cursor:pointer}
+button:hover{background:var(--gray-soft)}
+button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--surface-2);border:0.5px solid var(--border);border-radius:8px;padding:14px 16px}
+.kpi .lab{font-size:13px;color:var(--text-secondary)}
+.kpi .val{font-size:24px;font-weight:500;font-variant-numeric:tabular-nums;line-height:1.3;margin-top:2px}
+.kpi .note{font-size:12px;color:var(--text-muted)}
+.card{background:var(--surface-1);border:0.5px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--text-secondary);align-items:center}
+.legend span{display:flex;align-items:center;gap:5px}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.floor{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:14px}
+.desk{border:0.5px solid var(--border);border-radius:12px;padding:14px;background:var(--surface-1);position:relative;min-height:188px}
+.desk::before{content:"";position:absolute;left:14px;right:14px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--desk-color)}
+.desk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:4px}
+.role{font-size:15px;font-weight:500}
+.agent{font-size:12px;color:var(--text-secondary)}
+.tag{font-size:11px;padding:2px 8px;border-radius:8px;background:var(--desk-soft);color:var(--desk-ink);white-space:nowrap}
+.task{font-size:12px;color:var(--text-secondary);min-height:38px;margin:6px 0 10px}
+.meter{height:8px;border-radius:4px;background:var(--gray-soft);overflow:hidden;display:flex;gap:2px}
+.meter i{display:block;height:100%;min-width:2px}
+.meter-lab{display:flex;justify-content:space-between;font-size:12px;color:var(--text-secondary);margin-top:6px;font-variant-numeric:tabular-nums}
+.speech{margin-top:10px;font-size:12px;color:var(--text-primary);background:var(--gray-soft);border-radius:8px;padding:7px 9px;min-height:34px}
+.speech b{font-weight:500}
+.pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:5px}
+.pulse.idle{background:var(--axis)}
+.conveyor{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:2px 0 6px}
+.stage{min-width:132px;flex:1;padding:0 6px;position:relative}
+.stage-box{background:var(--gray-soft);border-radius:8px;padding:10px 11px;height:100%}
+.stage-name{font-size:13px;font-weight:500}
+.stage-num{font-size:20px;font-weight:500;font-variant-numeric:tabular-nums;margin-top:2px}
+.stage-desc{font-size:11px;color:var(--text-secondary);margin-top:2px}
+.arrow{display:flex;align-items:center;color:var(--text-muted);font-size:16px;padding:0 2px}
+.chart-wrap{position:relative;height:300px}
+.chart-wrap.tall{height:360px}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 8px;border-bottom:0.5px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--text-secondary);font-weight:400}
+.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+select,input{font-family:inherit;font-size:13px;padding:6px 9px;border:0.5px solid var(--border-strong);border-radius:8px;background:var(--surface-2);color:var(--text-primary)}
+input{flex:1;min-width:160px}
+.tbl-scroll{overflow:auto;max-height:420px}
+.badge{font-size:11px;border-radius:8px;padding:2px 8px;background:var(--gray-soft);color:var(--text-primary)}
+.badge.ok{background:var(--teal-soft);color:var(--teal-ink)}
+.badge.warn{background:var(--amber-soft);color:var(--amber-ink)}
+.badge.bad{background:var(--red-soft);color:var(--red-ink)}
+.tip{position:absolute;pointer-events:none;background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--text-primary);box-shadow:none;z-index:5;max-width:240px;line-height:1.5}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.foot{font-size:12px;color:var(--text-muted);margin-top:8px}
+a{color:var(--blue)}
+.bar-row{display:grid;grid-template-columns:96px 1fr 52px;gap:8px;align-items:center;font-size:12px;margin-bottom:6px}
+.bar-track{height:14px;border-radius:4px;background:var(--gray-soft);display:flex;gap:2px;overflow:hidden}
+.bar-track i{display:block;height:100%}
+.bar-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--text-secondary)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h2 class="sr-only">财报流水线 Agent 办公区监督台：六个工位、流水线阶段分布与逐公司季度进度</h2>
+<div class="head">
+  <div>
+    <h1>财报流水线 · Agent 办公区监督台</h1>
+    <p class="sub">46 家游戏公司财报 → Excel｜总控 + 脚本工位 + HY4 抽取 + 全量核验｜<span id="stamp">载入中</span></p>
+  </div>
+  <div class="head-actions">
+    <span class="sub" id="live-dot"><span class="pulse"></span>快照</span>
+    <button id="theme" type="button">切换明暗</button>
+    <button id="reload" type="button">重新读取</button>
+  </div>
+</div>
+
+<div class="kpis" id="kpis"></div>
+
+<section class="card">
+  <div class="card-head">
+    <h2>办公区 · 六张工位</h2>
+    <div class="legend" id="desk-legend"></div>
+  </div>
+  <div class="floor" id="floor"></div>
+  <p class="foot">工位颜色对应负责工序；进度条按当前全部公司-季度的阶段分布填色。点工位可在下方表格筛出它负责的任务。</p>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>流水线 · 交接传送带</h2>
+    <span class="sub">每个公司-季度只落在最靠前的一站</span>
+  </div>
+  <div class="conveyor" id="conveyor"></div>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>阶段分布 · 按季度</h2>
+    <div class="legend" id="stage-legend"></div>
+  </div>
+  <div class="chart-wrap tall"><canvas id="quarterChart" role="img" aria-label="按季度的阶段分布堆叠柱状图"></canvas></div>
+  <div class="tip" id="chart-tip" style="display:none"></div>
+</section>
+
+<section class="card">
+  <div class="card-head"><h2>阻塞清单</h2><span class="sub" id="blocker-note"></span></div>
+  <div id="blockers"></div>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>任务明细 · 公司 × 季度</h2>
+    <span class="sub" id="row-count"></span>
+  </div>
+  <div class="filters">
+    <select id="f-stage" aria-label="按阶段筛选"><option value="all">全部阶段</option></select>
+    <select id="f-quarter" aria-label="按季度筛选"><option value="all">全部季度</option></select>
+    <select id="f-block" aria-label="按阻塞筛选"><option value="all">全部状态</option><option value="blocked">仅阻塞项</option></select>
+    <input id="f-q" type="search" placeholder="搜索公司 slug…" aria-label="搜索公司">
+    <button id="table-toggle" type="button" aria-pressed="false">图表 / 表格</button>
+  </div>
+  <div id="chart-view" style="display:none">
+    <div class="chart-wrap"><canvas id="companyChart" role="img" aria-label="各公司阶段分布堆叠柱状图"></canvas></div>
+    <div class="tip" id="company-tip" style="display:none"></div>
+  </div>
+  <div class="tbl-scroll" id="table-view">
+    <table>
+      <thead><tr><th>公司 · 季度</th><th>阶段</th><th>计划</th><th>数字答案</th><th>要点答案</th><th>验收</th><th>parts</th><th>最近活动(分钟)</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+<p class="foot">数据来源：tools/office_status.py 从名册、取证计划、封存答案、验收门禁、parts 分片与批量日志读取的快照。刷新命令见文末说明。已交付的 11 家不进入本表。</p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const STAGES=[
+ {id:0,name:'待入库',desc:'取证计划缺口',color:'--gray-ink',soft:'--gray-soft'},
+ {id:1,name:'已 pin 计划',desc:'证据页已封存',color:'--blue',soft:'--blue-soft'},
+ {id:2,name:'HY4 抽取中',desc:'数字/要点两路',color:'--violet',soft:'--violet-soft'},
+ {id:3,name:'验收门禁',desc:'引文/数值/语义',color:'--amber',soft:'--amber-soft'},
+ {id:4,name:'门禁通过',desc:'待转 parts',color:'--teal',soft:'--teal-soft'},
+ {id:5,name:'parts 已入库',desc:'待导表与实算',color:'--red',soft:'--red-soft'}
+];
+const STAGE_BY_ID=Object.fromEntries(STAGES.map(s=>[s.id,s]));
+let DATA=null, quarterChart=null, companyChart=null;
+const $=s=>document.querySelector(s);
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function desks(d){
+ const total=d.total, stages=d.stages, logs=d.logs, recent=d.recent_15min, active=d.active.length;
+ const running=Object.values(logs).filter(l=>l.idle_min<8).length;
+ const delivered=d.delivered_tier1_count||11;
+ return [
+  {role:'总控 · 编排',agent:'Opus（本会话）',color:'--gray-ink',soft:'--gray-soft',tag:'决策',
+   task:'维护 specs / runbooks / 名册，派发批次，裁定争议与发布闸门',
+   segments:[{id:5,n:total}],max:total,
+   note:`<b>总控：</b>五条红线与单写者原则由本工位维护；不参与逐条抽取。`},
+  {role:'脚本工位 · 采集',agent:'textify / intake_check / hy4_plan',color:'--blue',soft:'--blue-soft',tag:'无模型',
+   task:'三类材料到件核对、转带页码文本、选页打分、pin 取证计划',
+   segments:[{id:1,n:stages['1']||0}],max:total,
+   note:`<b>已 pin：</b>${stages['1']||0} 个公司-季度停在计划站；${d.blockers['取证计划缺口']||0} 个无双计划。`},
+  {role:'HY4 · 抽取员 × 4',agent:'hy4_rollout / tier2 并发批次',color:'--violet',soft:'--violet-soft',tag:running?`${running} 批在跑`:'空闲',
+   task:'一家一季两次请求：财务数字 + 业务要点，封存用量与引文',
+   segments:[{id:2,n:stages['2']||0}],max:total,
+   note:`<b>活跃：</b>${active} 个公司-季度在 5 分钟内落盘；近 15 分钟 ${recent.rows} 个、${recent.companies.length} 家公司。`},
+  {role:'脚本 · 验收门禁',agent:'hy4_verify / validate_extract',color:'--amber',soft:'--amber-soft',tag:'全量',
+   task:'封存哈希、引文逐字定位、数字复算、类别/禁语门禁',
+   segments:[{id:3,n:stages['3']||0},{id:4,n:stages['4']||0}],max:total,
+   note:`<b>门禁：</b>${stages['3']||0} 个在验收中，${stages['4']||0} 个已通过待转 parts；${d.blockers['门禁未过']||0} 个未过需重问。`},
+  {role:'脚本 · 转换与导表',agent:'hy4_to_parts / build_model / check_model',color:'--teal',soft:'--teal-soft',tag:'确定性',
+   task:'门禁通过后转 parts 分片，生成 Excel、模型检查与实算比对',
+   segments:[{id:5,n:stages['5']||0}],max:total,
+   note:`<b>parts：</b>${stages['5']||0} 个公司-季度已入库；${d.blockers['待转 parts']||0} 个门禁通过仍待转换。`},
+  {role:'用户 · 签发',agent:'质量基准：已交付 11 家',color:'--red',soft:'--red-soft',tag:'未开闸',
+   task:'逐条语义评审、抽查交付表、裁定发布；宁缺勿错',
+   segments:[{id:5,n:11}],max:46,
+   note:`<b>已交付：</b>${d.delivered_tier1_count} 家（第一档，2024Q1–2026Q3）；其余 ${d.companies} 家尚未签发。`}
+ ];
+}
+
+function renderKpis(d){
+ const parts=d.stages['5']||0;
+ const k=[
+  ['公司-季度总量',d.total,`${d.companies} 家 × ${d.quarters.length} 个季度`],
+  ['parts 已入库',parts,`${(parts/d.total*100).toFixed(1)}% 已进入导表前一站`],
+  ['门禁已过',d.stages['4']||0,'待 hy4_to_parts 转换'],
+  ['当前阻塞',Object.values(d.blockers).reduce((a,b)=>a+b,0),'按缺口类型可重复计数'],
+  ['近 15 分钟活动',d.recent_15min.rows,`${d.recent_15min.companies.length} 家公司有落盘`]
+ ];
+ $('#kpis').innerHTML=k.map(([l,v,n])=>`<div class="kpi"><div class="lab">${l}</div><div class="val">${v}</div><div class="note">${n}</div></div>`).join('');
+}
+
+function legend(items,el){
+ el.innerHTML=items.map(([label,c])=>`<span><i class="sw" style="background:var(${c})"></i>${label}</span>`).join('');
+}
+
+function renderFloor(d){
+ const ds=desks(d);
+ legend(STAGES.map(s=>[s.name,s.color]),$('#desk-legend'));
+ $('#floor').innerHTML=ds.map((x,i)=>{
+  const seg=x.segments.map(s=>`<i style="width:${(s.n/x.max*100).toFixed(2)}%;background:var(${STAGE_BY_ID[s.id].color})" title="${esc(STAGE_BY_ID[s.id].name)} ${s.n}"></i>`).join('');
+  const n=x.segments.reduce((a,s)=>a+s.n,0);
+  return `<div class="desk" style="--desk-color:var(${x.color});--desk-soft:var(${x.soft});--desk-ink:var(${x.color})" data-desk="${i}" tabindex="0" role="button" aria-label="${esc(x.role)}：${esc(x.task)}">
+    <div class="desk-top"><div><div class="role">${esc(x.role)}</div><div class="agent">${esc(x.agent)}</div></div><span class="tag">${esc(x.tag)}</span></div>
+    <div class="task">${esc(x.task)}</div>
+    <div class="meter" role="img" aria-label="${esc(x.role)} 负责 ${n} 个公司-季度">${seg}</div>
+    <div class="meter-lab"><span>${n} / ${x.max}</span><span>${(n/x.max*100).toFixed(0)}%</span></div>
+    <div class="speech">${x.note}</div>
+  </div>`;
+ }).join('');
+ document.querySelectorAll('.desk').forEach(el=>{
+  const go=()=>{const i=+el.dataset.desk;const dk=desks(DATA)[i];
+   const ids=dk.segments.map(s=>s.id);
+   $('#f-stage').value=ids.length===1?String(ids[0]):'all';
+   $('#f-block').value='all';renderTable();renderCompanyChart();
+   $('#table-view').scrollIntoView({behavior:'smooth',block:'start'});};
+  el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};
+ });
+}
+
+function renderConveyor(d){
+ const s=d.stages;
+ $('#conveyor').innerHTML=STAGES.map((x,i)=>`${i?'<div class="arrow" aria-hidden="true">→</div>':''}
+  <div class="stage" data-stage="${x.id}" tabindex="0" role="button" aria-label="${x.name} ${s[x.id]||0} 个">
+   <div class="stage-box"><div class="stage-name">${x.name}</div><div class="stage-num" style="color:var(${x.color})">${s[x.id]||0}</div><div class="stage-desc">${x.desc}</div></div>
+  </div>`).join('');
+ document.querySelectorAll('.stage').forEach(el=>{
+  const go=()=>{$('#f-stage').value=el.dataset.stage;renderTable();renderCompanyChart();$('#table-view').scrollIntoView({behavior:'smooth',block:'start'});};
+  el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};
+ });
+}
+
+function chartColors(){return {grid:css('--grid'),tick:css('--text-secondary'),surface:css('--surface-1')};}
+function tooltip(external,chart,tipEl,extra){
+ const handler=(ctx)=>{
+  const tip=external.tooltip;
+  if(!tip||tip.opacity===0){tipEl.style.display='none';return;}
+  const body=tip.body?tip.body.map(b=>b.lines.join(': ')).join('<br>'):'';
+  let html=`<b>${esc(tip.title[0]||'')}</b><br>${body}`;
+  if(extra) html+=extra(tip);
+  tipEl.innerHTML=html;tipEl.style.display='block';
+  const box=chart.canvas.getBoundingClientRect();
+  const c=tip.caretX, y=tip.caretY;
+  tipEl.style.left=Math.min(box.left+c+12,box.right-tipEl.offsetWidth-6)+'px';
+  tipEl.style.top=Math.max(box.top+y-tipEl.offsetHeight/2,4)+'px';
+ };
+ return handler;
+}
+function baseOptions(tick,grid,extraTip){
+ return {responsive:true,maintainAspectRatio:false,
+  interaction:{mode:'index',intersect:false},
+  plugins:{legend:{display:false},tooltip:{enabled:false,external:extraTip}},
+  scales:{
+   x:{stacked:true,grid:{display:false},ticks:{color:tick,autoSkip:false,maxRotation:45,font:{size:11}},border:{color:grid}},
+   y:{stacked:true,beginAtZero:true,grid:{color:grid,drawTicks:false},ticks:{color:tick,precision:0,font:{size:11}},border:{display:false}}
+  }};
+}
+
+function renderQuarterChart(){
+ const d=DATA,c=chartColors(),tip=$('#chart-tip');
+ const labels=d.quarters;
+ const sets=STAGES.map(s=>({label:s.name,data:labels.map(q=>(d.by_quarter[q]||{})[s.id]||0),
+   backgroundColor:css(s.color),borderWidth:0,borderRadius:2,barPercentage:.72,categoryPercentage:.86}));
+ const opts=baseOptions(c.tick,c.grid,tooltip(null,{canvas:$('#quarterChart')},tip,t=>{
+  const total=t.dataPoints.reduce((a,p)=>a+(p.raw||0),0);
+  return `<br>合计 ${total} 个公司-季度`;
+ }));
+ if(quarterChart)quarterChart.destroy();
+ quarterChart=new Chart($('#quarterChart'),{type:'bar',data:{labels,datasets:sets},options:opts});
+ $('#quarterChart').setAttribute('aria-label',`按季度的阶段分布堆叠柱状图，共 ${d.total} 个公司-季度；`+
+   labels.map(q=>`${q}：${STAGES.map(s=>`${s.name} ${(d.by_quarter[q]||{})[s.id]||0}`).join('、')}`).join('；'));
+}
+
+function renderCompanyChart(){
+ const d=DATA,c=chartColors(),tip=$('#company-tip');
+ const rows=filteredRows();
+ const agg={};rows.forEach(r=>{(agg[r.slug]=agg[r.slug]||{})[r.stage]=((agg[r.slug]||{})[r.stage]||0)+1;});
+ const names=Object.keys(agg).sort();
+ const sets=STAGES.map(s=>({label:s.name,data:names.map(n=>agg[n][s.id]||0),
+   backgroundColor:css(s.color),borderWidth:0,borderRadius:2,barPercentage:.8,categoryPercentage:.9}));
+ const opts=baseOptions(c.tick,c.grid,tooltip(null,{canvas:$('#companyChart')},tip,t=>{
+  const total=t.dataPoints.reduce((a,p)=>a+(p.raw||0),0);
+  return `<br>该公司共 ${total} 个季度`;
+ }));
+ opts.scales.x.ticks.autoSkip=false;opts.scales.x.ticks.maxRotation=75;opts.scales.x.ticks.font={size:10};
+ if(companyChart)companyChart.destroy();
+ companyChart=new Chart($('#companyChart'),{type:'bar',data:{labels:names,datasets:sets},options:opts});
+ $('#companyChart').setAttribute('aria-label',`筛选后 ${rows.length} 个公司-季度的阶段分布堆叠柱状图，涉及 ${names.length} 家公司`);
+}
+
+function filteredRows(){
+ const s=$('#f-stage').value,q=$('#f-quarter').value,b=$('#f-block').value,t=$('#f-q').value.trim().toLowerCase();
+ return DATA.rows.filter(r=>
+  (s==='all'||String(r.stage)===s)&&(q==='all'||r.quarter===q)&&
+  (b!=='blocked'||r.blockers.length)&&(!t||r.slug.includes(t)));
+}
+function renderTable(){
+ const rows=filteredRows();
+ $('#row-count').textContent=`显示 ${rows.length} / ${DATA.total} 个公司-季度`;
+ $('#tbody').innerHTML=rows.map(r=>{
+  const s=STAGE_BY_ID[r.stage];
+  const badge=r.blockers.length?'bad':r.stage===5?'ok':r.stage>=4?'warn':'';
+  const yn=v=>v?'✓':'—';
+  return `<tr><td>${esc(r.company_quarter)}</td><td><span class="badge ${badge}">${s.name}</span></td>
+   <td>${yn(r.both_plans)}</td><td>${yn(r.files.facts)}</td><td>${yn(r.files.info)}</td>
+   <td>${r.ver_pass?'通过':r.files.verify?`未过 ${r.ver_errors}`:'—'}</td><td>${yn(r.files.parts_facts&&r.files.parts_info)}</td>
+   <td>${r.age_min===null?'—':r.age_min}</td></tr>`;
+ }).join('');
+}
+function renderBlockers(d){
+ const order=['取证计划缺口','封存答案缺一路','门禁未过','待转 parts'];
+ const colors={'取证计划缺口':'--gray-ink','封存答案缺一路':'--violet','门禁未过':'--amber','待转 parts':'--teal'};
+ $('#blocker-note').textContent=`${order.reduce((a,k)=>a+(d.blockers[k]||0),0)} 项缺口，一项公司-季度可能同时计入多类`;
+ $('#blockers').innerHTML=order.map(k=>{
+  const n=d.blockers[k]||0;
+  return `<div class="bar-row"><span>${k}</span><div class="bar-track" role="img" aria-label="${k} ${n} 项"><i style="width:${(n/d.total*100).toFixed(2)}%;background:var(${colors[k]})"></i></div><span class="bar-val">${n}</span></div>`;
+ }).join('');
+}
+function renderAll(){
+ const d=DATA;
+ $('#stamp').textContent=`快照 ${d.generated_at}｜${d.total} 个公司-季度`;
+ renderKpis(d);renderFloor(d);renderConveyor(d);renderQuarterChart();renderBlockers(d);
+ const fq=$('#f-quarter');
+ fq.innerHTML='<option value="all">全部季度</option>'+d.quarters.map(q=>`<option value="${q}">${q}</option>`).join('');
+ $('#f-stage').innerHTML='<option value="all">全部阶段</option>'+STAGES.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
+ legend(STAGES.map(s=>[s.name,s.color]),$('#stage-legend'));
+ renderTable();renderCompanyChart();
+}
+function load(){
+ fetch('office_status.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;renderAll();})
+ .catch(e=>{$('#stamp').textContent='读取 office_status.json 失败：'+e.message;});
+}
+$('#reload').onclick=load;
+$('#theme').onclick=()=>{
+ const cur=document.documentElement.getAttribute('data-theme');
+ const dark=cur?cur==='light':matchMedia('(prefers-color-scheme: dark)').matches;
+ document.documentElement.setAttribute('data-theme',dark?'dark':'light');
+ if(DATA){renderQuarterChart();renderCompanyChart();}
+};
+['f-stage','f-quarter','f-block','f-q'].forEach(id=>$('#'+id).addEventListener('input',()=>{renderTable();renderCompanyChart();}));
+$('#table-toggle').onclick=e=>{
+ const on=e.currentTarget.getAttribute('aria-pressed')!=='true';
+ e.currentTarget.setAttribute('aria-pressed',String(on));
+ $('#chart-view').style.display=on?'block':'none';
+ $('#table-view').style.display=on?'none':'block';
+ if(on)renderCompanyChart();
+};
+load();
+</script>
+</body>
+</html>

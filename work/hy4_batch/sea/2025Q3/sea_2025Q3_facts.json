@@ -83,80 +83,80 @@
     {
       "m": "sm",
       "period": "current",
-      "raw": "1,150,299",
-      "factor": 0.001,
+      "raw": "(1,150,299)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Sales and marketing expenses | (878,557 | (1,150,299 | 30.9"
     },
     {
       "m": "sm",
       "period": "prior",
-      "raw": "878,557",
-      "factor": 0.001,
+      "raw": "(878,557)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Sales and marketing expenses | (878,557 | (1,150,299 | 30.9"
     },
     {
       "m": "ga",
       "period": "current",
-      "raw": "340,027",
-      "factor": 0.001,
+      "raw": "(340,027)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "General and administrative expenses | (306,755 | (340,027 | 10.8"
     },
     {
       "m": "ga",
       "period": "prior",
-      "raw": "306,755",
-      "factor": 0.001,
+      "raw": "(306,755)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "General and administrative expenses | (306,755 | (340,027 | 10.8"
     },
     {
       "m": "pcl",
       "period": "current",
-      "raw": "373,825",
-      "factor": 0.001,
+      "raw": "(373,825)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Provision for credit losses | (211,991 | (373,825 | 76.3"
     },
     {
       "m": "pcl",
       "period": "prior",
-      "raw": "211,991",
-      "factor": 0.001,
+      "raw": "(211,991)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Provision for credit losses | (211,991 | (373,825 | 76.3"
     },
     {
       "m": "rd",
       "period": "current",
-      "raw": "286,275",
-      "factor": 0.001,
+      "raw": "(286,275)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Research and development expenses | (301,990 | (286,275 | (5.2 | %)"
     },
     {
       "m": "rd",
       "period": "prior",
-      "raw": "301,990",
-      "factor": 0.001,
+      "raw": "(301,990)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Research and development expenses | (301,990 | (286,275 | (5.2 | %)"
     },
     {
       "m": "opex",
       "period": "current",
-      "raw": "2,123,408",
-      "factor": 0.001,
+      "raw": "(2,123,408)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Total operating expenses | (1,658,646 | (2,123,408 | 28.0"
     },
     {
       "m": "opex",
       "period": "prior",
-      "raw": "1,658,646",
-      "factor": 0.001,
+      "raw": "(1,658,646)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Total operating expenses | (1,658,646 | (2,123,408 | 28.0"
     },
@@ -195,16 +195,16 @@
     {
       "m": "tax",
       "period": "current",
-      "raw": "161,096",
-      "factor": 0.001,
+      "raw": "(161,096)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Income tax expense | (92,598 | (161,096 | 74.0"
     },
     {
       "m": "tax",
       "period": "prior",
-      "raw": "92,598",
-      "factor": 0.001,
+      "raw": "(92,598)",
+      "factor": -0.001,
       "src": "A1",
       "quote": "Income tax expense | (92,598 | (161,096 | 74.0"
     },
@@ -309,48 +309,48 @@
       "period": "current",
       "raw": "110,117",
       "factor": 0.001,
-      "src": "A4",
-      "quote": "Operating segment income (loss) | 110,117 | 248,177 | 309,811 | (27,039 | 641,066"
+      "src": "B20",
+      "quote": "E-commerce\n\n  Operating income / (loss)  (36,818)  110,117"
     },
     {
       "m": "shopee_op",
       "period": "prior",
-      "raw": "36,818",
-      "factor": -0.001,
-      "src": "A4",
-      "quote": "Operating segment (loss) income | (36,818 | 173,942 | 262,402 | (11,001 | 388,525"
+      "raw": "(36,818)",
+      "factor": 0.001,
+      "src": "B20",
+      "quote": "E-commerce\n\n  Operating income / (loss)  (36,818)  110,117"
     },
     {
       "m": "monee_op",
       "period": "current",
       "raw": "248,177",
       "factor": 0.001,
-      "src": "A4",
-      "quote": "Operating segment income (loss) | 110,117 | 248,177 | 309,811 | (27,039 | 641,066"
+      "src": "B20",
+      "quote": "Digital Financial Services\n\n  Operating income / (loss)  173,942  248,177"
     },
     {
       "m": "monee_op",
       "period": "prior",
       "raw": "173,942",
       "factor": 0.001,
-      "src": "A4",
-      "quote": "Operating segment (loss) income | (36,818 | 173,942 | 262,402 | (11,001 | 388,525"
+      "src": "B20",
+      "quote": "Digital Financial Services\n\n  Operating income / (loss)  173,942  248,177"
     },
     {
       "m": "garena_op",
       "period": "current",
       "raw": "309,811",
       "factor": 0.001,
-      "src": "A4",
-      "quote": "Operating segment income (loss) | 110,117 | 248,177 | 309,811 | (27,039 | 641,066"
+      "src": "B20",
+      "quote": "Digital Entertainment\n\n  Operating income / (loss)  262,402  309,811"
     },
     {
       "m": "garena_op",
       "period": "prior",
       "raw": "262,402",
       "factor": 0.001,
-      "src": "A4",
-      "quote": "Operating segment (loss) income | (36,818 | 173,942 | 262,402 | (11,001 | 388,525"
+      "src": "B20",
+      "quote": "Digital Entertainment\n\n  Operating income / (loss)  262,402  309,811"
     },
     {
       "m": "shopee_ebitda",
@@ -406,7 +406,7 @@
       "raw": "151,915",
       "factor": 0.001,
       "src": "B20",
-      "quote": "US$ Thousands  3Q 2024  3Q 2025\n  E-commerce\n\n  Operating income / (loss)  (36,818)  110,117\n  Depreciation and amortization  71,264  75,938\n  E-commerce Adjusted EBITDA  34,446  186,055\n\n\n  Digital Financial Services\n\n  Operating income / (loss)  173,942  248,177\n  Depreciation and amortization  13,985  10,135\n  Digital Financial Services Adjusted EBITDA  187,927  258,312\n\n\n  Digital Entertainment\n\n  Operating income / (loss)  262,402  309,811\n  Net effect of changes in deferred revenue & its related cost  46,712  151,915"
+      "quote": "Net effect of changes in deferred revenue & its related cost  46,712  151,915"
     },
     {
       "m": "garena_def_net",
@@ -414,7 +414,7 @@
       "raw": "46,712",
       "factor": 0.001,
       "src": "B20",
-      "quote": "US$ Thousands  3Q 2024  3Q 2025\n  E-commerce\n\n  Operating income / (loss)  (36,818)  110,117\n  Depreciation and amortization  71,264  75,938\n  E-commerce Adjusted EBITDA  34,446  186,055\n\n\n  Digital Financial Services\n\n  Operating income / (loss)  173,942  248,177\n  Depreciation and amortization  13,985  10,135\n  Digital Financial Services Adjusted EBITDA  187,927  258,312\n\n\n  Digital Entertainment\n\n  Operating income / (loss)  262,402  309,811\n  Net effect of changes in deferred revenue & its related cost  46,712  151,915"
+      "quote": "Net effect of changes in deferred revenue & its related cost  46,712  151,915"
     },
     {
       "m": "shopee_core_mkt",
@@ -435,26 +435,18 @@
     {
       "m": "shopee_goods",
       "period": "current",
-      "raw": "517,650",
-      "factor": 0.001,
-      "src": "A1",
-      "quote": "Sales of goods | 418,024 | 517,650 | 23.8"
-    },
-    {
-      "m": "shopee_goods",
-      "period": "prior",
-      "raw": "418,024",
-      "factor": 0.001,
-      "src": "A1",
-      "quote": "Sales of goods | 418,024 | 517,650 | 23.8"
+      "raw": "0.5",
+      "factor": 1000,
+      "src": "B11",
+      "quote": "US$ Billions\n\n  Core Marketplace Revenue  Product Revenue\n  Value-added Services Revenue  GAAP Take Rate1\n  13.3%  0\n  12.7%  12.8%  12.6%  12.3%\n  5\n  0\n  4.3\n\n  0\n  4  3.8  0.5  3.7  3.5\n\n  0  3.2  0.7\n\n  3\n\n  0\n\n  2  0\n\n  3.1  0\n\n  1\n\n  0\n\n  0  0\n  3Q 2024  4Q 2024  1Q 2025  2Q 2025  3Q 2025"
     },
     {
       "m": "gross_orders",
       "period": "current",
       "raw": "3.6",
       "factor": 1000,
-      "src": "C1",
-      "quote": "3.6 Billion\n  Gross Orders\n\n\n  BN\n  4\n  3.6\n\n  3  2.8\n\n\n\n  2\n\n  28.4%\n\n  1\n\n\n\n  0\n  Q3 2024  Q3 2025"
+      "src": "A1",
+      "quote": "Gross orders totaled 3.6 billion for the quarter, increasing by 28.4% year-on-year."
     },
     {
       "m": "gross_orders",
@@ -469,8 +461,8 @@
       "period": "current",
       "raw": "32.2",
       "factor": 1000,
-      "src": "C1",
-      "quote": "$32.2 Billion\n  GMV\n\n\n  $US BN\n  35  32.2\n  30\n  25.1\n  25\n\n  20\n\n  15  28.4%\n\n  10\n\n  5\n\n  0\n  Q3 2024  Q3 2025"
+      "src": "A1",
+      "quote": "GMV was US$32.2 billion for the quarter, increasing by 28.4% year-on-year."
     },
     {
       "m": "gmv",
@@ -485,8 +477,8 @@
       "period": "current",
       "raw": "840.7",
       "factor": 1,
-      "src": "C1",
-      "quote": "$840.7 Million\n  Bookings\n\n\n  $US MM\n 1,000\n  840.7\n\n\n  556.5\n  500\n\n  51.1%\n\n\n\n\n\n  0\n  Q3 2024  Q3 2025"
+      "src": "A1",
+      "quote": "Bookings 3 were US$840.7 million, up 51.1% year-on-year."
     },
     {
       "m": "bookings",
@@ -494,15 +486,15 @@
       "raw": "556.5",
       "factor": 1,
       "src": "C1",
-      "quote": "$840.7 Million\n  Bookings\n\n\n  $US MM\n 1,000\n  840.7\n\n\n  556.5\n  500\n\n  51.1%\n\n\n\n\n\n  0\n  Q3 2024  Q3 2025"
+      "quote": "$840.7 Million\n  Bookings\n\n\n  $US MM\n 1,000\n  840.7\n\n  556.5\n  500\n\n  51.1%\n\n\n\n  0\n  Q3 2024  Q3 2025"
     },
     {
       "m": "qau",
       "period": "current",
       "raw": "670.8",
       "factor": 1,
-      "src": "C1",
-      "quote": "670.8 Million\n  Quarterly Active Users\n\n\n  Q3  670.8  2025\n  6.7%\n  Q3\n  2024  628.5\n\n\n  MM 0  100 200 300 400 500 600 700"
+      "src": "A1",
+      "quote": "Quarterly active users were 670.8 million, up 6.7% year-on-year."
     },
     {
       "m": "qau",
@@ -517,8 +509,8 @@
       "period": "current",
       "raw": "65.9",
       "factor": 1,
-      "src": "C1",
-      "quote": "65.9 Million\n  Quarterly Paying Users\n\n\n  Q3  65.9  2025\n  31.2%\n  Q3\n  2024  50.2\n\n\n  MM 0  10  20  30  40  50  60  70"
+      "src": "A1",
+      "quote": "Quarterly paying users were 65.9 million, up 31.2% year-on-year."
     },
     {
       "m": "qpu",
@@ -565,8 +557,8 @@
       "period": "current",
       "raw": "7.9",
       "factor": 1000,
-      "src": "C1",
-      "quote": "$7.9 Billion\n  Consumer and SME Loans\n  Principal Outstanding\n\n  $US BN\n  8  7.9\n  0.9\n  Off-book\n\n  6  69.8%\n  4.6\n\n  4\n  6.9\n  On-book\n\n  2\n\n\n\n  0\n  Q3 2024  Q3 2025"
+      "src": "A1",
+      "quote": "As of September 30, 2025, consumer and SME loans principal outstanding was US$7.9 billion, up 69.8% year-on-year. This consists of US$6.9 billion on-book and US$0.9 billion off-book loans principal outstanding 2 ."
     },
     {
       "m": "loans_os",
@@ -590,7 +582,7 @@
       "raw": "1.2%",
       "factor": 1,
       "src": "B14",
-      "quote": "Loans Principal Outstanding1 and NPL90+ Ratio2\n\n\n  US$ Billions\n\n  On-book  NPL90+ Ratio2\n  Off-book3\n  1.2%  1.2%  0\n  10  1.1%  1.1%  1.0%\n\n  0\n  7.9\n  8\n\n\n  0  6.9  0.9\n  6  5.8  0\n  5.1  0\n  4.6  0\n\n\n  4\n  6.9  0\n\n\n\n  2\n  0\n\n\n\n\n  0  0\n  3Q 2024  4Q 2024  1Q 2025  2Q 2025  3Q 2025"
+      "quote": "On-book  NPL90+ Ratio2\n  Off-book3\n  1.2%  1.2%  0\n  10  1.1%  1.1%  1.0%\n\n  0\n  7.9\n  8\n\n\n  0  6.9  0.9\n  6  5.8  0\n  5.1  0\n  4.6  0\n\n\n  4\n  6.9  0\n\n\n\n  2\n  0\n\n\n\n  0  0\n  3Q 2024  4Q 2024  1Q 2025  2Q 2025  3Q 2025"
     },
     {
       "m": "deferred_rev_cur",

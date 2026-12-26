@@ -3,7 +3,7 @@
     {
       "m": "rev_h1",
       "period": "current",
-      "raw": "76279",
+      "raw": "76,279",
       "factor": 1,
       "src": "A10",
       "quote": "Revenue  83,151  76,279"
@@ -11,7 +11,7 @@
     {
       "m": "rev_h1",
       "period": "prior",
-      "raw": "83151",
+      "raw": "83,151",
       "factor": 1,
       "src": "A10",
       "quote": "Revenue  83,151  76,279"
@@ -19,7 +19,7 @@
     {
       "m": "cogs_h1",
       "period": "current",
-      "raw": "-36406",
+      "raw": "(36,406)",
       "factor": -1,
       "src": "A10",
       "quote": "Cost of sales  (34,631)  (36,406)"
@@ -27,7 +27,7 @@
     {
       "m": "cogs_h1",
       "period": "prior",
-      "raw": "-34631",
+      "raw": "(34,631)",
       "factor": -1,
       "src": "A10",
       "quote": "Cost of sales  (34,631)  (36,406)"
@@ -35,7 +35,7 @@
     {
       "m": "gp_h1",
       "period": "current",
-      "raw": "39873",
+      "raw": "39,873",
       "factor": 1,
       "src": "A10",
       "quote": "Gross profit  48,521  39,873"
@@ -43,7 +43,7 @@
     {
       "m": "gp_h1",
       "period": "prior",
-      "raw": "48521",
+      "raw": "48,521",
       "factor": 1,
       "src": "A10",
       "quote": "Gross profit  48,521  39,873"
@@ -51,7 +51,7 @@
     {
       "m": "sga_h1",
       "period": "current",
-      "raw": "-25712",
+      "raw": "(25,712)",
       "factor": -1,
       "src": "A10",
       "quote": "Selling, general and administrative expenses  (24,671)  (25,712)"
@@ -59,7 +59,7 @@
     {
       "m": "sga_h1",
       "period": "prior",
-      "raw": "-24671",
+      "raw": "(24,671)",
       "factor": -1,
       "src": "A10",
       "quote": "Selling, general and administrative expenses  (24,671)  (25,712)"
@@ -67,7 +67,7 @@
     {
       "m": "op_h1",
       "period": "current",
-      "raw": "14013",
+      "raw": "14,013",
       "factor": 1,
       "src": "A10",
       "quote": "Operating profit  24,946  14,013"
@@ -75,7 +75,7 @@
     {
       "m": "op_h1",
       "period": "prior",
-      "raw": "24946",
+      "raw": "24,946",
       "factor": 1,
       "src": "A10",
       "quote": "Operating profit  24,946  14,013"
@@ -83,7 +83,7 @@
     {
       "m": "fin_inc_h1",
       "period": "current",
-      "raw": "1645",
+      "raw": "1,645",
       "factor": 1,
       "src": "A10",
       "quote": "Finance income  908  1,645"
@@ -99,7 +99,7 @@
     {
       "m": "fin_cost_h1",
       "period": "current",
-      "raw": "-162",
+      "raw": "(162)",
       "factor": -1,
       "src": "A10",
       "quote": "Finance costs  (471)  (162)"
@@ -107,7 +107,7 @@
     {
       "m": "fin_cost_h1",
       "period": "prior",
-      "raw": "-471",
+      "raw": "(471)",
       "factor": -1,
       "src": "A10",
       "quote": "Finance costs  (471)  (162)"
@@ -115,23 +115,23 @@
     {
       "m": "equity_inc_h1",
       "period": "current",
-      "raw": "40792",
+      "raw": "40,792",
       "factor": 1,
       "src": "A10",
-      "quote": "Share of profit (loss) of associates accounted for using  4,360  40,792  the equity method"
+      "quote": "Share of profit (loss) of associates accounted for using\n  4,360  40,792\n  the equity method"
     },
     {
       "m": "equity_inc_h1",
       "period": "prior",
-      "raw": "4360",
+      "raw": "4,360",
       "factor": 1,
       "src": "A10",
-      "quote": "Share of profit (loss) of associates accounted for using  4,360  40,792  the equity method"
+      "quote": "Share of profit (loss) of associates accounted for using\n  4,360  40,792\n  the equity method"
     },
     {
       "m": "pbt_h1",
       "period": "current",
-      "raw": "56287",
+      "raw": "56,287",
       "factor": 1,
       "src": "A10",
       "quote": "Profit before tax  29,743  56,287"
@@ -139,7 +139,7 @@
     {
       "m": "pbt_h1",
       "period": "prior",
-      "raw": "29743",
+      "raw": "29,743",
       "factor": 1,
       "src": "A10",
       "quote": "Profit before tax  29,743  56,287"
@@ -147,7 +147,7 @@
     {
       "m": "tax_h1",
       "period": "current",
-      "raw": "-18719",
+      "raw": "(18,719)",
       "factor": -1,
       "src": "A10",
       "quote": "Income tax expense  (6,928)  (18,719)"
@@ -155,7 +155,7 @@
     {
       "m": "tax_h1",
       "period": "prior",
-      "raw": "-6928",
+      "raw": "(6,928)",
       "factor": -1,
       "src": "A10",
       "quote": "Income tax expense  (6,928)  (18,719)"
@@ -163,7 +163,7 @@
     {
       "m": "np_h1",
       "period": "current",
-      "raw": "37569",
+      "raw": "37,569",
       "factor": 1,
       "src": "A10",
       "quote": "Profit for the period  22,815  37,569"
@@ -171,7 +171,7 @@
     {
       "m": "np_h1",
       "period": "prior",
-      "raw": "22815",
+      "raw": "22,815",
       "factor": 1,
       "src": "A10",
       "quote": "Profit for the period  22,815  37,569"
@@ -179,7 +179,7 @@
     {
       "m": "np_parent_h1",
       "period": "current",
-      "raw": "37072",
+      "raw": "37,072",
       "factor": 1,
       "src": "A10",
       "quote": "Owners of the parent  23,027  37,072"
@@ -187,7 +187,7 @@
     {
       "m": "np_parent_h1",
       "period": "prior",
-      "raw": "23027",
+      "raw": "23,027",
       "factor": 1,
       "src": "A10",
       "quote": "Owners of the parent  23,027  37,072"
@@ -262,7 +262,7 @@
       "raw": "0.2",
       "factor": 1000,
       "src": "B3",
-      "quote": "1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%  for using the equity method"
+      "quote": "Share of profit (loss) of associates accounted\n  1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%\n  for using the equity method"
     },
     {
       "m": "equity_inc_q",
@@ -270,7 +270,7 @@
       "raw": "2.6",
       "factor": 1000,
       "src": "B3",
-      "quote": "1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%  for using the equity method"
+      "quote": "Share of profit (loss) of associates accounted\n  1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%\n  for using the equity method"
     },
     {
       "m": "pbt_q",
@@ -294,7 +294,7 @@
       "raw": "3.6",
       "factor": 1000,
       "src": "B3",
-      "quote": "11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%  owners of the parent"
+      "quote": "Profit for the period attributable to\n  11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%\n  owners of the parent"
     },
     {
       "m": "np_parent_q",
@@ -302,12 +302,12 @@
       "raw": "11.8",
       "factor": 1000,
       "src": "B3",
-      "quote": "11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%  owners of the parent"
+      "quote": "Profit for the period attributable to\n  11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%\n  owners of the parent"
     },
     {
       "m": "seg_game_rev",
       "period": "current",
-      "raw": "23897",
+      "raw": "23,897",
       "factor": 1,
       "src": "A16",
       "quote": "Total  23,897  19,757  28,011  3,480  1,398  (264)  76,279"
@@ -315,7 +315,7 @@
     {
       "m": "seg_game_rev",
       "period": "prior",
-      "raw": "33574",
+      "raw": "33,574",
       "factor": 1,
       "src": "A15",
       "quote": "Total  33,574  20,269  24,572  3,716  1,236  (215)  83,151"
@@ -323,7 +323,7 @@
     {
       "m": "seg_game_op",
       "period": "current",
-      "raw": "6800",
+      "raw": "6,800",
       "factor": 1,
       "src": "A16",
       "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
@@ -331,7 +331,7 @@
     {
       "m": "seg_game_op",
       "period": "prior",
-      "raw": "17039",
+      "raw": "17,039",
       "factor": 1,
       "src": "A15",
       "quote": "Segment profit (loss) *1  17,039  2,265  8,392  (2,327)  (707)  (812)  23,850"
@@ -339,7 +339,7 @@
     {
       "m": "seg_live_rev",
       "period": "current",
-      "raw": "19757",
+      "raw": "19,757",
       "factor": 1,
       "src": "A16",
       "quote": "Total  23,897  19,757  28,011  3,480  1,398  (264)  76,279"
@@ -347,7 +347,7 @@
     {
       "m": "seg_live_rev",
       "period": "prior",
-      "raw": "20269",
+      "raw": "20,269",
       "factor": 1,
       "src": "A15",
       "quote": "Total  33,574  20,269  24,572  3,716  1,236  (215)  83,151"
@@ -355,7 +355,7 @@
     {
       "m": "seg_live_op",
       "period": "current",
-      "raw": "1903",
+      "raw": "1,903",
       "factor": 1,
       "src": "A16",
       "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
@@ -363,7 +363,7 @@
     {
       "m": "seg_live_op",
       "period": "prior",
-      "raw": "2265",
+      "raw": "2,265",
       "factor": 1,
       "src": "A15",
       "quote": "Segment profit (loss) *1  17,039  2,265  8,392  (2,327)  (707)  (812)  23,850"
@@ -371,7 +371,7 @@
     {
       "m": "seg_sports_rev",
       "period": "current",
-      "raw": "28011",
+      "raw": "28,011",
       "factor": 1,
       "src": "A16",
       "quote": "Total  23,897  19,757  28,011  3,480  1,398  (264)  76,279"
@@ -379,7 +379,7 @@
     {
       "m": "seg_sports_rev",
       "period": "prior",
-      "raw": "24572",
+      "raw": "24,572",
       "factor": 1,
       "src": "A15",
       "quote": "Total  33,574  20,269  24,572  3,716  1,236  (215)  83,151"
@@ -387,7 +387,7 @@
     {
       "m": "seg_sports_op",
       "period": "current",
-      "raw": "9855",
+      "raw": "9,855",
       "factor": 1,
       "src": "A16",
       "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
@@ -395,7 +395,7 @@
     {
       "m": "seg_sports_op",
       "period": "prior",
-      "raw": "8392",
+      "raw": "8,392",
       "factor": 1,
       "src": "A15",
       "quote": "Segment profit (loss) *1  17,039  2,265  8,392  (2,327)  (707)  (812)  23,850"
@@ -403,7 +403,7 @@
     {
       "m": "seg_health_rev",
       "period": "current",
-      "raw": "3480",
+      "raw": "3,480",
       "factor": 1,
       "src": "A16",
       "quote": "Total  23,897  19,757  28,011  3,480  1,398  (264)  76,279"
@@ -411,7 +411,7 @@
     {
       "m": "seg_health_rev",
       "period": "prior",
-      "raw": "3716",
+      "raw": "3,716",
       "factor": 1,
       "src": "A15",
       "quote": "Total  33,574  20,269  24,572  3,716  1,236  (215)  83,151"
@@ -419,7 +419,7 @@
     {
       "m": "seg_health_op",
       "period": "current",
-      "raw": "-1450",
+      "raw": "(1,450)",
       "factor": 1,
       "src": "A16",
       "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
@@ -427,7 +427,7 @@
     {
       "m": "seg_health_op",
       "period": "prior",
-      "raw": "-2327",
+      "raw": "(2,327)",
       "factor": 1,
       "src": "A15",
       "quote": "Segment profit (loss) *1  17,039  2,265  8,392  (2,327)  (707)  (812)  23,850"
@@ -435,7 +435,7 @@
     {
       "m": "seg_new_rev",
       "period": "current",
-      "raw": "1398",
+      "raw": "1,398",
       "factor": 1,
       "src": "A16",
       "quote": "Total  23,897  19,757  28,011  3,480  1,398  (264)  76,279"
@@ -443,7 +443,7 @@
     {
       "m": "seg_new_rev",
       "period": "prior",
-      "raw": "1236",
+      "raw": "1,236",
       "factor": 1,
       "src": "A15",
       "quote": "Total  33,574  20,269  24,572  3,716  1,236  (215)  83,151"
@@ -451,7 +451,7 @@
     {
       "m": "seg_new_op",
       "period": "current",
-      "raw": "-1156",
+      "raw": "(1,156)",
       "factor": 1,
       "src": "A16",
       "quote": "Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
@@ -459,7 +459,7 @@
     {
       "m": "seg_new_op",
       "period": "prior",
-      "raw": "-707",
+      "raw": "(707)",
       "factor": 1,
       "src": "A15",
       "quote": "Segment profit (loss) *1  17,039  2,265  8,392  (2,327)  (707)  (812)  23,850"
@@ -470,15 +470,15 @@
       "raw": "21",
       "factor": 1,
       "src": "B6",
-      "quote": "In Q2, the title had an average MAU of approx. 21 million"
+      "quote": "Pokémon Trading Card Game Pocket trends were the primary driver of both YoY and QoQ. In Q2, the title had an average MAU\n  of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
     },
     {
       "m": "ptcgp_overseas_share",
       "period": "current",
-      "raw": "70",
+      "raw": "70%",
       "factor": 1,
       "src": "B6",
-      "quote": "with overseas virtual currency consumption of nearly 70%"
+      "quote": "Pokémon Trading Card Game Pocket trends were the primary driver of both YoY and QoQ. In Q2, the title had an average MAU\n  of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
     },
     {
       "m": "pococha_dl",
@@ -486,7 +486,7 @@
       "raw": "8.00",
       "factor": 1,
       "src": "B7",
-      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026, making both apps major services\n  in Japan"
     },
     {
       "m": "iriam_dl",
@@ -494,7 +494,7 @@
       "raw": "6.78",
       "factor": 1,
       "src": "B7",
-      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+      "quote": "Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026, making both apps major services\n  in Japan"
     },
     {
       "m": "join_facilities",
@@ -502,7 +502,7 @@
       "raw": "620",
       "factor": 1,
       "src": "B9",
-      "quote": "Facilities using Join in Japan reached 620 facilities at the end of Q2"
+      "quote": "Medical: Facilities using Join in Japan reached 620 facilities at the end of Q2, up from the end of FY2025."
     },
     {
       "m": "home_games_q",
@@ -510,20 +510,28 @@
       "raw": "38",
       "factor": 1,
       "src": "B8",
-      "quote": "32  35  2  3  31  36  1  3  30  38"
+      "quote": "Supplemental information regarding the number of home games (incl. Climax Series) held per quarter for the highly seasonal baseball business:\n  FY2024  FY2025  FY2026  8\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2\n  32  35  2  3  31  36  1  3  30  38"
+    },
+    {
+      "m": "home_games_q",
+      "period": "prior",
+      "raw": "36",
+      "factor": 1,
+      "src": "B8",
+      "quote": "Supplemental information regarding the number of home games (incl. Climax Series) held per quarter for the highly seasonal baseball business:\n  FY2024  FY2025  FY2026  8\n  Q1  Q2  Q3  Q4  Q1  Q2  Q3  Q4  Q1  Q2\n  32  35  2  3  31  36  1  3  30  38"
     },
     {
       "m": "cash",
       "period": "current",
-      "raw": "81802",
+      "raw": "81,802",
       "factor": 1,
-      "src": "A8",
-      "quote": "Cash and cash equivalents  103,046  81,802"
+      "src": "A13",
+      "quote": "Cash and cash equivalents at end of period  96,404  81,802"
     },
     {
       "m": "total_assets",
       "period": "current",
-      "raw": "308572",
+      "raw": "308,572",
       "factor": 1,
       "src": "A8",
       "quote": "Total assets  333,244  308,572"
@@ -531,23 +539,31 @@
     {
       "m": "total_liab",
       "period": "current",
-      "raw": "74739",
+      "raw": "74,739",
       "factor": 1,
       "src": "A6",
-      "quote": "Total liabilities at the end of the six months ended September 30, 2026 decreased by ¥17,718 million compared to the end of the previous fiscal year to ¥74,739 million"
+      "quote": "Total liabilities at the end of the six months ended September 30, 2026 decreased by ¥17,718 million\n  compared to the end of the previous fiscal year to ¥74,739 million."
     },
     {
       "m": "total_equity",
       "period": "current",
-      "raw": "233833",
+      "raw": "233,833",
       "factor": 1,
-      "src": "A1",
-      "quote": "308,572  233,833  225,222  73.0"
+      "src": "A6",
+      "quote": "Total equity at the end of the six months ended September 30, 2026 decreased by ¥6,954 million compared\n  to the end of the previous fiscal year to ¥233,833 million."
     },
     {
       "m": "cfo_h1",
       "period": "current",
-      "raw": "-1821",
+      "raw": "(1,821)",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net cash flows from (used in) operating activities  15,055  (1,821)"
+    },
+    {
+      "m": "cfo_h1",
+      "period": "prior",
+      "raw": "15,055",
       "factor": 1,
       "src": "A13",
       "quote": "Net cash flows from (used in) operating activities  15,055  (1,821)"

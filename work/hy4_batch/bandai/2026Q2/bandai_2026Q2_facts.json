@@ -1,0 +1,481 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "328494",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上高  300,430  328,494"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "300430",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上高  300,430  328,494"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "183406",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上原価  174,433  183,406"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "174433",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上原価  174,433  183,406"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "145088",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上総利益  125,997  145,088"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "125997",
+      "factor": 1,
+      "src": "A12",
+      "quote": "売上総利益  125,997  145,088"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "75883",
+      "factor": 1,
+      "src": "A12",
+      "quote": "販売費及び一般管理費  74,075  75,883"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "74075",
+      "factor": 1,
+      "src": "A12",
+      "quote": "販売費及び一般管理費  74,075  75,883"
+    },
+    {
+      "m": "op",
+      "period": "current",
+      "raw": "69204",
+      "factor": 1,
+      "src": "A12",
+      "quote": "営業利益  51,921  69,204"
+    },
+    {
+      "m": "op",
+      "period": "prior",
+      "raw": "51921",
+      "factor": 1,
+      "src": "A12",
+      "quote": "営業利益  51,921  69,204"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "current",
+      "raw": "74493",
+      "factor": 1,
+      "src": "A12",
+      "quote": "経常利益  54,658  74,493"
+    },
+    {
+      "m": "ordinary_profit",
+      "period": "prior",
+      "raw": "54658",
+      "factor": 1,
+      "src": "A12",
+      "quote": "経常利益  54,658  74,493"
+    },
+    {
+      "m": "pretax",
+      "period": "current",
+      "raw": "74676",
+      "factor": 1,
+      "src": "A12",
+      "quote": "税金等調整前四半期純利益  54,570  74,676"
+    },
+    {
+      "m": "pretax",
+      "period": "prior",
+      "raw": "54570",
+      "factor": 1,
+      "src": "A12",
+      "quote": "税金等調整前四半期純利益  54,570  74,676"
+    },
+    {
+      "m": "tax",
+      "period": "current",
+      "raw": "23083",
+      "factor": 1,
+      "src": "A12",
+      "quote": "法人税等  16,164  23,083"
+    },
+    {
+      "m": "tax",
+      "period": "prior",
+      "raw": "16164",
+      "factor": 1,
+      "src": "A12",
+      "quote": "法人税等  16,164  23,083"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "51135",
+      "factor": 1,
+      "src": "A12",
+      "quote": "親会社株主に帰属する四半期純利益  38,329  51,135"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "38329",
+      "factor": 1,
+      "src": "A12",
+      "quote": "親会社株主に帰属する四半期純利益  38,329  51,135"
+    },
+    {
+      "m": "comp_income",
+      "period": "current",
+      "raw": "57525",
+      "factor": 1,
+      "src": "A1",
+      "quote": "（注）包括利益  2027年３月期第１四半期  57,525百万円（36.6％）  2026年３月期第１四半期  42,115百万円（0.7％）"
+    },
+    {
+      "m": "comp_income",
+      "period": "prior",
+      "raw": "42115",
+      "factor": 1,
+      "src": "A1",
+      "quote": "（注）包括利益  2027年３月期第１四半期  57,525百万円（36.6％）  2026年３月期第１四半期  42,115百万円（0.7％）"
+    },
+    {
+      "m": "seg_toy_rev",
+      "period": "current",
+      "raw": "192760",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_toy_rev",
+      "period": "prior",
+      "raw": "146893",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_toy_op",
+      "period": "current",
+      "raw": "53944",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_toy_op",
+      "period": "prior",
+      "raw": "28571",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "seg_digital_rev",
+      "period": "current",
+      "raw": "90901",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_digital_rev",
+      "period": "prior",
+      "raw": "107770",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_digital_op",
+      "period": "current",
+      "raw": "15011",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_digital_op",
+      "period": "prior",
+      "raw": "21704",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "seg_vm_rev",
+      "period": "current",
+      "raw": "19279",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_vm_rev",
+      "period": "prior",
+      "raw": "21265",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_vm_op",
+      "period": "current",
+      "raw": "1320",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_vm_op",
+      "period": "prior",
+      "raw": "4230",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "seg_amuse_rev",
+      "period": "current",
+      "raw": "38092",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_amuse_rev",
+      "period": "prior",
+      "raw": "33820",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_amuse_op",
+      "period": "current",
+      "raw": "1991",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_amuse_op",
+      "period": "prior",
+      "raw": "2073",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "seg_other_rev",
+      "period": "current",
+      "raw": "10366",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_other_rev",
+      "period": "prior",
+      "raw": "9060",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_other_op",
+      "period": "current",
+      "raw": "662",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_other_op",
+      "period": "prior",
+      "raw": "493",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "current",
+      "raw": "△22904",
+      "factor": 1,
+      "src": "A15",
+      "quote": "計  192,760  90,901  19,279  38,092  341,033  10,366  351,399  △22,904  328,494"
+    },
+    {
+      "m": "seg_elim_rev",
+      "period": "prior",
+      "raw": "△18379",
+      "factor": 1,
+      "src": "A14",
+      "quote": "計  146,893  107,770  21,265  33,820  309,749  9,060  318,810  △18,379  300,430"
+    },
+    {
+      "m": "seg_elim_op",
+      "period": "current",
+      "raw": "△3726",
+      "factor": 1,
+      "src": "A15",
+      "quote": "セグメント利益  53,944  15,011  1,320  1,991  72,268  662  72,931  △3,726  69,204"
+    },
+    {
+      "m": "seg_elim_op",
+      "period": "prior",
+      "raw": "△5150",
+      "factor": 1,
+      "src": "A14",
+      "quote": "セグメント利益  28,571  21,704  4,230  2,073  56,579  493  57,072  △5,150  51,921"
+    },
+    {
+      "m": "amuse_sss_yoy",
+      "period": "current",
+      "raw": "107.6",
+      "factor": 1,
+      "src": "A5",
+      "quote": "ューズメント施設の既存店売上高が前年同期比で107.6％となり好調に推移しました。"
+    },
+    {
+      "m": "fy_rev_guid",
+      "period": "current",
+      "raw": "1350000",
+      "factor": 1,
+      "src": "A1",
+      "quote": "通期  1,350,000  0.1  185,000  △2.4  190,000  △5.9  130,000  △7.6  202.69"
+    },
+    {
+      "m": "fy_op_guid",
+      "period": "current",
+      "raw": "185000",
+      "factor": 1,
+      "src": "A1",
+      "quote": "通期  1,350,000  0.1  185,000  △2.4  190,000  △5.9  130,000  △7.6  202.69"
+    },
+    {
+      "m": "fy_ni_parent_guid",
+      "period": "current",
+      "raw": "130000",
+      "factor": 1,
+      "src": "A1",
+      "quote": "通期  1,350,000  0.1  185,000  △2.4  190,000  △5.9  130,000  △7.6  202.69"
+    },
+    {
+      "m": "cash",
+      "period": "current",
+      "raw": "390933",
+      "factor": 1,
+      "src": "A10",
+      "quote": "現金及び預金  433,262  390,933"
+    },
+    {
+      "m": "receivables",
+      "period": "current",
+      "raw": "151321",
+      "factor": 1,
+      "src": "A10",
+      "quote": "受取手形、売掛金及び契約資産  146,181  151,321"
+    },
+    {
+      "m": "inventory_goods",
+      "period": "current",
+      "raw": "64247",
+      "factor": 1,
+      "src": "A10",
+      "quote": "商品及び製品  55,507  64,247"
+    },
+    {
+      "m": "inv_securities",
+      "period": "current",
+      "raw": "166046",
+      "factor": 1,
+      "src": "A10",
+      "quote": "投資有価証券  161,418  166,046"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "1179437",
+      "factor": 1,
+      "src": "A10",
+      "quote": "資産合計  1,190,494  1,179,437"
+    },
+    {
+      "m": "payables",
+      "period": "current",
+      "raw": "107752",
+      "factor": 1,
+      "src": "A11",
+      "quote": "支払手形及び買掛金  101,717  107,752"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "292542",
+      "factor": 1,
+      "src": "A11",
+      "quote": "負債合計  329,069  292,542"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "886894",
+      "factor": 1,
+      "src": "A11",
+      "quote": "純資産合計  861,424  886,894"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "75.1",
+      "factor": 1,
+      "src": "A5",
+      "quote": "この結果、自己資本比率は前連結会計年度末の72.3％から75.1％となりました。"
+    },
+    {
+      "m": "shares_outstanding",
+      "period": "current",
+      "raw": "645000000",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "① 期末発行済株式数（自己株式を含む）  2027年３月期１Ｑ  645,000,000株  2026年３月期  650,000,000株"
+    },
+    {
+      "m": "shares_avg",
+      "period": "current",
+      "raw": "641365936",
+      "factor": 1e-06,
+      "src": "A2",
+      "quote": "③ 期中平均株式数（四半期累計）  2027年３月期１Ｑ  641,365,936株  2026年３月期１Ｑ  647,217,510株"
+    }
+  ],
+  "missing": [
+    "toy_tariff_refund",
+    "console_repeat_units_2h_fcst",
+    "console_new_units_2h_fcst"
+  ]
+}

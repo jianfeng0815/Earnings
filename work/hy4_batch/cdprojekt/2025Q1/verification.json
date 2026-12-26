@@ -1,10 +1,7 @@
 {
   "slug": "cdprojekt",
   "quarter": "2025Q1",
-  "errors": [
-    "info: quote 6 A53: On 25 March, during the conference summarizing the results of the CD PROJEKT Gro",
-    "info: quote 8 A57: Segment revenues and results are strongly affected by the new titles’ release sc"
-  ],
+  "errors": [],
   "stats": {
     "facts": {
       "input_chars": 46094,
@@ -19,12 +16,12 @@
       "input_chars": 32176,
       "usage": {
         "input_tokens": 10135,
-        "output_tokens": 28840,
+        "output_tokens": 32366,
         "cache_read_input_tokens": 640
       },
       "n": 8
     }
   },
   "semantic_review_required": false,
-  "pass": false
+  "pass": true
 }

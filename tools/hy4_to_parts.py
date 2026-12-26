@@ -177,6 +177,12 @@ def fact_rows(slug, quarter, fa, cmap):
         # A metric's unit may be '%' while the official table prints the number
         # bare under a '%' column header; only append the glyph when the source
         # itself prints it with the number.
+        # Japanese PDFs print ％ (U+FF05) for the percent unit. It is a font
+        # encoding of the same glyph, not a different unit: keep it in the
+        # quote (the "identity card"), store ASCII '%' in raw so the delivered
+        # parse_raw/value contract stays usable.
+        if "％" in raw:
+            raw = raw.replace("％", "%")
         if m in pct_ids and "%" not in raw:
             cand = raw + "%" if not raw.startswith("(") else raw[:-1] + "%)"
             if norm_quote(cand.strip("()")) in qnorm:
@@ -202,6 +208,10 @@ def fact_rows(slug, quarter, fa, cmap):
 
 def norm_quote(q, commas=False):
     s = re.sub(r"\s+", "", str(q).replace("−", "-").replace("（", "(").replace("）", ")").replace("，", ","))
+    # ％ (U+FF05) is the same percent glyph in a Japanese PDF font encoding.
+    # Normalize it only when comparing quotes/numbers, never in the stored
+    # evidence quote itself.
+    s = s.replace("％", "%")
     return s.replace(",", "") if commas else s
 
 
@@ -248,7 +258,7 @@ def fix_citation(row, slug):
     # accepts those normalizations on the same cited page; apply the same rule
     # here so a locatable citation is not rejected for a font glyph alone.
     clean = lambda x: re.sub(r"[\u0080-\u009f\x92\u200b-\u200d\ufeff]", "", x)
-    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-")
+    flat = lambda x: re.sub(r"\s+", "", str(x)).replace("\u2212", "-").replace("\u2019", "'").replace("\u2013", "-").casefold()
     def body_ok(body):
         # A printed column wraps words with a hyphen plus newline; the model's
         # continuous excerpt has no hyphen. Same pinned page/file/layout column.

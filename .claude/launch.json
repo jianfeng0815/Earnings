@@ -1,0 +1,1 @@
+{"version": "0.0.1", "configurations": [{"name": "agent-office", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8765", "--directory", "work/office"], "port": 8765, "url": "http://localhost:8765/index.html"}]}

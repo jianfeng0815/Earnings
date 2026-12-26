@@ -2,26 +2,39 @@
   "slug": "cdprojekt",
   "quarter": "2025Q2",
   "errors": [
+    "facts: quote A13 Sales of products\n \n ",
+    "facts: quote A14 Other operating income\n \n \n- \n-.%",
+    "facts: quote A14 Other operating e xpenses\n \n \n\n.%",
+    "facts: quote A14 Finance income\n \n \n \n.%",
+    "facts: quote A14 Finance costs\n \n \n \n.%",
+    "facts: quote A14 Proﬁt/(loss) before tax\n \n \n \n.%",
     "facts: quote A22 The total value of ﬁnancial reserves in the form of\nCash and cash equivalents\n,\nBank deposits over 3",
-    "info: quote 5 A19: The CD PROJEKT Group\n’s ﬁnancial results in the ongoing third quarter of 2025 wi",
-    "info: quote 5 A19: sales of games from the Group’\ns back catalogue, which depend on the eﬀectivenes",
-    "info: quote 5 A19: one-time payment for inclusion of\nCyberpunk 2077\nin the PlayStation Plus catalog"
+    "facts: unparseable raw/factor rev_products ",
+    "facts: raw not in quote rev_products ",
+    "facts: unparseable raw/factor other_op_inc ",
+    "facts: raw not in quote other_op_inc ",
+    "facts: unparseable raw/factor other_op_exp ",
+    "facts: unparseable raw/factor fin_inc ",
+    "facts: unparseable raw/factor fin_cost ",
+    "facts: unparseable raw/factor pbt ",
+    "info: quote 5 A12: The CD PROJEKT Group’s ﬁnancial results in the ongoing third quarter of 2025 wil",
+    "info: quote 8 A17: The signiﬁcantly higher\nIncome tax\nrecognized in the income statement and the se"
   ],
   "stats": {
     "facts": {
       "input_chars": 59399,
       "usage": {
         "input_tokens": 18766,
-        "output_tokens": 34431,
+        "output_tokens": 44472,
         "cache_read_input_tokens": 512
       },
-      "n": 16
+      "n": 21
     },
     "info": {
       "input_chars": 47467,
       "usage": {
         "input_tokens": 12818,
-        "output_tokens": 26695,
+        "output_tokens": 33637,
         "cache_read_input_tokens": 640
       },
       "n": 8

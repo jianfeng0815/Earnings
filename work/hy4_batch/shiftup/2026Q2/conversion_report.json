@@ -1,0 +1,30 @@
+{
+  "slug": "shiftup",
+  "quarter": "2026Q2",
+  "facts": 45,
+  "info": 8,
+  "metrics": 37,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+    "2026Q2_presentation_Shift_Up_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+    "2026Q2_presentation_Shift_Up_Presentation.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 25496,
+      "output_tokens": 32059,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 16857,
+      "output_tokens": 35062,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

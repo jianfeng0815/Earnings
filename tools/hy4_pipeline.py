@@ -88,7 +88,10 @@ def num(f):
         # minus) glyph instead of parentheses. It is the source's own negative
         # sign, not a missing digit or a formatting artifact: keep the exact
         # glyph in the sealed raw/quote, and only normalize it for arithmetic.
-        raw = str(f["raw"]).strip().replace(",", "").replace("%", "").replace("\u2212", "-").replace("\u25b3", "-")
+        # Some Japanese official PDFs print ％ (U+FF05) instead of %. It is
+        # the same unit glyph in a different font encoding; keep it verbatim in
+        # the sealed raw/quote and normalize it only for arithmetic.
+        raw = str(f["raw"]).strip().replace(",", "").replace("%", "").replace("％", "").replace("\u2212", "-").replace("\u25b3", "-")
         return (-1 if raw.startswith("(") else 1) * float(raw.strip("()")) * float(f["factor"])
     except (ValueError, TypeError, KeyError):
         return None

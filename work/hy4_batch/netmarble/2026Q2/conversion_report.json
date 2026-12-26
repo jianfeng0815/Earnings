@@ -1,0 +1,30 @@
+{
+  "slug": "netmarble",
+  "quarter": "2026Q2",
+  "facts": 40,
+  "info": 7,
+  "metrics": 42,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q2_presentation_Netmarble_Presentation.txt"
+  ],
+  "info_files": [
+    "2026Q2_earnings_Netmarble_Earnings_Release.txt",
+    "2026Q2_presentation_Netmarble_Presentation.txt",
+    "2026Q2_transcript_Netmarble_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 7685,
+      "output_tokens": 33597,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 8040,
+      "output_tokens": 27722,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

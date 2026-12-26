@@ -4,3 +4,13 @@ DONE sea_2024Q4_facts {'usage': {'input_tokens': 16888, 'output_tokens': 33315},
 sea 2024Q4 facts attempt 1 -> {'slug': 'sea', 'quarter': '2024Q4', 'task': 'facts', 'state': 'ok', 'attempt': 0}
 DONE dena_2025Q2_facts {'usage': {'input_tokens': 10760, 'output_tokens': 29923, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
 dena 2025Q2 facts attempt 0 -> {'slug': 'dena', 'quarter': '2025Q2', 'task': 'facts', 'state': 'ok', 'attempt': 0}
+DONE dena_2025Q2_facts {'usage': {'input_tokens': 10760, 'output_tokens': 32595, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
+dena 2025Q2 facts attempt 1 -> {'slug': 'dena', 'quarter': '2025Q2', 'task': 'facts', 'state': 'ok', 'attempt': 0}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 31064, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 30167, 'cache_read_input_tokens': 640}, 'quote_failures': 1, 'items': 8}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 31414, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+kakaogames 2025Q2 info attempt 0 -> {'slug': 'kakaogames', 'quarter': '2025Q2', 'task': 'info', 'state': 'gate_failed', 'reason': 'gate_failed', 'attempt': 2}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 31451, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 29528, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+DONE kakaogames_2025Q2_info {'usage': {'input_tokens': 18247, 'output_tokens': 24219, 'cache_read_input_tokens': 640}, 'quote_failures': 0, 'items': 8}
+kakaogames 2025Q2 info attempt 1 -> {'slug': 'kakaogames', 'quarter': '2025Q2', 'task': 'info', 'state': 'gate_failed', 'reason': 'gate_failed', 'attempt': 2}

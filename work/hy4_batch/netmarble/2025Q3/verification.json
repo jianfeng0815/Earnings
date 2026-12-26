@@ -6,8 +6,9 @@
     "facts": {
       "input_chars": 8886,
       "usage": {
-        "input_tokens": 4375,
-        "output_tokens": 29164
+        "input_tokens": 3863,
+        "output_tokens": 35282,
+        "cache_read_input_tokens": 512
       },
       "n": 41
     },
@@ -15,7 +16,7 @@
       "input_chars": 14615,
       "usage": {
         "input_tokens": 5442,
-        "output_tokens": 35407,
+        "output_tokens": 25016,
         "cache_read_input_tokens": 640
       },
       "n": 8

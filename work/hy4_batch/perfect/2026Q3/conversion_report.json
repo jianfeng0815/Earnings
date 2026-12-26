@@ -1,7 +1,7 @@
 {
   "slug": "perfect",
   "quarter": "2026Q3",
-  "facts": 57,
+  "facts": 51,
   "info": 6,
   "metrics": 41,
   "auto_metrics": false,
@@ -14,8 +14,9 @@
   ],
   "usage": {
     "facts": {
-      "input_tokens": 8722,
-      "output_tokens": 28384
+      "input_tokens": 8210,
+      "output_tokens": 27729,
+      "cache_read_input_tokens": 512
     },
     "info": {
       "input_tokens": 3892,

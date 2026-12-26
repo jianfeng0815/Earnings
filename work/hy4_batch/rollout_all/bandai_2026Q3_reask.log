@@ -3,3 +3,9 @@ DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 2814
 DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 27277, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 40}
 DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 23327, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
 attempt 0 -> {'slug': 'bandai', 'quarter': '2026Q3', 'task': 'facts', 'state': 'gate_failed', 'reason': 'gate_failed', 'attempt': 2}
+DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 30244, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 40}
+attempt 1 -> {'slug': 'bandai', 'quarter': '2026Q3', 'task': 'facts', 'state': 'ok', 'attempt': 0}
+DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 25606, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
+DONE bandai_2026Q3_facts {'usage': {'input_tokens': 16524, 'output_tokens': 23262, 'cache_read_input_tokens': 512}, 'quote_failures': 0, 'items': 62}
+DONE bandai_2026Q3_facts {'usage': {'input_tokens': 17036, 'output_tokens': 29630}, 'quote_failures': 0, 'items': 62}
+attempt 2 -> {'slug': 'bandai', 'quarter': '2026Q3', 'task': 'facts', 'state': 'gate_failed', 'reason': 'gate_failed', 'attempt': 2}

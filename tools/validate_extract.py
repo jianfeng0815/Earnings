@@ -40,7 +40,10 @@ def pages(fname):
     return _page_cache[fname]
 
 def norm(s):
-    s = s.replace("\u2212", "-").replace("（", "(").replace("）", ")").replace("，", ",")
+    # ％ (U+FF05) is a Japanese PDF font encoding of the percent glyph; the
+    # delivered raw contract uses ASCII '%'. Normalize only for quote/raw
+    # comparison, keeping the evidence quote verbatim as the identity card.
+    s = s.replace("\u2212", "-").replace("（", "(").replace("）", ")").replace("，", ",").replace("％", "%")
     return re.sub(r"\s+", "", s)
 
 def check_quote(tag, fname, page, quote):

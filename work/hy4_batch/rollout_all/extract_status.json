@@ -1,86 +1,85 @@
 {
-  "pending": 328,
+  "pending": 272,
   "done": 10,
   "states": {
-    "ok": 6,
-    "gate_failed": 1,
+    "ok": 7,
+    "gate_failed": 3,
     "hash_drift": 0,
     "prompt_drift": 0,
     "wrong_route": 0,
     "gate_stale": 0,
     "missing": 0,
-    "error": 3
+    "error": 0
   },
   "results": [
     {
-      "slug": "century",
+      "slug": "sea",
+      "quarter": "2024Q1",
+      "task": "info",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gungho",
       "quarter": "2024Q3",
       "task": "facts",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "pearlabyss",
+      "slug": "gungho",
+      "quarter": "2024Q4",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "gungho",
       "quarter": "2024Q2",
+      "task": "facts",
+      "state": "ok",
+      "attempt": 0
+    },
+    {
+      "slug": "embracer",
+      "quarter": "2025Q1",
       "task": "info",
       "state": "ok",
       "attempt": 0
     },
     {
-      "slug": "netmarble",
-      "quarter": "2024Q4",
+      "slug": "cdprojekt",
+      "quarter": "2025Q1",
       "task": "info",
       "state": "ok",
-      "attempt": 0
+      "attempt": 1
     },
     {
-      "slug": "remedy",
-      "quarter": "2024Q4",
-      "task": "info",
-      "state": "ok",
-      "attempt": 0
-    },
-    {
-      "slug": "sea",
-      "quarter": "2024Q1",
+      "slug": "cdprojekt",
+      "quarter": "2025Q2",
       "task": "info",
       "state": "gate_failed",
       "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "paradox",
-      "quarter": "2024Q4",
-      "task": "facts",
-      "state": "ok",
-      "attempt": 1
-    },
-    {
-      "slug": "gungho",
-      "quarter": "2024Q3",
-      "task": "facts",
-      "state": "error",
-      "reason": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=15721): Read timed out. (read timeout=240)",
+      "slug": "kakaogames",
+      "quarter": "2025Q2",
+      "task": "info",
+      "state": "gate_failed",
+      "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "gungho",
-      "quarter": "2024Q2",
+      "slug": "cdprojekt",
+      "quarter": "2025Q2",
       "task": "facts",
-      "state": "error",
-      "reason": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=15721): Read timed out. (read timeout=240)",
+      "state": "gate_failed",
+      "reason": "gate_failed",
       "attempt": 2
     },
     {
-      "slug": "gungho",
-      "quarter": "2024Q4",
-      "task": "facts",
-      "state": "error",
-      "reason": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=15721): Read timed out. (read timeout=240)",
-      "attempt": 2
-    },
-    {
-      "slug": "segasammy",
+      "slug": "shenzhou",
       "quarter": "2025Q2",
       "task": "facts",
       "state": "ok",

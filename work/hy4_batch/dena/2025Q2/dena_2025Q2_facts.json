@@ -2,14 +2,6 @@
   "facts": [
     {
       "m": "rev_h1",
-      "period": "current",
-      "raw": "41,727",
-      "factor": 1,
-      "src": "A10",
-      "quote": "Revenue  33,982  41,727"
-    },
-    {
-      "m": "rev_h1",
       "period": "prior",
       "raw": "33,982",
       "factor": 1,
@@ -17,12 +9,12 @@
       "quote": "Revenue  33,982  41,727"
     },
     {
-      "m": "cogs_h1",
+      "m": "rev_h1",
       "period": "current",
-      "raw": "(16,890)",
-      "factor": -1,
+      "raw": "41,727",
+      "factor": 1,
       "src": "A10",
-      "quote": "Cost of sales  (17,783)  (16,890)"
+      "quote": "Revenue  33,982  41,727"
     },
     {
       "m": "cogs_h1",
@@ -33,12 +25,12 @@
       "quote": "Cost of sales  (17,783)  (16,890)"
     },
     {
-      "m": "gp_h1",
+      "m": "cogs_h1",
       "period": "current",
-      "raw": "24,837",
-      "factor": 1,
+      "raw": "(16,890)",
+      "factor": -1,
       "src": "A10",
-      "quote": "Gross profit  16,200  24,837"
+      "quote": "Cost of sales  (17,783)  (16,890)"
     },
     {
       "m": "gp_h1",
@@ -49,12 +41,12 @@
       "quote": "Gross profit  16,200  24,837"
     },
     {
-      "m": "sga_h1",
+      "m": "gp_h1",
       "period": "current",
-      "raw": "(12,312)",
-      "factor": -1,
+      "raw": "24,837",
+      "factor": 1,
       "src": "A10",
-      "quote": "Selling, general and administrative expenses  (14,236)  (12,312)"
+      "quote": "Gross profit  16,200  24,837"
     },
     {
       "m": "sga_h1",
@@ -65,12 +57,12 @@
       "quote": "Selling, general and administrative expenses  (14,236)  (12,312)"
     },
     {
-      "m": "op_h1",
+      "m": "sga_h1",
       "period": "current",
-      "raw": "13,800",
-      "factor": 1,
+      "raw": "(12,312)",
+      "factor": -1,
       "src": "A10",
-      "quote": "Operating profit  1,917  13,800"
+      "quote": "Selling, general and administrative expenses  (14,236)  (12,312)"
     },
     {
       "m": "op_h1",
@@ -81,12 +73,12 @@
       "quote": "Operating profit  1,917  13,800"
     },
     {
-      "m": "fin_inc_h1",
+      "m": "op_h1",
       "period": "current",
-      "raw": "751",
+      "raw": "13,800",
       "factor": 1,
       "src": "A10",
-      "quote": "Finance income  2,808  751"
+      "quote": "Operating profit  1,917  13,800"
     },
     {
       "m": "fin_inc_h1",
@@ -97,12 +89,12 @@
       "quote": "Finance income  2,808  751"
     },
     {
-      "m": "fin_cost_h1",
+      "m": "fin_inc_h1",
       "period": "current",
-      "raw": "(390)",
-      "factor": -1,
+      "raw": "751",
+      "factor": 1,
       "src": "A10",
-      "quote": "Finance costs  (64)  (390)"
+      "quote": "Finance income  2,808  751"
     },
     {
       "m": "fin_cost_h1",
@@ -113,12 +105,12 @@
       "quote": "Finance costs  (64)  (390)"
     },
     {
-      "m": "equity_inc_h1",
+      "m": "fin_cost_h1",
       "period": "current",
-      "raw": "1,710",
-      "factor": 1,
+      "raw": "(390)",
+      "factor": -1,
       "src": "A10",
-      "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
+      "quote": "Finance costs  (64)  (390)"
     },
     {
       "m": "equity_inc_h1",
@@ -129,12 +121,12 @@
       "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
     },
     {
-      "m": "pbt_h1",
+      "m": "equity_inc_h1",
       "period": "current",
-      "raw": "15,871",
+      "raw": "1,710",
       "factor": 1,
       "src": "A10",
-      "quote": "Profit before tax  4,489  15,871"
+      "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
     },
     {
       "m": "pbt_h1",
@@ -145,12 +137,12 @@
       "quote": "Profit before tax  4,489  15,871"
     },
     {
-      "m": "tax_h1",
+      "m": "pbt_h1",
       "period": "current",
-      "raw": "(4,796)",
-      "factor": -1,
+      "raw": "15,871",
+      "factor": 1,
       "src": "A10",
-      "quote": "Income tax expense  (1,642)  (4,796)"
+      "quote": "Profit before tax  4,489  15,871"
     },
     {
       "m": "tax_h1",
@@ -161,12 +153,12 @@
       "quote": "Income tax expense  (1,642)  (4,796)"
     },
     {
-      "m": "np_h1",
+      "m": "tax_h1",
       "period": "current",
-      "raw": "11,076",
-      "factor": 1,
+      "raw": "(4,796)",
+      "factor": -1,
       "src": "A10",
-      "quote": "Profit for the period  2,846  11,076"
+      "quote": "Income tax expense  (1,642)  (4,796)"
     },
     {
       "m": "np_h1",
@@ -177,12 +169,12 @@
       "quote": "Profit for the period  2,846  11,076"
     },
     {
-      "m": "np_parent_h1",
+      "m": "np_h1",
       "period": "current",
-      "raw": "11,203",
+      "raw": "11,076",
       "factor": 1,
       "src": "A10",
-      "quote": "Owners of the parent  3,052  11,203"
+      "quote": "Profit for the period  2,846  11,076"
     },
     {
       "m": "np_parent_h1",
@@ -193,12 +185,12 @@
       "quote": "Owners of the parent  3,052  11,203"
     },
     {
-      "m": "rev_q",
+      "m": "np_parent_h1",
       "period": "current",
-      "raw": "41,727",
+      "raw": "11,203",
       "factor": 1,
       "src": "A10",
-      "quote": "Revenue  33,982  41,727"
+      "quote": "Owners of the parent  3,052  11,203"
     },
     {
       "m": "rev_q",
@@ -209,12 +201,12 @@
       "quote": "Revenue  33,982  41,727"
     },
     {
-      "m": "op_q",
+      "m": "rev_q",
       "period": "current",
-      "raw": "13,800",
+      "raw": "41,727",
       "factor": 1,
       "src": "A10",
-      "quote": "Operating profit  1,917  13,800"
+      "quote": "Revenue  33,982  41,727"
     },
     {
       "m": "op_q",
@@ -225,12 +217,12 @@
       "quote": "Operating profit  1,917  13,800"
     },
     {
-      "m": "fin_net_q",
+      "m": "op_q",
       "period": "current",
-      "raw": "361",
+      "raw": "13,800",
       "factor": 1,
-      "src": "A16",
-      "quote": "Finance income (costs), net  361"
+      "src": "A10",
+      "quote": "Operating profit  1,917  13,800"
     },
     {
       "m": "fin_net_q",
@@ -241,12 +233,12 @@
       "quote": "Finance income (costs), net  2,744"
     },
     {
-      "m": "equity_inc_q",
+      "m": "fin_net_q",
       "period": "current",
-      "raw": "1,710",
+      "raw": "361",
       "factor": 1,
-      "src": "A10",
-      "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
+      "src": "A16",
+      "quote": "Finance income (costs), net  361"
     },
     {
       "m": "equity_inc_q",
@@ -257,12 +249,12 @@
       "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
     },
     {
-      "m": "pbt_q",
+      "m": "equity_inc_q",
       "period": "current",
-      "raw": "15,871",
+      "raw": "1,710",
       "factor": 1,
       "src": "A10",
-      "quote": "Profit before tax  4,489  15,871"
+      "quote": "Share of profit (loss) of associates accounted for using\n  (173)  1,710\n  the equity method"
     },
     {
       "m": "pbt_q",
@@ -273,17 +265,25 @@
       "quote": "Profit before tax  4,489  15,871"
     },
     {
-      "m": "np_parent_q",
+      "m": "pbt_q",
       "period": "current",
-      "raw": "11,203",
+      "raw": "15,871",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Profit before tax  4,489  15,871"
+    },
+    {
+      "m": "np_parent_q",
+      "period": "prior",
+      "raw": "3,052",
       "factor": 1,
       "src": "A10",
       "quote": "Owners of the parent  3,052  11,203"
     },
     {
       "m": "np_parent_q",
-      "period": "prior",
-      "raw": "3,052",
+      "period": "current",
+      "raw": "11,203",
       "factor": 1,
       "src": "A10",
       "quote": "Owners of the parent  3,052  11,203"
@@ -449,6 +449,22 @@
       "quote": "Segment profit (loss) *1  866  (576)  3,335  (1,376)  (272)  (13)  1,963"
     },
     {
+      "m": "cfo_h1",
+      "period": "prior",
+      "raw": "7,093",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net cash flows from (used in) operating activities  7,093  6,950"
+    },
+    {
+      "m": "cfo_h1",
+      "period": "current",
+      "raw": "6,950",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Net cash flows from (used in) operating activities  7,093  6,950"
+    },
+    {
       "m": "cash",
       "period": "current",
       "raw": "89,114",
@@ -479,22 +495,6 @@
       "factor": 1,
       "src": "A9",
       "quote": "Total equity  252,875  278,186"
-    },
-    {
-      "m": "cfo_h1",
-      "period": "current",
-      "raw": "6,950",
-      "factor": 1,
-      "src": "A13",
-      "quote": "Net cash flows from (used in) operating activities  7,093  6,950"
-    },
-    {
-      "m": "cfo_h1",
-      "period": "prior",
-      "raw": "7,093",
-      "factor": 1,
-      "src": "A13",
-      "quote": "Net cash flows from (used in) operating activities  7,093  6,950"
     }
   ],
   "missing": [

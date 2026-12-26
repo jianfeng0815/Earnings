@@ -1,0 +1,31 @@
+{
+  "slug": "ncsoft",
+  "quarter": "2026Q3",
+  "facts": 54,
+  "info": 8,
+  "metrics": 39,
+  "auto_metrics": false,
+  "problems": [],
+  "fact_files": [
+    "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+    "2026Q3_earnings_NCSOFT_DART_연결영업잠정실적_공정공시.txt",
+    "2026Q3_earnings_NCSOFT_IR_FactSheet_ENG_3QFY26.txt"
+  ],
+  "info_files": [
+    "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+    "2026Q3_transcript_NCSOFT_Transcript.txt"
+  ],
+  "usage": {
+    "facts": {
+      "input_tokens": 28175,
+      "output_tokens": 45921,
+      "cache_read_input_tokens": 512
+    },
+    "info": {
+      "input_tokens": 23017,
+      "output_tokens": 32921,
+      "cache_read_input_tokens": 640
+    }
+  },
+  "applied": true
+}

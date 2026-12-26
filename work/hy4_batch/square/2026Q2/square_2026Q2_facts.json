@@ -1,0 +1,535 @@
+{
+  "facts": [
+    {
+      "m": "rev",
+      "period": "current",
+      "raw": "78,423",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Net sales  59,275  78,423"
+    },
+    {
+      "m": "rev",
+      "period": "prior",
+      "raw": "59,275",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Net sales  59,275  78,423"
+    },
+    {
+      "m": "cogs",
+      "period": "current",
+      "raw": "34,267",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Cost of sales  25,823  34,267"
+    },
+    {
+      "m": "cogs",
+      "period": "prior",
+      "raw": "25,823",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Cost of sales  25,823  34,267"
+    },
+    {
+      "m": "gross_profit",
+      "period": "current",
+      "raw": "44,156",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Gross profit  33,451  44,156"
+    },
+    {
+      "m": "gross_profit",
+      "period": "prior",
+      "raw": "33,451",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Gross profit  33,451  44,156"
+    },
+    {
+      "m": "sga",
+      "period": "current",
+      "raw": "27,147",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Selling, general and administrative expenses  24,433  27,147"
+    },
+    {
+      "m": "sga",
+      "period": "prior",
+      "raw": "24,433",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Selling, general and administrative expenses  24,433  27,147"
+    },
+    {
+      "m": "op_income",
+      "period": "current",
+      "raw": "17,008",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Operating income  9,018  17,008"
+    },
+    {
+      "m": "op_income",
+      "period": "prior",
+      "raw": "9,018",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Operating income  9,018  17,008"
+    },
+    {
+      "m": "op_margin",
+      "period": "current",
+      "raw": "21.7%",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Operating income margin  15.2%  21.7%  6.5pt"
+    },
+    {
+      "m": "op_margin",
+      "period": "prior",
+      "raw": "15.2%",
+      "factor": 1,
+      "src": "B5",
+      "quote": "Operating income margin  15.2%  21.7%  6.5pt"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "current",
+      "raw": "18,766",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Ordinary income  6,889  18,766"
+    },
+    {
+      "m": "ordinary_income",
+      "period": "prior",
+      "raw": "6,889",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Ordinary income  6,889  18,766"
+    },
+    {
+      "m": "pbt",
+      "period": "current",
+      "raw": "18,856",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Profit before income taxes  6,802  18,856"
+    },
+    {
+      "m": "pbt",
+      "period": "prior",
+      "raw": "6,802",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Profit before income taxes  6,802  18,856"
+    },
+    {
+      "m": "income_tax",
+      "period": "current",
+      "raw": "5,601",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Total income taxes  1,991  5,601"
+    },
+    {
+      "m": "income_tax",
+      "period": "prior",
+      "raw": "1,991",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Total income taxes  1,991  5,601"
+    },
+    {
+      "m": "ni_parent",
+      "period": "current",
+      "raw": "13,244",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Profit attributable to owners of parent  4,804  13,244"
+    },
+    {
+      "m": "ni_parent",
+      "period": "prior",
+      "raw": "4,804",
+      "factor": 1,
+      "src": "A10",
+      "quote": "Profit attributable to owners of parent  4,804  13,244"
+    },
+    {
+      "m": "fy_guide_rev",
+      "period": "current",
+      "raw": "298,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": "Fiscal year ending  298,000  0.1  49,000  △10.5  49,000  △24.0  31,000  4.7  85.99 March 31, 2027"
+    },
+    {
+      "m": "fy_guide_op",
+      "period": "current",
+      "raw": "49,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": "Fiscal year ending  298,000  0.1  49,000  △10.5  49,000  △24.0  31,000  4.7  85.99 March 31, 2027"
+    },
+    {
+      "m": "fy_guide_ord",
+      "period": "current",
+      "raw": "49,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": "Fiscal year ending  298,000  0.1  49,000  △10.5  49,000  △24.0  31,000  4.7  85.99 March 31, 2027"
+    },
+    {
+      "m": "fy_guide_ni",
+      "period": "current",
+      "raw": "31,000",
+      "factor": 1,
+      "src": "A2",
+      "quote": "Fiscal year ending  298,000  0.1  49,000  △10.5  49,000  △24.0  31,000  4.7  85.99 March 31, 2027"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "49,960",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  49,960  17,088  7,261  4,611  78,921  (498)  78,423"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "32,918",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  32,918  16,461  6,544  3,771  59,696  (420)  59,275"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "current",
+      "raw": "15,583",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  15,583  1,913  2,509  1,559  21,566  (4,557)  17,008"
+    },
+    {
+      "m": "seg_de_op",
+      "period": "prior",
+      "raw": "8,126",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  8,126  1,775  2,131  1,211  13,244  (4,225)  9,018"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "current",
+      "raw": "17,088",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  49,960  17,088  7,261  4,611  78,921  (498)  78,423"
+    },
+    {
+      "m": "seg_am_rev",
+      "period": "prior",
+      "raw": "16,461",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  32,918  16,461  6,544  3,771  59,696  (420)  59,275"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "current",
+      "raw": "1,913",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  15,583  1,913  2,509  1,559  21,566  (4,557)  17,008"
+    },
+    {
+      "m": "seg_am_op",
+      "period": "prior",
+      "raw": "1,775",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  8,126  1,775  2,131  1,211  13,244  (4,225)  9,018"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "current",
+      "raw": "7,261",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  49,960  17,088  7,261  4,611  78,921  (498)  78,423"
+    },
+    {
+      "m": "seg_pub_rev",
+      "period": "prior",
+      "raw": "6,544",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  32,918  16,461  6,544  3,771  59,696  (420)  59,275"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "current",
+      "raw": "2,509",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  15,583  1,913  2,509  1,559  21,566  (4,557)  17,008"
+    },
+    {
+      "m": "seg_pub_op",
+      "period": "prior",
+      "raw": "2,131",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  8,126  1,775  2,131  1,211  13,244  (4,225)  9,018"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "current",
+      "raw": "4,611",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  49,960  17,088  7,261  4,611  78,921  (498)  78,423"
+    },
+    {
+      "m": "seg_md_rev",
+      "period": "prior",
+      "raw": "3,771",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Total  32,918  16,461  6,544  3,771  59,696  (420)  59,275"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "current",
+      "raw": "1,559",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  15,583  1,913  2,509  1,559  21,566  (4,557)  17,008"
+    },
+    {
+      "m": "seg_md_op",
+      "period": "prior",
+      "raw": "1,211",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  8,126  1,775  2,131  1,211  13,244  (4,225)  9,018"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "current",
+      "raw": "(4,557)",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  15,583  1,913  2,509  1,559  21,566  (4,557)  17,008"
+    },
+    {
+      "m": "seg_adj_op",
+      "period": "prior",
+      "raw": "(4,225)",
+      "factor": 1,
+      "src": "A13",
+      "quote": "Segment operating income  8,126  1,775  2,131  1,211  13,244  (4,225)  9,018"
+    },
+    {
+      "m": "sub_hd_rev",
+      "period": "current",
+      "raw": "17.7",
+      "factor": 1000,
+      "src": "B10",
+      "quote": "Net Sales: ¥17.7 billion (Prior FY: ¥8.9 billion/ up ¥8.8 billion YoY)"
+    },
+    {
+      "m": "sub_hd_rev",
+      "period": "prior",
+      "raw": "8.9",
+      "factor": 1000,
+      "src": "B10",
+      "quote": "Net Sales: ¥17.7 billion (Prior FY: ¥8.9 billion/ up ¥8.8 billion YoY)"
+    },
+    {
+      "m": "sub_hd_op",
+      "period": "current",
+      "raw": "6.1",
+      "factor": 1000,
+      "src": "B10",
+      "quote": "Operating Income: ¥6.1 billion (Prior FY: ¥1.0 billion/ up ¥5.1 billion YoY)"
+    },
+    {
+      "m": "sub_hd_op",
+      "period": "prior",
+      "raw": "1.0",
+      "factor": 1000,
+      "src": "B10",
+      "quote": "Operating Income: ¥6.1 billion (Prior FY: ¥1.0 billion/ up ¥5.1 billion YoY)"
+    },
+    {
+      "m": "sub_mmo_rev",
+      "period": "current",
+      "raw": "12.7",
+      "factor": 1000,
+      "src": "B11",
+      "quote": "Net Sales: ¥12.7 billion (Prior FY: ¥9.6 billion/ up ¥3.1 billion YoY)"
+    },
+    {
+      "m": "sub_mmo_rev",
+      "period": "prior",
+      "raw": "9.6",
+      "factor": 1000,
+      "src": "B11",
+      "quote": "Net Sales: ¥12.7 billion (Prior FY: ¥9.6 billion/ up ¥3.1 billion YoY)"
+    },
+    {
+      "m": "sub_mmo_op",
+      "period": "current",
+      "raw": "3.6",
+      "factor": 1000,
+      "src": "B11",
+      "quote": "Operating Income: ¥3.6 billion (Prior FY: ¥3.6 billion/ up ¥0.03 billion YoY)"
+    },
+    {
+      "m": "sub_mmo_op",
+      "period": "prior",
+      "raw": "3.6",
+      "factor": 1000,
+      "src": "B11",
+      "quote": "Operating Income: ¥3.6 billion (Prior FY: ¥3.6 billion/ up ¥0.03 billion YoY)"
+    },
+    {
+      "m": "sub_smart_rev",
+      "period": "current",
+      "raw": "19.4",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Net Sales: ¥19.4 billion (Prior FY: ¥14.3 billion/ up ¥5.1 billion YoY)"
+    },
+    {
+      "m": "sub_smart_rev",
+      "period": "prior",
+      "raw": "14.3",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Net Sales: ¥19.4 billion (Prior FY: ¥14.3 billion/ up ¥5.1 billion YoY)"
+    },
+    {
+      "m": "sub_smart_op",
+      "period": "current",
+      "raw": "5.7",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Operating Income: ¥5.7 billion (Prior FY: ¥3.3 billion/ up ¥2.4 billion YoY)"
+    },
+    {
+      "m": "sub_smart_op",
+      "period": "prior",
+      "raw": "3.3",
+      "factor": 1000,
+      "src": "B12",
+      "quote": "Operating Income: ¥5.7 billion (Prior FY: ¥3.3 billion/ up ¥2.4 billion YoY)"
+    },
+    {
+      "m": "units_total",
+      "period": "current",
+      "raw": "7.38",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "units_total",
+      "period": "prior",
+      "raw": "4.01",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "units_packaged",
+      "period": "current",
+      "raw": "0.73",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "units_packaged",
+      "period": "prior",
+      "raw": "0.56",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "units_download",
+      "period": "current",
+      "raw": "6.65",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "units_download",
+      "period": "prior",
+      "raw": "3.45",
+      "factor": 1,
+      "src": "B13",
+      "quote": "Total  0.56  3.45  4.01  0.73  6.65  7.38"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "430,751",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total assets  438,018  430,751"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "363,332",
+      "factor": 1,
+      "src": "A8",
+      "quote": "Total current assets  368,393  363,332"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "61,541",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total current liabilities  74,730  61,541"
+    },
+    {
+      "m": "total_liab",
+      "period": "current",
+      "raw": "76,036",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total liabilities  88,793  76,036"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "354,714",
+      "factor": 1,
+      "src": "A9",
+      "quote": "Total net assets  349,224  354,714"
+    },
+    {
+      "m": "equity_ratio",
+      "period": "current",
+      "raw": "82.2％",
+      "factor": 1,
+      "src": "A6",
+      "quote": "As a result, the consolidated equity ratio stood at 82.2％ (79.6％ as of March 31, 2026)."
+    }
+  ],
+  "missing": [
+    "units_catalog"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "shiftup",
+  "quarter": "2026Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 47531,
+      "usage": {
+        "input_tokens": 25496,
+        "output_tokens": 32059,
+        "cache_read_input_tokens": 512
+      },
+      "n": 45
+    },
+    "info": {
+      "input_chars": 27191,
+      "usage": {
+        "input_tokens": 16857,
+        "output_tokens": 35062,
+        "cache_read_input_tokens": 640
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
