@@ -1,0 +1,34 @@
+{
+  "slug": "tencent",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 36308,
+      "usage": {
+        "input_tokens": 14919,
+        "output_tokens": 5338,
+        "cache_read_input_tokens": 707
+      },
+      "n": 50
+    },
+    "info": {
+      "input_chars": 10136,
+      "usage": {
+        "input_tokens": 5439,
+        "output_tokens": 4312,
+        "cache_creation_input_tokens": 1065
+      },
+      "n": 8
+    },
+    "benchmark": {
+      "numbers": 28,
+      "number_matches": 28,
+      "old_points": 8,
+      "new_points": 8,
+      "semantic_review_done": true
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}

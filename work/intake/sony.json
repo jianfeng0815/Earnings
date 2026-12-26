@@ -1,6 +1,20 @@
 {
  "slug": "sony",
- "matrix": {
+ "period": [
+  "2024Q1",
+  "2026Q3"
+ ],
+ "expected_categories": [
+  "earnings",
+  "presentation",
+  "transcript"
+ ],
+ "fact_sources": {
+  "earnings": true,
+  "presentation": true,
+  "transcript": true
+ },
+ "text": {
   "2024Q1": {
    "earnings": [
     "2024Q1_earnings_Sony_Consolidated_Financial_Report.txt",
@@ -136,6 +150,168 @@
     "2026Q3_transcript_Sony_Transcript.txt",
     "2026Q3_transcript_Sony_Transcript_2.txt"
    ]
+  }
+ },
+ "raw": {
+  "2024Q1": {
+   "earnings": [
+    "2024Q1_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2024Q1_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2024Q1_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q1_transcript_Sony_Transcript.md",
+    "2024Q1_transcript_Sony_Transcript.pdf"
+   ]
+  },
+  "2024Q2": {
+   "earnings": [
+    "2024Q2_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2024Q2_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2024Q2_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q2_transcript_Sony_Transcript.md",
+    "2024Q2_transcript_Sony_Transcript.pdf",
+    "2024Q2_transcript_Sony_Transcript_2.md"
+   ]
+  },
+  "2024Q3": {
+   "earnings": [
+    "2024Q3_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2024Q3_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2024Q3_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q3_transcript_Sony_Transcript.md",
+    "2024Q3_transcript_Sony_Transcript.pdf"
+   ]
+  },
+  "2024Q4": {
+   "earnings": [
+    "2024Q4_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2024Q4_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2024Q4_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q4_transcript_Sony_Transcript.md",
+    "2024Q4_transcript_Sony_Transcript.pdf",
+    "2024Q4_transcript_Sony_Transcript_2.md"
+   ]
+  },
+  "2025Q1": {
+   "earnings": [
+    "2025Q1_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2025Q1_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2025Q1_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q1_transcript_Sony_Transcript.md",
+    "2025Q1_transcript_Sony_Transcript.pdf",
+    "2025Q1_transcript_Sony_Transcript_2.md"
+   ]
+  },
+  "2025Q2": {
+   "earnings": [
+    "2025Q2_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2025Q2_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2025Q2_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q2_transcript_Sony_Transcript.md",
+    "2025Q2_transcript_Sony_Transcript.pdf",
+    "2025Q2_transcript_Sony_Transcript_2.md"
+   ]
+  },
+  "2025Q3": {
+   "earnings": [
+    "2025Q3_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2025Q3_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2025Q3_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q3_transcript_Sony_Transcript.md",
+    "2025Q3_transcript_Sony_Transcript.pdf"
+   ]
+  },
+  "2025Q4": {
+   "earnings": [
+    "2025Q4_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2025Q4_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2025Q4_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q4_transcript_Sony_Transcript.md",
+    "2025Q4_transcript_Sony_Transcript.pdf"
+   ]
+  },
+  "2026Q1": {
+   "earnings": [
+    "2026Q1_earnings_Sony_Consolidated_Financial_Report.pdf",
+    "2026Q1_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2026Q1_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2026Q1_transcript_Sony_Transcript.md",
+    "2026Q1_transcript_Sony_Transcript.pdf"
+   ]
+  },
+  "2026Q2": {
+   "earnings": [
+    "2026Q2_earnings_Sony_Financial_Results.html"
+   ],
+   "presentation": [
+    "2026Q2_presentation_Sony_Presentation.html"
+   ],
+   "transcript": [
+    "2026Q2_transcript_Sony_Transcript.html",
+    "2026Q2_transcript_Sony_Transcript.md"
+   ]
+  },
+  "2026Q3": {
+   "earnings": [
+    "2026Q3_earnings_Sony_Financial_Statements.pdf",
+    "2026Q3_earnings_Sony_Supplemental_Materials.pdf"
+   ],
+   "presentation": [
+    "2026Q3_presentation_Sony_Presentation.pdf"
+   ],
+   "transcript": [
+    "2026Q3_transcript_Sony_Transcript.pdf",
+    "2026Q3_transcript_Sony_Transcript_2.pdf"
+   ]
+  }
+ },
+ "missing": {
+  "earnings": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
+  },
+  "presentation": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
+  },
+  "transcript": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
   }
  },
  "flags": []

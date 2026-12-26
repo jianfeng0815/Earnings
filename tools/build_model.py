@@ -4,6 +4,9 @@ Also writes work/checks/<slug>_build.txt with all consistency findings (must be 
 """
 import sys, json, math, pathlib, re
 from collections import defaultdict
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from pipeline_config import Config
+CFG = Config(); QS = CFG.QS; C0 = CFG.COL0
 sys.stdout.reconfigure(encoding="utf-8")
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -12,15 +15,9 @@ from openpyxl.utils import get_column_letter as L
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = pathlib.Path(sys.argv[1]); SLUGS = sys.argv[2:]
-REG = {"tencent": ("腾讯", 12, "CNY"), "netease": ("网易", 12, "CNY"), "nintendo": ("任天堂", 3, "JPY"),
-       "krafton": ("Krafton", 12, "KRW"), "ubisoft": ("育碧", 3, "EUR"), "37": ("三七互娱", 12, "CNY"),
-       "sony": ("Sony", 3, "JPY"), "microsoft": ("微软", 6, "USD"), "ea": ("EA", 3, "USD"),
-       "taketwo": ("Take-Two", 3, "USD"), "roblox": ("Roblox", 12, "USD")}
-QS = [f"{y}Q{q}" for y in range(2023, 2027) for q in range(1, 5)][:15]
-C0 = 4  # first quarter column
 COL = {q: C0 + i for i, q in enumerate(QS)}
-SECTION_ORDER = ["损益", "分部", "运营KPI", "产品", "资产负债与现金", "股本"]
-INFO_TYPES = ["产品数据", "新品管线", "战略指引", "业绩会问答", "分析"]
+SECTION_ORDER = CFG.SECTIONS
+INFO_TYPES = CFG.INFO_TYPES
 
 F_TITLE = Font(name="微软雅黑", size=14, bold=True)
 F_B = Font(name="微软雅黑", size=10, bold=True)
@@ -92,7 +89,7 @@ readme = wb.active; readme.title = "说明"
 summary = []
 
 for slug in SLUGS:
-    name, fy_end, ccy = REG[slug]
+    name, fy_end, ccy = CFG.reg(slug)
     ext = ROOT / "work/extract" / slug
     F = json.loads((ext / "facts.json").read_text(encoding="utf-8"))
     I = json.loads((ext / "info.json").read_text(encoding="utf-8")) if (ext / "info.json").exists() else {"items": []}
@@ -150,9 +147,9 @@ for slug in SLUGS:
 
     ws = wb.create_sheet(name)
     ws.sheet_properties.tabColor = "1F3864"
-    ws["A1"] = f"{name}｜季度 Model 与要点（2024Q1–2026Q3）"; ws["A1"].font = F_TITLE
+    ws["A1"] = f"{name}｜季度 Model 与要点（{CFG.period_label()}）"; ws["A1"].font = F_TITLE
     ws["A2"] = (f"报告币种 {ccy}；财年截至 {fy_end} 月。灰底=公式推导；橙底=已按后期报告重述（批注含原值）；"
-                f"每个数字的批注含原文文件、页码与原文摘录。2023 列为同比基数（已折叠，可展开）。")
+                f"每个数字的批注含原文文件、页码与原文摘录。{CFG.base_first[:4]} 列为同比基数（已折叠，可展开）。")
     ws["A2"].font = F_I
     if NOTES.get(slug):
         ws["A3"] = "口径说明：" + "；".join(f"{i+1}. {t}" for i, t in enumerate(NOTES[slug]))
@@ -365,7 +362,7 @@ for slug in SLUGS:
     ws.column_dimensions["A"].width = 34; ws.column_dimensions["B"].width = 11; ws.column_dimensions["C"].width = 8
     for q in QS:
         ws.column_dimensions[L(COL[q])].width = 24
-        if q.startswith("2023"):
+        if q.startswith(CFG.base_first[:4]):
             ws.column_dimensions[L(COL[q])].outlineLevel = 1
             ws.column_dimensions[L(COL[q])].hidden = True
             ws.cell(hdr_r, COL[q]).fill = PatternFill("solid", fgColor="7F7F7F")
@@ -380,7 +377,7 @@ for slug in SLUGS:
     print(f"{slug}: facts={len(F['facts'])} info={len(I['items'])} ok={nok} chk={nchk} err={nerr}")
 
 # ---- readme ----
-rows = [["游戏行业财报 Model｜试点版", ""], ["覆盖期间", "2024Q1–2026Q3（2023 年列为同比基数，默认折叠）"],
+rows = [["游戏行业财报 Model｜试点版", ""], ["覆盖期间", f"{CFG.period_label()}（{CFG.base_first[:4]} 年列为同比基数，默认折叠）"],
         ["来源", "公司官方财报、业绩公告、业绩会 PPT；业绩会逐字稿含第三方转写；股价来自 Yahoo Finance"],
         ["列", "按自然季排列；第二行表头为公司财年标签"],
         ["颜色", "灰底=公式推导；橙底=按后期报告重述；黄底=分析判断"],

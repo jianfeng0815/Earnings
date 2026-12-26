@@ -3,16 +3,19 @@ usage: python -I tools/validate_extract.py <slug> [facts|info|all]
 Exit code 0 = no errors. Prints one line per error.
 """
 import sys, json, re, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from pipeline_config import Config
+CFG = Config()
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 slug = sys.argv[1]
 ONLY = sys.argv[2] if len(sys.argv) > 2 else "all"  # facts | info | all
 TEXT = ROOT / "work" / "text" / slug
 EXT = ROOT / "work" / "extract" / slug
-QS = [f"{y}Q{q}" for y in range(2023, 2027) for q in range(1, 5)][:15]  # 2023Q1..2026Q3
-QMAIN = QS[4:]
+QS = CFG.QS
+QMAIN = CFG.QMAIN
 KINDS = {"Q", "YTD6", "YTD9", "YTD12", "PIT"}
-SECTIONS = ["损益", "分部", "运营KPI", "产品", "资产负债与现金", "股本"]
+SECTIONS = CFG.SECTIONS
 TYPES = {"产品数据": 3, "新品管线": 2, "战略指引": 2, "业绩会问答": 2, "分析": 2}
 TOTAL_CAP = 8
 BANNED = ["表现强劲", "稳健", "持续发力", "看好", "赋能", "护城河", "用户参与度提升", "亮眼", "强劲增长",

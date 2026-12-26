@@ -1,0 +1,34 @@
+{
+  "slug": "netease",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 21426,
+      "usage": {
+        "input_tokens": 9437,
+        "output_tokens": 5972,
+        "cache_read_input_tokens": 707
+      },
+      "n": 37
+    },
+    "info": {
+      "input_chars": 18317,
+      "usage": {
+        "input_tokens": 8300,
+        "output_tokens": 4840,
+        "cache_creation_input_tokens": 925
+      },
+      "n": 8
+    },
+    "benchmark": {
+      "numbers": 20,
+      "number_matches": 20,
+      "old_points": 8,
+      "new_points": 8,
+      "semantic_review_done": true
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}

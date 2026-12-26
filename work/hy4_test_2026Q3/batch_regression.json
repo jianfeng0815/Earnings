@@ -1,0 +1,46 @@
+{
+  "rebuild_equals_delivered": true,
+  "cell_differences": 0,
+  "sheets": 12,
+  "formulas": 1235,
+  "comments": 6138,
+  "validate_extract_errors": 0,
+  "gate": {
+    "netease": {
+      "facts": {
+        "input_tokens": 9437,
+        "output_tokens": 5972,
+        "cache_read_input_tokens": 707
+      },
+      "info": {
+        "input_tokens": 8300,
+        "output_tokens": 4840,
+        "cache_creation_input_tokens": 925
+      },
+      "numbers": 20,
+      "number_total": 20,
+      "old_points": 8,
+      "new_points": 8,
+      "pass": true
+    },
+    "tencent": {
+      "facts": {
+        "input_tokens": 14919,
+        "output_tokens": 5338,
+        "cache_read_input_tokens": 707
+      },
+      "info": {
+        "input_tokens": 5439,
+        "output_tokens": 4312,
+        "cache_creation_input_tokens": 1065
+      },
+      "numbers": 28,
+      "number_total": 28,
+      "old_points": 8,
+      "new_points": 8,
+      "pass": true
+    }
+  },
+  "roster_companies": 46,
+  "pinned_plans": 2
+}

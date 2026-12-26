@@ -1,6 +1,20 @@
 {
  "slug": "taketwo",
- "matrix": {
+ "period": [
+  "2024Q1",
+  "2026Q3"
+ ],
+ "expected_categories": [
+  "earnings",
+  "presentation",
+  "transcript"
+ ],
+ "fact_sources": {
+  "earnings": true,
+  "presentation": true,
+  "transcript": false
+ },
+ "text": {
   "2024Q1": {
    "earnings": [
     "2024Q1_earnings_Take-Two_10K.txt"
@@ -126,6 +140,148 @@
     "2026Q3_transcript_Take-Two_Q2FY27_Prepared_Remarks.txt",
     "2026Q3_transcript_Take-Two_Transcript.txt"
    ]
+  }
+ },
+ "raw": {
+  "2024Q1": {
+   "earnings": [
+    "2024Q1_earnings_Take-Two_10K.html"
+   ],
+   "presentation": [
+    "2024Q1_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q1_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2024Q2": {
+   "earnings": [
+    "2024Q2_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2024Q2_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q2_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2024Q3": {
+   "earnings": [
+    "2024Q3_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2024Q3_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q3_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2024Q4": {
+   "earnings": [
+    "2024Q4_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2024Q4_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2024Q4_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2025Q1": {
+   "earnings": [
+    "2025Q1_earnings_Take-Two_10K.html"
+   ],
+   "presentation": [
+    "2025Q1_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q1_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2025Q2": {
+   "earnings": [
+    "2025Q2_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2025Q2_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q2_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2025Q3": {
+   "earnings": [
+    "2025Q3_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2025Q3_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q3_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2025Q4": {
+   "earnings": [
+    "2025Q4_earnings_Take-Two_10Q.html"
+   ],
+   "presentation": [
+    "2025Q4_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2025Q4_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2026Q1": {
+   "earnings": [
+    "2026Q1_earnings_Take-Two_10K.html"
+   ],
+   "presentation": [
+    "2026Q1_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2026Q1_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2026Q2": {
+   "earnings": [
+    "2026Q2_earnings_Take-Two_10Q.html",
+    "2026Q2_earnings_Take-Two_Earnings_Release.html"
+   ],
+   "presentation": [
+    "2026Q2_presentation_Take-Two_Presentation.pdf"
+   ],
+   "transcript": [
+    "2026Q2_transcript_Take-Two_Transcript.md"
+   ]
+  },
+  "2026Q3": {
+   "earnings": [
+    "2026Q3_earnings_Take-Two_10Q_2QFY27.htm",
+    "2026Q3_earnings_Take-Two_8K_XBOX_Publisher_License_Agreement.htm",
+    "2026Q3_earnings_Take-Two_Earnings_Release.pdf"
+   ],
+   "presentation": [
+    "2026Q3_presentation_Take-Two_Investor_Presentation_Nov2026.pdf",
+    "2026Q3_presentation_Take-Two_Q2FY27_Earnings_Presentation.pdf"
+   ],
+   "transcript": [
+    "2026Q3_transcript_Take-Two_Q2FY27_Prepared_Remarks.pdf",
+    "2026Q3_transcript_Take-Two_Transcript.md"
+   ]
+  }
+ },
+ "missing": {
+  "earnings": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
+  },
+  "presentation": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
+  },
+  "transcript": {
+   "quarters_without_raw": [],
+   "quarters_without_text": []
   }
  },
  "flags": [
