@@ -2,7 +2,7 @@
   "slug": "dena",
   "quarter": "2025Q4",
   "facts": 26,
-  "info": 8,
+  "info": 4,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -11,8 +11,7 @@
   ],
   "info_files": [
     "2025Q4_earnings_DeNA_Financial_Results.txt",
-    "2025Q4_presentation_DeNA_Presentation.txt",
-    "2025Q4_transcript_DeNA_Transcript.txt"
+    "2025Q4_presentation_DeNA_Presentation.txt"
   ],
   "usage": {
     "facts": {
@@ -21,9 +20,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 7085,
-      "output_tokens": 32813,
-      "cache_read_input_tokens": 640
+      "input_tokens": 7094,
+      "output_tokens": 24020,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

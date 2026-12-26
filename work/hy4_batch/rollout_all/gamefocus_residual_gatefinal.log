@@ -1,0 +1,124 @@
+ROUND 0 pending 4 at 23:19:40
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8471, 'output_tokens': 25332, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+{
+  "slug": "cdprojekt",
+  "quarter": "2026Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 41742,
+      "usage": {
+        "input_tokens": 15026,
+        "output_tokens": 31367
+      },
+      "n": 23
+    },
+    "info": {
+      "input_chars": 26591,
+      "usage": {
+        "input_tokens": 8471,
+        "output_tokens": 25332,
+        "cache_read_input_tokens": 768
+      },
+      "n": 5
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[1/4] cdprojekt 2026Q2 ok 0 
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 30985, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 30518, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "netmarble",
+  "quarter": "2024Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 20446,
+      "usage": {
+        "input_tokens": 8858,
+        "output_tokens": 27602,
+        "cache_read_input_tokens": 512
+      },
+      "n": 40
+    },
+    "info": {
+      "input_chars": 22414,
+      "usage": {
+        "input_tokens": 7933,
+        "output_tokens": 30518,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[2/4] netmarble 2024Q4 ok 0 
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 36173, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+{
+  "slug": "segasammy",
+  "quarter": "2024Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 50100,
+      "usage": {
+        "input_tokens": 14713,
+        "output_tokens": 28401,
+        "cache_read_input_tokens": 512
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 39151,
+      "usage": {
+        "input_tokens": 10716,
+        "output_tokens": 36173,
+        "cache_read_input_tokens": 768
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[3/4] segasammy 2024Q2 ok 0 
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 37502, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 7}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 4, 'output_tokens': 33153, 'cache_read_input_tokens': 19840}, 'quote_failures': 1, 'items': 8}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 4, 'output_tokens': 30579, 'cache_read_input_tokens': 19840}, 'quote_failures': 1, 'items': 8}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 34232, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 8}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 32262, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "kakaogames",
+  "quarter": "2026Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 31446,
+      "usage": {
+        "input_tokens": 19838,
+        "output_tokens": 41119,
+        "cache_read_input_tokens": 512
+      },
+      "n": 36
+    },
+    "info": {
+      "input_chars": 38449,
+      "usage": {
+        "input_tokens": 19076,
+        "output_tokens": 32262,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[4/4] kakaogames 2026Q2 ok 5 
+ROUND 0 bad 0
+ROUND 1 pending 0 at 23:38:03
+FINAL clean 164 / 164

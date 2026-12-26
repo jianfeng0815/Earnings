@@ -2,7 +2,7 @@
   "slug": "bilibili",
   "quarter": "2024Q4",
   "facts": 69,
-  "info": 8,
+  "info": 1,
   "metrics": 43,
   "auto_metrics": false,
   "problems": [],
@@ -11,7 +11,6 @@
     "2024Q4_earnings_哔哩哔哩_Annual_Results.txt"
   ],
   "info_files": [
-    "2024Q4_earnings_哔哩哔哩_20F.txt",
     "2024Q4_transcript_哔哩哔哩_Transcript.txt"
   ],
   "usage": {
@@ -20,8 +19,9 @@
       "output_tokens": 28847
     },
     "info": {
-      "input_tokens": 11629,
-      "output_tokens": 17306
+      "input_tokens": 10998,
+      "output_tokens": 5282,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

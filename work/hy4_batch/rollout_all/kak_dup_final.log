@@ -1,0 +1,58 @@
+DONE kakaogames_2025Q3_info {'usage': {'input_tokens': 18632, 'output_tokens': 25238, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "kakaogames",
+  "quarter": "2025Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 32313,
+      "usage": {
+        "input_tokens": 20537,
+        "output_tokens": 38001,
+        "cache_read_input_tokens": 512
+      },
+      "n": 51
+    },
+    "info": {
+      "input_chars": 35149,
+      "usage": {
+        "input_tokens": 18632,
+        "output_tokens": 25238,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT ('kakaogames', '2025Q3') {'slug': 'kakaogames', 'quarter': '2025Q3', 'state': 'ok', 'attempt': 0}
+DONE kakaogames_2025Q4_info {'usage': {'input_tokens': 20119, 'output_tokens': 29148, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+{
+  "slug": "kakaogames",
+  "quarter": "2025Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 34933,
+      "usage": {
+        "input_tokens": 20924,
+        "output_tokens": 31089,
+        "cache_read_input_tokens": 512
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 41450,
+      "usage": {
+        "input_tokens": 20119,
+        "output_tokens": 29148,
+        "cache_read_input_tokens": 832
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT ('kakaogames', '2025Q4') {'slug': 'kakaogames', 'quarter': '2025Q4', 'state': 'ok', 'attempt': 0}

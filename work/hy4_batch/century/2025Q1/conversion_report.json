@@ -2,24 +2,23 @@
   "slug": "century",
   "quarter": "2025Q1",
   "facts": 58,
-  "info": 4,
+  "info": 0,
   "metrics": 39,
   "auto_metrics": false,
   "problems": [],
   "fact_files": [
     "2025Q1_earnings_世纪华通_Quarterly_Report.txt"
   ],
-  "info_files": [
-    "2025Q1_earnings_世纪华通_Quarterly_Report.txt"
-  ],
+  "info_files": [],
   "usage": {
     "facts": {
       "input_tokens": 9462,
       "output_tokens": 24040
     },
     "info": {
-      "input_tokens": 5200,
-      "output_tokens": 19744
+      "input_tokens": 4569,
+      "output_tokens": 1298,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

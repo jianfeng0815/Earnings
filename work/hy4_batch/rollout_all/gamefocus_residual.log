@@ -1,0 +1,500 @@
+ROUND 0 pending 28 at 22:15:47
+DONE bandai_2023Q1_info {'usage': {'input_tokens': 12821, 'output_tokens': 18652, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+{
+  "slug": "bandai",
+  "quarter": "2023Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 59651,
+      "usage": {
+        "input_tokens": 17685,
+        "output_tokens": 32790,
+        "cache_read_input_tokens": 512
+      },
+      "n": 50
+    },
+    "info": {
+      "input_chars": 45409,
+      "usage": {
+        "input_tokens": 12821,
+        "output_tokens": 18652,
+        "cache_read_input_tokens": 832
+      },
+      "n": 5
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[1/28] bandai 2023Q1 ok 0 
+DONE netmarble_2025Q2_info {'usage': {'input_tokens': 4368, 'output_tokens': 22579, 'cache_read_input_tokens': 768}, 'quote_failures': 2, 'items': 6}
+DONE square_2025Q1_info {'usage': {'input_tokens': 10051, 'output_tokens': 22952, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2024Q3_info {'usage': {'input_tokens': 6107, 'output_tokens': 24155, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+{
+  "slug": "ncsoft",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 7711,
+      "usage": {
+        "input_tokens": 3716,
+        "output_tokens": 24355
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 16092,
+      "usage": {
+        "input_tokens": 6107,
+        "output_tokens": 24155,
+        "cache_read_input_tokens": 768
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+{
+  "slug": "square",
+  "quarter": "2025Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 58311,
+      "usage": {
+        "input_tokens": 15215,
+        "output_tokens": 16882,
+        "cache_read_input_tokens": 512
+      },
+      "n": 6
+    },
+    "info": {
+      "input_chars": 45828,
+      "usage": {
+        "input_tokens": 10051,
+        "output_tokens": 22952,
+        "cache_read_input_tokens": 768
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[2/28] ncsoft 2024Q3 ok 0 
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 24649, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+[3/28] square 2025Q1 ok 0 
+DONE cdprojekt_2025Q1_info {'usage': {'input_tokens': 10208, 'output_tokens': 25490, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 7}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 46, 'output_tokens': 26241, 'cache_read_input_tokens': 7040}, 'quote_failures': 0, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 24367, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 3}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 25474, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12645, 'output_tokens': 26379, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 29825, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2024Q3_info {'usage': {'input_tokens': 10770, 'output_tokens': 32618, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2023Q1_info {'usage': {'input_tokens': 10993, 'output_tokens': 33076, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 33071, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13339, 'output_tokens': 35043, 'cache_read_input_tokens': 768}, 'quote_failures': 2, 'items': 8}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 38169, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6615, 'output_tokens': 19348, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2025Q2_info {'usage': {'input_tokens': 4368, 'output_tokens': 25437, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 24255, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12581, 'output_tokens': 24076, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 34102, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q3_info {'usage': {'input_tokens': 5515, 'output_tokens': 28347, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 29945, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 8}
+DONE gbits_2025Q4_info {'usage': {'input_tokens': 8105, 'output_tokens': 28938, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5019, 'output_tokens': 29815, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6318, 'output_tokens': 34423, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7869, 'output_tokens': 27822, 'cache_read_input_tokens': 832}, 'quote_failures': 1, 'items': 8}
+DONE cdprojekt_2025Q1_info {'usage': {'input_tokens': 10208, 'output_tokens': 33367, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 23, 'output_tokens': 19772, 'cache_read_input_tokens': 7424}, 'quote_failures': 0, 'items': 5}
+DONE segasammy_2024Q3_info {'usage': {'input_tokens': 10770, 'output_tokens': 35229, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2023Q1_info {'usage': {'input_tokens': 10929, 'output_tokens': 36840, 'cache_read_input_tokens': 832}, 'quote_failures': 1, 'items': 8}
+{
+  "slug": "segasammy",
+  "quarter": "2024Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 51885,
+      "usage": {
+        "input_tokens": 14989,
+        "output_tokens": 28280,
+        "cache_read_input_tokens": 512
+      },
+      "n": 67
+    },
+    "info": {
+      "input_chars": 40624,
+      "usage": {
+        "input_tokens": 10770,
+        "output_tokens": 35229,
+        "cache_read_input_tokens": 768
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[4/28] segasammy 2024Q3 ok 1 
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13275, 'output_tokens': 34804, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12581, 'output_tokens': 25198, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2025Q2_info {'usage': {'input_tokens': 4368, 'output_tokens': 31267, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 6}
+DONE netmarble_2025Q3_info {'usage': {'input_tokens': 5451, 'output_tokens': 25837, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 4}
+{
+  "slug": "netmarble",
+  "quarter": "2025Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 8886,
+      "usage": {
+        "input_tokens": 3863,
+        "output_tokens": 35282,
+        "cache_read_input_tokens": 512
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 14615,
+      "usage": {
+        "input_tokens": 5451,
+        "output_tokens": 25837,
+        "cache_read_input_tokens": 832
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[5/28] netmarble 2025Q3 ok 1 
+DONE gbits_2025Q4_info {'usage': {'input_tokens': 8105, 'output_tokens': 27311, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2025Q1_info {'usage': {'input_tokens': 10208, 'output_tokens': 17977, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+{
+  "slug": "cdprojekt",
+  "quarter": "2025Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 46094,
+      "usage": {
+        "input_tokens": 15834,
+        "output_tokens": 30745,
+        "cache_read_input_tokens": 256
+      },
+      "n": 45
+    },
+    "info": {
+      "input_chars": 32176,
+      "usage": {
+        "input_tokens": 10208,
+        "output_tokens": 17977,
+        "cache_read_input_tokens": 768
+      },
+      "n": 4
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[6/28] cdprojekt 2025Q1 ok 2 
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 44308, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 8}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 32794, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5019, 'output_tokens': 24631, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 18063, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12827, 'output_tokens': 32931, 'cache_read_input_tokens': 832}, 'quote_failures': 2, 'items': 6}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 35634, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6318, 'output_tokens': 30895, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7869, 'output_tokens': 29316, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 29234, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 17520, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2025Q2_info {'usage': {'input_tokens': 4368, 'output_tokens': 26719, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2023Q1_info {'usage': {'input_tokens': 113, 'output_tokens': 35898, 'cache_read_input_tokens': 11648}, 'quote_failures': 0, 'items': 8}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12645, 'output_tokens': 32813, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE gbits_2025Q4_info {'usage': {'input_tokens': 8105, 'output_tokens': 26698, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 26055, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13275, 'output_tokens': 40268, 'cache_read_input_tokens': 832}, 'quote_failures': 1, 'items': 8}
+DONE netmarble_2026Q1_info {'usage': {'input_tokens': 35, 'output_tokens': 31544, 'cache_read_input_tokens': 9856}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "netmarble",
+  "quarter": "2026Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 14506,
+      "usage": {
+        "input_tokens": 7828,
+        "output_tokens": 28264,
+        "cache_read_input_tokens": 512
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 24343,
+      "usage": {
+        "input_tokens": 35,
+        "output_tokens": 31544,
+        "cache_read_input_tokens": 9856
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[7/28] netmarble 2026Q1 ok 0 
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 28908, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE cdprojekt_2025Q4_info {'usage': {'input_tokens': 5631, 'output_tokens': 33867, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 32801, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 24056, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6254, 'output_tokens': 28956, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 37385, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 16054, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 20684, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q2_info {'usage': {'input_tokens': 4368, 'output_tokens': 26522, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "netmarble",
+  "quarter": "2025Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 8724,
+      "usage": {
+        "input_tokens": 4286,
+        "output_tokens": 43462
+      },
+      "n": 41
+    },
+    "info": {
+      "input_chars": 14453,
+      "usage": {
+        "input_tokens": 4368,
+        "output_tokens": 26522,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[8/28] netmarble 2025Q2 ok 4 
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 34884, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE gbits_2025Q4_info {'usage': {'input_tokens': 41, 'output_tokens': 25745, 'cache_read_input_tokens': 8832}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 46314, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12581, 'output_tokens': 27570, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 22991, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE cdprojekt_2025Q4_info {'usage': {'input_tokens': 5567, 'output_tokens': 22048, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+{
+  "slug": "cdprojekt",
+  "quarter": "2025Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 8711,
+      "usage": {
+        "input_tokens": 3342,
+        "output_tokens": 22813,
+        "cache_read_input_tokens": 512
+      },
+      "n": 36
+    },
+    "info": {
+      "input_chars": 18562,
+      "usage": {
+        "input_tokens": 5567,
+        "output_tokens": 22048,
+        "cache_read_input_tokens": 832
+      },
+      "n": 5
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[9/28] cdprojekt 2025Q4 ok 1 
+DONE segasammy_2023Q1_info {'usage': {'input_tokens': 10993, 'output_tokens': 34614, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+{
+  "slug": "segasammy",
+  "quarter": "2023Q1",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 56032,
+      "usage": {
+        "input_tokens": 16901,
+        "output_tokens": 34018,
+        "cache_read_input_tokens": 512
+      },
+      "n": 5
+    },
+    "info": {
+      "input_chars": 38498,
+      "usage": {
+        "input_tokens": 10993,
+        "output_tokens": 34614,
+        "cache_read_input_tokens": 768
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[10/28] segasammy 2023Q1 ok 3 
+DONE gbits_2026Q2_info {'usage': {'input_tokens': 9221, 'output_tokens': 28225, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 26452, 'cache_read_input_tokens': 768}, 'quote_failures': 5, 'items': 8}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 20738, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13339, 'output_tokens': 33075, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6254, 'output_tokens': 27663, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 28961, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 8}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7869, 'output_tokens': 34379, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8049, 'output_tokens': 23458, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12581, 'output_tokens': 19825, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE gbits_2025Q4_info {'usage': {'input_tokens': 8105, 'output_tokens': 25738, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "gbits",
+  "quarter": "2025Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 26803,
+      "usage": {
+        "input_tokens": 14459,
+        "output_tokens": 28884,
+        "cache_read_input_tokens": 512
+      },
+      "n": 26
+    },
+    "info": {
+      "input_chars": 14699,
+      "usage": {
+        "input_tokens": 8105,
+        "output_tokens": 25738,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+[11/28] gbits 2025Q4 ok 4 
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 31375, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 26970, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 21054, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8471, 'output_tokens': 30499, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 35113, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE gbits_2026Q2_info {'usage': {'input_tokens': 9221, 'output_tokens': 36659, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 29817, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 6}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19012, 'output_tokens': 31180, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6254, 'output_tokens': 24767, 'cache_read_input_tokens': 832}, 'quote_failures': 3, 'items': 7}
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 45445, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12645, 'output_tokens': 26113, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 92, 'output_tokens': 31791, 'cache_read_input_tokens': 11392}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7869, 'output_tokens': 30683, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 27, 'output_tokens': 34577, 'cache_read_input_tokens': 14080}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8113, 'output_tokens': 28902, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 5718, 'output_tokens': 21487}, 'quote_failures': 0, 'items': 6}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8471, 'output_tokens': 18849, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 3}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 21409, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 28415, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE gbits_2026Q2_info {'usage': {'input_tokens': 9221, 'output_tokens': 27386, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 27812, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE ncsoft_2026Q3_info {'usage': {'input_tokens': 23090, 'output_tokens': 40454, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12645, 'output_tokens': 21203, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6318, 'output_tokens': 29571, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 37682, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12891, 'output_tokens': 37001, 'cache_read_input_tokens': 768}, 'quote_failures': 6, 'items': 7}
+DONE bilibili_2024Q3_info {'usage': {'input_tokens': 6679, 'output_tokens': 20199, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 5}
+[12/28] bilibili 2024Q3 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8407, 'output_tokens': 20423, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 3}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8113, 'output_tokens': 25536, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 22, 'output_tokens': 27312, 'cache_read_input_tokens': 5696}, 'quote_failures': 0, 'items': 6}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 32083, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13339, 'output_tokens': 31837, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 32574, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 43097, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE gbits_2026Q2_info {'usage': {'input_tokens': 9157, 'output_tokens': 28266, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+{
+  "slug": "gbits",
+  "quarter": "2026Q2",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 27419,
+      "usage": {
+        "input_tokens": 15440,
+        "output_tokens": 31999
+      },
+      "n": 22
+    },
+    "info": {
+      "input_chars": 16530,
+      "usage": {
+        "input_tokens": 9157,
+        "output_tokens": 28266,
+        "cache_read_input_tokens": 832
+      },
+      "n": 8
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 31135, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 8}
+[13/28] gbits 2026Q2 ok 3 
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 12645, 'output_tokens': 25555, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8407, 'output_tokens': 21273, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 4}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 22, 'output_tokens': 19314, 'cache_read_input_tokens': 5696}, 'quote_failures': 0, 'items': 7}
+DONE ncsoft_2026Q3_info {'usage': {'input_tokens': 23026, 'output_tokens': 30709, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 91, 'output_tokens': 23006, 'cache_read_input_tokens': 13568}, 'quote_failures': 0, 'items': 7}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19076, 'output_tokens': 33101, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 46, 'output_tokens': 30472, 'cache_read_input_tokens': 7040}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8049, 'output_tokens': 26297, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 4}
+DONE cdprojekt_2026Q3_info {'usage': {'input_tokens': 13084, 'output_tokens': 33135, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4731, 'output_tokens': 36607, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10716, 'output_tokens': 31062, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13275, 'output_tokens': 33025, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5019, 'output_tokens': 21745, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 35325, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 33685, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE bandai_2024Q2_info {'usage': {'input_tokens': 101, 'output_tokens': 30759, 'cache_read_input_tokens': 13312}, 'quote_failures': 0, 'items': 6}
+[14/28] bandai 2024Q2 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8471, 'output_tokens': 28983, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 4}
+DONE netmarble_2024Q3_info {'usage': {'input_tokens': 4950, 'output_tokens': 28655, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 6}
+[15/28] netmarble 2024Q3 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 91, 'output_tokens': 29936, 'cache_read_input_tokens': 13568}, 'quote_failures': 2, 'items': 7}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6318, 'output_tokens': 27198, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8049, 'output_tokens': 27213, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE ncsoft_2026Q3_info {'usage': {'input_tokens': 23090, 'output_tokens': 33006, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2026Q3_info {'usage': {'input_tokens': 13084, 'output_tokens': 29956, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q2_info {'usage': {'input_tokens': 5083, 'output_tokens': 23990, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+[16/28] netmarble 2024Q2 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 19012, 'output_tokens': 43239, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13275, 'output_tokens': 26386, 'cache_read_input_tokens': 832}, 'quote_failures': 1, 'items': 5}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4731, 'output_tokens': 31973, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 8}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 10652, 'output_tokens': 34593, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 30938, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8471, 'output_tokens': 21527, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 3}
+DONE ncsoft_2025Q4_info {'usage': {'input_tokens': 5887, 'output_tokens': 39151, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8049, 'output_tokens': 28799, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+DONE cdprojekt_2025Q2_info {'usage': {'input_tokens': 12827, 'output_tokens': 32565, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+[17/28] cdprojekt 2025Q2 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE ncsoft_2026Q3_info {'usage': {'input_tokens': 23090, 'output_tokens': 29987, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2025Q1_info {'usage': {'input_tokens': 6318, 'output_tokens': 30735, 'cache_read_input_tokens': 768}, 'quote_failures': 3, 'items': 7}
+[18/28] netmarble 2025Q1 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE cdprojekt_2026Q3_info {'usage': {'input_tokens': 13148, 'output_tokens': 32664, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2024Q4_info {'usage': {'input_tokens': 7933, 'output_tokens': 26076, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+[19/28] netmarble 2024Q4 failed 10 {'state': 'gate_failed', 'reason': 'gate_failed'}
+DONE cdprojekt_2024Q3_info {'usage': {'input_tokens': 13339, 'output_tokens': 33560, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 6}
+DONE kakaogames_2026Q2_info {'usage': {'input_tokens': 4, 'output_tokens': 34623, 'cache_read_input_tokens': 19840}, 'quote_failures': 0, 'items': 5}
+DONE cdprojekt_2026Q2_info {'usage': {'input_tokens': 8407, 'output_tokens': 27378, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+DONE ncsoft_2025Q3_info {'usage': {'input_tokens': 4795, 'output_tokens': 37047, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 7}
+DONE segasammy_2024Q2_info {'usage': {'input_tokens': 92, 'output_tokens': 39273, 'cache_read_input_tokens': 11392}, 'quote_failures': 0, 'items': 8}
+DONE netmarble_2026Q2_info {'usage': {'input_tokens': 8113, 'output_tokens': 27029, 'cache_read_input_tokens': 768}, 'quote_failures': 1, 'items': 5}

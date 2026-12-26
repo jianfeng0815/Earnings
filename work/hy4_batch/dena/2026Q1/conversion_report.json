@@ -2,7 +2,7 @@
   "slug": "dena",
   "quarter": "2026Q1",
   "facts": 4,
-  "info": 8,
+  "info": 2,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -10,7 +10,6 @@
     "2026Q1_earnings_DeNA_Financial_Results.txt"
   ],
   "info_files": [
-    "2026Q1_earnings_DeNA_Financial_Results.txt",
     "2026Q1_presentation_DeNA_Presentation.txt"
   ],
   "usage": {
@@ -20,9 +19,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 9581,
-      "output_tokens": 27912,
-      "cache_read_input_tokens": 640
+      "input_tokens": 9654,
+      "output_tokens": 23067,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

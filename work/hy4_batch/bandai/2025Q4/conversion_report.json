@@ -2,7 +2,7 @@
   "slug": "bandai",
   "quarter": "2025Q4",
   "facts": 49,
-  "info": 8,
+  "info": 6,
   "metrics": 43,
   "auto_metrics": false,
   "problems": [],
@@ -22,8 +22,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 12162,
-      "output_tokens": 29445
+      "input_tokens": 11531,
+      "output_tokens": 20657,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

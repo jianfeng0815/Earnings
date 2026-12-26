@@ -2,7 +2,7 @@
   "slug": "sea",
   "quarter": "2025Q4",
   "facts": 64,
-  "info": 8,
+  "info": 3,
   "metrics": 43,
   "auto_metrics": false,
   "problems": [],
@@ -10,7 +10,6 @@
     "2025Q4_earnings_Sea_SEC_6K_ex99-1.txt"
   ],
   "info_files": [
-    "2025Q4_earnings_Sea_20F.txt",
     "2025Q4_presentation_Sea_Presentation.txt",
     "2025Q4_transcript_Sea_Transcript.txt"
   ],
@@ -21,9 +20,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 10669,
-      "output_tokens": 26584,
-      "cache_read_input_tokens": 640
+      "input_tokens": 10678,
+      "output_tokens": 16992,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

@@ -2,7 +2,7 @@
   "slug": "bandai",
   "quarter": "2026Q2",
   "facts": 59,
-  "info": 8,
+  "info": 3,
   "metrics": 43,
   "auto_metrics": false,
   "problems": [],
@@ -11,7 +11,7 @@
     "2026Q2_presentation_Bandai Namco_Presentation.txt"
   ],
   "info_files": [
-    "2026Q2_earnings_Bandai Namco_Bandai_Namco_bandai_Tanshin.txt",
+    "2026Q2_presentation_Bandai Namco_Presentation.txt",
     "2026Q2_presentation_Bandai Namco_Presentation_2.txt"
   ],
   "usage": {
@@ -21,9 +21,10 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 10052,
-      "output_tokens": 33916,
-      "cache_read_input_tokens": 640
+      "input_tokens": 10061,
+      "output_tokens": 16269,
+      "cache_read_input_tokens": 832
     }
-  }
+  },
+  "applied": true
 }

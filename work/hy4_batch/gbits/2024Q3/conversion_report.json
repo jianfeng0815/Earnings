@@ -2,7 +2,7 @@
   "slug": "gbits",
   "quarter": "2024Q3",
   "facts": 28,
-  "info": 8,
+  "info": 7,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -19,8 +19,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 6575,
-      "output_tokens": 31109
+      "input_tokens": 5944,
+      "output_tokens": 19337,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

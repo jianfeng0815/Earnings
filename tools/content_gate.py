@@ -30,6 +30,7 @@ NON_GAME = re.compile(
     r"广告产品|广告效率|效果广告|AIGC|视频播放|视频播客|日均使用|用户价值|"
     r"股东回报|财务结构|减值|佣金率|支付比例|订单量|总订单|活跃买家|"
     r"卖家|广告支出|广告投放|广告预算|结构性壁垒|structural moats|"
+    r"日本系列赛|Yokohama Stadium|总入场|入场约|Stadium|"
     r"优质内容|更易|更高效|长期价值|协同|生态|助力|聚焦|赋能", re.I)
 
 FINANCIAL = re.compile(
@@ -46,7 +47,23 @@ GAME_ANCHOR = re.compile(
     r"付费用户|活跃用户|Pipeline|IP|Steam|PlayStation|Xbox|Nintendo|Switch|"
     r"iOS|Android|PC/|콘솔|게임|Mobile game|PC online|"
     r"发布|发行|推出|同步|多平台|游艺机|pachislot|pachinko|"
-    r"份|套|台|标题组合|工作室|开发资源|作品|项目", re.I)
+    r"份|套|台|标题组合|工作室|开发资源|"
+    r"扩张包|家用机|应用|开新服|OBT|更新|活动|销售占比|扩张|"
+    r"update|release|launch|titles|gameplay|games|game|MMORPG|RPG|PCU|QAU|QPU|"
+    # Product-level facts that name no Chinese game word: revenue-share tables,
+    # anniversaries, DLC/pipeline and specific studio/project vocabulary.
+    r"产品收入占比|收入占比|タイトル|Portfolio|AAA|开发周期|在研|PVE|商业化|"
+    r"首日|首周|首月|出货|首发|Multi-platform|DLC|卡牌|对战|格斗|系列|"
+    r"周年|作品|款|企划|ソフト|Pipeline Games|Garena|Free Fire|ELDEN RING|"
+    r"DRAGON BALL|ONE PIECE|Sonic|Cyberpunk|Witcher|Lineage|Solo Leveling|"
+    r"FGO|Azure Lane|内容更新|パチスロ|スマスロ|MMO|资料片|发售|销量|"
+    r"份|套|台|扩张包|家用机|应用|OBT|销售占比|扩张|工作室|开发资源|"
+    # Official product/project names used by the pinned source tables and Q&A;
+    # they are game-specific facts even when no Chinese game word appears.
+    r"Shin Megami Tensei|Unicorn Overlord|Persona|AION|Odin|ArcheAge|"
+    r"Songs of the Past|Fool.s Theory|MARVEL Contest of Champions|"
+    r"Jackpot World|Lotsa Slots|The Seven Deadly Sins|GRAND CROSS|"
+    r"RF ONLINE|Game of Thrones|Solo Leveling|Raven2|Cash Frenzy|Vengeance", re.I)
 
 # Strong game-specific anchors: these may legitimately mention a financial
 # line as the *causation* of a product KPI move (not as the point itself).
@@ -57,11 +74,13 @@ GAME_STRONG = re.compile(
     r"首月|单季流水|充值|PCU|MAU|IP", re.I)
 
 LABEL_PREFIX = re.compile(
-    r"^(分析|依据|报告|计划|战略指引|新品管线|产品数据|业绩会问答|问|分析师问|"
-    r"战略|报告归因|报告说明|依据报告|分析依据|分析依据|依据[A-Z]\d+|"
-    r"KPI|业绩会口径|当期变化|按[^\s]{0,8}口径)[：:｜|]")
+    # The type lives in its own column, so a leading category label is
+    # presentation noise: the model must not leak its schema into the text.
+    r"^(分析|依据|报告|计划|战略指引|新品管线|产品数据|业绩会问答|"
+    r"战略|报告归因|报告说明|依据报告|分析依据|依据[A-Z]\d+|"
+    r"KPI|业绩会口径|当期变化|按[^\s]{0,8}口径)[：:｜|]\s*")
 
-EVIDENCE_LEAK = re.compile(r"依据[A-Z]\d+|[A-Z]\d+[：:]|basis\s*[:=]|src\s*[:=]|；依据表|依据表", re.I)
+EVIDENCE_LEAK = re.compile(r"依据[A-Z]\d+|(?:^|[：:；，, ])(?![Qq][1-4][：:])[A-Z]\d+[：:]|basis\s*[:=]|src\s*[:=]|；依据表|依据表", re.I)
 
 
 def _date_only(t):
@@ -90,7 +109,8 @@ def game_focus_issues(text, typ=""):
         r"广告take rate|ad load|广告变现|广告技术|广告产品|广告效率|"
         r"效果广告|AIGC|视频播放|视频播客|日均使用|用户价值|股东回报|"
         r"财务结构|减值|佣金率|支付比例|订单量|总订单|活跃买家|卖家|"
-        r"广告支出|广告投放|广告预算|结构性壁垒|structural moats", t, re.I)
+        r"广告支出|广告投放|广告预算|结构性壁垒|structural moats|"
+        r"日本系列赛|Yokohama Stadium|总入场|入场约|Stadium", t, re.I)
     if hard:
         e.append(f"non-game / financial / vanity topic: {hard.group()}")
     if NON_GAME.search(t):

@@ -2,7 +2,7 @@
   "slug": "cdprojekt",
   "quarter": "2025Q3",
   "facts": 33,
-  "info": 7,
+  "info": 5,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -19,8 +19,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 2850,
-      "output_tokens": 36244
+      "input_tokens": 2283,
+      "output_tokens": 31923,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

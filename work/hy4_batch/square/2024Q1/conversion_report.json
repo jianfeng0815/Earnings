@@ -2,7 +2,7 @@
   "slug": "square",
   "quarter": "2024Q1",
   "facts": 50,
-  "info": 8,
+  "info": 7,
   "metrics": 41,
   "auto_metrics": false,
   "problems": [],
@@ -23,8 +23,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 12168,
-      "output_tokens": 35261
+      "input_tokens": 11601,
+      "output_tokens": 34658,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

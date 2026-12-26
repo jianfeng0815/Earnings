@@ -33,7 +33,10 @@ def clean(s, q):
     v = d / "verification.json"
     if not (v.exists() and P.read(v).get("pass")): return False
     part = ROOT / "work/extract" / s / "parts" / f"info_{q}.json"
-    if not part.exists() or part.stat().st_mtime < (d / (stem + ".json")).stat().st_mtime: return False
+    # 2023Q1 is the folded YoY base: no 本季要点 is shipped, so a sealed
+    # base-year answer has no parts file to be newer than the answer.
+    if q in CFG.QMAIN and not (part.exists() and part.stat().st_mtime >= (d / (stem + ".json")).stat().st_mtime):
+        return False
     return True
 
 
@@ -50,7 +53,8 @@ def one(s, q, max_attempts):
                 return {"slug": s, "quarter": q, "state": "ok", "attempt": k}
         else:
             st = {"state": st.get("state"), "reason": st.get("reason", "")[:120]}
-    return {"slug": s, "quarter": q, "state": "failed", "attempt": max_attempts}
+    return {"slug": s, "quarter": q, "state": "failed", "attempt": max_attempts,
+            "reason": str(st)[:200]}
 
 
 def main():

@@ -2,7 +2,7 @@
   "slug": "bilibili",
   "quarter": "2025Q4",
   "facts": 63,
-  "info": 8,
+  "info": 0,
   "metrics": 43,
   "auto_metrics": false,
   "problems": [],
@@ -11,11 +11,7 @@
     "2025Q4_earnings_哔哩哔哩_Annual_Results.txt",
     "2025Q4_presentation_哔哩哔哩_Presentation.txt"
   ],
-  "info_files": [
-    "2025Q4_earnings_哔哩哔哩_20F.txt",
-    "2025Q4_presentation_哔哩哔哩_Presentation.txt",
-    "2025Q4_transcript_哔哩哔哩_Transcript.txt"
-  ],
+  "info_files": [],
   "usage": {
     "facts": {
       "input_tokens": 16197,
@@ -23,9 +19,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 13053,
-      "output_tokens": 26209,
-      "cache_read_input_tokens": 640
+      "input_tokens": 13126,
+      "output_tokens": 4653,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

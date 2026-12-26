@@ -2,7 +2,7 @@
   "slug": "perfect",
   "quarter": "2024Q4",
   "facts": 51,
-  "info": 8,
+  "info": 6,
   "metrics": 41,
   "auto_metrics": false,
   "problems": [],
@@ -19,8 +19,9 @@
       "cache_read_input_tokens": 256
     },
     "info": {
-      "input_tokens": 12500,
-      "output_tokens": 30326
+      "input_tokens": 11869,
+      "output_tokens": 20011,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

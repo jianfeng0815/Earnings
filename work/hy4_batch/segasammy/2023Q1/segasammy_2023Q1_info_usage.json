@@ -1,15 +1,16 @@
 {
   "model": "hy4-ioa",
-  "response_id": "aca2d7cfb82f4023921ac2847b3a086b",
+  "response_id": "fe66b53e1b9147ec960753edce6cc756",
   "status": "completed",
-  "elapsed_s": 208.99,
+  "elapsed_s": 193.52,
   "usage": {
-    "input_tokens": 11761,
-    "output_tokens": 37199
+    "input_tokens": 10993,
+    "output_tokens": 34614,
+    "cache_read_input_tokens": 768
   },
   "input_chars": 38498,
   "input_sha256": "6d8621cc68d3e748c15bd0466186d1489715880ebc885fc0bc7fd799743b50c9",
-  "output_sha256": "d117cf230ddcd9d53fd7e0c66e44ea84109891f9d0b08b31d0e36462ba4e0d06",
+  "output_sha256": "5473dc9675d80adb198c7de4bd3dd2d667f0dbc6dbaebd617a65e9ae0be9f3ba",
   "system_sha256": "f9e4d381e70bd2714f1edeac4b4e104e43eada274bedcb5bdd8123eb4abfe3da",
-  "started_epoch": 1798288040.3624194
+  "started_epoch": 1798295141.7734535
 }

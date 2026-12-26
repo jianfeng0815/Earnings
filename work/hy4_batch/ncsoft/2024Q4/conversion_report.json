@@ -2,7 +2,7 @@
   "slug": "ncsoft",
   "quarter": "2024Q4",
   "facts": 26,
-  "info": 8,
+  "info": 5,
   "metrics": 39,
   "auto_metrics": false,
   "problems": [],
@@ -20,8 +20,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 4628,
-      "output_tokens": 28890
+      "input_tokens": 3997,
+      "output_tokens": 25920,
+      "cache_read_input_tokens": 832
     }
   },
   "applied": true

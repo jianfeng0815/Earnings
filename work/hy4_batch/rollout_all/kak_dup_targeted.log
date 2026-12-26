@@ -1,0 +1,88 @@
+START dups [('2025Q3', 1, '2025Q2#1', "2025.01'발할라 서바이벌'全球正式上线；2025.04'오딘: 발할라 라이징'全球正式上线。"), ('2025Q4', 1, '2025Q3#1', "2025.01 '발할라 서바이벌'全球正式上线；2025.04 '오딘: 발할라 라이징'全球正式上线。")]
+DONE kakaogames_2025Q4_info {'usage': {'input_tokens': 20119, 'output_tokens': 29748, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 6}
+{
+  "slug": "kakaogames",
+  "quarter": "2025Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 34933,
+      "usage": {
+        "input_tokens": 20924,
+        "output_tokens": 31089,
+        "cache_read_input_tokens": 512
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 41450,
+      "usage": {
+        "input_tokens": 20119,
+        "output_tokens": 29748,
+        "cache_read_input_tokens": 832
+      },
+      "n": 6
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+DONE kakaogames_2025Q3_info {'usage': {'input_tokens': 18632, 'output_tokens': 32580, 'cache_read_input_tokens': 768}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "kakaogames",
+  "quarter": "2025Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 32313,
+      "usage": {
+        "input_tokens": 20537,
+        "output_tokens": 38001,
+        "cache_read_input_tokens": 512
+      },
+      "n": 51
+    },
+    "info": {
+      "input_chars": 35149,
+      "usage": {
+        "input_tokens": 18632,
+        "output_tokens": 32580,
+        "cache_read_input_tokens": 768
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT {'quarter': '2025Q3', 'state': 'ok', 'attempt': 0, 'dups': [('2025Q4', 1, '2025Q2#1', "2025.01 '발할라 서바이벌'全球正式上线；2025.04 '오딘: 발할라 라이징'全球正式上线。")]}
+DONE kakaogames_2025Q4_info {'usage': {'input_tokens': 20119, 'output_tokens': 29273, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 7}
+{
+  "slug": "kakaogames",
+  "quarter": "2025Q4",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 34933,
+      "usage": {
+        "input_tokens": 20924,
+        "output_tokens": 31089,
+        "cache_read_input_tokens": 512
+      },
+      "n": 52
+    },
+    "info": {
+      "input_chars": 41450,
+      "usage": {
+        "input_tokens": 20119,
+        "output_tokens": 29273,
+        "cache_read_input_tokens": 832
+      },
+      "n": 7
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT {'quarter': '2025Q4', 'state': 'ok', 'attempt': 1, 'dups': []}
+FINAL dups []

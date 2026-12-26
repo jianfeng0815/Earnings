@@ -2,7 +2,7 @@
   "slug": "cdprojekt",
   "quarter": "2024Q3",
   "facts": 43,
-  "info": 8,
+  "info": 6,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -11,8 +11,7 @@
     "2024Q3_presentation_CD Projekt_Presentation.txt"
   ],
   "info_files": [
-    "2024Q3_earnings_CD Projekt_Consolidated_Financial_Report.txt",
-    "2024Q3_transcript_CD Projekt_Transcript.txt"
+    "2024Q3_earnings_CD Projekt_Consolidated_Financial_Report.txt"
   ],
   "usage": {
     "facts": {
@@ -21,8 +20,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 13906,
-      "output_tokens": 38745
+      "input_tokens": 27,
+      "output_tokens": 23092,
+      "cache_read_input_tokens": 14080
     }
   },
   "applied": true

@@ -2,16 +2,14 @@
   "slug": "century",
   "quarter": "2026Q3",
   "facts": 53,
-  "info": 2,
+  "info": 0,
   "metrics": 39,
   "auto_metrics": false,
   "problems": [],
   "fact_files": [
     "2026Q3_earnings_世纪华通_2026年三季度报告.txt"
   ],
-  "info_files": [
-    "2026Q3_earnings_世纪华通_2026年三季度报告.txt"
-  ],
+  "info_files": [],
   "usage": {
     "facts": {
       "input_tokens": 8095,
@@ -19,9 +17,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 3133,
-      "output_tokens": 6486,
-      "cache_read_input_tokens": 640
+      "input_tokens": 3206,
+      "output_tokens": 965,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

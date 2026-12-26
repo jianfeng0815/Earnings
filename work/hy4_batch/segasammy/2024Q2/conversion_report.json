@@ -2,7 +2,7 @@
   "slug": "segasammy",
   "quarter": "2024Q2",
   "facts": 67,
-  "info": 8,
+  "info": 6,
   "metrics": 40,
   "auto_metrics": false,
   "problems": [],
@@ -22,8 +22,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 11283,
-      "output_tokens": 33593
+      "input_tokens": 10716,
+      "output_tokens": 36173,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true

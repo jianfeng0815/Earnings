@@ -1,0 +1,65 @@
+DONE sea_2026Q3_info {'usage': {'input_tokens': 8838, 'output_tokens': 34744, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 5}
+{
+  "slug": "sea",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 41272,
+      "usage": {
+        "input_tokens": 11965,
+        "output_tokens": 33652,
+        "cache_read_input_tokens": 512
+      },
+      "n": 75
+    },
+    "info": {
+      "input_chars": 33933,
+      "usage": {
+        "input_tokens": 8838,
+        "output_tokens": 34744,
+        "cache_read_input_tokens": 832
+      },
+      "n": 5
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT sea 2026Q3 {'slug': 'sea', 'quarter': '2026Q3', 'state': 'ok', 'attempt': 0}
+ ITEM 1 产品数据 'Garena bookings 8.90亿美元，同比+5.9%' ISSUES []
+ ITEM 2 产品数据 'Garena季度活跃用户671.7百万；付费用户68.6百万、+4.1% YoY；付费率10.2%' ISSUES []
+ ITEM 3 产品数据 'Garena平均bookings/用户US$1.33，对比US$1.25' ISSUES []
+ ITEM 4 新品管线 'Free Fire带回NARUTO SHIPPUDEN联动，按top fan-requested content重建' ISSUES []
+ ITEM 5 分析 'Garena bookings+5.9% YoY；Free Fire bookings增长支撑，AoV动能来自10th anniversary' ISSUES []
+DONE bilibili_2026Q3_info {'usage': {'input_tokens': 7535, 'output_tokens': 17641, 'cache_read_input_tokens': 832}, 'quote_failures': 0, 'items': 3}
+{
+  "slug": "bilibili",
+  "quarter": "2026Q3",
+  "errors": [],
+  "stats": {
+    "facts": {
+      "input_chars": 35520,
+      "usage": {
+        "input_tokens": 11036,
+        "output_tokens": 35630
+      },
+      "n": 64
+    },
+    "info": {
+      "input_chars": 29050,
+      "usage": {
+        "input_tokens": 7535,
+        "output_tokens": 17641,
+        "cache_read_input_tokens": 832
+      },
+      "n": 3
+    }
+  },
+  "semantic_review_required": false,
+  "pass": true
+}
+RESULT bilibili 2026Q3 {'slug': 'bilibili', 'quarter': '2026Q3', 'state': 'ok', 'attempt': 0}
+ ITEM 1 新品管线 'Pipeline Games：Ragnarok Online 3、Three Kingdoms: The Ravages of Time' ISSUES []
+ ITEM 2 新品管线 'Pipeline Games：MISTBOUND: Guild Wars Card Game、San Wang' ISSUES []
+ ITEM 3 分析 'San Guo: Mou Ding Tian Xia进入更稳定运营阶段、上年同期高基数，解释手游降幅收窄：同比-7%、环比+1%。' ISSUES []

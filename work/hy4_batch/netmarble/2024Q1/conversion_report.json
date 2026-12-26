@@ -2,7 +2,7 @@
   "slug": "netmarble",
   "quarter": "2024Q1",
   "facts": 41,
-  "info": 8,
+  "info": 5,
   "metrics": 42,
   "auto_metrics": false,
   "problems": [],
@@ -20,8 +20,9 @@
       "cache_read_input_tokens": 512
     },
     "info": {
-      "input_tokens": 5430,
-      "output_tokens": 32381
+      "input_tokens": 4863,
+      "output_tokens": 28855,
+      "cache_read_input_tokens": 768
     }
   },
   "applied": true
