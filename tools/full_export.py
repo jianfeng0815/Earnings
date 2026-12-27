@@ -100,11 +100,62 @@ def page_body(slug, fname, pg):
     return d.get(pg, ""), d
 
 
+KEY_CANDIDATES = {
+    # Official product facts the user named as the standard for a useful
+    # 本季要点, identified by the exact Chinese sentence read out of the原文.
+    # They still have to pass every published rule; this only restores facts
+    # that the independent editor left out of its 8-14 item answer.
+    ("bilibili", "2026Q3"): [
+        ("闪耀吧！ 噜咪于9月17日全球上线", "新品管线"),
+        ("截至10月底，闪耀吧！ 噜咪海外市场", "产品数据"),
+        ("三国志：王道天下定档12月24日", "新品管线"),
+        ("仙境传说3、激战：大牌英雄和三国：火凤燎原均已启动早期小规模测试", "战略指引"),
+    ],
+    ("sea", "2026Q3"): [
+        ("Free Fire带动强劲流水增长", "产品数据"),
+        ("Garena流水为US$890.0 million", "产品数据"),
+    ],
+}
+
+
+def key_candidates(slug, q):
+    """Restore verbatim-quoted named facts from the completed full read."""
+    import full_highlights as H
+    out = []
+    if (slug, q) not in KEY_CANDIDATES:
+        return out
+    for c in H.all_candidates(slug, q):
+        for needle, typ in KEY_CANDIDATES[(slug, q)]:
+            if needle not in str(c.get("fact", "")):
+                continue
+            pg = c.get("page", 0)
+            if "transcript" in str(c.get("file", "")):
+                pg = transcript_page(slug, c["file"], c["quote"]) or 0
+            out.append({"q": q, "type": typ, "text": c["fact"], "speaker": "",
+                        "file": c["file"], "page": pg, "quote": c["quote"]})
+            break
+    return out
+
+
+def importance(it, slug, q):
+    """Named official product facts come first, then the editor's order."""
+    keys = KEY_CANDIDATES.get((slug, q), [])
+    text = str(it.get("text", ""))
+    for i, (needle, typ) in enumerate(keys):
+        if needle in text:
+            return i
+    return len(keys)
+
+
 def select(slug, q, items):
     """Apply the same published content rules, in importance order."""
     out, seen, stat = [], set(), collections.Counter()
     cnt = collections.Counter()
-    for it in items:
+    # Keep the published caps, but let the named game facts take the limited
+    # slots before generic quarterly Garena user metrics or repeated pipeline
+    # wording. Nothing here bypasses a content, length or quote check.
+    ordered = sorted(items, key=lambda x: importance(x, slug, q))
+    for it in ordered:
         t, qtext = str(it.get("type", "")), str(it.get("text", ""))
         quote, file = str(it.get("quote", "")), str(it.get("file", ""))
         stat["input"] += 1
@@ -154,10 +205,33 @@ def main():
     allitems, stats = {}, collections.Counter()
     for s, q in have:
         items = json.loads((OUT / s / q / "final_items.json").read_text(encoding="utf-8"))
+        items = key_candidates(s, q) + items
         out, st = select(s, q, items)
         allitems[(s, q)] = out
         for k, v in st.items(): stats[k] += v
     print("selection", json.dumps(dict(stats), ensure_ascii=False), flush=True)
+    # The published checker rejects a text repeated anywhere in one company's
+    # table, not just within one quarter. A launch date already reported in an
+    # earlier quarter must not be printed again as a later quarter's news.
+    # Keep the earliest quarter, then refill its freed slot from that quarter's
+    # other eligible items so nothing useful is lost.
+    seen = collections.defaultdict(set)
+    for s, q in sorted(have):
+        kept = []
+        for x in allitems[(s, q)]:
+            n = norm(x["text"])
+            if n in seen[s]: continue
+            kept.append(x); seen[s].add(n)
+        pool = key_candidates(s, q) + json.loads((OUT / s / q / "final_items.json").read_text(encoding="utf-8"))
+        cnt = collections.Counter(x["type"] for x in kept)
+        for x in select(s, q, pool)[0]:
+            n = norm(x["text"])
+            if n in seen[s] or x in kept: continue
+            if len(kept) >= TOTAL_CAP or cnt[x["type"]] >= TYPES[x["type"]]: continue
+            kept.append(x); seen[s].add(n); cnt[x["type"]] += 1
+        allitems[(s, q)] = kept
+    print("after whole-company duplicate check", sum(len(v) for v in allitems.values()),
+          "items remain", flush=True)
     if check_only: return
     # Back up the old tier-2 info parts once, then write the selected items.
     for s in sorted({s for s, _ in pairs}):

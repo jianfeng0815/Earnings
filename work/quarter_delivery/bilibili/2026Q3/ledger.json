@@ -1,0 +1,584 @@
+{
+ "slug": "bilibili",
+ "quarter": "2026Q3",
+ "files": [
+  {
+   "code": "A",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "category": "earnings",
+   "chars": 32329,
+   "transcript": false
+  },
+  {
+   "code": "B",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "category": "presentation",
+   "chars": 41922,
+   "transcript": false
+  },
+  {
+   "code": "C",
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "category": "transcript",
+   "chars": 16190,
+   "transcript": true
+  }
+ ],
+ "n_files": 3,
+ "n_blocks": 38,
+ "n_chars": 89799,
+ "source_chars": 90441,
+ "codes": {
+  "A": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "document"
+  },
+  "A1": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 1
+  },
+  "A2": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 2
+  },
+  "A3": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 3
+  },
+  "A4": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 4
+  },
+  "A5": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 5
+  },
+  "A6": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 6
+  },
+  "A7": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 7
+  },
+  "A8": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 8
+  },
+  "A9": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 9
+  },
+  "A10": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 10
+  },
+  "A11": {
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "page": 11
+  },
+  "B": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "document"
+  },
+  "B1": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 1
+  },
+  "B2": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 2
+  },
+  "B3": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 3
+  },
+  "B4": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 4
+  },
+  "B5": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 5
+  },
+  "B6": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 6
+  },
+  "B7": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 7
+  },
+  "B8": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 8
+  },
+  "B9": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 9
+  },
+  "B10": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 10
+  },
+  "B11": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 11
+  },
+  "B12": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 12
+  },
+  "B13": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 13
+  },
+  "B14": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 14
+  },
+  "B15": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 15
+  },
+  "B16": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 16
+  },
+  "B17": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 17
+  },
+  "B18": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 18
+  },
+  "B19": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 19
+  },
+  "B20": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 20
+  },
+  "B21": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 21
+  },
+  "B22": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 22
+  },
+  "B23": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 23
+  },
+  "B24": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 24
+  },
+  "B25": {
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "page": 25
+  },
+  "C": {
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "kind": "lines"
+  },
+  "C.1": {
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "kind": "lines",
+   "page": 1
+  },
+  "C.2": {
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "kind": "lines",
+   "page": 4
+  }
+ },
+ "blocks": [
+  {
+   "code": "A1",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n          Bilibili Inc. Announces Third Quarter 2026 Financial Results\n\nSHANGHAI, China, November 24, 2026 -- Bilibili Inc. (“Bilibili” or the “Company”) (Nasdaq: BILI and\nHKEX: 9626), an iconic brand and a leading video community for young generations in China, today\nannounced its unaudited financial results for the third quarter ended September 30, 2026.\n\nThird Quarter 2026 Highlights:\n    •  Average daily active users (DAUs) were 123.5 million, representing an increase of 5% year over\n        year. Average daily time spent was 121 minutes, driving total user time spent up by 14% year\n       over year.\n    •   Total net revenues were RMB8.32 billion (US$1.24 billion), representing an increase of 8% year\n       over year. Advertising revenues, a key driver of total net revenues, were RMB3.09 billion\n       (US$460.4 million), representing an increase of 20% year over year.\n    •  Gross profit was RMB3.10 billion (US$462.8 million), representing an increase of 10% year over\n        year. Gross profit margin reached 37.3%, improving from 36.7% in the same period of 2025.\n    •  Net profit was RMB504.1 million (US$75.2 million), representing an increase of 7% year over\n        year.\n    •  Adjusted net profit1 was RMB828.2 million (US$123.5 million), representing an increase of 5%\n        year over year.\n\n“We drove healthy growth in the third quarter, with record community engagement alongside steady\nrevenue gains and improving profitability,” said Mr. Rui Chen, Chairman and Chief Executive Officer of\nBilibili. “DAUs climbed to nearly 124 million, monthly active users increased to 394 million, and average\ndaily time spent rose to 121 minutes, each surpassing its previous peak. High-quality content is at the heart\nof our momentum. It draws users to Bilibili, gives them reason to stay and fosters genuine connections\naround shared passions. We are using AI to amplify these strengths, helping creators make quality content\nmore easily and connecting it more efficiently with the users who value it most. While AI is reshaping\nmuch of the landscape, we believe that great content and vibrant communities remain the key to capturing\nusers’ intentional time and earning their long-term loyalty. In today’s crowded market, this is Bilibili’s\nirreplaceable edge.”\n\nMr. Sam Fan, Chief Financial Officer of Bilibili, said, “Our financial performance continued to improve in\nthe third quarter, with steady revenue growth and further margin expansion. Total net revenues grew 8%\nyear over year, with advertising revenues delivering 20% year-over-year growth despite a challenging\nmacro environment. Gross profit rose 10%, and gross margin improved to 37.3% from 36.7% a year ago,\nwhile operating  profit and net  profit grew 32% and 7% year over year, respectively. Continued\nimprovement in profitability gives us greater flexibility to invest for the long term while maintaining\nfinancial discipline. We are focused on advancing our AI capabilities across video understanding,\ndistribution and creation. We believe these investments will strengthen our foundation, sharpen our unique\nedge, and create value for our shareholders over time.”\n\nThird Quarter 2026 Financial Results\n\nTotal net revenues. Total net revenues were RMB8.32 billion (US$1.24 billion), representing an increase\nof 8% from the same period of 2025.\n\nAdvertising. Revenues from advertising were RMB3.09 billion (US$460.4 million), representing an\nincrease of 20% from the same period of 2025, mainly attributable to the Company’s improved advertising\nproduct offerings and enhanced advertising efficiency.\n",
+   "char_start": 0,
+   "char_end": 3595,
+   "page": 1
+  },
+  {
+   "code": "A2",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nValue-added services (VAS). Revenues from VAS were RMB3.15 billion (US$469.6 million), representing\nan increase of 4% from the same period of 2025, mainly attributable to increased revenues from premium\nmemberships and other value-added services.\n\nMobile games. Revenues from mobile games were RMB1.41 billion (US$210.7 million), representing a 7%\nyear-over-year decrease and a 1% quarter-over-quarter increase. The year-over-year decrease was primarily\nattributable to a high base in the prior period, with the pace of decline continuing to narrow as San Guo:\nMou Ding Tian Xia entered a more stable operating phase.\n\nIP derivatives and others. Revenues from IP derivatives and others were RMB670.1 million (US$100.0\nmillion), representing an increase of 15% from the same period of 2025, mainly attributable to increased\nrevenues from sales of IP derivatives and from offline events.\n\nCost of revenues. Cost of revenues was RMB5.21 billion (US$777.8 million), representing an increase of\n7% from the same period of 2025. Revenue-sharing costs, a key component of cost of revenues, were\nRMB3.11 billion (US$463.2 million), representing an increase of 2% from the same period of 2025.\n\nGross profit. Gross profit was RMB3.10 billion (US$462.8 million), representing an increase of 10% from\nthe same period of 2025, primarily driven by the growth in total net revenues, which outpaced the increase\nin cost of revenues, as the Company enhanced its monetization efficiency.\n\nTotal operating expenses. Total  operating expenses were RMB2.63  billion (US$392.9  million),\nrepresenting an increase of 7% from the same period of 2025.\n\nSales and marketing expenses. Sales and marketing expenses were RMB1.12 billion (US$166.4 million),\nrepresenting an increase of 6% from the same period of 2025.\n\nGeneral and administrative expenses. General and administrative expenses were RMB510.9 million\n(US$76.2 million), relatively flat compared with the same period of 2025.\n\nResearch and development expenses. Research and development expenses were RMB1.01  billion\n(US$150.3 million), representing an increase of 11% from the same period of 2025. The increase was\nprimarily due to higher expenses related to server depreciation.\n\nProfit from operations. Profit from operations was RMB468.7 million (US$69.9 million), representing an\nincrease of 32% year over year.\n\nAdjusted profit from operations1. Adjusted profit from operations was RMB807.4 million (US$120.4\nmillion), representing an increase of 17% from the same period of 2025.\n\nTotal other income, net. Total other income, net was RMB56.9 million (US$8.5 million), compared with\nRMB100.7 million in the same period of 2025.\n\nIncome tax expense/benefit. Income tax expense was RMB21.5 million (US$3.2 million), compared with\nincome tax benefit of RMB14.8 million in the same period of 2025.\n\nNet profit. Net profit was RMB504.1 million (US$75.2 million), representing an increase of 7% from the\nsame period of 2025.\n",
+   "char_start": 0,
+   "char_end": 2961,
+   "page": 2
+  },
+  {
+   "code": "A3",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nAdjusted net profit1. Adjusted net profit was RMB828.2 million (US$123.5 million), representing an\nincrease of 5% from the same period of 2025.\n\nBasic and diluted EPS and adjusted basic and diluted EPS1. Basic and diluted net profit per share were\nRMB1.22 (US$0.18) and RMB1.14 (US$0.17), respectively, compared with basic and diluted net profit per\nshare of RMB1.13 and RMB1.05, respectively, in the same period of 2025. Adjusted basic and diluted net\nprofit per share were RMB2.00 (US$0.30) and RMB1.85 (US$0.28), respectively, compared with\nRMB1.89 and RMB1.75, respectively, in the same period of 2025.\n\nCash and cash equivalents, time deposits and short-term investments. As of September 30, 2026, the\nCompany had cash and cash equivalents, time deposits and short-term investments of RMB25.71 billion\n(US$3.83 billion).\n\nRecent Developments\n\nIn September 2026, the Company completed an offering of US$500 million in aggregate principal amount\nof zero-interest convertible senior notes due 2031 (the “Notes”). The Company used approximately US$100\nmillion of the offering proceeds to concurrently repurchase 6,795,540 Class Z ordinary shares (each\nrepresented by one ADS) (the “Concurrent Repurchase”), leaving approximately US$400 million in gross\nproceeds before offering costs.\n\nIn addition, the Company entered into an agreement with subsidiaries of Tencent Holdings Limited for the\nsubscription of an additional US$200 million in aggregate principal amount of the Notes (the “Tencent\nNotes Subscription”) and a concurrent repurchase of US$200 million of its Class Z ordinary shares (the\n“Concurrent Tencent Repurchase”). The  Tencent Notes  Subscription and  Concurrent  Tencent\nRepurchase were approved by the Company’s disinterested shareholders on October 28, 2026, and were\ncompleted on November 5, 2026.\n\nThe Concurrent Repurchase and the Concurrent Tencent Repurchase were made pursuant to the Company’s\nspecial share repurchase program (the “Special Share Repurchase Program”), which is separate from the\nCompany’s two-year US$300 million share repurchase program approved by the Board of Directors in June\n2026 (the “2026 Program”). Under the Special Share Repurchase Program, the Company repurchased a\ntotal of 20,386,630 Class Z ordinary shares for an aggregate amount of US$300 million. All of these shares\nwere cancelled as of the date of this announcement, reducing the Company’s total number of issued shares\nby approximately 4.9% from the level immediately prior to the repurchases under the Special Share\nRepurchase Program.\n\nPursuant to the 2026 Program, a total of 2.9 million of the Company’s listed securities have been purchased\nfor a total cost of approximately US$49.2 million as of the date of this announcement, with the remaining\namount under the 2026 Program being approximately US$250.8 million.\n\n\n1\n  Adjusted net profit, adjusted net profit margin, adjusted profit from operations and adjusted basic and diluted EPS are non-GAAP financial measures. For more information on\n\nnon-GAAP financial measures, please see the section “Use of Non-GAAP Financial Measures” and the table captioned “Unaudited Reconciliations of GAAP and Non-GAAP\n\nResults.”\n\nConference Call\n\nThe Company’s management will host an earnings conference call at 7:00 AM U.S. Eastern Time on\nNovember 24, 2026 (8:00 PM Beijing/Hong Kong Time on November 24, 2026). Details for the conference\ncall are as follows:\n",
+   "char_start": 0,
+   "char_end": 3421,
+   "page": 3
+  },
+  {
+   "code": "A4",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nEvent Title:     Bilibili Inc. Third Quarter 2026 Earnings Conference Call\nRegistration Link: https://register-conf.media-server.com/register/BI27ce5f5fef174b038984488b2fa4a5ef\n\nAll participants must use the link provided above to complete the online registration process in advance of\nthe conference call. Upon registering, each participant will receive a set of participant dial-in numbers and\na personal PIN, which will be used to join the conference call.\n\nAdditionally, a live webcast of the conference call will be available on the Company’s investor relations\nwebsite at http://ir.bilibili.com, and a replay of the webcast will be available following the session.\n\nAbout Bilibili Inc.\n\nBilibili is an iconic brand and a leading video community with a mission to enrich the everyday lives of\nyoung generations in China. Bilibili offers a wide array of video-based content with “All the Videos You\nLike” as its value proposition. Bilibili builds its community around aspiring users, high-quality content,\ntalented content creators and the strong emotional bonds among them. Bilibili pioneered the “bullet chatting”\nfeature, a live comment function that has transformed users’ viewing experience by displaying the thoughts\nand feelings of audience members viewing the same video. The Company has now become the welcoming\nhome of diverse interests among young generations in China and a frontier for promoting Chinese culture\naround the world.\n\nFor more information, please visit: http://ir.bilibili.com.\n\nUse of Non-GAAP Financial Measures\n\nThe Company uses non-GAAP financial measures such as adjusted profit from operations, adjusted net\nprofit, adjusted net profit margin, adjusted net profit per share and per ADS, basic and diluted and adjusted\nnet profit attributable to Bilibili Inc.’s shareholders in evaluating its operating results and for financial and\noperational decision-making purposes. The Company believes that the non-GAAP financial measures help\nidentify underlying trends in its business by excluding the impact of share-based compensation expenses,\namortization expense related to intangible assets acquired through business acquisitions, income tax related\nto intangible assets acquired through business acquisitions, gain/loss on fair value change in investments in\npublicly traded companies and loss on repurchase of convertible senior notes. The Company calculates\nadjusted net profit margin by dividing the adjusted net profit by revenue for the same period. The Company\nbelieves that the non-GAAP financial measures provide useful information about the Company’s results of\noperations, enhance the overall understanding of the Company’s past performance and future prospects and\nallow for greater visibility with respect to key metrics used by the Company’s management in its financial\nand operational decision-making.\n\nThe non-GAAP financial measures are not defined under U.S. GAAP and are not presented in accordance\nwith U.S. GAAP and therefore, may not be comparable to similar measures presented by other companies.\nThe non-GAAP financial measures have limitations as analytical tools, and when assessing the Company’s\noperating performance, cash flows or liquidity, investors should not consider them in isolation, or as a\nsubstitute for net profit, cash flows provided by operating activities or other consolidated statements of\noperations and cash flows data prepared in accordance with U.S. GAAP.\n\nThe Company mitigates these limitations by reconciling the non-GAAP financial measures to the most\ncomparable U.S. GAAP performance measures, all of which should be considered when evaluating the\nCompany’s performance.\n",
+   "char_start": 0,
+   "char_end": 3659,
+   "page": 4
+  },
+  {
+   "code": "A5",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nFor more information on the non-GAAP financial measures, please see the table captioned “Unaudited\nReconciliations of GAAP and Non-GAAP Results.”\n\nExchange Rate Information\n\nThis announcement contains translations of certain RMB amounts into U.S. dollars (“US$”) at specified\nrates solely for the convenience of the reader. Unless otherwise stated, all translations from RMB to\nUS$ were made at the rate of RMB6.7045 to US$1.00, the exchange rate on September 30, 2026 set forth\nin the H.10 statistical release of the Federal Reserve Board. The Company makes no representation that the\nRMB or US$ amounts referred to could be converted into US$ or RMB, as the case may be, at any particular\nrate or at all.\n\nSafe Harbor Statement\n\nThis announcement contains forward-looking statements. These statements are made under the “safe harbor”\nprovisions of the U.S. Private Securities Litigation Reform Act of 1995. These forward-looking statements\ncan be identified by terminology such as “will,” “expects,” “anticipates,” “aims,” “future,” “intends,”\n“plans,” “believes,” “estimates,” “confident,” “potential,” “continue,” or other similar expressions. Among\nother things, outlook and quotations from management in this announcement, as well as Bilibili’s strategic\nand operational plans, contain forward-looking statements. Bilibili may also make written or oral forward-\nlooking statements in its periodic reports to the U.S. Securities and Exchange Commission (the “SEC”), in\nits interim and annual reports to shareholders, in announcements, circulars or other publications made on\nthe website of The Stock Exchange of Hong Kong Limited (the “Hong Kong Stock Exchange”), in press\nreleases and other written materials and in oral statements made by its officers, directors or employees to\nthird parties. Statements that are not historical facts, including but not limited to statements about Bilibili’s\nbeliefs and expectations, are forward-looking statements. Forward-looking statements involve inherent\nrisks and uncertainties. A number of factors could cause actual results to differ materially from those\ncontained in any forward-looking statement, including but not limited to the following: results of operations,\nfinancial condition, and stock price; Bilibili’s strategies; Bilibili’s future business development, financial\ncondition and results of operations; Bilibili’s ability to retain and increase the number of users, members\nand advertising customers, provide quality content, products and services, and expand its product and\nservice offerings; competition in the online entertainment industry; Bilibili’s ability to maintain its culture\nand brand image within its addressable user communities; Bilibili’s ability to manage its costs and expenses;\nPRC governmental policies and regulations relating to the online entertainment industry, general economic\nand business conditions globally and in China and assumptions underlying or related to any of the foregoing.\nFurther information regarding these and other risks is included in the Company’s filings with the SEC and\nthe Hong Kong Stock Exchange. All information provided in this announcement and in the attachments is\nas of the date of the announcement, and the Company undertakes no duty to update such information, except\nas required under applicable law.\n",
+   "char_start": 0,
+   "char_end": 3324,
+   "page": 5
+  },
+  {
+   "code": "A6",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nFor investor and media inquiries, please contact:\n\nIn China:\n\nBilibili Inc.\nJuliet Yang\nTel: +86-21-2509-9255 Ext. 8523\nEmail: ir@bilibili.com\n\nPiacente Financial Communications\nHelen Wu\nTel: +86-10-6508-0677\nEmail: bilibili@tpg-ir.com\n\nIn the United States:\n\nPiacente Financial Communications\nBrandi Piacente\nTel: +1-212-481-2050\nEmail: bilibili@tpg-ir.com\n",
+   "char_start": 0,
+   "char_end": 359,
+   "page": 6
+  },
+  {
+   "code": "A7",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n                                      BILIBILI INC.\n                    Unaudited Condensed Consolidated Statements of Operations\n                        (All amounts in thousands, except for share and per share data)\n\n                                               For the Three Months Ended        For the Nine Months Ended\n                                           September      June      September    September     September\n                                                         30,            30,            30,             30,              30,\n                                               2025         2026         2026         2025          2026\n                              RMB     RMB     RMB      RMB      RMB\n\nNet revenues:\n  Value-added services (VAS)                        3,022,526     2,967,415     3,148,206       8,666,462       9,028,106\n  Advertising                                       2,569,930     3,130,759     3,086,676       7,016,453       8,806,223\n  Mobile games                                     1,510,739     1,391,902     1,412,448       4,854,227       4,326,902\n  IP derivatives and others                            582,266       449,847       670,133       1,489,257       1,568,190\nTotal net revenues                                  7,685,461     7,939,923     8,317,463      22,026,399     23,729,421\nCost of revenues                                    (4,867,533)    (4,984,967)    (5,214,489)    (13,993,527)    (14,898,251)\nGross profit                                        2,817,928     2,954,956     3,102,974       8,032,872       8,831,170\n\nOperating expenses:\n  Sales and marketing expenses                      (1,050,774)    (1,062,592)    (1,115,686)      (3,265,938)     (3,330,989)\n  General and administrative expenses                 (508,669)     (510,848)     (510,856)      (1,533,938)     (1,554,371)\n  Research and development expenses                 (904,537)    (1,008,646)    (1,007,714)      (2,612,428)     (2,937,467)\nTotal operating expenses                            (2,463,980)    (2,582,086)    (2,634,256)      (7,412,304)     (7,822,827)\nProfit from operations                               353,948       372,870       468,718        620,568       1,008,343\n\nOther income/(expense):\n  Investment (loss)/income, net (including\n                                                        (70,336)       (74,102)        25,495       (189,414)         15,944   impairments)\n   Interest income                                    122,526       100,895       113,308        318,338        322,035\n   Interest expense                                      (42,135)       (37,549)       (39,290)       (110,212)       (116,176)\n  Exchange losses                                      (21,683)       (89,671)       (57,423)         (45,052)       (221,649)\n  Debt extinguishment loss               —     —     —               (2)      —\n  Others, net                                        112,321        99,050        14,761        105,966        109,848\nTotal other income/(expense), net                     100,693        (1,377)        56,851         79,624        110,002\nProfit before income tax                             454,641       371,493       525,569        700,192       1,118,345\nIncome tax benefit/(expense)                            14,760       (32,417)       (21,502)         (23,185)        (73,207)\nNet profit                                          469,401       339,076       504,067        677,007       1,045,138\nNet loss attributable to noncontrolling interests              829         4,653         4,458           3,123         16,895\nNet profit attributable to Bilibili Inc.’s\n  shareholders                                     470,230       343,729       508,525        680,130       1,062,033\nNet profit per share, basic                                  1.13          0.82          1.22            1.62            2.54\nNet profit per ADS, basic                                   1.13          0.82          1.22            1.62            2.54\nNet profit per share, diluted                                 1.05          0.78          1.14            1.58            2.39\nNet profit per ADS, diluted                                 1.05          0.78          1.14            1.58            2.39\nWeighted average number of ordinary shares, basic   417,467,814   418,461,204   415,464,205     418,989,673    417,779,620\nWeighted average number of ADS, basic             417,467,814   418,461,204   415,464,205     418,989,673    417,779,620\nWeighted average number of ordinary shares,         454,956,127   453,578,335   455,505,308     439,461,086    456,190,571\n   diluted\nWeighted average number of ADS, diluted           454,956,127   453,578,335   455,505,308     439,461,086    456,190,571\n\n                The accompanying notes are an integral part of this press release.\n",
+   "char_start": 0,
+   "char_end": 4887,
+   "page": 7
+  },
+  {
+   "code": "A8",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n                              BILIBILI INC.\n                     Notes to Unaudited Financial Information\n              (All amounts in thousands, except for share and per share data)\n\n                                        For the Three Months            For the Nine Months\n                                            Ended                       Ended\n                                  September     June     September   September   September\n                                              30,           30,           30,            30,            30,\n                                      2025        2026        2026         2025         2026\n                        RMB     RMB     RMB     RMB     RMB\n\nShare-based compensation expenses\n included in:\n  Cost of revenues                        27,418      28,078        29,729        77,728        87,214\n  Sales and marketing expenses            19,277      22,122        22,894        55,494        68,844\n  General and administrative expenses     141,341     135,717       139,919       423,003       431,450\n  Research and development expenses      109,225      96,771       105,572       316,648       309,707\nTotal                                  297,261     282,688       298,114       872,873       897,215\n",
+   "char_start": 0,
+   "char_end": 1271,
+   "page": 8
+  },
+  {
+   "code": "A9",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n                                 BILIBILI INC.\n                    Unaudited Condensed Consolidated Balance Sheets\n                  (All amounts in thousands, except for share and per share data)\n\n                                                           As of               As of\n                                                          December 31,         September 30,\n                                                                  2025                 2026\n                                          RMB           RMB\n\nAssets\nCurrent assets:\n  Cash and cash equivalents                                               12,183,538               6,754,445\n  Time deposits                                                            5,522,327               7,978,501\n  Restricted cash                                                            50,800         —\n  Accounts receivable, net                                                   1,268,219               1,733,248\n  Prepayments and other current assets                                       2,077,999               2,846,860\n  Short-term investments                                                    6,447,197             10,977,596\n  Total current assets                                                    27,550,080             30,290,650\nNon-current assets:\n  Property and equipment, net                                               695,105               1,960,518\n  Production cost, net                                                       1,599,896               1,341,438\n  Intangible assets, net                                                      3,109,603               2,633,903\n  Goodwill                                                                2,818,125               2,818,125\n  Long-term investments, net                                                4,761,653               4,657,537\n  Other long-term assets                                                    633,301               1,402,587\n  Total non-current assets                                                13,617,683             14,814,108\nTotal assets                                                              41,167,763             45,104,758\nLiabilities\nCurrent liabilities:\n  Accounts payable                                                         5,497,415               5,811,249\n  Salary and welfare payables                                               1,710,322               1,619,634\n  Taxes payable                                                           405,887                343,557\n  Short-term loans and current portion of long-term debts                       4,860,846               4,877,509\n  Deferred revenue                                                         4,661,863               4,935,913\n  Accrued liabilities and other payables                                       3,190,679               3,232,571\n  Total current liabilities                                                 20,327,012             20,820,433\nNon-current liabilities:\n  Long-term debts                                                          4,775,871               9,237,774\n  Other long-term liabilities                                                 516,317                511,876\n  Total non-current liabilities                                              5,292,188               9,749,650\nTotal liabilities                                                           25,619,200             30,570,083\n\nTotal Bilibili Inc.’s shareholders’ equity                                     15,573,282             14,575,137\nNoncontrolling interests                                                         (24,719)                 (40,462)\nTotal shareholders’ equity                                                15,548,563             14,534,675\n\nTotal liabilities and shareholders’ equity                                   41,167,763             45,104,758\n",
+   "char_start": 0,
+   "char_end": 3913,
+   "page": 9
+  },
+  {
+   "code": "A10",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n                                        BILIBILI INC.\n                       Unaudited Reconciliations of GAAP and Non-GAAP Results\n                          (All amounts in thousands, except for share and per share data)\n\n                                                    For the Three Months Ended             For the Nine Months Ended\n                                             September        June        September      September      September\n                                                            30,               30,               30,               30,               30,\n                                                 2025           2026           2026           2025           2026\n                               RMB       RMB       RMB       RMB       RMB\n\nProfit from operations                                353,948         372,870         468,718         620,568        1,008,343\nAdd:\nShare-based compensation expenses                     297,261         282,688         298,114         872,873         897,215\nAmortization expense related to\n  intangible assets acquired through\n  business acquisitions                                  36,657           40,687           40,567         110,041         121,941\nAdjusted profit from operations                       687,866         696,245         807,399        1,603,482        2,027,499\n\nNet profit                                            469,401         339,076         504,067         677,007        1,045,138\nAdd:\nShare-based compensation expenses                     297,261         282,688         298,114         872,873         897,215\nAmortization expense related to intangible assets\n  acquired through business acquisitions                   36,657           40,687           40,567         110,041         121,941\nIncome tax related to intangible assets\n  acquired through business acquisitions                    (4,131)           (1,731)           (1,731)          (12,403)           (5,193)\n(Gain)/Loss on fair value change in\n  investments in publicly traded                          (12,894)           42,907          (12,847)           61,616           58,126\n  companies\nLoss on repurchase of convertible senior          —       —       —              2       —\n  notes\nAdjusted net profit                                   786,294         703,627         828,170        1,709,136        2,117,227\n\nNet profit margin                                6.1%         4.3%         6.1%         3.1%         4.4%\nAdjusted net profit margin                        10.2%         8.9%         10.0%         7.8%         8.9%\n\nNet loss attributable to noncontrolling\n   interests                                            829            4,653            4,458            3,123           16,895\nAdjusted net profit attributable to Bilibili\n   Inc.’s shareholders                                 787,123         708,280         832,628        1,712,259        2,134,122\n",
+   "char_start": 0,
+   "char_end": 2957,
+   "page": 10
+  },
+  {
+   "code": "A11",
+   "file": "2026Q3_earnings_哔哩哔哩_Q3_2026_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n                                 BILIBILI INC.\n          Unaudited Reconciliations of GAAP and Non-GAAP Results (Continued)\n                  (All amounts in thousands, except for share and per share data)\n\n                                                   For the Three Months Ended            For the Nine Months Ended\n                                             September        June       September     September      September\n                                                            30,              30,              30,              30,               30,\n                                                 2025           2026          2026           2025           2026\n                               RMB      RMB      RMB      RMB       RMB\n\nAdjusted net profit per share, basic                             1.89            1.69            2.00             4.09             5.11\nAdjusted net profit per ADS, basic                              1.89            1.69            2.00             4.09             5.11\nAdjusted net profit per share, diluted                            1.75            1.58            1.85             3.92             4.74\nAdjusted net profit per ADS, diluted                            1.75            1.58            1.85             3.92             4.74\nWeighted average number of ordinary shares, basic       417,467,814     418,461,204     415,464,205      418,989,673      417,779,620\nWeighted average number of ADS, basic                417,467,814     418,461,204     415,464,205      418,989,673      417,779,620\nWeighted average number of ordinary shares, diluted     454,956,127     453,578,335     455,505,308      439,461,086      456,190,571\nWeighted average number of ADS, diluted              454,956,127     453,578,335     455,505,308      439,461,086      456,190,571",
+   "char_start": 0,
+   "char_end": 1826,
+   "page": 11
+  },
+  {
+   "code": "B1",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\nInvestor\nPresentation\nNov 2026\n",
+   "char_start": 0,
+   "char_end": 32,
+   "page": 1
+  },
+  {
+   "code": "B2",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n           Safe Harbor Statement\n\n\nThis announcement contains forward-looking statements. These statements are made under the “safe harbor” provisions of the U.S. Private\nSecurities Litigation Reform Act of 1995. These forward-looking statements can be  identified by terminology such as  “will,” “expects,”\n“anticipates,” “aims,” “future,” “intends,” “plans,” “believes,” “estimates,” “confident,” “potential,” “continue,” or other similar expressions. Among\nother things, outlook and quotations from management in this announcement, as well as Bilibili’s strategic and operational plans, contain\nforward-looking statements. Bilibili may also make written or oral forward-looking statements in its periodic reports to the U.S. Securities and\nExchange Commission (the “SEC”), in its interim and annual reports to shareholders, in announcements, circulars or other publications made on\nthe website of The Stock Exchange of Hong Kong Limited (the “Hong Kong Stock Exchange”), in press releases and other written materials and\nin oral statements made by its officers, directors or employees to third parties. Statements that are not historical facts, including but not limited to\nstatements about  Bilibili’s beliefs and expectations, are forward-looking statements. Forward-looking statements involve inherent risks and\nuncertainties. A number of factors could cause actual results to differ materially from those contained in any forward-looking statement, including\nbut not limited to the following: results of operations, financial condition, and stock price; Bilibili’s strategies; Bilibili’s future business development,\nfinancial condition and results of operations; Bilibili’s ability to retain and increase the number of users, members and advertising customers,\nprovide quality content, products and services, and expand its product and service offerings; competition in the online entertainment industry;\nBilibili’s ability to maintain its culture and brand image within its addressable user communities; Bilibili’s ability to manage its costs and expenses;\nPRC governmental policies and regulations relating to the online entertainment industry, general economic and business conditions globally and\nin China and assumptions underlying or related to any of the foregoing. Further information regarding these and other risks is included in the\nCompany’s filings with the SEC and the Hong Kong Stock Exchange. All information provided in this announcement and in the attachments is as\nof the date of the announcement, and the Company undertakes no duty to update such information, except as required under applicable law.\n\n\n\n\n                                                                                                                                       2\n",
+   "char_start": 0,
+   "char_end": 2771,
+   "page": 2
+  },
+  {
+   "code": "B3",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n       An Iconic Brand and a Leading Video Community for Young Generations\n\n      124mn                   121mins\n                                                            (1) (2)                                                                                                                                                                      (1) (4)             DAUs                                                Avg. daily time spent\n\n      394mn                  35mn+\n                                                            (1) (2)                                                                                                                                                    (1) (3)            MAUs                                       MPUs\n\n\n\n\n\nNotes:\n(1)  In 26Q3\n(2)  Active users are counted as the sum of active users on our mobile apps and on PC during a given period. Active users on mobile apps refer to total number of mobile devices (including smart TV and other smart devices) that have launched our mobile apps\n     during a given period. Active users on PC refer to the sum of valid logged-in users who visit our website at www.bilibili.com on PC and who engage in PC application during a given period, after eliminating duplicates\n(3)  Paying users refer to users who make payments for various products and services on our platform, including purchases in mobile games offered on our platform and payments for VAS (excluding purchases on our e-commerce platform). A user who makes\n    payments across different products and services offered on our platform using the same registered account is counted as one paying user and we add the number of paying users of Maoer and the number of paying users of smart TVs towards our total paying\n     users without eliminating duplicates. Average monthly paying users is calculated by dividing the sum of monthly paying users during the specified period by the number of months in the specified period\n(4)  Average daily time spent per active user on our mobile apps is calculated by dividing the total time spent on our mobile apps (including smart TV and other smart devices) during the specified period (excluding time spent on Bilibili operating games, Bilibili Comic\n    and Maoer) by the average number of active users per day during such period, further divided by the number of days during the specified period                                                           3\n",
+   "char_start": 0,
+   "char_end": 2453,
+   "page": 3
+  },
+  {
+   "code": "B4",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\nOperational Highlights: Strong Growth of DAUs and Daily Time Spent\n\n DAUs                                                     Average Daily Time Spent Per User\n  (mn)                                                                            (mins)\n                               5%\n                                          YOY                                    8%\n                                                                                              YOY\n\n                                                     124\n                                           117                                                                           121\n                                                                                                               112                             107\n                 103                                                                           106\n                                                                                   100\n                                                                       96\n      90\n\n\n\n\n\n    22Q3       23Q3       24Q3       25Q3       26Q3            22Q3       23Q3       24Q3       25Q3       26Q3\n\n                                                                                                                                   4\n",
+   "char_start": 0,
+   "char_end": 1317,
+   "page": 4
+  },
+  {
+   "code": "B5",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n            Financial Highlights: Improving Margins and Profits\n\n      Gross Profit                                              Net Profit (1)\n      (RMB mn)                                                       (Non-GAAP; RMB mn)\n      GPM                                          NPM (1)\n\n         36.7%      37.0%      37.1%      37.2%      37.3%             10.2%      10.6%       7.8%       8.9%       10.0%\n\n                                        10%                                                                               5%                                                YOY                                                                                                       YOY\n\n                                                                                      878                       3,081                                 3,103                                                 2,955                                                                       828          2,818                     2,773                                      786\n                                                                                                            704\n\n                                                                                                 585\n\n\n\n\n\n        25Q3       25Q4       26Q1       26Q2       26Q3             25Q3      25Q4      26Q1      26Q2      26Q3\nNote:\n(1)  Excluding share-based compensation expenses, amortization expense related to intangible assets acquired through business acquisitions, income tax related to intangible assets acquired through business acquisitions, gain/loss on fair value    5\n    change in investments in publicly traded companies, and gain/loss on repurchase of convertible senior notes\n",
+   "char_start": 0,
+   "char_end": 1765,
+   "page": 5
+  },
+  {
+   "code": "B6",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n              Golden Opportunity from Videolization\n            Video becomes fundamental to information, entertainment and communication\n\n\n                  Massive Video-Based Industry(1)                             More Time Spent(2), More Spending(3)\n\n                            (RMB bn)                                                         (Hours per day)                       (RMB)\n\n          Infrastructure\n                                               2,940            AI, 5G, and various                                                                                             5,076\n         video production tools                                           +27%    5.7\n\n                                     2.4x                                    4.5                             2.5x\n           Supply\n\n       More diversified content,\n     more video content creators        1,242                                                                                                    2,047\n\n         Demand\n\n           Rising demand and\n            spending power\n          for video-based content\n                         2023         2030E                2023     2030E          2023     2030E\n\n\n\nNotes:\n(1)  According to iResearch, industry related to video content on video-centric platforms and non-video-centric platforms as well as mobile games. Non-video-centric, e-commerce, browser, and other kinds of platforms include social media, instant messaging\n(2)  According to iResearch, the average daily time spent on video-based content by China mobile internet users among Gen Z+ (people born in 1985-2009) population                                             6\n(3)  According to iResearch, the per capita spending of Gen Z+ internet users in the video-based market\n",
+   "char_start": 0,
+   "char_end": 1791,
+   "page": 6
+  },
+  {
+   "code": "B7",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n              Our Unparalleled Leadership in Gen Z+\n                   The golden cohort and future of the video-based industry\n\n\n          Unparalleled leadership in China’s young generation                 High-quality user base with strong consumer buying power\n\n\n                                                                                                                                                           of our users are female with higher\n                                                                                                                                                              interest in commercial contents(1)                           50%\n\n\n\n                                                                                                                                                           of our users live in tier-1 or 2 cities\n                                                                                                                                                                     in China with higher demand for           7 out of every 10 Gen Z+ (1985-2009) population in China are Bilibili\n                                                                                                                                                        better quality of life(1)               users(1)                      54%\n\n\n                      Average age of our active user base(2)  26.2                                                                                                                                                           of our DAUs viewed video and live\n                                                                                                              commerce related content(2)                            47%\n                         Average age of our new users(2)  22.6\n\n\n\n\n\nNotes:\n(1)  As of Aug 2026, according to Quest Mobile\n(2)  In 26Q3                                                                                                                                 7\n",
+   "char_start": 0,
+   "char_end": 2074,
+   "page": 7
+  },
+  {
+   "code": "B8",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                     The        Story\n\n\n\n                                                             User-centric with\n                                                  massive opportunities\n                                           Commercialization\n\n\n\n                                                                           Highly engaged,Ever-growing ecosystem                          Users\n                                                                                  interactive and stickycentered around PUGV                           Aspiring and\n                                                               fast growing\n                    Content                Community\n\n\n\n\n\n                                                                                                                                       8\n",
+   "char_start": 0,
+   "char_end": 836,
+   "page": 8
+  },
+  {
+   "code": "B9",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                       Content   Community   Commercialization\n\n\n\n                                          Home                                     Fitness                                                        decor\n\n\n                                                                  Food                Fashion\n\n\n                                          Know-\n                                                ledge\n   Baby &                   Music                            Tech                 Animals\n   maternity\n                                                Multi Categories for Constantly\n                      Enter-                                                Handi-\n                   tainment                                                         crafts                                       Expanding Content Interests Auto-                                                                                       Farming\nmobile                              Anime      Games\n\n\n\n                    Auto\n                     remix         ACG                      Painting     Sports                                                                                      Travel       21    26\n                                                                            2018             2026\n                                                                             Average user age                        Pan-Entertainment\n                      Pan-Knowledge                                                                                                    Infor-                  Daily life                                                                             mation\n\n                         Lifestyle + Consumption\n\n\n\n                                                                                                                                 9\n",
+   "char_start": 0,
+   "char_end": 1992,
+   "page": 9
+  },
+  {
+   "code": "B10",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                                   Content   Community   Commercialization\n             Young and Flourishing Creator Ecosystem\n\n                   ~44%                          +25%\n                         content creators aged under 24(1)                           content creators’ average income(2)\n\n\n       Content creators’ growth map (3)                                              ~20%\n                                                                                         YOY\n                                                    ~20%\n                                                                 YOY\n                                20%+\n                                       YOY\n           25%+                                                                                                                                          creators with              YOY\n                                                                                                                             over 1mn followers\n                                                                                                   creators with\n                                                                                        over 100k followers\n                                                            creators with                                                         Sophisticated\n                                                    over 10k followers                      creators with                                                              Thriving\n                 over 1k followers                                                        Rising\n\n                   Emerging\n     Supporting mechanism       Up 100          Encouraging community     AI-enabled algorithm      Editing tools and tutoring\n\nNotes:\n(1)  In 2025, content creators aged 18-23\n(2) YOY growth in 26Q3                                                                                                                          10\n(3)  Growth as of Sep 30, 2026 compared to Sep 30, 2025\n",
+   "char_start": 0,
+   "char_end": 2183,
+   "page": 10
+  },
+  {
+   "code": "B11",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                                  Content   Community   Commercialization\n                 Highly Engaged and Sticky Community\n                     with a Strong Sense of Belonging\n\n             One Click Triple-Function Combo\n\n\n\n                             Coin-       Add to             Bullet-chat   Commentary    Share       Following        Virtual        Fan       Moment                 Like\n                              casting       Favorite                                                                               Gifting      Charging\n\n                                                          12-month retention rate(2)                              ~80%\n                19.8bn\n                  monthly interactions(1)         100%\n                                                         80%\n\n                                                         60%\n\n                                                         40%\n\n                                                         20%             307mn\n                             official members(2)            0%\n                                                                         0              3              6              9             12\n                                                                                                                                  Oct-24          Nov-24         Dec-24          Jan-25          Feb-25         Mar-25\n                                                                                                                                  Apr-25         May-25         Jun-25           Jul-25          Aug-25         Sep-25\n\n\nNotes:\n(1)  In 26Q3; Interactive features such as bullet chats, comments, likes, Bilibili moment posts and virtual gifting, etc.                                                                          11\n(2)  As of Sep 30, 2026; To become an official member, user needs to take and pass a community entrance exam consisting of 100 questions covering community etiquette and various topics\n",
+   "char_start": 0,
+   "char_end": 2149,
+   "page": 11
+  },
+  {
+   "code": "B12",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                 Content   Community   Commercialization\n Commercialization Comes Naturally Around Users’ Interests\n\nUsers’ diverse, expanding interests                      Desired content and services fulfilling needs\n\n\n\n                                       Create significant\n                                           potential for monetization\n\n                                                                                 Advertising        VAS\n\n                                  AI-enabled\n                                    algorithms\n\n                                                                             Mobile         IP Derivatives\n                                                          Games        and Others\n                                         Better understand users’\n                                   consumption needs and\n                                            preferences\n\n\n\n\n                                                                                                                           12\n",
+   "char_start": 0,
+   "char_end": 1161,
+   "page": 12
+  },
+  {
+   "code": "B13",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                    Content   Community   Commercialization\nAdvertising: Bilibili is Becoming a Go-To Platform for Advertisers\n\n\n\n\n\n      N-reach brand ads                   Customized and innovative            Performance-based ads\n                                                        native ads                    with sales conversion add-on\n\n                                                                                                                             13\n",
+   "char_start": 0,
+   "char_end": 590,
+   "page": 13
+  },
+  {
+   "code": "B14",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                            Content   Community   Commercialization\nAdvertising Revenues: Robust Growth with Great Potential\n\n\n                                                         20%\n                                                                         YOY\n(RMB mn)\n\n                                                                   3,131                                                                                       3,087                             3,042\n\n         2,570                                  2,589\n\n\n\n\n\n        25Q3            25Q4            26Q1            26Q2            26Q3\n\n\n                                                                                                                        14\n",
+   "char_start": 0,
+   "char_end": 833,
+   "page": 14
+  },
+  {
+   "code": "B15",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                                   Content   Community   Commercialization\n        Value-Added Services: Multi-Faceted Commercialization\n\n\n\n                                                                  Premium membership (1)\n                                       24.7mn\n\n\n\n\n                                                                  Fan charging income (2)\n                                    40%+\n\n\n\n\n            Live broadcasting        Premium membership           Fan charging\n          Natural extension of our      Enjoy exclusive or advanced    Support content creators and\n          diversified content platform         high quality content     access to exclusive PUGV content\nNote：\n(1)  As of Sep 30, 2026                                                                                                                            15\n(2) YOY growth in 26Q3\n",
+   "char_start": 0,
+   "char_end": 990,
+   "page": 15
+  },
+  {
+   "code": "B16",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                            Content   Community   Commercialization\n  Value-Added Services Revenues with Steady Growth\n\n\n                                                     4%\n                                                                        YOY(RMB mn)\n\n                            3,262                                                                                      3,148\n         3,023                                                                   2,967                                                2,912\n\n\n\n\n\n       25Q3            25Q4            26Q1            26Q2            26Q3\n\n\n                                                                                                                       16\n",
+   "char_start": 0,
+   "char_end": 829,
+   "page": 16
+  },
+  {
+   "code": "B17",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                                  Content   Community   Commercialization\n                Top Game Content Community with\n             Strong Operation and Distribution Capabilities\n\n               Exclusively licensed games                                                                                   Jointly operated games\n\n\n\n\n                                                       Game-related content is the\n                                                    Most popular PUGV genre\n                                              Most popular live broadcasting genre(1)(2)\n                           Go-to video community\n                                       for gamers\n\n                                                     DAUs                           40%\n                                                      viewed game-related PUGVs\n                                                                  or live broadcasting(1)\n\n\n\n\n\n                 Proven long life cycle                                                                                 Strong distribution capabilities\n                  IP operation capabilities                                                                        coupled with growing advertising capabilities\nNotes:\n(1)  In 26Q3                                                                                                                                  17\n(2)  In terms of video or live broadcasting watch time on Bilibili\n",
+   "char_start": 0,
+   "char_end": 1591,
+   "page": 17
+  },
+  {
+   "code": "B18",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                                                                                                                                         Content   Community   Commercialization\nExpanding into Diverse Game Genres, Building Differentiated Evergreen Titles\n\n                 Exclusively Licensed Games                                        Self-developed Games\n\n\n                                                          Azur Lane\n\n\n\n                                                              Fate / Grand Order\n\n\n                                                      NCard                                               Escape from\n                                                                                              Duckov\nSan Guo: Mou Ding Tian Xia (San Mou)                                       Lumi Master\n\n                                                       Pipeline Games\n\n\n\n                                                            ……\n\n\n\n                                 Ragnarok                 Three Kingdoms:             MISTBOUND:      San Wang                                     Online 3               The Ravages of Time          Guild Wars Card Game                                                                                                                                  18\n",
+   "char_start": 0,
+   "char_end": 1314,
+   "page": 18
+  },
+  {
+   "code": "B19",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\nOUR\nFINANCIALS\n",
+   "char_start": 0,
+   "char_end": 16,
+   "page": 19
+  },
+  {
+   "code": "B20",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n    Solid Growth Driven by Diverse Revenue Mix\n\n\n\n(RMB mn)\n                              8,321                                                           8,317\n                                                                        7,940                     6%        7,685                                                        8%\n                                                   7,472            6%\n      8%                                    6%                      18%                                                                      17%                                                      18%\n      20%                                      20%\n\n\n                      37%                                                                      37%                                                      39%\n      33%                                      35%\n\n\n\n\n\n                      39%                                                                      38%      39%                                      39%             37%\n\n\n\n       25Q3              25Q4              26Q1              26Q2              26Q3\n                          VAS        Advertising        Mobile games        IP derivatives and others\n\n                                                                                                                    20\n",
+   "char_start": 0,
+   "char_end": 1344,
+   "page": 20
+  },
+  {
+   "code": "B21",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n               Improving Cost Structure and Gross Margin\n\n        Cost of Revenues\n           (as a percentage of revenue %)\n\n          GPM                                                37.1%              37.2%              37.3%                                               37.0%                            36.7%\n\n\n\n\n                                      5%                                                                                   7%                                                                    5%                       7%                                                     5%\n                                         17%\n                                                                         19%             18%                         17%                                                         19%\n\n\n\n                                         41%                         40%                                             39%             37%                                                         38%\n\n\n\n                           25Q3              25Q4              26Q1              26Q2              26Q3\n\n                                             Revenue-sharing costs (1)         Content, server and bandwidth, staff costs (2) (3) (4)      IP derivatives and others (5)\n\nNotes:\n(1)  Revenue-sharing costs consist of fees paid to game developers, distribution channels (app stores) and payment processors, as well as fees we pay to hosts of our live broadcasting program and content creators in accordance with our revenue-\n     sharing arrangements\n(2)  Content costs consist of amortized costs of self-produced and licensed content\n(3)  Staff costs mainly consist of salaries and benefits for our employees involved in the operation of our app/websites, mobile game services and live broadcasting program\n(4)  Server and bandwidth costs are the fees we pay to telecommunication carriers and other service providers for telecommunication services, hosting our servers at their internet data centers, and providing content and application delivery services    21\n(5)  Include cost of goods sold associated with our IP derivatives business, depreciation and others\n",
+   "char_start": 0,
+   "char_end": 2193,
+   "page": 21
+  },
+  {
+   "code": "B22",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                     Improving Operating Profits\n\n     Operating Expenses(1)                                           Operating Profit(1)\n      (Non-GAAP; as a percentage of revenue %)                                  (Non-GAAP; RMB mn)\n\n   % of Revenue                                                        Operating Margin\n\n     28%       27%       30%       29%       28%                9.0%       10.1%       7.0%        8.8%        9.7%\n\n\n                                                                                       838                                                                                                                           807\n               10%       11%       12%       11%                  688                                 696     10%\n\n                                                                                                   524\n              4%       4%                4%     4%                          4%\n\n\n               13%       15%       13%       13%     14%\n\n\n     25Q3       25Q4       26Q1       26Q2       26Q3               25Q3       25Q4       26Q1       26Q2       26Q3\n          Sales and marketing   General and administrative   Research and development\n\n\n\nNote:                                                                                                                                   22\n(1)  Excluding share-based compensation expenses, amortization expense related to intangible assets acquired through business acquisitions\n",
+   "char_start": 0,
+   "char_end": 1506,
+   "page": 22
+  },
+  {
+   "code": "B23",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n                 Consolidated Balance Sheets\n(RMB mn)                                                                                             Dec 31, 2025                      Sep 30, 2026\n                     Assets\n                                 Cash and cash equivalents                                                        12,184                                  6,754\n                                   Time deposits                                                                     5,522                                  7,979\n                                           Restricted Cash                                                                51                                                          -\n                                      Accounts receivable, net                                                            1,268                                  1,733\n                                    Prepayments and other current assets                                                2,078                                  2,847\n                                         Short-term investments                                                             6,447                                10,978\n                        Total current assets                                                                            27,550                                30,291\n                                         Property and equipment, net                                                     695                                  1,961\n                                        Production cost, net                                                                1,600                                  1,341\n                                            Intangible assets, net                                                               3,110                                  2,634\n                                         Goodwill                                                                          2,818                                  2,818\n                                      Long-term investments, net                                                          4,762                                  4,658\n                                       Other long-term assets                                                         633                                  1,402\n                        Total non-current assets                                                                        13,618                                14,814\n                        Total assets                                                                                    41,168                                45,105\n\n                           Liabilities\n                                      Accounts payable                                                                  5,497                                  5,811\n                                         Salary and welfare payables                                                         1,710                                  1,620\n                                    Taxes payable                                                                406                                344\n                                         Short-term loans and current portion of long-term debts                                 4,861                                  4,878\n                                        Deferred revenue                                                                  4,662                                  4,936\n                                     Accrued liabilities and other payables                                                 3,191                                  3,231\n                        Total current liabilities                                                                          20,327                                20,820\n                                      Long-term debts                                                                   4,776                                  9,238\n                                       Other long-term liabilities                                                       516                                512\n                        Total non-current liabilities                                                                        5,292                                  9,750\n                        Total liabilities                                                                                 25,619                                30,570\n\n                                            Total Bilibili Inc.’s shareholders’ equity                                              15,573                                14,575\n                                          Noncontrolling interests                                                                      (24)                                        (40)\n                        Total shareholders’ equity                                                                       15,549                                14,535\n\n                        Total liabilities and shareholders’ equity                                                          41,168                                45,105\n                                                                                                                                23\n",
+   "char_start": 0,
+   "char_end": 5423,
+   "page": 23
+  },
+  {
+   "code": "B24",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\n            Consolidated Statements of Operations\n(RMB mn)\n                                                                                         25Q3            26Q2            26Q3     YoY Change\n              Net revenues\n                                    Value-added services                                                   3,023              2,967              3,148           4%\n                                         Advertising                                                             2,570              3,131              3,087           20%\n                                      Mobile games                                                          1,511              1,392              1,412             -7%\n                                        IP derivatives and others                                             581              450              670           15%\n                Total net revenues                                                                           7,685              7,940              8,317           8%\n               Cost of revenues                                                                                    (4,867)              (4,985)              (5,214)           7%\n             Gross profit                                                                                 2,818              2,955              3,103           10%\n                                     Sales and marketing expenses                                              (1,051)              (1,063)              (1,116)           6%\n                                     General and administrative expenses                                         (509)               (511)                (510)           0%\n                                   Research and development expenses                                        (904)              (1,008)              (1,008)           11%\n                Total operating expenses                                                                          (2,464)              (2,582)              (2,634)           7%\n                  Profit from operations                                                                  354              373              469           32%\n                                      Investment (loss)/income, net (including impairments)                            (70)                 (74)                25           NA\n                                             Interest income                                                     123              101              113             -8%\n                                             Interest expense                                                                (42)                 (38)                  (39)             -7%\n                                  Exchange losses                                                                (22)                 (90)                  (57)           165%\n                                        Others, net                                                        112               99                15            -87%\n                  Profit before income tax                                                                455              371              526           16%\n                                  Income tax benefit/(expense)                                           14                 (32)                  (22)           NA\n              Net profit                                                                             469              339              504           7%\n              Adjusted profit from operations                                                          688              696              807           17%\n              Adjusted net profit                                                                     786              704              828           5%\n\n\n\n                                                                                                                                24\n",
+   "char_start": 0,
+   "char_end": 4039,
+   "page": 24
+  },
+  {
+   "code": "B25",
+   "file": "2026Q3_presentation_哔哩哔哩_Q3_2026_Investor_Presentation.txt",
+   "kind": "page",
+   "text": "\nTHANK YOU\nIR Contacts:\n\nBILIBILI Inc.\nJuliet Yang\nTel: +86-21-2509-9255 Ext. 8523\nE-mail: ir@bilibili.com\n\n\nPiacente Financial Communications\nTel: +86-10-6508-0677 (In China)\nTel: +1-212-481-2050 (In U.S.)                                                                                                           https://ir.bilibili.com\nE-mail: bilibili@tpg-ir.com",
+   "char_start": 0,
+   "char_end": 364,
+   "page": 25
+  },
+  {
+   "code": "C.1",
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "kind": "lines",
+   "text": "BILI 3Q26 Earnings Script\nTuesday, November 24 @ 8 PM\n\nOperator\n\nGood day, and welcome to Bilibili’s Third Quarter 2026 Earnings Conference Call. Today’s\nconference is being recorded.\n\nAt this time, I would like to turn the conference over to Juliet Yang, Executive Director of\nInvestor Relations. Please go ahead.\n\nJuliet Yang - Bilibili Inc. - Executive Director of IR\n\nThank you, operator. During this call, we’ll discuss our business outlook and make forward-\nlooking statements. These comments are based on our predictions and expectations as of\ntoday. Actual events or results could differ materially from those mentioned in today’s news\nrelease and in this discussion due to a number of risks and uncertainties, including those\nmentioned in our most recent filing with the SEC and the Hong Kong Stock Exchange.\n\nThe non-GAAP financial measures we provide are for comparison purposes only. The\ndefinition of these measures and a reconciliation table are available in the news release we\nissued earlier today.\n\nAs a reminder, this conference is being recorded. In addition, an investor presentation and a\nwebcast replay of this conference call will be available on the Bilibili IR website at\nir.bilibili.com.\n\nJoining us today from Bilibili senior management are Mr. Rui Chen, Chairman of the Board\nand Chief Executive Officer; Ms. Carly Li, Vice Chairwoman of the Board and Chief Operating\nOfficer; and Mr. Sam Fan, Chief Financial Officer. I will now turn the call to Mr. Chen.\n\nRui Chen - Bilibili Inc. - Chairman of the Board, Chief Executive Officer\n\nThank you, Juliet, and thank you to everyone joining us today.\n\nQ3 was another solid quarter for Bilibili, with a larger and more engaged community,\nresilient revenue growth and profit expansion.\nOn the community front, all three of our core metrics hit all-time highs. DAUs increased by\nover 5% year over year to 124 million, while MAUs grew by nearly 5% to 394 million.\nAverage daily time spent climbed 9 minutes to 121 minutes, officially surpassing the two-\nhour mark for the first time. Total user time spent increased by 14% year over year. We are\ndeeply proud of these record results as they prove that while attention can be captured,\nengagement must be earned. Every minute spent on our platform is a user intentionally\nvoting with their time, choosing the high-quality content and unique community they cannot\nget anywhere else.\n\nOur thriving community continued to fuel momentum in our commercial businesses. In the\nthird quarter, our total revenues increased by 8% year over year to RMB8.3 billion, led by\n20% growth in advertising revenues, despite a challenging macro environment. Combined\nwith greater operating leverage, this top-line growth drove further profit expansion. Gross\nprofit grew by 10%, with gross margin expanding to 37.3%. Operating profit rose 32% year\nover year to RMB469 million, while adjusted operating profit margin expanded to 9.7% from\n9.0% in the same period last year.\n\nOver nearly two decades, Bilibili has grown alongside Chinese young generations, becoming\nan essential part of their everyday lives. Our users are now 26 years old on average. As they\nenter new stages of life, their expanding interests and consumption needs are opening up\nbroader commercial opportunities for us. At the same time, we continue to attract younger\nusers. In Q3, over 60% of our newly registered users were born in or after 2000. This balance\nkeeps our community vibrant across generations.\n\nBuilding on our unique ecosystem, we view AI as a powerful force multiplier. By focusing our\nAI efforts on how videos are created, understood and distributed, we are lowering creation\nbarriers and driving monetization efficiency across our platform. Our massive library of\nhigh-quality content and authentic user interactions also serves as a rich, proprietary dataset,\ngiving us a distinct competitive edge in the AI era. Meanwhile, we remain disciplined in our\nAI investments. Staying well within our financial capacity, we prioritize targeted applications\nthat bring real improvements to content quality, user experience, and commercialization\nefficiency.\n\nThat said, while AI is reshaping much of the online video landscape, at the end of the day, it\nis compelling content and unique community experiences that attract users, win their hearts\nand keep them coming back. Our 17-year history of growth is proof. We will stay true to our\ncore mission, delivering the best experience for our users and ultimately creating long-term\nvalue for all of our stakeholders.\nWith that overview, let me walk you through our core pillars of content, community\nand commercialization.\n\nBeginning with our content. In the third quarter, we saw broad-based growth in watch\ntime, from our anchor verticals to fast-growing areas of interest. Core categories like games\nmaintained steady momentum and general entertainment performed well, growing over 35%\nyear over year. Beyond these staples, our content is naturally evolving alongside our users'\nlives. Driven by major global events, sports watch time surged 47%. And as more of our\ncommunity enters parenthood, parenting and early education content jumped 47%. On the\ntechnology front, AI continues to be a major catalyst. Watch time for AI-related knowledge\ncontent more than doubled this quarter, while AI tools sparked new momentum in music,\ndriving a 25% increase.\n\nAI is also strengthening our content ecosystem across the board. For creators, it lowers the\nbarrier to entry, speeds up production, and unlocks new ways to turn ideas into compelling\nvideos. We are already putting these capabilities into creators' hands with our in-house AI\ntools, Updream and Hua Sheng. Updream is our AI-native video creation platform that we\nlaunched in April. It is designed as an infinite-canvas workflow tool for professional creators,\nhelping them bring ideas to life and produce high-quality videos in one place. Since its launch,\nvideos created with Updream have generated over 5 billion minutes of watch time, with\nmore than 1,000 hit videos each surpassing one million views. These early results show that\nwhen AI tools meet creative minds, they can significantly boost both the supply and quality\nof great content. We are seeing this momentum across the entire platform as well. In Q3,\ndaily active creators grew 10% year over year, while daily video submissions increased 36%.\n\nConnecting great videos with interested viewers matters just as much, and AI is making our\nrecommendation engine far more precise. That stronger match between content and\naudience fueled a 14% year-over-year rise in total user time spent this quarter. It also\ncreated a powerful flywheel for our creators. In Q3, creators with over 1,000 followers\nincreased by over 25% year over year, and those with over 10,000 followers grew by more\nthan 20%. With larger audiences, creators can earn more through our diverse monetization\nchannels, lifting average creator income by 25% year over year.\n\nTurning to our community. Our deeper competitive moat lies in our community's real\nhuman connections. In Q3, users generated nearly 20 billion interactions per month, up 7%\nyear over year. Among these interactions, comments and bullet chats are particularly\nvaluable, serving as natural, high-quality data tags that help us understand content and user\npreferences far more accurately in the AI era.\nAt the same time, the bonds between users, creators and our platform are deepening. In Q3,\neach active user followed an average of 95 creators, up over 10% year over year. These\nstrong ties translate directly into lasting user loyalty. Our official members grew 11% year\nover year to 307 million, with 12-month retention holding steady at around 80%.\n\nOur community thrives both online and offline. This summer, our flagship live events, Bilibili\nWorld and Bilibili Macro Link, drew 400,000 young people from over 30 countries and\nregions, serving as a vibrant reflection of our community in the real world. On November 15,\nour Esports team, Bilibili Gaming or BLG, made history by winning League of Legends S16\nWorld Championship title. The victory sparked massive celebrations across the nation,\npushing our DAUs to an all-time high on the day of the Finals. For young generations in China,\nBilibili is far more than a content platform. It is a community built around shared passions,\nand a cultural brand they proudly stand behind.\n\nNow let’s turn to our commercial businesses, beginning with advertising.\n\nDespite macro pressure across industries, our advertising business continued to deliver\nstandout results, with revenues up 20% year over year, reaching RMB3.1 billion in the third\nquarter. Advertisers continue to value our highly engaged audience, while our advertising\nsolutions help them reach their target users more effectively.\n\nIn Q3, our top 5 ad verticals were games, internet services, digital products and home\nappliances, automotive and e-commerce. Established verticals, such as games, continued",
+   "char_start": 0,
+   "char_end": 9000,
+   "line_start": 2,
+   "line_end": 137,
+   "page": 1
+  },
+  {
+   "code": "C.2",
+   "file": "2026Q3_transcript_哔哩哔哩_Q3_2026_Earnings_Transcript.txt",
+   "kind": "lines",
+   "text": "\nto grow steadily. We also saw strong growth in consumer-related categories, as our users\nmove into new stages of life with more spending capacity and their eyes on higher-ticket\nitems. Ad revenues from home decoration and footwear & apparel grew 51% and 39% year\nover year, respectively. Meanwhile, AI-related advertising gained further traction, with\nrevenues up nearly 95% year over year, which supported continued growth in internet\nservices.\n\nWe are also making those budgets work harder. AI is sharpening our ad matching, helping\nus recognize not just what catches users' interest, but what they are likely ready to buy.\nCTCVR for our performance-based ads rose over 20% year over year in Q3. We are applying\nAI earlier in the workflow as well. AIGC is already widely used in ad cover and title creation,\nand we recently started beta testing AIGC-generated video ad content. We are also testing AI\nagents to streamline campaign placement. Early results are encouraging, especially in\nhelping new advertisers overcome the cold-start challenge.\n\nAdvertisers today are no longer just buying impressions. They want platforms that earn\nlasting user trust and genuinely shape buying decisions, which plays directly to the strengths\nof our content and community. In Q3, the number of advertisers spending on Bilibili\nincreased by 11%. We are building on that momentum by opening up more ad scenarios\nacross Search, watch pages, Smart TVs, and PC. Notably, search advertising revenues grew\nover 50% year over year this quarter, proving how valuable it is to connect with users right\nat the moment of decision.\n\nTurning to our games business.\n\nGame revenues were RMB1.4 billion in the third quarter, down 7% year over year. Through\nregular season updates and ongoing content enhancements, San Mou 三国：谋定天下\nmaintained healthy player engagement. Our long-running titles, including FGO and Azur Lane,\nalso continued to operate steadily.\n\nOn September 17, we launched our self-developed casual game Lumi Master 闪耀吧！ 噜咪\nglobally. Its cozy art style and accessible gameplay have resonated with casual players in\nChina and abroad. The game reached No.2 on China's iOS download chart following its launch.\nBy the end of October, overseas markets accounted for around 45% of the title's total gross\nrevenue. Our next licensed strategy game, San Wang 三国志：王道天下, is scheduled to\nlaunch on December 24. We expect it to complement San Mou and help us reach a broader\nSLG player base.\n\nLooking ahead to 2027, our pipeline includes two licensed games: Ragnarok Online 3 仙境传\n说3 and MISTBOUND: Guild Wars Card Game 激战：大牌英雄, and one self-developed game,\nThree Kingdoms: The Ravages of Time 三国：火凤燎原. All three games have started early\nsmall-scale testing with encouraging initial user feedback. We will continue to listen to\nplayers' takes, refine gameplay experiences and improve game quality. We expect these titles\nto help us both reach new players and broaden our game portfolio across genres.\n\nTurning to our VAS business.\n\n\nVAS revenues increased by 4% year over year to RMB3.1 billion in the third quarter. Our live\nbroadcasting business remained stable, and our focus remained on refining our operations\nto ensure sustainable business growth while improving margins.\n\n\nIn the third quarter, our premium membership program grew steadily year over year, driven\nby ARPU growth, as we refined our channel and product operations. By the end of Q3, we\nhad 24.7 million premium members, and around 80% of them were on annual subscription\nor auto-renewal packages. Additionally, other VAS products continued their growth\nmomentum. Fan Charging revenue grew by 41% year over year, as more users chose to\nsupport their favorite creators' content directly.\n\nTo summarize, these solid results show us one thing: no matter how technology changes\ncontent creation, people still crave great content and real human connection. That’s exactly\nwhat Bilibili stands for, and AI is only going to sharpen that edge. Moving forward, we will\ncontinue to harness technology to power our content ecosystem, elevate the community\nexperience, and boost our commercial efficiency. By focusing on quality content and\nauthentic connection, we will keep strengthening our flywheel that creates lasting value for\nour users and creators, while delivering sustainable, profitable growth over the long run.\n\nWith that, I will turn the call over to Sam to walk through our financials in more detail. Sam?\nSam Fan - Bilibili Inc. - Chief Financial Officer\n\nThank you, Mr. Chen, and hello, everyone.\n\nIn the interest of time, on today’s call, I will focus on our third-quarter financial highlights.\nWe encourage you to refer to our press release issued earlier today for a closer look at our\nresults.\n\nTotal revenues for the third quarter were RMB8.3 billion, up 8% year over year. The\nbreakdown of total revenues by revenue stream was approximately 38% VAS, 37%\nadvertising, 17% mobile games and 8% from our IP derivatives and other businesses.\n\nCost of revenues was RMB5.2 billion, up 7% year over year. Gross profit increased 10% year\nover year to RMB3.1 billion, while gross profit margin expanded to 37.3% from 36.7% in the\nsame period last year.\n\nOur total operating expenses were up 7% year over year to RMB2.6 billion. Sales and\nmarketing expenses increased by 6% year over year. G&A expenses were relatively flat, and\nR&D expenses increased by 11%, primarily due to continued investment in our AI\ncapabilities.\n\nOperating profit increased by 32% year over year to RMB469 million, while adjusted\noperating profit increased 17% to RMB807 million, lifting adjusted operating profit margin\nto 9.7% from 9.0% in the same period last year.\n\nNet profit increased by 7% year over year to RMB504 million, while adjusted net profit\nincreased 5% to RMB828 million and adjusted net profit margin was 10%.\n\nAs of September 30, 2026, we had cash and cash equivalents, time deposits and short-term\ninvestments of RMB25.71 billion, or US$3.83 billion.\n\nIn September, we priced US$700 million of convertible senior notes, in conjunction with an\nequity placement and share repurchases, raising around US$400 million in net proceeds,\nwhich we will use to support our growth initiatives. Alongside the notes, we repurchased\n20.4 million shares for US$300 million, all of which have been canceled, cutting our total\nshare count by around 4.9%. This reflects our continued commitment to enhancing\nshareholder returns.\n\nThese repurchases were made under a separate special share repurchase program and do\nnot count toward our two-year US$300 million buyback program approved by the Board in\nJune 2026. Under our June 2026 buyback program, we’ve repurchased a total of 2.9 million\nshares so far, at a total cost of approximately US$49.2 million, leaving about US$250.8 million\navailable for future buybacks, as of today. Moving forward, we will continue to evaluate\nmarket conditions and execute our repurchase program accordingly.\n\nThank you for your attention. We would now like to open the call for questions. Operator,\nplease go ahead.",
+   "char_start": 9000,
+   "char_end": 16070,
+   "line_start": 137,
+   "line_end": 253,
+   "page": 4
+  }
+ ],
+ "ledger_sha256": "42b34324bc990076"
+}

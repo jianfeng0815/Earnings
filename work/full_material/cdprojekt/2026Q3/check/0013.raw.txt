@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：业绩会问答提及，公司在 Q1 2026 宣布 The Witcher 3 已售出超过 6500 万份，并同时提及 H1 的 Cyberpunk 2077 4000 万份与 Phantom Liberty 1500 万份。",
+      "ok": true,
+      "reason": "引文从上一问句尾“Q4?”起连续覆盖第二问整句；The Witcher 3、65 million、Q1 2026、Cyberpunk 2077、40 million、Phantom Liberty、15 million、H1 均有逐字对应，状态为提问者复述 you announced，无额外因果。"
+    },
+    {
+      "text": "业绩会问答：业绩会问答中，Karolina Gnaś (KG) 就 Cyberpunk 2 是否接近 production phase 表示进展良好，但仍太早无法给出进入全面制作的具体日期和计划；团队计划今年年底约 200 名开发者，明年底约 320 名仍有效。",
+      "ok": true,
+      "reason": "Q4 问题及 KG 回答为连续完整摘录；Cyberpunk 2、production phase、full production 的日期/计划未给出、around 200 by the end of this year、around 320 by the end of the next year is still valid 均逐字支持，计划状态未拔高。"
+    },
+    {
+      "text": "业绩会问答：业绩会问答中，管理层称大量自家玩家在 PC 端，GTA VI 未在 PC 上线，PC 销售或参与度未受任何影响；PS5 和 Xbox 销售并未归零，主机端仅有短期影响，长期不会在 Q4 实质影响自家销售。",
+      "ok": false,
+      "reason": "内容基本可由更长原文支持，但所给引文从“I believe, according to statistics, around 25%...”一句中段开始，未覆盖整句且漏掉 around 25% 的范围；按复核规则判 false。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "E.3",
+      "fact": "业绩会 Q5 第一问称 GTA VI 的发布在关键假期档对玩家支出与参与度形成激烈竞争，并询问是否已对 Cyberpunk 2077 和 The Witcher 3 的销售与参与度产生早期影响、以及如何计入 Q4 预期。",
+      "quote": "Q5: Thank you for taking my questions. I have two. The ﬁrst is on GTA VI – so, GTA VI’s\nlaunch creates intense competition for players’ spending and engagement during the key\nholiday period. Have you seen any early impact on Cyberpunk 2077 and The Witcher 3\nsales and engagement – and how do you factor this into the rest of your expectations for\nQ4?"
+    },
+    {
+      "code": "E.3",
+      "fact": "管理层回答称 PlayStation 和 Xbox 上确有参与度差异，并按统计称初期约 25% 的玩家参与 GTA VI。",
+      "quote": "The\nanswer is – yes and no; we do see a certain dieerent engagement on PlayStation and Xbox\nfor sure; I believe, according to statistics, around 25% of the players engaged themselves\nwith GTA VI – initially; those numbers are gonna vary, but you do have to remember that a\nlot of our players are PC-based; GTA VI has not launched on PC; we have not seen any\nimpact whatsoever on PC sales or engagement."
+    },
+    {
+      "code": "E.3",
+      "fact": "业绩会问答确认 The Witcher 4 的 premiere 保持在 2028；问题涉及 GTA VI 发布及其开放世界对 Witcher or Cyberpunk 2 开发预算与工作量的影响，管理层称 The Witcher/Cyberpunk 2 的 ambitions 未因 GTA VI 改变。",
+      "quote": "Q6: You still keep Witcher 4 premiere for 2028. How do you see impact from GTA VI release\nand immerse open world presented there on Witcher or Cyberpunk 2 development\nbudget and workload?\n\nMN: So – there’s no “still”; we just keep The Witcher 4 premiere for 2028; and I understand\nthe question is – is seeing the GTA VI launch making us make the games more\nexpensive…? I’ll try to tackle it this way: we have certain ambitions when it comes to The\nWitcher/Cyberpunk 2; they have not changed when  it comes to GTA VI."
+    },
+    {
+      "code": "E.3",
+      "fact": "管理层回答 The Witcher 3 expansion 当前开发最大挑战是完成内容、填入适当质量的内容并满足玩家预期，尤其因已在 gamescom 展示过部分 expansion 内容。",
+      "quote": "Q7: What is currently the biggest challenge in the development of The Witcher 3\nexpansion?\n\nMN: Honestly, it’s focusing on just ﬁnishing the content; ﬁlling the game with content of\nthe proper quality – and obviously making sure that it lives up to the expectations that\nplayers have, especially since we’ve shown bits and pieces of the expansion at\ngamescom. There’s nothing super strange or speciﬁcally unusual in terms of what we’re\nworking towards."
+    }
+  ],
+  "junk": []
+}

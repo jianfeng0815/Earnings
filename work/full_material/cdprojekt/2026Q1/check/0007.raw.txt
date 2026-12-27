@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：2026 年 5 月 27 日，母公司公布 The Witcher 3: Wild Hunt 的第三部扩展 Songs of the Past，由 Fool’s Theory 合作开发，定档 2027 年发行。",
+      "ok": false,
+      "reason": "事实本身由 B41 支持且引文覆盖两句，但引文在 developed/in collaboration 处的换行与原文不一致，不是一字不改连续摘录。"
+    },
+    {
+      "text": "产品数据：The Witcher 3: Wild Hunt – Complete Edition 于 2 月 19 日加入 Xbox Game Pass 的 Premium 和 Ultimate 档，覆盖 Xbox Series X|S 与 Xbox One。",
+      "ok": true,
+      "reason": "引文为 B39 连续摘录并覆盖整句，逐字支持产品名、2 月 19 日、Xbox Game Pass 档位与主机范围及已加入状态。"
+    },
+    {
+      "text": "产品数据：Cyberpunk 2077 标准版于 3 月 10 日加入 Xbox Game Pass 的 Premium 和 Ultimate 档，覆盖 Xbox Series X|S 与 Xbox One。",
+      "ok": true,
+      "reason": "引文为 B39 连续摘录并覆盖整句，逐字支持产品名、标准版、3 月 10 日、Xbox Game Pass 档位与主机范围及可用状态。"
+    },
+    {
+      "text": "产品数据：5 月 14 日 Cyberpunk 2077 与 Fortnite 联动加入 Adam Smasher 皮肤；Epic Games Store 购买 Cyberpunk 2077 的玩家自动获赠新皮肤，游戏商店也可购买。",
+      "ok": true,
+      "reason": "引文为 B39 连续摘录并覆盖完整句子，支持 5 月 14 日、CD PROJEKT RED 与 Epic Games 合作、Cyberpunk 2077 角色加入 Fortnite 及获赠/购买条件。"
+    },
+    {
+      "text": "产品数据：Cyberpunk Trading Card Game 的 Kickstarter 众筹于 3 月 17 日启动、4 月 18 日结束，筹得逾 USD 28 million、50 773 名支持者；该卡牌由 WeirdCo 与 CD PROJEKT RED 合作开发。",
+      "ok": true,
+      "reason": "引文为 B39 连续摘录并覆盖完整句子，支持产品名、合作开发、启动/结束日期、over USD 28 million 与 50 773 supporters。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B39",
+      "fact": "4 月 8 日，CD PROJEKT RED 为 Cyberpunk 2077 发布专门针对 PS5 Pro 的免费更新，提供 smoother gameplay、一系列视觉改进和增强 ray-tracing effects。",
+      "quote": "On 8 Apr\nil, CD PRO\nJEKT RED r\neleased a fr\nee update f\nor\nCyberpu\nnk 2077\n, specifi\ncally for t\nhe PS5\nPro. The\nupdate make\ns full u\nse\nof the c\nonsole’s capab\nilities, of\nfering smooth\ner gameplay\n, a range of v\nisual improv\nements\nand enhanced ray\n-\ntracing effects."
+    },
+    {
+      "code": "B39-B40",
+      "fact": "2 月 25 日，Reigns: The Witcher 发布，由 Nerial 与 CD PROJEKT RED、Devolver Digital 合作开发，登陆 iOS、Android、Mac 和 PC；游戏结合 Reigns 系列的决策机制与 The Witcher 世界。",
+      "quote": "On 25 Febru\nary,\nRe\nigns\n:\nThe Wi\ntcher\nwas re\nleased, developed\nby Nerial\nin collaborat\nion with CD PROJEKT RED and D\nevolver\nDigital. The game combines th\ne decision\n-\nmaking mechanics characteristic of the Reigns serie\ns with the rich world of The Witcher.\nThe game h\nas been re\nleased on iOS, And\nroid, Mac and\nPC."
+    },
+    {
+      "code": "B38",
+      "fact": "当前主要产品组合包括 The Witcher、The Witcher 2: Assassins of Kings、The Witcher 3: Wild Hunt 及两个扩展 Hearts of Stone、Blood and Wine，以及 Cyberpunk 2077 与扩展 the Phantom Liberty。",
+      "quote": "Key products\nCurrently, the portfolio of the\nstudio’s main products includes video games which comprise the Wit\ncher trilogy:\nThe Witche\nr,\nThe\nWitcher 2: Assassins of Kings, The Wit\ncher 3:\nWild Hunt\nw\nith two ex\npansions:\nH\nearts of\nStone\nand\nBlood an\nd Wine\n, and\nCybe\nrpunk 2077\nwit\nh an expans\nion\nthe\nPhantom\nLibe\nrty\n."
+    },
+    {
+      "code": "B38",
+      "fact": "CD PROJEKT RED 工作室在已有开发之外对第三款原创 IP（代号 Hadar）进行内部概念工作。",
+      "quote": "Apart\nfrom the\nir deve\nlopment, th\ne studio cond\nucts in\nternal con\ncept work on\nthe t\nhird original\nIP with\nthe code\nname of Had\nar."
+    }
+  ],
+  "junk": []
+}

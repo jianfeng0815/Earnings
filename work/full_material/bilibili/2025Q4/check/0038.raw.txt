@@ -1,0 +1,61 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：自研游戏 Escape from Duckov 于 2025 年 10 月上线；上线后前三周销量超过 300 万份，并成为年度最畅销国产单机游戏、跻身历史前三。",
+      "ok": false,
+      "reason": "引文连续且覆盖整句，但要点产品名 Escape from Duckov 与原文 Escape from Duck Off . 不一致；2025 年 10 月上线由 of 2025 与 October debut 推断，非逐字支持。"
+    },
+    {
+      "text": "新品管线：业绩演示将 NCard、San Mou (Global Version)、Lumi Master 列为 Exclusively Licensed Pipeline Games。",
+      "ok": false,
+      "reason": "所给原文块没有该演示页连续引文，且引文含……；NCard、San Mou (Global Version)、Lumi Master 与 Exclusively Licensed Pipeline Games 未逐字出现。"
+    },
+    {
+      "text": "新品管线：Sanmo 繁体中文版于 1 月推出，并计划今年稍后推广至更多亚洲市场。",
+      "ok": true,
+      "reason": "引文为 D.2 连续摘录并覆盖完整两句；Sanmo、January、traditional Chinese version、plan、later this year 与发生/计划状态均逐字对应。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D.2",
+      "fact": "Q4 游戏收入表现反映 Sanmo、Sanguo、Moding Tiansha 在去年同期形成的高基数。",
+      "quote": "Turning to our game business, game revenues were down 14% year-over-year to RMB 1.5 billion in Q4, reflecting the high base set by Sanmo, Sanguo, Moding Tiansha in the same period of last year."
+    },
+    {
+      "code": "D.2",
+      "fact": "Escape from Duck Off . 是自研游戏；在 10 月首发的前三周销量超过 300 万份，并成为年度最畅销国产单机游戏、跻身历史前三。",
+      "quote": "Our biggest surprise of 2025 was Escape from Duck Off . This self-developed title was a real dark horse. It sold over 3 million copies in the first three weeks of its October debut and went on to become the best-selling domestic single-player game of the year and now ranks among the top three of all time."
+    },
+    {
+      "code": "D.2",
+      "fact": "Sanmo 的 Season 11 在 Q4 保持稳定，公司称将通过提升用户体验和维持平衡商业化延长该产品生命周期。",
+      "quote": "In Q4, Season 11 of Sanmo held steady, and we're focused on extending the title's lifecycle by elevating the user experience and maintaining balanced monetization."
+    },
+    {
+      "code": "D.2",
+      "fact": "FGO 和 Azure Lane 作为常青产品保持稳定，并持续产生可靠收入。",
+      "quote": "Meanwhile, our evergreen titles, FGO and Azure Lane, remain stable and continue to generate reliable revenues."
+    },
+    {
+      "code": "D.2",
+      "fact": "DuckHoff 正在向主机和移动端扩展，以扩大覆盖并加深增长空间。",
+      "quote": "That is why DuckHoff is now moving to consoles and mobile, widening its reach and deepening its growth runway."
+    },
+    {
+      "code": "D.2",
+      "fact": "公司称未来管线包括自研模拟游戏 LumiMaster。",
+      "quote": "Looking ahead, our pipeline is strong, including our exclusive casual card game and card, and our self-developed simulation game LumiMaster."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：自研游戏 Escape from Duckov 于 2025 年 10 月上线；上线后前三周销量超过 300 万份，并成为年度最畅销国产单机游戏、跻身历史前三。",
+      "reason": "产品名不是材料官方写法；上线年份与状态由语境推断，不满足逐字支持。"
+    },
+    {
+      "text": "新品管线：业绩演示将 NCard、San Mou (Global Version)、Lumi Master 列为 Exclusively Licensed Pipeline Games。",
+      "reason": "引文不在本批原文块且含省略号，分类和三个产品名无法逐字核验。"
+    }
+  ]
+}

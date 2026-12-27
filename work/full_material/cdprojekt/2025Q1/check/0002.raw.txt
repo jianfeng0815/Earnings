@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Cyberpunk 2077: Ultimate Edition 首次登陆 Nintendo 主机，完整版包含基础版、Phantom Liberty expansion 与所有更新。",
+      "ok": true,
+      "reason": "A51 前句给出官方名和 2 April/5 June 2025 计划状态，引文为完整连续第二句，内容、范围和首次/包含关系均支持；未夸大因果。"
+    },
+    {
+      "text": "产品数据：Cyberpunk 2077: Ultimate Edition for Nintendo Switch 2 针对所有可用游戏模式优化，并提供触屏手势、陀螺仪瞄准、Joy-Con 2 体感与鼠标功能等新玩法。",
+      "ok": true,
+      "reason": "引文是 A51 连续两句，逐字覆盖官方名、all available game modes 与各项新主机功能，状态为 has been optimized/will be able to，无因果夸大。"
+    },
+    {
+      "text": "新品管线：The Witcher 4 作为 new Witcher trilogy 的开篇游戏，将于 2026 年后发布。",
+      "ok": true,
+      "reason": "引文是 A52 连续整句，逐字支持 The Witcher 4、new Witcher trilogy、opening game 和 will be released after 2026 的计划状态。"
+    },
+    {
+      "text": "战略指引：The Witcher 3: Wild Hunt 在 5 月 19 日迎来 10 周年，CD PROJEKT RED 宣布今年稍晚发布新 update，并通过与 mod.io 合作使受玩家欢迎的 mods 在新世代主机可用。",
+      "ok": true,
+      "reason": "引文是 A52 连续完整句，逐字支持 19 May、10th birthday、later this year、mod.io 合作与 new generation consoles 范围，thanks to 因果强度一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A50",
+      "fact": "截至财报发布日，GOG.COM 上架 more than 10 700 products、来自 over 1 500 partners；并通过 GOG.COM 直接向零售客户销售 games from the Witcher universe、Cyberpunk 2077 以及 Phantom Liberty expansion。",
+      "quote": "As at the\ndate of publ\nication of these\nfinancial\nstatements, mor\ne than 10\n700 products from over 1\n500 partn\ners are av\nailable\non\nGOG.COM. These include both\ntimeless classics and the late\nst titles from such companies as Activisi\non, Bethesda, CAPCOM,\nDisney, Electronic\nArts, Larian, SEGA or Ubisoft.\nThrough GOG.COM, the Group als\no sells its own products directly to retail customers, i.e. gam\nes from the Witcher universe and\nCybe\nrpunk 2077\ntogether with\nthe\nPhant\nom Liberty\nexpan\nsion."
+    },
+    {
+      "code": "A51",
+      "fact": "4月2日的 Nintendo Direct event 宣布 Cyberpunk 2077: Ultimate Edition 加入 Nintendo Switch 2 launch titles，并将于 5 June 2025 随新主机首发。",
+      "quote": "After the end of\nthe period discuss\ne\nd, on 2 April,\nduring the Ninten\ndo Direct eve\nnt, it was annou\nnced that\nCyberpunk 2077\n:\nUltimate\nEdition\njoins th\ne ranks of Nintendo\nSwitch 2 launch titles\nt\nhat will debut alongside\nthe new console on 5 June\n2025."
+    },
+    {
+      "code": "A51",
+      "fact": "同日，Nintendo 的 global events 首次提供在 Nintendo Switch 2 console 上游玩 Cyberpunk 2077: Ultimate Edition 的机会，活动在 Paris、London、New York、Los Angeles、Tokyo 等举行。",
+      "quote": "The same\nday saw the l\naunch of a serie\ns of global e\nvents organized\nby Nintend\no, where journ\nalists, gamers\nand represe\nntatives\nof\nmajor industry firms had the oppo\nrtunity to play for the first time on the Ninte\nndo Switch 2 console, including\nCyberp\nunk\n2077:\nUltimate Edition.\nThe events t\nook place in Paris, Lond\non, New York, L\nos Angel\nes and Toky\no, among other\ns."
+    },
+    {
+      "code": "A53",
+      "fact": "2025 年第一季度，GOG.COM catalogue 扩容纳入 Dino Crisis 1 and 2、Kingdom Come: Deliverance II、Tomb Raider IV-VI Remastered、Neverwinter Nights: Doom of Icewind Dale、LEGO City Undercover。",
+      "quote": "In the\nfirst quarter of 20\n25, the GOG.COM cat\nalogue was ex\npanded to include\n, among other t\nhings,\nDino Crisis 1 and 2\n,\nKin\ngdom\nCome:\nDeliveranc\ne II, To\nmb Raider\nIV\n-\nVI Remastered, Neverwinter Nights: Doom of Icewind Dale\n, and\nLEGO City Undercover\n."
+    },
+    {
+      "code": "A54",
+      "fact": "报告期内，GOG 开发 GOG Preservation Program project；Dino Crisis games、a series of LEGO titles 与 more than 20 selected classics 加入 Programme，包括 Vampire: The Masquerade - Redemption、games in the Tomb Raider series、Alone in the Dark、Ultima、Wing Commander、F.E.A.R.、Jagged Alliance 2 等。",
+      "quote": "During t\nhe discussed\nperiod, G\nOG also deve\nloped the G\nOG Preservation Pr\nogram project\n. Along wit\nh the\nD\nino Crisis\ngames,\na\nseries of LEGO titles have joined the Programme, as well as more than 20 se\nlected classics, such as\nVampire:\nThe Masquer\nade\n-\nRedemp\ntion\n, games in the\nTom\nb Raider\nseries,\nAlone in the\nD\nark\n,\nUltima\n,\nWing Commander\n,\nF.E.A.R\n.\n,\nJagged Alliance\n2\n, and\nmany more."
+    },
+    {
+      "code": "A54",
+      "fact": "Silent Hill 4: The Room 加入 Programme，GOG 提升现代系统兼容性并恢复此前 PC 用户不可用的场景；2025 年第一季度 Program 共新增 39 updated titles。",
+      "quote": "Also joining the Programme is\na\nhorror legend,\nSilen\nt Hill\n4:\nThe Room\n- i\nn working on this t\nitle, GOG not only i\nmproved\ncompatibility for modern systems, but also brought back scenes previously unavailab\nle to PC users, thus offering the most com\nplete\nversion\nof the game on t\nhe PC market. In\ntotal, 39\nupdated tit\nles were add\ned to the Program\nin the\nfirst quarte\nr of 2025."
+    }
+  ],
+  "junk": []
+}

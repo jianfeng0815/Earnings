@@ -62,7 +62,7 @@ def main():
     examples = []
     selected_by_quarter = {}
     for s, q in done:
-        items = json.loads((H.OUT / s / q / "final_items.json").read_text(encoding="utf-8"))
+        items = E.key_candidates(s, q) + json.loads((H.OUT / s / q / "final_items.json").read_text(encoding="utf-8"))
         selected, st = E.select(s, q, items)
         selected_by_quarter[(s, q)] = selected
         for k, v in st.items():

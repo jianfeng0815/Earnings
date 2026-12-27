@@ -1,31 +1,31 @@
 {
   "calcs": {
-    "century": {
-      "before": 39,
-      "added": []
-    },
-    "gbits": {
-      "before": 42,
-      "added": []
-    },
-    "perfect": {
-      "before": 41,
+    "bandai": {
+      "before": 43,
       "added": []
     },
     "bilibili": {
       "before": 43,
       "added": []
     },
-    "bandai": {
-      "before": 43,
+    "cdprojekt": {
+      "before": 42,
       "added": []
     },
-    "square": {
-      "before": 41,
+    "century": {
+      "before": 39,
       "added": []
     },
-    "segasammy": {
-      "before": 40,
+    "dena": {
+      "before": 42,
+      "added": []
+    },
+    "gbits": {
+      "before": 42,
+      "added": []
+    },
+    "kakaogames": {
+      "before": 39,
       "added": []
     },
     "ncsoft": {
@@ -36,24 +36,24 @@
       "before": 42,
       "added": []
     },
+    "perfect": {
+      "before": 41,
+      "added": []
+    },
     "sea": {
       "before": 43,
       "added": []
     },
-    "cdprojekt": {
-      "before": 42,
+    "segasammy": {
+      "before": 40,
       "added": []
     },
     "shiftup": {
       "before": 37,
       "added": []
     },
-    "kakaogames": {
-      "before": 39,
-      "added": []
-    },
-    "dena": {
-      "before": 42,
+    "square": {
+      "before": 41,
       "added": []
     }
   },
@@ -66,7 +66,7 @@
     "pass": true
   },
   "build": {
-    "out": "work\\hy4_batch\\rollout_all\\_tier2_build\\candidate_gamefocus.xlsx",
+    "out": "D:\\Claude-Workspace\\Earnings\\work\\hy4_batch\\rollout_all\\_tier2_build\\full_corpus_candidate.xlsx",
     "sheets": [
       "说明",
       "腾讯",
@@ -80,21 +80,21 @@
       "Krafton",
       "育碧",
       "三七互娱",
-      "世纪华通",
-      "吉比特",
-      "完美世界",
-      "哔哩哔哩",
       "万代南梦宫",
-      "史克威尔艾尼克斯",
-      "世嘉飒美",
+      "哔哩哔哩",
+      "CD Projekt",
+      "世纪华通",
+      "DeNA",
+      "吉比特",
+      "Kakao Games",
       "NCSOFT",
       "Netmarble",
+      "完美世界",
       "Sea(Garena)",
-      "CD Projekt",
+      "世嘉飒美",
       "Shift Up",
-      "Kakao Games",
-      "DeNA"
+      "史克威尔艾尼克斯"
     ],
-    "build_stdout": "tencent: facts=539 info=77 ok=132 chk=0 err=0\nnetease: facts=428 info=86 ok=126 chk=0 err=0\nsony: facts=496 info=82 ok=158 chk=8 err=0\nnintendo: facts=619 info=75 ok=142 chk=0 err=0\nmicrosoft: facts=178 info=54 ok=45 chk=4 err=0\nea: facts=365 info=67 ok=100 chk=0 err=0\ntaketwo: facts=826 info=87 ok=350 chk=7 err=0\nroblox: facts=1094 info=85 ok=436 chk=4 err=0\nkrafton: facts=575 info=88 ok=269 chk=2 err=0\nubisoft: facts=658 info=86 ok=174 chk=9 err=0\n37: facts=406 info=42 ok=142 chk=1 err=0\ncentury: facts=570 info=28 ok=150 chk=1 err=0\ngbits: facts=437 info=68 ok=81 chk=5 err=0\nperfect: facts=594 info=48 ok=139 chk=0 err=0\nbilibili: facts=708 info=21 ok=141 chk=38 err=0\nbandai: facts=579 info=66 ok=104 chk=0 err=0\nsquare: facts=413 info=80 ok=42 chk=0 err=0\nsegasammy: facts=476 info=83 ok=88 chk=1 err=0\nncsoft: facts=299 info=64 ok=58 chk=0 err=0\nnetmarble: facts=529 info=71 ok=124 chk=6 err=0\nsea: facts=787 info=58 ok=200 chk=45 err=0\ncdprojekt: facts=425 info=57 ok=47 chk=58 err=0\nshiftup: facts=381 info=69 ok=55 chk=12 err=0\nkakaogames: facts=525 info=81 ok=105 chk=28 err=0\ndena: facts=423 info=45 ok=96 chk=8 err=0\nsaved D:\\Claude-Workspace\\Earnings\\work\\hy4_batch\\rollout_all\\_tier2_build\\full_11_plus_tier2.xlsx\n"
+    "build_stdout": "tencent: facts=539 info=77 ok=132 chk=0 err=0\nnetease: facts=428 info=86 ok=126 chk=0 err=0\nsony: facts=496 info=82 ok=158 chk=8 err=0\nnintendo: facts=619 info=75 ok=142 chk=0 err=0\nmicrosoft: facts=178 info=54 ok=45 chk=4 err=0\nea: facts=365 info=67 ok=100 chk=0 err=0\ntaketwo: facts=826 info=87 ok=350 chk=7 err=0\nroblox: facts=1094 info=85 ok=436 chk=4 err=0\nkrafton: facts=575 info=88 ok=269 chk=2 err=0\nubisoft: facts=658 info=86 ok=174 chk=9 err=0\n37: facts=406 info=42 ok=142 chk=1 err=0\nbandai: facts=579 info=36 ok=104 chk=0 err=0\nbilibili: facts=708 info=62 ok=141 chk=38 err=0\ncdprojekt: facts=425 info=70 ok=47 chk=58 err=0\ncentury: facts=570 info=18 ok=150 chk=1 err=0\ndena: facts=423 info=38 ok=96 chk=8 err=0\ngbits: facts=437 info=52 ok=81 chk=5 err=0\nkakaogames: facts=525 info=62 ok=105 chk=28 err=0\nncsoft: facts=299 info=68 ok=58 chk=0 err=0\nnetmarble: facts=529 info=74 ok=124 chk=6 err=0\nperfect: facts=594 info=34 ok=139 chk=0 err=0\nsea: facts=787 info=64 ok=200 chk=45 err=0\nsegasammy: facts=476 info=65 ok=88 chk=1 err=0\nshiftup: facts=381 info=59 ok=55 chk=12 err=0\nsquare: facts=413 info=68 ok=42 chk=0 err=0\nsaved D:\\Claude-Workspace\\Earnings\\work\\hy4_batch\\rollout_all\\_tier2_build\\full_11_plus_tier2.xlsx\n"
   }
 }

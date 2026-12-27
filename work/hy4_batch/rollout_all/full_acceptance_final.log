@@ -1,0 +1,28 @@
+final item files 153 of 153
+selection/content {"input": 1548, "drop_cap": 689, "kept": 773, "quarters_with_selected": 143, "drop_game_focus": 76, "content_rule": 76, "drop_duplicate": 3, "long_text": 12, "drop_long": 1, "drop_type_or_analysis": 3, "drop_rank": 3}
+CONTENT ('bandai', '2025Q4', 'ACE COMBAT 8: WINGS OF THEVE 目前正在开发中。', 'no game-business anchor')
+CONTENT ('bilibili', '2024Q1', '管理层就三國謀定天下答称于前年签约。', 'no game-business anchor')
+CONTENT ('bilibili', '2024Q2', '管理层为 Sanmo 设定至少运营五年以上的内部目标。', 'no game-business anchor')
+CONTENT ('bilibili', '2025Q1', '管理层称三國謀定天下运营目标为至少五年生命周期。', 'no game-business anchor')
+CONTENT ('bilibili', '2025Q2', '管理层对 SEMO 生命周期超过五年有信心。', 'no game-business anchor')
+CONTENT ('bilibili', '2026Q1', 'NCard 于 4 月软启动。', 'no game-business anchor')
+CONTENT ('bilibili', '2026Q1', 'escaped from SOCOP 正开发 console version 和 mobile version。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', 'Polaris 团队维持合适规模，将很快进入生产阶段。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', '业绩会上答开发支出时，PN 称 Orion 接近从研究阶段转入 IFRS 口径开发阶段，相关支出将很快资本化。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', '业绩会上答 Sirius 框架重定问题时，PN 称由 Molasses Flood 开发且可视为实验性。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', '业绩会上称 Orion 团队现有 60 人，未来一年应会翻倍。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', '业绩会上答 Orion 团队建设时，PN 称团队在 Poland、Vancouver 和 Boston 三地工作。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2024Q2', '业绩会上答 Polaris 目标团队规模时，PN 称团队略高于 400 人，预计维持 400 多人量级。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2025Q3', 'CP 2077 + expansion 产品服务销售额 252,737，增 137,065/118%。', 'no game-business anchor')
+CONTENT ('cdprojekt', '2025Q3', '业绩会问答称 Sirius 处于 development。', 'no game-business anchor')
+
+GOOD EXAMPLES
+PASS | B站《闪耀吧！噜咪》9/17全球上线、海外流水约45% | in items [True, True] | in原文 [True, True]
+PASS | B站《三国志：王道天下》12/24上线 | in items [True, True] | in原文 [True, True]
+PASS | B站2027产品线三款游戏与早期测试 | in items [True, True] | in原文 [True, True]
+MATERIAL GAP (not in local official原文) | B站中文业绩会问答（光荣特库摩授权/版号/三王与RO3） | in items [False, False] | in原文 [False, False]
+PASS | Garena Free Fire带动bookings、AoV十周年动能 | in items [True, True] | in原文 [True, True]
+
+BAD EXAMPLES
+PASS | NCSOFT 多平台可玩 | 0 []
+PASS | 世嘉 假日销售措施 | 0 []
