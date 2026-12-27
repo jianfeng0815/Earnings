@@ -116,7 +116,7 @@ input{flex:1;min-width:130px}
     <tbody id="tbody"></tbody>
   </table></div>
 </section>
-<p class="foot">每 5 秒自动重新读一遍工作区里的文件：每张桌子的「在干 / 刚干过 / 闲着」由文件最后改动时间和当前在跑的活判断，桌面上的名字是它正在处理或刚处理完的公司季度，手上有多少份、卡在哪也都是从文件算出来的。点卡片，下面会只显示这摊活。</p>
+<p class="foot">每 5 秒自动重新读一遍工作区里的文件：现在正在跑的是「通读原文 → 挑要点成稿 → 独立复核」这条线（work/full_material），读的是 46 家公司官方材料的分块、通读结果、成稿和复核文件的最后改动时间。桌面上的名字是它正在处理或刚处理完的公司季度，待办数也是从文件算出来的。点卡片，下面会只显示对应的历史明细。</p>
 </div>
 <script>
 const W=960,H=620;
@@ -157,6 +157,7 @@ const STATIONS=[
  {u:-.34,v:.32,desk:3},{u:.34,v:.32,desk:4},{u:-.72,v:.56,desk:5},
 ];
 const DESK_OF_STAGE={1:1,2:2,3:3,4:3,5:4};
+const STEP_DESK={read:2,write:4,check:3};
 let DATA=null,EVENTS=[],selected=-1,playing=true,animated=true,t=0,last=0,speed=1,hover=-1,feedSig='';
 let zoom=1,panX=0,panY=0,dragging=false,dragX=0,dragY=0,dragStart=[0,0];
 const cv=$('#scene'),ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;
@@ -281,24 +282,27 @@ function deskUnit(u,v,shirt,accent,i,busy){
  ctx.fillStyle='#27233e';ctx.beginPath();ctx.arc(lamp[0],lamp[1],4*s,0,7);ctx.fill();
  ctx.fillStyle=accent;ctx.beginPath();ctx.arc(lamp[0],lamp[1],2.4*s,0,7);ctx.fill();
 }
+function miniBar2(x,y,w,h,done,total,color){box(x,y,w,h,'#3b365c');box(x,y,Math.max(2,w*Math.min(1,done/Math.max(1,total))),h,color)}
 function miniBar(x,y,w,h,counts,total){
  let bx=x;
  STAGES.forEach(s=>{const n=counts[s.id]||0,seg=Math.max(3,w*n/total);box(bx,y,seg-2,h,s.color);bx+=seg});
 }
 function card(x,y,w,h,alpha){roundRect(x,y,w,h,8,alpha===0?'rgba(24,22,42,.92)':'rgba(32,29,56,.92)',C.cardEdge)}
 function overallHud(d){
- const x=24,y=22,w=264,h=102;
+ const x=24,y=22,w=300,h=132,f=d.full_material;
  card(x,y,w,h);
- text('全部活儿',x+14,y+22,12,C.yellow,'left',600);
- text(`${d.total} 份`,x+w-14,y+22,12,C.ink,'right',600);
- miniBar(x+14,y+30,w-28,10,d.stages,d.total);
- const done=d.stages['5']||0,pct=(done/d.total*100).toFixed(1);
- text(`整理好 ${done} / ${d.total}（${pct}%）`,x+14,y+62,12,C.ink,'left',600);
- text(`还差 ${d.total-done} 份`,x+w-14,y+62,11,C.dim,'right',600);
- const idle=d.idle_min;
- text(idle===null||idle===undefined?'最近没在跑':`已经 ${idle<60?Math.round(idle)+' 分钟':(idle/60).toFixed(1)+' 小时'}没动静`,x+14,y+84,12,idle!==null&&idle<10?C.mint:C.coral,'left',600);
- const blocked=Object.values(d.blockers).reduce((a,b)=>a+b,0);
- text(`卡住 ${blocked} 处`,x+w-14,y+84,11,C.dim,'right',600);
+ text('现在正在干的活',x+14,y+22,12,C.yellow,'left',600);
+ const idle=f&&f.idle_min!==null&&f.idle_min!==undefined?f.idle_min:d.idle_min;
+ const running=idle!==null&&idle!==undefined&&idle<=10;
+ text(running?'正在跑':'停着',x+w-14,y+22,12,running?C.mint:C.coral,'right',600);
+ if(f){
+  const labels=[['读原文',f.steps.read||0,f.batches],['挑要点',f.steps.write||0,f.pairs],['复核',f.steps.check||0,f.batches]];
+  labels.forEach((L,i)=>{const yy=y+38+i*25;
+   text(L[0],x+14,yy+9,11,C.dim);
+   miniBar2(x+72,yy,150,8,L[1],L[2],i===0?C.blue:i===1?C.yellow:C.mint);
+   text(`${L[1]} / ${L[2]}`,x+w-14,yy+9,11,C.ink,'right',600)});
+  text(`${f.companies} 家 · ${f.pairs} 份材料 · ${f.blocks.toLocaleString()} 页`,x+14,y+118,11,C.dim);
+ }else text('读不到新材料',x+14,y+60,11,C.coral);
  const rx=W-24,rw=262,ry=22,rh=126;
  card(rx-rw,ry,rw,rh);
  text('刚办完的事',rx-rw+14,ry+22,12,C.yellow,'left',600);
@@ -324,9 +328,9 @@ function deskCard(cx,cy,d,i,state,w){
  if(d.stageIds.length&&DATA){
   const own=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0);
   miniBar(x+12,y+32,cw-24,6,Object.fromEntries(d.stageIds.map(s=>[s,DATA.stages[s]||0])),Math.max(1,own));
-  text(`手上有 ${own} 份`,x+12,y+52,10,C.dim);
+  text(fitText(`待办 ${state.active} 份${state.step?' · '+state.step:''}`,cw-24,10),x+12,y+52,10,C.dim);
  }else text(d.work,x+12,y+52,10,C.dim);
- const line=state.task?`${state.task}${state.age!==null?' · '+state.age+' 分钟前':''}`:nobodyWorking()?'整层都停着':'现在没派活给它';
+ const line=state.task?`${state.task}${state.age!==null?' · '+state.age+' 分钟前':''}${state.total?' · '+state.done+'/'+state.total:''}`:nobodyWorking()?'整层都停着':'现在没派活给它';
  text(fitText(line,cw-24,11,600),x+12,y+68,11,state.task?C.ink:C.dim,'left',600);
  return{x,y,w:cw,h:ch,cx,cy};
 }
@@ -360,34 +364,55 @@ function scene(){
  });
  cv._cards=layout;
  if(DATA)overallHud(DATA);
- const busyN=DATA?deskStates(DATA).filter(s=>s.work==='busy').length:0;
- if(DATA)text(busyN===0?`现在没人干活（文件已经 ${Math.round((DATA.idle_min||0)/60)} 小时没动过）`:`现在 ${busyN} 张桌子在干活`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
+ const busyN=DATA?deskStates(DATA).filter(s=>s.work==='busy').length:0,f=DATA&&DATA.full_material;
+ if(DATA)text(busyN===0?`现在没人干活（${f&&f.idle_min!=null?Math.round(f.idle_min)+' 分钟':Math.round((DATA.idle_min||0)/60)+' 小时'}没动静）`:`正在跑：${(f&&f.work||[]).slice(0,2).map(w=>w.step_name+' '+w.company_quarter).join('、')||busyN+' 张桌子在干活'}`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
 }
-function nobodyWorking(){return DATA&&(!DATA.active||!DATA.active.length)}
+function nobodyWorking(){return DATA&&(!DATA.active||!DATA.active.length)&&(!DATA.full_material||!(DATA.full_material.work||[]).length)}
 function deskStates(d){
- const active=new Set(d.active||[]),idle=d.idle_min;
- const recent=d.recent_work||[];
- const states=DESKS.map(x=>({work:'idle',task:'',age:null,active:0}));
- // currently running work belongs to the desk that owns its stage
+ const states=DESKS.map(()=>({work:'idle',task:'',age:null,active:0,step:'',done:0,total:0}));
+ const f=d.full_material;
+ const STEP_LABEL={read:'通读原文',write:'挑要点成稿',check:'独立复核'};
+ if(f){
+  const pairState={};
+  (f.recent||[]).forEach(r=>{
+   for(const step of ['check','write','read']){
+    const s=r.steps[step];if(!s||s.age_min===null||s.age_min>90||!s.done)continue;
+    const k=STEP_DESK[step],st=states[k];
+    st.work='busy';st.step=STEP_LABEL[step];st.task=r.company_quarter;
+    st.age=Math.round(s.age_min);st.done=s.done;st.total=s.total;
+    pairState[r.company_quarter]=(pairState[r.company_quarter]||0)+1;
+   }
+  });
+  (f.work||[]).forEach(w=>{
+   const k=STEP_DESK[w.step],st=states[k];
+   st.work='busy';st.step=STEP_LABEL[w.step];st.task=w.company_quarter;
+   st.age=Math.round(w.age_min);st.done=w.done;st.total=w.total;
+  });
+  // one active chain of work -> all three desks are on the same company-quarter
+  const keys=Object.keys(pairState);
+  if(keys.length){
+   const cur=keys[0];
+   states[2].work=states[4].work=states[3].work='busy';
+   [2,4,3].forEach(k=>{const st=states[k];if(st.step===''){
+    st.step=STEP_LABEL[{2:'read',4:'write',3:'check'}[k]];st.task=cur;
+    const r=(f.recent||[]).find(x=>x.company_quarter===cur),sc=r&&r.steps[{2:'read',4:'write',3:'check'}[k]];
+    st.done=sc?sc.done:0;st.total=sc?sc.total:({read:f.batches,write:f.pairs,check:f.batches}[{2:'read',4:'write',3:'check'}[k]])};
+   });
+  }
+  states[2].active=f.batches-(f.steps.read||0);
+  states[4].active=f.pairs-(f.steps.write||0);
+  states[3].active=f.batches-(f.steps.check||0);
+ }
+ // older extract pipeline still running -> stage owners are busy too
+ const active=new Set(d.active||[]);
  (d.rows||[]).forEach(r=>{
   if(!active.has(r.company_quarter))return;
   const k=DESK_OF_STAGE[r.stage];if(k===undefined)return;
-  const s=states[k];s.work='busy';s.active++;
-  if(!s.task||r.age_min<s.age){s.task=r.company_quarter;s.age=r.age_min}
- });
- // otherwise show the last thing each desk touched, but only if work is genuinely recent
- const running=idle!==null&&idle!==undefined&&idle<=10;
- if(running){
-  recent.forEach(r=>{
-   const k=DESK_OF_STAGE[r.stage];if(k===undefined)return;
-   const s=states[k];if(s.work!=='busy'){s.work='recent';if(!s.task){s.task=r.company_quarter;s.age=r.age_min}}
-  });
- }
- DESKS.forEach((x,i)=>{
-  if(x.stageIds.length){states[i].active=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0)}
+  const s=states[k];if(s.work==='idle'){s.work='busy';s.step='抄数核对';s.task=r.company_quarter;s.age=r.age_min}
  });
  return states;
 }
+
 function loop(ts){
  const dt=Math.min(80,ts-last||16);last=ts;
  if(playing){t+=dt*speed;const p=(t/1000)%48;$('#trackfill').style.width=(p/48*100).toFixed(1)+'%';
@@ -407,7 +432,7 @@ cv.addEventListener('mousemove',e=>{
  hover=hit(mx,my);cv.style.cursor=hover>=0?'pointer':dragging?'grabbing':'grab';
  const b=$('#bubble');if(hover<0||!DATA){b.style.display='none';return}
  const d=DESKS[hover],n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0),s=deskStates(DATA)[hover];
- b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.tool)}<br>${esc(d.hint)}<br>${esc(d.work)}<br>手上有 ${n} 份活；${s.work==='busy'?'在干 '+esc(s.task):s.task?'刚干过 '+esc(s.task):'现在闲着'}`;
+ b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.tool)}<br>${esc(d.hint)}<br>${esc(d.work)}<br>待办 ${s.active} 份${s.step?'（'+esc(s.step)+'）':''}；${s.work==='busy'?'在干 '+esc(s.task):s.task?'刚干过 '+esc(s.task):'现在闲着'}`;
  b.style.display='block';const wrap=document.querySelector('.wrap').getBoundingClientRect();
  b.style.left=Math.min(e.clientX+14,wrap.right-b.offsetWidth)+'px';b.style.top=Math.max(4,e.clientY-b.offsetHeight-12)+'px';
 });
@@ -422,7 +447,7 @@ function selectDesk(i){
  const d=DESKS[i];if(!DATA)return;
  const n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0),s=deskStates(DATA)[i];
  const blockers=d.stageIds.map(s=>Object.entries(DATA.blockers).filter(([k])=>k===({1:'还没找好材料',2:'数字或要点缺一份',3:'没核对通过',4:'还没整理好',5:'还没整理好'})[s]).map(([k,v])=>`${k} ${v}`)).flat();
- $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.tool)}）｜${esc(d.hint)}<br>${s.work==='busy'?'正在干':'上次干的'}：<b>${esc(s.task||'无')}</b>${s.age!==null&&s.task?'（'+s.age+' 分钟前）':''}；手上有 <b>${n}</b> 份活。${blockers.length?'<br>卡在：'+esc(blockers.join('；')):''}`;
+ $('#detail').innerHTML=`<b>${esc(d.role)}</b>（${esc(d.tool)}）｜${esc(d.hint)}<br>${s.work==='busy'?'正在干':'上次干的'}：<b>${esc(s.task||'无')}</b>${s.age!==null&&s.task?'（'+s.age+' 分钟前）':''}${s.step?' · '+esc(s.step)+(s.total?' '+s.done+'/'+s.total:''):''}；待办 <b>${s.active||n}</b> 份。${blockers.length?'<br>卡在：'+esc(blockers.join('；')):''}`;
  $('#f-stage').value=d.stageIds.length===1?String(d.stageIds[0]):'all';renderTable();
 }
 function renderKpis(d){
@@ -435,7 +460,7 @@ function renderKpis(d){
   const ids=x.stageIds.length?x.stageIds:STAGES.map(s=>s.id),max=d.total,s=deskStates(d)[i];
   const seg=ids.map(s=>`<i style="width:${((d.stages[s]||0)/max*100).toFixed(2)}%;background:${STAGES[s].color}"></i>`).join('');
   const n=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0);
-  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 手上有 ${n} 份活"><span class="nm">${esc(x.role)} · ${s.work==='busy'?'在干':s.work==='recent'?'刚干过':'闲着'}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${x.stageIds.length?n:'拍板'}</span></div>`;
+  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 待办 ${s.active} 份"><span class="nm">${esc(x.role)} · ${s.work==='busy'?'在干':s.work==='recent'?'刚干过':'闲着'}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${s.active||(x.stageIds.length?n:'拍板')}</span></div>`;
  }).join('');
  document.querySelectorAll('.desk-row').forEach(el=>{const go=()=>selectDesk(+el.dataset.i);el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }

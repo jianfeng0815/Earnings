@@ -48,9 +48,26 @@ def snapshot():
 
 
 def events(limit=40):
-    """Recent company-quarter file activity, newest first."""
+    """Recent company-quarter file activity, newest first (both pipelines)."""
     data = snapshot()
     out = []
+    fm = data.get("full_material") or {}
+    for r in fm.get("recent") or []:
+        for step in ("check", "write", "read"):
+            s = (r.get("steps") or {}).get(step) or {}
+            age = s.get("age_min")
+            if age is None or age > 90 or not s.get("done"):
+                continue
+            out.append({
+                "age_min": round(age),
+                "slug": r["slug"],
+                "quarter": r["quarter"],
+                "stage": 2 if step == "read" else 4 if step == "write" else 3,
+                "text": (f"{r['company_quarter']}｜"
+                         + {"read": "通读原文", "write": "挑要点成稿", "check": "独立复核"}[step]
+                         + f"｜{s['done']}/{s['total']}"),
+                "blocked": False,
+            })
     for r in data["rows"]:
         if r["age_min"] is None or r["age_min"] > 90:
             continue

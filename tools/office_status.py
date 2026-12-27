@@ -38,6 +38,8 @@ LOG_NAMES = [
     "tier2_2026Q3_extract.log",
     "extract_run.log",
 ]
+FULL = ROOT / "work" / "full_material"
+STEP_NAME = {"read": "通读原文", "write": "挑要点成稿", "check": "独立复核"}
 
 
 def load_json(path: Path, default=None):
@@ -85,6 +87,82 @@ def dirmax(path: Path):
     stamps = [p.stat().st_mtime for p in path.iterdir() if p.is_file()]
     return max(stamps) if stamps else 0.0
 
+
+
+def full_material_status(now):
+    """The current live pipeline: 46 companies x quarters of official material.
+
+    Each pair has a blocks.json ledger, then read/write/check passes whose output
+    files carry real mtimes. Recent mtimes are the actual "who is working now"
+    signal -- process lists are not needed and would be misleading.
+    """
+    pairs = []
+    for slug_dir in sorted(FULL.iterdir()):
+        if not slug_dir.is_dir():
+            continue
+        for qdir in sorted(slug_dir.iterdir()):
+            ledger = qdir / "blocks.json"
+            if not qdir.is_dir() or not ledger.is_file():
+                continue
+            slug, q = slug_dir.name, qdir.name
+            try:
+                d = load_json(ledger, {})
+                n_blocks = len(d.get("blocks") or [])
+            except (OSError, ValueError):
+                n_blocks = 0
+            steps = {}
+            for step in ("read", "write", "check"):
+                folder = qdir / step
+                if step == "write":
+                    files = [p for p in (qdir / "write.json", qdir / "items_checked.json") if p.is_file()]
+                else:
+                    files = [p for p in folder.glob("[0-9][0-9][0-9][0-9].json")] if folder.is_dir() else []
+                files = [p for p in files if not p.name.endswith(".usage.json")]
+                done = len(files)
+                age = round((now - max(p.stat().st_mtime for p in files)) / 60, 1) if files else None
+                steps[step] = {"done": done, "age_min": age}
+            # same packing rule as tools/full_highlights.py batches()
+            cur, total_batches = 0, 0
+            for b in d.get("blocks") or []:
+                cost = len(b.get("text", "")) + 120
+                if cur and cur + cost > 36000:
+                    total_batches += 1; cur = 0
+                cur += cost
+            if cur: total_batches += 1
+            steps["read"]["total"] = total_batches
+            steps["check"]["total"] = total_batches
+            steps["write"]["total"] = 1
+            age = min((v["age_min"] for v in steps.values() if v["age_min"] is not None), default=None)
+            pairs.append({
+                "slug": slug, "quarter": q, "company_quarter": f"{slug} · {q}",
+                "n_blocks": n_blocks, "steps": steps, "age_min": age,
+            })
+    steps = collections.Counter()
+    work = []
+    for r in pairs:
+        for step in ("read", "write", "check"):
+            s = r["steps"][step]
+            steps[step] += s["done"]
+            if s["age_min"] is not None and s["age_min"] <= 10 and step == "read":
+                work.append({
+                    "slug": r["slug"], "quarter": r["quarter"],
+                    "company_quarter": r["company_quarter"], "step": step,
+                    "step_name": STEP_NAME[step], "age_min": s["age_min"],
+                    "done": s["done"], "total": s["total"],
+                })
+    work.sort(key=lambda x: x["age_min"])
+    age = min((w["age_min"] for w in work), default=None)
+    total_read = sum(r["steps"]["read"]["total"] for r in pairs)
+    return {
+        "pairs": len(pairs), "companies": len({r["slug"] for r in pairs}),
+        "blocks": sum(r["n_blocks"] for r in pairs),
+        "batches": total_read,
+        "steps": dict(steps),
+        "work": work,
+        "idle_min": age,
+        "recent": sorted([r for r in pairs if r["age_min"] is not None],
+                         key=lambda r: r["age_min"])[:24],
+    }
 
 def build():
     now = time.time()
@@ -203,6 +281,8 @@ def build():
                                              else 10 ** 9, x["company_quarter"]))[:24]
     ]
 
+    fm = full_material_status(now)
+
     return {
         "generated_at": time.strftime("%Y-%m-%d %H:%M"),
         "total": len(rows),
@@ -220,6 +300,7 @@ def build():
         "active": [r["company_quarter"] for r in sorted(active, key=lambda x: x["age_min"] or 0)],
         "recent_work": recent_work,
         "idle_min": min((v["idle_min"] for v in logs.values()), default=None),
+        "full_material": fm,
         "logs": logs,
         "company_stages": {k: dict(sorted(v.items())) for k, v in sorted(companies.items())},
         "delivered_tier1": DELIVERED_TIER1,
