@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Sonic Racing: CrossWorlds 定档 Sept. 25, 2025。",
+      "ok": true,
+      "reason": "B19.2 图表连续给出官方名和 (Sept. 25, 2025)，上下文 Multiple new releases of major IPs planned 支持新品管线/定档；引文覆盖完整图表项，未扩张范围或因果。"
+    },
+    {
+      "text": "产品数据：Persona 5 Royal 于 2019 年发行，首年销量 1.03 million units，累计 7.25 million units。",
+      "ok": false,
+      "reason": "数字在 B21.2 出现，但引文为跨栏 OCR 拼接，夹入无关栏文字并止于 including the，未覆盖完整句；不满足连续整句与逐字支持要求。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B19.2",
+      "fact": "Football Manager 26 定档 Nov. 9, 2025。",
+      "quote": "Football          legacyMultipleIP Europeanreleases plannedIP and             legacyMultipleIP Europeanreleases plannedIP and\n       Contents Business, has the strength of owning abundant IP assets that can maximize value across various revenue models. Leveraging this                                                                                                                                                                  (Nov.Manager9, 2025)26   Announced mainstay titles (release schedule undecided)"
+    },
+    {
+      "code": "B19.2",
+      "fact": "RAIDOU Remastered: The Mystery of the Soulless Army 定档 June 19, 2025。",
+      "quote": "RAIDOU Remastered:\n        overly dependent on the presence or absence of a new hit title.                                                                                                                                                                                                                                    The(JuneMystery19, 2025)of the Soulless Army"
+    },
+    {
+      "code": "B19.2",
+      "fact": "Persona5: The Phantom X 于 June 2025 在日本和全球市场开启正式服务。",
+      "quote": "In June 2025, we launched\n                                                                                                                                                                                                                                                                                                        official service for Persona5: The Phantom X in Japan and global markets. By"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Persona 5 Royal 于 2019 年发行，首年销量 1.03 million units，累计 7.25 million units。",
+      "reason": "当前引文未覆盖完整句且为分栏混排，不应以该引文作为入表依据。"
+    }
+  ]
+}

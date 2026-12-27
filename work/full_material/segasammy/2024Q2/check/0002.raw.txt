@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Shin Megami Tensei Ⅴ Vengeance 于 Jun. 14, 2024 面向全球上线，平台为 Multi-platform。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明 Title、Launch、Region、Platform 对应值，引文为该行连续摘录；无因果表述。"
+    },
+    {
+      "text": "新品管线：Super Monkey Ball Banana Rumble 于 Jun. 25, 2024 面向全球在 Nintendo Switch™ 上线。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明产品、Jun. 25, 2024、Global、Nintendo Switch™，引文连续覆盖该行；无因果表述。"
+    },
+    {
+      "text": "新品管线：Persona5：The Phantom X 于 Apr. 12, 2024 在 iOS/Android 上线，材料标注 *Licensing out。",
+      "ok": true,
+      "reason": "B16 同一行的连续片段逐字列明 F2P、产品、Apr. 12, 2024、iOS/Android 与 *Licensing out；无因果表述；同行另有范围文字见 missing。"
+    },
+    {
+      "text": "新品管线：Metaphor: ReFantazio 于 Oct. 11, 2024 面向全球上线，平台为 Multi-platform。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明产品、Oct. 11, 2024、Global、Multi-platform，引文连续覆盖该行；无因果表述。"
+    },
+    {
+      "text": "新品管线：SONIC X SHADOW GENERATIONS 于 Oct. 25, 2024 面向全球上线，平台为 Multi-platform。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明产品、Oct. 25, 2024、Global、Multi-platform，引文连续覆盖该行；无因果表述。"
+    },
+    {
+      "text": "新品管线：Sonic Rumble 的 Launch 为 This Winter，面向全球，平台为 iOS/Android。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明 Launch 为 This Winter、Region 为 Global、Platform 为 iOS/Android，连续摘录覆盖该行；无因果表述。"
+    },
+    {
+      "text": "新品管线：Football Manager 25 (TBD) 的 Launch 为 TBD，面向全球，平台为 Multi-platform。",
+      "ok": true,
+      "reason": "B16 表格行逐字列明 Football Manager 25 (TBD)、Launch TBD、Global、Multi-platform，连续摘录覆盖该行；无因果表述。"
+    },
+    {
+      "text": "新品管线：业绩演示将 SONIC X SHADOW GENERATIONS、Metaphor: ReFantazio、Football Manager 25 (TBD) 列为 Q3 及以后全面销售的主要 Full Game 新作。",
+      "ok": true,
+      "reason": "B14 连续摘录含 Full Game 行、三款具名作品和 scheduled in and after Q3 的 Full-scale sales 表述；为排期/计划，无因果表述。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B16",
+      "fact": "Persona5：The Phantom X 的 Apr. 12, 2024 / iOS/Android / *Licensing out 行还列有 Traditional/Simplified Chinese, Hangul；要点清单未记录这一同行范围文字。",
+      "quote": "Traditional/Simplified                  F2P        Persona5：The Phantom X                                        Apr. 12, 2024                            iOS/Android      *Licensing out                                                                                                                                                   Chinese, Hangul"
+    },
+    {
+      "code": "B18",
+      "fact": "Consumer Area: Major New Titles 页面列出 SONIC X SHADOW GENERATIONS (Oct. 25, 2024)、Metaphor: ReFantazio (Oct. 11, 2024)、Sonic Rumble (To be released this Winter)，构成具名主要新作及日期/发售窗口。",
+      "quote": "(Reference) Consumer Area: Major New Titles\n\n\n\n\n                                                         SONIC X SHADOW GENERATIONS (Oct. 25, 2024)\n                                                                    ⒸSEGA\n\n\n\n\n            Metaphor: ReFantazio (Oct. 11, 2024)\n              ⒸATLUS. ⒸSEGA.\n\n                                                                   Sonic Rumble (To be released this Winter)"
+    }
+  ],
+  "junk": []
+}

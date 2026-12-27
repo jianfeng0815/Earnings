@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Free Fire 已进入第九年，仍持续吸引超过1亿平均日活跃用户。",
+      "ok": true,
+      "reason": "D.2 连续原文含 Free Fire、in its ninth year、over 100 million average daily active users，产品名/数字/状态一致，且覆盖完整句。"
+    },
+    {
+      "text": "新品管线：两款新手游均基于强、全球知名 IP；Monster Hunter Outlanders 是生存狩猎动作游戏，由 Tencent 开发，基于 Capcom 标志性系列。",
+      "ok": true,
+      "reason": "D.2 连续原文含 announced two mobile games 与 Monster Hunter Outlanders 的类型、开发方和 Capcom's iconic franchise，状态与引文覆盖完整。"
+    },
+    {
+      "text": "战略指引：本季度 Undersea Mystery 把 Songkran 灵感的海洋主题集成进地图本身，创建通向新海底领域的入口、新增可探索与争夺的领土，并在 hydro zones 和 fishing ponds 搜寻强力装备。",
+      "ok": true,
+      "reason": "D.2 连续原文含 Undersea Mystery、this quarter、map itself、new undersea realm、hydro zones and fishing ponds 等，发生状态与玩法细节一致，覆盖完整句。"
+    },
+    {
+      "text": "战略指引：Fire Kickoff 把足球元素引入地图本身，将部分地图变为足球场；淘汰玩家进入一对一足球对决争取重返比赛，新足球形态可化身足球加速并突袭。",
+      "ok": true,
+      "reason": "D.2 连续原文含 Fire Kickoff、football field、one-on-one football showdown、new football form 等，产品名与玩法状态一致，覆盖完整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D.2",
+      "fact": "Power World Online 是开放世界多人生存冒险游戏，由 Garena 开发并发行、经 PocketPair 授权；属于 announced two mobile games 的新手游管线。",
+      "quote": "We announced two mobile games, both built on strong globally recognized IP, Power World Online is an open-world multiplayer survival adventure game developed and published by Garena under license from PocketPair."
+    },
+    {
+      "code": "C1",
+      "fact": "C1 的 Garena 板块显示，Q2 2026 Quarterly Active Users 为 666.3 Million、Quarterly Paying Users 为 68.1 Million；Q2 2025 分别为 664.8 和 61.8，对应 0.2% 与 10.2%。",
+      "quote": "      666.3 Million\n              Quarterly Active Users\n\n\n        Q2                      666.3        2026\n\n                                             0.2%\n        Q2\n        2025                                664.8\n\n\n       MM 0  100 200 300 400 500 600 700\n\n       68.1 Million\n              Quarterly Paying Users\n\n\n        Q2                          68.1        2026\n\n                                                10.2%\n         Q2\n         2025                                61.8\n\n\n       MM 0   10  20  30  40  50  60  70"
+    }
+  ],
+  "junk": []
+}

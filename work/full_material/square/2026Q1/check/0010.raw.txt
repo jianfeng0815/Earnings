@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：新 IP 游戏 The Adventures of Elliot: The Millennium Tales 定档 6 月发售。",
+      "ok": false,
+      "reason": "所给引文跨 D.10/D.11 拼接且从句中截断，不是单个原文块的连续摘录，也未覆盖完整句；产品名和 6 月计划状态只在跨块完整句中出现。"
+    },
+    {
+      "text": "战略指引：FY2027/3 业绩预测假设 Magic: The Gathering 与 FINAL FANTASY 联动授权收入不会重复；该联动此前对 FY2026/3 结果贡献显著。",
+      "ok": true,
+      "reason": "引文为 D.10 连续整句，逐字支持 FY2027/3 假设、Magic: The Gathering 与 FINAL FANTASY 联动、FY2026/3 贡献显著及 FY2027/3 不再重复。"
+    },
+    {
+      "text": "业绩会问答：业绩会关于 HD Games 在大规模新系列作品开发预算更大时能否维持同等或更高盈利水平的问题，管理层回答称主要作品盈利能力取决于单款作品特性，并举例 FINAL FANTASY 与 DRAGON QUEST 的粉丝基础和客户人口结构不同。",
+      "ok": true,
+      "reason": "引文为 D.11 连续摘录并覆盖 Q 与 A 的完整句，逐字支持 HD Games 问题范围、同等或更高盈利、较大开发预算、FINAL FANTASY/DRAGON QUEST 的粉丝基础与客户人口结构差异。"
+    },
+    {
+      "text": "业绩会问答：业绩会答复称公司目前运营三款 MMO：FINAL FANTASY XIV、DRAGON QUEST X Online、FINAL FANTASY XI，且各自角色不同。",
+      "ok": true,
+      "reason": "引文为 D.11 连续整句，逐字支持目前运营三款 MMO、三个官方名称及各自角色不同。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D.11",
+      "fact": "业绩会答复称 FINAL FANTASY XI 由已游玩多年的玩家支持，运营基础是维持可让这些玩家继续有信心地享受该作的运营。",
+      "quote": "FINAL FANTASY XI is supported by fans who have played it for many years, and the\n        foundation is to maintain operations that allow them to continue enjoying the title with confidence."
+    },
+    {
+      "code": "D.11",
+      "fact": "业绩会答复称 DRAGON QUEST X Online 在日本持续表现稳健，并由稳固客户基础支持。",
+      "quote": "DRAGON QUEST\n       X Online continues to perform steadily in Japan, supported by a solid customer base."
+    }
+  ],
+  "junk": []
+}

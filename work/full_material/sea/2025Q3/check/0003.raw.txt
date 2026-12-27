@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Free Fire 的 Squid Game 联动加入 Red Light, Green Light 和 The Glass Bridge 等标志性挑战；逐字稿称 Rhinelite Greenlight Challenge 本季度被游玩超过 3 亿次。",
+      "ok": true,
+      "reason": "引文为 D.3 连续摘录且覆盖整句；Free Fire、Squid Game、Rhinelite Greenlight Challenge、Red Light, Green Light、The Glass Bridge、more than 300 million times、in the quarter 均有逐字依据，incorporated/iconic challenges/such as 支持加入及等标志性挑战，无额外因果。"
+    },
+    {
+      "text": "产品数据：业绩陈述补充，Chapter 2 event 承接今年第一季度 Chapter 1 的成功；基于玩家反馈和表现洞察，加入新忍者角色、新攻击机制、备受追捧的收藏品和新一对一模式，让玩家使用系列标志性能力；Chapter 2 在用户参与度和收入上超过 Chapter 1。",
+      "ok": false,
+      "reason": "引文虽为 D.3 连续摘录且覆盖整句，但原文仅称 we identified ...，未逐字支持「加入」这一已实施状态；发生/实施状态被增强，且 Chapter 2 event 未完整保留材料中的具名活动名称。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D.3",
+      "fact": "Free Fire 有两个 high-impact campaigns：Squid Game 和 Naruto Shippuden Chapter 2。",
+      "quote": "Free Fire Anchor is a strong performance with two high-impact campaigns, Squid Game and Naruto Shippuden Chapter 2. The campaigns received a huge positive response, accelerating our growth momentum from the previous quarter."
+    },
+    {
+      "code": "D.3",
+      "fact": "Chapter 1 在地图中搭建 ninja village 并引入 main anime characters 的 iconic attack skills；Chapter 2 引入 rogue ninja characters 的 attack skills（fireballs, black fire, exploding birds），并重新设计地图以呈现 a desertoid version of the Ninja Village。",
+      "quote": "In Chapter 1, we had built this ninja village into our map and introduced iconic attack skills from the main anime characters. In Chapter 2, we introduced attack skills that were specifically from the rogue ninja characters, like fireballs, black fire, and exploding birds. and redesigned the map to feature a desertoid version of the Ninja Village."
+    },
+    {
+      "code": "D.3",
+      "fact": "EA Sports FD Mobile 上月在 Vienna 上线，扩大 publishing portfolio。",
+      "quote": "Beyond Free Fire, we continue to expand our publishing portfolio with the launch of EA Sports FD Mobile in Vienna last month."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：业绩陈述补充，Chapter 2 event 承接今年第一季度 Chapter 1 的成功；基于玩家反馈和表现洞察，加入新忍者角色、新攻击机制、备受追捧的收藏品和新一对一模式，让玩家使用系列标志性能力；Chapter 2 在用户参与度和收入上超过 Chapter 1。",
+      "reason": "原文仅称 we identified ...，不支持「加入」这一已实施状态；发生/实施状态被增强，按现表述不应进表。"
+    }
+  ]
+}

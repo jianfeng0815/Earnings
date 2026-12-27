@@ -1,0 +1,62 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：管理层称 Hoyeon 正在最终打磨，并开展追加测试。",
+      "ok": true,
+      "reason": "B.3 连续整句逐字含 Hoyeon、finally polishing 与 additional testing，状态一致。"
+    },
+    {
+      "text": "业绩会问答：业绩会问及 Lineage M 与 Lineage 2M、Lineage W 销售差异是否源于知识产权、变现或竞争者。",
+      "ok": true,
+      "reason": "B.2 连续整句逐字列 Lineage M、Lineage 2M、Lineage W，并以疑问句列出 IP、monetization、competitors，因果强度未加强。"
+    },
+    {
+      "text": "业绩会问答：管理层承认 Lineage M 与 Lineage 2M、Lineage W 之间存在差异，并称后两款 Lineage 产品受到激烈竞争影响。",
+      "ok": true,
+      "reason": "B.2 连续两句逐字承认差异并称 the other two Lineage titles were affected by fierce competition，受影响强度一致。"
+    },
+    {
+      "text": "业绩会问答：管理层称，Lineage M 最近成功更新后，流量出现明显上升趋势。",
+      "ok": true,
+      "reason": "B.2 连续整句逐字含 Lineage M、recent successful update 与 clear upward trend in the traffic，状态一致。"
+    },
+    {
+      "text": "业绩会问答：管理层称，对 Lineage 2M、Lineage W 采用类似方式可吸引新用户及流失用户回归；公司将增加新内容并开新服，使玩家更容易重新游玩，并预期销售和流量显著回升。",
+      "ok": true,
+      "reason": "B.2 连续两句逐字含 similar approach、new users/lost users、add new content、open a new server 及 we believe...significant rebound，计划与预期强度一致。"
+    },
+    {
+      "text": "业绩会问答：管理层回应 Battle Crush 是否令人失望时称，是否令人失望取决于预期；尝试新类型游戏时，并不必然期待完美且最成功的财务结果。",
+      "ok": true,
+      "reason": "B.3 连续两句逐字含 the Battle Crush、depends on your expectations 与 don't necessarily always expect...，问答回应和强度一致。"
+    },
+    {
+      "text": "业绩会问答：管理层称，Project G 正式命名为 TACTAN，是结合策略游戏与模拟的新类型游戏；相较侧重简单战术的既有策略游戏，TACTAN 具备强调玩法的独特卖点；TACTAN 的全面变现方式正在内部和外部深入讨论。",
+      "ok": true,
+      "reason": "B.3 连续三句逐字含 Project G/TACTAN、new genre、unique selling points、fully monetize 及 deeply discussing internally and externally，状态一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.2",
+      "fact": "业绩会问题提及 Lineage M 过去收入/销售稳定，Lineage 2M 和 Lineage W 的结构性弱点已暴露。",
+      "quote": "As far as I understand, Lineage M showed stable revenue, stable sales from the past, whereas Lineage 2M and Lineage W's structural weaknesses have already been exposed."
+    },
+    {
+      "code": "B.2",
+      "fact": "业绩会问题称 Battle Crush 近期上线结果令人失望，并问及原因。",
+      "quote": "First one is about the disappointing results from the recent launch of Battle Crush. What do you think are the reasons for the disappointing results?"
+    },
+    {
+      "code": "B.2",
+      "fact": "业绩会问题提及将发布的 blockbuster games 包括 TACTAN 和 AION 2，并问及这些 blockbuster titles 如何能成功。",
+      "quote": "Secondly, you mentioned blockbuster games to be released, including TACTAN and AION 2. How can these blockbuster titles be successful in your opinion?"
+    },
+    {
+      "code": "B.3",
+      "fact": "管理层回答最受期待 blockbuster IPs 时提及 LLL 和 AION 2，称两个项目的开发团队对该游戏类型有深入理解，并具备技术专长和经验，且期待项目团队最终推出新游戏。",
+      "quote": "Regarding the second part of your questions, the most anticipated blockbuster IPs. For LLL and AION 2, the dev team for these two projects have a strong understanding of the genre and technical expertise as well as experiences. We are excited for the project teams to finally come up with the new games."
+    }
+  ],
+  "junk": []
+}

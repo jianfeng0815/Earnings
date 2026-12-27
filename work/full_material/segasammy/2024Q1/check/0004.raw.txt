@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Football Manager 2024 于 2023年11月7日发行，全球累计玩家数为 9 million。",
+      "ok": true,
+      "reason": "原文块有 (Nov. 7, 2023) Football Manager 2024 与 Global cumulative number of players: 9 million*，并有脚注说明括号内日期为 release dates 及玩家口径；引文连续覆盖标题日期和相关 bullet。"
+    },
+    {
+      "text": "产品数据：Unicorn Overlord 于 2024年3月8日发行，全球累计销量达 500K units。",
+      "ok": true,
+      "reason": "原文块有 (Mar. 8, 2024) Unicorn Overlord 与 Achieved its global cumulative sales* of 500K units，并有脚注说明括号内日期为 release dates 及销量口径；引文连续且覆盖整句。"
+    },
+    {
+      "text": "新品管线：SONIC x SHADOW GENERATIONS 计划于 2024 年秋季在主机和 PC 上线。",
+      "ok": false,
+      "reason": "引文不属于 B15-B31 任一原文块；本次原文未逐字出现 SONIC x SHADOW GENERATIONS、fall 2024 或 For Console & PC，只有 B29 的 Sonic series 泛称，无法支持产品名、上线窗口和平台。"
+    },
+    {
+      "text": "产品数据：P Hokuto No Ken Bokyosei 于 May 2023 初始导入，截至 Mar, 2024 累计导入 18K units，贡献 52 weeks。",
+      "ok": true,
+      "reason": "B20 引文为连续摘录，覆盖 P Hokuto No Ken Bokyosei 的 Initial installation、Cumulative installed units、Contributed weeks in utilization 三个 bullet；产品名、日期、数字、累计/截至范围一致，无额外因果强度。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B17",
+      "fact": "Consumer Area / F2P: Sales Trend 列示 Project SEKAI COLORFUL STAGE feat. Hatsune Miku、PHANTASY STAR ONLINE 2 (2012/7～)、SEGA NET MAHJONG MJ (2013/7～)、PHANTASY STAR ONLINE 2 NEW GENESIS。",
+      "quote": "Consumer Area / F2P: Sales Trend\n\n    Project SEKAI COLORFUL STAGE feat. Hatsune Miku                                                                                                                                                    (Unit: billion yen)\n\nPHANTASY STAR ONLINE 2 (2012/7～)\nSEGA NET MAHJONG MJ (2013/7～)\n                         PHANTASY STAR ONLINE 2\n                      NEW GENESIS"
+    },
+    {
+      "code": "B20",
+      "fact": "Smart Pachislot Hokuto No Ken 初始导入为 Apr. 2023，截至 end of Mar. 2024 累计导入 84K units（其中 approx. 5K units 在 FY2023/3 提前交付），Contributed weeks in utilization* 为 57 weeks。",
+      "quote": "Smart Pachislot Hokuto No Ken\n                                                                            •   Initial installation: Apr. 2023\n                                                                            •  Cumulative installed units: 84K units (As of end of Mar.\n                                                                    2024)\n                                                                                                            *Of the above, approx. 5K units were delivered in advance during FY2023/3\n                                                                            •  Contributed weeks in utilization*: 57 weeks"
+    },
+    {
+      "code": "B28",
+      "fact": "FY2025/3 Forecast 中，Pachislot 预期从 Smart Pachislot Hokuto No Ken 在 previous fiscal year 的 strong sales 出现 reactionary decline。",
+      "quote": "•   Pachislot: Expect the reactionary decline from the strong sales of\n                                                                        Smart Pachislot Hokuto No Ken in previous fiscal year"
+    },
+    {
+      "code": "B28",
+      "fact": "FY2025/3 Forecast 中，Pachinko Unit sales 预期因 introduction of e Hokuto No Ken 10（our first smart pachinko）and other factors 从 previous fiscal year 增加。",
+      "quote": "•   Pachinko: Unit sales increase from the previous fiscal year due\n                                                                               to the introduction of e Hokuto No Ken 10, our first     Pachinko      Ordinary Income                        41.9          23.5\n                    Adjusted EBITDA                       44.5          26.5                       smart pachinko, and other factors"
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：SONIC x SHADOW GENERATIONS 计划于 2024 年秋季在主机和 PC 上线。",
+      "reason": "引文不属于 B15-B31 任一原文块；本次原文未逐字出现 SONIC x SHADOW GENERATIONS、fall 2024 或 For Console & PC，只有 B29 的 Sonic series 泛称，无法支持产品名、上线窗口和平台。"
+    }
+  ]
+}

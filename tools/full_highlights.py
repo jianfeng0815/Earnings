@@ -278,6 +278,12 @@ SYS_AUDIT = """你是独立的复核编辑，正在核对「游戏行业财报 M
 最终要点必须同时有具名产品和具体事实（上线/定档/测试/版号日期、产品级数字或销量纪录、版本/联动/跨平台的具体动作、管理层就游戏业务的具体问答）。「表现强劲」「大获成功」「稳步上线」「表现稳定」「取得全球性成功」「开局良好」等没有数字或事件的评价句一律判 false。每条要点不超过 80 字（《》里含四个以上英文字母的官方名称时不超过 90 字），一条只写一个产品的一件事实；宁可拆成两条，也不要写长句。宁缺勿错，不足 8 条也不凑数。"""
 
 
+def select_final(slug, q, items):
+    """Apply the published Excel rules to a final item (no side effects)."""
+    import full_export as X
+    return X.select(slug, q, items)
+
+
 def cmd_synthesis(slug, q, items):
     """One independent consolidation of all read candidates and check reports."""
     cs = all_candidates(slug, q)
@@ -315,10 +321,14 @@ def cmd_synthesis(slug, q, items):
     inp = prompt + f"\n\n候选共 {len(pool)} 条：\n" + lines
     if rejected:
         inp += "\n\n复核认为这些表述不该进表：" + "；".join(sorted(rejected))[:1500]
+    keep = [x.get("fact", "") for x in missing if x.get("fact")]
+    if keep:
+        inp += ("\n\n独立复核认为下列重点是上一稿漏掉的，必须优先考虑（仍须逐字核实引文）：\n"
+                + "\n".join("- " + x[:160] for x in keep[:40]))
     if items:
         inp += "\n\n上一稿要点（可参考，但不受其限制）：\n" + "\n".join("- " + x["text"] for x in items)
     dest = OUT / slug / q / "synthesis.json"
-    ans = call(inp, SYS_AUDIT, dest, f"synthesis:{slug}:{q}:v3")
+    ans = call(inp, SYS_AUDIT, dest, f"synthesis:{slug}:{q}:v4")
     out = []
     for it in ans.get("items", []):
         if item_check(it): continue
@@ -327,6 +337,9 @@ def cmd_synthesis(slug, q, items):
         c = next((x for x in pool if flat(x.get("quote", ""))[:120] == flat(it.get("quote", ""))[:120]), None)
         if c: it["file"] = c.get("file", it["file"]); it["page"] = c.get("page", it["page"])
         it.setdefault("supporting", [])
+        # The published Excel rules are part of the write contract: an item
+        # that cannot reach the table must not be published as a final item.
+        if not select_final(slug, q, [it])[0]: continue
         out.append(it)
     (OUT / slug / q / "final_items.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     print("SYNTH", slug, q, "pool", len(pool), "items", len(out), flush=True)

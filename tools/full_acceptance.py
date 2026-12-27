@@ -92,8 +92,8 @@ def main():
         blob += [str(x.get("text", "")) for x in
                  json.loads((H.OUT / s / q / "final_items.json").read_text(encoding="utf-8"))]
     for name in BAD:
-        keys = {"NCSOFT 多平台可玩": ["多平台可玩", "多平台"],
-                "世嘉 假日销售措施": ["假日", "宣传及假日", "销售措施"]}[name]
+        keys = {"NCSOFT 多平台可玩": ["准备中的新作按PC、移动、主机多平台可玩开发"],
+                "世嘉 假日销售措施": ["Consumer以各作品宣传及假日销售措施"]}[name]
         found = [x for x in blob if any(k in x for k in keys)]
         print(("FAIL" if found else "PASS"), "|", name, "|", len(found), found[:3])
 

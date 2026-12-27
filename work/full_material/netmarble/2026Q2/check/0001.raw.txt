@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：SOL: enchant 于 6 月上线。",
+      "ok": false,
+      "reason": "引文仅为句首片段，未覆盖完整句；虽支持产品名和 launched in June，但不满足整句覆盖要求。"
+    },
+    {
+      "text": "产品数据：2Q 末主要游戏收入占比为 Marvel Contest of Champions 9%，The Seven Deadly Sins: Origin、Lotsa Slots、Jackpot World、Cash Frenzy 各 7%，The Seven Deadly Sins: GRAND CROSS 5%。",
+      "ok": true,
+      "reason": "引文为 C.1 完整连续句，逐字覆盖 as of the end of the second quarter、所有官方名、9%/7% each/5% 与 revenue contribution 范围。"
+    },
+    {
+      "text": "产品数据：The Seven Deadly Sins: Origin 因完整季度收入贡献，占总收入 7%。",
+      "ok": true,
+      "reason": "引文为 C.1 完整连续句，逐字覆盖 The Seven Deadly Sins: Origin、full- quarter revenue contribution、7% of total revenue；benefited from/accounting for 未超过要点因果强度。"
+    },
+    {
+      "text": "产品数据：游戏组合收入构成中，뱀피르占 5%，세븐나이츠 리버스占 4%，SOL: enchant、RF 온라인 넥스트、레이븐2、스톤에이지 키우기、나혼자만 레벨업:ARISE、몬길: STAR DIVE 各占 3%。",
+      "ok": false,
+      "reason": "本批原文块不含该图表片段；引文为表格碎片且未覆盖完整句，无法逐字核验名称与 5%/4%/3% 的对应及各占范围。"
+    },
+    {
+      "text": "业绩会问答：管理层称 The Seven Deadly Sins: GRAND CROSS 已运营 7 年，2024、2025、2026 年收入均超 1000 亿韩元。",
+      "ok": true,
+      "reason": "引文为 C.2 完整连续句，逐字覆盖 servicing for seven years、2024/2025/2026、over KRW 100 billion 与产品名；无额外因果强化。"
+    },
+    {
+      "text": "产品数据：The Seven Deadly Sins: GRAND CROSS 收入显著增长，由去年以来实施的留存改善举措及 7 周年更新支撑。",
+      "ok": true,
+      "reason": "引文为 C.1 完整连续句，逐字覆盖产品名、significant revenue growth、supported by、since last year 与 seventh anniversary update，因果强度一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B7",
+      "fact": "몬길: STAR DIVE、SOL: enchant 等新作上线。",
+      "quote": "- 신작(몬길: STAR DIVE, SOL: enchant 등) 출시등으로전분기대비증가"
+    },
+    {
+      "code": "B8",
+      "fact": "26年下半年计划推出包括 나혼자만레벨업: KARMA、샹그릴라프론티어: 일곱최강종、프로젝트이지스 在内的 3 款新作。",
+      "quote": "신작라인업    • 26년하반기에는나혼자만레벨업: KARMA, 샹그릴라프론티어: 일곱최강종,\n\n         프로젝트이지스를포함한신작3종을출시할예정"
+    },
+    {
+      "code": "C.1",
+      "fact": "业绩会演示中称下半年计划推出三款新作：Solo Leveling: KARMA, Shangri-La Frontier: The Seven Colossi, and PROJECT AEGIS。",
+      "quote": "Upcoming game lineup. In the second half, we plan to release three new titles: Solo Leveling: KARMA, Shangri-La Frontier: The Seven Colossi, and PROJECT AEGIS."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：游戏组合收入构成中，뱀피르占 5%，세븐나이츠 리버스占 4%，SOL: enchant、RF 온라인 넥스트、레이븐2、스톤에이지 키우기、나혼자만 레벨업:ARISE、몬길: STAR DIVE 各占 3%。",
+      "reason": "本批原文块不含该图表连续摘录，且引文为表格碎片未覆盖整句，产品名、百分比和各占范围不能逐字核验。"
+    }
+  ]
+}

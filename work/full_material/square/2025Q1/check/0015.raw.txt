@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：“Bravely Default: Flying Fairy HD Remaster”定于 2025 年 6 月推出，与 Nintendo Switch 2 发售同步。",
+      "ok": false,
+      "reason": "所给引文在 E.7 末尾截断为“Nintendo Sw”，未覆盖 E.8 开头的“itch 2.”，不完整支撑 Nintendo Switch 2 且未覆盖整句。"
+    },
+    {
+      "text": "新品管线：“FINAL FANTASY VII REMAKE INTEGRADE”预定推出 Nintendo Switch 2 版本。",
+      "ok": true,
+      "reason": "引文为 E.8 连续完整句，逐字支持官方名、version、Nintendo Switch 2 及 slated to release 的计划状态。"
+    },
+    {
+      "text": "产品数据：“FINAL FANTASY VII REBIRTH”的 PC 版本在 FY2024/3 销售强劲；“FINAL FANTASY XVI”的 PC 版本获得许多客户积极反响。",
+      "ok": false,
+      "reason": "事实前半被支持，但引文停在 illustrating，未覆盖后接 that we are steadily... 的整句，按覆盖整句要求不通过。"
+    },
+    {
+      "text": "新品管线：“DRAGON QUEST I & II”被列为此前已公布标题之一。",
+      "ok": false,
+      "reason": "previously announced titles such as 支持该状态，但引文跨页拼接且截止 as well as，未作为该块连续摘录覆盖完整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "E.8",
+      "fact": "“Kingdom Hearts franchise”的 Steam 版本通过捆绑销售与促销定价组合，为更多客户创造了访问这些游戏的机会。",
+      "quote": "For example,\n                                                      with the Steam version of the Kingdom Hearts franchise, we\n                                            were able to create opportunities for even more customers to\n                                              access the games by combining bundle sales with\n                                                   promotional pricing."
+    },
+    {
+      "code": "E.8",
+      "fact": "FY2025/3 期间，官方列举了 “FINAL FANTASY” 与 “Magic: The Gathering” 的卡牌游戏联动作为已展开的 IP 产品示例。",
+      "quote": "Under this new organizational structure, we rolled out a\n                                                           diversity of IP offerings in FY2025/3. Examples included pop-\n                                           up stores, and a card game tie-up between FINAL FANTASY\n                                           and Magic: The Gathering."
+    }
+  ],
+  "junk": []
+}

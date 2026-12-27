@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：管理层回答称，用户 CBT 对 Chrono Odyssey 和 ArcheAge Chronicles 等标题最重要，且这些标题将进行 CBT。",
+      "ok": true,
+      "reason": "引文为 B.3 连续完整两句，逐字支持 user's CBT、Chrono Odyssey、ArcheAge Chronicles 及 There's going to be CBT，重要性与计划状态一致。"
+    },
+    {
+      "text": "业绩会问答：管理层回答称，Chrono Odyssey 计划在上半年运行 CBT，工作室正努力满足该时间线；本周将进行 closed internal core test，检查安全方面并筛选不同 build。",
+      "ok": true,
+      "reason": "引文为连续完整两句，逐字支持 Chrono Odyssey、first half of the year、this week、工作室赶时间线、closed internal core test 及安全/build 筛查，计划状态一致。"
+    },
+    {
+      "text": "业绩会问答：管理层回答称，ArcheAge Chronicles 4 月将进行 closed door user test，并检查多个方面，相关日程按计划推进。",
+      "ok": true,
+      "reason": "引文为连续完整三句，逐字支持 ArcheAge Chronicles、April、closed door user test、various different aspects 及 according to plan，计划状态一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.3",
+      "fact": "业绩会问答：管理层回答称，对 Chrono Odyssey 与 ArcheAge Chronicles 等标题，希望把首次展示到开始服务之间的时间控制在约一年左右。",
+      "quote": "Chrono Odyssey and ArcheAge Chronicles, the action RPGs, as well as some of the mid-core titles that are being developed by Ocean Drive. Before they are officially released, we want to make sure that we continuously feature these games across the global stage. What's most important, however, is the user's experience and the feedback we get from them. We are very mindful of managing the time from which it is first showcased to the timing where it starts to be serviced. We do not want to extend that time period. We want to make sure that it's kept within about one year or so."
+    },
+    {
+      "code": "B.3",
+      "fact": "业绩材料中称，God Save Birmingham 会通过季节性更新延长 DLC 与 PLC 之间的周期，并引入不同实时服务元素以提升便利性、增加内容多样性；该作不是付费取胜模式。",
+      "quote": "Another good example would be the Ocean Drive Zombie Survival, God Save Birmingham. What we do is we provide various seasonal updates in order to extend the period between the DLC and the PLC of the game. Basically it's not a pay to win model. However, we are able to bring various different elements of the live servicing in order to enhance the convenience and also to provide more variety of elements for the gamers that could help, and also for us as a company to expect for sustainability of the earnings stream that we make."
+    },
+    {
+      "code": "B.3",
+      "fact": "业绩材料中称，Lost Eidolons: Veil of the Witch 与 Section 13 属于更偏纯单机模型的示例，可期待 DLC 与续作，但不含长期实时服务元素。",
+      "quote": "The second type of the model, unlike the first one, these will be more purely single player focused. Basically in playing these games, you can look forward to DLCs and the sequels, but basically there is no element in terms of the long term live servicing aspect. Basically, the game ends when the player reaches the end. A good example of those would be games like Lost Eidolons: Veil of the Witch and Section 13, and some other well-known global IP such as The Witcher, Elden Ring, and Fire Emblem."
+    }
+  ],
+  "junk": []
+}

@@ -1,0 +1,82 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：The Adventure of Elliot: The Millennium Tales 于 6 月 18 日发售。",
+      "ok": false,
+      "reason": "原文逐字支持产品名和 June 18 发售，但引文从原句 'One of our new titles was...' 中间起，未覆盖完整句。"
+    },
+    {
+      "text": "新品管线：FINAL FANTASY VII REVELATION 在 6 月 Summer Game Fest 公布，为 FINAL FANTASY VII REMAKE 三部曲最终章，并带动 FINAL FANTASY VII REBIRTH、FINAL FANTASY VII REMAKE 等旧作销量增长。",
+      "ok": false,
+      "reason": "产品、公布场合、最终章及销量带动均有原文支持，但引文从句中 'growth was...' 起，未覆盖完整句首 'A major driver of the growth'。"
+    },
+    {
+      "text": "新品管线：“FINAL FANTASY XIV: Evercold” 被列为即将推出资料片，相关开发及营销成本将持续确认至 Q3，预计资料片在 Q4 贡献销售。",
+      "ok": false,
+      "reason": "核心产品、成本、Q3 与 Q4 计划可在原文读到，但引文以 'slightly given' 起且止于 'Q4 sales and'，未覆盖完整句。"
+    },
+    {
+      "text": "新品管线：DRAGON QUEST X Online 于 6 月 25 日发布资料片；FINAL FANTASY XI 尽管长期运营仍运行平稳。",
+      "ok": true,
+      "reason": "产品名、June 25 资料片发布及运行平稳状态均由完整连续原句逐字支持。"
+    },
+    {
+      "text": "新品管线：DISSIDIA DUELLUM FINAL FANTASY 于 3 月上线，许多客户正在游玩。",
+      "ok": false,
+      "reason": "March 上线和 many customers are playing 有原文支持，但引文止于 'and'，未覆盖完整原句。"
+    },
+    {
+      "text": "新品管线：DRAGON QUEST Smash/Grow 于 4 月上线，表现尤其强劲。",
+      "ok": false,
+      "reason": "April 上线与 especially robust performance 有支持，但引文只截取前一整句尾部并含下一句，未覆盖 launched in April 所在完整原句。"
+    },
+    {
+      "text": "业绩会问答：业绩会问答涉及 DRAGON QUEST XII 在开发结构复审后的重启、开发团队变更、开发周期或成本影响以及最佳发售时机；答者称团队变更源于重新审视顾客对 DRAGON QUEST 的期待与理想作品形态。",
+      "ok": false,
+      "reason": "事实主体有原文支持，但引文起始缺 'You announced that development of'，末尾 'To determine...' 截断，未覆盖完整句。"
+    },
+    {
+      "text": "业绩会问答：业绩会回答旧作销量能否结构性、持续增长的问题称，FINAL FANTASY VII REVELATION 的公布带动 FINAL FANTASY VII REBIRTH 和 FINAL FANTASY VII REMAKE 等旧作销量增长。",
+      "ok": true,
+      "reason": "完整连续引文覆盖问答整句，产品名、问题范围及 sparked growth 的因果强度均逐字支持。"
+    },
+    {
+      "text": "业绩会问答：业绩会回答 FINAL FANTASY XIV: Evercold 发售前盈利预期问题称，因确认该资料片相关开发及营销成本，Q1 营业利润增长低于净销售增长，且上线前各季度仍将继续确认这些成本。",
+      "ok": true,
+      "reason": "完整连续引文覆盖问答，because、Q1、成本确认及各季度上线前继续确认均逐字支持。"
+    },
+    {
+      "text": "业绩会问答：业绩会答者称，FINAL FANTASY VII REVELATION 在 Summer Game Fest 公布后旧作销量超预期增长，是 HD Games 子分部利润率改善的主要贡献，并被视为相对初始计划的上行。",
+      "ok": true,
+      "reason": "完整连续引文覆盖回答整句，greater-than-expected growth、major contributor 和 upside versus initial plan 均逐字支持。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.2",
+      "fact": "FINAL FANTASY XIV 用户活跃度改善，带来净销售同比增长。",
+      "quote": "FINAL FANTASY XIV saw improved user activity, resulting in YoY\n                                                   growth in net sales."
+    },
+    {
+      "code": "C.2",
+      "fact": "公司计划在 Q2 及以后继续执行跨平台战略，包括将一系列过往作品提供给 Nintendo Switch 2。",
+      "quote": "We intend to continue in Q2 and beyond to execute on our multi-\n                                                       platform strategy, including by making a succession of past titles\n                                                              available on the Nintendo Switch 2."
+    },
+    {
+      "code": "C.3",
+      "fact": "DRAGON QUEST WALK 与 Yoshinoya 的联动。",
+      "quote": "Initiatives leveraging our IP, such as the collaboration between\n                                                      Yoshinoya and DRAGON QUEST WALK, also contributed to\n                                                           earnings."
+    },
+    {
+      "code": "C.4",
+      "fact": "业绩会答者称，FINAL FANTASY XIV 用户活跃度近期回升，并要在 FINAL FANTASY XIV: Evercold 发售前维持这一势头。",
+      "quote": "However, user activity on FINAL FANTASY XIV has been picking up lately, and our Fan Festival gave us a firsthand look\n        at how excited our customers are. We want to ensure that we maintain this momentum in the lead-up to the release\n        of FINAL FANTASY XIV: Evercold."
+    },
+    {
+      "code": "C.4",
+      "fact": "业绩会答者称，Q1 总体业绩超计划的原因之一包括 DRAGON QUEST Smash/Grow 在 SD Games 的强劲表现。",
+      "quote": "Total Q1 results did beat our plan, due not only to the growth in catalog sales in the HD Games sub-segment, but also\n        to upside from brisk performances elsewhere, including from DRAGON QUEST Smash/Grow in SD Games."
+    }
+  ],
+  "junk": []
+}

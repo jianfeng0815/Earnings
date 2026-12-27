@@ -1,0 +1,122 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Realm of Dokkaebi 于10月8日发布，并取得公司截至目前运营的所有产品中最高用户数。",
+      "ok": false,
+      "reason": "事实由 C.1 支持，但引文截断于 serviced，未覆盖整句，按从严判 false。"
+    },
+    {
+      "text": "新品管线：Realm of Dokkaebi 正准备在移动端与 Steam 平台全球上线，目标为明年第二季度。",
+      "ok": true,
+      "reason": "C.3 完整句逐字支持产品名、mobile/Steam、preparing 状态及 second quarter of next year；C.1 另有不同时间口径见 missing。"
+    },
+    {
+      "text": "新品管线：Path of Exile 2 的正式上线定档12月。",
+      "ok": false,
+      "reason": "事实可由 C.2 完整句支持，但所给引文只是 C.1 句中片段，未覆盖整句，按从严判 false。"
+    },
+    {
+      "text": "战略指引：PUBG 将于第四季度推出重大联动更新。",
+      "ok": false,
+      "reason": "事实由 C.1 句首支持，但引文截断于 PUBG，未覆盖整句，按从严判 false。"
+    },
+    {
+      "text": "新品管线：Odin Q 定档明年1月发行，公司正为上线做最后准备。",
+      "ok": true,
+      "reason": "C.1 完整句逐字支持 Odin Q、next January、final preparations 与 upcoming launch 状态。"
+    },
+    {
+      "text": "业绩会问答：Odin Q 被定位为 AAA 产品，采用 quarter-view 战斗系统与大规模 PvP 内容；在本土上线时将同步在台湾和日本发行。",
+      "ok": false,
+      "reason": "引文为 C.1 演示段连续完整句并支持产品事实，但“业绩会问答”来源范围不符，按从严判 false。"
+    },
+    {
+      "text": "新品管线：Odin 于上周获得进口游戏版号。",
+      "ok": false,
+      "reason": "引文截断，未覆盖跨 C.1/C.2 的完整句并遗漏 from China 范围，按从严判 false。"
+    },
+    {
+      "text": "产品数据：Odin 国内版在第五年、且市场有一系列新 MMORPG 上线的情况下仍实现流量与收入环比上升；12月将通过新职业更新扩大新用户与回归用户导入，并以稳固核心用户基础支撑稳定收入流。",
+      "ok": true,
+      "reason": "C.1 连续两句完整覆盖，逐字支持 Odin domestic、第五年、Q-over-Q、12月新职业更新及用户/收入计划。"
+    },
+    {
+      "text": "业绩会问答：围绕 Realm of Dokkaebi 上线，Odin 的 DAU 仅变动数十个，几乎没有影响。",
+      "ok": true,
+      "reason": "C.3 Q&A 连续完整句逐字支持围绕上线、Odin DAU 数十个变动及几乎无影响判断。"
+    },
+    {
+      "text": "业绩会问答：Dungeon Arise 此前称将在第四季度上线；完成封闭测试后，管理层正在评估不同运营方案，因此未纳入公司指引。",
+      "ok": false,
+      "reason": "引文为 C.2 演示段的完整句且支持 Dungeon Arise 测试与指引事实，但“业绩会问答”来源范围不符，按从严判 false。"
+    },
+    {
+      "text": "新品管线：管理层称明年将有一系列发行，包括 God Save Birmingham、Guardian Maiden、Chrono Odyssey、ArcheAge S。",
+      "ok": true,
+      "reason": "C.2 完整句逐字支持明年一系列发行及四个官方名称。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.2",
+      "fact": "ArcheAge Chronicles 的 Steam 抢先体验于会议当天开始；Path of Exile 2 正式上线将在12月。",
+      "quote": "Early access on Steam for \"ArcheAge Chronicles\" started just today, while \"Path of Exile 2\" official launch will be in December."
+    },
+    {
+      "code": "C.1",
+      "fact": "Realm of Dokkaebi 准备在 Steam 平台及全球移动平台上线，时间为 2027 年下半年。",
+      "quote": "I believe Realm of Dokkaebi has plenty of potential for the global market with Korea-themed universe and billing schemes that is different from other legacy MMORPG titles. Thus, we are preparing for a launch on the Steam platform as well as global mobile platform in the second half of 2027."
+    },
+    {
+      "code": "C.1",
+      "fact": "Realm of Dokkaebi 自10月8日发布后，在 Kakao Games 运营的所有 MMORPG 中录得最高 unique user traffic。",
+      "quote": "As mentioned by our CFO, since its release on October 8th, Realm of Dokkaebi has consistently been ranked as top grossing title in the main app marketplace, recording highest unique user traffic among all of the MMORPGs serviced by Kakao Games."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答中，管理层称 Realm of Dokkaebi 每名用户一次只能运行一个游戏客户端，并在 Kakao Games 核心品类游戏中录得最高净活跃用户数之一。",
+      "quote": "Realm of Dokkaebi allows each user to run only one game client at a time. This is intended to prevent player numbers from being inflated by repeated logins or multiple accounts and to ensure that the in-game economy is driven by actual players. The results are all the more meaningful thus because they have been achieved under this principle. Realm of Dokkaebi has recorded one of the highest net active user count amongst all of the Kakao Games core genre game titles, demonstrating that its success is being driven by genuine players."
+    },
+    {
+      "code": "C.2",
+      "fact": "Realm of Dokkaebi 在上线后约三个月内已公布每两周一次重大内容更新路线图。",
+      "quote": "Realm of Dokkaebi is demonstrating new possibilities for the so-called K-MMORPGs with gameplay and a service strategy that is different from the conventions of traditional MMORPG games. Our current focus, thus, is on strengthening content competitiveness to turn its initial success into sustainable long-term performance. Firstly, we have announced a roadmap of major content updates every two weeks for approximately three months following the initial rollout."
+    },
+    {
+      "code": "C.2",
+      "fact": "Odin 的进口游戏版号来自中国；公司称已长期准备，并据此取得以 Odin 进入中国市场的基础。",
+      "quote": " from China. We've prepared for this for a long time, and it's meaningful as we have secured the basis to enter the Chinese market with Odin, which has been proven over the past five years, and in China, which is one of the biggest game markets of the world."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，管理层称 Odin Q 直接面向 hardcore MMORPG 玩家，并计划进一步增强 quarter-view combat system 与 large-scale PvP content，使核心 MMORPG 体验达到 2027 年所需标准。",
+      "quote": "Whilst for Odin Q, it really builds on the development capabilities we have accumulated through Odin and directly targets hardcore MMORPG players. Our goal is to address the unmet needs of hardcore users and deliver the feature that's been missing in the existing games. We plan to further enhance quarter-view combat system and large-scale PvP content, delivering highly polished experience that brings the classical appeal of core MMORPGs up to the standards required in 2027."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，Odin Q 被设计为从上线起让三国用户在同一舞台上共同成长与竞争，并跨市场竞争。",
+      "quote": "Odin Q thus is designed to address these limitations by enabling users in all three countries to grow and compete together on a shared stage from launch while challenging one another across markets."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，管理层将 \"Odin\"、\"Realm of Dokkaebi\"、\"Odin Q\" 归为基于移动平台的韩式 MMORPG，将 \"ArcheAge Chronicles\" 与 \"ArcheAge S\" 归为基于 ArcheAge IP、面向全球或海外口味的产品。",
+      "quote": "Firstly, to summarize the characteristics or the categories of these game titles, \"Odin\" and \"Realm of Dokkaebi\" and \"Odin Q\" are based off of the Korean-themed — it's more of a Korean-style MMORPG games that is based on the mobile platform, whereas \"ArcheAge Chronicles\" and \"ArcheAge S\" are based upon the ArcheAge IP and developed to cater to the global or the overseas taste."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，管理层称 \"Odin\" 目前处于运营第六年，并继续依靠多年内容积累和稳固用户基础保持稳定表现。",
+      "quote": "When \"Odin\" was first launched, it catered to more of the hardcore mainstream MMORPG, and now it is in its sixth year of servicing, and it continues to deliver stable performance supported by its extensive content build-up over the years and its solid user base."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，管理层称第四季度将向 Realm of Dokkaebi 的养成与竞争功能加入探索和 PvE 导向内容，并期待拓展至 20 多岁用户。",
+      "quote": "\"Realm of Dokkaebi\" takes this a step further by expanding its appeal beyond MMORPG players to users who enjoy a variety of different game genres. This is particularly meaningful because it's attracting new player segments that Kakao Games had not previously reached. With exploration and PvE-oriented content added to its progression and competitive features during the fourth quarter, we expect to be able to further broaden this appeal to users in their 20s."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答中，管理层称 Realm of Dokkaebi 当前 40 多岁玩家占比最大，且各年龄层用户导入较为均衡。",
+      "quote": "Realm of Dokkaebi is attracting not only MMORPG players but also users from a wide-ranging other gaming genre. Players in their 40s account for the largest share as of now, while we are also seeing balanced onboarding of users across different age groups, confirming demand from a broader audience."
+    }
+  ],
+  "junk": []
+}

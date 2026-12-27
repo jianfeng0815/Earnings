@@ -1,0 +1,41 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Like a Dragon: Infinite ∞ Wealth 发售日期为 Jan. 26, 2024，发售首周全球累计销量达 1 million units。",
+      "ok": true,
+      "reason": "B14 引文为连续摘录并覆盖日期、官方名与首周销量整句；页脚说明括号日期为 release dates，状态为已达成，范围和强度无扩张。"
+    },
+    {
+      "text": "产品数据：Persona 3 Reload 发售日期为 Feb. 2, 2024，发售首周全球累计销量达 1 million units，为 Atlus titles 中最快。",
+      "ok": true,
+      "reason": "B14 引文为连续摘录并覆盖日期、官方名、1 million units 及 fastest ever in Atlus titles 完整句；发售首周、范围、状态和强度一致。"
+    },
+    {
+      "text": "产品数据：Unicorn Overlord 于 2024年3月8日发行，全球累计销量达 500K units。",
+      "ok": false,
+      "reason": "所给 B3–B14 原文块未出现 Unicorn Overlord、Mar. 8, 2024 或 500K units，无法核验引文为该块连续摘录并覆盖整句。"
+    },
+    {
+      "text": "新品管线：SONIC x SHADOW GENERATIONS 计划于 2024 年秋季在主机和 PC 上线。",
+      "ok": false,
+      "reason": "所给 B3–B14 原文块未出现 SONIC x SHADOW GENERATIONS、For Console & PC 或 fall 2024；多栏引文无法核验为连续摘录且覆盖整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B6",
+      "fact": "HYENAS 被列入“Cancelation of some titles including HYENAS”事项。",
+      "quote": "Cancelation of some titles including HYENAS"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Unicorn Overlord 于 2024年3月8日发行，全球累计销量达 500K units。",
+      "reason": "B3–B14 原文块未出现该产品、日期和 500K units，按宁缺勿错不应进表。"
+    },
+    {
+      "text": "新品管线：SONIC x SHADOW GENERATIONS 计划于 2024 年秋季在主机和 PC 上线。",
+      "reason": "B3–B14 原文块未出现该产品、For Console & PC 或 fall 2024，且所给引文无法核验为该批原文块连续摘录，按宁缺勿错不应进表。"
+    }
+  ]
+}

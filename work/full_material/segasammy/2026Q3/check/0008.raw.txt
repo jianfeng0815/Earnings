@@ -1,0 +1,122 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Persona 4 Revival 于2027年2月18日面向全球多平台推出，Nintendo Switch™ 2 版定于2027年5月20日推出。",
+      "ok": true,
+      "reason": "D33 连续行逐字给出 Persona 4 Revival、Feb. 18, 2027、Global、Multi-platform 及 Nintendo Switch™ 2 版 scheduled for release 日期；引文覆盖完整表格行和备注句。"
+    },
+    {
+      "text": "产品数据：Smart Pachislot Lycoris Recoil 在 Sep. 2026 的销售台数为 34,700 units，并标为 New Series。",
+      "ok": false,
+      "reason": "原文块无此连续引文；D16 仅支持 Smart Pachislot Lycoris Recoil 与 (Sep. 2026)，34,700 units、High Middle、New Series 无逐字支持。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D15",
+      "fact": "Smart Pachislot Lycoris Recoil 具名出现于“exceeded forecast”表述。",
+      "quote": "   Pachislot                      16.0        75.3        32.8        67.2         • Smart Pachislot Lycoris Recoil exceeded forecast"
+    },
+    {
+      "code": "D15",
+      "fact": "Main titles sold 具名列出 Smart Pachislot Lycoris Recoil，以及 Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato*1 (additional sales), etc.。",
+      "quote": "         • Main titles sold:\n Operating Income                   3.0        32.1        14.5        24.0           Smart Pachislot Lycoris Recoil\n Ordinary Income                    3.5        33.3        15.4        25.0           Smart Pachislot Kabaneri of the Iron Fortress:\n                                                                      The Battle of Unato*1 (additional sales), etc.  Indicators in the Medium-Term Plan"
+    },
+    {
+      "code": "D16",
+      "fact": "New Key Titles: Sales Schedule 列出 Smart Pachislot BIG DREAM / THE GOLDEN PUSHER 与 (May 2026)、Smart Pachislot Beast King (Oct. 2026)、A-SLOT+ Kaiun JAPAN BT (Feb. 2027)。",
+      "quote": "New Key Titles: Sales Schedule\n\n           Through Q2 FY2027/3                     Q3 FY2027/3                   Q4 FY2027/3 onward\n\n      Smart Pachislot BIG DREAM                                                     Smart Pachislot Beast King                      A-SLOT+ Kaiun JAPAN BT\n     THE GOLDEN PUSHER                                               (Oct. 2026)                                                                  (Feb. 2027)\n         (May 2026)"
+    },
+    {
+      "code": "D16",
+      "fact": "Smart Pachislot Lycoris Recoil (Sep. 2026) 与 Smart Pachislot Kaitou Tenshi Twin Angel 2 (Dec. 2026) 的销售档期未进表。",
+      "quote": "      Smart Pachislot Lycoris Recoil                     Smart Pachislot Kaitou Tenshi Twin Angel 2\n          (Sep. 2026)                                                                (Dec. 2026)"
+    },
+    {
+      "code": "D16",
+      "fact": "Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato 标为 (Additional sales)。",
+      "quote": "      Smart Pachislot Kabaneri of the Iron Fortress:   Pachislot\n      The Battle of Unato\n           (Additional sales)"
+    },
+    {
+      "code": "D16",
+      "fact": "e Tokyo Revengers Christmas Showdown Arc (Jul. 2026) *Specification Change、e Beast King Shishi no Ichigeki (Nov. 2026)、e Hokuto No Ken Gekitou (Jan. 2027) *Specification Change 的销售档期/规格变更未进表。",
+      "quote": "       e Tokyo Revengers Christmas Showdown Arc         e Beast King Shishi no Ichigeki                     e Hokuto No Ken Gekitou\n            (Jul. 2026) *Specification Change                                          (Nov. 2026)                                                                   (Jan. 2027) *Specification Change"
+    },
+    {
+      "code": "D16",
+      "fact": "e The Seven deadly Sins 3 (Aug. 2026)、e SHANGRI-LA FRONTIER (Dec. 2026)、e Record of Ragnarok Dodeka129ver. (Feb. 2027) *Specification Change 的销售档期/规格变更未进表。",
+      "quote": "       e The Seven deadly Sins 3                         e SHANGRI-LA FRONTIER                         e Record of Ragnarok Dodeka129ver.\n          (Aug. 2026)                                                                (Dec. 2026)                                                                 (Feb. 2027) *Specification Change"
+    },
+    {
+      "code": "D16",
+      "fact": "e Kabaneri of the Iron Fortress 2 Rinne no Kahou 119ver. (Sep. 2026) *Specification Change 是 Pachinko 栏中的具名规格变更档期。",
+      "quote": "       e Kabaneri of the Iron Fortress 2   Pachinko\n       Rinne no Kahou 119ver.\n          (Sep. 2026) *Specification Change"
+    },
+    {
+      "code": "D19",
+      "fact": "BONANZA BROS. GOLDEN HEIST 是使用 SEGA's Legacy IP 的新作，原文写明 Launch of new title ... from September。",
+      "quote": "                                         Launch of new title using SEGA's\n                                                  Legacy IP from September\n\n\n\n\n    BONANZA BROS. GOLDEN HEIST"
+    },
+    {
+      "code": "D23",
+      "fact": "STRANGER THAN HEAVEN 的 Wishlist registrations exceeded 1 million (announced on Sep. 3)。",
+      "quote": "STRANGER THAN HEAVEN\n                                                                                       •  Wishlist registrations exceeded 1 million (announced on Sep. 3)"
+    },
+    {
+      "code": "D24",
+      "fact": "Persona 4 Revival 的 Wishlist registrations exceeded 2 million。",
+      "quote": "                                           Persona 4 Revival\n                                                                                       •  Wishlist registrations exceeded 2 million"
+    },
+    {
+      "code": "D25",
+      "fact": "Summer Game Fest 2026 处有 First reveal of Persona 6。",
+      "quote": "                                             • Summer Game Fest 2026\n                                             • First reveal of Persona 6"
+    },
+    {
+      "code": "D25",
+      "fact": "还出现 First reveal of Persona 4 Revival，以及 new titles Persona 4 Revival and Persona 6。",
+      "quote": "           • First reveal of                                     new titles Persona 4 Revival and Persona 6\n        Persona 4 Revival"
+    },
+    {
+      "code": "D26",
+      "fact": "Sonic Racing: CrossWorlds Season Pass 2 的日期为 (Oct. 10, 2026)。",
+      "quote": "    Sonic Racing: CrossWorlds\n    Season Pass 2\n      (Oct. 10, 2026)"
+    },
+    {
+      "code": "D33",
+      "fact": "Rollout Schedule (Consumer Area) 中 Sonic Frontiers - Definitive Edition 的 Launch 为 Jun. 24, 2026，Region 为 Global，Platform 为 Nintendo SwitchTM 2，并注明 Sonic Frontiers is also available on other platforms。",
+      "quote": " Rollout Schedule (Consumer Area)\n\n                                                                    Title                         Launch        Region            Platform\n      Full Game      FY2027/3   Sonic Frontiers - Definitive Edition                          Jun. 24, 2026        Global        Nintendo SwitchTM 2     Sonic Frontiers is also available on other platforms"
+    },
+    {
+      "code": "D33",
+      "fact": "Metaphor: ReFantazio 的档期为 Nov. 12, 2026，Global、Nintendo SwitchTM 2，并注明 Also available on other platforms；Fooball Manager 27 的档期为 Nov. 10, 2026，Global、Multi-platform，且 The release date is based on local time.。",
+      "quote": "                                 Metaphor: ReFantazio                                Nov. 12, 2026       Global        Nintendo SwitchTM 2     Also available on other platforms\n                                   Fooball Manager 27                                  Nov. 10, 2026       Global            Multi-platform       The release date is based on local time."
+    },
+    {
+      "code": "D33",
+      "fact": "D33 行给出 STRANGER THAN HEAVEN、Jan. 15, 2027、Global、Multi-platform。",
+      "quote": "                       STRANGER THAN HEAVEN                              Jan. 15, 2027        Global            Multi-platform"
+    },
+    {
+      "code": "D33",
+      "fact": "D33 还给出 Crazy Taxi: World Tour 2027 Global Multi-platform；VIRTUA FIGHTER CROSSROADS 2027 TBD TBD；Persona 6 TBD Global Multi-platform。",
+      "quote": "                 TBD     Crazy Taxi: World Tour                                 2027            Global            Multi-platform\n                          VIRTUA FIGHTER CROSSROADS                       2027         TBD           TBD\n                               Persona 6                                   TBD            Global            Multi-platform"
+    },
+    {
+      "code": "D33",
+      "fact": "D33 还给出 Total War: WARHAMMER 40,000 2027 Global Multi-platform；Total War: MEDIEVAL III TBD TBD TBD；Alien: Isolation 2 TBD Global Multi-platform。",
+      "quote": "                                    Total War: WARHAMMER 40,000                         2027            Global            Multi-platform\n                                    Total War: MEDIEVAL III                          TBD         TBD           TBD\n                                         Alien: Isolation 2                               TBD            Global            Multi-platform"
+    },
+    {
+      "code": "D33",
+      "fact": "D33 的 Delivery format: TBD FY2027/3 onward 部分列出 Golden Axe (Title TBD)、Jet Set Radio (Title TBD)、Streets of Rage (Title TBD)，均为 TBD TBD TBD。",
+      "quote": "Delivery format: TBD  FY2027/3   Golden Axe (Title TBD)                           TBD         TBD           TBD\n                     onward\n                                     Jet Set Radio (Title TBD)                        TBD         TBD           TBD\n                                    Streets of Rage (Title TBD)                        TBD         TBD           TBD"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Smart Pachislot Lycoris Recoil 在 Sep. 2026 的销售台数为 34,700 units，并标为 New Series。",
+      "reason": "应删除：引文不是本批原文块的连续摘录，也不覆盖整句；34,700 units、High Middle、New Series 的产品级数字和标签在 D15-D34 中无逐字支持。"
+    }
+  ]
+}

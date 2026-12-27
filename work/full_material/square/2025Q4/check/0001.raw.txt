@@ -1,0 +1,41 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：FINAL FANTASY TACTICS - The Ivalice Chronicles 于第二季度末发布，销量超过100万份。",
+      "ok": true,
+      "reason": "B3 引文为一字不改连续摘录，覆盖完整句；产品名、at the end of the second quarter、1 million units sold 及已发生状态均逐字支持。"
+    },
+    {
+      "text": "新品管线：DRAGON QUEST I & II HD-2D Remake 与 OCTOPATH TRAVELER 0 在 Q1-Q3 FY2026/3 上线并表现稳健。",
+      "ok": true,
+      "reason": "B3 引文连续且覆盖完整句；两个官方名称、Q1-Q3 FY2026/3 上线范围和 performed solidly 的已发生状态均支持。"
+    },
+    {
+      "text": "新品管线：FINAL FANTASY XIV 在截至2025年3月31日财年推出最新资料片 FINAL FANTASY XIV: Dawntrail，本财年受该发布后的反动下滑影响。",
+      "ok": true,
+      "reason": "B3 引文连续且覆盖完整句；FINAL FANTASY XIV、FINAL FANTASY XIV: Dawntrail、March 31, 2025、launched 与 reactionary decline 的因果强度均支持。"
+    },
+    {
+      "text": "产品数据：Patch 7.4 于12月发布，用户趋势保持良好。",
+      "ok": true,
+      "reason": "B4 引文连续且覆盖完整句；Patch 7.4、in December、user trends have remained favorable 均逐字支持。"
+    },
+    {
+      "text": "产品数据：DRAGON QUEST X 在 Patch 7.4 发布的12月同月实施重大更新，并持续表现稳定。",
+      "ok": false,
+      "reason": "事实本身可由 B4 支持，但引文把原文 implemented 后的换行合并为空格，非该块一字不改连续摘录；按复核规则 ok=false。"
+    },
+    {
+      "text": "产品数据：DRAGON QUEST III HD-2D Remake 在截至2025年3月31日财年上线，并在日本取得强劲销量。",
+      "ok": false,
+      "reason": "事实内容基本支持，但引文在 March 31, 2025 处的换行和缩进与 B5 原文不一致，非一字不改连续摘录。"
+    },
+    {
+      "text": "产品数据：Magic: The Gathering 与 FINAL FANTASY 的联动从第二季度至 Q1-Q3 FY2026/3 带来可观版税收入。",
+      "ok": false,
+      "reason": "引文虽连续并含第一整句，但末尾停在下一句 In Q1-Q3 FY2026/3 as well 处，未覆盖整句；按引文复核不合格。"
+    }
+  ],
+  "missing": [],
+  "junk": []
+}

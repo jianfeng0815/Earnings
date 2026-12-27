@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Palworld Online 为开放世界多人生存冒险游戏，由 Garena 开发发行并获 Pocketpair 授权。",
+      "ok": false,
+      "reason": "引文虽是 B16 连续 OCR 串，但夹入左列“Free Fire...”内容，未真的覆盖 Palworld Online 完整句；“under license from Pocketpair”的归属需按版式重组，授权关系不能逐字直接确认。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B16",
+      "fact": "Free Fire anchored another strong quarter，且 In 2Q26, bookings grew 15% YoY。",
+      "quote": "Free Fire anchored another strong quarter:                Announced two mobile games, both built on strong,\n                                                                globally recognized IP:•  In 2Q26, bookings grew 15% YoY, with profitability\n  remaining healthy and growing well YoY"
+    },
+    {
+      "code": "B16",
+      "fact": "Free Fire 进入第九年，仍在全球扩大 reach and scale，持续吸引 > 100 million avg. daily active users。",
+      "quote": "• Free Fire, now in its ninth year, is still expanding its reach\n                                                           under license from Pocketpair  and scale globally, continuing to draw in > 100 million avg.\n  daily active users"
+    },
+    {
+      "code": "B16",
+      "fact": "Monster Hunter Outlanders 是 survival hunting action game，由 Tencent 开发，基于 Capcom’s iconic franchise。",
+      "quote": "• Monster Hunter Outlanders: a survival hunting action\n                                                 game developed by Tencent based on Capcom’s iconic• Undersea Mystery, an ocean-themed campaign inspired\n                                                                   franchise"
+    },
+    {
+      "code": "B16",
+      "fact": "Undersea Mystery 是受 Songkran 启发的 ocean-themed campaign，integrated into the map itself as a gateway into a new Undersea Realm，并在 Hydro Zone 和 Fishing Ponds 有 gear to hunt for。",
+      "quote": "• Undersea Mystery, an ocean-themed campaign inspired\n                                                                   franchise  by Songkran, integrated into the map itself as a gateway\n  into a new Undersea Realm, with gear to hunt for in Hydro          • These titles show how Garena is expanding into new\n  Zone and Fishing Ponds"
+    },
+    {
+      "code": "B16",
+      "fact": "Fire Kickoff 借 World Cup wave 将 football 编入地图，并让玩家变成 football 完成 surprise plays。",
+      "quote": "• Rode the World Cup wave with Fire Kickoff, weaving\n                                                                    global partners  football into the map and letting players turn into a\n  football to pull off surprise plays;"
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：Palworld Online 为开放世界多人生存冒险游戏，由 Garena 开发发行并获 Pocketpair 授权。",
+      "reason": "现有要点的引文夹入左列 Free Fire 句子，未连续证明 Palworld Online 的授权关系与完整句，按宁缺勿错不应进表。"
+    }
+  ]
+}

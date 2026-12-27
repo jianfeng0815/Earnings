@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：业绩会上关于 Rovio 的 \"Beacon\"，管理层就估值相对收购时假设的差异、系统本身是否有问题，以及 SEGA 使用方式或与 SEGA’s IPs 兼容性是否存在挑战的具体问题作答。",
+      "ok": false,
+      "reason": "给定引文虽为 C.1 连续摘录，但止于“and  it remains an”，截断 A 的答句，未覆盖整句；只显示问题与回答开头，不能逐字支撑“管理层……作答”及估值差异、系统问题、使用/兼容性挑战的回答内容。"
+    },
+    {
+      "text": "业绩会问答：管理层回答，Beacon 实际安装到现有在营产品后，发现运营和营销方法及路径与 Rovio titles 显著不同，新移动游戏尚未充分利用 Beacon。",
+      "ok": true,
+      "reason": "引文为 C.1 连续摘录并覆盖完整句；Beacon、Rovio titles、existing live titles、new mobile games 及 found / are yet to 等范围与状态均与要点一致，未增强因果强度。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "业绩会问答：\"Beacon\" 是为 Rovio 擅长的免费游玩休闲游戏构建，仍是运营 Rovio’s titles 不可或缺的系统；管理层称目标是将其应用于面向核心用户的 SEGA’s mobile titles。",
+      "quote": "A．First, \"Beacon\" was built for the free-to-play casual games that Rovio excels in, and  it remains an\nindispensable system for operating Rovio’s titles. Our objective was to strengthen effective operations and\n\nglobal rollout by applying this system to SEGA’s mobile titles for core users."
+    },
+    {
+      "code": "C.1",
+      "fact": "业绩会问答：管理层回答称，因上述实际安装后的差异和 \"Beacon\" 尚未被新移动游戏充分利用，未达到收购前预期的结果水平。",
+      "quote": "However, upon actual installation\n\nwith existing live titles, we found that the operational and marketing methods and approaches significantly\n\ndiffer from Rovio titles and new mobile games are yet to fully exploit Beacon. Consequently, we have\n\nunfortunately not achieved the level of results that had been expected prior to the acquisition."
+    },
+    {
+      "code": "C.1",
+      "fact": "业绩会问答：Smart Pachislot Hokuto No Ken Chapter of Resurrection 2 在 Q3 录得约 8,000 台先行交付。",
+      "quote": "Q．How many units of Smart Pachislot Hokuto No Ken Chapter of Resurrection 2 were recorded as\nadvance deliveries in Q3?\nA．In Q3, approximately 8,000 units were recorded as advance deliveries of Smart Pachislot Hokuto No\nKen Chapter of Resurrection 2."
+    },
+    {
+      "code": "C.1",
+      "fact": "业绩会问答：若当前强劲利用率持续，Smart Pachislot Hokuto No Ken Chapter of Resurrection 2 有可能重复销售。",
+      "quote": "A．For Smart Pachislot Hokuto No Ken Chapter of Resurrection 2, we believe there is a possibility for\nrepeat sales if current strong utilization continues."
+    },
+    {
+      "code": "C.1+C.2",
+      "fact": "业绩会问答：Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato 定于 3 月发售，但已收到超过 30,000 台订单；安装后利用率强将考虑追加销售。",
+      "quote": "Smart Pachislot Kabaneri of the Iron Fortress: The\n\nBattle of Unato is scheduled for sale in March, but we have already received orders for over 30,000 units.\n\nWe will consider additional sales if utilization is strong after installation."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答：GAN 的 B2B 平台正在切换至新 \"V2\" 版本，迁移完成后计划提升运营效率和功能增强。",
+      "quote": "Q．How do you plan to generate revenue from the acquired GAN and Stakelogic, and when will these\nbusinesses take off?\nA．For GAN, B2C online casinos and sports betting are growing steadily, and we are currently migrating the\nB2B platform (switching to the new \"V2\" version). After the migration is complete, we will aim for revenue\n\nexpansion through operational efficiency and enhanced functionality."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答：Stakelogic 计划将 SEGA SAMMY CREATION’s popular series 中的 Railroad RICHES 和 Super Burst 重制为社交赌场游戏，部分产品最快于下财年 Q1 在 GAN’s platform 上线。",
+      "quote": "Stakelogic currently provides content\n\nsuch as self-developed online slots to online platforms, including GAN. Going forward, Stakelogic plans to\n\nremake SEGA SAMMY CREATION’s popular series, such as Railroad RICHES and Super Burst, for social\n\ncasinos, with some of the titles scheduled to launch on GAN’s platform as early as Q1 of the next fiscal year."
+    }
+  ],
+  "junk": [
+    {
+      "text": "业绩会问答：业绩会上关于 Rovio 的 \"Beacon\"，管理层就估值相对收购时假设的差异、系统本身是否有问题，以及 SEGA 使用方式或与 SEGA’s IPs 兼容性是否存在挑战的具体问题作答。",
+      "reason": "引文仅截到回答开头且未覆盖完整句，不能逐字支撑该要点所称的具体作答内容；按复核标准不应作为可核验要点进表。"
+    }
+  ]
+}

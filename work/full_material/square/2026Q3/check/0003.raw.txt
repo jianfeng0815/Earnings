@@ -1,0 +1,47 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：FINAL FANTASY RESONANCE 于 10 月 22 日上线；DRAGON QUEST MONSTERS: The Withered World 计划于 12 月发售；Romancing SaGa 3: Destinies United 计划于 2027 年 2 月发售。",
+      "ok": true,
+      "reason": "引文是 F.2 连续摘录并完整覆盖到 February 2027.；产品名、October 22/December/February 2027 及 launched/plan to release 状态均逐字支持。"
+    },
+    {
+      "text": "新品管线：FINAL FANTASY VII REVELATION 与 KINGDOM HEARTS IV 均定于 FY2028/3 发售。",
+      "ok": false,
+      "reason": "原文逐字支持两款及 scheduled for release in FY2028/3，但引文在 FY2028/3 后截断，未覆盖完整句，故复核不通过。"
+    },
+    {
+      "text": "新品管线：The Adventure of Elliot: The Millennium Tales 于 6 月上线；DRAGON QUEST HEROES: Torneko’s Mystery Dungeon -Classic HD- 于 9 月发售且销售好于预期。",
+      "ok": true,
+      "reason": "引文是连续摘录且覆盖整句；产品名、June/September、launched/released 与 sold better than we had expected 均逐字支持。"
+    },
+    {
+      "text": "新品管线：DISSIDIA DUELLUM FINAL FANTASY 于 3 月上线，DRAGON QUEST Smash/Grow 于 4 月上线，且许多客户正在游玩这两款产品。",
+      "ok": true,
+      "reason": "引文是连续摘录且覆盖整句；Many customers are playing 与 March/April launched 均逐字支持，无额外因果。"
+    },
+    {
+      "text": "产品数据：FINAL FANTASY XIV 公布最新扩展包 FINAL FANTASY XIV: Evercold 后用户活跃度改善，并已推出 Nintendo Switch 2 版本。",
+      "ok": false,
+      "reason": "引文在 Nintendo Switch 2 version, 处截断，未覆盖第二句完整句；FINAL FANTASY XIV、FINAL FANTASY XIV: Evercold、following 与 launched 内容本身可支持，但复核不通过。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "F.1",
+      "fact": "内容生产账户较上财年末增加 ¥10.3 billion 至 ¥56.5 billion，主要来自与 FINAL FANTASY VII REVELATION 和 KINGDOM HEARTS IV 开发进展相关的增加。",
+      "quote": "The content production account grew ¥10.3 billion from the end\n\n                                                           of the previous fiscal year, to ¥56.5 billion. This was mainly due to\n\n                                                      an increase associated with the progress of development on\n\n                                                    FINAL FANTASY VII REVELATION and KINGDOM HEARTS IV, both\n\n                                                     scheduled for release in FY2028/3, as well as limited amortization\n\n                                                         associated with new title releases in the second quarter."
+    },
+    {
+      "code": "F.2",
+      "fact": "FINAL FANTASY RESONANCE、DRAGON QUEST MONSTERS: The Withered World、Romancing SaGa 3: Destinies United 均为新作，且其中包括重制作品。",
+      "quote": "In the second half, in addition to FINAL FANTASY RESONANCE,\n\n                                                  which launched on October 22, we plan to release DRAGON\n\n                                             QUEST MONSTERS: The Withered World in December and\n\n                                                Romancing SaGa 3: Destinies United in February 2027. All are new\n\n                                                                            titles, including remakes."
+    },
+    {
+      "code": "F.2",
+      "fact": "FINAL FANTASY XIV: Evercold 定于 2027 年 2 月 23 日发售。",
+      "quote": "FINAL FANTASY XIV: Evercold is scheduled for release on February\n\n                                                          23, 2027."
+    }
+  ],
+  "junk": []
+}
