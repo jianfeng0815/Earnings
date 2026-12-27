@@ -1,0 +1,32 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Pokémon Trading Card Game Pocket 在 Q2 的平均 MAU 约为 2100 万，海外虚拟货币消费近 70%。",
+      "ok": true,
+      "reason": "引文连续且覆盖完整两句；产品名、Q2、approx. 21 million、nearly 70% 与 overseas 范围均逐字对应，未额外强化因果。"
+    },
+    {
+      "text": "产品数据：Pokémon Trading Card Game Pocket 由 DeNA 与其他公司共同开发并进行实时运营。",
+      "ok": false,
+      "reason": "产品名、with other companies、is engaged in 状态逐字支持；但引文截在 other companies，原文整句续有 and recognizes as revenue our portion...，未覆盖整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B6",
+      "fact": "Pokémon Trading Card Game Pocket 的趋势是 YoY 与 QoQ 的主要驱动因素。",
+      "quote": "  •  Pokémon Trading Card Game Pocket trends were the primary driver of both YoY and QoQ."
+    },
+    {
+      "code": "B6",
+      "fact": "Pokémon Trading Card Game Pocket 持续推进多层举措（包括 events & promotions）以提升登录频率和留存率、维持稳定 MAU，并正在制定面向下一财年的措施以维持和增强中期用户活动。",
+      "quote": "  •  For Pokémon Trading Card Game Pocket, continuing multi-layered initiatives—including events & promotions—to drive login\n     frequency and retention rates and maintain steady MAU, while developing measures into next fiscal year to maintain and\n    enhance medium term user activity"
+    },
+    {
+      "code": "B6",
+      "fact": "DeNA 对 Pokémon Trading Card Game Pocket 将自身报酬部分确认为收入，该部分是用户总支出减去其他公司部分和结算费用后的金额。",
+      "quote": "For Pokémon Trading Card Game Pocket, DeNA is engaged in joint development and live operations with other companies, and recognizes as revenue our\n   portion of compensation, which is the total amount spent by users less the portion for other companies and settlement fees."
+    }
+  ],
+  "junk": []
+}

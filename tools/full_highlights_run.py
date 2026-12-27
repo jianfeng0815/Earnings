@@ -25,6 +25,15 @@ def run(args):
                           encoding="utf-8", errors="replace")
 
 
+def read_complete(s, q):
+    """True when every original batch was read, or split into read pieces."""
+    for i, p in enumerate(H.expected_read_files(s, q)):
+        if p.exists(): continue
+        if list((OUT / s / q / "read").glob(f"{i:04d}.*_checked.json")): continue
+        return False
+    return True
+
+
 def pairs():
     return [(s, q) for s, q in F.list_pairs()
             if s in H.TIER2 and q.startswith(("2024", "2025", "2026"))]

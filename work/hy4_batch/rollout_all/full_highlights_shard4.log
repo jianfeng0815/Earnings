@@ -1,2 +1,6 @@
 START workers 8 shard 4 n 8 tasks 278
 READS 139
+WRITES skipped (shard 0 only)
+CHECKS 0
+DONE
+{"pairs": 153, "batches": 1296, "read": 915, "write": 1, "items": 1, "final": 1, "check": 3}

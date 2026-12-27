@@ -1,0 +1,32 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：ELDEN RING SHADOW OF THE ERDTREE 作为 ELDEN RING 大型可下载内容全球成功，带动家用主机游戏结果表现良好。",
+      "ok": true,
+      "reason": "引文为A6完整句连续摘录，逐字支持产品名、DLC属性、worldwide范围及by所表示的因果关系；无数字或日期需核。"
+    },
+    {
+      "text": "产品数据：Wangan Midnight MAXIMUM TUNE 6RR PLUS 作为新街机游戏销售强劲，产品线同比差异影响业绩。",
+      "ok": true,
+      "reason": "引文为A7完整句连续摘录，逐字支持产品名、new、arcade games范围、strong销售及affected results的同比差异影响。"
+    },
+    {
+      "text": "产品数据：THE IDOLM@STER Gakuen 作为新应用产品开局强劲。",
+      "ok": false,
+      "reason": "产品名、new app title和strong start可支持，但引文只截取后半并列分句，未覆盖A6整句。"
+    },
+    {
+      "text": "产品数据：DRAGON BALL series 和 ONE PIECE 等主要应用标题在全球保持稳定表现。",
+      "ok": false,
+      "reason": "产品名、around the world和stable performance可支持，但引文在due to ongoing measures for users处截断，未覆盖A6整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A6",
+      "fact": "ELDEN RING SHADOW OF THE ERDTREE 作为 ELDEN RING 的大型可下载内容成为热门，并贡献 Digital Business 经营结果。",
+      "quote": "On the business side,\n  ELDEN RING SHADOW OF THE ERDTREE, the major downloadable content of the home console game ELDEN RING, was a\n   hit, contributing to the operating results in the Digital Business."
+    }
+  ],
+  "junk": []
+}

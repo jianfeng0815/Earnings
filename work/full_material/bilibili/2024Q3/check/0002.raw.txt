@@ -1,0 +1,76 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Jujutsu Kaisen, the international version 于11月7日在除日本和中国以外的全球市场上线。",
+      "ok": true,
+      "reason": "引文为连续完整句，逐字含产品名、November 7th、globally, except Japan and China 和 successfully launched，日期、范围、发生状态一致。"
+    },
+    {
+      "text": "新品管线：三谋将于11月16日上线全新第四赛季，新增新地图、角色和新剧情玩法。",
+      "ok": true,
+      "reason": "引文连续完整，支持 November 16th、will be launching、brand new game season four、new map, characters, and new storyline gameplay；产品对象承前为三谋。"
+    },
+    {
+      "text": "新品管线：三谋计划明年下半年海外发行，并将聚焦增加该游戏用户、推向其他国家。",
+      "ok": true,
+      "reason": "引文连续两句完整，支持 second half of next year、prepare to release this game overseas、increase the number of users 和 send it to other countries，计划状态一致且未加入因果。"
+    },
+    {
+      "text": "新品管线：三谋今年下半年开始准备国际发行，并从繁体中文版本开始。",
+      "ok": true,
+      "reason": "引文连续完整句，逐字支持 second half of this year、starting to preparing for the international launch、traditional Chinese version，计划状态一致。"
+    },
+    {
+      "text": "产品数据：三谋前三个赛季的用户参与水平和留存率处于该品类行业最高水平之一。",
+      "ok": true,
+      "reason": "引文连续完整两句，支持 first three seasons、user engagement level and retention rates、among the highest in this genre in the industry，范围与强度一致。"
+    },
+    {
+      "text": "业绩会问答：业绩会问题聚焦三谋表现、后续运营规划、用户获取与 Bilibili 游戏业务未来新品储备。",
+      "ok": true,
+      "reason": "引文为连续完整问句及英文译文，逐字含三谋、Sanmo's、operation planning、user acquisition、future pipeline in Bilibili's game business，覆盖问题焦点。"
+    },
+    {
+      "text": "业绩会问答：管理层在业绩会回答中称，三谋处于第三赛季、即将进入第四赛季，是今年中国市场表现最佳游戏之一。",
+      "ok": false,
+      "reason": "引文从小写 game season three 截起，未覆盖前一行 The game now has entered in the stage of peak 的完整句；处于第三赛季需拼接上下文，按不确定应为 false。"
+    },
+    {
+      "text": "业绩会问答：管理层称三谋长线运营目标是至少五年、五到十年，更关注长线可持续运营。",
+      "ok": true,
+      "reason": "引文连续完整两句，支持 at least five years, five to ten years 与 what I care the most is the longevity and sustainable operation；产品对象由同一问答上下文支持。"
+    },
+    {
+      "text": "战略指引：管理层称三谋明年首要目标是继续优化用户体验与用户参与，策略游戏品类将长期聚焦这一款，并把最佳资源用于优化该游戏。",
+      "ok": true,
+      "reason": "引文连续完整三句，支持 next year goal/top priority、continue to optimize Sunmo's user experience and user engagement、one single title 和 focusing our best resources，未额外加强因果。"
+    },
+    {
+      "text": "业绩会问答：三谋从封闭测试到第三赛季持续收集大量用户反馈，并据此进行调整。",
+      "ok": true,
+      "reason": "引文连续完整两句，支持 closed beta testing to the latest Season 3、many, many users' feedback 和 make adjustments based on their feedback，产品对象承前为三谋。"
+    },
+    {
+      "text": "战略指引：Jujutsu Kaisen, the international version 标志首次全球发行 ACG 游戏，并将在 2025 年作为重要游戏持续推进。",
+      "ok": false,
+      "reason": "引文虽连续完整，但写的是 ACG gains、this particular gain、important gains，不是逐字的 ACG 游戏/游戏；产品名不在引文中，且 2025 年重要游戏持续推进是对转录误差和战略表态的修正或推断。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.5",
+      "fact": "三谋基于用户反馈已在全新第四赛季主动调整，并将在后续赛季继续听取用户和优化游戏。",
+      "quote": "And based on those user feedback, we have proactively adjusted within our new season four and going forward, the following seasons, we will continue to listen to our user and optimize and improve our games to give them best experience."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：管理层称三谋明年首要目标是继续优化用户体验与用户参与，策略游戏品类将长期聚焦这一款，并把最佳资源用于优化该游戏。",
+      "reason": "属于战略优先级和资源倾斜表态，无产品级上线/定档、版本/测试/版号或用户/流水数字，按规则不写无具体事实的战略表态。"
+    },
+    {
+      "text": "战略指引：Jujutsu Kaisen, the international version 标志首次全球发行 ACG 游戏，并将在 2025 年作为重要游戏持续推进。",
+      "reason": "2025年重要游戏持续推进为模糊战略表态；且引文为 ACG gains/gain/gains，不能按常识改写为 ACG 游戏/游戏后入表。"
+    }
+  ]
+}

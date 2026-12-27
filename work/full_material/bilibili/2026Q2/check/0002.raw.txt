@@ -1,0 +1,32 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：NCard 三国：百将牌于7月正式上线，为休闲卡牌游戏。",
+      "ok": true,
+      "reason": "引文是完整连续句，逐字支持官方名NCard 三国：百将牌、In July、officially launched和casual card game；状态与范围无夸大。"
+    },
+    {
+      "text": "新品管线：Lumi Master 闪耀吧！噜咪为自研模拟游戏，近期在全球玩家测试中反响良好，并计划于9月17日全球上线。",
+      "ok": true,
+      "reason": "引文为连续完整句，逐字支持self-developed simulation game、recent tests中的global players反馈、September 17与globally的plan to launch；无额外因果夸大。"
+    },
+    {
+      "text": "新品管线：San Wang 三国志：王道天下是新的授权 SLG，定档第四季度推出，并带来差异化玩法体验。",
+      "ok": true,
+      "reason": "引文为连续完整句，逐字支持官方名、new licensed SLG title、Q4的scheduled to roll out和differentiated gameplay experience；计划状态准确。"
+    },
+    {
+      "text": "产品数据：三国：谋定天下最新二周年第15赛季玩家反馈良好。",
+      "ok": false,
+      "reason": "引文从句子中部开始且以逗号截断，未覆盖完整句；补成完整句会出现不允许写入的第三方榜单，当前摘录范围不满足整句核验。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.2",
+      "fact": "三款新作Ragnarok Online 3 仙境传说3、MISTBOUND: Guild Wars Card Game 激战：大牌英雄、Three Kingdoms: The Ravages of Time 三国：火凤燎原均计划明年发布；前两款为授权游戏，其中Ragnarok Online 3 仙境传说3为基于全球知名IP的MMORPG且已获版号，MISTBOUND: Guild Wars Card Game 激战：大牌英雄改编自另一个知名IP；Three Kingdoms: The Ravages of Time 三国：火凤燎原为新自研战术RPG。",
+      "quote": "Beyond Lumi and San Wang, we also introduced three new titles at Bilibili World, including\ntwo licensed games: Ragnarok Online 3 仙境传说3, an MMORPG based on a globally\nrecognized IP that has already secured its publication license; and MISTBOUND: Guild Wars\nCard Game 激战：大牌英雄, which is adapted from another well-known IP. We also\nannounced a new self-developed tactical RPG, Three Kingdoms: The Ravages of Time 三国：\n火凤燎原. All three titles will be released next year."
+    }
+  ],
+  "junk": []
+}
