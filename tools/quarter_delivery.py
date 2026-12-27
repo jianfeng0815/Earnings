@@ -232,7 +232,18 @@ def contract_ids(slug):
 def fact_blocks(batch):
     """Financial facts come from official financials/presentations only."""
     return [b for b in batch if not any(
-        k in b["file"] for k in ("_Transcript.", "_transcript."))]
+        k in b["file"] for k in ("_Transcript.", "_transcript.")) and
+        # 一份财报常同时给合并报表与母公司单体报表；指标合同只对应
+        # 合并口径（"Consolidated"），单体列不能混进同一个指标。
+        not separate_statement(b["file"], b["code"], b["text"])]
+
+
+def separate_statement(file, code, text):
+    """Parent-company-only statements share a PDF with the consolidated ones."""
+    return bool(re.search(r"separate (income|financial|statement|consolidated)|"
+                         r"separate statement of financial", text[:900], re.I) or
+                (file.startswith("2026Q3_earnings_CD Projekt_") and
+                 re.fullmatch(r"A(7[1-9]|8[0-9])", code)))
 
 
 def stage_facts(slug, q, i, d, bs):
@@ -278,8 +289,13 @@ def factor_of(f):
 def all_facts(slug, q):
     """One value per metric/period; a genuine conflict stays in delivery.json."""
     out = []
+    d = ledger(slug, q)
+    byblock = {b["code"]: b for b in d["blocks"]}
     for p in sorted((d_of(slug, q) / "facts").glob("*_checked.json")):
-        out += load(p).get("facts", [])
+        for f in load(p).get("facts", []):
+            b = byblock.get(f.get("src"))
+            if b and separate_statement(b["file"], b["code"], b["text"]): continue
+            out.append(f)
     by = collections.defaultdict(list)
     for f in out: by[(f["m"], f["period"])].append(f)
     merged, conflicts = [], []
@@ -297,8 +313,14 @@ def all_facts(slug, q):
             # 同一数字的另一币种换算、或亿单位图表：不是原文披露的精确值。
             if (q.strip().startswith("$") or len(q.strip()) < 20 and
                     re.search(r"US\$|USD|EUR|€|\$", q, re.I) or
-                    (k[0] == "deferred_rev" and abs(float(factor_of(x))) >= 100)):
+                    (k[0] == "deferred_rev" and abs(float(factor_of(x))) >= 100) or
+                    (len(q.strip()) < 25 and prec0(x) == 0 and
+                     abs(float(factor_of(x))) == 1 and
+                     re.search(r"million|billion|zloty|亿|约|nearly|over", q, re.I))):
                 x["coarse"] = True
+        def prec0(x):
+            v = f"{abs(P.num(x)):.6f}".rstrip("0")
+            return len(v.split(".")[1]) if "." in v else 0
         vals = {round(P.num(x), 6) for x in xs}
         # 同一个数常同时出现在叙述段（billion / 约数）、四舍五入的百万表
         # 和以千元列示的精确附注中。取最精确的那条，其余必须能被四舍五入解释；
@@ -724,8 +746,16 @@ def main():
     if stage in ("all", "read"): left = run_stage(slug, q, "read", d, bs, concurrency, hints=rhints) or []
     else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "read" / f"{i:04d}.json").exists()]
     if left: print("UNIT_DEFER", slug, q, "read", len(left), flush=True); return 2
+    if stage in ("all", "facts") and "--boundary-fix" in sys.argv:
+        # 来源口径改变后，重取受影响批次的数字；其余批次的封存答案不动。
+        for i, batch in enumerate(bs):
+            if fact_blocks(batch) == batch: continue
+            f = d_of(slug, q) / "facts" / f"{i:04d}.json"
+            if f.exists():
+                n = len(list((d_of(slug, q) / "facts").glob(f"{i:04d}.prev*.json")))
+                f.rename(f.with_name(f"{i:04d}.prev{n}.json"))
     if stage in ("all", "facts"): left = run_stage(slug, q, "facts", d, bs, concurrency) or []
-    else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "facts" / f"{i:04d}.json").exists() and contract_ids(slug)]
+    else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "facts" / f"{i:04d}.json").exists() and contract_ids(slug) and fact_blocks(bs[i])]
     if left: print("UNIT_DEFER", slug, q, "facts", len(left), flush=True); return 2
     if stage in ("all", "assemble"):
         hint = sys.argv[sys.argv.index("--hint") + 1] if "--hint" in sys.argv else ""

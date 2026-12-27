@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：7月宣布Cyberpunk 2077已售超40 million copies，Phantom Liberty突破15 million。",
+   "ok": false,
+   "reason": "数字和日期可支持，但 basis 从 remember 开始，漏掉原句开头 As you may，未覆盖完整句；按整句连续摘录要求判 false。"
+  },
+  {
+   "text": "产品数据：Remastered首周末Steam同时在线峰值138,000创历史新高；上线日跨主要平台DAU 1.9 million，为发布前水平十倍。",
+   "ok": true,
+   "reason": "basis 是 E.1 连续整句摘录；Remastered、138,000、1.9 million、Steam、首周末/上线日、all-time high 和十倍均逐字支持，无不当因果。"
+  },
+  {
+   "text": "产品数据：《Cyberpunk 2077》更新后Steam并发峰值187 thousand，为《Phantom Liberty》上线来最高；DAU增至三倍，峰值2.1 million。",
+   "ok": true,
+   "reason": "basis 是 E.1 连续整句摘录；187 thousand、Phantom Liberty 上线以来最高、DAU tripled/2.1 million 与 Steam/all platforms 范围一致；产品名由同块 Edgerunners 2 Update for Cyberpunk 2077 逐字支持，因果未夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "E.1",
+   "fact": "The Witcher 3: Wild Hunt - Remastered 于第三季度末在所有主要平台发布，并同步推出 Nintendo Switch 2 原生版本；对既有玩家免费升级，提供技术/视觉增强和跨平台 mod 支持。",
+   "quote": "At the end of the third quarter we released The Witcher 3: Wild Hunt - Remastered on all\nmajor platforms, together with a new native version for Nintendo Switch 2. Available as\na free upgrade for existing owners, the release delivers a range of technical and visual\nenhancements and cross-platform mod support."
+  },
+  {
+   "code": "E.1",
+   "fact": "第三部扩展 Songs of the Past 计划 2027 年发布；The Witcher 4 预期 2028 年上线，并构成巫师宇宙连续三年主要发布。",
+   "quote": "The third expansion, Songs of the Past, is scheduled for release in 2027. It will give players\nanother opportunity to immerse themselves in the world of The Witcher ahead of the\nanticipated launch of The Witcher 4 in 2028.\n\nThis will mark three consecutive years of major releases in the Witcher universe - the most\nambitious slate in the history of the franchise."
+  },
+  {
+   "code": "E.1",
+   "fact": "Cyberpunk: Edgerunners 2 于 10 月 20 日上线，是与 Studio Trigger 共同创作的新动画并在 Netflix 全球首映。",
+   "quote": "On the 20th of October we launched Cyberpunk: Edgerunners 2 - a new anime co-created\nwith Studio Trigger, and premiered globally on Netﬂix."
+  },
+  {
+   "code": "E.1",
+   "fact": "Cyberpunk 2077 的 Edgerunners 2 Update 新增两条连接 Edgerunners 2 事件的任务线和双持；并启用 PC/主机跨平台社区 mod 支持，至今 20 million mod downloads。",
+   "quote": "And as far as the game is concerned, we followed the anime release with the Edgerunners\n2 Update for Cyberpunk 2077. In addition to a range of improvements, we added new\ncontent and features, including two questlines that connect to the events of Edgerunners\n2, as well as dual-wielding.\n\nIn parallel, we enabled cross-platform community mod support, providing players on PC\nand consoles with native access to user-created content. This feature attracted great\ninterest on the part of the gaming community, with 20 million mod downloads to-date."
+  },
+  {
+   "code": "E.1",
+   "fact": "截至 10 月底共有 1051 名开发者，与 7 月底大致相同；The Witcher 4 团队超过 500 人，Cyberpunk 2 近 200 人，Sirius 在 8 月调整团队规模，Hadar 约 30 人。",
+   "quote": "And lastly - a quick look at team allocation. At the end of October we had 1051 developers\nworking on our projects - roughly the same as at the end of July. The Witcher 4 remains by\nfar the largest team, with over ﬁve hundred developers. The Cyberpunk 2 team has grown\nto nearly two hundred people as the project moves forward. When it comes to Sirius, in\nAugust we adjusted the team headcount to match the current needs of the project. Hadar\nremains a small team of about 30 developers."
+  },
+  {
+   "code": "E.2",
+   "fact": "Remastered premiere 于报告季度末的 9 月 29 日举行。",
+   "quote": "uncements, as well as the\nRemastered premiere, which took place at the very end of the reporting quarter - on the\n29th of September."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：7月宣布Cyberpunk 2077已售超40 million copies，Phantom Liberty突破15 million。",
+   "reason": "该条 basis 不是完整句连续摘录，省略了原句开头 As you may，不满足进表引文要求，应删除或重取 basis。"
+  }
+ ]
+}

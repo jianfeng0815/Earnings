@@ -1,0 +1,164 @@
+{
+ "facts": [
+  {
+   "m": "cash_reserves",
+   "period": "current",
+   "raw": "1316531",
+   "factor": 0.001,
+   "src": "A10",
+   "row": "The total amount of financial reserves in the form of Cash and cash equivalents, Bank deposits over 3 months and liquid financial assets in the form of purchased bonds",
+   "col": "as at 30 September 2026",
+   "quote": "as at 30 September 2026 was PLN 1 316 531 thousand."
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3953371",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "TOTAL EQUITY AND LIABILITIES",
+   "col": "30.09.2026",
+   "quote": "3 953 371"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "42611",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "30.09.2026",
+   "quote": "42 611"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "222786",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "CURRENT LIABILITIES",
+   "col": "30.09.2026",
+   "quote": "222 786"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "3687974",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "EQUITY",
+   "col": "30.09.2026",
+   "quote": "3 687 974"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Share capital",
+   "col": "30.09.2026",
+   "quote": "99 911"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "3061479",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Equity as at 30.09.2025",
+   "col": "Total equity",
+   "quote": "3 061 479"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Equity as at 30.09.2025",
+   "col": "Share capital",
+   "quote": "99 911"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "108512",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Net profit",
+   "col": "01.07.2026 – 30.09.2026",
+   "quote": "108 512"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "193492",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Net profit",
+   "col": "01.07.2025 – 30.09.2025*",
+   "quote": "193 492"
+  },
+  {
+   "m": "cfo_q3",
+   "period": "current",
+   "raw": "249735",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Net cash inflows from operating activities",
+   "col": "In the third quarter of 2026",
+   "quote": "In the third quarter of 2026, the CD PROJEKT RED Group reported Net cash inflows from operating activities of PLN 249 735"
+  },
+  {
+   "m": "cfo_q3",
+   "period": "prior",
+   "raw": "237146",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Net cash from operating activities",
+   "col": "01.07.2025 – 30.09.2025*",
+   "quote": "237 146"
+  },
+  {
+   "m": "net_cash_q3",
+   "period": "current",
+   "raw": "27605",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Net cash inflows",
+   "col": "for the third quarter of the current year",
+   "quote": "The total amount of Net cash inflows for the third quarter of the current year was PLN 27 605 thousand."
+  },
+  {
+   "m": "net_cash_q3",
+   "period": "prior",
+   "raw": "(24168)",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Net increase/(decrease) in cash and cash equivalents",
+   "col": "01.07.2025 – 30.09.2025",
+   "quote": "(24 168)"
+  },
+  {
+   "m": "dev_capex_q3",
+   "period": "current",
+   "raw": "176851",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Expenditure on development projects",
+   "col": "01.07.2026 – 30.09.2026",
+   "quote": "176 851"
+  },
+  {
+   "m": "dev_capex_q3",
+   "period": "prior",
+   "raw": "117878",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Expenditure on development projects",
+   "col": "01.07.2025 – 30.09.2025",
+   "quote": "117 878"
+  }
+ ]
+}

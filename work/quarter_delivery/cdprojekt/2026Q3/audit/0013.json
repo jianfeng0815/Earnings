@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问Cyberpunk 2距全面制作多远，KG答进展良好但日期计划过早；团队计划年底约200、明年底约320开发者。",
+   "ok": true,
+   "reason": "Q4与KG回答为连续完整摘录；Cyberpunk 2、进入全面制作日期/计划尚早、年底约200的计划及明年底约320的既有说法仍有效均获逐字支持，答者与计划状态一致。"
+  },
+  {
+   "text": "业绩会问答：问GTA VI是否推高游戏成本，MN答The Witcher 4仍2028首发，The Witcher/Cyberpunk 2目标未变。",
+   "ok": false,
+   "reason": "引文未含Q6提问且截断后续预算说明；MN明说there’s no “still”，原文只称certain ambitions在GTA VI方面未改变，要点把“仍/目标未变”与成本因果绝对化。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "E.3",
+   "fact": "Q5提问复述：Q1 2026已宣布The Witcher 3超6500万份；H1已宣布Cyberpunk 2077达4000万份，其中Phantom Liberty 1500万份；询问Q3/Q4动能。",
+   "quote": "And my second question is on unit sales: in Q1 2026 you announced The Witcher 3\nhad surpassed 65 million copies sold, and in H1 you announced that 40 million copies\nhad been sold for Cyberpunk 2077; 15 million of those in Phantom Liberty – could you\nshare any updates on sales of these titles, and on any momentum into Q3 and Q4?"
+  },
+  {
+   "code": "E.3",
+   "fact": "MN答：GTA VI初期约25%玩家参与；GTA VI未上PC，PC销量/参与未受影响，PS5/Xbox短期有影响，长期不实质影响Q4销售。",
+   "quote": "MN: I can take the ﬁrst one for sure. So – have we seen any impact on our game sales. The\nanswer is – yes and no; we do see a certain dieerent engagement on PlayStation and Xbox\nfor sure; I believe, according to statistics, around 25% of the players engaged themselves\nwith GTA VI – initially; those numbers are gonna vary, but you do have to remember that a\nlot of our players are PC-based; GTA VI has not launched on PC; we have not seen any\nimpact whatsoever on PC sales or engagement. So – it’s a bit of a mixed answer, and also\non the PS5 and Xbox it’s not like our sales went to 0. So – some short impact, yes, on the\nconsoles; long-term we do not see that aeecting our sales in any material way in Q4."
+  },
+  {
+   "code": "E.3",
+   "fact": "MN答The Witcher 3 expansion当前最大挑战是完成内容并以适当质量填充、满足玩家预期；曾在gamescom展示过扩展内容片段。",
+   "quote": "Q7: What is currently the biggest challenge in the development of The Witcher 3\nexpansion?\n\nMN: Honestly, it’s focusing on just ﬁnishing the content; ﬁlling the game with content of\nthe proper quality – and obviously making sure that it lives up to the expectations that\nplayers have, especially since we’ve shown bits and pieces of the expansion at\ngamescom. There’s nothing super strange or speciﬁcally unusual in terms of what we’re\nworking towards."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问GTA VI是否推高游戏成本，MN答The Witcher 4仍2028首发，The Witcher/Cyberpunk 2目标未变。",
+   "reason": "失真改写：MN否认“still”，且引文只覆盖回答开头、未支持“问GTA VI是否推高游戏成本”的完整问答与后续预算因果，不应进表。"
+  }
+ ]
+}

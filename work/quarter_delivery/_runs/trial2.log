@@ -4,3 +4,9 @@ UNITS 4 workers 4 inner 2 apply False
   ('capcom', '2026Q3', 3, 64969, 2)
   ('cdprojekt', '2026Q3', 5, 422943, 14)
 ROUND 1 todo 1 recheck False
+DONE cdprojekt 2026Q3 pass False errors 28 rc 0 s 2052.1
+ROUND 2 todo 1 recheck True
+DONE cdprojekt 2026Q3 pass False errors 28 rc 0 s 0.5
+ROUND 3 todo 1 recheck True
+DONE cdprojekt 2026Q3 pass False errors 28 rc 0 s 0.4
+SUMMARY {'fail': 3}

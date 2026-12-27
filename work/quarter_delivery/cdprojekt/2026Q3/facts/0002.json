@@ -1,0 +1,174 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "302924",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Sales revenue",
+   "col": "restated data",
+   "quote": " Sales revenue                                                 349 072         (46 148)       302 924"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "288476",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Sales of products",
+   "col": "restated data",
+   "quote": "    Sales of products                                            290 990            (2 514)       288 476"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "14448",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Sales of goods for resale and materials",
+   "col": "restated data",
+   "quote": "    Sales of goods for resale and materials                                57 634          (43 186)           14 448"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "23310",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Cost of sales of products, goods for resale and materials",
+   "col": "restated data",
+   "quote": "Cost of sales of products, goods for resale and materials                  54 609          (31 299)        23 310"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "279614",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Gross profit on sales",
+   "col": "restated data",
+   "quote": "Gross profit on sales                                            294 463          (14 849)       279 614"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "31006",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Selling expenses",
+   "col": "restated data",
+   "quote": "     Selling expenses                                               40 381            (9 375)           31 006"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "61454",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Administrative expenses",
+   "col": "restated data",
+   "quote": "    Administrative expenses                                         64 309            (2 855)           61 454"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "9141",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Other operating income",
+   "col": "restated data",
+   "quote": "    Other operating income                                          6 947          2 194          9 141"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "2299",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Other operating expenses",
+   "col": "restated data",
+   "quote": "    Other operating expenses                                        2 034           265         2 299"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "193940",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Operating profit",
+   "col": "restated data",
+   "quote": " Operating profit                                                     194 630            (690)        193 940"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "24762",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Finance income",
+   "col": "restated data",
+   "quote": "    Finance income                                                   27 756            (2 994)         24 762"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "8494",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Finance costs",
+   "col": "restated data",
+   "quote": "    Finance costs                                                  9 198             (704)         8 494"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "210208",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Profit before tax",
+   "col": "restated data",
+   "quote": " Profit before tax                                                      213 188           (2 980)        210 208"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "19310",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Income tax",
+   "col": "restated data",
+   "quote": "    Income tax                                                                19 696             (386)           19 310"
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "190898",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Net profit on continuing operations",
+   "col": "restated data",
+   "quote": "Net profit on continuing operations                                     193 492           (2 594)        190 898"
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "2594",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Net profit on discontinued operations",
+   "col": "restated data",
+   "quote": "Net profit on discontinued operations                                                                          -         2 594         2 594"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "193492",
+   "factor": 0.001,
+   "src": "A24",
+   "row": "Net profit",
+   "col": "restated data",
+   "quote": "Net profit                                                          193 492                          -        193 492"
+  }
+ ]
+}

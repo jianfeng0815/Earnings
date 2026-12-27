@@ -1,0 +1,19 @@
+UNIT cdprojekt 2026Q3 files 5 blocks 125 chars 422943 batches 14
+VERIFY cdprojekt 2026Q3 pass False errors 28 stats {'blocks': 125, 'batches': 14, 'source_chars': 424904, 'input_tokens': 308107, 'output_tokens': 634386, 'calls': 43, 'candidates': 62, 'facts': 67, 'facts_merged': 67, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 38, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 28}
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [302.924, 302.926] (['A7', 'A24', 'A32', 'A71', 'D13'])
+  ERR 数字口径冲突: ['rev_products', 'prior'] 原文给出 [288.476, 288.478] (['A7', 'A24', 'A71'])
+  ERR 数字口径冲突: ['cogs', 'current'] 原文给出 [14.0, 14.331, 14.382] (['A7', 'A33', 'A71', 'D13', 'E.2'])
+  ERR 数字口径冲突: ['gross_profit', 'current'] 原文给出 [193.793, 193.844, 194.0] (['A7', 'A71', 'D13', 'E.2'])
+  ERR 数字口径冲突: ['gross_profit', 'prior'] 原文给出 [279.528, 279.614] (['A7', 'A24', 'A71', 'D13'])
+  ERR 数字口径冲突: ['selling_exp', 'current'] 原文给出 [40.499, 40.813] (['A7', 'A33', 'A71', 'D13'])
+  ERR 数字口径冲突: ['selling_exp', 'prior'] 原文给出 [31.006, 31.251] (['A7', 'A24', 'A33', 'A71', 'D13'])
+  ERR 数字口径冲突: ['admin_exp', 'current'] 原文给出 [57.88, 61.677] (['A7', 'A33', 'A71', 'D13'])
+  ERR 数字口径冲突: ['admin_exp', 'prior'] 原文给出 [58.418, 61.454] (['A7', 'A24', 'A33', 'A71', 'D13'])
+  ERR 数字口径冲突: ['research_cost', 'current'] 原文给出 [10.276, 10.345] (['A7', 'A33', 'A71', 'D13'])
+  ERR 数字口径冲突: ['other_op_inc', 'current'] 原文给出 [10.688, 12.625] (['A7', 'A34', 'A71'])
+  ERR 数字口径冲突: ['other_op_inc', 'prior'] 原文给出 [9.141, 10.145] (['A7', 'A24', 'A34', 'A71'])
+  ERR 数字口径冲突: ['other_op_exp', 'current'] 原文给出 [1.956, 4.641] (['A7', 'A34', 'A71'])
+  ERR 数字口径冲突: ['other_op_exp', 'prior'] 原文给出 [2.299, 3.513] (['A7', 'A24', 'A34', 'A71'])
+  ERR 数字口径冲突: ['ebit', 'current'] 原文给出 [100.086, 103.398] (['A7', 'A71', 'D13'])
+
+=== STDERR ===

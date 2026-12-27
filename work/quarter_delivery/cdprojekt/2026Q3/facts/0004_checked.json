@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "20211",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Total finance income",
+   "col": "01.07.2026 – 30.09.2026",
+   "quote": "20 211",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 35
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "24762",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Total finance income",
+   "col": "01.07.2025 – 30.09.2025*",
+   "quote": "24 762",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 35
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "6030",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Total finance costs",
+   "col": "01.07.2026 – 30.09.2026",
+   "quote": "6 030",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 35
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "8494",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Total finance costs",
+   "col": "01.07.2025 – 30.09.2025*",
+   "quote": "8 494",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 35
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "5755",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.07.2026 – 30.09.2026",
+   "quote": "5 755",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 36
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "19310",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.07.2025 – 30.09.2025*",
+   "quote": "19 310",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 36
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "2594",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Profit on discontinued operations",
+   "col": "01.07.2025 – 30.09.2025",
+   "quote": "2 594",
+   "file": "2026Q3_earnings_CD Projekt_Consolidated_Financial_Statements.txt",
+   "page": 39
+  }
+ ]
+}
