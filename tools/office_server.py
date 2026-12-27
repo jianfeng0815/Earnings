@@ -100,6 +100,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return self.json(snapshot())
         if path == "/api/events":
             return self.json({"generated_at": time.strftime("%H:%M:%S"), "events": events()})
+        if path == "/api/version":
+            f = OFFICE / "index.html"
+            return self.json({"version": int(f.stat().st_mtime) if f.is_file() else 0})
         if path == "/favicon.ico":
             self.send_response(204)
             self.send_header("Content-Length", "0")

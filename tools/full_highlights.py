@@ -255,8 +255,9 @@ def cmd_synthesis(slug, q, items):
 本步是「定稿」。{slug} {q} 的材料已全部通读并独立复核。
 候选事实（含复核认为漏掉的重点）如下。请剔除不合格的候选，把同一产品的相关事实合并，挑出最重要的 8–14 条作为最终要点。
 每条必须使用候选里的原文摘录（quote），填写正确的 file 与 page；不要改写引文，不要引入候选中没有的数字或产品名。
+最终要点必须是对具名产品的完整事实陈述（产品名 + 日期/数字/具体事件）。以下一律不收：只列产品名或栏目标签、说「材料列出/标注/出现」而没有事实、演示页排版无法确认从属关系的碎片、没有具名产品的整体财务同比环比，以及「分析」类里重复事实条的句子。宁缺勿错，不足 8 条也不凑数。
 输出 {{"items":[{{"type":"产品数据|新品管线|战略指引|业绩会问答|分析","text":"中文要点","speaker":"","file":"原文文件名","page":页码,"quote":"原文连续摘录","supporting":["候选code"]}}]}}
-"分析"最多 1 条，且只能解释已选事实的因果。"""
+"分析"最多 1 条，且只能解释已选事实的因果；不要重复事实条。"""
     lines = "\n".join(f"[{i}] {c.get('code','')} | {c.get('file','')} p{c.get('page',0)} | {c.get('fact','')}\n引文：{c.get('quote','')}"
                       for i, c in enumerate(pool))
     inp = prompt + f"\n\n候选共 {len(pool)} 条：\n" + lines
@@ -265,7 +266,7 @@ def cmd_synthesis(slug, q, items):
     if items:
         inp += "\n\n上一稿要点（可参考，但不受其限制）：\n" + "\n".join("- " + x["text"] for x in items)
     dest = OUT / slug / q / "synthesis.json"
-    ans = call(inp, SYS_AUDIT, dest, f"synthesis:{slug}:{q}")
+    ans = call(inp, SYS_AUDIT, dest, f"synthesis:{slug}:{q}:v2")
     out = []
     for it in ans.get("items", []):
         if item_check(it): continue

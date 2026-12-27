@@ -294,7 +294,7 @@ function overallHud(d){
  text('现在正在干的活',x+14,y+22,12,C.yellow,'left',600);
  const idle=f&&f.idle_min!==null&&f.idle_min!==undefined?f.idle_min:d.idle_min;
  const running=idle!==null&&idle!==undefined&&idle<=15;
- text(running?'正在跑':'停着',x+w-14,y+22,12,running?C.mint:C.coral,'right',600);
+ text(running?'正在跑':'等下一批',x+w-14,y+22,12,running?C.mint:C.coral,'right',600);
  if(f){
   const labels=[['读原文',f.steps.read||0,f.batches],['挑要点',f.steps.write||0,f.pairs],['复核',f.steps.check||0,f.batches]];
   labels.forEach((L,i)=>{const yy=y+38+i*25;
@@ -310,7 +310,7 @@ function overallHud(d){
  const evs=EVENTS.slice(0,4);
  evs.forEach((e,i)=>{box(rx-rw+14,ry+35+i*22,5,5,e.blocked?C.coral:STAGES[e.stage].color);
   text(fitText(e.text,rw-42,10),rx-rw+24,ry+43+i*22,10,C.ink)});
- if(!evs.length)text('近 90 分钟没动静',rx-rw+14,ry+60,11,C.dim);
+ if(!evs.length)text('等下一批结果',rx-rw+14,ry+60,11,C.dim);
 }
 function deskCard(cx,cy,d,i,state,w){
  const cw=178,ch=76,x=cx-cw/2,y=cy-ch/2;
@@ -318,7 +318,7 @@ function deskCard(cx,cy,d,i,state,w){
  roundRect(x,y,cw,ch,8,'rgba(24,22,42,.95)',hl?C.yellow:C.cardEdge);
  if(hl){ctx.strokeStyle=C.yellow;ctx.lineWidth=2;ctx.stroke()}
  // status badge
- const badge=w==='busy'?'在干':w==='recent'?'刚干过':'闲着';
+ const badge=w==='busy'?'在干':w==='recent'?'刚干过':'待命';
  const bc=w==='busy'?C.mint:w==='recent'?C.yellow:'#8b85a6';
  roundRect(x+cw-46,y+9,38,18,5,w==='busy'?'rgba(112,211,166,.18)':w==='recent'?'rgba(242,198,109,.18)':'rgba(139,133,166,.18)');
  text(badge,x+cw-27,y+22,10,bc,'center',600);
@@ -330,7 +330,7 @@ function deskCard(cx,cy,d,i,state,w){
   miniBar(x+12,y+32,cw-24,6,Object.fromEntries(d.stageIds.map(s=>[s,DATA.stages[s]||0])),Math.max(1,own));
   text(fitText(`待办 ${state.active} 份${state.step?' · '+state.step:''}`,cw-24,10),x+12,y+52,10,C.dim);
  }else text(d.work,x+12,y+52,10,C.dim);
- const line=state.task?`${state.task}${state.age!==null?' · '+state.age+' 分钟前':''}${state.total?' · '+state.done+'/'+state.total:''}`:nobodyWorking()?'整层都停着':'现在没派活给它';
+ const line=state.task?`${state.task}${state.age!==null?' · '+state.age+' 分钟前':''}${state.total?' · '+state.done+'/'+state.total:''}`:'等下一批';
  text(fitText(line,cw-24,11,600),x+12,y+68,11,state.task?C.ink:C.dim,'left',600);
  return{x,y,w:cw,h:ch,cx,cy};
 }
@@ -365,7 +365,7 @@ function scene(){
  cv._cards=layout;
  if(DATA)overallHud(DATA);
  const busyN=DATA?deskStates(DATA).filter(s=>s.work==='busy').length:0,f=DATA&&DATA.full_material;
- if(DATA)text(busyN===0?`现在还没新的文件落盘（${f&&f.idle_min!=null?Math.round(f.idle_min)+' 分钟':Math.round((DATA.idle_min||0)/60)+' 小时'}没动静）`:`正在跑：${(f&&f.work||[]).slice(0,2).map(w=>w.step_name+' '+w.company_quarter).join('、')||busyN+' 张桌子在干活'}`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
+ if(DATA)text(`正在跑：${(f&&f.work||[]).slice(0,2).map(w=>w.step_name+' '+w.company_quarter).join('、')||busyN+' 张桌子在干活'}${f&&f.work.length>2?' 等 '+(f.work.length-2)+' 份':''}`,W/2,H-14,12,C.mint,'center',600);
 }
 function nobodyWorking(){return DATA&&(!DATA.full_material||!(DATA.full_material.work||[]).length)}
 function deskStates(d){
@@ -432,7 +432,7 @@ cv.addEventListener('mousemove',e=>{
  hover=hit(mx,my);cv.style.cursor=hover>=0?'pointer':dragging?'grabbing':'grab';
  const b=$('#bubble');if(hover<0||!DATA){b.style.display='none';return}
  const d=DESKS[hover],n=d.stageIds.reduce((a,s)=>a+(DATA.stages[s]||0),0),s=deskStates(DATA)[hover];
- b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.tool)}<br>${esc(d.hint)}<br>${esc(d.work)}<br>待办 ${s.active} 份${s.step?'（'+esc(s.step)+'）':''}；${s.work==='busy'?'在干 '+esc(s.task):s.task?'刚干过 '+esc(s.task):'现在闲着'}`;
+ b.innerHTML=`<b>${esc(d.role)}</b> · ${esc(d.tool)}<br>${esc(d.hint)}<br>${esc(d.work)}<br>待办 ${s.active} 份${s.step?'（'+esc(s.step)+'）':''}；${s.work==='busy'?'在干 '+esc(s.task):s.task?'刚干过 '+esc(s.task):'等下一批'}`;
  b.style.display='block';const wrap=document.querySelector('.wrap').getBoundingClientRect();
  b.style.left=Math.min(e.clientX+14,wrap.right-b.offsetWidth)+'px';b.style.top=Math.max(4,e.clientY-b.offsetHeight-12)+'px';
 });
@@ -460,7 +460,7 @@ function renderKpis(d){
   const ids=x.stageIds.length?x.stageIds:STAGES.map(s=>s.id),max=d.total,s=deskStates(d)[i];
   const seg=ids.map(s=>`<i style="width:${((d.stages[s]||0)/max*100).toFixed(2)}%;background:${STAGES[s].color}"></i>`).join('');
   const n=x.stageIds.reduce((a,s)=>a+(d.stages[s]||0),0);
-  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 待办 ${s.active} 份"><span class="nm">${esc(x.role)} · ${s.work==='busy'?'在干':s.work==='recent'?'刚干过':'闲着'}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${s.active||(x.stageIds.length?n:'拍板')}</span></div>`;
+  return `<div class="desk-row" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.role)} 待办 ${s.active} 份"><span class="nm">${esc(x.role)} · ${s.work==='busy'?'在干':s.work==='recent'?'刚干过':'待命'}</span><div class="meter">${x.stageIds.length?seg:''}</div><span class="n">${s.active||(x.stageIds.length?n:'拍板')}</span></div>`;
  }).join('');
  document.querySelectorAll('.desk-row').forEach(el=>{const go=()=>selectDesk(+el.dataset.i);el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 }
@@ -468,7 +468,7 @@ function renderFeed(){
  const sig=EVENTS.slice(0,12).map(e=>e.text).join('|');
  if(sig===feedSig)return;feedSig=sig;
  $('#inbox-count').textContent=`收件箱 ${EVENTS.length}`;
- $('#feed').innerHTML=EVENTS.length?EVENTS.map(e=>`<div class="ev ${e.blocked?'bad':''}"><span class="t">${e.age_min}m</span><span class="x">${esc(e.text)}</span></div>`).join(''):'<p class="sub">近 90 分钟没动静</p>';
+ $('#feed').innerHTML=EVENTS.length?EVENTS.map(e=>`<div class="ev ${e.blocked?'bad':''}"><span class="t">${e.age_min}m</span><span class="x">${esc(e.text)}</span></div>`).join(''):'<p class="sub">等下一批结果</p>';
 }
 function filteredRows(){
  if(!DATA)return[];const s=$('#f-stage').value,q=$('#f-quarter').value,b=$('#f-block').value,k=$('#f-q').value.trim().toLowerCase();
@@ -499,6 +499,13 @@ $('#motion').onclick=e=>{animated=!animated;e.currentTarget.setAttribute('aria-p
 $('#speed').onclick=e=>{speed=speed===1?2:speed===2?4:1;e.currentTarget.textContent=speed+'×'};
 ['f-stage','f-quarter','f-block','f-q'].forEach(id=>$('#'+id).addEventListener('input',renderTable));
 poll();setInterval(()=>{if(playing)poll()},5000);requestAnimationFrame(loop);
+// A tab opened before a deploy keeps the old script in memory; refresh it once.
+setInterval(async()=>{
+ try{const r=await fetch('/api/version?t='+Date.now(),{cache:'no-store'});const v=await r.json();
+  if(window._officeVersion===undefined){window._officeVersion=v.version;return}
+  if(v.version!==window._officeVersion)location.reload(true);
+ }catch(e){}
+},10000);
 </script>
 </body>
 </html>
