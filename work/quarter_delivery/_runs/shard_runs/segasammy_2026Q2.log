@@ -1,0 +1,32 @@
+UNIT segasammy 2026Q2 files 4 blocks 67 chars 165090 batches 6
+READ segasammy 2026Q2 (1, 0, 0)
+READ segasammy 2026Q2 (0, 13, 13)
+READ segasammy 2026Q2 (2, 37, 37)
+READ segasammy 2026Q2 (3, 18, 17)
+READ segasammy 2026Q2 (5, 3, 3)
+READ segasammy 2026Q2 (4, 17, 17)
+FACTS segasammy 2026Q2 (2, 42, 42)
+FACTS segasammy 2026Q2 (1, 42, 42)
+FACTS segasammy 2026Q2 (0, 35, 35)
+FACTS segasammy 2026Q2 (3, 0, 0)
+FACTS segasammy 2026Q2 (4, 0, 0)
+ASSEMBLE segasammy 2026Q2 candidates 87 items 8
+AUDIT segasammy 2026Q2 (1, 0, 0)
+AUDIT segasammy 2026Q2 (0, 0, 4)
+AUDIT segasammy 2026Q2 (2, 0, 6)
+AUDIT segasammy 2026Q2 (5, 1, 1)
+AUDIT segasammy 2026Q2 (3, 3, 5)
+AUDIT segasammy 2026Q2 (4, 4, 11)
+VERIFY segasammy 2026Q2 pass False errors 10 stats {'blocks': 67, 'batches': 6, 'source_chars': 166128, 'input_tokens': 112539, 'output_tokens': 402516, 'calls': 18, 'candidates': 87, 'facts': 55, 'facts_merged': 55, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 27, 'audit_missing_rejected_by_content_rules': 8, 'read_batches_without_candidates': 8}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 数字口径冲突: ['ec_rev', 'current'] 原文给出 [68400.0, 68449.0, 68589.0] (['A6', 'A14', 'B11'])
+  ERR 数字口径冲突: ['ec_rev', 'prior'] 原文给出 [67700.0, 67715.0, 67870.0] (['A6', 'A14', 'B11'])
+  ERR 数字口径冲突: ['pp_rev', 'current'] 原文给出 [17500.0, 17532.0, 17558.0] (['A6', 'A14', 'B17'])
+  ERR 数字口径冲突: ['pp_rev', 'prior'] 原文给出 [11000.0, 11049.0, 11076.0] (['A6', 'A14', 'B17'])
+  ERR 数字口径冲突: ['pp_ord_income', 'prior'] 原文给出 [-3600.0, 3632.0] (['A6', 'A14', 'B17'])
+  ERR 数字口径冲突: ['pp_adj_ebitda', 'prior'] 原文给出 [-2800.0, 2884.0] (['A6', 'B4', 'B17'])
+  ERR 数字口径冲突: ['gm_ord_income', 'current'] 原文给出 [-1700.0, 1798.0] (['A6', 'A14', 'B20'])
+  ERR 数字口径冲突: ['gm_adj_ebitda', 'current'] 原文给出 [-900.0, 946.0] (['A6', 'B4', 'B20'])
+
+=== STDERR ===

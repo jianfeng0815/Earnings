@@ -1,0 +1,77 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《The Witcher 3》全球销量已超过65 million copies，成游戏史上最成功作品之一",
+   "ok": true,
+   "reason": "产品名、65 million copies、globally、now sold over 及 making it one of... 均逐字一致；引文为连续摘录并覆盖完整句。"
+  },
+  {
+   "text": "战略指引：《Songs of the Past》计划2027登陆PlayStation 5、Xbox Series X and S、PC，gamescom分享更多",
+   "ok": true,
+   "reason": "D.1 前文已具名 Songs of the Past 并称其为 expansion；引文连续覆盖完整句，2027、平台、launching 与 sharing more details during gamescom 状态一致。"
+  },
+  {
+   "text": "业绩会问答：问《Songs of the Past》是否原定2026及2027节奏；PN答早期计划今年，后决定2027",
+   "ok": true,
+   "reason": "引文连续覆盖 Q2 后半问题及 PN 回答完整句；答者、2026/this year、2027、early plans assumed 与 decided launching 状态一致。"
+  },
+  {
+   "text": "业绩会问答：问《Songs of the Past》范围售价及是否类DLC；MN答非DLC是扩展、价格不评论、范围更近Blood and Wine",
+   "ok": false,
+   "reason": "引文从 Q3 问句中段开始且在 MN 回答的半句处结束，未覆盖整句；还漏掉 closer to Blood and Wine 后的 super subjective、it depends 及 proper big expansion 限定。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "2026Q1演示披露昨日公布《Songs of the Past》，为《The Witcher 3: Wild Hunt》的全新完整第三部扩展，之前曾被称为 unannounced project。",
+   "quote": "As you probably already know, yesterday we announced that we are working on Songs of the\nPast. That is a brand-new, fully-fledged third expansion for The Witcher 3: Wild Hunt, that we\npreviously referred to as one of our “unannounced projects”."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Songs of the Past》扩展现已进入 advanced phase of production，约190名开发者参与，多数来自 Fool’s Theory，CD PROJEKT RED 提供创意监督。",
+   "quote": "I can share that the expansion is now in an advanced phase of production. Around 190\ndevelopers, most of them from our trusted partners at Fool’s Theory, are currently working with\nus on the project. At the same time, CD PROJEKT RED provides the creative oversight to\nsafeguard the quality of the Witcher experience."
+  },
+  {
+   "code": "D.1",
+   "fact": "2026年初/过去数月，《The Witcher 3: Wild Hunt - Complete Edition》和《Cyberpunk 2077》base version 加入 Xbox Game Pass Premium and Ultimate catalogues。",
+   "quote": "Beyond these major announcements, I would like to summarize other key business events from\nearly 2026.\n\nOver the past few months we focused on strategically expanding the reach of our flagship titles.\nWe introduced The Witcher 3: Wild Hunt - Complete Edition as well as the base version of\nCyberpunk 2077 to the Xbox Game Pass Premium and Ultimate catalogues. Offering these\ntitles through subscription services allows us to attract new players to our universes."
+  },
+  {
+   "code": "D.1",
+   "fact": "2026年4月为《Cyberpunk 2077》推出专门技术更新，使游戏能充分利用 PlayStation 5 Pro 的扩展硬件能力。",
+   "quote": "In April 2026 we successfully rolled out a\ndedicated tech update for Cyberpunk 2077. It allows the game to fully leverage the expanded\nhardware capabilities offered by the PlayStation 5 Pro console, ensuring that exploring Night\nCity remains a cutting-edge experience, even years after the release."
+  },
+  {
+   "code": "D.1",
+   "fact": "当前项目分配中，《The Witcher 4》进入最密集开发阶段且团队增至513名开发者，《Cyberpunk 2》和 Sirius 团队也增加了十几人。",
+   "quote": "As we are now in the most intensive phase of The Witcher 4 development, the team has grown\nto 513 developers, while the Cyberpunk 2 and Sirius team also grew by a dozen or so. This\nreflects a stable organizational setup that has the right capabilities and expertise in place."
+  },
+  {
+   "code": "D.2",
+   "fact": "Q7中MN说明，公司此前没有为这些未命名项目具体给出日期；与开发团队共同把《Songs of the Past》改到2027发行，是为了从消费者角度取得尽可能好的结果。",
+   "quote": "Q7: What was the reason for postpoining the debut of Songs of the Past to 2027? Earlier you\nimplied that the product developed by Fool’s Theory would be released this year.\n\nMN: So this ties back to what Piotr mentioned earlier – where we basically reported during our\ninvestors’ conference on various projects, including uannounced ones – obviously, you know,\nthe one from Fool’s Theory, Songs of the Past specifically was one of them – but we never\nspecifically suggested a date for any of them because we weren’t really naming them – so, as\nPiotr mentioned in response to one of the questions asked in writing – we had a moment where\nour plans assumed that Songs of the Past would be released this year, but we decided, together\nwith the dev team, that the game would be released in 2027 to achieve the best possible result\nfrom the consumers’ standpoint, which, in the end, is the ultimate thing that matters."
+  },
+  {
+   "code": "D.2",
+   "fact": "Q8中问答称《Songs of the Past》会在 Gamescom conference 的 entertainment area 展示；MN称不能谈细节，并建议按 demo kind of experience 而非 hands-on experience 理解，可能沿用《The Witcher 3》/《Cyberpunk 2077》过往展示路径。",
+   "quote": "Q8: During REDStream  it was said that Songs of the Past would be showcased at the\nGamescom conference  in the entertainment area. Does  it imply a  trailer or hands-on\nexperience?\n\nMN: So, we’re saying we’re gonna be showing the game there. I cannot talk about details, but\nwhat I would suggest is that, historically, when showing Witcher games, we would typically do\na demo kind of experience – so you should be thinking along these lines rather than hands-on\nexperience. These games are very large RPG experiences and having a five-minute session\nwith a game like that would not give you a lot. So, we’re more likely gonna be following the trail\nof what we have been doing in the past with The Witcher 3 or, for that matter, also with\nCyberpunk 2077 when we were announcing it."
+  },
+  {
+   "code": "D.2",
+   "fact": "Q10中MN明确《Songs of the Past》不能在 PS4 上玩，本次发布只面向 PlayStation 5、Xbox Series X and S、PC，last-gen consoles 不包含在发行中。",
+   "quote": "Q10: Would it be possible to play Songs of the Past on PS4?\n\nMN: The answer is – no; with this release we’re targeting PlayStation 5, Xbox Series X and S,\nand the PC – so the last-gen consoles are not going to be part of the release."
+  },
+  {
+   "code": "D.2",
+   "fact": "Q11中MN称尚不评论 timelines and dates，甚至还未为《Songs of the Past》设定具体日期，且过去及当天都不评论《The Witcher 4》发售日。",
+   "quote": "Q11: I know that you won’t set out an exact timeline for all of the releases from the world of The\nWitcher, but just commercially – in order for Songs of the Past to be allowed a good run at\nselling the kind of units you’re hoping for, how much of a time gap would be sensible between\nthe release of that expansion and the release of The Witcher 4?\n\nMN: Oof! That’s a very complicated question – but we’re not really commenting on timelines\nand dates – because answering that question specifically would mean doing that. We haven’t\nactually even set out a specific date for Songs of the Past just yet, and we have not made any\ncomments in the past – and are not going to make them today, of course – on The Witcher 4\nrelease date, so I’m afraid I’ll have to ask you to be a bit more patient."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问《Songs of the Past》范围售价及是否类DLC；MN答非DLC是扩展、价格不评论、范围更近Blood and Wine",
+   "reason": "basis 引文不是完整句摘录：从 Q3 问句中段起、在 MN 回答半句处止，且漏掉 Blood and Wine 后的主观限定，范围与强度不满足逐字核验，不应作为该条要点进表。"
+  }
+ ]
+}

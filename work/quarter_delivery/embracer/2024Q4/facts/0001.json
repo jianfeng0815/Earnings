@@ -1,0 +1,144 @@
+{
+ "facts": [
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "590",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net financial items",
+   "col": "Oct-Dec 2024",
+   "quote": "Net financial items amounted to SEK 590 million (-1,657) in the quarter."
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "-1,657",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net financial items",
+   "col": "Oct-Dec 2023",
+   "quote": "Net financial items amounted to SEK 590 million (-1,657) in the quarter."
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "-268",
+   "factor": -1,
+   "src": "A14",
+   "row": "Income tax",
+   "col": "Oct-Dec 2024",
+   "quote": "Income tax amounted to SEK -268 million (164) in the quarter."
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "164",
+   "factor": -1,
+   "src": "A14",
+   "row": "Income tax",
+   "col": "Oct-Dec 2023",
+   "quote": "Income tax amounted to SEK -268 million (164) in the quarter."
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "960",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net profit/loss for the quarter",
+   "col": "Oct-Dec 2024",
+   "quote": "Net profit/loss for the quarter amounted to SEK 960 million (-1,798)"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "-1,798",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net profit/loss for the quarter",
+   "col": "Oct-Dec 2023",
+   "quote": "Net profit/loss for the quarter amounted to SEK 960 million (-1,798)"
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,712",
+   "factor": 1,
+   "src": "A14",
+   "row": "Cash flow from operating activities",
+   "col": "Oct-Dec 2024",
+   "quote": "Cash flow from operating activities               1,712        1,719       1,821      4,615      5,694"
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,719",
+   "factor": 1,
+   "src": "A14",
+   "row": "Cash flow from operating activities",
+   "col": "Oct-Dec 2023",
+   "quote": "Cash flow from operating activities               1,712        1,719       1,821      4,615      5,694"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "907",
+   "factor": 1,
+   "src": "A14",
+   "row": "Free cash flow after changes in working capital",
+   "col": "Oct-Dec 2024",
+   "quote": "Free cash flow after changes in working capital amounted to SEK 907 million (260)"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "260",
+   "factor": 1,
+   "src": "A14",
+   "row": "Free cash flow after changes in working capital",
+   "col": "Oct-Dec 2023",
+   "quote": "Free cash flow after changes in working capital amounted to SEK 907 million (260)"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "3,258",
+   "factor": 1,
+   "src": "A15",
+   "row": "Cash",
+   "col": "Dec 31, 2024",
+   "quote": "Cash                                                             3,258       3,683      3,507"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "3,683",
+   "factor": 1,
+   "src": "A15",
+   "row": "Cash",
+   "col": "Dec 31, 2023",
+   "quote": "Cash                                                             3,258       3,683      3,507"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "-3,215",
+   "factor": 1,
+   "src": "A15",
+   "row": "Net Debt (–) / Net Cash (+)",
+   "col": "Dec 31, 2024",
+   "quote": "Net Debt (–) / Net Cash (+)                                               -3,215      -16,127     -16,407"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "-16,127",
+   "factor": 1,
+   "src": "A15",
+   "row": "Net Debt (–) / Net Cash (+)",
+   "col": "Dec 31, 2023",
+   "quote": "Net Debt (–) / Net Cash (+)                                               -3,215      -16,127     -16,407"
+  }
+ ]
+}

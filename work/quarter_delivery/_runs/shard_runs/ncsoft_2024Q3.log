@@ -1,0 +1,16 @@
+UNIT ncsoft 2024Q3 files 2 blocks 14 chars 58018 batches 2
+READ ncsoft 2024Q3 (0, 9, 9)
+READ ncsoft 2024Q3 (1, 8, 8)
+FACTS ncsoft 2024Q3 (0, 26, 26)
+ASSEMBLE ncsoft 2024Q3 candidates 17 items 8
+AUDIT ncsoft 2024Q3 (0, 6, 2)
+AUDIT ncsoft 2024Q3 (1, 2, 6)
+VERIFY ncsoft 2024Q3 pass False errors 6 stats {'blocks': 14, 'batches': 2, 'source_chars': 58160, 'input_tokens': 44358, 'output_tokens': 157268, 'calls': 6, 'candidates': 17, 'facts': 26, 'facts_merged': 26, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 要点#2: no game-business anchor
+  ERR 复核发现未进表的重点: TL当前采取在游戏中反映用户反馈的不同做法，并希望把该做法也应用于其他游戏。 (B.1)
+  ERR 复核发现未进表的重点: 本季问答中CFO继续说明IM2正在开发成只靠探索多样内容也可达最高等级、相较竞争更侧重共同享受与成长并重点投入PVE内容 (B.2)
+  ERR 复核发现未进表的重点: 本季问答澄清中，分析师称即将推出的LLL与아이온2都按MMO为主开发，并据此追问为获取未覆盖用户的追加新作/开发方向。 (B.4)
+
+=== STDERR ===

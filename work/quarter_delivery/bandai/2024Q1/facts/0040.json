@@ -1,0 +1,54 @@
+{
+ "facts": [
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "116,127",
+   "factor": 1,
+   "src": "C63.2",
+   "row": "Investment securities",
+   "col": "2024",
+   "quote": "140,706           116,127            766,976"
+  },
+  {
+   "m": "inv_securities",
+   "period": "prior",
+   "raw": "140,706",
+   "factor": 1,
+   "src": "C63.2",
+   "row": "Investment securities",
+   "col": "2023",
+   "quote": "140,706           116,127            766,976"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "699,823",
+   "factor": 1,
+   "src": "C64.2",
+   "row": "Balance at end of period",
+   "col": "Total net assets",
+   "quote": "¥306     ¥699,823"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "652,133",
+   "factor": 1,
+   "src": "C64.2",
+   "row": "Balance at end of period",
+   "col": "Total net assets",
+   "quote": "¥282      ¥652,133"
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "666,000,000",
+   "factor": 1e-06,
+   "src": "C63.2",
+   "row": "Issued",
+   "col": "2024",
+   "quote": "Issued: 666,000,000 shares*1"
+  }
+ ]
+}

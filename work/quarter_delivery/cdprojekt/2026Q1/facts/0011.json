@@ -1,0 +1,354 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "191107",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales revenue",
+   "col": "Q1 2026",
+   "quote": "Sales revenue                                                                        180 091               191 107                     11 016            6%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "180091",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales revenue",
+   "col": "Q1 2025*",
+   "quote": "Sales revenue                                                                        180 091               191 107                     11 016            6%"
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "184935",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales of products",
+   "col": "Q1 2026",
+   "quote": "Sales of products                                                                            178 069              184 935               6 866            4%"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "178069",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales of products",
+   "col": "Q1 2025*",
+   "quote": "Sales of products                                                                            178 069              184 935               6 866            4%"
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "6172",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales of goods for resale and materials",
+   "col": "Q1 2026",
+   "quote": "Sales of goods for resale and materials                                               2 022             6 172                4 150           205%"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "2022",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Sales of goods for resale and materials",
+   "col": "Q1 2025*",
+   "quote": "Sales of goods for resale and materials                                               2 022             6 172                4 150           205%"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "13854",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Cost of sales",
+   "col": "Q1 2026",
+   "quote": "Cost of sales                                                                                 13 989              13 854                    -135                -1%"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "13989",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Cost of sales",
+   "col": "Q1 2025*",
+   "quote": "Cost of sales                                                                                 13 989              13 854                    -135                -1%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "177253",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Gross proﬁt on sales",
+   "col": "Q1 2026",
+   "quote": "Gross proﬁt on sales                                                                   166 102             177 253                     11 151            7%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "166102",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Gross proﬁt on sales",
+   "col": "Q1 2025*",
+   "quote": "Gross proﬁt on sales                                                                   166 102             177 253                     11 151            7%"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "80186",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Operating costs",
+   "col": "Q1 2026",
+   "quote": "Operating costs                                                                   72 089            80 186              8 097               11%"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "72089",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Operating costs",
+   "col": "Q1 2025*",
+   "quote": "Operating costs                                                                   72 089            80 186              8 097               11%"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "23989",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Selling expenses",
+   "col": "Q1 2026",
+   "quote": "Selling expenses                                                               22 051            23 989                          1 938            9%"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "22051",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Selling expenses",
+   "col": "Q1 2025*",
+   "quote": "Selling expenses                                                               22 051            23 989                          1 938            9%"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "56964",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Administrative expenses",
+   "col": "Q1 2026",
+   "quote": "Administrative expenses                                                          49 930            56 964                 7 034              14%"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "49930",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Administrative expenses",
+   "col": "Q1 2025*",
+   "quote": "Administrative expenses                                                          49 930            56 964                 7 034              14%"
+  },
+  {
+   "m": "research_cost",
+   "period": "current",
+   "raw": "8945",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Research works costs",
+   "col": "Q1 2026",
+   "quote": "– Research works costs                                                         8 186             8 945                 759            9%"
+  },
+  {
+   "m": "research_cost",
+   "period": "prior",
+   "raw": "8186",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Research works costs",
+   "col": "Q1 2025*",
+   "quote": "– Research works costs                                                         8 186             8 945                 759            9%"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "97067",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "EBIT",
+   "col": "Q1 2026",
+   "quote": "EBIT                                                                         94 013            97 067               3 054            3%"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "94013",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "EBIT",
+   "col": "Q1 2025*",
+   "quote": "EBIT                                                                         94 013            97 067               3 054            3%"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "6682",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Income tax",
+   "col": "Q1 2026",
+   "quote": "Income tax                                                                                                                      1 324             6 682               5 358           405%"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "1324",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Income tax",
+   "col": "Q1 2025*",
+   "quote": "Income tax                                                                                                                      1 324             6 682               5 358           405%"
+  },
+  {
+   "m": "np_cont",
+   "period": "current",
+   "raw": "106200",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt on continuing operations",
+   "col": "Q1 2026",
+   "quote": "Net proﬁt on continuing operations                                                                         111 215            106 200                   -5 015              -5%"
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "111215",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt on continuing operations",
+   "col": "Q1 2025*",
+   "quote": "Net proﬁt on continuing operations                                                                         111 215            106 200                   -5 015              -5%"
+  },
+  {
+   "m": "np_disc",
+   "period": "current",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt on discontinued operations",
+   "col": "Q1 2026",
+   "quote": "Net proﬁt on discontinued operations                                                  580                0                 -580            -100%"
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "580",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt on discontinued operations",
+   "col": "Q1 2025*",
+   "quote": "Net proﬁt on discontinued operations                                                  580                0                 -580            -100%"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "106200",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt",
+   "col": "Q1 2026",
+   "quote": "Net proﬁt                                                                                                     111 795            106 200                  -5 595              -5%"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "111795",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "Net proﬁt",
+   "col": "Q1 2025*",
+   "quote": "Net proﬁt                                                                                                     111 795            106 200                  -5 595              -5%"
+  },
+  {
+   "m": "rev_witcher",
+   "period": "current",
+   "raw": "44723",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Witcher IP",
+   "col": "Q1 2026",
+   "quote": "– Witcher IP                                                                 32 852             44 723                          11 871            36%"
+  },
+  {
+   "m": "rev_witcher",
+   "period": "prior",
+   "raw": "32852",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Witcher IP",
+   "col": "Q1 2025*",
+   "quote": "– Witcher IP                                                                 32 852             44 723                          11 871            36%"
+  },
+  {
+   "m": "rev_cyberpunk",
+   "period": "current",
+   "raw": "140113",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Cyberpunk IP",
+   "col": "Q1 2026",
+   "quote": "– Cyberpunk IP                                                                        145 196              140 113                   -5 083               -4%"
+  },
+  {
+   "m": "rev_cyberpunk",
+   "period": "prior",
+   "raw": "145196",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "– Cyberpunk IP",
+   "col": "Q1 2025*",
+   "quote": "– Cyberpunk IP                                                                        145 196              140 113                   -5 083               -4%"
+  },
+  {
+   "m": "cash_reserves",
+   "period": "current",
+   "raw": "1410597",
+   "factor": 0.001,
+   "src": "C10",
+   "row": "*Cash, bank deposits and bonds – total",
+   "col": "31.03.2026",
+   "quote": "*Cash, bank deposits and bonds – total                                                                          1 324 910                 1 410 597           85 687             6%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3643417",
+   "factor": 0.001,
+   "src": "C10",
+   "row": "Total assets",
+   "col": "31.03.2026",
+   "quote": "Total assets                                                              3 503 320         3 643 417           140 097            4%"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "3412725",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "Equity",
+   "col": "31.03.2026",
+   "quote": "Equity                                                                    3 289 859         3 412 725            122 866             4%"
+  }
+ ]
+}

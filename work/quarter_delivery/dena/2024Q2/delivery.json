@@ -1,0 +1,29 @@
+{
+ "slug": "dena",
+ "quarter": "2024Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 19,
+  "batches": 2,
+  "source_chars": 62270,
+  "input_tokens": 42557,
+  "output_tokens": 73199,
+  "calls": 7,
+  "candidates": 1,
+  "facts": 14,
+  "facts_merged": 14,
+  "items": 0,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 0,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q2_earnings_DeNA_Consolidated_Financial_Results.txt",
+  "2024Q2_presentation_DeNA_Presentation.txt",
+  "2024Q2_transcript_DeNA_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

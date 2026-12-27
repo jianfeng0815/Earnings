@@ -1,0 +1,32 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：CODE VEIN II 于1月29日上线；ACE COMBAT 8: WINGS OF THEVE 正在开发中",
+      "ok": true,
+      "reason": "C11 的 Digital Business/FY2027.3 pipeline 页及两条连续摘录逐字支持产品名、January 29 上线和 currently in development，且覆盖对应完整短句；无额外数字或因果。"
+    },
+    {
+      "text": "新品管线：DRAGON BALL: Sparking! ZERO 大型DLC正在开发中",
+      "ok": false,
+      "reason": "basis 虽是连续摘录但为版式错乱碎片，不逐字覆盖 DRAGON BALL: Sparking! ZERO 与大型 DLC/under development 的要点整句；产品名和状态都需重排推断。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C11",
+      "fact": "SD Gundam G Generation Eternal 本季持续表现强劲（产品 KPI/业务说明）未进表",
+      "quote": "    Ongoing strong      DIGIMON STORY TIME STRANGER   Launch of CODE VEIN II on January 29          Sparking!Large-scaleZERODLCunderfor DRAGONdevelopmentBALL:\n    performance of            receiving high praise for\nSD Gundam G Generation    gameplay befitting of the IP\n         Eternal"
+    },
+    {
+      "code": "C11",
+      "fact": "C11 本季数字业务页明确列出 new game project AGE1000 的 Launch 上线/启动事件，未进表",
+      "quote": "Launch of new game project AGE1000"
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：DRAGON BALL: Sparking! ZERO 大型DLC正在开发中",
+      "reason": "引文是 OCR 错乱碎片，不能逐字支持产品名、DLC 状态和整句覆盖，应删除该要点。"
+    }
+  ]
+}

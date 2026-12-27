@@ -1,0 +1,27 @@
+UNIT mixi 2026Q1 files 3 blocks 88 chars 187001 batches 6
+READ mixi 2026Q1 (2, 0, 0)
+READ mixi 2026Q1 (1, 0, 0)
+READ mixi 2026Q1 (0, 4, 4)
+READ mixi 2026Q1 (3, 8, 8)
+READ mixi 2026Q1 (4, 2, 2)
+READ mixi 2026Q1 (5, 7, 7)
+FACTS mixi 2026Q1 (1, 0, 0)
+FACTS mixi 2026Q1 (2, 16, 15)
+FACTS mixi 2026Q1 (0, 20, 20)
+FACTS mixi 2026Q1 (3, 12, 12)
+FACTS mixi 2026Q1 (5, 2, 2)
+FACTS mixi 2026Q1 (4, 58, 2)
+ASSEMBLE mixi 2026Q1 candidates 21 items 8
+AUDIT mixi 2026Q1 (1, 0, 0)
+AUDIT mixi 2026Q1 (0, 1, 3)
+AUDIT mixi 2026Q1 (2, 0, 4)
+AUDIT mixi 2026Q1 (3, 3, 2)
+AUDIT mixi 2026Q1 (4, 1, 1)
+AUDIT mixi 2026Q1 (5, 4, 2)
+VERIFY mixi 2026Q1 pass False errors 4 stats {'blocks': 88, 'batches': 6, 'source_chars': 188352, 'input_tokens': 124158, 'output_tokens': 385927, 'calls': 19, 'candidates': 21, 'facts': 39, 'facts_merged': 39, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 12, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 10}
+  ERR 数字口径冲突: ['seg_inv_rev', 'prior'] 原文给出 [643.0, 2055.0] (['B25', 'B59'])
+  ERR 数字口径冲突: ['seg_inv_ebitda', 'prior'] 原文给出 [604.0, 1505.0] (['B25', 'B59'])
+  ERR 复核发现未进表的重点: MONSTER STRIKE 销售下降与投资业务上年大额出售收益缺失共同导致 EBITDA 同比下降 1.6%，属于本季 (B6)
+  ERR 复核发现未进表的重点: 本季 TIPSTAR MAU 超过 200,000，社交动作率因聊天等互动功能使用增加而上升；MAU 和社交动作率被作为 (B13)
+
+=== STDERR ===

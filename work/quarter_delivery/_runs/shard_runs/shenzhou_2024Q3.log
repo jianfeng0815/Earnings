@@ -1,0 +1,8 @@
+UNIT shenzhou 2024Q3 files 1 blocks 13 chars 31841 batches 1
+READ shenzhou 2024Q3 (0, 0, 0)
+FACTS shenzhou 2024Q3 (0, 22, 22)
+ASSEMBLE shenzhou 2024Q3 candidates 0 items 0
+AUDIT shenzhou 2024Q3 (0, 0, 0)
+VERIFY shenzhou 2024Q3 pass True errors 0 stats {'blocks': 13, 'batches': 1, 'source_chars': 32027, 'input_tokens': 32373, 'output_tokens': 28994, 'calls': 4, 'candidates': 0, 'facts': 22, 'facts_merged': 22, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

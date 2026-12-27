@@ -1,0 +1,344 @@
+{
+ "facts": [
+  {
+   "m": "rev_vas",
+   "period": "current",
+   "raw": "2,837",
+   "factor": 1,
+   "src": "B26",
+   "row": "Value-added services",
+   "col": "25Q2",
+   "quote": "2,837"
+  },
+  {
+   "m": "rev_vas",
+   "period": "prior",
+   "raw": "2,566",
+   "factor": 1,
+   "src": "B26",
+   "row": "Value-added services",
+   "col": "24Q2",
+   "quote": "2,566"
+  },
+  {
+   "m": "rev_ads",
+   "period": "current",
+   "raw": "2,449",
+   "factor": 1,
+   "src": "B26",
+   "row": "Advertising",
+   "col": "25Q2",
+   "quote": "2,449"
+  },
+  {
+   "m": "rev_ads",
+   "period": "prior",
+   "raw": "2,037",
+   "factor": 1,
+   "src": "B26",
+   "row": "Advertising",
+   "col": "24Q2",
+   "quote": "2,037"
+  },
+  {
+   "m": "rev_games",
+   "period": "current",
+   "raw": "1,612",
+   "factor": 1,
+   "src": "B26",
+   "row": "Mobile games",
+   "col": "25Q2",
+   "quote": "1,612"
+  },
+  {
+   "m": "rev_games",
+   "period": "prior",
+   "raw": "1,007",
+   "factor": 1,
+   "src": "B26",
+   "row": "Mobile games",
+   "col": "24Q2",
+   "quote": "1,007"
+  },
+  {
+   "m": "rev_ip",
+   "period": "current",
+   "raw": "440",
+   "factor": 1,
+   "src": "B26",
+   "row": "IP derivatives and others",
+   "col": "25Q2",
+   "quote": "440"
+  },
+  {
+   "m": "rev_ip",
+   "period": "prior",
+   "raw": "517",
+   "factor": 1,
+   "src": "B26",
+   "row": "IP derivatives and others",
+   "col": "24Q2",
+   "quote": "517"
+  },
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7,338",
+   "factor": 1,
+   "src": "B26",
+   "row": "Total net revenues",
+   "col": "25Q2",
+   "quote": "7,338"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "6,127",
+   "factor": 1,
+   "src": "B26",
+   "row": "Total net revenues",
+   "col": "24Q2",
+   "quote": "6,127"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(4,662)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Cost of revenues",
+   "col": "25Q2",
+   "quote": "(4,662)"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(4,294)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Cost of revenues",
+   "col": "24Q2",
+   "quote": "(4,294)"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "2,676",
+   "factor": 1,
+   "src": "B26",
+   "row": "Gross profit",
+   "col": "25Q2",
+   "quote": "2,676"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "1,833",
+   "factor": 1,
+   "src": "B26",
+   "row": "Gross profit",
+   "col": "24Q2",
+   "quote": "1,833"
+  },
+  {
+   "m": "sm_exp",
+   "period": "current",
+   "raw": "(1,048)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Sales and marketing expenses",
+   "col": "25Q2",
+   "quote": "(1,048)"
+  },
+  {
+   "m": "sm_exp",
+   "period": "prior",
+   "raw": "(1,036)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Sales and marketing expenses",
+   "col": "24Q2",
+   "quote": "(1,036)"
+  },
+  {
+   "m": "ga_exp",
+   "period": "current",
+   "raw": "(510)",
+   "factor": -1,
+   "src": "B26",
+   "row": "General and administrative expenses",
+   "col": "25Q2",
+   "quote": "(510)"
+  },
+  {
+   "m": "ga_exp",
+   "period": "prior",
+   "raw": "(488)",
+   "factor": -1,
+   "src": "B26",
+   "row": "General and administrative expenses",
+   "col": "24Q2",
+   "quote": "(488)"
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "(866)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Research and development expenses",
+   "col": "25Q2",
+   "quote": "(866)"
+  },
+  {
+   "m": "rd_exp",
+   "period": "prior",
+   "raw": "(894)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Research and development expenses",
+   "col": "24Q2",
+   "quote": "(894)"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,424)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Total operating expenses",
+   "col": "25Q2",
+   "quote": "(2,424)"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(2,418)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Total operating expenses",
+   "col": "24Q2",
+   "quote": "(2,418)"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "252",
+   "factor": 1,
+   "src": "B26",
+   "row": "(Loss)/profit from operations",
+   "col": "25Q2",
+   "quote": "252"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "(585)",
+   "factor": 1,
+   "src": "B26",
+   "row": "(Loss)/profit from operations",
+   "col": "24Q2",
+   "quote": "(585)"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "245",
+   "factor": 1,
+   "src": "B26",
+   "row": "(Loss)/profit before income tax",
+   "col": "25Q2",
+   "quote": "245"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(614)",
+   "factor": 1,
+   "src": "B26",
+   "row": "(Loss)/profit before income tax",
+   "col": "24Q2",
+   "quote": "(614)"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(27)",
+   "factor": -1,
+   "src": "B26",
+   "row": "Income tax benefit/(expense)",
+   "col": "25Q2",
+   "quote": "(27)"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "6",
+   "factor": -1,
+   "src": "B26",
+   "row": "Income tax benefit/(expense)",
+   "col": "24Q2",
+   "quote": "6"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "218",
+   "factor": 1,
+   "src": "B26",
+   "row": "Net (loss)/profit",
+   "col": "25Q2",
+   "quote": "218"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "(608)",
+   "factor": 1,
+   "src": "B26",
+   "row": "Net (loss)/profit",
+   "col": "24Q2",
+   "quote": "(608)"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "current",
+   "raw": "573",
+   "factor": 1,
+   "src": "B26",
+   "row": "Adjusted (loss)/profit from operations",
+   "col": "25Q2",
+   "quote": "573"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "prior",
+   "raw": "(284)",
+   "factor": 1,
+   "src": "B26",
+   "row": "Adjusted (loss)/profit from operations",
+   "col": "24Q2",
+   "quote": "(284)"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "561",
+   "factor": 1,
+   "src": "B26",
+   "row": "Adjusted net (loss)/profit",
+   "col": "25Q2",
+   "quote": "561"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "prior",
+   "raw": "(271)",
+   "factor": 1,
+   "src": "B26",
+   "row": "Adjusted net (loss)/profit",
+   "col": "24Q2",
+   "quote": "(271)"
+  }
+ ]
+}

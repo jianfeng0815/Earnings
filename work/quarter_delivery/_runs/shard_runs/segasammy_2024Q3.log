@@ -1,0 +1,21 @@
+UNIT segasammy 2024Q3 files 3 blocks 67 chars 155550 batches 5
+READ segasammy 2024Q3 (1, 0, 0)
+READ segasammy 2024Q3 (2, 12, 12)
+READ segasammy 2024Q3 (0, 15, 15)
+READ segasammy 2024Q3 (3, 28, 27)
+READ segasammy 2024Q3 (4, 7, 7)
+FACTS segasammy 2024Q3 (2, 4, 4)
+FACTS segasammy 2024Q3 (0, 20, 20)
+FACTS segasammy 2024Q3 (4, 0, 0)
+FACTS segasammy 2024Q3 (3, 3, 3)
+FACTS segasammy 2024Q3 (1, 23, 23)
+ASSEMBLE segasammy 2024Q3 candidates 61 items 8
+AUDIT segasammy 2024Q3 (1, 0, 0)
+AUDIT segasammy 2024Q3 (0, 1, 6)
+AUDIT segasammy 2024Q3 (2, 3, 11)
+AUDIT segasammy 2024Q3 (4, 3, 3)
+AUDIT segasammy 2024Q3 (3, 4, 7)
+VERIFY segasammy 2024Q3 pass False errors 1 stats {'blocks': 67, 'batches': 5, 'source_chars': 156567, 'input_tokens': 108707, 'output_tokens': 379042, 'calls': 16, 'candidates': 61, 'facts': 26, 'facts_merged': 26, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 25, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 7}
+  ERR 复核发现未进表的重点: 《★P BLACK LAGOON4 EXTRA BULLET 129ver.》计划 Jan. 2025 装机，Light (B18)
+
+=== STDERR ===

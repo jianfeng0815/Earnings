@@ -1,0 +1,13 @@
+UNIT netmarble 2026Q1 files 3 blocks 23 chars 64027 batches 2
+READ netmarble 2026Q1 (0, 16, 16)
+READ netmarble 2026Q1 (1, 16, 15)
+FACTS netmarble 2026Q1 (1, 51, 51)
+FACTS netmarble 2026Q1 (0, 52, 2)
+ASSEMBLE netmarble 2026Q1 candidates 31 items 7
+AUDIT netmarble 2026Q1 (0, 2, 2)
+AUDIT netmarble 2026Q1 (1, 6, 8)
+VERIFY netmarble 2026Q1 pass False errors 2 stats {'blocks': 23, 'batches': 2, 'source_chars': 64309, 'input_tokens': 47904, 'output_tokens': 221829, 'calls': 7, 'candidates': 31, 'facts': 51, 'facts_merged': 51, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+  ERR 要点#2: financial restatement
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Persona5: The Phantom X于June 26, 2025正式上线，开局强于预期。",
+   "ok": true,
+   "reason": "A4连续整句逐字支持产品名、June 26, 2025、officially launched及stronger-than-expected launch。"
+  },
+  {
+   "text": "战略指引：财报称第二季度起发行将全面启动，新F2P Sonic Rumble、SEGA FOOTBALL CLUB CHAMPIONS 2025均计划2025年",
+   "ok": false,
+   "reason": "两段A4引文省略中间内容，既不连续也不覆盖整句；完整句还包含其他产品计划。"
+  },
+  {
+   "text": "分析：Persona5: The Phantom X开局强于预期可由首日下载超150万解释。",
+   "ok": false,
+   "reason": "A4只支持上线强势，不支持下载数或因果解释；B17不在本批原文块且引文分片。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "新Full game《Sonic Racing: CrossWorlds》将于September 2025上线，《Football Manager》续作将于autumn 2025上线。",
+   "quote": "The release of game titles will commence full-scale from the second quarter onwards, with the launch of a new Full\ngame \"Sonic Racing: CrossWorlds\" in September 2025, the sequel of \"Football Manager\" in autumn 2025, and the new\nF2P \"Sonic Rumble\" and \"SEGA FOOTBALL CLUB CHAMPIONS 2025\", both in 2025."
+  },
+  {
+   "code": "A5",
+   "fact": "2026财年第一季度pachinko已发行《Dejihane P Hokuto No Ken Jibo》和《P Zombie Land Saga》并显示稳健开局；同期无新pachislot titles。",
+   "quote": "In the first quarter for the fiscal year ending March 31, 2026, there were no new pachislot titles released, but in\npachinko, the Group released titles such as \"Dejihane P Hokuto No Ken Jibo\" and \"P Zombie Land Saga\", and showed\na steady start."
+  },
+  {
+   "code": "A5",
+   "fact": "《Smart Pachislot Tokyo Revengers》计划第二季度发行，且是首个采用新pachislot cabinet的机型。",
+   "quote": "Going forward, the Group plans to release \"Smart Pachislot Tokyo Revengers\", the first model featuring a new\npachislot cabinet, in the second quarter."
+  },
+  {
+   "code": "A5",
+   "fact": "2026财年第一季度，《Railroad Riches ™》（兼容《Genesis Atmos®》）在北美销售扩展中获得良好销售。",
+   "quote": "In the first quarter for the fiscal year ending March 31, 2026, sales of gaming equipment showed strong performance.\nIn particular, \"Railroad Riches ™\", which is compatible with the video slot machine cabinet \"Genesis Atmos®\", and on\nwhich the Group has been focusing its sales expansion efforts in the North American market, received high market\nevaluations and recorded favorable sales."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：财报称第二季度起发行将全面启动，新F2P Sonic Rumble、SEGA FOOTBALL CLUB CHAMPIONS 2025均计划2025年",
+   "reason": "依据为不连续片段，未覆盖完整句；且以泛化发行战略指引拼接产品计划，漏掉同句其他具名产品安排。"
+  },
+  {
+   "text": "分析：Persona5: The Phantom X开局强于预期可由首日下载超150万解释。",
+   "reason": "属于与引文不一致的因果分析；A4无首日下载数字或解释关系，B17不在本批原文块。"
+  }
+ ]
+}

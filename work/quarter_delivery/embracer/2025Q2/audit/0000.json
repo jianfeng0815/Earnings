@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Titan Quest 2已于8月1日开启抢先体验；Killing Floor 3于2025年7月24日发布",
+   "ok": false,
+   "reason": "A8 对 Killing Floor 3 的日期和发生状态逐字支持且为完整句；但 [C.1] 不在本批块，本批仅作 Titan Quest II / On August 1 / started early access（或 started in early access），不逐字支持 Titan Quest 2、On 1st of August、started its early access。"
+  },
+  {
+   "text": "产品数据：季度新游净销售SEK 83 million，MotoGP 25与Monster Energy Supercross 25为主要贡献者",
+   "ok": false,
+   "reason": "要点内容基本见于 A7，但 basis 不是整句连续摘录：第一句漏掉 ', a decrease of -43% YoY.'，后两条把「Among ... were the main contributors.」拆开，未真的覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A8",
+   "fact": "Q2 其他新游还包括 Metal Eden、Echoes of the End 与 Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition。",
+   "quote": "Other new releases in Q2 include Titan Quest II (PC early access) Metal Eden, Echoes of the End and Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition."
+  },
+  {
+   "code": "A8",
+   "fact": "本季完成并发行游戏的最终价值 SEK 210 million (336)，由 Monster Energy Supercross 25、MotoGP 25 from Milestone 与 As We Descend 的 PC early access release 驱动。",
+   "quote": "The finalized value of the completed and released games during the quarter amounted to SEK 210 million (336), driven by the release of Monster Energy Supercross 25 and MotoGP 25 from Milestone and the PC early access release of As We Descend."
+  },
+  {
+   "code": "A7",
+   "fact": "本季 back catalog 净销售前十驱动产品包括 Kingdom Come: Deliverance II、Dead Island 2、Star Trek Online、MX vs. ATV Legends、Neverwinter Nights、Kingdom Come: Deliverance、Remnant II、Metro: Exodus、Wreckfest 和 Chivalry II。",
+   "quote": "The top-10 back catalog net sales drivers in the quarter included Kingdom Come: Deliverance II, Dead Island 2, Star Trek Online, MX vs. ATV Legends, Neverwinter Nights, Kingdom Come: Deliverance, Remnant II, Metro: Exodus, Wreckfest and Chivalry II."
+  },
+  {
+   "code": "A3",
+   "fact": "Kingdom Come Deliverance II 本季有 Q2 and beyond 的 major new content drops；Legacy of the Forge 第二扩展今秋发布，第三扩展假期季定档。",
+   "quote": "taking player time and attention with the result that we saw a slowing in our gamer acquisition for Kingdom Come Deliverance II. We responded by doubling down on all efforts for Q2 and beyond; our teams are focused on expanding the game’s reach with major new content drops. We have seen an impact from these efforts already in early Q2. Legacy of the Forge, the second expansion, to be released this fall, will add real gameplay depth to increase engagement, with a third expansion scheduled for the holiday season."
+  },
+  {
+   "code": "A3",
+   "fact": "Killing Floor 3 在 Q2/7月上线后表现略低于初始预期，并有 upcoming updates。",
+   "quote": "Touching on Q2, Killing Floor 3, released in July, has seen a mixed reception and has performed slightly below our initial expectations. With upcoming updates and open communication with players, we believe the game has made a solid enough start and can deliver long-term value."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Titan Quest 2已于8月1日开启抢先体验；Killing Floor 3于2025年7月24日发布",
+   "reason": "以不在本批块中的 C.1 和错误产品名 Titan Quest 2 支撑，按当前写法不应进表；Killing Floor 3 的 A8 引文虽准确但不足以救整条。"
+  },
+  {
+   "text": "产品数据：季度新游净销售SEK 83 million，MotoGP 25与Monster Energy Supercross 25为主要贡献者",
+   "reason": "以季度新游净销售这一财务复述为核心，且当前 basis 截断/拆句，未满足连续摘录覆盖整句，应删除或改用完整句重做。"
+  }
+ ]
+}

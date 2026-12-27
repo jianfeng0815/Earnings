@@ -1,3 +1,28 @@
 SHARD shard_06 units 22 workers 3 inner 3
 SHARD_ROUND shard_06 1 todo 22
 DONE century 2023Q1 pass True errors 0 rc 0 s 119.0
+DONE dena 2023Q1 pass False errors 3 rc 0 s 409.8
+DONE cdprojekt 2024Q1 pass None errors None rc 2 s 932.7
+DONE dena 2026Q2 pass True errors 0 rc 0 s 617.4
+DONE cdprojekt 2026Q2 pass False errors 2 rc 0 s 1236.2
+DONE kingsoft 2023Q1 pass False errors 1 rc 0 s 315.7
+DONE kingsoft 2024Q4 pass False errors 4 rc 0 s 565.4
+DONE embracer 2024Q2 pass False errors 6 rc 0 s 1615.0
+DONE koeitecmo 2024Q1 pass True errors 0 rc 0 s 863.2
+DONE koeitecmo 2025Q2 pass False errors 2 rc 0 s 942.8
+DONE embracer 2025Q1 pass False errors 9 rc 0 s 2781.4
+DONE koeitecmo 2025Q4 pass False errors 2 rc 0 s 1079.9
+DONE netmarble 2024Q3 pass False errors 3 rc 0 s 765.0
+DONE netmarble 2025Q1 pass False errors 2 rc 0 s 718.8
+DONE paradox 2024Q1 pass False errors 3 rc 0 s 709.9
+DONE paradox 2024Q2 pass False errors 7 rc 0 s 819.3
+DONE paradox 2026Q2 pass False errors 6 rc 0 s 826.4
+DONE pearlabyss 2024Q1 pass False errors 1 rc 0 s 810.9
+DONE perfect 2025Q2 pass True errors 0 rc 0 s 1093.3
+DONE xindong 2024Q2 pass False errors 7 rc 0 s 522.4
+DONE square 2025Q1 pass False errors 2 rc 0 s 1338.7
+DONE playtika 2025Q4 pass False errors 4 rc 0 s 1511.1
+SHARD_ROUND shard_06 2 todo 2
+DONE square 2025Q1 pass False errors 2 rc 0 s 0.4
+DONE playtika 2025Q4 pass False errors 4 rc 0 s 0.4
+SHARD_SUMMARY shard_06 {'fail': 3, 'pass': 19}

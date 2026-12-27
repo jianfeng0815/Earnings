@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Lineage M销售环比降13%，受长期PLC extension strategy影响；key user metrics逐季同比增长。",
+   "ok": false,
+   "reason": "事实与数字有支持，但两段 basis 合并后止于“extending”，未覆盖完整句后半“the product lifecycle and driving operations based on user traffic.”，整句覆盖不满足。"
+  },
+  {
+   "text": "产品数据：Lineage W销售环比降9%，聚焦留存；11月5日四周年大版本后目标Q4改善。",
+   "ok": true,
+   "reason": "Lineage W、9% sequentially、November 5th、Q4 aim、retention reflecting强度由连续完整句逐字支持，属具体产品KPI/更新目标；要点未额外声称答者。"
+  },
+  {
+   "text": "产品数据：Lineage M、Blade and Soul带动royalty sales环比增11%、同比增23%至46.8 billion won。",
+   "ok": true,
+   "reason": "46.8 billion won、11% QOQ、23% YOY、Lineage M/Blade and Soul及driven by因果均由连续完整句逐字支持；要点未额外声称答者。"
+  },
+  {
+   "text": "新品管线：Lineage 2M将于late November本地测试；Lineage M与Lineage 2M筹备China releases。",
+   "ok": true,
+   "reason": "China releases、late November local user testing与两个产品名及筹备/测试状态由连续完整句逐字支持；因果和答者无额外声称。"
+  },
+  {
+   "text": "战略指引：Lineage W计划2026上半年在Southeast Asia重启，同年计划扩展服务至North America、Russia。",
+   "ok": true,
+   "reason": "Lineage W、first half of 2026、Southeast Asia、North America/Russia及will relaunch/is planning状态由连续完整句逐字支持；具名具体，不是无对象战略表态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "Q3 Asia sales KRW 67.5bn（环比-2%、同比+37%）受 L2M 在 SEA 上线和 BNS Neo 区域扩张支撑。",
+   "quote": "Asia sales decreased 2% QoQ to KRW 67.5 billion, but grew 37% YoY, supported by L2M launch in SEA and BNS Neo’s regional expansion"
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 Lineage 1 与 Guild Wars 2 第六个扩展包预售表现稳健，PC online game sales 连续第二季度同比增长。",
+   "quote": "Lineage 1 and pre-sales of Guild Wars 2's sixth expansion pack delivered solid results and it's encouraging to see PC online game sales achieving YOY growth for the second consecutive quarter."
+  },
+  {
+   "code": "B.1",
+   "fact": "Ion 2（后文作 Aion 2）在本季业绩会时点将于八天后上线。",
+   "quote": "Ion 2, our highly anticipated tentpole title, launches in just eight days."
+  },
+  {
+   "code": "B.1",
+   "fact": "Aion 2 本季 Q&A 披露角色/服务器注册三次、60 servers，2分钟或30分钟售罄；预注册仅 Korea/Taiwan。",
+   "quote": "And as we have mentioned through our live stream broadcast, the character registration And server registration was sold out pretty quickly. We have done it three times with 60 servers and it was sold out just within two minutes or 30 minutes. It was higher than our expectation. And for the regions, the pre-registration events were conducted solely for Korea and Taiwan. I think the number-wise, it is close to the population of each."
+  },
+  {
+   "code": "B.1",
+   "fact": "Aion 2 本季 Q&A 称 Western FGT 在9月和10月进行，反馈与 Korea/Taiwan 类似且 very promising。",
+   "quote": "And for the Western user feedback, we actually done the FGT in September and in October, and the feedback was quite similar from the user feedback we garnered from Korea and Taiwan, so it was very promising."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季宣布 NCSOFT 与 Chungchi Games 共同开发基于 PC 的 Aion Mobile。",
+   "quote": "Another news to share is that NCSOFT is teaming up with Chungchi Games to co-develop Aion Mobile based on the PC."
+  }
+ ],
+ "junk": []
+}

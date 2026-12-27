@@ -1,0 +1,23 @@
+UNIT koeitecmo 2024Q1 files 3 blocks 71 chars 186407 batches 6
+READ koeitecmo 2024Q1 (0, 0, 0)
+READ koeitecmo 2024Q1 (3, 2, 2)
+READ koeitecmo 2024Q1 (1, 1, 1)
+READ koeitecmo 2024Q1 (2, 30, 30)
+READ koeitecmo 2024Q1 (4, 4, 4)
+READ koeitecmo 2024Q1 (5, 28, 28)
+FACTS koeitecmo 2024Q1 (2, 0, 0)
+FACTS koeitecmo 2024Q1 (1, 0, 0)
+FACTS koeitecmo 2024Q1 (0, 0, 0)
+FACTS koeitecmo 2024Q1 (4, 0, 0)
+FACTS koeitecmo 2024Q1 (5, 0, 0)
+FACTS koeitecmo 2024Q1 (3, 0, 0)
+ASSEMBLE koeitecmo 2024Q1 candidates 65 items 6
+AUDIT koeitecmo 2024Q1 (0, 0, 0)
+AUDIT koeitecmo 2024Q1 (1, 0, 0)
+AUDIT koeitecmo 2024Q1 (3, 0, 0)
+AUDIT koeitecmo 2024Q1 (4, 2, 1)
+AUDIT koeitecmo 2024Q1 (2, 1, 11)
+AUDIT koeitecmo 2024Q1 (5, 4, 9)
+VERIFY koeitecmo 2024Q1 pass True errors 0 stats {'blocks': 71, 'batches': 6, 'source_chars': 187934, 'input_tokens': 122413, 'output_tokens': 287044, 'calls': 19, 'candidates': 65, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 21, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 8}
+
+=== STDERR ===

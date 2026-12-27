@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Q3已发《STELLARIS: SHADOWS OF THE SHROUD》9/22 PC、《VICTORIA 3: NATIONAL AWAKENING》9/23 PC",
+   "ok": true,
+   "reason": "A5连续字段逐字给出两款DLC标题、2025/9/22与9/23及PC平台；日期属Q3且为RELEASES IN THE PERIOD。"
+  },
+  {
+   "text": "新品管线：Q3已发《AGE OF WONDER 4: ARCHON PROPHECY》8/12三平台、《CRUSADER KINGS III: CORONATIONS》9/9 PC",
+   "ok": true,
+   "reason": "A5/A6连续字段逐字支持两款产品名、8/12与9/9、三平台及PC；日期属报告期内发布。"
+  },
+  {
+   "text": "产品数据：报告称公司600万MAU；Cities: Skylines等八款列入最重要活跃游戏",
+   "ok": true,
+   "reason": "A4连续跨行原句逐字列six million monthly active players和八款most important active games，数字与名单一致。"
+  },
+  {
+   "text": "产品数据：Q3《Shops of Shibuya》《Map Pack 4》9/24五平台；后者引入新地图及10个新路口",
+   "ok": false,
+   "reason": "basis多为半句或跳行片段，不是连续摘录覆盖整句；且未引Map Pack 4的9/24与五平台字段。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A3",
+   "fact": "Victoria 3 与 Age of Wonders 4 年底前还计划推出更多内容。",
+   "quote": "Victoria 3 and Age of Wonders 4 continue to\nstrengthen their positions as long-term Paradox\nfranchises. Both games have received new content in\nthe quarter, with further content planned before\nyear-end."
+  },
+  {
+   "code": "A3",
+   "fact": "Vampire: The Masquerade - Bloodlines 2 于10月21日已上线。",
+   "quote": "On 21 October we launched Vampire: The\nMasquerade - Bloodlines 2."
+  },
+  {
+   "code": "A3",
+   "fact": "Europa Universalis V 将在下一季度、两周后推出。",
+   "quote": "In the coming\nquarter, we will launch several major games, not\nleast of which is Europa Universalis V in two weeks\ntime, and our teams are working hard to provide the\nexperiences that we know our players are craving."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：Q3《Shops of Shibuya》《Map Pack 4》9/24五平台；后者引入新地图及10个新路口",
+   "reason": "basis由多处半句和跳行片段拼成，未连续覆盖整句，也未给出Map Pack 4的24 September与五平台字段，不能作为可靠进表要点。"
+  }
+ ]
+}

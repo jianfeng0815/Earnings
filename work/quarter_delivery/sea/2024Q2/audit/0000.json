@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Garena bookings同比增超20%，Free Fire为主要贡献。",
+   "ok": true,
+   "reason": "A1 引文为连续整句，逐字支持 Garena、more than 20% year-on-year growth in bookings 与 mainly contributed by Free Fire；状态和贡献强度一致。"
+  },
+  {
+   "text": "产品数据：Free Fire在Q2每一天DAU超1亿。",
+   "ok": false,
+   "reason": "A1 引文只是从原句中间截取，缺少 “I am very proud to share that,”，未覆盖整句；不满足引文连续整句核验要求。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "产品数据：Free Fire在Q2每一天DAU超1亿。",
+   "reason": "A1 basis 非覆盖整句的连续摘录，核验失败，不应以该行进表。"
+  }
+ ]
+}

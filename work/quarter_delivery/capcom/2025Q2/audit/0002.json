@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问MonsterHunterWilds软销是否由目录作抵消；答低于预期，动画/定档公告促销分别拉动DevilMayCry、ResidentEvil",
+   "ok": false,
+   "reason": "引文[C]从 soft sales 开始，虽连续但截断问句，未覆盖完整问句。"
+  },
+  {
+   "text": "业绩会问答：问MonsterHunterWilds未来销量及全年目录作补回；答目录作按计划，MonsterHunterWilds以免费更新和定价策略促售",
+   "ok": true,
+   "reason": "C 块 Q/A 为连续完整摘录，问句、答句、计划状态及免费更新/定价策略均逐字对应。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B9",
+   "fact": "Q1 Results 显示 6 月推出 DevilMayCry5StylishTribe 新机台，销量 10,900 units。",
+   "quote": "•  Released 1 new machine, DevilMayCry5StylishTribe, in June\n                        10,900 units sold"
+  },
+  {
+   "code": "B9",
+   "fact": "Q1 Results 显示目录机台销量 9,200 units，其中包括 MonsterHunterRise 的销售。",
+   "quote": "•   Catalog sales totaled 9,200 units sold, including sales of\n                     MonsterHunterRise, released in the previous fiscal year"
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称 StreetFighter6 与 Kunitsu-Gami:PathoftheGoddess 于 6 月推出 Nintendo Switch 2 版，两款销量按计划推进。",
+   "quote": "Q  How have sales been for StreetFighter6and Kunitsu-Gami:PathoftheGoddess, both of which were\n    released for Nintendo Switch 2 in June?\nA  Sales of both titles are progressing in-line with plans."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会答称 MonsterHunterWilds 发售首月销量 10 million units，并将通过 upcoming updates 改善用户满意度。",
+   "quote": "Q  With a greater diversity in PC system configurations and telecommunications environments in recent\n    years, it seems MonsterHunterWilds was targeted to a wide range of PC users, as well as users on\n   home video game consoles; however, as I understand it, this has resulted in low reviews for the game\n   from certain users. Could you tell me how you plan to respond to this, in terms of your organization\n   and systems for development of major games?\nA  As a title that sold 10 million units within the first month of release, this has been a valuable opportunity\n    for us to gain many insights. Taking into account the wide range of feedback and opinions we have\n    received from fans, we are working across the entire company—including development, management,\n    sales and marketing, and other departments—to address issues wherever possible and apply these\n    lessons moving forward. First and foremost, we will focus on swiftly working to improve user satisfaction\n    for the game through upcoming updates."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会计划 MonsterHunterWilds 免费 title updates 在 September 和 winter of this year 发布。",
+   "quote": "Q  Are you planning to record all deferred revenue within the current fiscal year?\nA  The current balance of deferred revenue stems mainly from MonsterHunterWilds, which was released\n    in the previous fiscal year. We plan to record it in conjunction with the release of free title updates, etc.,\n    for the game. Currently, we plan to release these updates in September and winter of this year and\n   have not announced any plans beyond that point."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会说明 MonsterHunterRise 与 ResidentEvil5 贡献本财年 Q1 目录机台销量，并带动 6 月新机 DevilMayCry5StylishTribe 强劲销售。",
+   "quote": "Q  Why did both new and catalog pachislo titles perform well in the Amusement Equipments business?\nA  Following the strong performance of MonsterHunterRise, which was our first immersive machine and\n   was launched in the previous fiscal year, ResidentEvil5also continued to perform well, contributing to\n    catalog unit sales in the first quarter of this fiscal year. This positive impact also led to strong sales of\n    our new title released in June, DevilMayCry5StylishTribe."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会称 MonsterHunterWilds 第一季折扣促销在亚洲地区反应明显，并计划继续含定价措施的促销。",
+   "quote": "Q  How was the reaction to the discount sale for MonsterHunterWildsconducted in the first quarter?\nA  We conducted this sale as one of our promotional measures following the various feedback we received\n   and were able to see a response, primarily in Asian regions where price sensitivity is high. We plan to\n    continue implementing promotions, including pricing measures, with the aim of expanding catalog sales\n    over the medium to long term."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会预计 DevilMayCry series 在 second quarter and beyond 销量放缓。",
+   "quote": "Q   Will the increase in unit sales for the DevilMayCryseries continue in the second quarter and beyond,\n   and can we expect similar results from other IPs that are used in movies and animation?\nA  Linking promotional activities for the Devil May Cry series with the release of the anime led to an\n    increase in sales volume for the games, the results of which we believe have proven more effective\n   than had we conducted these promotions independently. However, we anticipate a slowdown in sales\n    for the series during the second quarter and beyond."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会称不披露 MonsterHunterWilds 按硬件销量，但家用主机版销量稳步推进，PC 版仍有目录销量。",
+   "quote": "Q  Could you tell me how the reception for MonsterHunterWildson home video game consoles has been,\n    as well as the catalog unit sales on these platforms?\nA  We do not disclose the breakdown of unit sales by hardware for individual titles, but sales for home\n    video game consoles are generally progressing steadily and the game is receiving favorable reviews on\n    these platforms. At the same time, there also continue to be a certain number of catalog sales for the\n   PC version."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问MonsterHunterWilds软销是否由目录作抵消；答低于预期，动画/定档公告促销分别拉动DevilMayCry、ResidentEvil",
+   "reason": "basis 从 soft sales 开始，虽连续但截断问句，未覆盖完整问句；按严格规则应删除。"
+  }
+ ]
+}

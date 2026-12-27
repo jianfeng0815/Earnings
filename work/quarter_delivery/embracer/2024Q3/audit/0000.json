@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Satisfactory》9月初全版本发行超预期，Steam与Epic Games Store合计同时在线玩家超200,000",
+   "ok": true,
+   "reason": "A8引文连续覆盖整句，支持early September、over 200,000及Steam和Epic Games Store合计范围。"
+  },
+  {
+   "text": "产品数据：《Kingdom Come: Deliverance》原作达8 million units销量里程碑",
+   "ok": false,
+   "reason": "引文连续但省略句首 'As anticipation for the new game builds,'，未覆盖整句；数字和状态本身可支持。"
+  },
+  {
+   "text": "新品管线：《Kingdom Come: Deliverance II》定档2025年2月11日，为FY 2024/25重点发行",
+   "ok": true,
+   "reason": "A8引文连续覆盖整句，支持is set for release、February 11, 2025和key game release of FY 2024/25的计划状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "本季明确多款已宣布的重要标题现定在 H2 FY 2024/25 或 FY 2025/26 发行：Deep Rock Galactic: Rogue Core、Fellowship、Gothic 1 Remake、Hyper Light Breaker、Killing Floor 3、REANIMAL、Satisfactory (console)、Titan Quest II、Tomb Raider IV-VI Remastered、Wreckfest 2 等。",
+   "quote": "Apart from Kingdom Come: Deliverance II, we have announced several other important titles, that will now either be released in H2 FY 2024/25 or in FY 2025/26. These include Deep Rock Galactic: Rogue Core, Fellowship, Gothic 1 Remake, Hyper Light Breaker, Killing Floor 3, REANIMAL, Satisfactory (console), Titan Quest II, Tomb Raider IV-VI Remastered, and Wreckfest 2, among many others."
+  },
+  {
+   "code": "A3",
+   "fact": "Asmodee 的 LEGO® Monkey Palace 与 The Lord of the Rings: Duel for Middle-earth™ 在 Q3 首日正式发行且季度经销商早期 sell-in 强劲；Star Wars™: Unlimited 的 Set 3, Twilight of the First Republic 将在 Q3 发行。",
+   "quote": "Early sell-in to resellers of LEGO® Monkey Palace and The Lord of the Rings: Duel for Middle-earth™ games, both officially released in the first days of Q3, showed strong traction in the quarter. In Q3, Star Wars™: Unlimited will also release its Set 3, Twilight of the First Republic."
+  },
+  {
+   "code": "A7",
+   "fact": "本季新发行的主要收入驱动为 Disney Epic Mickey: Rebrushed、Satisfactory、Monster Jam Showdown 与 Nobody Wants to Die。",
+   "quote": "Among the new releases in the quarter, Disney Epic Mickey: Rebrushed, Satisfactory, Monster Jam Showdown and Nobody Wants to Die were the main revenue drivers."
+  },
+  {
+   "code": "A7",
+   "fact": "Disney Epic Mickey: Rebrushed 在季末发行且 Q2 表现低于管理层预期，并预计在 Q3 假日季表现稳健。",
+   "quote": "Disney Epic Mickey: Rebrushed was released late in the quarter and performed below management expectations in Q2. The title has received positive reviews from critics and players and is expected to show a solid performance during the holiday season in Q3."
+  },
+  {
+   "code": "A8",
+   "fact": "A8 季内产品 KPI：Monster Jam Showdown 表现低于管理层预期（尽管用户和评论家反馈稳健）。",
+   "quote": "Monster Jam Showdown underperformed management expectations despite a solid user and critics reception."
+  },
+  {
+   "code": "A8",
+   "fact": "Coffee Stain 计划在 near-term 推出 Satisfactory 主机版。",
+   "quote": "Coffee Stain looks forward to releasing Satisfactory on console in the near-term."
+  },
+  {
+   "code": "A8",
+   "fact": "Q3 新发行包括 Let's Sing 2025、Metro: Awakening (VR)、Arizona Sunshine Remaster (VR)、Goat Simulator Remastered、Legacy of Kain: Soul Reaver I & II Remastered。",
+   "quote": "In Q3, new releases include, Let's Sing 2025, Metro: Awakening (VR), Arizona Sunshine Remaster (VR), Goat Simulator Remastered, and Legacy of Kain: Soul Reaver I & II Remastered."
+  },
+  {
+   "code": "A8",
+   "fact": "Dead Island 2 在 early Q3 获得重要大更新，加入两种新模式 Neighborhood Watch 和 New Game Plus，并推出 Ultimate Edition 捆绑本体及此前 DLC。",
+   "quote": "Dead Island 2 also got an important major update in early Q3, including two new game modes, \"Neighborhood Watch\" and \"New Game Plus\", as well as an Ultimate Edition bundled with the base game and previous DLC's."
+  }
+ ],
+ "junk": []
+}

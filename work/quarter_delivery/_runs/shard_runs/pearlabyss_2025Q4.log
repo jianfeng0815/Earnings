@@ -1,0 +1,13 @@
+UNIT pearlabyss 2025Q4 files 3 blocks 23 chars 37729 batches 2
+READ pearlabyss 2025Q4 (1, 15, 15)
+READ pearlabyss 2025Q4 (0, 20, 20)
+FACTS pearlabyss 2025Q4 (0, 6, 6)
+ASSEMBLE pearlabyss 2025Q4 candidates 35 items 8
+AUDIT pearlabyss 2025Q4 (1, 3, 5)
+AUDIT pearlabyss 2025Q4 (0, 6, 10)
+VERIFY pearlabyss 2025Q4 pass False errors 3 stats {'blocks': 23, 'batches': 2, 'source_chars': 38028, 'input_tokens': 31507, 'output_tokens': 175035, 'calls': 6, 'candidates': 35, 'facts': 6, 'facts_merged': 6, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 15, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

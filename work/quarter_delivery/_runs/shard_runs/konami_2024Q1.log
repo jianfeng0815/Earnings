@@ -1,0 +1,41 @@
+UNIT konami 2024Q1 files 3 blocks 120 chars 355033 batches 11
+READ konami 2024Q1 (2, 0, 0)
+READ konami 2024Q1 (3, 0, 0)
+READ konami 2024Q1 (4, 0, 0)
+READ konami 2024Q1 (5, 0, 0)
+READ konami 2024Q1 (6, 0, 0)
+READ konami 2024Q1 (7, 0, 0)
+READ konami 2024Q1 (1, 11, 11)
+READ konami 2024Q1 (9, 2, 2)
+READ konami 2024Q1 (0, 30, 30)
+READ konami 2024Q1 (8, 25, 25)
+READ konami 2024Q1 (10, 26, 23)
+FACTS konami 2024Q1 (1, 5, 5)
+FACTS konami 2024Q1 (3, 0, 0)
+FACTS konami 2024Q1 (0, 8, 8)
+FACTS konami 2024Q1 (2, 4, 4)
+FACTS konami 2024Q1 (6, 0, 0)
+FACTS konami 2024Q1 (4, 0, 0)
+FACTS konami 2024Q1 (7, 0, 0)
+FACTS konami 2024Q1 (5, 0, 0)
+FACTS konami 2024Q1 (9, 0, 0)
+FACTS konami 2024Q1 (10, 6, 6)
+FACTS konami 2024Q1 (8, 2, 2)
+ASSEMBLE konami 2024Q1 candidates 91 items 8
+AUDIT konami 2024Q1 (2, 0, 0)
+AUDIT konami 2024Q1 (3, 0, 0)
+AUDIT konami 2024Q1 (4, 0, 0)
+AUDIT konami 2024Q1 (5, 0, 0)
+AUDIT konami 2024Q1 (6, 0, 0)
+AUDIT konami 2024Q1 (7, 0, 0)
+AUDIT konami 2024Q1 (1, 1, 5)
+AUDIT konami 2024Q1 (9, 0, 2)
+AUDIT konami 2024Q1 (0, 1, 12)
+AUDIT konami 2024Q1 (8, 3, 15)
+AUDIT konami 2024Q1 (10, 3, 14)
+VERIFY konami 2024Q1 pass False errors 3 stats {'blocks': 120, 'batches': 11, 'source_chars': 356806, 'input_tokens': 242916, 'output_tokens': 399657, 'calls': 34, 'candidates': 91, 'facts': 8, 'facts_merged': 8, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 9, 'read_batches_without_candidates': 23}
+  ERR 要点#7: no game-business anchor
+  ERR 要点#8: 禁用套话 表现强劲
+  ERR 复核发现未进表的重点: 《Smart pachislot Magical Halloween 8》在 FY2024 Q4 维持长期强劲表现，并通 (C13)
+
+=== STDERR ===

@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《NINJA GAIDEN 2 Black》Jan.2025已发售；《NINJA GAIDEN 4》定档2025 autumn Global，含Xbox Game Pass",
+   "ok": false,
+   "reason": "本批未见C13原文；D.6只逐字支持\"NINJA GAIDEN 2 Black,\" released in January且引文截断未覆盖整句，不支持Jan.2025、NINJA GAIDEN 4、2025 autumn、Global或Xbox Game Pass。"
+  },
+  {
+   "text": "产品数据：《Dynasty Warriors ORIGINS》试玩版下载：end of Dec.24超1.3 million，今日超2 million。",
+   "ok": false,
+   "reason": "数字本身见于D.5，但basis为片段：1.3 million引文未覆盖For your reference整行，2 million引文缺句首\"Additionally, the demo version\"，未覆盖整句且不能逐字把今日2 million绑定到具名产品。"
+  },
+  {
+   "text": "战略指引：《Dynasty Warriors: ORIGINS》目标本财年实现100万份销量。",
+   "ok": true,
+   "reason": "D.5同段首句逐字含\"Dynasty Warriors: ORIGINS\"，两行引文合起来连续覆盖\"We aim to achieve one million sales within the fiscal year.\"；aim/目标、one million sales、within the fiscal year的范围和计划状态一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.5",
+   "fact": "《Dynasty Warriors: ORIGINS》作为 fiscal year 2024 flagship title 于 January 发售，是本季上线事实。",
+   "quote": "We released our flagship title for fiscal year 2024, \"Dynasty Warriors:\n ORIGINS,\" in January."
+  },
+  {
+   "code": "D.5",
+   "fact": "《Dynasty Warriors: ORIGINS》（D.5脚本中的 this title）本季明确改善了 Katana Engine 图形技术评价与 PC 版舒适度，属产品级变化。",
+   "quote": "In addressing challenges, we have successfully improved evaluations of\n graphic technology using the Katana Engine and the comfort of the PC\n version with this title."
+  },
+  {
+   "code": "D.6",
+   "fact": "《NINJA GAIDEN 2 Black》本季明确为采用 Unreal Engine 的 remastered title。",
+   "quote": "\"NINJA GAIDEN 2 Black,\" released in January, is a remastered title utilizing\n the Unreal Engine."
+  },
+  {
+   "code": "D.6",
+   "fact": "《Kingdom: Hadou》作为在线移动新作正在开发，并沿用《Hadou》系列 know-how。",
+   "quote": "In the online mobile sector, we are developing a new title, \"Kingdom:\n Hadou,\" leveraging the know-how from the \"Hadou\" series."
+  },
+  {
+   "code": "D.6",
+   "fact": "《Nobunaga's Ambition Hado》《Nobunaga's Ambition Shutsujin》《Romance of the Three Kingdoms: Hado》被列为延长寿命并活化 existing titles 的对象。",
+   "quote": "◆Extend the lifespan and revitalize existing titles\n                                            →”Nobunaga's Ambition Hado”,”Nobunaga's Ambition Shutsujin” ,”Romance of the Three Kingdoms: Hado”"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《NINJA GAIDEN 2 Black》Jan.2025已发售；《NINJA GAIDEN 4》定档2025 autumn Global，含Xbox Game Pass",
+   "reason": "C13引文不在本批，D.6只支持1月发售和重制版信息，不支持NINJA GAIDEN 4、2025 autumn、Global、Xbox Game Pass；D.6引文也截断整句。"
+  },
+  {
+   "text": "产品数据：《Dynasty Warriors ORIGINS》试玩版下载：end of Dec.24超1.3 million，今日超2 million。",
+   "reason": "两个下载数字的引文均为截断片段，尤其2 million引文未含'Additionally, the demo version'，未连续覆盖整句，不能作为该要点进表依据。"
+  }
+ ]
+}

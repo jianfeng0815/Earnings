@@ -1,0 +1,24 @@
+UNIT dena 2025Q1 files 3 blocks 39 chars 152405 batches 5
+READ dena 2025Q1 (2, 0, 0)
+READ dena 2025Q1 (1, 0, 0)
+READ dena 2025Q1 (0, 1, 1)
+READ dena 2025Q1 (3, 2, 2)
+READ dena 2025Q1 (4, 9, 9)
+FACTS dena 2025Q1 (1, 0, 0)
+FACTS dena 2025Q1 (0, 7, 7)
+FACTS dena 2025Q1 (2, 8, 8)
+FACTS dena 2025Q1 (4, 0, 0)
+FACTS dena 2025Q1 (3, 4, 4)
+ASSEMBLE dena 2025Q1 candidates 12 items 8
+AUDIT dena 2025Q1 (2, 0, 0)
+AUDIT dena 2025Q1 (1, 0, 0)
+AUDIT dena 2025Q1 (3, 2, 0)
+AUDIT dena 2025Q1 (0, 2, 1)
+AUDIT dena 2025Q1 (4, 5, 2)
+VERIFY dena 2025Q1 pass False errors 4 stats {'blocks': 39, 'batches': 5, 'source_chars': 152948, 'input_tokens': 103270, 'output_tokens': 170501, 'calls': 16, 'candidates': 12, 'facts': 8, 'facts_merged': 8, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 9}
+  ERR 要点#3: no game-business anchor
+  ERR 要点#4: no game-business anchor
+  ERR 要点#7: 禁用套话 稳健
+  ERR 要点#8: 禁用套话 表现强劲
+
+=== STDERR ===

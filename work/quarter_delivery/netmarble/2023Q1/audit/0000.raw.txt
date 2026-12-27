@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：2023将发布14款（9 Global / 5 China）跨平台型游戏，含Solo Leveling: ARISE、Arthdal Chronicles",
+      "ok": true,
+      "reason": "A10 引文为连续整句，逐字含 2023、14 (9 Global / 5 China)、will be released 与两款产品名；计划状态一致。"
+    },
+    {
+      "text": "新品管线：2023 1H计划：《GRAND CROSS: AGE OF TITANS》、《Tower of God: New World》、《The Seven Deadly Sins》",
+      "ok": true,
+      "reason": "A10 连续图表行逐字含 2023 1H 及三个产品名；New Lineups 语境支持管线/计划，无因果或答者问题。"
+    },
+    {
+      "text": "产品数据：主要收入生成游戏：Jackpot World 10%、MARVEL Contest of Champions 9%、Cash Frenzy 9%",
+      "ok": true,
+      "reason": "A8 连续 bullet 整句逐字含 Jackpot World 10%、MARVEL Contest of Champions 9%、Cash Frenzy 9% 及 Top revenue generators。"
+    },
+    {
+      "text": "产品数据：主要收入生成游戏：Lotsa Slots 9%、The Seven Deadly Sins: Grand Cross 7%",
+      "ok": true,
+      "reason": "A8 同一连续整句逐字含 Lotsa Slots 9%、The Seven Deadly Sins: Grand Cross 7%。"
+    },
+    {
+      "text": "产品数据：主要收入生成游戏：Ni no Kuni: Cross Worlds 5%、Lineage 2 Revolution 5%",
+      "ok": true,
+      "reason": "A8 同一连续整句逐字含 Ni no Kuni: Cross Worlds 5%、Lineage 2 Revolution 5%。"
+    },
+    {
+      "text": "分析：MARVEL Contest of Champions海外季节性使RPG收入占比环比下降7%p",
+      "ok": true,
+      "reason": "A7 连续 bullet 整句逐字含 -7%p QoQ、due to、MARVEL Contest of Champions’ seasonality in overseas business；使与 due to 因果强度一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A8",
+      "fact": "1Q23 Main Updates & Events 列明 [The Seven Deadly Sins: Grand Cross] Update (Jan. 3rd)、[Lineage 2 Revolution] Field Update (Jan. 5th)、[MARVEL Contest of Champions] EVENT (Feb. 13rd)。",
+      "quote": " [The Seven Deadly Sins: Grand Cross]     [Lineage 2 Revolution]     [MARVEL Contest of Champions]                 Revenue                                                                                                9%    Lotsa Slots     New Year Festival 2023      New <Oren> Territory Chaos      VALENTINE'S ROMANCE\n         Update (Jan. 3rd)                Field Update (Jan. 5th)          EVENT (Feb. 13rd)                    Breakdown"
+    },
+    {
+      "code": "A8",
+      "fact": "A8 还列明 [Blade & Soul Revolution] Forgotten Temple Update (Feb. 23rd) 和 [Ni no Kuni: Cross Worlds] Update (Mar. 3rd)。",
+      "quote": "                     [Blade & Soul Revolution]          [Ni no Kuni: Cross Worlds]\n                                                                                                                                          Harry Potter       Blade & Soul                 Legendary Seasonal Dungeon,           Ni no Kuni: Raid                                                                                                                                                                Revolution\n               Forgotten Temple Update (Feb. 23rd)       Update (Mar. 3rd)                                                             Cookie Jam"
+    },
+    {
+      "code": "A10",
+      "fact": "2023 新品管线还列明 A3: Still Alive、Shop Titans 和 King Arthur: Legends Rise。",
+      "quote": "                                                                                                                       A3: Still Alive          Shop Titans\n                                                                                              2023\n\n                   Solo Leveling: ARISE            Arthdal Chronicles       King Arthur: Legends Rise\n                             Action RPG                  MMORPG                     Collection Strategy RPG"
+    },
+    {
+      "code": "A10",
+      "fact": "2023 2H 管线列明 StoneAge、Seven Knights Idle Adventure（Incremental RPG）、Paragon: The Overprime（TPS MOBA）、Hype Squad（Action Battle）、Meta World: My City（Casual）和 Ni no Kuni: Cross Worlds。",
+      "quote": " 2023\n  2H\n                                                                                                                             StoneAge\n\n\n           Seven Knights Idle    Paragon: The Overprime       Hype Squad        Meta World: My City\n               Adventure             TPS MOBA                     Action Battle                    Casual\n                 Incremental RPG                                                                          (Korea & Japan)\n                                                                                                                                      Ni no Kuni: Cross Worlds"
+    }
+  ],
+  "junk": []
+}

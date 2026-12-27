@@ -1,0 +1,514 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "602.6",
+   "factor": 1000,
+   "src": "A4",
+   "row": "[Revenue]",
+   "col": "1Q23",
+   "quote": "1Q23             [Revenue] KRW 602.6bn (YoY 4.6%▼/ QoQ 12.3%▼)"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "632",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Revenue",
+   "col": "1Q22",
+   "quote": "Revenue                      632      661      694      687      603"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "630.8",
+   "factor": 1000,
+   "src": "A9",
+   "row": "[Operating Cost]",
+   "col": "1Q23",
+   "quote": "[Operating Cost] KRW 630.8bn (YoY 1.9% ▼/ QoQ 11.3% ▼)"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "-28.2",
+   "factor": 1000,
+   "src": "A5",
+   "row": "Operating Loss",
+   "col": "1Q23",
+   "quote": "1Q23                  [Profit] Operating Loss KRW -28.2bn, Net Loss KRW -45.8bn,"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "(12)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Operating Income",
+   "col": "1Q22",
+   "quote": "Operating Income                  (12)        (35)        (38)        (24)        (28)"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "(54)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Pre-tax Profit",
+   "col": "1Q23",
+   "quote": "Pre-tax Profit                      (58)      (167)      (289)      (427)        (54)"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "(58)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Pre-tax Profit",
+   "col": "1Q22",
+   "quote": "Pre-tax Profit                      (58)      (167)      (289)      (427)        (54)"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(8)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Tax",
+   "col": "1Q23",
+   "quote": "Tax                                         (7)         (47)         (11)         9            (8)"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(7)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Tax",
+   "col": "1Q22",
+   "quote": "Tax                                         (7)         (47)         (11)         9            (8)"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "-45.8",
+   "factor": 1000,
+   "src": "A5",
+   "row": "Net Loss",
+   "col": "1Q23",
+   "quote": "1Q23                  [Profit] Operating Loss KRW -28.2bn, Net Loss KRW -45.8bn,"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "(52)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Net Profit",
+   "col": "1Q22",
+   "quote": "Net Profit                          (52)      (121)      (278)      (437)        (46)"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "current",
+   "raw": "-37.7",
+   "factor": 1000,
+   "src": "A5",
+   "row": "Net Loss (Controlling)",
+   "col": "1Q23",
+   "quote": "Net Loss (Controlling) KRW -37.7bn"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "prior",
+   "raw": "(43)",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Net Profit (controlling)",
+   "col": "1Q22",
+   "quote": "Net Profit (controlling)             (43)      (118)      (245)      (413)        (38)"
+  },
+  {
+   "m": "commission",
+   "period": "current",
+   "raw": "247.1",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Commission",
+   "col": "1Q23",
+   "quote": "Commission KRW 247.1bn (YoY 0.7% ▲/ QoQ 9.0% ▼)"
+  },
+  {
+   "m": "commission",
+   "period": "prior",
+   "raw": "246",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Commission",
+   "col": "1Q22",
+   "quote": "Commission                    246       261       279       271       247"
+  },
+  {
+   "m": "labor",
+   "period": "current",
+   "raw": "187.5",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Labor costs",
+   "col": "1Q23",
+   "quote": "Labor costs KRW 187.5bn (YoY 0.3% ▲/ QoQ 7.4% ▼)"
+  },
+  {
+   "m": "labor",
+   "period": "prior",
+   "raw": "187",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Labor Cost",
+   "col": "1Q22",
+   "quote": "Labor Cost                     187       190       203       203       188"
+  },
+  {
+   "m": "marketing",
+   "period": "current",
+   "raw": "100.3",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Marketing costs",
+   "col": "1Q23",
+   "quote": "Marketing costs KRW 100.3bn (YoY 11.1% ▼/ QoQ 17.9% ▼)"
+  },
+  {
+   "m": "marketing",
+   "period": "prior",
+   "raw": "113",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Marketing Cost",
+   "col": "1Q22",
+   "quote": "Marketing Cost                  113       144       145       122       100"
+  },
+  {
+   "m": "other_cost",
+   "period": "current",
+   "raw": "47.6",
+   "factor": 1000,
+   "src": "A9",
+   "row": "other fees",
+   "col": "1Q23",
+   "quote": "※ 1Q23 Other costs: D&A KRW 48.3bn, other fees KRW 47.6bn"
+  },
+  {
+   "m": "other_cost",
+   "period": "prior",
+   "raw": "41",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Other Costs (exc. D&A)",
+   "col": "1Q22",
+   "quote": "Other Costs (exc. D&A)              41        44        47        55        48"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "48.3",
+   "factor": 1000,
+   "src": "A9",
+   "row": "D&A",
+   "col": "1Q23",
+   "quote": "※ 1Q23 Other costs: D&A KRW 48.3bn, other fees KRW 47.6bn"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "58",
+   "factor": 1000,
+   "src": "A11",
+   "row": "D&A",
+   "col": "1Q22",
+   "quote": "D&A                           58        56        59        60        48"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "20.1",
+   "factor": 1000,
+   "src": "A4",
+   "row": "[EBITDA]",
+   "col": "1Q23",
+   "quote": "[EBITDA] KRW 20.1bn (YoY 56.0%▼/ QoQ 43.7%▼)"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "46",
+   "factor": 1000,
+   "src": "A11",
+   "row": "EBITDA",
+   "col": "1Q22",
+   "quote": "EBITDA                        46       22       21       36       20"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "3.3%",
+   "factor": 1,
+   "src": "A4",
+   "row": "EBITDA Margin",
+   "col": "1Q23",
+   "quote": "EBITDA Margin 3.3% (D&A KRW 48.3bn)"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "7.2%",
+   "factor": 1,
+   "src": "A11",
+   "row": "Margin(%)",
+   "col": "1Q22",
+   "quote": "Margin(%)                 7.2%     3.3%     3.0%     5.2%     3.3%"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "-4.7%",
+   "factor": 1,
+   "src": "A11",
+   "row": "Margin(%)",
+   "col": "1Q23",
+   "quote": "Margin(%)                 -1.9%    -5.3%    -5.5%    -3.5%    -4.7%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "-1.9%",
+   "factor": 1,
+   "src": "A11",
+   "row": "Margin(%)",
+   "col": "1Q22",
+   "quote": "Margin(%)                 -1.9%    -5.3%    -5.5%    -3.5%    -4.7%"
+  },
+  {
+   "m": "cur_assets",
+   "period": "current",
+   "raw": "1,064",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Current Assets",
+   "col": "1Q23",
+   "quote": "Current Assets                        1,755       1,492       1,254        997       1,064"
+  },
+  {
+   "m": "cur_assets",
+   "period": "prior",
+   "raw": "1,755",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Current Assets",
+   "col": "1Q22",
+   "quote": "Current Assets                        1,755       1,492       1,254        997       1,064"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "529",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Cash and Cash Equivalents",
+   "col": "1Q23",
+   "quote": "Cash and Cash Equivalents                  1,134         706         729         503         529"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "1,134",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Cash and Cash Equivalents",
+   "col": "1Q22",
+   "quote": "Cash and Cash Equivalents                  1,134         706         729         503         529"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "205",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Accounts Receivable",
+   "col": "1Q23",
+   "quote": "Accounts Receivable                      195         229         183         190         205"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "195",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Accounts Receivable",
+   "col": "1Q22",
+   "quote": "Accounts Receivable                      195         229         183         190         205"
+  },
+  {
+   "m": "inv_assets",
+   "period": "current",
+   "raw": "3,403",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Investment Assets",
+   "col": "1Q23",
+   "quote": "Investment Assets                         3,562        3,383        3,436        3,541        3,403"
+  },
+  {
+   "m": "inv_assets",
+   "period": "prior",
+   "raw": "3,562",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Investment Assets",
+   "col": "1Q22",
+   "quote": "Investment Assets                         3,562        3,383        3,436        3,541        3,403"
+  },
+  {
+   "m": "intangibles",
+   "period": "current",
+   "raw": "3,650",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Intangible Assets",
+   "col": "1Q23",
+   "quote": "Intangible Assets                          4,182        4,444        4,853        3,596        3,650"
+  },
+  {
+   "m": "intangibles",
+   "period": "prior",
+   "raw": "4,182",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Intangible Assets",
+   "col": "1Q22",
+   "quote": "Intangible Assets                          4,182        4,444        4,853        3,596        3,650"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "8,927",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Assets",
+   "col": "1Q23",
+   "quote": "Total Assets                         10,257      10,101      10,349       8,936       8,927"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "10,257",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Assets",
+   "col": "1Q22",
+   "quote": "Total Assets                         10,257      10,101      10,349       8,936       8,927"
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "2,397",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Current Liabilities",
+   "col": "1Q23",
+   "quote": "Current Liabilities                   2,899       2,824       3,048       2,294       2,397"
+  },
+  {
+   "m": "cur_liab",
+   "period": "prior",
+   "raw": "2,899",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Current Liabilities",
+   "col": "1Q22",
+   "quote": "Current Liabilities                   2,899       2,824       3,048       2,294       2,397"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "1,679",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Short-term Debt",
+   "col": "1Q23",
+   "quote": "Short-term Debt                          1,754        1,859        2,029        1,553        1,679"
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "1,754",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Short-term Debt",
+   "col": "1Q22",
+   "quote": "Short-term Debt                          1,754        1,859        2,029        1,553        1,679"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "current",
+   "raw": "971",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Non-Current Liabilities",
+   "col": "1Q23",
+   "quote": "Non-Current Liabilities               1,559       1,515       1,331       1,020        971"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "prior",
+   "raw": "1,559",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Non-Current Liabilities",
+   "col": "1Q22",
+   "quote": "Non-Current Liabilities               1,559       1,515       1,331       1,020        971"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "3,368",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Liabilities",
+   "col": "1Q23",
+   "quote": "Total Liabilities                       4,458       4,339       4,379       3,314       3,368"
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "4,458",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Liabilities",
+   "col": "1Q22",
+   "quote": "Total Liabilities                       4,458       4,339       4,379       3,314       3,368"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "5,558",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Equity",
+   "col": "1Q23",
+   "quote": "Total Equity                          5,799       5,762       5,970       5,622       5,558"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "5,799",
+   "factor": 1000,
+   "src": "A11",
+   "row": "Total Equity",
+   "col": "1Q22",
+   "quote": "Total Equity                          5,799       5,762       5,970       5,622       5,558"
+  }
+ ]
+}

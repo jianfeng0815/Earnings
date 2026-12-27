@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "-23,031",
+   "factor": 1,
+   "src": "A173",
+   "row": "(연결)당기순이익(백만원)",
+   "col": "제13기 1분기",
+   "quote": "(연결)당기순이익(백만원)                -23,031       -108,917       -228,746",
+   "file": "2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03.txt",
+   "page": 173
+  },
+  {
+   "m": "ni_sep",
+   "period": "current",
+   "raw": "-2,234",
+   "factor": 1,
+   "src": "A173",
+   "row": "(별도)당기순이익(백만원)",
+   "col": "제13기 1분기",
+   "quote": "(별도)당기순이익(백만원)                 -2,234        -95,842       -459,574",
+   "file": "2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03.txt",
+   "page": 173
+  },
+  {
+   "m": "ni_disc",
+   "period": "current",
+   "raw": "(2,736,692)",
+   "factor": 0.001,
+   "src": "A181",
+   "row": "ⅩIII. 중단영업순이익",
+   "col": "당분기",
+   "quote": "ⅩIII. 중단영업순이익                                    (2,736,692)             (1,780,573)",
+   "file": "2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03.txt",
+   "page": 181
+  },
+  {
+   "m": "ni_disc",
+   "period": "prior",
+   "raw": "(1,780,573)",
+   "factor": 0.001,
+   "src": "A181",
+   "row": "ⅩIII. 중단영업순이익",
+   "col": "전분기",
+   "quote": "ⅩIII. 중단영업순이익                                    (2,736,692)             (1,780,573)",
+   "file": "2025Q1_earnings_Kakao_Games_DART_분기보고서_2025.03.txt",
+   "page": 181
+  }
+ ]
+}

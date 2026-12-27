@@ -1,0 +1,52 @@
+UNIT kakaogames 2024Q2 files 2 blocks 229 chars 453801 batches 14
+READ kakaogames 2024Q2 (2, 26, 26)
+READ kakaogames 2024Q2 (1, 34, 34)
+READ kakaogames 2024Q2 (4, 0, 0)
+READ kakaogames 2024Q2 (3, 0, 0)
+READ kakaogames 2024Q2 (6, 0, 0)
+READ kakaogames 2024Q2 (0, 31, 3)
+READ kakaogames 2024Q2 (8, 0, 0)
+READ kakaogames 2024Q2 (5, 3, 3)
+READ kakaogames 2024Q2 (9, 0, 0)
+READ kakaogames 2024Q2 (7, 1, 1)
+READ kakaogames 2024Q2 (11, 0, 0)
+READ kakaogames 2024Q2 (10, 0, 0)
+READ kakaogames 2024Q2 (12, 0, 0)
+READ kakaogames 2024Q2 (13, 21, 21)
+FACTS kakaogames 2024Q2 (0, 0, 0)
+FACTS kakaogames 2024Q2 (2, 10, 10)
+FACTS kakaogames 2024Q2 (1, 2, 2)
+FACTS kakaogames 2024Q2 (3, 43, 43)
+FACTS kakaogames 2024Q2 (4, 7, 7)
+FACTS kakaogames 2024Q2 (5, 15, 15)
+FACTS kakaogames 2024Q2 (7, 0, 0)
+FACTS kakaogames 2024Q2 (9, 0, 0)
+FACTS kakaogames 2024Q2 (10, 0, 0)
+FACTS kakaogames 2024Q2 (11, 0, 0)
+FACTS kakaogames 2024Q2 (6, 16, 16)
+FACTS kakaogames 2024Q2 (8, 6, 6)
+FACTS kakaogames 2024Q2 (12, 0, 0)
+ASSEMBLE kakaogames 2024Q2 candidates 88 items 8
+AUDIT kakaogames 2024Q2 (0, 0, 0)
+AUDIT kakaogames 2024Q2 (3, 0, 0)
+AUDIT kakaogames 2024Q2 (4, 0, 0)
+AUDIT kakaogames 2024Q2 (5, 0, 0)
+AUDIT kakaogames 2024Q2 (6, 0, 0)
+AUDIT kakaogames 2024Q2 (7, 0, 0)
+AUDIT kakaogames 2024Q2 (1, 0, 3)
+AUDIT kakaogames 2024Q2 (8, 0, 0)
+AUDIT kakaogames 2024Q2 (9, 0, 0)
+AUDIT kakaogames 2024Q2 (11, 0, 0)
+AUDIT kakaogames 2024Q2 (10, 0, 0)
+AUDIT kakaogames 2024Q2 (2, 2, 5)
+AUDIT kakaogames 2024Q2 (12, 0, 0)
+AUDIT kakaogames 2024Q2 (13, 6, 10)
+VERIFY kakaogames 2024Q2 pass False errors 6 stats {'blocks': 229, 'batches': 14, 'source_chars': 457261, 'input_tokens': 572118, 'output_tokens': 594684, 'calls': 42, 'candidates': 88, 'facts': 47, 'facts_merged': 47, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 18, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 30}
+  ERR 覆盖: 第 13 批缺 facts 答案
+  ERR 覆盖: 第 13 批数字答案未做引文核对
+  ERR 要点#5: no game-business anchor
+  ERR 要点#7: 禁用套话 稳健
+  ERR 要点#8: 禁用套话 稳健
+  ERR 要点#8: non-game / empty-talk wording: 生态
+
+=== STDERR ===

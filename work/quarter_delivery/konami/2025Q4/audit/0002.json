@@ -1,0 +1,61 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：eFootball 1月公布全球下载超950 million，持续扩大用户群",
+   "ok": true,
+   "reason": "B11整句逐字支持eFootball、in January、exceeding 950 million与userbase expansion；无额外因果或数字。"
+  },
+  {
+   "text": "新品管线：POWER PROS Adventures定档Spring 2026、开启预约，Japan，App Store/Google Play",
+   "ok": false,
+   "reason": "开启预约仅来自引文[A9]，本批原文块无该连续整句可核验；App Store,与Google Play为分散片段，basis未完整覆盖平台及预约状态。"
+  },
+  {
+   "text": "新品管线：Momotaro Dentetsu 2: Anata no Machi mo Kitto Aru已发行，Nov 2025，Japan",
+   "ok": true,
+   "reason": "B11整句支持Released及产品名，B15该标题记录连续行支持Japan、Nov 2025；未引入不支持的因果或数字。"
+  },
+  {
+   "text": "分析：eFootball下载规模与赛事参与纪录，支撑含该作的核心游戏强劲，进而支撑业绩超初计划",
+   "ok": false,
+   "reason": "分析性因果链；A5/A11不在本批块且引文碎片；A11仅说业绩超初计划主要由于含eFootball™的核心作品强劲，未说下载规模/赛事参与纪录支撑核心游戏强劲，因果强度不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12",
+   "fact": "FY2026 Q3发行Momotaro Dentetsu World -Chikyu mo Medal mo Mawatteru!-, pop'n music High☆Cheers!!、ColorCoLotta Tropical Resort三款街机产品",
+   "quote": "➢Released Momotaro Dentetsu World -Chikyu mo Medal mo Mawatteru!-, pop'n music High☆Cheers!! and ColorCoLotta\n           Tropical Resort"
+  },
+  {
+   "code": "B12",
+   "fact": "FY2026 Q3在11月举办的Amusement Expo 2025公布Demon Slayer: Nichirin Battle Slash（首个基于Demon Slayer: Kimetsu no Yaiba的街机游戏）及Sazae-san Machigai Sagashi等新作",
+   "quote": "➢Announced multiple titles including Demon Slayer: Nichirin Battle Slash, the first arcade game based on Demon Slayer:\n          Kimetsu no Yaiba, and Sazae-san Machigai Sagashi at the Amusement Expo 2025 held in November"
+  },
+  {
+   "code": "B13",
+   "fact": "FY2026 Q3推出Solstice 49C，为Solstice系列首款机型、六年来首款新机柜",
+   "quote": "➢Launched Solstice 49C  as the first model from the Solstice  series, the first new cabinet in six years, and awarded the “Best\n       New Core Cabinet” at the Global Gaming Expo"
+  },
+  {
+   "code": "B13",
+   "fact": "FY2026 Q3为Solstice 49C发行BOMBERMAN系列",
+   "quote": "➢Released BOMBERMAN  series for the Solstice 49C"
+  },
+  {
+   "code": "B15",
+   "fact": "Darwin‘s Paradox!列入pipeline，Global，Release Date 2026，DE，平台Nintendo Switch™ 2/PlayStation®5/Xbox Series X|S/Steam®",
+   "quote": "                                                          Nintendo Switch™ 2,\n                                                              PlayStation®5,\n          Darwin‘s Paradox!                                                          Global           2026          DE\n                                                   Xbox Series X|S,\n                                                   Steam®"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：POWER PROS Adventures定档Spring 2026、开启预约，Japan，App Store/Google Play",
+   "reason": "开启预约不能由本批原文块核验，A9引文不在本批；B15平台信息为跨版面碎片，basis不满足连续摘录和整句覆盖要求。"
+  },
+  {
+   "text": "分析：eFootball下载规模与赛事参与纪录，支撑含该作的核心游戏强劲，进而支撑业绩超初计划",
+   "reason": "属于与引文不一致的因果/分析表述，且混用赛事参与纪录；A5/A11引文不可由本批块核验并呈碎片，不能进表。"
+  }
+ ]
+}

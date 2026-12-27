@@ -1,0 +1,13 @@
+UNIT ncsoft 2024Q2 files 2 blocks 12 chars 37032 batches 2
+READ ncsoft 2024Q2 (1, 6, 6)
+READ ncsoft 2024Q2 (0, 13, 13)
+FACTS ncsoft 2024Q2 (0, 26, 26)
+ASSEMBLE ncsoft 2024Q2 candidates 19 items 7
+AUDIT ncsoft 2024Q2 (1, 2, 5)
+AUDIT ncsoft 2024Q2 (0, 5, 3)
+VERIFY ncsoft 2024Q2 pass False errors 3 stats {'blocks': 12, 'batches': 2, 'source_chars': 37174, 'input_tokens': 25354, 'output_tokens': 153886, 'calls': 6, 'candidates': 19, 'facts': 26, 'facts_merged': 26, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: 本季问答明确将发布的大作包括 TACTAN 和 AION 2，并询问这些大作成功要素。 (B.2)
+
+=== STDERR ===

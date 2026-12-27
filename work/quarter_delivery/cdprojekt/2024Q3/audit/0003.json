@@ -1,0 +1,50 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：9月3日Cyberpunk 2077桌游众筹10分钟完成，26,000支持者募集超USD 7.5 million，定档2025。",
+   "ok": false,
+   "reason": "数字、日期和状态在A68可核验，但第三条basis只从raising more than起截取，漏掉所在整句前半To date, all targets have been unlocked，不满足连续摘录覆盖整句。"
+  },
+  {
+   "text": "新品管线：10月30日宣布Cyberpunk 2077: Ultimate Edition将明年初上线Apple Silicon Mac。",
+   "ok": false,
+   "reason": "A69 basis仅为句首片段，C.1不在本批原文块；没有用本批连续整句同时覆盖宣布、Apple Silicon与明年初上线，且Recently we announced/would be arriving natively无法按本块逐字核验答者与状态。"
+  },
+  {
+   "text": "战略指引：8月20日The Witcher 3: Wild Hunt加入PlayStation Plus Extra/Premium，可在PlayStation 4、5游玩。",
+   "ok": false,
+   "reason": "引文为A69连续整句，但产品名逐字为the Witcher 3: Wild Hund，不能支持The Witcher 3: Wild Hunt；战略指引/加入也不是原文逐字表述。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A68",
+   "fact": "7月4日宣布Cyberpunk: Edgerunners Board Game，由No Loading Games与CD PROJEKT RED合作开发，2025年发行。",
+   "quote": "On 4 July\n, another board game from th\ne Cyberpunk universe\nwas announced. Bein\ng developed by No Load\ning Games in\npartnership with CD PROJEKT RED, the\nCyberpunk: Edgerunners Board Game\nwill be released in 2025."
+  },
+  {
+   "code": "A68",
+   "fact": "9月12日Cyberpunk 2077与Phantom Liberty面向PC玩家发布2.13补丁，加入AMD FidelityFX Super Resolution 3支持（含帧生成）及稳定性/画面修复。",
+   "quote": "On 12 Sept\nember, patch 2.13 f\nor\nCybe\nrpunk 2077\nand\nPhantom\nLiberty\nwas released for PC gamers, introducing AMD FidelityFX\nSuper Re\nsolution 3 suppor\nt with f\nrame generat\nion and variou\ns stability and\nvisual f\nixes."
+  },
+  {
+   "code": "A71",
+   "fact": "截至财报发布GOG.COM产品范围超过11,000项；2024Q3目录新增Resident Evil 2、Resident Evil 3、Frostpunk 2、METAL GEAR RISING: REVENGEANCE及Fallout: London（Fallout 4免费mod），且该mod发布显著带动Fallout 4: Game of the Year Edition销量并使其成为本季购买最多游戏。",
+   "quote": "As at the\ndate of publ\nication of t\nhese financial s\ntatements, t\nhe product range\non GOG.COM compr\nises more th\nan 11\n000 items.\nIn the\nthird quarte\nr of 2024, the GOG.COM cat\nalogue grew t\no include, among oth\ners,\nResident Evil 2\n,\nResident Evil 3\n,\nFrostpunk 2\nor\nMETAL\nGEAR RISING: REVENGEANCE\n, but also a un\nique prod\nuct: the fan\nproject\nFa\nllout: Lond\non\n, i.e. a free mod\nfor the game\nFallout 4.\nT\nhe release of the\nfree mod contributed si\ngnificantly to an i\nncrease in sales of\nFallout 4: G\name of the Ye\nar Edition\n, making\nit the\nmost purchased game\nof the\nquarter."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：9月3日Cyberpunk 2077桌游众筹10分钟完成，26,000支持者募集超USD 7.5 million，定档2025。",
+   "reason": "basis第三条未覆盖完整句，不应按此引文入表。"
+  },
+  {
+   "text": "新品管线：10月30日宣布Cyberpunk 2077: Ultimate Edition将明年初上线Apple Silicon Mac。",
+   "reason": "所给A69引文只是句首片段，C.1不属于本批原文块，未按本批连续整句入表核验。"
+  },
+  {
+   "text": "战略指引：8月20日The Witcher 3: Wild Hunt加入PlayStation Plus Extra/Premium，可在PlayStation 4、5游玩。",
+   "reason": "产品名与引文逐字不符，且以战略指引/加入表述进表没有逐字支持。"
+  }
+ ]
+}

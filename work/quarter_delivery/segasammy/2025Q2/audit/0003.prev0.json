@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问P5X进展及Sonic Rumble延期影响，答P5X自上线后稳健；Sonic Rumble全球上线日未定但潜在收入按下半财年开服纳入预测",
+   "ok": true,
+   "reason": "Q/A正文与各连续整句引文逐字覆盖；P5X、Sonic Rumble、June 26, 2025及下半财年假设/预测状态一致，无不当强因果。"
+  },
+  {
+   "text": "业绩会问答：问Rovio Q1收入低预期及展望，答现有主力低迷；Angry Birds 2增广告后用户数与销售回升，计划重大更新、下半年销售复苏",
+   "ok": false,
+   "reason": "第2、3段basis把同一回答句拆碎，'Angry Birds 2,'后跳过竞争市场/压缩广告费用，且'but recently they'不是整句；完整因果背景未被连续整句覆盖。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Q1 中 Football Manager 2024 与 Metaphor: ReFantazio 加入订阅服务。",
+   "quote": "A. In Q1, sales increased due to the income through Football Manager 2024 and Metaphor: ReFantazio joining\nsubscription services."
+  },
+  {
+   "code": "C.1",
+   "fact": "Sonic Racing: Cross World 与新 Football Manager 按计划开发、计划 Q2 或之后发行；Sonic Rumble 原 5 月上线被推迟，正在追加开发并复核上线日程。",
+   "quote": "A. Development of the mainstay titles, Sonic Racing: Cross World and the new Football Manager, is progressing as\nscheduled, with release planned for Q2 or after. On the other hand, the launch of Sonic Rumble in May has been\npostponed, and we are carefully reviewing the launch schedule while conducting additional development."
+  },
+  {
+   "code": "C.1",
+   "fact": "Sonic Rumble 正在多国测试，为当前财年内上线做准备。",
+   "quote": "Sonic Rumble is being tested in\nvarious countries in preparation for its launch within the current fiscal year, and strategic measures are under\nconsideration to coordinate both titles effectively"
+  },
+  {
+   "code": "C.1",
+   "fact": "Sonic Racing: CrossWorlds 已定档 September 25, 2025，并计划登陆多平台以触达广泛用户。",
+   "quote": "Q. Sonic Racing: CrossWorlds (scheduled for release on September 25, 2025) overlaps with Mario Kart World\nin terms of game genre. How will you differentiate it and drive sales?\nA. Sonic Racing: CrossWorlds will be available on multiple platforms to reach a wide range of users, and we are\nactively pursuing collaborations with strong IP of other companies to enhance its uniqueness."
+  },
+  {
+   "code": "C.2",
+   "fact": "自 July 7 起，兼容 Lucky Trigger 3.0 Plus 的 e Tokyo Revengers 在搭载该系统的机型中取得最高 utilization performance。",
+   "quote": "A. Since July 7, e Tokyo Revengers compatible with Lucky Trigger 3.0 Plus has achieved the highest utilization\nperformance among models equipped with Lucky Trigger 3.0 Plus and received positive feedback."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Rovio Q1收入低预期及展望，答现有主力低迷；Angry Birds 2增广告后用户数与销售回升，计划重大更新、下半年销售复苏",
+   "reason": "basis非连续整句摘录且因果链被拆段，不符合逐字/覆盖整句要求；应删除或重做。"
+  }
+ ]
+}

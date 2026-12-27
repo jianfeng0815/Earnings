@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Escape from Duckov》2025年10月上线，首3周售出3mn copies，并成年度国产单机最畅销、历史前三",
+   "ok": false,
+   "reason": "本批 D.2 逐字为 Escape from Duck Off、over 3 million copies/October debut；A20.3、C18 不在本批原文块，Duckov/2025年10月/3mn copies 无法逐字核验。"
+  },
+  {
+   "text": "战略指引：Sanmo Season 11 Q4稳定；拟提升体验、平衡商业化延生命周期；繁中版1月上线，计划年内拓更多亚洲市场",
+   "ok": true,
+   "reason": "D.2 两句连续完整引文逐字支持 Sanmo Season 11、Q4 held steady、生命周期措施、1月繁中版上线及 later this year 亚洲市场计划；状态一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.2",
+   "fact": "FGO 和 Azure Lane 作为常青产品保持稳定并持续产生可靠收入",
+   "quote": "Meanwhile, our evergreen titles, FGO and Azure Lane, remain stable and continue to generate reliable revenues."
+  },
+  {
+   "code": "D.2",
+   "fact": "DuckHoff 正推进到主机和移动端，扩大触达并加深增长空间",
+   "quote": "That is why DuckHoff is now moving to consoles and mobile, widening its reach and deepening its growth runway."
+  },
+  {
+   "code": "D.2",
+   "fact": "自研模拟游戏 LumiMaster 被列入未来产品线",
+   "quote": "Looking ahead, our pipeline is strong, including our exclusive casual card game and card, and our self-developed simulation game LumiMaster."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Escape from Duckov》2025年10月上线，首3周售出3mn copies，并成年度国产单机最畅销、历史前三",
+   "reason": "不应按此表述进表：本批可见引文的产品名与数字强度为 Escape from Duck Off、over 3 million/October debut，A20.3/C18 原文块未给，关键产品名、日期和数字无法逐字核验。"
+  }
+ ]
+}

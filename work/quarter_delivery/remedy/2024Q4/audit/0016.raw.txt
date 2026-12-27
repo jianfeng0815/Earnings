@@ -1,0 +1,67 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《Alan Wake 2》四季度末销量超200万套，收回开发费与营销投入，开始累计销售版税。",
+      "ok": true,
+      "reason": "E.1 有连续完整句逐字支持 Alan Wake 2、2 million units、recoup、therefore 与四季度末开始 accrue royalty income。"
+    },
+    {
+      "text": "产品数据：《Control》累计销量超450万套，2024年这款超过五年的游戏仍售出60万套。",
+      "ok": true,
+      "reason": "E.1 有连续完整句逐字支持 Control、over 4.5 million units、year 2024、over five years old、600,000 units。"
+    },
+    {
+      "text": "产品数据：《Alan Wake 2》Night Springs 6月、The Lake House与实体版10月推出；随PlayStation 5 Pro推出Pro专属及全平台质量更新。",
+      "ok": false,
+      "reason": "A4 引文不在本批原文块且为断句碎片；E.1 仅支持 Lake House/physical edition 与 PS5 Pro 更新，不支持 Night Springs 6月及10月日期。"
+    },
+    {
+      "text": "新品管线：《FBC: Firebreak》定档2025，去年10月公布，12月成功完成外部玩家封闭技术测试。",
+      "ok": true,
+      "reason": "E.2 两段连续完整摘录逐字支持 this year, 2025、October last year announced、December closed technical test with external players。"
+    },
+    {
+      "text": "新品管线：《Control 2》1月做内部阶段门评估并备妥进入制作，2月初进入full production。",
+      "ok": true,
+      "reason": "E.2 两句连续完整摘录逐字支持 January internal stage gate evaluation、ready to move into production、early February entered full production。"
+    },
+    {
+      "text": "业绩会问答：问三款full production且无公布发售日期是否增风险，CEO答不增风险，并提《Control 2》阶段门评估。",
+      "ok": false,
+      "reason": "E.3 引文在 a couple of weeks back 处截断，未覆盖 Control 2 阶段门评估所在完整句，不能满足引文覆盖整句与答述完整性要求。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "E.1",
+      "fact": "《FBC: Firebreak》在四季度10月公布为三玩家合作多人第一人称射击、设定于《Control》世界；该作今年推出且由 Remedy 自发行。",
+      "quote": "In relation to key events in the fourth quarter, in October we announced FBC: Firebreak, a three-player cooperative multiplayer first-person shooter set in the world of Control. The game launches this year and will be self-published by Remedy."
+    },
+    {
+      "code": "E.2",
+      "fact": "业绩会说明当时《FBC: Firebreak》继续处于 full production 且推进良好。",
+      "quote": "When we look at ourselves and the project status at the moment, at the moment, FBC: Firebreak continues in full production and has been advancing well."
+    },
+    {
+      "code": "E.2",
+      "fact": "《Control 2》2024年底正在收尾 production readiness phase，验证资产创建速度、建立生产管线并为 full production 准备。",
+      "quote": "End of 2024, Control 2 was finalizing its production readiness phase, verifying the velocity of the asset creation, establishing production pipelines, overall readying for full production."
+    },
+    {
+      "code": "E.2",
+      "fact": "《Max Payne 1 & 2 Remake》当时在 full production 稳步推进。",
+      "quote": "Max Payne 1 & 2 Remake is making steady progress in full production."
+    },
+    {
+      "code": "E.3",
+      "fact": "业绩会问答中，CEO未给出《Alan Wake 2》今年销量具体预期，但称该作属于高质量游戏，预计将继续销售良好。",
+      "quote": "Thank you. Then about the expected sales of Alan Wake 2 this year.\n\n### Tero Virtala (CEO, Remedy Entertainment)\n\nWe haven't said them out in a way what they are exactly. But as said, as we have seen with Control for five years, Control has continued to sell well year on year. We do see the same trend with good quality games. Alan Wake 2 definitely is that. We do expect that the game will continue to sell nicely."
+    },
+    {
+      "code": "E.3",
+      "fact": "业绩会问答中，CEO称《Max Payne 1 & 2 Remake》与《FBC: Firebreak》的计划显示团队能按计划推进，三个项目共享同技术与资产基础但不争同一资源；《FBC: Firebreak》为多人游戏且团队较小，同时公司暂不公开推测发售时间表。",
+      "quote": "When we look at the other games, Max Payne 1 & 2 Remake, FBC: Firebreak, the plans clearly show that the teams know what they are doing. They are able to progress according to these plans. We showed in our capital market day how our portfolio management team is overseeing our projects. Is running all this easy? No, it's not. There are always certain things to be aligned in a way. When something new comes along in a project, in a way, some feature doesn't seem to be actually in the correct way. It might need an individual developer that the company needs to provide. We have all the processes to do that. That is in a way a normal life of a professional game developer. I think overall we have seen that our projects progress well. We were confident in allowing one more project to move into full production. It is also good to see that these projects share synergies. They are built on top of the same technology. They are able to utilize the same asset basis, but they are not competing on the same exact resources. FBC: Firebreak is a multiplayer game. Some of the developers that we have there, they have been able to focus for a long time on that game. They do not need to jump from project to project. In a way, Control is a specific type of game. Max Payne is a specific type of game. They have had these core teams in place for a long enough time. In a way, building the rest of the team around that also has given a lot of stability for that. Of course, FBC: Firebreak overall is a smaller team than the others. I'd say that with these three projects, we are in a good position to take them further in the production phases. When it comes to what was asked on the schedules, we do not speculate on that kind of like publicly. When the time is right, we will come out with the schedules in more detail. We see that we are very well aligned for the upcoming games with our game portfolio."
+    }
+  ],
+  "junk": []
+}

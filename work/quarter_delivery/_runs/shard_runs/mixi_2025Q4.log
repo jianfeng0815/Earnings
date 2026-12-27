@@ -1,0 +1,23 @@
+UNIT mixi 2025Q4 files 3 blocks 58 chars 116144 batches 4
+READ mixi 2025Q4 (1, 1, 1)
+READ mixi 2025Q4 (0, 3, 3)
+READ mixi 2025Q4 (3, 1, 1)
+READ mixi 2025Q4 (2, 13, 13)
+FACTS mixi 2025Q4 (0, 11, 11)
+FACTS mixi 2025Q4 (2, 27, 27)
+FACTS mixi 2025Q4 (1, 21, 21)
+FACTS mixi 2025Q4 (3, 1, 1)
+ASSEMBLE mixi 2025Q4 candidates 18 items 8
+AUDIT mixi 2025Q4 (0, 0, 1)
+AUDIT mixi 2025Q4 (1, 0, 5)
+AUDIT mixi 2025Q4 (3, 0, 2)
+AUDIT mixi 2025Q4 (2, 8, 2)
+VERIFY mixi 2025Q4 pass False errors 6 stats {'blocks': 58, 'batches': 4, 'source_chars': 117064, 'input_tokens': 80029, 'output_tokens': 230281, 'calls': 13, 'candidates': 18, 'facts': 34, 'facts_merged': 34, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 4}
+  ERR 要点#2: no game-business anchor
+  ERR 要点#6: non-game / empty-talk wording: 更易
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: TIPSTAR 本季在推进用户获取措施，MAU同比增长80%并维持强劲。 (B10)
+  ERR 复核发现未进表的重点: MONSTER STRIKE 正在测试会话式 AI 语音辅助功能，并以改善新用户留存率等各种 KPI 为预期。 (B22)
+  ERR 复核发现未进表的重点: 本季问答中，答者基于 MONSTER STRIKE 强调面对面沟通、且已成为日本 No. 1 in-person mul (C)
+
+=== STDERR ===

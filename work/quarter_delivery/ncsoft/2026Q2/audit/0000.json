@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Lineage Classic》收入KRW 185.5 billion，140天累计收入KRW 269.1 billion，带动PC Lineage收入9x YoY",
+   "ok": true,
+   "reason": "A6整句支持Lineage Classic KRW 185.5 billion及lifting PC Lineage revenue 9x YoY；B.1两句连续覆盖140 days至June 30th累计KRW 269.1 billion，数字/因果一致。"
+  },
+  {
+   "text": "产品数据：《Aion 2》收入稳定在KRW 71.9 billion",
+   "ok": true,
+   "reason": "A6引文为连续整句，逐字支持Aion 2、stabilized at、KRW 71.9 billion，无额外因果或答者。"
+  },
+  {
+   "text": "产品数据：JustPlay收入达KRW 125.6 billion、约去年两倍；MAU同比增长约70%，LTV增长且iOS侧放量",
+   "ok": false,
+   "reason": "B.1连续整句只支持JustPlay KRW 125.6 billion、approximately twofold YoY；本批未见B.3块/引文，MAU约70%、LTV、iOS侧放量及答者/整句覆盖无法核验，不确定判false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "三款手游本季合计收入KRW 185.3 billion、环比+1%，其中《Lineage M》收入KRW 117.3 billion、环比+4%。",
+   "quote": "The three mobile titles generated KRW 185.3 billion, up 1% QoQ, with Lineage M at KRW 117.3 billion, up 4% QoQ"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：JustPlay收入达KRW 125.6 billion、约去年两倍；MAU同比增长约70%，LTV增长且iOS侧放量",
+   "reason": "B.3块/引文不在本批原文块，B.1只覆盖JustPlay收入与约两倍；MAU/LTV/iOS等后半无法由本批连续整句和答者逐字核验。"
+  }
+ ]
+}

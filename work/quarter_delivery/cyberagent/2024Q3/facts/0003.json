@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "146,170",
+   "factor": 1,
+   "src": "B11",
+   "row": "Balance at the end of year",
+   "col": "Total shareholders’ equity",
+   "quote": " Balance at the end of year                      7,440      12,296     126,435              (1)        146,170"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "254,235",
+   "factor": 1,
+   "src": "B11",
+   "row": "Balance at the end of year",
+   "col": "Equity",
+   "quote": " Balance at the end of year              12,917        277         13,194      2,644    92,226    254,235"
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "201,780",
+   "factor": 1,
+   "src": "B12",
+   "row": "Cash and cash equivalents at end of year",
+   "col": "FY2023",
+   "quote": "Cash and cash equivalents at end of year                                    201,780                 211,135"
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "211,135",
+   "factor": 1,
+   "src": "B12",
+   "row": "Cash and cash equivalents at end of year",
+   "col": "FY2024",
+   "quote": "Cash and cash equivalents at end of year                                    201,780                 211,135"
+  }
+ ]
+}

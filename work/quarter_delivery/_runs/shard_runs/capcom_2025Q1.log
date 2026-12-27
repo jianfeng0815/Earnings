@@ -1,0 +1,25 @@
+UNIT capcom 2025Q1 files 3 blocks 55 chars 168910 batches 6
+READ capcom 2025Q1 (2, 0, 0)
+READ capcom 2025Q1 (1, 3, 3)
+READ capcom 2025Q1 (0, 9, 9)
+READ capcom 2025Q1 (3, 23, 23)
+READ capcom 2025Q1 (4, 25, 25)
+READ capcom 2025Q1 (5, 6, 6)
+FACTS capcom 2025Q1 (1, 14, 14)
+FACTS capcom 2025Q1 (3, 0, 0)
+FACTS capcom 2025Q1 (2, 4, 4)
+FACTS capcom 2025Q1 (0, 8, 8)
+FACTS capcom 2025Q1 (4, 0, 0)
+ASSEMBLE capcom 2025Q1 candidates 66 items 8
+AUDIT capcom 2025Q1 (2, 0, 0)
+AUDIT capcom 2025Q1 (1, 0, 1)
+AUDIT capcom 2025Q1 (4, 0, 5)
+AUDIT capcom 2025Q1 (0, 4, 4)
+AUDIT capcom 2025Q1 (3, 3, 15)
+AUDIT capcom 2025Q1 (5, 3, 1)
+VERIFY capcom 2025Q1 pass False errors 3 stats {'blocks': 55, 'batches': 6, 'source_chars': 169764, 'input_tokens': 124959, 'output_tokens': 332738, 'calls': 18, 'candidates': 66, 'facts': 17, 'facts_merged': 17, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 8}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 要点#4: no game-business anchor
+
+=== STDERR ===

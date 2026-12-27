@@ -1,0 +1,28 @@
+{
+ "slug": "paradox",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 25,
+  "batches": 4,
+  "source_chars": 95771,
+  "input_tokens": 64087,
+  "output_tokens": 262698,
+  "calls": 11,
+  "candidates": 33,
+  "facts": 68,
+  "facts_merged": 68,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 12,
+  "audit_missing_rejected_by_content_rules": 2,
+  "read_batches_without_candidates": 6
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_Paradox_Interim_Report.txt",
+  "2024Q3_transcript_Paradox_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

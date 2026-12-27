@@ -1,0 +1,11 @@
+UNIT netmarble 2026Q2 files 3 blocks 22 chars 58430 batches 2
+READ netmarble 2026Q2 (0, 18, 18)
+READ netmarble 2026Q2 (1, 14, 14)
+FACTS netmarble 2026Q2 (1, 52, 52)
+FACTS netmarble 2026Q2 (0, 51, 51)
+ASSEMBLE netmarble 2026Q2 candidates 32 items 7
+AUDIT netmarble 2026Q2 (0, 0, 4)
+AUDIT netmarble 2026Q2 (1, 7, 4)
+VERIFY netmarble 2026Q2 pass True errors 0 stats {'blocks': 22, 'batches': 2, 'source_chars': 58712, 'input_tokens': 45509, 'output_tokens': 206741, 'calls': 7, 'candidates': 32, 'facts': 52, 'facts_merged': 52, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

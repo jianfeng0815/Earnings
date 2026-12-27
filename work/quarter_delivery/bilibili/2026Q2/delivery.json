@@ -1,0 +1,29 @@
+{
+ "slug": "bilibili",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 32,
+  "batches": 3,
+  "source_chars": 80453,
+  "input_tokens": 57212,
+  "output_tokens": 175155,
+  "calls": 9,
+  "candidates": 15,
+  "facts": 63,
+  "facts_merged": 63,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 2,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 3
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_哔哩哔哩_bilibili_Inc._Announces_Second_Quarter_F.txt",
+  "2026Q2_presentation_哔哩哔哩_Presentation.txt",
+  "2026Q2_transcript_哔哩哔哩_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

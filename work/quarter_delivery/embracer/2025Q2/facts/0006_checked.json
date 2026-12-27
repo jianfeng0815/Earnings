@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "3,355",
+   "factor": 1,
+   "src": "B4",
+   "row": "Net sales",
+   "col": "Q1",
+   "quote": "SEK3,355",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "75",
+   "factor": 1,
+   "src": "B4",
+   "row": "Adjusted EBIT",
+   "col": "Q1",
+   "quote": "SEK75",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "(579)",
+   "factor": -1,
+   "src": "B4",
+   "row": "Adjusted EBIT",
+   "col": "Q1",
+   "quote": "(SEK 579m)",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "emb_pcc_rev",
+   "period": "current",
+   "raw": "1,641",
+   "factor": 1,
+   "src": "B6",
+   "row": "PC/Console Games",
+   "col": "Q1",
+   "quote": "SEK 1,641 m",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "emb_mob_rev",
+   "period": "current",
+   "raw": "520",
+   "factor": 1,
+   "src": "B9",
+   "row": "Mobile Games",
+   "col": "Q1",
+   "quote": "SEK 520 m",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 9
+  },
+  {
+   "m": "emb_es_rev",
+   "period": "current",
+   "raw": "1,193",
+   "factor": 1,
+   "src": "B10",
+   "row": "Entertainment & Services",
+   "col": "Q1",
+   "quote": "SEK 1,193 m",
+   "file": "2025Q2_presentation_Embracer_Presentation.txt",
+   "page": 10
+  }
+ ]
+}

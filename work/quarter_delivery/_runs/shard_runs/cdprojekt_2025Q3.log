@@ -1,0 +1,12 @@
+UNIT cdprojekt 2025Q3 files 3 blocks 21 chars 55773 batches 2
+READ cdprojekt 2025Q3 (0, 11, 11)
+READ cdprojekt 2025Q3 (1, 19, 17)
+ASSEMBLE cdprojekt 2025Q3 candidates 28 items 8
+AUDIT cdprojekt 2025Q3 (0, 1, 3)
+AUDIT cdprojekt 2025Q3 (1, 7, 5)
+VERIFY cdprojekt 2025Q3 pass False errors 3 stats {'blocks': 21, 'batches': 2, 'source_chars': 56152, 'input_tokens': 41732, 'output_tokens': 197147, 'calls': 6, 'candidates': 28, 'facts': 30, 'facts_merged': 30, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 要点#7: 字数 85 > 80
+
+=== STDERR ===

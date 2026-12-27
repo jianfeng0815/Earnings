@@ -1,0 +1,21 @@
+UNIT paradox 2026Q2 files 2 blocks 26 chars 110111 batches 4
+READ paradox 2026Q2 (1, 0, 0)
+READ paradox 2026Q2 (2, 22, 22)
+READ paradox 2026Q2 (0, 18, 10)
+READ paradox 2026Q2 (3, 7, 6)
+FACTS paradox 2026Q2 (1, 65, 65)
+FACTS paradox 2026Q2 (0, 52, 52)
+ASSEMBLE paradox 2026Q2 candidates 38 items 8
+AUDIT paradox 2026Q2 (1, 0, 0)
+AUDIT paradox 2026Q2 (2, 3, 9)
+AUDIT paradox 2026Q2 (3, 2, 2)
+AUDIT paradox 2026Q2 (0, 3, 10)
+VERIFY paradox 2026Q2 pass False errors 6 stats {'blocks': 26, 'batches': 4, 'source_chars': 110402, 'input_tokens': 68955, 'output_tokens': 317293, 'calls': 11, 'candidates': 38, 'facts': 70, 'facts_merged': 70, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 19, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 要点#6: non-game / empty-talk wording: 聚焦
+  ERR 复核发现未进表的重点: 本季问答中的具体游戏业务说明：Transport Fever 3 组合匹配度好，已就该作与 Cities: Skylin (B.5)
+
+=== STDERR ===

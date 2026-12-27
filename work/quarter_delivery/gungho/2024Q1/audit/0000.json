@@ -1,0 +1,39 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Ragnarok Origin于March 26, 2024在中国上线，平台Mobile・PC。",
+   "ok": false,
+   "reason": "本批可见的 A5 仅支持中国上线日期，不支持平台 Mobile・PC；A5 引文截断未覆盖整句，B12 不在本批，不确定判 false。"
+  },
+  {
+   "text": "新品管线：Ragnarok Origin Integrated Version于February 29, 2024上线Mobile・PC。",
+   "ok": false,
+   "reason": "B5 仅有 America Integrated Version released，无 February 29, 2024、Mobile・PC 及完整上线范围；B12 不在本批且引文不覆盖整句。"
+  },
+  {
+   "text": "产品数据：《Puzzle & Dragons》于February 20, 2024迎12周年，办周年/原创活动、新增地下城并与其他公司知名角色联动。",
+   "ok": true,
+   "reason": "A5 引文为连续完整两句，逐字支持产品名、12th anniversary、February 20, 2024、活动/地下城/联动，无不一致因果或数字。"
+  },
+  {
+   "text": "分析：《Ninjala》维持活跃用户参与主要由年轻用户，归因于新增内容等综合努力。",
+   "ok": false,
+   "reason": "两段 A5 引文截到 adding the new contents，遗漏 and TV anime broadcasts. 与句尾；未覆盖整句，因果列举不完整，不确定判 false。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "新品管线：Ragnarok Origin于March 26, 2024在中国上线，平台Mobile・PC。",
+   "reason": "关键平台 Mobile・PC 无本批原文块支撑，且 A5 引文截断未覆盖整句，不应按现文入表。"
+  },
+  {
+   "text": "新品管线：Ragnarok Origin Integrated Version于February 29, 2024上线Mobile・PC。",
+   "reason": "日期 February 29, 2024、平台 Mobile・PC 在本批不可核验，B12 不在本批，B5 只支撑 released，不应保留。"
+  },
+  {
+   "text": "分析：《Ninjala》维持活跃用户参与主要由年轻用户，归因于新增内容等综合努力。",
+   "reason": "拆段引文不覆盖完整句，遗漏 TV anime broadcasts，因果列举不完整，不应保留。"
+  }
+ ]
+}

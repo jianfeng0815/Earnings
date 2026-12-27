@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "5,386",
+   "factor": 1,
+   "src": "C3",
+   "row": "Net Sales Group",
+   "col": "Q4 FY 2024/25",
+   "quote": "5,386m     -6"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "1,077",
+   "factor": 1,
+   "src": "C3",
+   "row": "Adjusted EBIT",
+   "col": "Q4 FY 2024/25",
+   "quote": "1,077m      3"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "956",
+   "factor": 1,
+   "src": "C3",
+   "row": "Free cash flow",
+   "col": "Q4 FY 2024/25",
+   "quote": "956m        (SEK -272m)"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-272",
+   "factor": 1,
+   "src": "C3",
+   "row": "Free cash flow",
+   "col": "Q4 FY 2023/24",
+   "quote": "956m        (SEK -272m)"
+  }
+ ]
+}

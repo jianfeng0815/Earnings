@@ -1,0 +1,31 @@
+{
+ "slug": "koeitecmo",
+ "quarter": "2026Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 168,
+  "batches": 26,
+  "source_chars": 829069,
+  "input_tokens": 456635,
+  "output_tokens": 846555,
+  "calls": 79,
+  "candidates": 142,
+  "facts": 65,
+  "facts_merged": 65,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 11,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 48
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+  "2026Q1_earnings_Koei Tecmo_Integrated_Report.txt",
+  "2026Q1_presentation_Koei Tecmo_Presentation.txt",
+  "2026Q1_presentation_Koei Tecmo_Presentation_2.txt",
+  "2026Q1_transcript_Koei Tecmo_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

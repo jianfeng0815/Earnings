@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-23,100,430.98",
+   "factor": 1e-06,
+   "src": "A21",
+   "row": "投资活动产生的现金流量净额",
+   "col": "2023年第一季度",
+   "quote": "   投资活动产生的现金流量净额                                -23,100,430.98      58,839,488.64",
+   "file": "2023Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 21
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "58,839,488.64",
+   "factor": 1e-06,
+   "src": "A21",
+   "row": "投资活动产生的现金流量净额",
+   "col": "2022年第一季度",
+   "quote": "   投资活动产生的现金流量净额                                -23,100,430.98      58,839,488.64",
+   "file": "2023Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 21
+  },
+  {
+   "m": "div_paid",
+   "period": "current",
+   "raw": "8,800,609.56",
+   "factor": 1e-06,
+   "src": "A21",
+   "row": "分配股利、利润或偿付利息支付的现金",
+   "col": "2023年第一季度",
+   "quote": " 分配股利、利润或偿付利息支付的现金                            8,800,609.56",
+   "file": "2023Q1_earnings_吉比特_Quarterly_Report.txt",
+   "page": 21
+  }
+ ]
+}

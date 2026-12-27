@@ -1,0 +1,11 @@
+UNIT xindong 2024Q4 files 1 blocks 45 chars 44894 batches 2
+READ xindong 2024Q4 (1, 0, 0)
+READ xindong 2024Q4 (0, 29, 29)
+ASSEMBLE xindong 2024Q4 candidates 29 items 8
+AUDIT xindong 2024Q4 (1, 0, 0)
+AUDIT xindong 2024Q4 (0, 8, 4)
+VERIFY xindong 2024Q4 pass False errors 2 stats {'blocks': 45, 'batches': 2, 'source_chars': 45560, 'input_tokens': 48166, 'output_tokens': 91025, 'calls': 5, 'candidates': 29, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+
+=== STDERR ===

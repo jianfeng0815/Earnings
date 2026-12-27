@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "14,838",
+   "factor": 0.001,
+   "src": "B43",
+   "row": "Convertible bonds",
+   "col": "Carrying amount",
+   "quote": "Convertible bonds                                            19       14,838                  -                  -       14,838       14,838"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "prior",
+   "raw": "13,331",
+   "factor": 0.001,
+   "src": "B43",
+   "row": "Convertible bonds",
+   "col": "Carrying amount",
+   "quote": "Convertible bonds                                            19        13,331                  -                  -       13,331        13,331"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "9,641",
+   "factor": 0.001,
+   "src": "B45",
+   "row": "Cash and cash equivalents",
+   "col": "Total",
+   "quote": "Cash and cash equivalents                               4,358             4,784                  112             387              9,641"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "20,996",
+   "factor": 0.001,
+   "src": "B45",
+   "row": "Cash and cash equivalents",
+   "col": "Total",
+   "quote": "Cash and cash equivalents                                19,256                1,190             48            502           20,996"
+  }
+ ]
+}

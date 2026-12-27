@@ -1,0 +1,77 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Alan Wake 2》三季度末收回80%以上成本",
+   "ok": true,
+   "reason": "C.1连续完整句逐字支持季末、产品名和more than 80% of its cost。"
+  },
+  {
+   "text": "产品数据：《Alan Wake 2》三季度销量略高于二季度，但回本未满、未产生royalties",
+   "ok": true,
+   "reason": "C.1连续完整句支持quarter three高于second quarter、recoupment未满及did not yet generate royalties；产品名由紧邻前文Alan Wake 2明确。"
+  },
+  {
+   "text": "新品管线：《FBC: Firebreak》计划2025自发行，首日入PC Game Pass、Game Pass Ultimate及PlayStation Plus目录",
+   "ok": true,
+   "reason": "C.2连续完整句支持2025 self-published及day one PC Game Pass/Game Pass Ultimate/PlayStation Plus game catalog，状态和范围一致。"
+  },
+  {
+   "text": "新品管线：《Alan Wake 2》physical Deluxe Edition、The Lake House与big anniversary update均10月22日推出",
+   "ok": true,
+   "reason": "C.1连续完整句支持三项及They were all launched on October 22nd；产品名由同段前文Alan Wake 2明确。"
+  },
+  {
+   "text": "业绩会问答：问Control 2开发预算是否变化；答初始开发预算约EUR 50 million",
+   "ok": true,
+   "reason": "C.3问答含完整问句、Tero Virtala答者标题和回答正文，逐字支持approximately EUR 50 million及initial development budget。"
+  },
+  {
+   "text": "业绩会问答：问《Alan Wake 2》回本及销量；答last February的EUR 1.3 million copies后未公布，仍未回本、未产生royalties",
+   "ok": true,
+   "reason": "C.3问答含完整问句、答者标题和回答正文；连续摘录支持last February、EUR 1.3 million copies、hasn't yet recouped及didn't yet generate royalties。"
+  },
+  {
+   "text": "分析：《FBC: Firebreak》首日订阅服务带来付款、较大初始玩家基数和更宽受众，利于多人游戏",
+   "ok": true,
+   "reason": "C.2连续完整句支持day one订阅服务的payments、large player base、wider audience及important for a multiplayer game。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "《FBC: Firebreak》（此前 Codename Condor）本季进入 full production。",
+   "quote": "FBC: Firebreak, the project previously known as Codename Condor, is now in full production."
+  },
+  {
+   "code": "C.1",
+   "fact": "《Control 2》仍在 production readiness，并逐步推进至 production phase。",
+   "quote": "Control 2 continues in production readiness and is advancing step by step towards production phase."
+  },
+  {
+   "code": "C.1",
+   "fact": "《Max Payne 1 and 2 Remake》处于 production phase 并持续取得进展。",
+   "quote": "Max Payne 1 and 2 Remake is all the time making good progress in production phase."
+  },
+  {
+   "code": "C.1",
+   "fact": "《Alan Wake 2》11月7日配合 PlayStation 5 Pro 上市推出 enhanced version，Collector's Edition 12月推出。",
+   "quote": "We are supporting the very soon on November 7th to be launched PlayStation 5 Pro with an enhanced version of Alan Wake 2. Collector's Edition will launch in December."
+  },
+  {
+   "code": "C.2",
+   "fact": "《FBC: Firebreak》为 three-player cooperative first-person shooter，设定在 Control universe，并计划登陆 PC（Steam、Epic Games Store）及 Xbox Series X/S、PlayStation 5。",
+   "quote": "Short summary on FBC: Firebreak. So it's a three-player cooperative first-person shooter. It's an experience set in the Control universe. It will be self-published by Remedy in 2025. It launches on PC via Steam and Epic Games Store, and it will also launch on consoles, Xbox Series X and S, and PlayStation 5."
+  },
+  {
+   "code": "C.3",
+   "fact": "《Control 2》在本季被列入已宣布的自发行决定。",
+   "quote": "Now, when we have made and announced the decision to self-publish both Control 2 and FBC: Firebreak, it does mean that these projects are generating less development fees in the short term, but bring greater value in the long term than would have been the case had we chosen for one of these projects a fully innovative or a publishing partnership deal or a co-publishing deal with bigger short-term investments from a partner."
+  },
+  {
+   "code": "C.3",
+   "fact": "业绩会问答的post-release说明：《FBC: Firebreak》是 multiplayer game，不做 massive live operations game 要求玩家花更多钱，并有比传统 single-player games 更长期、更强支持。",
+   "quote": "### Moderator\n\nIn relation to FBC: Firebreak, how does it differ post-release from your other games in terms of team size and resources needed?\n\n### Tero Virtala (CEO, Remedy Entertainment)\n\nIt is a multiplayer game. We are not making a massive live operations game where players would be demanded to spend more money to enjoy the game. I think we are building with the learnings that many of these type of co-op games have had success in the recent couple of years. It definitely does have a longer term and stronger support than traditional single-player games have."
+  }
+ ],
+ "junk": []
+}

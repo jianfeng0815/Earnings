@@ -1,0 +1,22 @@
+UNIT dena 2026Q1 files 2 blocks 38 chars 142865 batches 5
+READ dena 2026Q1 (2, 0, 0)
+READ dena 2026Q1 (1, 0, 0)
+READ dena 2026Q1 (0, 1, 1)
+READ dena 2026Q1 (3, 1, 1)
+READ dena 2026Q1 (4, 2, 2)
+FACTS dena 2026Q1 (1, 0, 0)
+FACTS dena 2026Q1 (2, 8, 8)
+FACTS dena 2026Q1 (4, 0, 0)
+FACTS dena 2026Q1 (0, 7, 7)
+FACTS dena 2026Q1 (3, 4, 4)
+ASSEMBLE dena 2026Q1 candidates 4 items 3
+AUDIT dena 2026Q1 (2, 0, 0)
+AUDIT dena 2026Q1 (1, 0, 0)
+AUDIT dena 2026Q1 (3, 0, 0)
+AUDIT dena 2026Q1 (0, 1, 0)
+AUDIT dena 2026Q1 (4, 2, 1)
+VERIFY dena 2026Q1 pass False errors 2 stats {'blocks': 38, 'batches': 5, 'source_chars': 143422, 'input_tokens': 102806, 'output_tokens': 158382, 'calls': 16, 'candidates': 4, 'facts': 8, 'facts_merged': 8, 'items': 3, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 9}
+  ERR 要点#2: non-game / financial / vanity topic: 营业利润
+  ERR 要点#2: non-game / empty-talk wording: 营业利润
+
+=== STDERR ===

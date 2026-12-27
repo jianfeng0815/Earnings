@@ -1,0 +1,14 @@
+UNIT kingsoft 2026Q1 files 2 blocks 19 chars 44965 batches 2
+READ kingsoft 2026Q1 (1, 6, 6)
+READ kingsoft 2026Q1 (0, 4, 4)
+ASSEMBLE kingsoft 2026Q1 candidates 10 items 7
+AUDIT kingsoft 2026Q1 (1, 5, 3)
+AUDIT kingsoft 2026Q1 (0, 3, 2)
+VERIFY kingsoft 2026Q1 pass False errors 5 stats {'blocks': 19, 'batches': 2, 'source_chars': 45181, 'input_tokens': 29622, 'output_tokens': 118541, 'calls': 5, 'candidates': 10, 'facts': 0, 'facts_merged': 0, 'items': 7, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 要点#1: non-game / empty-talk wording: 聚焦
+  ERR 要点#4: no game-business anchor
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

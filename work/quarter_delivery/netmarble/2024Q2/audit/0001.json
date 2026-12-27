@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Q2末Solo Leveling: Arise占总收入20%；Marvel Contest of Champions 9%、Jackpot World 7%。",
+   "ok": true,
+   "reason": "「Next page...」至「...Three Factions 5%.」为 B.1 连续两句完整摘录，逐字支持 Q2 end、三款产品名及 20%/9%/7% of total revenue；属产品组合占比，不是纯财务复述。"
+  },
+  {
+   "text": "产品数据：Arthur Chronicles: Three Factions和Raven II Q2上线，二者PC平台收入占其总收入逾50%。",
+   "ok": false,
+   "reason": "引文连续但未覆盖整句，漏掉句末「, contributing to the improvement of royalty cost structure.」；同块组合表作「Arthdal Chronicles: Three Factions」，与要点「Arthur Chronicles: Three Factions」不一致，产品名存疑，故不确定判 false。"
+  },
+  {
+   "text": "产品数据：随Solo Leveling: Arise Q2上线，本土收入占比QoQ升7个百分点、RPG收入占比QoQ升12个百分点。",
+   "ok": true,
+   "reason": "B.1 引文为连续完整两句；「With the launch of Solo Leveling: Arise in Q2」、domestic revenue +7 percentage points QoQ、RPG revenue portion +12 percentage points QoQ 逐字一致，「随/With」未拔高成 owing to 因果。"
+  },
+  {
+   "text": "业绩会问答：问Solo Leveling: Arise更新时间表；答9月/12月主要故事更新、8月公会系统更新、10月/11月主要内容更新。",
+   "ok": true,
+   "reason": "B.1 中「### Ki-wook Do (CFO, Netmarble Corp)」后紧接完整答句，非只有说话人标题；答句逐字给出 Solo Leveling: Arise 的 9/12 月 major story updates、8 月 guild system update、10/11 月 major content updates，问题「timeline of these updates」亦在块内，更新状态一致。"
+  },
+  {
+   "text": "业绩会问答：问Seven Deadly Sins Origin上线及营销；答定档2025年Q2，Netmarble负责PC/移动，PlayStation营销与Sony合作。",
+   "ok": true,
+   "reason": "B.2 中「### Young-sig Kwon (CEO, Netmarble Corp)」后为连续完整回答段落，且正文有「This is CEO Kwon again」；「We plan on launching this title at Q2 of 2025」支持计划状态而非已发生，PC/mobile marketing 与 PlayStation marketing with Sony 逐字一致，无因果拔高。"
+  },
+  {
+   "text": "分析：Solo Leveling:ARISE等新作上线，带动本土与RPG收入占比提升。",
+   "ok": false,
+   "reason": "A6 不属本批 B.1/B.2 原文块，不能核验；B.1 只写「With the launch of Solo Leveling: Arise」及 +7pp/+12pp，未出现 owing to、等新作或本土与 RPG 均被带动，且产品名「Solo Leveling:ARISE」异于块内「Solo Leveling: Arise」，因果与范围被拔高/不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "2024 年下半年（remaining half of the year）计划上线四款具名新作：Seven Deadly Sins: Idle Adventure、King Arthur: Legends Rise、RF Online Next、Demis Reborn。",
+   "quote": "Next, I would like to announce our new game pipeline. In the remaining half of the year, Netmarble plans to successfully launch four new titles, including Seven Deadly Sins: Idle Adventure, King Arthur: Legends Rise, RF Online Next, and Demis Reborn."
+  },
+  {
+   "code": "B.1",
+   "fact": "Q2 末游戏组合中，Lotsa Slots 占收入 6%、Cash Frenzy 占 6%、Arthdal Chronicles: Three Factions 占 5%。",
+   "quote": "Next page, we are looking at game portfolios. At Q2 end, Solo Leveling: Arise marked 20% of the total revenue, followed by Marvel Contest of Champions at 9%, Jackpot World at 7%, Lotsa Slots by 6%, Cash Frenzy 6%, and Arthdal Chronicles: Three Factions 5%."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Solo Leveling:ARISE等新作上线，带动本土与RPG收入占比提升。",
+   "reason": "与引文不一致的因果/数字归因：本批只能支持 With 与 7pp/12pp，A6 的 owing to 不在块内；「等新作上线、带动本土与RPG」无逐字支持，属分析归因而非本批可核验产品事实，不该进表。"
+  }
+ ]
+}

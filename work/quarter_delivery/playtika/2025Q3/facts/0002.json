@@ -1,0 +1,384 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "674.6",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Revenues",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Revenues | 674.6 | 620.8 | 2,076.6 | 1,899.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "620.8",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Revenues",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Revenues | 674.6 | 620.8 | 2,076.6 | 1,899.0"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "current",
+   "raw": "178.4",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Cost of revenue",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Cost of revenue | 178.4 | 168.1 | 571.6 | 513.3"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "prior",
+   "raw": "168.1",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Cost of revenue",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Cost of revenue | 178.4 | 168.1 | 571.6 | 513.3"
+  },
+  {
+   "m": "rnd",
+   "period": "current",
+   "raw": "98.8",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Research and development",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Research and development | 98.8 | 99.2 | 317.1 | 306.7"
+  },
+  {
+   "m": "rnd",
+   "period": "prior",
+   "raw": "99.2",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Research and development",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Research and development | 98.8 | 99.2 | 317.1 | 306.7"
+  },
+  {
+   "m": "snm",
+   "period": "current",
+   "raw": "206.3",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Sales and marketing",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Sales and marketing | 206.3 | 149.9 | 735.8 | 509.7"
+  },
+  {
+   "m": "snm",
+   "period": "prior",
+   "raw": "149.9",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Sales and marketing",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Sales and marketing | 206.3 | 149.9 | 735.8 | 509.7"
+  },
+  {
+   "m": "gna",
+   "period": "current",
+   "raw": "91.2",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "General and administrative",
+   "col": "Three months ended September 30, 2025",
+   "quote": "General and administrative | 91.2 | 76.8 | 174.3 | 196.7"
+  },
+  {
+   "m": "gna",
+   "period": "prior",
+   "raw": "76.8",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "General and administrative",
+   "col": "Three months ended September 30, 2024",
+   "quote": "General and administrative | 91.2 | 76.8 | 174.3 | 196.7"
+  },
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "1.5",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Impairment charges",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Impairment charges | 1.5 | 29.3 | 1.9 | 36.3"
+  },
+  {
+   "m": "impairment",
+   "period": "prior",
+   "raw": "29.3",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Impairment charges",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Impairment charges | 1.5 | 29.3 | 1.9 | 36.3"
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "576.2",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Total costs and expenses",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Total costs and expenses | 576.2 | 523.3 | 1,800.7 | 1,562.7"
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "523.3",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Total costs and expenses",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Total costs and expenses | 576.2 | 523.3 | 1,800.7 | 1,562.7"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "98.4",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Operating income",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Operating income | 98.4 | 97.5 | 275.9 | 336.3"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "97.5",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Operating income",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Operating income | 98.4 | 97.5 | 275.9 | 336.3"
+  },
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "40.3",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Total interest and other, net",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Total interest and other, net | 40.3 | 33.8 | 131.6 | 77.4"
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "33.8",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Total interest and other, net",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Total interest and other, net | 40.3 | 33.8 | 131.6 | 77.4"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "58.1",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Income before income taxes",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Income before income taxes | 58.1 | 63.7 | 144.3 | 258.9"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "63.7",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Income before income taxes",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Income before income taxes | 58.1 | 63.7 | 144.3 | 258.9"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "19.0",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Provision for income taxes",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Provision for income taxes | 19.0 | 24.4 | 41.4 | 80.0"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "24.4",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Provision for income taxes",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Provision for income taxes | 19.0 | 24.4 | 41.4 | 80.0"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "39.1",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Net income",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Net income | 39.1 | 39.3 | 102.9 | 178.9"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "39.3",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Net income",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Net income | 39.1 | 39.3 | 102.9 | 178.9"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "217.5",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Adjusted EBITDA",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Adjusted EBITDA | 217.5 | 197.2 | 551.8 | 573.8"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "197.2",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Adjusted EBITDA",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Adjusted EBITDA | 217.5 | 197.2 | 551.8 | 573.8"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.2",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average DAUs",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Average DAUs | 8.2 | 7.6 | 8.7 | 8.1"
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "7.6",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average DAUs",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Average DAUs | 8.2 | 7.6 | 8.7 | 8.1"
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "354",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average DPUs (in thousands)",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Average DPUs (in thousands) | 354 | 301 | 374 | 303"
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "301",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average DPUs (in thousands)",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Average DPUs (in thousands) | 354 | 301 | 374 | 303"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "4.3",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average Daily Payer Conversion",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Average Daily Payer Conversion | 4.3 | 4.0 | 4.3 | 3.7"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "4.0",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average Daily Payer Conversion",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Average Daily Payer Conversion | 4.3 | 4.0 | 4.3 | 3.7"
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "0.89",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "ARPDAU",
+   "col": "Three months ended September 30, 2025",
+   "quote": "ARPDAU | 0.89 | 0.89 | 0.88 | 0.85"
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.89",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "ARPDAU",
+   "col": "Three months ended September 30, 2024",
+   "quote": "ARPDAU | 0.89 | 0.89 | 0.88 | 0.85"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "26.4",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average MAUs",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Average MAUs | 26.4 | 26.4 | 29.4 | 29.0"
+  },
+  {
+   "m": "mau",
+   "period": "prior",
+   "raw": "26.4",
+   "factor": 1,
+   "src": "A15.1",
+   "row": "Average MAUs",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Average MAUs | 26.4 | 26.4 | 29.4 | 29.0"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "368.2",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "Three months ended September 30, 2025",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 368.2 | 372.5 | 373.1 | 371.7"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "372.5",
+   "factor": 1,
+   "src": "A14.1",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "Three months ended September 30, 2024",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 368.2 | 372.5 | 373.1 | 371.7"
+  }
+ ]
+}

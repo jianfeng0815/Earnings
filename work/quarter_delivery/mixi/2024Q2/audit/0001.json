@@ -1,0 +1,26 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《MONSTER STRIKE》Q1联动项目及多项动作，致季度内各月MAU均同比升高。",
+   "ok": true,
+   "reason": "B17引文为连续摘录并覆盖整句；MONSTER STRIKE、Throughout Q1、attractive collaboration projects/various actions、resulting in及all months YoY higher MAU均逐字对应，属产品KPI。"
+  },
+  {
+   "text": "产品数据：《MONSTER STRIKE》ARPU下降致销售同比下降3.8%。",
+   "ok": true,
+   "reason": "B16 bullet连续完整覆盖；3.8% YoY、decrease in ARPU for MONSTER STRIKE及due to/致逐字一致，是具名产品ARPU KPI因果，不是纯财务复述。"
+  },
+  {
+   "text": "分析：《MONSTER STRIKE》联动及多项动作抬升MAU，但ARPU下降致销售降；MAU改善未抵消ARPU下行。",
+   "ok": false,
+   "reason": "B17/B16引文各自连续，但basis只给两条因果bullet/句；「MAU改善未抵消ARPU下行」为跨引文推断且未由引文逐字覆盖，B16正文对比句未作整句引文，因果强度超出引文。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "分析：《MONSTER STRIKE》联动及多项动作抬升MAU，但ARPU下降致销售降；MAU改善未抵消ARPU下行。",
+   "reason": "跨引文分析/推断，「MAU改善未抵消ARPU下行」未被basis引文逐字覆盖且B16正文整句未引，属与引文不一致的因果强度/非具体产品事实。"
+  }
+ ]
+}

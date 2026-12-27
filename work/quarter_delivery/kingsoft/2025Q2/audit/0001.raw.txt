@@ -1,0 +1,62 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《鵝鴨殺》六月获版号、预约量突破500万，预计下半年上线。",
+      "ok": false,
+      "reason": "原文事实基本支持，但 basis 从「推理遊戲」起，漏掉句首「社交」，未覆盖 A27 原句整句。"
+    },
+    {
+      "text": "新品管线：《劍俠情緣‧零》二季度上线；《解限機》七月全球公测；《貓咪和湯》续作《貓咪和湯：魔法與美食》五月获版号、八月开始免费注册。",
+      "ok": false,
+      "reason": "A26《解限機》引文截到「全球公測」、B.1 引文截到 August，均未覆盖整句；多个 basis 不合格。"
+    },
+    {
+      "text": "产品数据：《劍網3》二季度凭稳定内容更新与持续技术优化，保持用户活跃。",
+      "ok": true,
+      "reason": "A26 完整句连续摘录，逐字支持二季度、产品名、内容更新/技术优化与保持用户活跃的因果及范围。"
+    },
+    {
+      "text": "产品数据：《塵白禁區》二季度延续长线运营策略，保持稳定用户表现。",
+      "ok": true,
+      "reason": "A26 连续完整句，二季度段内支持产品名、长线运营策略及稳定用户表现。"
+    },
+    {
+      "text": "业绩会问答：问《解限機》表现，CEO答正式测试已过一个月、未达预期。",
+      "ok": true,
+      "reason": "B.2 有 Mecha BREAK 表现问句，CEO Tao Zou 回答正文连续摘录到完整句，支持 past one month 及 didn't realize the expectation，答者无误。"
+    },
+    {
+      "text": "业绩会问答：问《劍網3》活跃用户/UP及下半年高基数下收入利润率影响，CEO答去年移动版收入/活跃达历史峰值、今年略降。",
+      "ok": true,
+      "reason": "B.3 有 JX3 问句，CEO Tao Zou 回答正文连续摘录到完整句，支持去年移动版收入/活跃历史峰值及今年 slightly drop，答者无误。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A26",
+      "fact": "《劍俠情緣‧零》上線時在傳承經典劍俠系列IP核心玩法基礎上實現創新探索。",
+      "quote": "《劍俠\n情緣‧零》上線，在傳承經典劍俠系列IP核心玩法的基礎上，實現創新探索。"
+    },
+    {
+      "code": "B.2",
+      "fact": "《解限機》問答補充：測試後依玩家反饋做了修改以回避需投入大量精力和金錢的反饋，但管理層認為該修改令遊戲變得不那麼有意義，並視為擔憂點。",
+      "quote": "That is why we, based on this feedback, did some modification and tried to avoid that. Actually, our team is overlapped. If this player told us that they're going to spend too much energy into it and too much money into it, it means that this game is worth the investment. It means that this game is good for them. They could play, like, they would like to play it, so in different perspectives. Right now, because we have this modification, this game becomes not that meaningful. We think that this is actually a very feared point with this modification."
+    },
+    {
+      "code": "B.2",
+      "fact": "《解限機》官方測試及商業化後生態發生變化，中國黑產對遊戲生態造成很大損害；官方上線內容的目標設計與最終玩家實際結果差異很大。",
+      "quote": "Second is that when we did the official test and also started to get into the charger operation, we think that the whole ecosystem has been changed, which we didn't expect, especially in China. The black industry is really bad, especially in the game industry. We didn't expect it that much. Because of that, it really had a very big damage for the ecosystem in the game industry. Because it's become worse, and also we have some content when we officially get launched for the target design, finally, the actual result for the final players is going to have a very big difference."
+    },
+    {
+      "code": "B.2",
+      "fact": "《解限機》作為新IP已有改進和進展，但新品類/新玩法需更多時間掌控；策略是與玩家密切互動建設IP，並花時間做調整和優化。",
+      "quote": "Comprehensively speaking, one side is that with this new IP, we have some improvement and we have some progress, but we also realized that in this new type categories and also the new playway, we need more time to control it, as it's quite similar to JX3 Online. Our strategy is that we need to have a very close interaction with the players to build up this IP. We need some certain time to do the adjustments and optimization."
+    },
+    {
+      "code": "B.3",
+      "fact": "《劍網3》今年略降的問答補充：上半年公司把較多精力投入《解限機》，季節性因素及該投入對 JX3 Online 有輕微影響。",
+      "quote": "Also, we have like the season, and we also put a lot of energy in the Mecha BREAK. In the first half year, we're going to put too much energy into the Mecha BREAK. This is a slightly influence of the JX3 Online."
+    }
+  ],
+  "junk": []
+}

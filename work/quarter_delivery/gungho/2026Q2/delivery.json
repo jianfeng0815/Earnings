@@ -1,0 +1,28 @@
+{
+ "slug": "gungho",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 36,
+  "batches": 2,
+  "source_chars": 62727,
+  "input_tokens": 43451,
+  "output_tokens": 207512,
+  "calls": 7,
+  "candidates": 33,
+  "facts": 21,
+  "facts_merged": 21,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 9,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_GungHo_Financial_Results.txt",
+  "2026Q2_presentation_GungHo_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

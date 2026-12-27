@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "377.0",
+   "factor": 1,
+   "src": "A20.2",
+   "row": "Balance as of December 31, 2025",
+   "col": "Shares Outstanding",
+   "quote": "Balance as of December 31, 2025 | 377.0 | 4.3 | ( 603.5 ) | 1,423.1 | 15.9 | ( 1,251.2 ) | ( 411.4 )",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "(411.4)",
+   "factor": 1,
+   "src": "A20.2",
+   "row": "Balance as of December 31, 2025",
+   "col": "Total stockholders’ equity (deficit)",
+   "quote": "Balance as of December 31, 2025 | 377.0 | 4.3 | ( 603.5 ) | 1,423.1 | 15.9 | ( 1,251.2 ) | ( 411.4 )",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "prior",
+   "raw": "375.3",
+   "factor": 1,
+   "src": "A20.2",
+   "row": "Balance as of December 31, 2024",
+   "col": "Shares Outstanding",
+   "quote": "Balance as of December 31, 2024 | 375.3 | 4.1 | ( 603.5 ) | 1,362.7 | ( 0.2 ) | ( 894.2 ) | ( 131.1 )",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "(131.1)",
+   "factor": 1,
+   "src": "A20.2",
+   "row": "Balance as of December 31, 2024",
+   "col": "Total stockholders’ equity (deficit)",
+   "quote": "Balance as of December 31, 2024 | 375.3 | 4.1 | ( 603.5 ) | 1,362.7 | ( 0.2 ) | ( 894.2 ) | ( 131.1 )",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  }
+ ]
+}

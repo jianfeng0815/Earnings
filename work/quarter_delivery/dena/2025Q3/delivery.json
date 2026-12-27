@@ -1,0 +1,28 @@
+{
+ "slug": "dena",
+ "quarter": "2025Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 21,
+  "batches": 2,
+  "source_chars": 65270,
+  "input_tokens": 45166,
+  "output_tokens": 99289,
+  "calls": 7,
+  "candidates": 5,
+  "facts": 6,
+  "facts_merged": 6,
+  "items": 5,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 0,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q3_earnings_DeNA_Financial_Results.txt",
+  "2025Q3_presentation_DeNA_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "ncsoft",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 15,
+  "batches": 2,
+  "source_chars": 55127,
+  "input_tokens": 35591,
+  "output_tokens": 154296,
+  "calls": 6,
+  "candidates": 39,
+  "facts": 34,
+  "facts_merged": 34,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 16,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_NCSOFT_Earnings_Release.txt",
+  "2025Q4_transcript_NCSOFT_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

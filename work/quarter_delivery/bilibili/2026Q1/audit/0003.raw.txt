@@ -1,0 +1,47 @@
+{
+  "verdicts": [
+    {
+      "text": "战略指引：长期运营：FGO、Azure Lane今年分别10周年和9周年，Sunmo将迎二周年。",
+      "ok": true,
+      "reason": "C.5 连续英文回答正文逐字支持 FGO/Azure Lane 的 10th/ninth anniversary this year 及 Sunmo second year anniversary very soon，数字和计划状态一致。"
+    },
+    {
+      "text": "战略指引：聚焦the three kingdom IP的SLG：已上线一款、管线两款，后续更多。",
+      "ok": true,
+      "reason": "C.5 连续整句支持 focused strategy 下 the SLG the three kingdom IP 已 launched one game、two in the pipeline、more coming up，范围与状态一致。"
+    },
+    {
+      "text": "业绩会问答：问王道天下贡献；答San Wang与San Mo面向不同SLG用户互补，故授权另一款Three Kingdom IP。",
+      "ok": true,
+      "reason": "C.4 问题正文有王道天下贡献提问；引文为 Juliette Yang 标题后的连续回答正文，San Wang/San Mo 差异化用户群、complement 和 That is the reason why after launching Sunmo, we choose to license another title in the Three Kingdom IP 的因果强度一致。"
+    },
+    {
+      "text": "业绩会问答：问三款外其他管线；答escaped from SOCOP正推进主机版本和移动版本。",
+      "ok": true,
+      "reason": "C.4 问题正文支持三款外其他管线；C.5 连续摘录含回答正文 As we continue to promote this game on the PC front, we are actively working on the console version and the mobile version.，escaped from SOCOP 产品名和进行状态一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.4",
+      "fact": "The end card / Three Kingdom Uncard 计划今年7月正式上线。",
+      "quote": "The end card soft launch performance is generally in line with the expectation.\n\n Billabilly\n\n We plan to officially launch this game in July this year."
+    },
+    {
+      "code": "C.4",
+      "fact": "Sanwang title（王道天下）3月底完成首轮 beta 测试，反馈积极，当前继续打磨，计划年内上线。",
+      "quote": "We already completed the first round of beta type testing at the end of March for Sanwang title and we saw very positive user feedback and we are currently continuing refine and polishing the title and listening closely to user feedback. and we are planning to launch this title within this year."
+    },
+    {
+      "code": "C.4/C.5",
+      "fact": "自研游戏 Lumi Master 今年5月初启动全球用户测试、反馈积极，目标今年 Q4 全球上线。",
+      "quote": "Next, I'll talk about our self-developed game, Lumi Master. For Lumi Master, it is also one of its kind, the very first title that combines tech-hatching with We started a global user testing in early May this year and we have received a very encouraging user feedback. and we are targeting a global launch for this title in Q4 this year."
+    },
+    {
+      "code": "C.5",
+      "fact": "escaped from SOCOP 今年销量超过 400 万份并再次破纪录。",
+      "quote": "escaped from SOCOP, which is Ability Self-Development title. This year, we broke another record by selling over 4 million copies of this game."
+    }
+  ],
+  "junk": []
+}

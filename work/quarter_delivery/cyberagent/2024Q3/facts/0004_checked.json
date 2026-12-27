@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "520,417",
+   "factor": 1,
+   "src": "C2",
+   "row": "総資産額",
+   "col": "第27期",
+   "quote": "総資産額       （百万円）       260,766       382,578       383,698       477,826       520,417",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "477,826",
+   "factor": 1,
+   "src": "C2",
+   "row": "総資産額",
+   "col": "第26期",
+   "quote": "総資産額       （百万円）       260,766       382,578       383,698       477,826       520,417",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "254,235",
+   "factor": 1,
+   "src": "C2",
+   "row": "純資産額",
+   "col": "第27期",
+   "quote": "純資産額       （百万円）       127,678       194,145       222,915       231,911       254,235",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "231,911",
+   "factor": 1,
+   "src": "C2",
+   "row": "純資産額",
+   "col": "第26期",
+   "quote": "純資産額       （百万円）       127,678       194,145       222,915       231,911       254,235",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "211,135",
+   "factor": 1,
+   "src": "C2",
+   "row": "現金及び現金同等物の期末残高",
+   "col": "第27期",
+   "quote": "（百万円）       102,368       184,082       168,035       201,780       211,135",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "201,780",
+   "factor": 1,
+   "src": "C2",
+   "row": "現金及び現金同等物の期末残高",
+   "col": "第26期",
+   "quote": "（百万円）       102,368       184,082       168,035       201,780       211,135",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "506,344,400",
+   "factor": 1e-06,
+   "src": "C3",
+   "row": "発行済株式総数",
+   "col": "第27期",
+   "quote": "発行済株式総数        （株）  126,426,600   505,706,400   505,924,000   506,191,200   506,344,400",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 3
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "506,191,200",
+   "factor": 1e-06,
+   "src": "C3",
+   "row": "発行済株式総数",
+   "col": "第26期",
+   "quote": "発行済株式総数        （株）  126,426,600   505,706,400   505,924,000   506,191,200   506,344,400",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 3
+  }
+ ]
+}

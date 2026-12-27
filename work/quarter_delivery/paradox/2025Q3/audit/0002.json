@@ -1,0 +1,41 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：Q4计划2款new base game、1个《Surviving Mars》remaster、7 DLC、4 ports、7 content creator packs",
+   "ok": true,
+   "reason": "引文为B.1连续完整句，逐字含Q4、two new base game releases、Surviving Mars及7/4/7数量；计划状态由preparing for Q4支持。"
+  },
+  {
+   "text": "战略指引：Q4计划约16 or 17 releases；Europa Universalis 5最大，随后Surviving Mars Remastered",
+   "ok": false,
+   "reason": "第二条basis在逗号处截断，未覆盖整句；16 or 17 releases与Q4计划的关系需依赖未引全上下文，不能满足逐字/整句核验。"
+  },
+  {
+   "text": "业绩会问答：问Victoria 3成功是否长期；管理层答Charters of Commerce是milestone，Q3内容获认可、活跃高",
+   "ok": false,
+   "reason": "B.3 basis从问题残句effect...开始，未覆盖完整问句及longer-lasting，答者/回答归属也不在引文内；不满足问答与整句引文要求。"
+  },
+  {
+   "text": "分析：去年Q3 Crusader Kings III的Roads to Power大版本今年缺席，亦解释收入略降",
+   "ok": true,
+   "reason": "引文为B.1连续完整两句，明确big release on Crusader Kings III, Roads to Power今年没有，并以That also explains why...支持收入略降因果；Q3范围见同段上下文。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "this year's Q3发布了Age of Wonders 4的expansion，并带动收入和royalty costs。",
+   "quote": "The main change difference is that we released an expansion on Age of Wonders 4 this year's Q3, which added to the revenues, and therefore it also added to the royalty costs."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：Q4计划约16 or 17 releases；Europa Universalis 5最大，随后Surviving Mars Remastered",
+   "reason": "现有basis引文截断未覆盖整句，Q4计划约16 or 17 releases需拼接/推断，不应以该行进表。"
+  },
+  {
+   "text": "业绩会问答：问Victoria 3成功是否长期；管理层答Charters of Commerce是milestone，Q3内容获认可、活跃高",
+   "reason": "问题引文为跨块残句，未覆盖完整问句、longer-lasting与答者归属；现有basis不合格，不应以该行进表。"
+  }
+ ]
+}

@@ -68,9 +68,10 @@ for ws in wb.worksheets[1:]:
         # percent-unit facts must be in 0..100 scale; a ratio such as 流动比率
         # 348.7% is legitimately above 100 (it is a ratio, not a share).
         # 官方财报直接披露的同比增长率（如 Remedy "Change in revenue, % 226.0%"）
-        # 也可以超过 100%；这里的 ±100 只用来抓小数/百分数换算错位。
+        # 以及营业利润率（如 "Operating profit, % of revenue -135.1%"）都
+        # 可以超过 ±100%；这里的 ±100 只用来抓小数/百分数换算错位。
         if (unit == "%" and kind not in ("同比", "比率") and
-                not re.search(r"比率|ratio|覆盖率|同比|增长|变动", label)):
+                not re.search(r"比率|ratio|率|覆盖率|同比|增长|变动|margin|% of", label, re.I)):
             for c in row[3:]:
                 if isinstance(c.value, (int, float)) and not (-100 <= c.value <= 100):
                     out.append(f"ERR {ws.title}!{c.coordinate} {label} 百分比数值 {c.value} 超出 ±100")

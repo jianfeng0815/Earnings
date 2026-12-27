@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "30.6",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Net income",
+   "col": "2025",
+   "quote": "Net income | 30.6 | 53.0"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "53.0",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Net income",
+   "col": "2024",
+   "quote": "Net income | 30.6 | 53.0"
+  },
+  {
+   "m": "impairment",
+   "period": "prior",
+   "raw": "7.0",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Impairment charges",
+   "col": "2024",
+   "quote": "Impairment charges | — | 7.0"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "current",
+   "raw": "6.9",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Change in contingent consideration",
+   "col": "2025",
+   "quote": "Change in contingent consideration | 6.9 | 2.8"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "prior",
+   "raw": "2.8",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Change in contingent consideration",
+   "col": "2024",
+   "quote": "Change in contingent consideration | 6.9 | 2.8"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "2,385.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,385.7 | 2,405.0 | 2,388.5"
+  },
+  {
+   "m": "contingent_consid_cur",
+   "period": "current",
+   "raw": "26.5",
+   "factor": 1,
+   "src": "A8",
+   "row": "Contingent consideration",
+   "col": "March 31, 2025",
+   "quote": "Contingent consideration | 26.5 | 25.0"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Cities: Skylines 在无新内容下取得发售以来最佳销售季度",
+   "ok": true,
+   "reason": "引文为 B.1 连续整句，产品名、best sales quarter since release 与 without releasing any new content 均逐字对应。"
+  },
+  {
+   "text": "产品数据：Stellaris: Nomads 已发布；Stellaris 去年也有大型发布，今年收入多但去年更多",
+   "ok": true,
+   "reason": "引文为 B.1 连续两句，发布、去年 big release、今年收入与去年更多的比较均逐字支持。"
+  },
+  {
+   "text": "分析：Cities: Skylines 无新内容仍最佳销售季度，与Cities: Skylines I玩家逐步购入Cities: Skylines II有关",
+   "ok": false,
+   "reason": "第二引文是跨插话后的接续片段，未覆盖完整整句；两条引文拼接出的因果对象与原文 has to do with 的解释对象不一致，属与引文不一致的因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "本季共发布九个内容、覆盖七个 franchise，唯一排除的是 Cities: Skylines。",
+   "quote": "We release nine pieces of content for seven of our franchises. The only exclusion is \"Cities: Skylines.\""
+  },
+  {
+   "code": "B.1",
+   "fact": "Cities: Skylines II 自 Iceflake Studios 于 New Year's 接手后呈 very positive trend。",
+   "quote": "However, we see a very positive trend for \"Cities: Skylines II\" since Iceflake Studios took over by New Year's."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 Crusader Kings III 与 Stellaris 推出新 expansion passes；Hearts of Iron IV 与 Age of Wonders 4 到旧 expansion passes 末期并将开启新 expansion passes。",
+   "quote": "Crusader Kings III\" and \"Stellaris\" launched new expansion passes, and \"Hearts of Iron IV\" and \"Age of Wonders 4\" were both at the end of their expansion passes. They're going to recharge, as we say now, and starting over with new expansion passes."
+  },
+  {
+   "code": "B.1",
+   "fact": "Hearts of Iron IV: Peace for Our Time 在 Q2 发布且由 modding team 制作，作为用户生成内容案例。",
+   "quote": "What is worth mentioning on the product side for Hearts of Iron is that Hearts of Iron IV: Peace for Our Time that was released in Q2 is also made with one of our modding teams, which also emphasizes our push for more user-generated content."
+  },
+  {
+   "code": "B.1",
+   "fact": "Hearts of Iron IV 本季有两个 releases。",
+   "quote": "Yeah, you're right. We had two releases on Hearts of Iron IV in the quarter."
+  },
+  {
+   "code": "B.1",
+   "fact": "Crusader Kings III 本季较小发布 Songs of the Realm 被管理层明确为 smaller release。",
+   "quote": "Crusader Kings III released as Fred mentioned, a smaller release. Last year we had a massive release on CK3. Therefore the revenues on Crusader Kings III is down if you just compare quarterly.\n\n### Fred Wester (CEO, Paradox Interactive)\n\nLast year was Khans of the Steppe which was the major in that one. I don't remember what was the name of the release this year. It was smaller.\n\n### Alex Bricca (CFO, Paradox Interactive)\n\nSongs of the Realm.\n\n### Fred Wester (CEO, Paradox Interactive)\n\nSongs of the Realm. Yeah. It was a smaller release."
+  },
+  {
+   "code": "B.1",
+   "fact": "Age of Wonders 4 与 Victoria 3 在本年 Q2 均有 releases。",
+   "quote": "Age of Wonders 4,\" \"Victoria 3\" had releases this year's Q2, but they had releases last year's Q2 as well. Not much movement there."
+  },
+  {
+   "code": "B.1",
+   "fact": "Vampire: The Masquerade – Bloodlines 2 / Bloodlines 2 本季发布两部最终 DLC，时间在 April 和 June。",
+   "quote": "Vampire: The Masquerade – Bloodlines 2 had some revenues in Q2 this year. As you mentioned, Fred, we released the two final DLCs for Bloodlines 2 in the quarter. I think it was April and June, right?"
+  },
+  {
+   "code": "B.3",
+   "fact": "Prison Architect 2 在本季问答中有具体更新：Fred 前一天试玩，新 planning mode 支持透明规划并在有资金后 push play，状态 getting there，fall 将出 news。",
+   "quote": "Let's start with Prison Architect 2. I played some Prison Architect 2 yesterday. The new planning mode is absolutely brilliant. You can build plans that are transparent, then you can say push play when you have the money in the bank. It's really good. It's getting there. We're going to come out with news during fall. That was Prison Architect 2."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Cities: Skylines 无新内容仍最佳销售季度，与Cities: Skylines I玩家逐步购入Cities: Skylines II有关",
+   "reason": "因果来自跨引文拼接；第二引文未覆盖完整整句，且原文解释的是 Cities 无 release 仍 huge revenue/sales climbing，并非逐字把 best sales quarter since release 与 CS I 玩家购入 CS II 直接相连。"
+  }
+ ]
+}

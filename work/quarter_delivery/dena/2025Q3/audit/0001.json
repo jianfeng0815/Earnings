@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：扑克主题新作《EDGE POKER》计划实装利用AI的功能，助用户安全愉快提升技能。",
+   "ok": true,
+   "reason": "B4 Q15/A15 连续摘录覆盖完整问句及关键答句；EDGE POKER、poker theme、We plan to implement features that utilize AI 与 allowing users...均逐字支持，计划状态和答者一致。"
+  },
+  {
+   "text": "战略指引：问上半年进度高于全年指引后的下半年展望；答《Pokémon Trading Card Game Pocket》按区间上限假设表现良好、截至目前暂无下行因素。",
+   "ok": true,
+   "reason": "B2 Q7/A7 引文连续覆盖完整问句及回答前两句；产品名、upper end of its range、up to this point 以及 we believe / have not seen 的答者限定一致。"
+  },
+  {
+   "text": "业绩会问答：问《Pokémon Trading Card Game Pocket》上线一周年及更新后KPI变化与预期；答不便披露细节、第三季度开局稳健，继续叠加更新和促销。",
+   "ok": false,
+   "reason": "B1 Q1 basis 漏掉“Could you tell us about”，使“the changes...”不是完整句且未连续覆盖整句；按引文覆盖要求不确定即 false。"
+  },
+  {
+   "text": "业绩会问答：问《Fire Emblem Shadows》概况；答为Fire Emblem系列衍生智能设备游戏，含角色扮演和社会推理新战斗，最近刚上线并将认真运营。",
+   "ok": true,
+   "reason": "B1 Q2/A2 引文连续覆盖完整 Q/A；spin-off、smart device game、role-playing and social deduction、recently launched、intend to operate 均逐字支持，发生/计划状态一致。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "业绩会问答：问《Pokémon Trading Card Game Pocket》上线一周年及更新后KPI变化与预期；答不便披露细节、第三季度开局稳健，继续叠加更新和促销。",
+   "reason": "B1 的问句引文漏掉“Could you tell us about”，未连续覆盖完整句；作为已核验要点不合格，应删除或重补完整引文后再入表。"
+  }
+ ]
+}

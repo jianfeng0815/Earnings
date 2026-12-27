@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《Metaphor: ReFantazio》与《SONIC X SHADOW GENERATIONS》首日超100万后的初始预测及展望；答两作优于初步预测",
+   "ok": false,
+   "reason": "A引文在逗号处截断，未覆盖完整回答句；完整A还包括“aiming to achieve the forecast without fail”及Sonic movie协同展望，且“优于”不是原文逐字表述。"
+  },
+  {
+   "text": "业绩会问答：问HYENAS于FY2024/3停研原因；答基于定量信息，新IP、欧洲工作室线上开发运营经验不足、通胀下成本结构恶化",
+   "ok": true,
+   "reason": "C.1有Q/A正文，HYENAS、FY2024/3、定量信息及三项challenges均连续逐字出现；引文覆盖完整句，因果强度未夸大。"
+  },
+  {
+   "text": "分析：《Metaphor: ReFantazio》首发强劲亦因SEGA发行力，实现多平台同步全球发行",
+   "ok": true,
+   "reason": "引文为完整连续句，逐字支持Metaphor: ReFantazio、impressive launch、SEGA’s publishing power及simultaneous global release across multiple platforms；无不一致数字或因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Q2重复销售稳健的具体游戏说明：Unicorn Overlord与Persona 5: Royal (Remaster)自Q1后Q2继续畅销，Total War系列复苏；强化数字发行、重组产品线与提价策略推动整体重复销售。",
+   "quote": "Q:  What is the reason for the steady repeat sales in Q2?\nA:  Unicorn Overlord and Persona 5: Royal (Remaster), which also performed well in Q1, continued to\n    be sold well, and the Total War series saw a recovery. In addition, we are strengthening our digital\n     distribution, and our strategic efforts to reorganize the lineup and enhance pricing are boosting\n     overall repeat sales."
+  },
+  {
+   "code": "C.1",
+   "fact": "Total War: WARHAMMER III追加DLC获正面反馈；主游戏改进带来销售表现超预期。",
+   "quote": "In the Total War series, the\n     introduction of additional DLC to Total War: WARHAMMER III, supported by enhanced dialogue\n     with the user community, has received positive feedback. Furthermore, improvements to the main\n   game are showing promising results, with sales performance surpassing expectations."
+  },
+  {
+   "code": "C.2",
+   "fact": "本季问答中的具名机台说明：P IKUSA no KO Legend of Oda Nobunaga虽有吸引规格，但未搭载lucky trigger导致柏青哥厅难以接受、销售受损；管理层称市场状况与产品线均影响弱订单。",
+   "quote": "A: We believe that both market conditions and our product lineup are affecting. While pachinko\n       utilization has been trending weak, we think the pachinko hall operators are cautious about\n     purchasing pachinko machines. Under such circumstances, for example, we thought the title like P\n    IKUSA no KO Legend of Oda Nobunaga, equipped attractive specs, but the fact that it does not\n     equip a lucky trigger made it difficult for them to accept and sales were suffered."
+  }
+ ],
+ "junk": []
+}

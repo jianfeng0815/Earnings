@@ -1,0 +1,28 @@
+{
+ "slug": "gungho",
+ "quarter": "2025Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 32,
+  "batches": 2,
+  "source_chars": 54084,
+  "input_tokens": 39635,
+  "output_tokens": 224129,
+  "calls": 7,
+  "candidates": 26,
+  "facts": 15,
+  "facts_merged": 15,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 13,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q2_earnings_GungHo_Financial_Results.txt",
+  "2025Q2_presentation_GungHo_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

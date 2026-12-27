@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "pipeline_titles",
+   "period": "current",
+   "raw": "5",
+   "factor": 1,
+   "src": "B8",
+   "row": "New Pipelines of Global Titles",
+   "col": "",
+   "quote": "New Pipelines of    5"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "16.6",
+   "factor": 100,
+   "src": "B21",
+   "row": "Operating Profit",
+   "col": "4Q",
+   "quote": "16.6"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "62.6",
+   "factor": 100,
+   "src": "B21",
+   "row": "Operating Profit",
+   "col": "4Q",
+   "quote": "62.6"
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "current",
+   "raw": "13,437",
+   "factor": 1,
+   "src": "B22",
+   "row": "Excluding Gravity",
+   "col": "4Q",
+   "quote": "13,437"
+  },
+  {
+   "m": "rev_gravity",
+   "period": "current",
+   "raw": "9,243",
+   "factor": 1,
+   "src": "B22",
+   "row": "Gravity",
+   "col": "4Q",
+   "quote": "9,243"
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "prior",
+   "raw": "12,909",
+   "factor": 1,
+   "src": "B22",
+   "row": "Excluding Gravity",
+   "col": "4Q",
+   "quote": "12,909"
+  },
+  {
+   "m": "rev_gravity",
+   "period": "prior",
+   "raw": "12,827",
+   "factor": 1,
+   "src": "B22",
+   "row": "Gravity",
+   "col": "4Q",
+   "quote": "12,827"
+  }
+ ]
+}

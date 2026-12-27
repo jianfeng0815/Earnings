@@ -1,0 +1,44 @@
+UNIT cmge 2025Q4 files 2 blocks 307 chars 399172 batches 13
+READ cmge 2025Q4 (2, 1, 1)
+READ cmge 2025Q4 (3, 0, 0)
+READ cmge 2025Q4 (4, 0, 0)
+READ cmge 2025Q4 (5, 0, 0)
+READ cmge 2025Q4 (1, 6, 5)
+READ cmge 2025Q4 (6, 0, 0)
+READ cmge 2025Q4 (7, 0, 0)
+READ cmge 2025Q4 (9, 0, 0)
+READ cmge 2025Q4 (8, 0, 0)
+READ cmge 2025Q4 (0, 56, 21)
+READ cmge 2025Q4 (11, 2, 2)
+READ cmge 2025Q4 (12, 0, 0)
+READ cmge 2025Q4 (10, 58, 57)
+ASSEMBLE cmge 2025Q4 candidates 86 items 8
+AUDIT cmge 2025Q4 (2, 0, 0)
+AUDIT cmge 2025Q4 (3, 0, 0)
+AUDIT cmge 2025Q4 (4, 0, 0)
+AUDIT cmge 2025Q4 (5, 0, 0)
+AUDIT cmge 2025Q4 (6, 0, 0)
+AUDIT cmge 2025Q4 (7, 0, 0)
+AUDIT cmge 2025Q4 (1, 0, 5)
+AUDIT cmge 2025Q4 (9, 0, 0)
+AUDIT cmge 2025Q4 (8, 0, 0)
+AUDIT cmge 2025Q4 (11, 0, 0)
+AUDIT cmge 2025Q4 (12, 0, 0)
+AUDIT cmge 2025Q4 (0, 2, 24)
+AUDIT cmge 2025Q4 (10, 8, 12)
+VERIFY cmge 2025Q4 pass False errors 13 stats {'blocks': 307, 'batches': 13, 'source_chars': 403910, 'input_tokens': 405867, 'output_tokens': 285021, 'calls': 27, 'candidates': 86, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 21, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 29}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 8 批缺 facts 答案
+  ERR 覆盖: 第 9 批缺 facts 答案
+  ERR 覆盖: 第 10 批缺 facts 答案
+  ERR 覆盖: 第 11 批缺 facts 答案
+  ERR 覆盖: 第 12 批缺 facts 答案
+
+=== STDERR ===

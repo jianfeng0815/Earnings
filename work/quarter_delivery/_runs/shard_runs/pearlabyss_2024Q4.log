@@ -1,0 +1,14 @@
+UNIT pearlabyss 2024Q4 files 3 blocks 23 chars 53869 batches 2
+READ pearlabyss 2024Q4 (1, 32, 32)
+READ pearlabyss 2024Q4 (0, 27, 27)
+FACTS pearlabyss 2024Q4 (1, 0, 0)
+FACTS pearlabyss 2024Q4 (0, 32, 31)
+ASSEMBLE pearlabyss 2024Q4 candidates 59 items 8
+AUDIT pearlabyss 2024Q4 (0, 1, 13)
+AUDIT pearlabyss 2024Q4 (1, 8, 9)
+VERIFY pearlabyss 2024Q4 pass False errors 3 stats {'blocks': 23, 'batches': 2, 'source_chars': 54167, 'input_tokens': 46119, 'output_tokens': 205444, 'calls': 7, 'candidates': 59, 'facts': 31, 'facts_merged': 31, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 22, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 2}
+  ERR 要点#4: no game-business anchor
+  ERR 复核发现未进表的重点: EVE Frontier 的 ‘Founder Access Pack’ launch (A4)
+  ERR 复核发现未进表的重点: 业绩会问答称Crimson Desert上线后将尽可能投入开发人力以加快DokeV发行；PLAN 8展示有所延后，并将陆 (B9)
+
+=== STDERR ===

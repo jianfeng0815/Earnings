@@ -1,0 +1,77 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：MapleStoryWorlds欧洲扩张1月开始，东南亚上线定于今年",
+   "ok": false,
+   "reason": "首条引文只截到同位语、未覆盖整句；两条引文也未连续覆盖含MapleStoryWorlds的整句，证据不合格。"
+  },
+  {
+   "text": "战略指引：Korea Maplestory 12月大型Winter Update，Q1销售预计同比增超30%",
+   "ok": false,
+   "reason": "两条引文是同一句首尾片段，漏掉improvements in player numbers...，未连续摘录覆盖整句；证据不合格。"
+  },
+  {
+   "text": "分析：该Q1销售增势源于Winter Update改善玩家数与满意度",
+   "ok": false,
+   "reason": "引文虽可拼成整句，但原文只说更新delivered improvements、driving Q4 sales above expectations and providing momentum into Q1，未说Q1增势源于改善玩家数与满意度，因果对象/强度不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A3",
+   "fact": "Global MapleStory 同比增长24%，现占MapleStory franchise收入35%。",
+   "quote": "However, Global MapleStory grew 24% and now represents 35% of franchise revenue."
+  },
+  {
+   "code": "A3",
+   "fact": "MapleStoryWorlds Q4结果超预期，受韩国内容好评驱动，并在北美和南美 soft launch。",
+   "quote": "MapleStoryWorlds, a new experience designed to grow the franchise, delivered better-than-expected results in Q4 driven by well-received content in Korea, and with a soft launch in North and South America."
+  },
+  {
+   "code": "B6",
+   "fact": "Korea MapleStory 的12月 Winter update 带来玩家数和满意度强改善，其中NPS环比提升6点，并推动Q4销售超预期。",
+   "quote": "The large Winter update in December delivered a strong improvement in player numbers and satisfaction (NPS up six points Q/Q), which drove Q4 sales above expectations"
+  },
+  {
+   "code": "A2",
+   "fact": "PC Dungeon&Fighter 中国Q1 New Year Update开局慢但游戏内经济更平衡、DAU接近去年；Q1收入预计同比下降；韩国近同步更新使DAU立即改善，Q1销售可能同比增长。",
+   "quote": "PC Dungeon&Fighter: In China, Q4 revenue fell below our outlook as an IP collaboration packaged-item sales in December did not meet our expectations . The large-scale Q1 New Year Update started slow but is showing improvements including greater balance to in-game economy and an increase in daily active users which are now close to the levels seen last year. Although Q1 revenue is expected to decline year over year, we anticipate the recovery will continue throughout the year. In Korea – which received the same update nearly simultaneously – we saw immediate improvement in daily active users, resulting in the likelihood of year-over-year sales growth in Q1."
+  },
+  {
+   "code": "A2",
+   "fact": "Dungeon&Fighter Mobile：中国Q4 level-cap increase有效稳定DAU；1月 New Year Update吸引玩家缓慢；因此Q1收入低于预期。",
+   "quote": "Dungeon&Fighter Mobile: Our analysis shows that the Q4 level-cap increase in China effectively stabilized daily active users, but the subsequent New Year Update in January has been slow to attract players. As a result, we expect lower-than-anticipated revenue in Q1."
+  },
+  {
+   "code": "A2",
+   "fact": "Dungeon&Fighter Franchise：Nexon与Tencent达成共同开发协议，Tencent为中国市场提供额外产能用于hyperlocalization、新体验及趋势适配。",
+   "quote": "To accelerate franchise growth, Nexon has reached a co-development agreement with Tencent which has been in discussion for some time. Under the agreement, Tencent will provide additional production capacity for hyperlocalization, creating new experiences, and adapting the game to meet evolving trends – strategies aimed at attracting a wide range of players in China’s large game market."
+  },
+  {
+   "code": "A2",
+   "fact": "TheFirstBerserker:Khazan定档3月28日发布，面向全球受众引入Dungeon&Fighter franchise。",
+   "quote": "TheFirstBerserker:Khazan– a new game which will introduce the Dungeon&Fighter franchise to a global audience – is scheduled for release on March 28."
+  },
+  {
+   "code": "A3",
+   "fact": "MABINOGI MOBILE韩国3月27日上线，预注册现已开放。",
+   "quote": "Pre-registration for MABINOGI MOBILE is now open ahead of the March 27 release in Korea."
+  },
+  {
+   "code": "A3",
+   "fact": "TheFirstDescendant：12月Season 2 Update提升留存，Season 2第二集定档3月；Q4收入低于预期因缺少新内容导致流量下滑。",
+   "quote": "TheFirstDescendant: Q4 revenue was below our expectations due to a decline in traffic attributable to lack of fresh content. However, the Season 2 Update released in December has improved retention, which creates a good foundation for the second episode of Season 2 scheduled in March."
+  },
+  {
+   "code": "A3",
+   "fact": "THEFINALS：Q4结果在预期范围、留存稳定；Q1预计收入同比下降，因与Q1 2024的艰难同比比较，该季度紧随12月上线。",
+   "quote": "THEFINALS: Q4 results came within the expected range with stable retention. In Q1, we expect a year-over-year revenue decline due to a tough comparison with Q1 2024, which followed the December launch."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：该Q1销售增势源于Winter Update改善玩家数与满意度",
+   "reason": "分析型因果推断，与引文因果不一致，且不是具名产品+日期/数字/事件的产品事实，不该进表。"
+  }
+ ]
+}

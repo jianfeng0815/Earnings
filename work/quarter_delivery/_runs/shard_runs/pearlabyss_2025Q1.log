@@ -1,0 +1,12 @@
+UNIT pearlabyss 2025Q1 files 3 blocks 22 chars 50062 batches 2
+READ pearlabyss 2025Q1 (0, 25, 24)
+READ pearlabyss 2025Q1 (1, 22, 22)
+FACTS pearlabyss 2025Q1 (0, 29, 29)
+ASSEMBLE pearlabyss 2025Q1 candidates 46 items 0
+AUDIT pearlabyss 2025Q1 (1, 0, 12)
+AUDIT pearlabyss 2025Q1 (0, 0, 14)
+VERIFY pearlabyss 2025Q1 pass False errors 2 stats {'blocks': 22, 'batches': 2, 'source_chars': 50345, 'input_tokens': 39369, 'output_tokens': 179400, 'calls': 6, 'candidates': 46, 'facts': 29, 'facts_merged': 29, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+
+=== STDERR ===

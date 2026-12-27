@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问剔除《Kingdom Come Deliverance》后PC console利润率，CEO答仅剩少量盈利；其他新作贡献为负",
+   "ok": true,
+   "reason": "D.4 两段引文均为连续完整摘录；Kingdom Come Deliverance、a bit of profitability、negative profit contribution on adjusted EBIT 和 CEO 答者均逐字支持，未额外强化因果或数字。"
+  },
+  {
+   "text": "业绩会问答：问是否整体下调预期或少数游戏，CEO答对Killing Floor 3等因反馈更谨慎",
+   "ok": false,
+   "reason": "引文从长问句半途截取且未覆盖完整原句；因反馈更谨慎较 considering the feedback 有因果强化，逐字/整句核验不满足。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.4",
+   "fact": "本季问答中，原文举例称 Hyper Light Breaker 成本很高但 generating almost nothing，是若干类似作品之一。",
+   "quote": "You know, it's quite painful to have a title like Hyper Light Breaker that cost a lot of money generating almost nothing and a number of others."
+  },
+  {
+   "code": "D.5",
+   "fact": "本季问答中，CEO称 Blocksberg 当前仍盈利，已围绕该作组建团队并试图扭转表现；不愿披露百分比，并称相对 CoffeeStain 大作较小。",
+   "quote": "**Lars Vingefors** (Chief Executive Officer (CEO), Embracer Group):\nNow, obviously, Blocksberg had had its peak during the pandemic. The title is still obviously profitable. We built a team around it and we try to turn the tide on the performance. It's a competitive environment on Roblox, and I think now we have a really good team and I have a good plan. I don't want to share a percentage. I wouldn't say it's minor, but it's minor if you compare to the big titles within CoffeeStain."
+  },
+  {
+   "code": "D.6",
+   "fact": "本季问答称第二季度已宣布 Killing Floor、Metal Eden、Deep Rock Galactic, Rogue's Core；CEO补充 Killing Floor 3 有 significant compulsion value 且落在第二季度。",
+   "quote": "**Rasmus Engberg** (Analyst at Kepler Chevrolet):\nYeah, a little bit the same question. When I look at what you've already announced in the second quarter, Killing Floor, Metal Eden, Deep Rock Galactic, Rogue's Core, wouldn't you say that that is already a significant step up from Q1 or am I missing something?\n\n**Lars Vingefors** (Chief Executive Officer (CEO), Embracer Group):\nNo, but obviously I was thinking outside the AAA, you know, Killing Floor 3 has a significant compulsion value. So that is actually obviously hitting the second quarter."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问是否整体下调预期或少数游戏，CEO答对Killing Floor 3等因反馈更谨慎",
+   "reason": "basis 不是完整连续整句摘录，仅截取问题末半句且含 a great question um；按逐字核验和整句覆盖要求应删除。"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+UNIT cyberagent 2025Q3 files 5 blocks 201 chars 475931 batches 15
+READ cyberagent 2025Q3 (0, 0, 0)
+READ cyberagent 2025Q3 (1, 0, 0)
+READ cyberagent 2025Q3 (2, 0, 0)
+READ cyberagent 2025Q3 (4, 0, 0)
+READ cyberagent 2025Q3 (3, 0, 0)
+READ cyberagent 2025Q3 (7, 0, 0)
+READ cyberagent 2025Q3 (5, 0, 0)
+READ cyberagent 2025Q3 (6, 0, 0)
+READ cyberagent 2025Q3 (9, 0, 0)
+READ cyberagent 2025Q3 (8, 0, 0)
+READ cyberagent 2025Q3 (10, 0, 0)
+READ cyberagent 2025Q3 (11, 0, 0)
+READ cyberagent 2025Q3 (14, 1, 1)
+READ cyberagent 2025Q3 (13, 8, 8)
+READ cyberagent 2025Q3 (12, 5, 4)
+FACTS cyberagent 2025Q3 (0, 20, 20)
+FACTS cyberagent 2025Q3 (2, 8, 8)
+FACTS cyberagent 2025Q3 (1, 6, 6)
+FACTS cyberagent 2025Q3 (4, 1, 1)
+FACTS cyberagent 2025Q3 (5, 8, 8)
+FACTS cyberagent 2025Q3 (3, 4, 4)
+FACTS cyberagent 2025Q3 (6, 12, 12)
+FACTS cyberagent 2025Q3 (7, 6, 6)
+FACTS cyberagent 2025Q3 (8, 0, 0)
+FACTS cyberagent 2025Q3 (9, 8, 8)
+FACTS_ERR cyberagent 2025Q3 10 AssertionError {'model': 'hy4-ioa', 'response_id': 'f9a602a1a55e401cae2791a94ed01cf7', 'status': 'end_turn', 'elapsed_s': 142.15, 'usage': {'input_tokens': 13417, 'output_tokens': 23170, 'cache_read_input_tokens': 6
+FACTS cyberagent 2025Q3 (11, 18, 18)
+FACTS cyberagent 2025Q3 (12, 3, 3)
+FACTS cyberagent 2025Q3 (13, 34, 34)
+FACTS cyberagent 2025Q3 (14, 16, 16)
+FACTS_DEFER cyberagent 2025Q3 batches [10] elapsed 741
+UNIT_DEFER cyberagent 2025Q3 facts 1
+
+=== STDERR ===

@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Alan Wake 2》Night Springs expansion 于2024年6月8日发布",
+   "ok": false,
+   "reason": "D.1 引文截断非整句，本批原文块没有“June 8, 2024”的连续整句支持；A5 非本批原文块，日期与整句覆盖不能核验。"
+  },
+  {
+   "text": "产品数据：《Alan Wake 2》销售已收回大部分开发及营销费用，超过50%-80%区间",
+   "ok": true,
+   "reason": "D.1 引文连续覆盖完整句，逐字支持 Alan Wake 2、most development/marketing expenses、50%-80% 与 now recouped more than that。"
+  },
+  {
+   "text": "战略指引：《Condor》《Control 2》不再走partner-publishes-it传统模式，谈判仍进行，年底分享游戏发行策略",
+   "ok": true,
+   "reason": "D.2 引文连续覆盖完整句，逐字支持 Condor/Control 2、传统 partner-publishes-it 模式变化、negotiations ongoing 及 towards the end of the year 分享 strategy 信息。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "《Alan Wake 2》Q2 宣布 Physical Deluxe Edition 10月推出、Collector's Edition 12月发货，两版本预购立即开始",
+   "quote": "We also announced in Quarter Two that the Physical Deluxe Edition of Alan Wake 2 is coming out in October, and Collector's Edition is shipping in December. Pre-orders for both of these editions have started right away."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Alan Wake 2》第二个扩展 The Lake House 当前正在开发",
+   "quote": "As said, in Alan Wake 2, we launched Night Springs expansion and are now developing the second expansion, the Lake House."
+  },
+  {
+   "code": "D.1",
+   "fact": "Codename Condor 本季进入 full production，Q2 开发团队制作多个地图和不同任务类型并增加 play testing",
+   "quote": "Codename Condor is in full production. This is the last big leg of the development. In Quarter Two specifically, the development team has worked on multiple maps and different mission types, with also growing amount of play testing."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Control 2》第二季度进入 production readiness stage",
+   "quote": "Control 2 progressed to the production readiness stage during the second quarter."
+  },
+  {
+   "code": "D.1",
+   "fact": "Max Payne 1 and 2 Remake 从 production readiness 进入 full production stage，并推进 early functional state",
+   "quote": "Max Payne 1 and 2 Remake also progressed to next development phase from production readiness to the full production stage. The development team has been working towards developing the game to an early functional state from beginning to end."
+  },
+  {
+   "code": "D.1",
+   "fact": "Codename Kestrel 于5月取消，相关开发者转入其他 game projects",
+   "quote": "What you can all see is missing from this slide in comparison to our previous presentations is Codename Kestrel. In May, we canceled that project. This gave more focus and synergies to our game portfolio and overall operations. We also got experienced additional developers from Kestrel to help with our other game projects."
+  },
+  {
+   "code": "D.2",
+   "fact": "《Alan Wake 2》截至本季尚未完成 recoup，因此尚未为 Remedy 产生 royalties",
+   "quote": "Alan Wake 2 hasn't yet filled its recoup, and thus it doesn't yet generate royalties to us."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季问答中，《Alan Wake 2》未披露销售数字更新；Remedy 与 Epic Games 继续提升销售和推广、游戏持续销售，并刚开始引入新的更大更新",
+   "quote": "... Related to Alan Wake 2 sales numbers, why did you not disclose an update? Are you satisfied with the current sales development?\n\n### Tero Virtala (CEO, Remedy Entertainment)\n\nDisclosing the sales numbers is always a discussion between us and our publishing partner that what's the, in a way, right time, and when do we publish the exact numbers. We decided now to go on with this model. What we have been doing with, as I mentioned, with our publishing partner, Epic Games, we have continued to boost the sales and promote the games, and the game has continued to sell. We have also been all the time preparing for the end of the year, which always in AAA games, is by far the biggest sales phase of the year. We have been now... We just started to introduce, in a way, the new bigger updates for the game."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Alan Wake 2》Night Springs expansion 于2024年6月8日发布",
+   "reason": "D.1 引文不是整句且未给出 2024年6月8日，A5 不在本批原文块；按本批核验证据不足，日期和引文覆盖不满足，应删。"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "bandai",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 46,
+  "batches": 2,
+  "source_chars": 65974,
+  "input_tokens": 82582,
+  "output_tokens": 155687,
+  "calls": 7,
+  "candidates": 4,
+  "facts": 67,
+  "facts_merged": 67,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 2,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_Bandai Namco_Bandai_Namco_bandai_Tanshin.txt",
+  "2026Q2_presentation_Bandai Namco_Presentation.txt",
+  "2026Q2_presentation_Bandai Namco_Presentation_2.txt",
+  "2026Q2_transcript_Bandai Namco_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

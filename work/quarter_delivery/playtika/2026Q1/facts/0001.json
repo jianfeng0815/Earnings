@@ -1,0 +1,54 @@
+{
+ "facts": [
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "(57.5)",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Net income (loss)",
+   "col": "2026",
+   "quote": "Net income (loss) | ( 57.5 ) | 30.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "30.6",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Net income (loss)",
+   "col": "2025",
+   "quote": "Net income (loss) | ( 57.5 ) | 30.6"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "current",
+   "raw": "95.0",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Change in contingent consideration",
+   "col": "2026",
+   "quote": "Change in contingent consideration | 95.0 | 6.9"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "prior",
+   "raw": "6.9",
+   "factor": 1,
+   "src": "A7.1",
+   "row": "Change in contingent consideration",
+   "col": "2025",
+   "quote": "Change in contingent consideration | 95.0 | 6.9"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "2,375.4",
+   "factor": 1,
+   "src": "A8.1",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,375.4 | 2,386.0 | 2,378.0"
+  }
+ ]
+}

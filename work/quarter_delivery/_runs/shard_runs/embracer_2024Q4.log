@@ -1,0 +1,49 @@
+UNIT embracer 2024Q4 files 3 blocks 87 chars 388360 batches 12
+READ embracer 2024Q4 (2, 0, 0)
+READ embracer 2024Q4 (3, 0, 0)
+READ embracer 2024Q4 (4, 0, 0)
+READ embracer 2024Q4 (5, 0, 0)
+READ embracer 2024Q4 (6, 0, 0)
+READ embracer 2024Q4 (7, 1, 1)
+READ embracer 2024Q4 (1, 61, 61)
+READ embracer 2024Q4 (9, 0, 0)
+READ embracer 2024Q4 (0, 30, 23)
+READ embracer 2024Q4 (8, 7, 7)
+READ embracer 2024Q4 (10, 19, 19)
+READ embracer 2024Q4 (11, 20, 20)
+FACTS embracer 2024Q4 (2, 0, 0)
+FACTS embracer 2024Q4 (0, 22, 22)
+FACTS embracer 2024Q4 (1, 14, 14)
+FACTS embracer 2024Q4 (3, 28, 28)
+FACTS embracer 2024Q4 (5, 0, 0)
+FACTS embracer 2024Q4 (4, 0, 0)
+FACTS embracer 2024Q4 (8, 4, 4)
+FACTS embracer 2024Q4 (7, 4, 0)
+FACTS embracer 2024Q4 (6, 77, 0)
+FACTS embracer 2024Q4 (10, 0, 0)
+FACTS embracer 2024Q4 (9, 77, 0)
+ASSEMBLE embracer 2024Q4 candidates 131 items 8
+AUDIT embracer 2024Q4 (2, 0, 0)
+AUDIT embracer 2024Q4 (3, 0, 0)
+AUDIT embracer 2024Q4 (4, 0, 0)
+AUDIT embracer 2024Q4 (5, 0, 0)
+AUDIT embracer 2024Q4 (6, 0, 0)
+AUDIT embracer 2024Q4 (7, 0, 1)
+AUDIT embracer 2024Q4 (1, 1, 6)
+AUDIT embracer 2024Q4 (0, 3, 2)
+AUDIT embracer 2024Q4 (9, 0, 0)
+AUDIT embracer 2024Q4 (8, 0, 2)
+AUDIT embracer 2024Q4 (10, 1, 10)
+AUDIT embracer 2024Q4 (11, 3, 5)
+VERIFY embracer 2024Q4 pass False errors 9 stats {'blocks': 87, 'batches': 12, 'source_chars': 389468, 'input_tokens': 228295, 'output_tokens': 643582, 'calls': 36, 'candidates': 131, 'facts': 46, 'facts_merged': 46, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 24}
+  ERR 覆盖: 第 11 批缺 facts 答案
+  ERR 覆盖: 第 11 批数字答案未做引文核对
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [-268.0, 268.0] (['A14', 'A25'])
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [-164.0, 164.0] (['A14', 'A25'])
+  ERR 数字口径冲突: ['np', 'current'] 原文给出 [960.0, 997.0] (['A14', 'A25'])
+  ERR 数字口径冲突: ['np', 'prior'] 原文给出 [-1798.0, -1741.0] (['A14', 'A25'])
+  ERR 数字口径冲突: ['cash', 'current'] 原文给出 [3041.0, 3258.0] (['A15', 'A26', 'B17'])
+  ERR 要点#5: no game-business anchor
+  ERR 要点#8: no game-business anchor
+
+=== STDERR ===

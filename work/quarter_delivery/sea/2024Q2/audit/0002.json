@@ -1,0 +1,46 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：Free Fire年内剩余booking指引暂谨慎；过去两季势头强，趋势持续将更新投资者。",
+   "ok": true,
+   "reason": "B.6 连续回答正文支持对 rest of the year 的 Free Fire booking guidance 暂谨慎、过去两季强势头及条件持续时及时更新市场/投资者；答者为 Forrest Li 的正文，未加强为已提高指引。"
+  },
+  {
+   "text": "战略指引：Free Fire拟延续内容更新，过去两季成功新内容和独特玩法，数个大更新已在管线中。",
+   "ok": true,
+   "reason": "B.4 连续段落逐字支持继续 content update、past two quarters 成功新内容/独特玩法、several big updates already in the pipeline；均为计划/管线状态。"
+  },
+  {
+   "text": "业绩会问答：问Free Fire势头，Forrest Li答新用户、留存、付费率和增长等指标均改善。",
+   "ok": false,
+   "reason": "回答只称对 Free Fire 趋势高兴且 across pretty much all metrics，列出指标；未逐字说新用户、留存、付费率、增长率均改善，范围和发生状态被加强。"
+  },
+  {
+   "text": "业绩会问答：问Free Fire全年展望及Tencent合作贡献，管理层答用户和变现端有信心实现双位数增长，新游戏收入贡献仍早。",
+   "ok": false,
+   "reason": "问题原文问 second half outlook/visibility 及 Tencent 合作 financial contribution；回答中增长对象转录为 free bar，且为 still early to comment on revenue contribution。要点改写为全年展望、管理层答、收入贡献仍早，范围/状态不逐字一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.4",
+   "fact": "Free Fire 本季问答中披露产品 KPI：每天可触达全球超过 1 亿用户。",
+   "quote": "So the way we think about it, as we shared, on every single day, Free Fire can reach more than 100 million users globally."
+  },
+  {
+   "code": "B.4",
+   "fact": "Free Fire 本季问答说明：在 Free Fire ecosystem/universe 内持续建设游戏创作工具，并将逐步与第三方内容创作者/游戏开发者在 Free Fire 平台创造不同体验，面向 1 亿日活用户基数。",
+   "quote": "We are not only building the game content, and we are continually focused on building on the game creation tools within the Free Fire ecosystem, within the Free Fire universe. and gradually we're going to work with the third party content creator game developers to create a different experience within the Free Fire platform to reach to our 100 million daily active user base."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Free Fire势头，Forrest Li答新用户、留存、付费率和增长等指标均改善。",
+   "reason": "把 across pretty much all the metrics 的趋势表述成各指标均改善，属于状态和范围强化，不是可核验的准确进表事实。"
+  },
+  {
+   "text": "业绩会问答：问Free Fire全年展望及Tencent合作贡献，管理层答用户和变现端有信心实现双位数增长，新游戏收入贡献仍早。",
+   "reason": "问句/答句范围与状态多处不逐字：原文是 second half outlook 与 still early to comment on revenue contribution，转录为 free bar；该表述会把贡献状态和合作范围写错，应删除或改写。"
+  }
+ ]
+}

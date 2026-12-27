@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "73,730,850",
+   "factor": 1e-06,
+   "src": "A18",
+   "row": "Common shares",
+   "col": "As of March 31, 2024",
+   "quote": "   Common shares                                  78,230,850                 –              4,500,000            73,730,850         (Shares)"
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "78,230,850",
+   "factor": 1e-06,
+   "src": "A17",
+   "row": "Common shares",
+   "col": "As of March 31, 2023",
+   "quote": "   Common shares                                  78,230,850                 –                    –            78,230,850         (Shares)"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "3,420,835",
+   "factor": 1e-06,
+   "src": "A18",
+   "row": "Common shares",
+   "col": "As of March 31, 2024",
+   "quote": "   Common shares                                   5,257,825            2,819,710              4,656,700             3,420,835         (Shares)"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "prior",
+   "raw": "5,257,825",
+   "factor": 1e-06,
+   "src": "A17",
+   "row": "Common shares",
+   "col": "As of March 31, 2023",
+   "quote": "   Common shares                                   5,677,300                25               419,500             5,257,825         (Shares)"
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "105,688",
+   "factor": 1,
+   "src": "A19",
+   "row": "Cash and cash equivalents",
+   "col": "FY2024",
+   "quote": " Cash and cash equivalents                                           118,703                       105,688"
+  },
+  {
+   "m": "cash_eq",
+   "period": "prior",
+   "raw": "118,703",
+   "factor": 1,
+   "src": "A19",
+   "row": "Cash and cash equivalents",
+   "col": "FY2023",
+   "quote": " Cash and cash equivalents                                           118,703                       105,688"
+  }
+ ]
+}

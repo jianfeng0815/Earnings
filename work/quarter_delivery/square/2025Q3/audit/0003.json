@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《DRAGON QUEST I & II HD-2D Remake》已于10月发售；《DRAGON QUEST VII Reimagined》销售趋势将重要。",
+   "ok": false,
+   "reason": "产品名、October 与 was released/will be important 字面可对应，但 basis 虽是连续片段却未覆盖 C.2 完整句，漏掉 In the third and fourth quarters, particularly the fourth quarter 与 we believe that，范围及公司判断强度不支持，要点写成确定结论。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "上半年 HD 游戏发售 FINAL FANTASY TACTICS - The Ivalice Chronicles，初期销量强劲对表现改善有贡献；它是上半年唯一全新发售作品，公司认为 HD 游戏销售趋势稳健。",
+   "quote": "In HD games, we released FINAL FANTASY TACTICS - The Ivalice Chronicles in the first half, and strong initial sales contributed to improved performance. In addition to steady performance from new titles, net sales from catalog titles also exceeded the prior year. As a result, while operating income was a loss of ¥ 1.2 billion in the prior year, performance improved by ¥ 6.2 billion, and operating income was ¥ 5.0 billion. Net sales decreased by ¥ 3.5 billion; however, given that the only brand-new title released in the first half was FINAL FANTASY TACTICS - The Ivalice Chronicles, we recognize that HD game sales trends remained solid."
+  },
+  {
+   "code": "C.2",
+   "fact": "MMO 子板块中 Patch 7.3 于 August 5 交付；FINAL FANTASY XIV、DRAGON QUEST X Online、FINAL FANTASY XI 继续稳定表现。",
+   "quote": "Meanwhile, we have received reports that the community has become more active since Patch 7.3, which was delivered on August 5. Each of FINAL FANTASY XIV, DRAGON QUEST X Online, and FINAL FANTASY XI continues to perform steadily."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《DRAGON QUEST I & II HD-2D Remake》已于10月发售；《DRAGON QUEST VII Reimagined》销售趋势将重要。",
+   "reason": "引文不是完整句摘录，省略 we believe that 与第三/第四季度尤其第四季度的范围，把公司判断写成确定事实，作为该表述不应进表。"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "10.2",
+   "factor": 1,
+   "src": "C18",
+   "row": "Q2 2026: REVENUE",
+   "col": "Q2 2026",
+   "quote": "10.2"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "16.9",
+   "factor": 1,
+   "src": "C18",
+   "row": "Q2 2026: REVENUE",
+   "col": "Q2 2025",
+   "quote": "16.9"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "-40%",
+   "factor": 1,
+   "src": "C18",
+   "row": "Q2 2026: REVENUE",
+   "col": "Q2 2026",
+   "quote": "-40%*"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "6.4",
+   "factor": 1,
+   "src": "C18",
+   "row": "Development Fees (EURm)",
+   "col": "Q2 2026",
+   "quote": "6.4"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "7.4",
+   "factor": 1,
+   "src": "C18",
+   "row": "Development Fees (EURm)",
+   "col": "Q2 2025",
+   "quote": "7.4"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "3.8",
+   "factor": 1,
+   "src": "C18",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q2 2026",
+   "quote": "3.8"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "9.5",
+   "factor": 1,
+   "src": "C18",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q2 2025",
+   "quote": "9.5"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "4.2",
+   "factor": 1,
+   "src": "C20",
+   "row": "EBITDA (EURm)",
+   "col": "Q2 2026",
+   "quote": "4.2"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "-2.4",
+   "factor": 1,
+   "src": "C20",
+   "row": "EBITDA (EURm)",
+   "col": "Q2 2025",
+   "quote": "-2.4"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-3.9",
+   "factor": 1,
+   "src": "C20",
+   "row": "EBIT (EURm)",
+   "col": "Q2 2026",
+   "quote": "-3.9"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-0.5",
+   "factor": 1,
+   "src": "C20",
+   "row": "EBIT (EURm)",
+   "col": "Q2 2025",
+   "quote": "-0.5"
+  }
+ ]
+}

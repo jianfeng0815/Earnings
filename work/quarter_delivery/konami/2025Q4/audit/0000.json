@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：FIFAe World Cup 2025™以eFootball™为项目在沙特举办，预选赛创纪录覆盖90个国家和地区、累计1651万人参与",
+   "ok": false,
+   "reason": "A5逐字支持赛事、90和16.51 million，但引文停在participants，未覆盖完整第二句。"
+  },
+  {
+   "text": "产品数据：METAL GEAR SOLID Δ: SNAKE EATER 新上线原创在线对战模式“FOX HUNT”，最多12人对战",
+   "ok": true,
+   "reason": "A5为连续完整句，逐字支持newly launched、FOX HUNT、up to 12 players等状态与数字。"
+  },
+  {
+   "text": "新品管线：POWER PROS Adventures定档Spring 2026、开启预约，Japan，App Store/Google Play",
+   "ok": false,
+   "reason": "A9引文只截取谓语短语，未覆盖完整句；本批A9也未支持Japan、App Store/Google Play。"
+  },
+  {
+   "text": "战略指引：eFootball™为项目的FIFAe World Cup 2026™游戏内预选赛将于February 2026启动",
+   "ok": false,
+   "reason": "A9原文有该事实，但basis跳过FIFA®—等文本且缺句首，不是连续完整句摘录。"
+  },
+  {
+   "text": "分析：eFootball下载规模与赛事参与纪录，支撑含该作的核心游戏强劲，进而支撑业绩超初计划",
+   "ok": false,
+   "reason": "A5仅陈述下载/参与纪录，不支持下载与赛事纪录→核心游戏强劲→业绩超初计划的因果链，且引文截断、因果强度不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A5",
+   "fact": "Momotaro Dentetsu 2: Anata no Machi mo Kitto Aru 已发布，含“East Japan Map”“West Japan Map”两版并称系列史上车站和物件数量最多。",
+   "quote": "Under these circumstances, as a new business initiative, we released Momotaro Dentetsu 2: Anata no\nMachi mo Kitto Aru, the latest title in the Momotaro Dentetsu series. This title includes two\neditions–“East Japan Map” and “West Japan Map”–and features the greatest volume of stations and\nproperties in series history."
+  },
+  {
+   "code": "A5",
+   "fact": "PROFESSIONAL BASEBALL SPIRITS A (ACE) 与 JIKKYOU PAWAFURU PUROYAKYU 分别迎来上线10周年、11周年，并开展纪念活动。",
+   "quote": "In the mobile\ngames, PROFESSIONAL BASEBALL SPIRITS A (ACE) and JIKKYOU PAWAFURU PUROYAKYU\nmarked their respective 10th and 11th anniversaries since launch, with various commemorative events\nand campaigns that were well received by many customers."
+  },
+  {
+   "code": "A5",
+   "fact": "eBaseball™: MLB PRO SPIRIT 一周年时刷新主视觉为封面运动员 Shohei Ohtani 投球场景，并推出周年企划。",
+   "quote": "To celebrate the one-year anniversary of\neBaseball™: MLB PRO SPIRIT, we refreshed the main visual to feature a pitching scene of cover\nathlete Shohei Ohtani, alongside the rollout of anniversary initiatives."
+  },
+  {
+   "code": "A5",
+   "fact": "Yu-Gi-Oh! card game 与 eFootball™ series 在30周年节点实施限时特别联动。",
+   "quote": "Furthermore, we implemented a\nlimited-time special collaboration between the Yu-Gi-Oh! card game, which has continued to evolve\nfor over 25 years, and the eFootball™ series on the occasion of its 30th anniversary."
+  },
+  {
+   "code": "A5",
+   "fact": "WBSC eBASEBALL™: POWER PROS 作为比赛项目的“WBSC eBaseball™ Series 2025”决赛在美国举行。",
+   "quote": "In our esports business, the final rounds of the “WBSC eBaseball™ Series 2025,” hosted by the World\nBaseball Softball Confederation (WBSC) and featuring WBSC eBASEBALL™: POWER PROS as the\ncompetition title, were held in the U.S."
+  },
+  {
+   "code": "A5",
+   "fact": "2025 “Prospi A Pro League”赛季的 e Nippon Series 已举办，比赛项目为手游 PROFESSIONAL BASEBALL SPIRITS A (ACE)。",
+   "quote": "We also hosted the e Nippon Series\nof the 2025 “Prospi A Pro League” season, featuring the mobile game PROFESSIONAL BASEBALL\nSPIRITS A (ACE) as the competition title."
+  },
+  {
+   "code": "A5",
+   "fact": "CARD CONNECT 卡片打印游戏机引入新机柜，支持彩色全息打印和更高分辨率卡片。",
+   "quote": "We also introduced a new\ncabinet for the CARD CONNECT card printing game machine. The new cabinet supports color\nhologram printing, enabling the creation of more beautiful and higher-resolution cards than previous"
+  },
+  {
+   "code": "A6",
+   "fact": "pop'n music High☆Cheers!! 在面向初学者的新“pop'n music PICAPICA POP-KUN MODEL”机柜上开始运营，并配按钮与触控面板。",
+   "quote": "Under these circumstances, in our video game business, the latest pop'n music title, pop'n music\nHigh☆Cheers!!, began operations on the new “pop'n music PICAPICA POP-KUN MODEL” cabinet,\nwhich is designed for easy play even by first-time players. Featuring user-friendly buttons and an\nintuitive touch panel, it has been enjoyed by many customers since launch."
+  },
+  {
+   "code": "A6",
+   "fact": "SOUND VOLTEX ∇ 与 MAH-JONG FIGHT CLUB UNION 开始运营，分别为系列四年来、三年来首个新作。",
+   "quote": "Furthermore, SOUND VOLTEX ∇, the first new title in the SOUND VOLTEX series in four\nyears, and MAH-JONG FIGHT CLUB UNION, the first new title in the MAH-JONG FIGHT CLUB\nseries in three years, began operations."
+  },
+  {
+   "code": "A6",
+   "fact": "Medal game Momotaro Dentetsu World -Chikyuu mo Medal mo Mawatteru!- 投放市场，采用半球地球主题 LED 监视器的360度沉浸式显示。",
+   "quote": "For medal games, we introduced to the market Momotaro Dentetsu World -Chikyuu mo Medal mo\nMawatteru!- The game’s 360-degree immersive display, which utilizes a hemispherical Earth-themed\nLED monitor , has been well-received by many customers."
+  },
+  {
+   "code": "A6",
+   "fact": "ColorCoLotta 系列最新作 ColorCoLotta Tropical Resort 开始运营。",
+   "quote": "In the ColorCoLotta series, the latest title\nColorCoLotta Tropical Resort began operations."
+  },
+  {
+   "code": "A6",
+   "fact": "Solstice 49C™ 作为约六年来首个新机柜型号及 Solstice™ 系列首发机型发布，搭载49英寸4K超高清显示。",
+   "quote": "Under these circumstances, in our slot machines business, we released Solstice 49C™, our first new\ncabinet model in approximately six years, which was the debut model of the Solstice™ series. The\ncabinet is mounted with 49-inch 4K ultra high-definition display and features lighting elements that\ninteract with in-game and audio technology, presenting an immersive experience to players."
+  },
+  {
+   "code": "A6",
+   "fact": "北美市场为 Solstice™ 系列推出 BOMBERMAN™ series 新游戏内容，并同时推出 Red Fortune Rail™。",
+   "quote": "In terms of gaming content, in the North American market, we have launched BOMBERMAN™ series\nas new game content for the Solstice™ series based on one of KONAMI's most iconic IPs, along with\nthe Red Fortune Rail™."
+  },
+  {
+   "code": "A9",
+   "fact": "以 PROFESSIONAL BASEBALL SPIRITS A (ACE) 为比赛项目的2025 “Prospi A Championship”赛季将于 January 2026 启动。",
+   "quote": "Furthermore, the\n       2025 “Prospi A Championship” season, featuring the mobile game PROFESSIONAL BASEBALL\n       SPIRITS A (ACE) as its competition title, commences in January 2026."
+  },
+  {
+   "code": "A9",
+   "fact": "Yu-Gi-Oh! MASTER DUEL 将举办首个全国高中电竞大赛“High School Japan No. 1 Championship”。",
+   "quote": "In addition, in Yu-Gi-Oh!\n      MASTER DUEL, we will hold the first nationwide high school esports tournament, the “High School\n        Japan No. 1 Championship.”"
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：eFootball下载规模与赛事参与纪录，支撑含该作的核心游戏强劲，进而支撑业绩超初计划",
+   "reason": "分析性因果和业绩超初计划，不是具名产品本季上线/定档/更新/KPI；与引文不一致的因果应删除。"
+  }
+ ]
+}

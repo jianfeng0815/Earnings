@@ -1,0 +1,32 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：FINAL FANTASY TACTICS - The Ivalice Chronicles 第二季度末发行，销量超100万套",
+      "ok": true,
+      "reason": "B3 三段合起来为连续整句，逐字支持产品名、第二季度末发行和超过 1 million units sold；非禁列类。"
+    },
+    {
+      "text": "产品数据：Patch 7.4 12月发布，用户趋势良好；DRAGON QUEST X 同月重大更新",
+      "ok": false,
+      "reason": "B4 前半句完整，但 DRAGON QUEST X 句引文截断，缺 steadily. 和句号，未覆盖整句，按规则 false。"
+    },
+    {
+      "text": "分析：因上一财年 FINAL FANTASY XIV: Dawntrail 上线，本财年 FINAL FANTASY XIV 受反作用下滑影响",
+      "ok": false,
+      "reason": "引文只说 current fiscal year/MMO业绩受 reactionary decline from that release 影响，未逐字说 FINAL FANTASY XIV 本身受影响；因果对象和范围不一致，且属财务同比说明。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B3",
+      "fact": "Q1-Q3 FY2026/3 上线的中端作品 DRAGON QUEST I & II HD-2D Remake 和 OCTOPATH TRAVELER 0 表现稳健。",
+      "quote": "In addition, mid-tier titles launched during Q1-Q3 FY2026/3, such as DRAGON QUEST I & II HD-2D Remake and OCTOPATH TRAVELER 0, performed solidly."
+    }
+  ],
+  "junk": [
+    {
+      "text": "分析：因上一财年 FINAL FANTASY XIV: Dawntrail 上线，本财年 FINAL FANTASY XIV 受反作用下滑影响",
+      "reason": "是往期扩展包上线导致的本财年财务/分部同比反作用说明，不是本季产品事实；且把受影响对象从 current fiscal year/MMO业绩改成 FINAL FANTASY XIV，因果范围不逐字一致。"
+    }
+  ]
+}

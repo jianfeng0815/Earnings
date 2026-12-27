@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：S6第六赛季定档22日，按玩家反馈将新增地图、战术、皮肤及天气系统变化。",
+   "ok": true,
+   "reason": "C.6 Ray Chen 连续整句支持 S6、22nd、will open/will have/will introduce、players' feedback及new map/new tactics/new skin/weather system change；计划状态与因果强度一致。"
+  },
+  {
+   "text": "战略指引：Sunmole一周年6月拟推重大更新；SunMall上季度已上线PC portal，下半年海外上线为重要任务之一，开发Sunmo繁中版。",
+   "ok": false,
+   "reason": "多条拼接且插入非原文标签；PC portal 句只说 Last Q4 / the game，不能逐字支持 SunMall 上季度；产品名、日期范围和覆盖整句均不严。"
+  },
+  {
+   "text": "产品数据：FGO上线9年仍双位数收入增长；Azure Lane八周年整体增长同比改善。",
+   "ok": true,
+   "reason": "C.6 Juliette Young 连续整句逐字支持 FGO、nine years、double-digit revenue growth、Azure Lane、eighth year anniversary及overall growth improving year over year。"
+  },
+  {
+   "text": "业绩会问答：问F6发布、当前表现及2025展望；答称SEMO最重要目标是长线运营，至少五年且前五季达标。",
+   "ok": true,
+   "reason": "C.5 Lei Zhang 问题及 Ray Chen/Juliette Young 回答正文连续支持 F6 will be released soon、current performance、2025、SEMO long-term operation、at least five years及first five seasons/has meet that requirement；有回答正文且数字状态一致。"
+  },
+  {
+   "text": "分析：Sanmo前五季DAU稳定源于高品质玩法与商业化平衡；S6改进基于玩家反馈。",
+   "ok": false,
+   "reason": "本批 C.6 只能支持 S6 反馈改进；前半所依赖的 [C.2] 不在本批，DAU稳定及源于高品质玩法/商业化平衡的因果无法按本批核验，属分析拼接。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.5",
+   "fact": "SEMO/Sanmo本季问答补充的产品KPI：该游戏在用户参与度、留存和收入生成方面持续位居行业最佳之列。",
+   "quote": "This is still one of the most important points I pay attention to in SEMO. From the performance of the first five seasons of SEMO, I think the team For us, the top priority for Sanmo is long-term operation, as I discussed in the previous quarter.\n\n Juliette Young\n Executive Director of Investor Relations\n\n And the target life cycle for this game will be at least five years. And based on the performances of the first five seasons, we think the team and the game has meet that requirement. And the game has consistently rank among the industry best in terms of user engagement, retention, and the revenue generation."
+  },
+  {
+   "code": "C.6",
+   "fact": "Samoa（原文转写）本季问答中说明上线仅半年，团队据玩家反馈持续调整游戏。",
+   "quote": "At the same time, we can also see that Samoa is still a new game, because it's only been half a year since it was released. So we pay great attention to listening to the players' feedback on the game experience. In this respect, I think the team did a good job. Our team is known as the team that listens to the players the most. So based on the feedback from the players, we are actively expressing our opinions and constantly making adjustments to the game."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：Sunmole一周年6月拟推重大更新；SunMall上季度已上线PC portal，下半年海外上线为重要任务之一，开发Sunmo繁中版。",
+   "reason": "错误拼接多个产品名/状态；SunMall 上季度 PC portal 无逐字依据，Last Q4 与上季度不等同，且引文含截断句与非原文标签，不应进表。"
+  },
+  {
+   "text": "分析：Sanmo前五季DAU稳定源于高品质玩法与商业化平衡；S6改进基于玩家反馈。",
+   "reason": "是分析性因果拼接；本批引文不能覆盖 Sanmo 前五季 DAU 稳定及源于高品质玩法/商业化平衡，且重复 S6 反馈，不应作为独立要点。"
+  }
+ ]
+}

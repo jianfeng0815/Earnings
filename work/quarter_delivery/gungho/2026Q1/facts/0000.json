@@ -1,0 +1,514 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "26,594",
+   "factor": 1,
+   "src": "A7",
+   "row": "Net sales",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Net sales                                                      23,775                     26,594"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "23,775",
+   "factor": 1,
+   "src": "A7",
+   "row": "Net sales",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Net sales                                                      23,775                     26,594"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "14,705",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cost of sales",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Cost of sales                                                   12,319                     14,705"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "12,319",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cost of sales",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Cost of sales                                                   12,319                     14,705"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "11,889",
+   "factor": 1,
+   "src": "A7",
+   "row": "Gross profit",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Gross profit                                                     11,456                      11,889"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "11,456",
+   "factor": 1,
+   "src": "A7",
+   "row": "Gross profit",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Gross profit                                                     11,456                      11,889"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "8,195",
+   "factor": 1,
+   "src": "A7",
+   "row": "Selling, general and administrative expenses",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Selling, general and administrative expenses                         8,624                       8,195"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "8,624",
+   "factor": 1,
+   "src": "A7",
+   "row": "Selling, general and administrative expenses",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Selling, general and administrative expenses                         8,624                       8,195"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "3,693",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating profit",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Operating profit                                                  2,831                       3,693"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "2,831",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating profit",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Operating profit                                                  2,831                       3,693"
+  },
+  {
+   "m": "non_op_income",
+   "period": "current",
+   "raw": "898",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-operating income",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "     Total non-operating income                                   429                      898"
+  },
+  {
+   "m": "non_op_income",
+   "period": "prior",
+   "raw": "429",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-operating income",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "     Total non-operating income                                   429                      898"
+  },
+  {
+   "m": "interest_income",
+   "period": "current",
+   "raw": "508",
+   "factor": 1,
+   "src": "A7",
+   "row": "Interest income",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "     Interest income                                            416                      508"
+  },
+  {
+   "m": "interest_income",
+   "period": "prior",
+   "raw": "416",
+   "factor": 1,
+   "src": "A7",
+   "row": "Interest income",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "     Interest income                                            416                      508"
+  },
+  {
+   "m": "non_op_exp",
+   "period": "current",
+   "raw": "15",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-operating expenses",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "     Total non-operating expenses                                  36                       15"
+  },
+  {
+   "m": "non_op_exp",
+   "period": "prior",
+   "raw": "36",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-operating expenses",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "     Total non-operating expenses                                  36                       15"
+  },
+  {
+   "m": "fx_loss",
+   "period": "prior",
+   "raw": "26",
+   "factor": 1,
+   "src": "A7",
+   "row": "Foreign exchange losses",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "     Foreign exchange losses                                      26             ―"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "4,575",
+   "factor": 1,
+   "src": "A7",
+   "row": "Ordinary profit",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Ordinary profit                                                    3,224                       4,575"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "prior",
+   "raw": "3,224",
+   "factor": 1,
+   "src": "A7",
+   "row": "Ordinary profit",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Ordinary profit                                                    3,224                       4,575"
+  },
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "6",
+   "factor": 1,
+   "src": "A7",
+   "row": "Impairment losses",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "     Impairment losses                        ―                        6"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "4,569",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit before income taxes",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Profit before income taxes                                         3,224                       4,569"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "3,224",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit before income taxes",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit before income taxes                                         3,224                       4,569"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "1,580",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total income taxes",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Total income taxes                                            679                       1,580"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "679",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total income taxes",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Total income taxes                                            679                       1,580"
+  },
+  {
+   "m": "profit",
+   "period": "current",
+   "raw": "2,988",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Profit                                                           2,544                       2,988"
+  },
+  {
+   "m": "profit",
+   "period": "prior",
+   "raw": "2,544",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit                                                           2,544                       2,988"
+  },
+  {
+   "m": "np_nci",
+   "period": "current",
+   "raw": "1,288",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Profit attributable to non-controlling interests                        934                       1,288"
+  },
+  {
+   "m": "np_nci",
+   "period": "prior",
+   "raw": "934",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit attributable to non-controlling interests                        934                       1,288"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "1,700",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit attributable to owners of parent",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "  Profit attributable to owners of parent                                1,609                       1,700"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "1,609",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit attributable to owners of parent",
+   "col": "1st quarter of the Fiscal Year 2025(From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit attributable to owners of parent                                1,609                       1,700"
+  },
+  {
+   "m": "comprehensive_income",
+   "period": "current",
+   "raw": "1,466",
+   "factor": 1,
+   "src": "A8",
+   "row": "Comprehensive income",
+   "col": "1st quarter of the Fiscal Year 2026 (From January 1, 2026 to March 31, 2026)",
+   "quote": "Comprehensive income                                              (263)                       1,466"
+  },
+  {
+   "m": "comprehensive_income",
+   "period": "prior",
+   "raw": "(263)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Comprehensive income",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "Comprehensive income                                              (263)                       1,466"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "123,384",
+   "factor": 1,
+   "src": "A6",
+   "row": "Cash and deposits",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "     Cash and deposits                                        130,474                    123,384"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "12,652",
+   "factor": 1,
+   "src": "A6",
+   "row": "Accounts receivable-trade and contract assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "      Accounts receivable-trade and contract                                                                10,130                     12,652"
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "5,598",
+   "factor": 1,
+   "src": "A6",
+   "row": "Securities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "       Securities                                                   5,775                       5,598"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "151,829",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total current assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "       Total current assets                                        153,750                    151,829"
+  },
+  {
+   "m": "invest_other",
+   "period": "current",
+   "raw": "16,033",
+   "factor": 1,
+   "src": "A6",
+   "row": "Investments and other assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "      Investments and other assets                                 13,743                     16,033"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "169,648",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "   Total assets                                                 169,474                    169,648"
+  },
+  {
+   "m": "ap",
+   "period": "current",
+   "raw": "7,300",
+   "factor": 1,
+   "src": "A6",
+   "row": "Accounts payable-trade",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "       Accounts payable-trade                                      5,817                       7,300"
+  },
+  {
+   "m": "tax_payable",
+   "period": "current",
+   "raw": "1,683",
+   "factor": 1,
+   "src": "A6",
+   "row": "Income taxes payable",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "       Income taxes payable                                     592                       1,683"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "22,132",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total current liabilities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "         Total current liabilities                                      15,368                     22,132"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "24,760",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total liabilities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "     Total liabilities                                               18,141                     24,760"
+  },
+  {
+   "m": "nci",
+   "period": "current",
+   "raw": "28,978",
+   "factor": 1,
+   "src": "A6",
+   "row": "Non-controlling interests",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "     Non-controlling interests                                      28,315                     28,978"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "144,888",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total net assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2026)",
+   "quote": "     Total net assets                                            151,333                    144,888"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "67.6",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended March 31, 2026",
+   "col": "Shareholder’s equity ratio",
+   "quote": "                                  169,648             144,888                 67.6"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "258",
+   "factor": 1,
+   "src": "A9",
+   "row": "Depreciation and amortization",
+   "col": "Three months ended March 31, 2026",
+   "quote": "        Depreciation and amortization                  231                          258"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "231",
+   "factor": 1,
+   "src": "A9",
+   "row": "Depreciation and amortization",
+   "col": "Three months ended March 31, 2025",
+   "quote": "        Depreciation and amortization                  231                          258"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "69,161,416",
+   "factor": 1,
+   "src": "A3",
+   "row": "Number of shares of common stock outstanding at the end of the period (including treasury shares)",
+   "col": "As of March 31, 2026",
+   "quote": "     1)   Number of shares of common stock                                          As of March       69,161,416 Fiscal year ended     69,161,416          outstanding at the end of the period                                                     31, 2026              shares December 31, 2025       Shares           (including treasury shares)"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "16,030,427",
+   "factor": 1,
+   "src": "A3",
+   "row": "Number of treasury shares at the end of the period",
+   "col": "As of March 31, 2026",
+   "quote": "     2)   Number of treasury shares at the end of    As of March       16,030,427 Fiscal year ended     14,818,472"
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "54,026,307",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the first quarter",
+   "col": "As of March 31, 2026",
+   "quote": "     3)   Average number of shares during the first  As of March       54,026,307 As of March 31,       55,674,515"
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "55,674,515",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the first quarter",
+   "col": "As of March 31, 2025",
+   "quote": "     3)   Average number of shares during the first  As of March       54,026,307 As of March 31,       55,674,515"
+  }
+ ]
+}

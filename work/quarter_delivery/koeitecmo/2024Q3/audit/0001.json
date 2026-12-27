@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Rise of the Ronin》Mar.2024 Global发行，计划支持PlayStationⓇ5 Pro；财年上半年重复销售贡献积极。",
+   "ok": false,
+   "reason": "前半 B19 字段可核验，但后半依赖本批不存在的 C.2，且 repeat sales/contributed/positively 为碎片，未连续覆盖整句；本批未逐字支持'重复销售贡献积极'的因果强度。"
+  },
+  {
+   "text": "产品数据：《Nobunaga's Ambition: Hadou》Dec.2023 Japan上线，iOS/Android/PC(Steam)。",
+   "ok": true,
+   "reason": "B19 表格在 Launch/Region/Title-Platform 中逐字给出产品名、Dec.2023、Japan、iOS/Android/PC(Steam)，上线状态由 Launch 列支持；引文为连续表格字段，无额外因果或答者。"
+  },
+  {
+   "text": "新品管线：《DYNASTY WARRIORS: ORIGINS》列为Major Title，定档Jan.2025 Global。",
+   "ok": true,
+   "reason": "B20 为 Pipeline 表，Title/Platform 行逐字包含 DYNASTY WARRIORS: ORIGINS 与 Major Title，Launch/Region 列逐字给出 Jan.2025、Global；定档/计划状态与连续表格字段一致。"
+  },
+  {
+   "text": "新品管线：《FAIRY TAIL 2》定档Dec.2024 Global。",
+   "ok": true,
+   "reason": "B20 的 Pipeline 表逐字列出 FAIRY TAIL 2，并在 Launch/Region 列给出 Dec.2024、Global；无数字、答者或因果强度扩展。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B20",
+   "fact": "《ROMANCE OF THE THREE KINGDOMS 8 REMAKE》在Pipeline中定档Oct.2024 Global，平台PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)。",
+   "quote": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE                                                           KOEI TECMO\n                                                                                                              Oct.2024          Global\n                                                                                                          GAMES      PC          PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "B20",
+   "fact": "《Atelier Yumia: The Alchemist of Memories & the Envisioned Land》在Pipeline中定档Mar.2025 Global，平台PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)。",
+   "quote": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land                                       KOEI TECMO\n                                                                                                         Mar.2025         Global\n                                                                                                          GAMES                     PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "B20",
+   "fact": "《Venus Vacation PRISM - DEAD OR ALIVE Xtreme -》在Pipeline中定档Early 2025 Japan/Asia，平台PlayStationⓇ5/PlayStationⓇ4/Windows(DMM GAMES、Steam)。",
+   "quote": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -                                                       KOEI TECMO\n                                                                                                                                Early 2025       Japan/Asia\n                                                                                                          GAMES                     PlayStationⓇ5/PlayStationⓇ4/Windows(DMM GAMES、Steam)"
+  },
+  {
+   "code": "B20",
+   "fact": "《Atelier Resleriana: The Red Alchemist & the White Guardian》在Pipeline中定档2025 Japan，平台PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)。",
+   "quote": "Atelier Resleriana: The Red Alchemist & the White Guardian                                             KOEI TECMO                                                                                                          2025        Japan                                                                                                          GAMES                      PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Rise of the Ronin》Mar.2024 Global发行，计划支持PlayStationⓇ5 Pro；财年上半年重复销售贡献积极。",
+   "reason": "B19 只支持前半字段，后半的'财年上半年重复销售贡献积极'依赖本批看不到的 C.2 碎片，且引文未连续覆盖支撑该因果强度的整句。"
+  }
+ ]
+}

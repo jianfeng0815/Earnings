@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问上半年目录销量强劲原因；答Resident Evil Requiem公布带动系列旧作销量超初始预期。",
+   "ok": true,
+   "reason": "C中Q/A正文连续逐字出现并覆盖完整句；产品名、上半年范围、led to与surpassing initial projections的因果和状态一致。"
+  },
+  {
+   "text": "业绩会问答：问ResidentEvilRequiem是否有MonsterHunterWilds式技术风险；答暂不预期，面向广泛PC规格开发。",
+   "ok": true,
+   "reason": "C中Q/A正文连续逐字出现并覆盖完整句；产品名、At present do not anticipate及wide range of PC specifications的状态和范围一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B9",
+   "fact": "DevilMayCry5StylishTribe本季售出11,000 units，自6月起运营。",
+   "quote": "DevilMayCry5StylishTribesold 11,000 units (Operating since June)"
+  },
+  {
+   "code": "B9",
+   "fact": "ShinOnimusha3本季售出18,200 units，自10月起运营。",
+   "quote": "ShinOnimusha3sold 18,200 units (Operating since October)"
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称MonsterHunterWilds将通过持续系统更新、其他改进和追加内容回应用户反馈。",
+   "quote": "Q  What measures do you have planned for MonsterHunterWilds?\nA  We will continue working sincerely to address user feedback on an ongoing basis by implementing\n   system updates and other improvements in addition to releasing additional content."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称ResidentEvilRequiem为即将推出的系列最新作，目标超过前作Resident EvilVillage的初期销量表现；Pragmata为全新IP。",
+   "quote": "Q  What are your expectations for ResidentEvilRequiemand Pragmata?\nA  ResidentEvilRequiem, the upcoming latest installment in the series, has received high praise at various\n   game shows. To begin, we aim to exceed the initial sales performance of the previous title, Resident\n   EvilVillage. Pragmata, a completely new IP, has also been well received at events such as Tokyo Game\n   Show, and we will continue promotional efforts to expand awareness among a broad user base."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称MonsterHunterOutlanders的开发与运营由TiMi Studio Group通过MonsterHunter品牌授权协议负责。",
+   "quote": "Q  What are your expectations for the mobile title MonsterHunterOutlanders?\nA  The development and operations of this title are being handled by TiMi Studio Group (a subsidiary of\n   Tencent Games) via a licensing agreement for the MonsterHunterbrand. We expect the game to\n   further enhance brand recognition both domestically and internationally."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称DevilMayCry5 StylishTribe本财年发售；ShinOnimusha3于10月开始运营且订单超过初始计划，多数在本财年第二季度贡献收入；上一财年MonsterHunterRise与ResidentEvil5机台的良好反响带动DevilMayCry5 StylishTribe健康销售。",
+   "quote": "Q  Why has the Amusement Equipments business performed so well?\nA  A strong reception in pachislo halls for the immersive pachislo machines we released in the previous\n     fiscal year—MonsterHunterRise and ResidentEvil5—contributed to healthy sales of DevilMayCry5\n    StylishTribe, which was released this fiscal year. In addition, ShinOnimusha3, which began operation\n    in October, is the latest release in the highly popular Onimushaseries of pachislo machines. This led to\n    orders exceeding our initial plans, the majority of which contributed to revenue in the second quarter\n    of this fiscal year."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称Monster Hunter系列目录销量增长，尤其Monster Hunter Rise，并认为新兴市场仍有扩张空间。",
+   "quote": "Q  Excluding MonsterHunterWilds, how has the sales performance been for MonsterHunterseries catalog\n    titles?\nA  Catalog sales of the Monster Hunter series have been growing, especially Monster Hunter Rise. We\n    believe there is further room for expansion, particularly in emerging markets."
+  }
+ ],
+ "junk": []
+}

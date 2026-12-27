@@ -1,0 +1,70 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Kingdom Come: Deliverance II》2月4日发行，不到两周超200万、3个月超300万份",
+   "ok": false,
+   "reason": "B8 的不到两周/200万引文不在本批；A8 只逐字支持 4 February 和 over 3 million copies in just 3 months，整条数字不全。"
+  },
+  {
+   "text": "新品管线：《Killing Floor 3》延期获新日期，计划2025年7月24日跨平台发行",
+   "ok": true,
+   "reason": "A9 连续引文逐字覆盖 delayed、got a new release date、planned for a launch across platforms、24 July 2025，计划状态一致。"
+  },
+  {
+   "text": "新品管线：Q1 FY 2025/26定档《Monster Energy Supercross 25》《MotoGP25》与《As We Descend》PC抢先体验",
+   "ok": false,
+   "reason": "A9 原文支持 Q1 FY 2025/26 的 scheduled releases，但 basis 停在 developed by Box，缺 Dragon.，未覆盖完整定档句；按整句覆盖要求不合格。"
+  },
+  {
+   "text": "战略指引：《MARVEL 1943: Rise of Hydra》现定档FY 2025/26后期、2026年初，预计为PC/Console Games重要顶线增长驱动",
+   "ok": false,
+   "reason": "本批 A9 支持 late in FY 2025/26 与 expected important top line growth driver；2026年初只来自未见 C11，且 A9 两条引文跳过 PLAION/developed.../and is，不连续不覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A3",
+   "fact": "FY 2025/26 新作阵容包含《Metal Eden》《Gothic 1 Remake》《REANIMAL》《Fellowship》《Wreckreation》、下一款《SpongeBob SquarePants》游戏、《NORSE: Oath of Blood》《Deep Rock Galactic: Rogue Core》等具名产品。",
+   "quote": "We have a solid slate of exciting new releases in FY 2025/26, including Metal Eden, Gothic 1 Remake, REANIMAL, Fellowship, Wreckreation, the next SpongeBob SquarePants game, NORSE: Oath of Blood, Deep Rock Galactic: Rogue Core alongside a handful titles yet to be announced."
+  },
+  {
+   "code": "A7",
+   "fact": "本季其他新品包含《Tomb Raider IV-VI Remastered》《Wreckfest 2》(PC early access)与《Hyper Light Breaker》(PC early access)；《Wreckfest 2》《Hyper Light Breaker》继续开发并计划多平台完整发行。",
+   "quote": "Among the new releases in the quarter, Kingdom Come: Deliverance II was by far the main driver. Other net sales drivers included Tomb Raider IV-VI Remastered, Wreckfest 2 (PC early access) and Hyper Light Breaker (PC early access). Development now continues for both Wreckfest 2 and Hyper Light Breaker, incorporating valuable feedback from the community and players, ahead of full release across multiple platforms."
+  },
+  {
+   "code": "A8",
+   "fact": "本季 back catalog 前十大净销售驱动包括《Kingdom Come: Deliverance》《Payday 3》《Star Trek Online》《Alone in the Dark》《Dead Island 2》《MX vs. ATV Legends》《Valheim》《Disney Epic Mickey: Rebrushed》《Deep Rock Galactic》。",
+   "quote": "The top-10 back catalog net sales drivers in the quarter included Kingdom Come: Deliverance, Payday 3, Star Trek Online, Alone in the Dark, Dead Island 2, MX vs. ATV Legends, Valheim, Disney Epic Mickey: Rebrushed and Deep Rock Galactic."
+  },
+  {
+   "code": "A8",
+   "fact": "《Kingdom Come: Deliverance II》发布后内容路线图已加入官方模组支持、多次免费更新（新功能和游戏模式），以及未来12个月三款付费故事DLC中的第一款。",
+   "quote": "Kingdom Come: Deliverance II, developed by internal studio Warhorse Studios and published by Deep Silver / PLAION was successfully released on 4 February. The game has maintained a highly positive player and critic reception, delivering a strong financial performance which exceeded management expectations. The game has sold over 3 million copies in just 3 months. Since release, Warhorse Studios has embarked on a robust content roadmap that has already seen the addition of official modding support; multiple free updates including new features and game modes ; and the first of three premium / paid story DLCs (Downloadable Content) scheduled over the next 12 months, all aimed at maintaining strong player engagement."
+  },
+  {
+   "code": "A8",
+   "fact": "DLC《Brushes With Death》上线后增加故事内容并带动玩家参与、独立销售和附着率表现；公司称今年稍后还有更宏大的后续扩展。",
+   "quote": "Brushes With Death added significant story content for a compelling price, and has driven positive player engagement since launch as Expansion Pass holders return to the game as well generating positive stand-alone sales results. It has outperformed comparable DLC releases for other PLAION products across engagement and attach rate metrics, and we can’t wait to see how our players respond to the next, even more ambitious, expansions coming later this year."
+  },
+  {
+   "code": "A9",
+   "fact": "《Metal Eden》和《Fellowship》原预计 Q1 发布，现改为本财年后续季度。",
+   "quote": "Metal Eden and Fellowship, previously expected to be released in Q1, are now expected in the following quarters this financial year."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Kingdom Come: Deliverance II》2月4日发行，不到两周超200万、3个月超300万份",
+   "reason": "不到两周超200万仅由未见 B8 支撑；本批 A8 无此数字，整条要点不应按原样进表。"
+  },
+  {
+   "text": "新品管线：Q1 FY 2025/26定档《Monster Energy Supercross 25》《MotoGP25》与《As We Descend》PC抢先体验",
+   "reason": "basis 未覆盖完整定档句（停在 Box，缺 Dragon.），按引文整句覆盖要求应删除或重引。"
+  },
+  {
+   "text": "战略指引：《MARVEL 1943: Rise of Hydra》现定档FY 2025/26后期、2026年初，预计为PC/Console Games重要顶线增长驱动",
+   "reason": "2026年初仅来自未见 C11，且 A9 basis 非连续摘录；现写法不应进表。"
+  }
+ ]
+}

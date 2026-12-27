@@ -1,0 +1,22 @@
+UNIT koeitecmo 2025Q3 files 4 blocks 45 chars 152855 batches 5
+READ koeitecmo 2025Q3 (0, 0, 0)
+READ koeitecmo 2025Q3 (3, 2, 2)
+READ koeitecmo 2025Q3 (2, 12, 12)
+READ koeitecmo 2025Q3 (1, 43, 42)
+READ koeitecmo 2025Q3 (4, 13, 12)
+FACTS koeitecmo 2025Q3 (2, 0, 0)
+FACTS koeitecmo 2025Q3 (0, 36, 36)
+FACTS koeitecmo 2025Q3 (1, 34, 34)
+FACTS koeitecmo 2025Q3 (4, 1, 1)
+FACTS koeitecmo 2025Q3 (3, 0, 0)
+ASSEMBLE koeitecmo 2025Q3 candidates 68 items 7
+AUDIT koeitecmo 2025Q3 (0, 0, 0)
+AUDIT koeitecmo 2025Q3 (3, 2, 0)
+AUDIT koeitecmo 2025Q3 (2, 1, 11)
+AUDIT koeitecmo 2025Q3 (1, 3, 26)
+AUDIT koeitecmo 2025Q3 (4, 1, 11)
+VERIFY koeitecmo 2025Q3 pass False errors 2 stats {'blocks': 45, 'batches': 5, 'source_chars': 153698, 'input_tokens': 107014, 'output_tokens': 291456, 'calls': 16, 'candidates': 68, 'facts': 62, 'facts_merged': 62, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 8, 'read_batches_without_candidates': 7}
+  ERR 要点#1: no game-business anchor
+  ERR 复核发现未进表的重点: 《Kingdom Hado》在第3季度10月开始发行。 (D.3)
+
+=== STDERR ===

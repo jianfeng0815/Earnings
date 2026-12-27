@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "520,417",
+   "factor": 1,
+   "src": "C19",
+   "row": "総資産",
+   "col": "当連結会計年度末",
+   "quote": "当連結会計年度末における総資産は520,417百万円",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 19
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "254,235",
+   "factor": 1,
+   "src": "C19",
+   "row": "純資産",
+   "col": "当連結会計年度末",
+   "quote": "純資産は254,235百万円",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 19
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "211,135",
+   "factor": 1,
+   "src": "C21",
+   "row": "現金及び現金同等物の残高",
+   "col": "当連結会計年度末",
+   "quote": "当社グループの当連結会計年度末における現金及び現金同等物の残高は、211,135百万円となっております。",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 21
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "506,344,400",
+   "factor": 1e-06,
+   "src": "C23",
+   "row": "計",
+   "col": "事業年度末現在",
+   "quote": "    計               506,344,400         506,374,000      －           －",
+   "file": "2024Q3_earnings_CyberAgent_Securities.txt",
+   "page": 23
+  }
+ ]
+}

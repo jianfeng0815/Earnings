@@ -1,0 +1,25 @@
+UNIT playtika 2025Q1 files 2 blocks 26 chars 153102 batches 5
+READ playtika 2025Q1 (2, 0, 0)
+READ playtika 2025Q1 (1, 1, 1)
+READ playtika 2025Q1 (3, 1, 1)
+READ playtika 2025Q1 (0, 11, 0)
+READ playtika 2025Q1 (4, 20, 20)
+FACTS playtika 2025Q1 (0, 32, 32)
+FACTS playtika 2025Q1 (1, 7, 7)
+FACTS playtika 2025Q1 (2, 19, 19)
+FACTS playtika 2025Q1 (4, 0, 0)
+FACTS playtika 2025Q1 (3, 38, 38)
+ASSEMBLE playtika 2025Q1 candidates 22 items 8
+AUDIT playtika 2025Q1 (0, 0, 0)
+AUDIT playtika 2025Q1 (2, 0, 0)
+AUDIT playtika 2025Q1 (1, 0, 0)
+AUDIT playtika 2025Q1 (3, 0, 0)
+AUDIT playtika 2025Q1 (4, 8, 4)
+VERIFY playtika 2025Q1 pass False errors 5 stats {'blocks': 26, 'batches': 5, 'source_chars': 153288, 'input_tokens': 122484, 'output_tokens': 249678, 'calls': 16, 'candidates': 22, 'facts': 54, 'facts_merged': 54, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 8}
+  ERR 数字口径冲突: ['contingent_consid_chg', 'prior'] 原文给出 [2.8, 2.9] (['A7.1', 'A12.1'])
+  ERR 要点#4: financial restatement
+  ERR 要点#4: no game-business anchor
+  ERR 要点#5: no game-business anchor
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

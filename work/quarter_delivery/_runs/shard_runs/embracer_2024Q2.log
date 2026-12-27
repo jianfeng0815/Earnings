@@ -1,0 +1,51 @@
+UNIT embracer 2024Q2 files 4 blocks 125 chars 427533 batches 14
+READ embracer 2024Q2 (2, 0, 0)
+READ embracer 2024Q2 (3, 0, 0)
+READ embracer 2024Q2 (4, 0, 0)
+READ embracer 2024Q2 (5, 0, 0)
+READ embracer 2024Q2 (6, 0, 0)
+READ embracer 2024Q2 (7, 0, 0)
+READ embracer 2024Q2 (0, 10, 8)
+READ embracer 2024Q2 (8, 1, 1)
+READ embracer 2024Q2 (1, 60, 60)
+READ embracer 2024Q2 (9, 1, 1)
+READ embracer 2024Q2 (10, 1, 1)
+READ embracer 2024Q2 (11, 2, 2)
+READ embracer 2024Q2 (13, 7, 6)
+READ embracer 2024Q2 (12, 21, 21)
+FACTS embracer 2024Q2 (0, 22, 22)
+FACTS embracer 2024Q2 (3, 0, 0)
+FACTS embracer 2024Q2 (2, 14, 14)
+FACTS embracer 2024Q2 (1, 77, 0)
+FACTS embracer 2024Q2 (6, 0, 0)
+FACTS embracer 2024Q2 (4, 24, 24)
+FACTS embracer 2024Q2 (8, 0, 0)
+FACTS embracer 2024Q2 (5, 75, 0)
+FACTS embracer 2024Q2 (7, 14, 14)
+FACTS embracer 2024Q2 (11, 0, 0)
+FACTS embracer 2024Q2 (10, 0, 0)
+FACTS embracer 2024Q2 (9, 10, 10)
+ASSEMBLE embracer 2024Q2 candidates 100 items 8
+AUDIT embracer 2024Q2 (2, 0, 1)
+AUDIT embracer 2024Q2 (3, 0, 0)
+AUDIT embracer 2024Q2 (4, 0, 0)
+AUDIT embracer 2024Q2 (5, 0, 0)
+AUDIT embracer 2024Q2 (6, 0, 0)
+AUDIT embracer 2024Q2 (0, 1, 4)
+AUDIT embracer 2024Q2 (1, 5, 8)
+AUDIT embracer 2024Q2 (7, 0, 0)
+AUDIT embracer 2024Q2 (9, 0, 0)
+AUDIT embracer 2024Q2 (8, 0, 0)
+AUDIT embracer 2024Q2 (11, 0, 0)
+AUDIT embracer 2024Q2 (10, 0, 0)
+AUDIT embracer 2024Q2 (13, 1, 5)
+AUDIT embracer 2024Q2 (12, 4, 11)
+VERIFY embracer 2024Q2 pass False errors 6 stats {'blocks': 125, 'batches': 14, 'source_chars': 429218, 'input_tokens': 250619, 'output_tokens': 663633, 'calls': 41, 'candidates': 100, 'facts': 46, 'facts_merged': 46, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 29, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 26}
+  ERR 覆盖: 第 12 批缺 facts 答案
+  ERR 覆盖: 第 12 批数字答案未做引文核对
+  ERR 覆盖: 第 13 批缺 facts 答案
+  ERR 覆盖: 第 13 批数字答案未做引文核对
+  ERR 要点#6: no game-business anchor
+  ERR 要点#7: no game-business anchor
+
+=== STDERR ===

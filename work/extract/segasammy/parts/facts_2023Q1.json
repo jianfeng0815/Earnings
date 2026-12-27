@@ -1,57 +1,62 @@
 [
-  {
-    "m": "total_assets",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "501,566",
-    "factor": 1.0,
-    "value": 501566.0,
-    "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2023  501,566  331,347  66.0  1,498.75"
-  },
-  {
-    "m": "total_liabilities",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "170,218",
-    "factor": 1.0,
-    "value": 170218.0,
-    "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 6,
-    "quote": "  Total liabilities as of the end of the fiscal year ended March 31, 2023 increased by ¥27,363 million from the end of\n the previous fiscal year to ¥170,218 million."
-  },
-  {
-    "m": "net_assets",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "331,347",
-    "factor": 1.0,
-    "value": 331347.0,
-    "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2023  501,566  331,347  66.0  1,498.75"
-  },
-  {
-    "m": "equity_ratio",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "66.0",
-    "factor": 1.0,
-    "value": 66.0,
-    "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2023  501,566  331,347  66.0  1,498.75"
-  },
-  {
-    "m": "current_ratio",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "294.1%",
-    "factor": 1.0,
-    "value": 294.1,
-    "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 6,
-    "quote": "  The current ratio at the end of the fiscal year ended March 31, 2023 decreased by 36.7 percentage points from the end\n of the previous fiscal year to 294.1% due to increases in notes and accounts payable - trade, contract liabilities, and\n other factors."
-  }
+ {
+  "m": "total_assets",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "501,566",
+  "factor": 1,
+  "value": 501566.0,
+  "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+  "restated_in": null
+ },
+ {
+  "m": "total_liabilities",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "170,218",
+  "factor": 1,
+  "value": 170218.0,
+  "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 6,
+  "quote": " the previous fiscal year to ¥170,218 million. This was attributable to increases in notes and accounts payable - trade,",
+  "restated_in": null
+ },
+ {
+  "m": "net_assets",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "331,347",
+  "factor": 1,
+  "value": 331347.0,
+  "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+  "restated_in": null
+ },
+ {
+  "m": "equity_ratio",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "66.0",
+  "factor": 1,
+  "value": 66.0,
+  "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+  "restated_in": null
+ },
+ {
+  "m": "current_ratio",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "294.1%",
+  "factor": 1,
+  "value": 294.1,
+  "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 6,
+  "quote": " of the previous fiscal year to 294.1% due to increases in notes and accounts payable - trade, contract liabilities, and other factors.",
+  "restated_in": null
+ }
 ]

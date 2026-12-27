@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "152.2",
+   "factor": 1000,
+   "src": "A6",
+   "row": "Revenue",
+   "col": "Q1",
+   "quote": "Revenue was up 34% year over year at ¥152.2",
+   "file": "2026Q1_earnings_Nexon_Letter.txt",
+   "page": 6
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "58.2",
+   "factor": 1000,
+   "src": "A6",
+   "row": "operating income",
+   "col": "Q1",
+   "quote": "operating income was up 40% at ¥58.2 billion",
+   "file": "2026Q1_earnings_Nexon_Letter.txt",
+   "page": 6
+  },
+  {
+   "m": "maple_franchise_yoy",
+   "period": "current",
+   "raw": "42%",
+   "factor": 1,
+   "src": "B6",
+   "row": "MapleStory Franchise",
+   "col": "Q1",
+   "quote": "Q1 Franchise Revenue Grew 42% Y/Y Driven by MapleStory: Idle RPG and",
+   "file": "2026Q1_presentation_Nexon_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "arc_raiders_units",
+   "period": "current",
+   "raw": "15.5",
+   "factor": 1,
+   "src": "A6",
+   "row": "cumulative unit sales",
+   "col": "Q1",
+   "quote": "reaching cumulative unit sales of 15.5",
+   "file": "2026Q1_earnings_Nexon_Letter.txt",
+   "page": 6
+  }
+ ]
+}

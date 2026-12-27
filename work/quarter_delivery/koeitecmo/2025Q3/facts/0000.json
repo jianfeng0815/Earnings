@@ -1,0 +1,364 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "16,468",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Sales 売上高",
+   "col": "FY25 2Q",
+   "quote": "16,468"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "17,590",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Sales 売上高",
+   "col": "FY24 2Q",
+   "quote": "17,590"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "7,237",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Cost of Sales 売上原価",
+   "col": "FY25 2Q",
+   "quote": "7,237"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "7,763",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Cost of Sales 売上原価",
+   "col": "FY24 2Q",
+   "quote": "7,763"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "9,232",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Gross Profit 売上総利益",
+   "col": "FY25 2Q",
+   "quote": "9,232"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "9,827",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Gross Profit 売上総利益",
+   "col": "FY24 2Q",
+   "quote": "9,827"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "4,841",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "SG&A 販管費",
+   "col": "FY25 2Q",
+   "quote": "4,841"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "4,898",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "SG&A 販管費",
+   "col": "FY24 2Q",
+   "quote": "4,898"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "4,390",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Operating Profit 営業利益",
+   "col": "FY25 2Q",
+   "quote": "4,390"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "4,928",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Operating Profit 営業利益",
+   "col": "FY24 2Q",
+   "quote": "4,928"
+  },
+  {
+   "m": "ord_profit",
+   "period": "current",
+   "raw": "9,026",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Ordinary Profit 経常利益",
+   "col": "FY25 2Q",
+   "quote": "9,026"
+  },
+  {
+   "m": "ord_profit",
+   "period": "prior",
+   "raw": "2,297",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Ordinary Profit 経常利益",
+   "col": "FY24 2Q",
+   "quote": "2,297"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "7,393",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Net Profit　純利益",
+   "col": "FY25 2Q",
+   "quote": "7,393"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "2,337",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Net Profit　純利益",
+   "col": "FY24 2Q",
+   "quote": "2,337"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "current",
+   "raw": "14,920",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Entertainment エンタテインメント",
+   "col": "FY25 2Q",
+   "quote": "14,920"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "prior",
+   "raw": "16,180",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Entertainment エンタテインメント",
+   "col": "FY24 2Q",
+   "quote": "16,180"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "1,240",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusument　アミューズメント",
+   "col": "FY25 2Q",
+   "quote": "1,240"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "1,326",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusument　アミューズメント",
+   "col": "FY24 2Q",
+   "quote": "1,326"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "current",
+   "raw": "323",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Real estate　不動産",
+   "col": "FY25 2Q",
+   "quote": "323"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "prior",
+   "raw": "320",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Real estate　不動産",
+   "col": "FY24 2Q",
+   "quote": "320"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "current",
+   "raw": "100",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other　その他",
+   "col": "FY25 2Q",
+   "quote": "100"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "prior",
+   "raw": "75",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other　その他",
+   "col": "FY24 2Q",
+   "quote": "75"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "-115",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "elimination or corporate 消去・全社",
+   "col": "FY25 2Q",
+   "quote": "-115"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "-311",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "elimination or corporate 消去・全社",
+   "col": "FY24 2Q",
+   "quote": "-311"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "current",
+   "raw": "4,041",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Entertainment エンタテインメント",
+   "col": "FY25 2Q",
+   "quote": "4,041"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "prior",
+   "raw": "4,670",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Entertainment エンタテインメント",
+   "col": "FY24 2Q",
+   "quote": "4,670"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "281",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusument　アミューズメント",
+   "col": "FY25 2Q",
+   "quote": "281"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "237",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusument　アミューズメント",
+   "col": "FY24 2Q",
+   "quote": "237"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "51,070",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and deposits",
+   "col": "As of September 30, 2025",
+   "quote": "51,070"
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "26,487",
+   "factor": 1,
+   "src": "A3",
+   "row": "Securities",
+   "col": "As of September 30, 2025",
+   "quote": "26,487"
+  },
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "153,573",
+   "factor": 1,
+   "src": "A3",
+   "row": "Investment securities",
+   "col": "As of September 30, 2025",
+   "quote": "153,573"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "314,239",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total assets",
+   "col": "As of September 30, 2025",
+   "quote": "314,239"
+  },
+  {
+   "m": "st_borrowings",
+   "period": "current",
+   "raw": "35,000",
+   "factor": 1,
+   "src": "A4",
+   "row": "Short-term borrowings",
+   "col": "As of September 30, 2025",
+   "quote": "35,000"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "65,512",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total liabilities",
+   "col": "As of September 30, 2025",
+   "quote": "65,512"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "248,726",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total net assets",
+   "col": "As of September 30, 2025",
+   "quote": "248,726"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "336,096,924",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of September 30, 2025",
+   "quote": "336,096,924"
+  }
+ ]
+}

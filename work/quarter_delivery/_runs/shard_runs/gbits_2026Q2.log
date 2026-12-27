@@ -1,0 +1,34 @@
+UNIT gbits 2026Q2 files 2 blocks 210 chars 272225 batches 9
+READ gbits 2026Q2 (2, 0, 0)
+READ gbits 2026Q2 (3, 0, 0)
+READ gbits 2026Q2 (4, 0, 0)
+READ gbits 2026Q2 (5, 0, 0)
+READ gbits 2026Q2 (6, 0, 0)
+READ gbits 2026Q2 (7, 0, 0)
+READ gbits 2026Q2 (8, 0, 0)
+READ gbits 2026Q2 (1, 6, 6)
+READ gbits 2026Q2 (0, 50, 49)
+FACTS gbits 2026Q2 (0, 11, 11)
+FACTS gbits 2026Q2 (1, 10, 10)
+FACTS gbits 2026Q2 (3, 0, 0)
+FACTS gbits 2026Q2 (2, 4, 4)
+FACTS gbits 2026Q2 (4, 3, 3)
+FACTS gbits 2026Q2 (5, 4, 4)
+FACTS gbits 2026Q2 (6, 2, 2)
+FACTS gbits 2026Q2 (7, 0, 0)
+FACTS gbits 2026Q2 (8, 0, 0)
+ASSEMBLE gbits 2026Q2 candidates 55 items 8
+AUDIT gbits 2026Q2 (2, 0, 0)
+AUDIT gbits 2026Q2 (3, 0, 0)
+AUDIT gbits 2026Q2 (4, 0, 0)
+AUDIT gbits 2026Q2 (5, 0, 0)
+AUDIT gbits 2026Q2 (6, 0, 0)
+AUDIT gbits 2026Q2 (7, 0, 0)
+AUDIT gbits 2026Q2 (8, 0, 0)
+AUDIT gbits 2026Q2 (1, 0, 2)
+AUDIT gbits 2026Q2 (0, 8, 8)
+VERIFY gbits 2026Q2 pass False errors 2 stats {'blocks': 210, 'batches': 9, 'source_chars': 275489, 'input_tokens': 348044, 'output_tokens': 276922, 'calls': 28, 'candidates': 55, 'facts': 23, 'facts_merged': 23, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 23}
+  ERR 要点#8: non-game / financial / vanity topic: 营业收入
+  ERR 要点#8: non-game / empty-talk wording: 营业收入
+
+=== STDERR ===

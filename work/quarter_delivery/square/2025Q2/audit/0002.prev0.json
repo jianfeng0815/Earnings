@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Q2起计划推多平台新作，首推《Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition》",
+   "ok": false,
+   "reason": "事实和计划状态基本对应，但 basis 是同一句开头的连续三行片段，停在 Edition,” 的逗号，未覆盖后续 and followed by... 至 OCTOPATH TRAVELER 0.” 的整句。"
+  },
+  {
+   "text": "产品数据：Q1 FY2024/3《FINAL FANTASY XVI》销售贡献显著",
+   "ok": false,
+   "reason": "往期销售贡献属纯财务复述，不是本季产品事实；basis 也只到 lead-up to，未覆盖完整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B9",
+   "fact": "本季问答说明，为强化 Switch 2 布局，已宣布《FINAL FANTASY VII REMAKE INTERGRADE》的移植。",
+   "quote": "As part of our multi-platform strategy, we are stepping up our engagement with Switch 2, including by announcing a port of “FINAL FANTASY VII REMAKE INTERGRADE.”"
+  },
+  {
+   "code": "C.2",
+   "fact": "Q1 FY2026/3 已发布《BRAVELY DEFAULT: FLYING FAIRY HD Remaster》以配合 Nintendo Switch 2 上市；同季多平台策略下，部分 6 月 9 日 Xbox Showcase 公布作品当天开放下载。",
+   "quote": "During the first quarter, we released “BRAVELY DEFAULT: FLYING FAIRY HD Remaster” to coincide with the launch of Nintendo Switch 2, and also rolled out several titles under our multi-platform strategy, including some releases we unveiled at Xbox Showcase on June 9 and made available to download the same day."
+  },
+  {
+   "code": "C.2",
+   "fact": "Q2 起多平台新作管线在首推作品之后，还计划依次推出《FINAL FANTASY TACTICS – Ivalice Chronicles》、《DRAGON QUEST I & II HD-2D Remake》与《OCTOPATH TRAVELER 0》。",
+   "quote": "From Q2 onward, we plan to roll out a series of new multi-platform titles, beginning with “Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition,” and followed by “FINAL FANTASY TACTICS – Ivalice Chronicles,” “DRAGON QUEST I & II HD-2D Remake,” and “OCTOPATH TRAVELER 0.”"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：Q1 FY2024/3《FINAL FANTASY XVI》销售贡献显著",
+   "reason": "往期销售贡献/纯财务复述，不是本季具名产品的上线、更新、KPI或问答具体业务说明。"
+  }
+ ]
+}

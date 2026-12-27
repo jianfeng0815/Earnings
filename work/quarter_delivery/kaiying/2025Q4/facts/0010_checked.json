@@ -1,0 +1,112 @@
+{
+ "facts": [
+  {
+   "m": "tax_ytd",
+   "period": "current",
+   "raw": "78,530,533.89",
+   "factor": 1e-06,
+   "src": "A194",
+   "row": "所得税费用",
+   "col": "本期发生额",
+   "quote": "所得税费用                                                                                  78,530,533.89",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 194
+  },
+  {
+   "m": "ni_ytd",
+   "period": "current",
+   "raw": "1,902,212,560.90",
+   "factor": 1e-06,
+   "src": "A195",
+   "row": "净利润",
+   "col": "本期金额",
+   "quote": "净利润                                                          1,902,212,560.90      1,627,575,293.28",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 195
+  },
+  {
+   "m": "ni_ytd",
+   "period": "prior",
+   "raw": "1,627,575,293.28",
+   "factor": 1e-06,
+   "src": "A195",
+   "row": "净利润",
+   "col": "上期金额",
+   "quote": "净利润                                                          1,902,212,560.90      1,627,575,293.28",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 195
+  },
+  {
+   "m": "ocf_ytd",
+   "period": "current",
+   "raw": "2,262,661,914.88",
+   "factor": 1e-06,
+   "src": "A195",
+   "row": "经营活动产生的现金流量净额",
+   "col": "本期金额",
+   "quote": "经营活动产生的现金流量净额                                  2,262,661,914.88      1,753,813,218.18",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 195
+  },
+  {
+   "m": "ocf_ytd",
+   "period": "prior",
+   "raw": "1,753,813,218.18",
+   "factor": 1e-06,
+   "src": "A195",
+   "row": "经营活动产生的现金流量净额",
+   "col": "上期金额",
+   "quote": "经营活动产生的现金流量净额                                  2,262,661,914.88      1,753,813,218.18",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 195
+  },
+  {
+   "m": "end_cash",
+   "period": "current",
+   "raw": "3,914,609,335.47",
+   "factor": 1e-06,
+   "src": "A196",
+   "row": "三、期末现金及现金等价物余额",
+   "col": "期末余额",
+   "quote": "三、期末现金及现金等价物余额                         3,914,609,335.47                    3,248,113,898.58",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 196
+  },
+  {
+   "m": "end_cash",
+   "period": "prior",
+   "raw": "3,248,113,898.58",
+   "factor": 1e-06,
+   "src": "A196",
+   "row": "三、期末现金及现金等价物余额",
+   "col": "期初余额",
+   "quote": "三、期末现金及现金等价物余额                         3,914,609,335.47                    3,248,113,898.58",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 196
+  },
+  {
+   "m": "rnd_ytd",
+   "period": "current",
+   "raw": "595,108,685.97",
+   "factor": 1e-06,
+   "src": "A198",
+   "row": "其中：费用化研发支出",
+   "col": "本期发生额",
+   "quote": "其中：费用化研发支出                                   595,108,685.97                      598,373,081.00",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 198
+  },
+  {
+   "m": "rnd_ytd",
+   "period": "prior",
+   "raw": "598,373,081.00",
+   "factor": 1e-06,
+   "src": "A198",
+   "row": "其中：费用化研发支出",
+   "col": "上期发生额",
+   "quote": "其中：费用化研发支出                                   595,108,685.97                      598,373,081.00",
+   "file": "2025Q4_earnings_恺英网络_Annual_Report.txt",
+   "page": 198
+  }
+ ]
+}

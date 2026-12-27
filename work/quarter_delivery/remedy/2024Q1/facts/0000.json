@@ -1,0 +1,364 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "10.8",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "1–3/2024",
+   "quote": "Revenue                              10.8           6.9"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "6.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "1–3/2023",
+   "quote": "Revenue                              10.8           6.9"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "56.2%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2024",
+   "quote": "Growth in revenue, %              56.2%      -45.4%"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "prior",
+   "raw": "-45.4%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2023",
+   "quote": "Growth in revenue, %              56.2%      -45.4%"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "8,961",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Development fees",
+   "col": "1–3/2024",
+   "quote": "Development fees       8,961         7,648       6,714       7,948       6,440"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "6,440",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Development fees",
+   "col": "1–3/2023",
+   "quote": "Development fees       8,961         7,648       6,714       7,948       6,440"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "1,834",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Royalties",
+   "col": "1–3/2024",
+   "quote": "Royalties               1,834         2,655       1,102        955        471"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "471",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Royalties",
+   "col": "1–3/2023",
+   "quote": "Royalties               1,834         2,655       1,102        955        471"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "-1.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "1–3/2024",
+   "quote": "EBITDA                                   -1.2           -4.9"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "-4.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "1–3/2023",
+   "quote": "EBITDA                                   -1.2           -4.9"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-2.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "1–3/2024",
+   "quote": "Operating profit (EBIT)                    -2.1           -5.6"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-5.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "1–3/2023",
+   "quote": "Operating profit (EBIT)                    -2.1           -5.6"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "current",
+   "raw": "-19.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2024",
+   "quote": "Operating profit, % of revenue        -19.3%      -81.0%"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "prior",
+   "raw": "-81.0%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2023",
+   "quote": "Operating profit, % of revenue        -19.3%      -81.0%"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "-2.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2024",
+   "quote": "Result for review period                   -2.0           -5.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "-5.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2023",
+   "quote": "Result for review period                   -2.0           -5.6"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "3.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "1–3/2024",
+   "quote": "Cash flow from operations                3.3           -3.9"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "-3.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "1–3/2023",
+   "quote": "Cash flow from operations                3.3           -3.9"
+  },
+  {
+   "m": "capex",
+   "period": "current",
+   "raw": "19.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2024",
+   "quote": "Capital expenditures                   19.6*           2.1"
+  },
+  {
+   "m": "capex",
+   "period": "prior",
+   "raw": "2.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2023",
+   "quote": "Capital expenditures                   19.6*           2.1"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "90.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2024",
+   "quote": "Balance sheet total                     90.4         94.2"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "94.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2023",
+   "quote": "Balance sheet total                     90.4         94.2"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "17.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and cash equivalents",
+   "col": "1–3/2024",
+   "quote": "Cash and cash equivalents             17.0         39.8"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "39.8",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and cash equivalents",
+   "col": "1–3/2023",
+   "quote": "Cash and cash equivalents             17.0         39.8"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "21.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2024",
+   "quote": "Net cash                              21.0         43.9"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "43.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2023",
+   "quote": "Net cash                              21.0         43.9"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "73.7%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2024",
+   "quote": "Equity ratio, %                    73.7%      89.1%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "89.1%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2023",
+   "quote": "Equity ratio, %                    73.7%      89.1%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-31.5%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2024",
+   "quote": "Net gearing, %                    -31.5%      -52.3%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-52.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2023",
+   "quote": "Net gearing, %                    -31.5%      -52.3%"
+  },
+  {
+   "m": "fte_avg",
+   "period": "current",
+   "raw": "345",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "1–3/2024",
+   "quote": "345         328"
+  },
+  {
+   "m": "fte_avg",
+   "period": "prior",
+   "raw": "328",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "1–3/2023",
+   "quote": "345         328"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "360",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2024",
+   "quote": "Headcount at the end of period         360         342"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "342",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2023",
+   "quote": "Headcount at the end of period         360         342"
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,516,401",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "Number of shares at the end of period",
+   "col": "1–3/2024",
+   "quote": "13,516,401   13,469,100"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,469,100",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "Number of shares at the end of period",
+   "col": "1–3/2023",
+   "quote": "13,516,401   13,469,100"
+  }
+ ]
+}

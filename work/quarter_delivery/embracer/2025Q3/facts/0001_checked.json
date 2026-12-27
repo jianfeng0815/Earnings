@@ -1,0 +1,160 @@
+{
+ "facts": [
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "111",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net financial items",
+   "col": "本期",
+   "quote": "Net financial items amounted to SEK 111 million (-551) in the quarter.",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "(-551)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net financial items",
+   "col": "上年同期",
+   "quote": "Net financial items amounted to SEK 111 million (-551) in the quarter.",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "-61",
+   "factor": -1,
+   "src": "A11",
+   "row": "Income tax",
+   "col": "本期",
+   "quote": "Income tax amounted to SEK -61 million (71) in the quarter.",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(71)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Income tax",
+   "col": "上年同期",
+   "quote": "Income tax amounted to SEK -61 million (71) in the quarter.",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "-23",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net profit/loss for the quarter",
+   "col": "本期",
+   "quote": "Net profit/loss for the quarter amounted to SEK -23 million (-452)",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "405",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash flow from operating activities",
+   "col": "Jul-Sep 2025",
+   "quote": "Cash flow from operating activities            405       470      862       109      3,492",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "470",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash flow from operating activities",
+   "col": "Jul-Sep 2024",
+   "quote": "Cash flow from operating activities            405       470      862       109      3,492",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "-348",
+   "factor": 1,
+   "src": "A11",
+   "row": "Free cash flow after changes in working capital",
+   "col": "本期",
+   "quote": "Free cash flow after changes in working capital amounted to SEK -348 million (-392)",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "(-392)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Free cash flow after changes in working capital",
+   "col": "上年同期",
+   "quote": "Free cash flow after changes in working capital amounted to SEK -348 million (-392)",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "6,127",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cash",
+   "col": "Sep 30, 2025",
+   "quote": "Cash                                                                     6,127      4,052      7,097",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 13
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "4,052",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cash",
+   "col": "Sep 30, 2024",
+   "quote": "Cash                                                                     6,127      4,052      7,097",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 13
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "4,237",
+   "factor": 1,
+   "src": "A13",
+   "row": "Net Cash (+) / Net Debt (-)",
+   "col": "Sep 30, 2025",
+   "quote": "Net Cash (+) / Net Debt (-)                                           4,237      -13,217      5,434",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 13
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "-13,217",
+   "factor": 1,
+   "src": "A13",
+   "row": "Net Cash (+) / Net Debt (-)",
+   "col": "Sep 30, 2024",
+   "quote": "Net Cash (+) / Net Debt (-)                                           4,237      -13,217      5,434",
+   "file": "2025Q3_earnings_Embracer_Interim_Report.txt",
+   "page": 13
+  }
+ ]
+}

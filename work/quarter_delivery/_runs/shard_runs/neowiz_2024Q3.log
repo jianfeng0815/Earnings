@@ -1,0 +1,47 @@
+UNIT neowiz 2024Q3 files 1 blocks 196 chars 388909 batches 12
+READ neowiz 2024Q3 (2, 0, 0)
+READ neowiz 2024Q3 (3, 4, 4)
+READ neowiz 2024Q3 (1, 14, 14)
+READ neowiz 2024Q3 (0, 35, 33)
+READ neowiz 2024Q3 (6, 0, 0)
+READ neowiz 2024Q3 (5, 1, 1)
+READ neowiz 2024Q3 (7, 0, 0)
+READ neowiz 2024Q3 (4, 3, 3)
+READ neowiz 2024Q3 (8, 0, 0)
+READ neowiz 2024Q3 (9, 0, 0)
+READ neowiz 2024Q3 (10, 0, 0)
+READ neowiz 2024Q3 (11, 20, 20)
+FACTS neowiz 2024Q3 (1, 0, 0)
+FACTS neowiz 2024Q3 (2, 18, 18)
+FACTS neowiz 2024Q3 (0, 20, 0)
+FACTS neowiz 2024Q3 (4, 0, 0)
+FACTS neowiz 2024Q3 (3, 4, 4)
+FACTS neowiz 2024Q3 (5, 4, 4)
+FACTS neowiz 2024Q3 (7, 2, 2)
+FACTS neowiz 2024Q3 (6, 24, 24)
+FACTS neowiz 2024Q3 (9, 0, 0)
+FACTS neowiz 2024Q3 (10, 0, 0)
+FACTS neowiz 2024Q3 (11, 0, 0)
+FACTS neowiz 2024Q3 (8, 8, 8)
+ASSEMBLE neowiz 2024Q3 candidates 75 items 5
+AUDIT neowiz 2024Q3 (2, 0, 0)
+AUDIT neowiz 2024Q3 (3, 0, 0)
+AUDIT neowiz 2024Q3 (4, 2, 0)
+AUDIT neowiz 2024Q3 (5, 0, 0)
+AUDIT neowiz 2024Q3 (0, 2, 4)
+AUDIT neowiz 2024Q3 (1, 1, 1)
+AUDIT neowiz 2024Q3 (6, 0, 0)
+AUDIT neowiz 2024Q3 (7, 0, 0)
+AUDIT neowiz 2024Q3 (8, 0, 0)
+AUDIT neowiz 2024Q3 (9, 0, 0)
+AUDIT neowiz 2024Q3 (10, 0, 0)
+AUDIT neowiz 2024Q3 (11, 0, 0)
+VERIFY neowiz 2024Q3 pass False errors 6 stats {'blocks': 196, 'batches': 12, 'source_chars': 391921, 'input_tokens': 496064, 'output_tokens': 435502, 'calls': 37, 'candidates': 75, 'facts': 21, 'facts_merged': 21, 'items': 5, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 24}
+  ERR 要点#4: non-game / financial / vanity topic:  Golf 
+  ERR 要点#4: no game-business anchor
+  ERR 要点#5: non-game / financial / vanity topic: Token
+  ERR 要点#5: no game-business anchor
+  ERR 复核发现未进表的重点: 2024年5月《스컬》移动版全球正式上线 (A10)
+  ERR 复核发现未进表的重点: 2024年6月《피망 포커》《피망 섯다》在갤럭시 스토어正式上线 (A10)
+
+=== STDERR ===

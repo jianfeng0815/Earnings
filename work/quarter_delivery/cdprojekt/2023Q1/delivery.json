@@ -1,0 +1,29 @@
+{
+ "slug": "cdprojekt",
+ "quarter": "2023Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 147,
+  "batches": 7,
+  "source_chars": 225733,
+  "input_tokens": 269970,
+  "output_tokens": 420927,
+  "calls": 22,
+  "candidates": 60,
+  "facts": 37,
+  "facts_merged": 37,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 9,
+  "audit_missing_rejected_by_content_rules": 2,
+  "read_batches_without_candidates": 9
+ },
+ "benchmark": null,
+ "materials": [
+  "2023Q1_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+  "2023Q1_presentation_CD Projekt_Presentation.txt",
+  "2023Q1_transcript_CD Projekt_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

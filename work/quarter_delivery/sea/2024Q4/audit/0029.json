@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Free Fire 2024年度bookings同比增长34%",
+   "ok": true,
+   "reason": "C.2连续整句逐字支持Free Fire、annual bookings、34% year-on-year、2024及已发生增长，属产品KPI。"
+  },
+  {
+   "text": "产品数据：Free Fire 2024年FHD AU同比增28%、远高于1亿",
+   "ok": true,
+   "reason": "C.2连续摘录覆盖28%、well above 100 million和2024的完整事实句，Free Fire由紧邻上下文逐字支持。"
+  },
+  {
+   "text": "产品数据：Free Fire在尼日利亚改善连接速度后，12月活跃用户同比增90%",
+   "ok": true,
+   "reason": "C.2完整连续句逐字支持尼日利亚、连接速度改善后、December、active users、90% year-on-year；产品名由紧邻Free Fire区域句支持。"
+  },
+  {
+   "text": "分析：Free Fire用户增长可由运营更新/IP联动激活新老用户、本地服务器改善连接质量解释",
+   "ok": false,
+   "reason": "C.4对应原文块未给出，无法核验连续摘录与答者；C.2只逐字支持更新/IP联动及连接速度改善，不足以支持本地服务器和合成因果解释。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "Garena游戏业务指引：2025年用户基数和bookings均预计双位数同比增长，并继续扩大用户基数、拓宽内容供给。",
+   "quote": "Looking ahead into 2025, we will continue scaling our user base and broadening our content offerings. We now expect Garena to grow double-digit year-on-year for both user base and bookings in 2025."
+  },
+  {
+   "code": "C.2",
+   "fact": "Free Fire 当前在超过160个市场被游玩，并由本地团队把各地趋势和元素带入游戏以实现超本地化。",
+   "quote": "While Free Fire is a global game played in more than 160 markets, our local teams put a lot of effort into bringing each market's local trends and elements into the game to make it feel hyper-local for gamers everywhere."
+  },
+  {
+   "code": "C.2",
+   "fact": "Free Fire 以与 Naruto Sleep Pardon 的 IP 联动开启2025年，该联动用户反馈极正面并带来强开局。",
+   "quote": "and we started 2025 with the Free Fire and the Naruto Sleep Pardon IP collaboration. Our users have responded extremely positively to this collaboration, giving Free Fire a strong start to the year."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Free Fire用户增长可由运营更新/IP联动激活新老用户、本地服务器改善连接质量解释",
+   "reason": "综合因果分析而非具名产品事实，且合并了本批无法逐字核验的本地服务器、答者与因果强度，应删除。"
+  }
+ ]
+}

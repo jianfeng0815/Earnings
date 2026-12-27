@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "16.9",
+   "factor": 1,
+   "src": "B28",
+   "row": "Q2 2025: REVENUE",
+   "col": "Q2 2025",
+   "quote": "16.9"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "10.3",
+   "factor": 1,
+   "src": "B28",
+   "row": "Q2 2025: REVENUE",
+   "col": "Q2 2024",
+   "quote": "10.3"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "+64%",
+   "factor": 1,
+   "src": "B28",
+   "row": "Q2 2025: REVENUE",
+   "col": "Q2 2025",
+   "quote": "+64%"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "4.2",
+   "factor": 1,
+   "src": "B30",
+   "row": "EBITDA (EURm)",
+   "col": "Q2 2025",
+   "quote": "4.2"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "-2.4",
+   "factor": 1,
+   "src": "B30",
+   "row": "EBITDA (EURm)",
+   "col": "Q2 2024",
+   "quote": "-2.4"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-0.5",
+   "factor": 1,
+   "src": "B30",
+   "row": "EBIT(EURm)",
+   "col": "Q2 2025",
+   "quote": "-0.5"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-3.2",
+   "factor": 1,
+   "src": "B30",
+   "row": "EBIT(EURm)",
+   "col": "Q2 2024",
+   "quote": "-3.2"
+  }
+ ]
+}

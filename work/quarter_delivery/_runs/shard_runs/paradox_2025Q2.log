@@ -1,0 +1,20 @@
+UNIT paradox 2025Q2 files 2 blocks 26 chars 99160 batches 4
+READ paradox 2025Q2 (1, 2, 2)
+READ paradox 2025Q2 (3, 2, 2)
+READ paradox 2025Q2 (2, 22, 22)
+READ paradox 2025Q2 (0, 20, 16)
+FACTS paradox 2025Q2 (2, 14, 14)
+FACTS paradox 2025Q2 (1, 58, 58)
+FACTS paradox 2025Q2 (0, 32, 32)
+ASSEMBLE paradox 2025Q2 candidates 42 items 8
+AUDIT paradox 2025Q2 (1, 0, 2)
+AUDIT paradox 2025Q2 (0, 5, 9)
+AUDIT paradox 2025Q2 (3, 1, 2)
+AUDIT paradox 2025Q2 (2, 2, 8)
+VERIFY paradox 2025Q2 pass False errors 4 stats {'blocks': 26, 'batches': 4, 'source_chars': 99481, 'input_tokens': 70362, 'output_tokens': 309512, 'calls': 12, 'candidates': 42, 'facts': 68, 'facts_merged': 68, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 18, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: Victoria 3 本季被列入 evergreen games，并称会继续长期开发。 (B.1)
+  ERR 复核发现未进表的重点: 针对 Age of Wonders 4 expansion 的定价问答，Alex Bricca 的同一回答还说明公司会检 (B.4)
+
+=== STDERR ===

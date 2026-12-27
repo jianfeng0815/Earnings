@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "634.8",
+   "factor": 1000,
+   "src": "B10",
+   "row": "Assets",
+   "col": "As of the end of Sep. 2024",
+   "quote": "      Assets                         653.9       634.8        -19.1"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "265.9",
+   "factor": 1000,
+   "src": "B10",
+   "row": "Total Liabilities",
+   "col": "As of the end of Sep. 2024",
+   "quote": "Total Liabilities                             296.2       265.9        -30.3"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "368.9",
+   "factor": 1000,
+   "src": "B10",
+   "row": "Total Net Assets",
+   "col": "As of the end of Sep. 2024",
+   "quote": "Total Net Assets                            357.7       368.9       +11.2"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "58.0%",
+   "factor": 1,
+   "src": "B10",
+   "row": "Equity ratio",
+   "col": "As of the end of Sep. 2024",
+   "quote": "Equity ratio                               54.6%       58.0%         +3.4p"
+  }
+ ]
+}

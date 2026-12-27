@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Control第二季度累计销量突破500万份；Alan Wake 2 2024年底销量超200万份，Q2销售稳定",
+   "ok": false,
+   "reason": "可见的 B19 第一条 basis 未覆盖整句，原文同句还接 'and game started to generate royalties.'；其余 Control/500 万部分不能由本批可见块逐字核验，按不确定从严判 false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B17",
+   "fact": "FBC: FIREBREAK 于 6 月 17 日上线，6-8 月有补丁和更新，9 月有首个 Major Update。",
+   "quote": "  Launch                                                                                             1st Major                             Patches and\n   June 17th                                                Update                               updates\n                                                                       September                                     June - August"
+  }
+ ],
+ "junk": []
+}

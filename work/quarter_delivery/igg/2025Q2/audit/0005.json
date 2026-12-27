@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Doomsday 8月流水近HKD 110 million，此前约HKD 80 million并创历史高",
+   "ok": true,
+   "reason": "引文是 D.1 连续完整句；同段前文逐字出现 For Doomsday，nearly HKD 110 million、around HKD 80 million、August 已达成 historical high 均逐字支持，未扩张因果或答者。"
+  },
+  {
+   "text": "产品数据：截至6月30日MAU：Lords Mobile 7.7 million、Doomsday 3 million、Viking Rise 3 million",
+   "ok": true,
+   "reason": "引文是 D.1 连续完整句，逐字包含 data until June 30th、in terms of MAU 及三款产品和数字；无计划状态或因果扩张。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "1H25具名产品收入KPI：Doomsday约HKD 520 million、Viking Rise HKD 360 million、Lords Mobile HKD 1.15 billion；Doomsday上半年进行了迭代、优化和测试，Q3短期/长期ROI及留存超预期。",
+   "quote": "For our games, Doomsday contributes to HKD 520 million, Viking Rise HKD 360 million, Lords Mobile HKD 1.15 billion, very stable. For Doomsday, for the first half, the revenue is around HKD 520 million, with a monthly average of over HKD 80 million, very stable. During the period, we have done a lot of iteration, optimization, and tests. In Q3, the ROI in terms of short-term and long-term, and also the retention, all exceeded our expectations."
+  },
+  {
+   "code": "D.1",
+   "fact": "过去半年月流水维持HKD 417 million，其中Lords Mobile约HKD 200 million/月。",
+   "quote": "Now let's look at the PPT. First, let's turn to page seven. This is our gross billing performance. In the past half year, our game business have seen a very stable growth, no abrupt fluctuation at all. For our APP Business, there is also a very steady growth. The monthly gross billing is maintained at HKD 417 million, out of which, Lords Mobile contribute to around HKD 200 million per month."
+  },
+  {
+   "code": "D.1",
+   "fact": "Fate War 于8月推出，前3周流水超HKD 20 million，并被管理层称为公司所有新游中最佳开局、未来数年的新增长引擎。",
+   "quote": "The most important one is that in August, we have a new game introduced called Fate War. Based on its solid quality and innovative gameplay, for the first 3 weeks, the gross billing exceeds HKD 20 million. Actually, after all the years of efforts, it is the best opening for all our new games. We believe that this new game will become a brand-new growth engine for the coming years."
+  },
+  {
+   "code": "D.1",
+   "fact": "Fate War 初始前三周 MAU 1.2 million、流水 HKD 20 million，留存/付费/ROI 超过 Doomsday 与 Lords Mobile；因品质获 Apple App Store 和 Google Play Store 全球推荐；8月注册/获客 1.2 million，9月底新版本将大幅增加日获客，后续继续营销推广。",
+   "quote": "Let's turn to page 10. This is our new SLG game, Fate War. It is the simulation and a strategy game with combination of SLG. Its initial first three week MAU, 1.2 million, with a gross billing of HKD 20 million. Now for the retention payments and ROI data, it exceeds that of the Doomsday and the Lords Mobile. This game has a very good quality and performance. Because of its good quality, it has also been featured globally on Apple App Store and the Google Play Store. In August, we actually had 1.2 million of registered users, acquired users. In the end of September, with the new version, we will greatly increase the daily user acquisition. Later, we will continue our marketing and promotion of this new game."
+  },
+  {
+   "code": "D.1",
+   "fact": "Doomsday 计划12月引入 Attack on Titan 日本IP以使月流水超过 $20 million；管理层还称 Fate War 后续将继续丰富内容、优化数据并尝试推动收入创新高。",
+   "quote": "For the games, Doomsday, after our efforts for the first half of this year and also the previous year, in total one and a half years of continuous revision and iteration, upgrading and testing and optimization, finally, it's come back to normal. In August, it reached a historical high. The second half, it will ride on the tide. In December, we will also introduce the famous Japanese IP, Attack on Titan, to exceed a monthly gross billing of over $20 million. For the new games, that is the Fate War, we will continue to enrich the content, optimize the data, and we will try our best to push the revenue to a new high."
+  },
+  {
+   "code": "C13",
+   "fact": "C13给出1H25具名产品收入与同比：Lords Mobile HK$1,147M（-14%）、Doomsday: Last Survivors HK$524M（+6%）、Viking Rise HK$364M（+18%）；并说明 Viking Rise 持续增强游戏内容、1H25稳健增长并为2H25蓄势。",
+   "quote": " (HK$ million)                          1H24     1H25   YoY (%)                                         Notes\n\n Consolidated revenue                            2,735     2,721     -1%\n                                                                                                               -  The Group’s revenue remains steady and diversified, driven by the contributions of strategy games    Revenue from Games                        2,326     2,191     -6%\n                                                                                       “Doomsday: Last Survivors” and “Viking Rise”, along with the APP Business.\n                                 Lords Mobile      1,338     1,147     -14%    -  Through ongoing enhancements in gameplay, “Doomsday: Last Survivors” has achieved a new\n                                                                                 high in monthly gross billing in 1H25.\n                   Doomsday: Last Survivors       493      524    +6%\n                                                                                                               -  “Viking Rise” has continued to enhance game content, achieving steady growth in 1H25 and\n                                                                                                                  building momentum for 2H25.\n                                      Viking Rise       309      364    +18%      building momentum for 2H25."
+  },
+  {
+   "code": "D.1",
+   "fact": "6月继续削减广告成本并将部分预算转向 Fate War，Lords Mobile MAU 小幅下滑主要由广告削减造成，对整体收入影响很小。",
+   "quote": "Actually, in June, we continued to reduce some of the advertising costs, and some budget have been diverted to Fate War, we can see that there is some slight drop of the MAU of Lords Mobile. It is mainly due to the advertising cut, it has very little impact on our overall revenue."
+  }
+ ],
+ "junk": []
+}

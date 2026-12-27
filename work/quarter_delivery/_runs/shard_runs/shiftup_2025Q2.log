@@ -1,0 +1,40 @@
+UNIT shiftup 2025Q2 files 2 blocks 130 chars 269994 batches 9
+READ shiftup 2025Q2 (2, 0, 0)
+READ shiftup 2025Q2 (3, 0, 0)
+READ shiftup 2025Q2 (4, 0, 0)
+READ shiftup 2025Q2 (5, 0, 0)
+READ shiftup 2025Q2 (6, 0, 0)
+READ shiftup 2025Q2 (1, 41, 41)
+READ shiftup 2025Q2 (0, 17, 17)
+READ shiftup 2025Q2 (7, 8, 8)
+READ shiftup 2025Q2 (8, 15, 15)
+FACTS shiftup 2025Q2 (2, 30, 30)
+FACTS shiftup 2025Q2 (1, 1, 1)
+FACTS shiftup 2025Q2 (3, 2, 2)
+FACTS shiftup 2025Q2 (0, 38, 0)
+FACTS shiftup 2025Q2 (6, 0, 0)
+FACTS shiftup 2025Q2 (4, 12, 12)
+FACTS shiftup 2025Q2 (5, 0, 0)
+FACTS shiftup 2025Q2 (7, 22, 22)
+FACTS shiftup 2025Q2 (8, 24, 24)
+ASSEMBLE shiftup 2025Q2 candidates 80 items 8
+AUDIT shiftup 2025Q2 (2, 0, 0)
+AUDIT shiftup 2025Q2 (3, 0, 0)
+AUDIT shiftup 2025Q2 (4, 0, 0)
+AUDIT shiftup 2025Q2 (5, 0, 0)
+AUDIT shiftup 2025Q2 (6, 0, 0)
+AUDIT shiftup 2025Q2 (1, 1, 4)
+AUDIT shiftup 2025Q2 (0, 2, 3)
+AUDIT shiftup 2025Q2 (7, 2, 2)
+AUDIT shiftup 2025Q2 (8, 4, 7)
+VERIFY shiftup 2025Q2 pass False errors 8 stats {'blocks': 130, 'batches': 9, 'source_chars': 271945, 'input_tokens': 333418, 'output_tokens': 506750, 'calls': 28, 'candidates': 80, 'facts': 45, 'facts_merged': 45, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 19}
+  ERR 要点#5: financial restatement
+  ERR 要点#5: no game-business anchor
+  ERR 复核发现未进表的重点: 2025.01.01~2025.06.30半期分产品营收KPI：<승리의 여신: 니케>营业收益774亿韩元、占比50. (A8)
+  ERR 复核发现未进表的重点: 2Q25 <승리의 여신: 새로운 희망>以成功的初期指标进入中国市场 (B6)
+  ERR 复核发现未进表的重点: ’25年2季度<승리의 여신: 니케> IP成绩同比上升17.3%至451亿韩元，全球版基于稳定用户指标和live se (B9)
+  ERR 复核发现未进表的重点: 5月22日<승리의 여신: 새로운 희망>(중국)在中国市场正式上线，之后依次推出'도로시'、'모더니아'、'헬름'等角 (B9)
+  ERR 复核发现未进表的重点: ’25年下半年<승리의 여신: 니케>期待成绩以与去年同期相似水平为目标。 (B9)
+  ERR 复核发现未进表的重点: <스텔라 블레이드> PC版本于'25年6月12日上线。 (B10)
+
+=== STDERR ===

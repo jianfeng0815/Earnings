@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Bingo Blitz本季度收入$153.7 million，环比-3%、同比-5.4%",
+   "ok": true,
+   "reason": "B.2 有同一完整句，产品名、$153.7 million、this quarter、down 3% sequentially/5.4% year-over-year 均逐字匹配；引文连续覆盖整句。"
+  },
+  {
+   "text": "产品数据：Disney Solitaire本季度收入$123.3 million，环比+72.1%，为公司史上增长最快作品",
+   "ok": true,
+   "reason": "B.2 三句连续完整摘录；收入、环比+72.1%和 growing faster than any title in our history 均逐字支持。"
+  },
+  {
+   "text": "产品数据：June's Journey本季度收入$76.0 million，环比+8.7%、同比+10.4%，为工作室2024年Q2以来最佳季度",
+   "ok": true,
+   "reason": "B.2 两句连续完整摘录；$76.0 million、8.7%、10.4% 与 best quarter for the studio since Q2 of 2024 均逐字匹配。"
+  },
+  {
+   "text": "战略指引：管理层称June's Journey未来可成为日百万美元级游戏",
+   "ok": true,
+   "reason": "B.2 完整句逐字支持 can become a million-dollar a day game over time，强度为可/over time；引文连续覆盖整句。"
+  },
+  {
+   "text": "业绩会问答：问D2C平台增量机会；答DTC覆盖全产品、年化$1.2 billion，Bingo Blitz为同比最大驱动之一",
+   "ok": true,
+   "reason": "B.3 有提问和 Tae Lee 回答正文；引文为连续完整句，DTC across all games、$1.2 billion a year、Bingo Blitz 为 biggest year-over-year drivers 之一均匹配。"
+  },
+  {
+   "text": "业绩会问答：问Disney Solitaire为何Q1前置UA；答Q4回本支持，Q4至Q1回报几乎未恶化",
+   "ok": true,
+   "reason": "B.4 有 Doug Creutz 问句和 Tae Lee 回答正文；引文连续覆盖两句，Q4 paybacks、Q4 to Q1 sequential step-up、little degradation in return profile 均逐字支持。"
+  },
+  {
+   "text": "分析：Disney Solitaire收入环比大增，可由重投UA、Q4回本支持及回报几乎未恶化解释",
+   "ok": false,
+   "reason": "关键 B.1/重投UA指引在本批原文块不可核验，且可由...解释是跨引文合成的因果分析；B.4 引文未覆盖真正说明 revenue performance 的后句，因果强度无法逐字核验。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "本季公司前三大收入产品为 Bingo Blitz、Disney Solitaire 和 June's Journey。",
+   "quote": "Let's turn to the portfolio, starting with performance in our top three revenue titles for the quarter: Bingo Blitz, Disney Solitaire, and June's Journey."
+  },
+  {
+   "code": "B.2",
+   "fact": "Bingo Blitz 本季仍为 iOS 与 Google Play 全球第一 bingo 游戏、品类领导者，且本季 DTC 业务强增长与 mix shift 支撑其经济模型。",
+   "quote": "Bingo Blitz remains the number one bingo title worldwide across iOS and Google Play and continues to operate as a category leader in a winner-takes-most market. While the quarter reflected a slower start to the year, the underlying economics remain resilient due to the strong growth of Bingo Blitz's DTC business. As we've noted before, DTC is a meaningful lever for Bingo's economics, and that mix shift continues to support the financial profile of the franchise."
+  },
+  {
+   "code": "B.2",
+   "fact": "本季问答中称 Q1 大量营销投放集中于 Disney Solitaire，收入超预期来自回报、放大投放和去年玩家群；Q3/Q4 起始玩家群在 day 180/day 240 回报随时间改善，并支持减少部分 UA 后仍维持收入水平。",
+   "quote": "With that said, as we think about sort of broader performance. If you think about where the spend was really concentrated in the quarter, a lot of it went to Disney Solitaire. It's important to highlight that not only was the revenue outperformance due to the returns and the amplified spend, but the performance of the cohorts from last year. The cohorts of players in Disney Solitaire that started playing in Q3 and Q4, as they went through the cycle and as we looked at day 180 and day 240 returns, the performance improved over time. That gives us confidence in the outlook that we'll be able to sustain the revenue levels even as we pull back on some of that UA spend."
+  },
+  {
+   "code": "B.3",
+   "fact": "业绩会问答中管理层称 Slotomania 本季度将增长 4%。",
+   "quote": "I think when you look at the result of Slotomania this quarter, and I said it in the last conversation three months ago, that we're going to grow this quarter. This quarter will grow 4%."
+  },
+  {
+   "code": "B.3",
+   "fact": "本季问答中称 Bingo（Bingo Blitz）的较慢开局是非 SuperPlay 业务同比压力主因，但 DTC in Bingo 在 Q1 显著加速并稳住经济表现。",
+   "quote": "Again, I think it's important to note that you have to think about the category, outside of SuperPlay being modestly better sequentially, although still down year-over-year, with most of that year-over-year pressure tied to Bingo's slower start to the year that we spoke about. Again, offset by the fact that DTC in Bingo really accelerated in Q1, holding sort of the economic stable."
+  },
+  {
+   "code": "B.4",
+   "fact": "业绩会问答中称 Disney Solitaire 去年下半年获取的较老 cohorts 在 Q1 继续表现良好并带来显著增长；前期 UA 之后的增长由留存、变现、live ops 执行和保持 cohorts 产能驱动。",
+   "quote": "You see meaningful continued growth coming from the older cohorts in Disney Solitaire that were acquired in the second half of last year, continuing to perform well in Q1 because of, again, our business is roadmap-based, right? After the upfront UA period, what drives growth? It's retention, monetization, live ops execution, and the ability to keep cohorts productive over time."
+  },
+  {
+   "code": "B.4",
+   "fact": "在 Disney Solitaire Q1 前置 UA 问答中，管理层称因该机会进一步增加/加速投放，并称这解释本季收入表现及 adjusted EBITDA 影响。",
+   "quote": "Doug Creutz\nThank you. You talked about how good the KPIs are for Disney Solitaire. Clearly that gave you a lot of confidence to invest in it in Q1. Can you talk about tactically why you think it's advantageous to load so much of your UA spend for the game into Q1 rather than spreading it more evenly across the year? Is there something about the dynamics of the market in Q1 that make it so? Is it about the cadence of content for the game? Can you kind of go into why you feel like it's better to have so much of your marketing spend early in the year? Thanks.\n\n### Tae Lee\nDoug, thanks for the question. For us, because we're in that purchase space, right, you always have to think about the marketing spend or campaign alongside, sort of product innovation and things in the roadmap. I want to kind of go back to what I mentioned on one of the prior questions, where going into the year, it was always the plan that it would be front-loaded. It was always the plan that it would be in Q1 because again, because of the paybacks that we saw in Q4, and payback literally just is if you spend it, and how quickly you make it back, and then the strength of the cohort is after you've made it all back, what do you continue to gain? The important thing to note is even with the sequential step-up in marketing that we saw from Q4 to Q1, that there was little degradation in the return profile. With that opportunity, we increased or accelerated the spend further. That's what you're seeing in sort of the consolidated number and why you have the revenue performance being where it's at and the impact on adjusted EBITDA."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Disney Solitaire收入环比大增，可由重投UA、Q4回本支持及回报几乎未恶化解释",
+   "reason": "模型合成的因果分析，不是逐字产品事实；关键重投UA指引在本批原文块不可核验，且 B.4 引文未覆盖真正说明 revenue performance 的后句，因果强度与引文覆盖不一致。"
+  }
+ ]
+}

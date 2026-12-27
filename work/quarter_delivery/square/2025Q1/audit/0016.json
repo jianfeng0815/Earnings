@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问HD Game如何稳定收益；管理层答战略设计整体组合、持续交付，大作日历避免蚕食并平衡中小作。",
+   "ok": false,
+   "reason": "basis 从问句句尾和 A. 开头截片段，最后停在 to，未连续覆盖完整句；且要点为无具名产品的组合/日历战略表述，按规则一律 false。"
+  },
+  {
+   "text": "业绩会问答：问HD games中期稳定收益风控；管理层答保质成本平衡、FY2026/3重建销售营销、持续PC及多平台供给。",
+   "ok": false,
+   "reason": "basis 非连续摘录，把 strengthen our marketing and 与 promotions 直接拼接并缺 Advancing our 句首；未覆盖整句，且为无具名产品风控/多平台战略表态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "E.12",
+   "fact": "本季业绩会问答问句具名说明：HD Game 子分部因 DRAGON QUEST III HD-2D Remake 成功转黑，Life is Strange: Double Exposure 销售迟缓和 AAA 缺席凸显利润水平脆弱。",
+   "quote": "Q.  Your HD Game sub-segment turned into the black thanks to the success of “DRAGON QUEST III HD-2D Remake,” but sluggish sales of “Life is Strange: Double Exposure” and the absence of AAA titles highlighted the fragility of your profit levels."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问HD Game如何稳定收益；管理层答战略设计整体组合、持续交付，大作日历避免蚕食并平衡中小作。",
+   "reason": "无具名游戏产品的组合/发售日历战略表态；basis 截问句句尾且 A. 回答停在 to，未连续覆盖完整句，按规则不进表。"
+  },
+  {
+   "text": "业绩会问答：问HD games中期稳定收益风控；管理层答保质成本平衡、FY2026/3重建销售营销、持续PC及多平台供给。",
+   "reason": "风控/销售营销/多平台计划无具名游戏产品；basis 把 marketing and 与 promotions 非连续拼接并缺句首 Advancing our，未连续覆盖整句，按规则不进表。"
+  }
+ ]
+}

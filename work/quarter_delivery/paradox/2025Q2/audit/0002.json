@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：已宣布并筹备《Europa Universalis V》与《Vampire: The Masquerade – Bloodlines 2》两项主要发布",
+   "ok": true,
+   "reason": "B.1 引文为连续两整句，逐字给出 two major releases、already announced、we're building for 及两款产品名；未写日期/答者/因果，状态一致。"
+  },
+  {
+   "text": "业绩会问答：问《Cities: Skylines II》等长期DLC模型是否转订阅；答因活跃玩家基础继续开发，玩家想要更多内容",
+   "ok": false,
+   "reason": "B.3 basis 从完整问题句中段截断，漏掉 Europa Universalis V 等范围；且随后关于订阅模型的回答未覆盖。因果单句正确但引文不覆盖整句/答覆，范围与完整性不达标。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "本季推迟 Cities: Skylines II 的 Bridges and Ports expansion。",
+   "quote": "We also postponed the Bridges and Ports expansion for Cities: Skylines II, which lowered the revenue and profit a bit."
+  },
+  {
+   "code": "B.1",
+   "fact": "Victoria 3 本季被列入 evergreen games，并称会继续长期开发。",
+   "quote": "Victoria 3 is now in a very positive sentiment in the market. We are really happy to see that it joins one of the portfolio games as what we call the evergreen games that we continue to develop over time."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 Stellaris 本体发布/更新及 DLC 发布：原文称 released for Stellaris the base game、updated the base game as well and released a DLC for it。",
+   "quote": "We also released for Stellaris the base game and updated the base game as well and released a DLC for it."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 grand strategy 侧原文称 released three DLCs for PC and one for console，随后列出 Legacy of Persia for Crusader Kings III、Biogenesis for Stellaris、Charters of Commerce for Victoria 3，以及 console The Steppe for Crusader Kings III。",
+   "quote": "On the grand strategy side, we released three DLCs for PC and one for console. Console was the Legacy of Persia for Crusader Kings III and the PC ones Biogenesis for Stellaris, Charters of Commerce for Victoria 3, and console The Steppe for Crusader Kings III again."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 Age of Wonders 4 获得 Giant Kings DLC，且 Empire of Sin 发布最终补全内容以完成发布时承诺。",
+   "quote": "Age of Wonders 4 got the DLC Giant Kings and we released the final piece of the puzzle for Empire of Sin to make it complete for what we promised the gamers upon release in 2021, was it, or 2020?"
+  },
+  {
+   "code": "B.1",
+   "fact": "本季 Paradox Arc 试发 Escape the Mad Empire 与 Darfall 两款新游戏，并发布 Across the Obelisk 的两款 minor DLC：Two Lovers: Spider Queen 和 The Sunken Temple。",
+   "quote": "We had a couple of releases on Paradox Arc as well: Escape the Mad Empire and Darfall were new games that we tried out, and the two minor DLCs for the game Across the Obelisk, Two Lovers: Spider Queen and The Sunken Temple, namely."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季收入 top contributors 名单包括 Cities: Skylines、Cities: Skylines II、Crusader Kings III、Age of Wonders 4、Stellaris，并称 also added Victoria 3 and Age of Wonders 4、seven on the list now。",
+   "quote": "Top contributors, we have Cities: Skylines and Cities: Skylines II. We have top contributors to revenue: Cities: Skylines, Cities: Skylines II, Crusader Kings III, Age of Wonders 4, Stellaris. We have also added Victoria 3 and Age of Wonders 4. We have seven on the list now because the distance between number four and seven is very, very small."
+  },
+  {
+   "code": "B.3",
+   "fact": "本季问答中，针对 Europa Universalis V、Hearts of Iron IV、Stellaris、Crusader Kings III、Cities: Skylines II 等长期 DLC 产品，管理层说明 subscription 是 DLC 目录成本高的替代方式，正在同时看两种模型；Alex 补充新玩家可买 base game 后买 one month of subscription 试用 DLCs。",
+   "quote": "Several of Paradox franchises, for example, Europa Universalis V, Hearts of Iron IV, Stellaris, Crusader Kings III, Cities: Skylines II, etc., are long-running endless games with extensive DLC support. Is there a plan to gradually scale down these models, such as moving toward subscription models? Are these games still expected to receive major content for years to come? How can Paradox address the perception of the high cumulative cost for DLC for older games?\n\n### Fredrik Wester (CEO, Paradox Interactive)\n\nGood question. Another one. The games have had active player bases and that's the reason we continue to develop for them because basically people want more content for the games. They expect more content for the games and they enjoy the content, mostly the content that we put out there. We have chosen this business model because it's flexible for the gamers. You can buy what you're interested in and skip the rest. There is also, as we know, a big modding scene and people are doing mods as well, both for new assets and for old. You can also use these ones mostly for free, I think. On top of this, we are aware that the whole catalog of DLCs over time tends to be a bit costly and therefore subscription has been a good sort of alternative way to enjoy our games as a gamer as well. We are looking at both models actually going forward. We will see how we develop it in the future. The most important thing is that people get the chance to enjoy our games to as large extent as possible.\n\n### Alex Bricca (CFO, Paradox Interactive)\n\nIf you're completely new into an old franchise that has several DLCs, you can buy the base game, and then you can buy one month of subscription. You can try out as many DLCs as you have time for."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问《Cities: Skylines II》等长期DLC模型是否转订阅；答因活跃玩家基础继续开发，玩家想要更多内容",
+   "reason": "问是否转订阅却只摘因活跃玩家基础继续开发，未覆盖后面的 subscription/both models 答复；引文截断且范围漏列，作为进表要点会误导，应删除/重做。"
+  }
+ ]
+}

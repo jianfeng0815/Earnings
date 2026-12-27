@@ -1,0 +1,18 @@
+UNIT konami 2024Q4 files 2 blocks 39 chars 108212 batches 4
+READ konami 2024Q4 (1, 12, 12)
+READ konami 2024Q4 (2, 25, 25)
+READ konami 2024Q4 (0, 37, 37)
+READ konami 2024Q4 (3, 9, 9)
+FACTS konami 2024Q4 (2, 0, 0)
+FACTS konami 2024Q4 (1, 2, 2)
+FACTS konami 2024Q4 (0, 4, 4)
+FACTS konami 2024Q4 (3, 3, 3)
+ASSEMBLE konami 2024Q4 candidates 83 items 6
+AUDIT konami 2024Q4 (1, 1, 4)
+AUDIT konami 2024Q4 (3, 0, 9)
+AUDIT konami 2024Q4 (0, 3, 15)
+AUDIT konami 2024Q4 (2, 3, 9)
+VERIFY konami 2024Q4 pass False errors 1 stats {'blocks': 39, 'batches': 4, 'source_chars': 108779, 'input_tokens': 84388, 'output_tokens': 272645, 'calls': 13, 'candidates': 83, 'facts': 4, 'facts_merged': 4, 'items': 6, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 4}
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,31 @@
+UNIT nexon 2024Q1 files 3 blocks 55 chars 171271 batches 6
+READ nexon 2024Q1 (2, 19, 19)
+READ nexon 2024Q1 (1, 32, 24)
+READ nexon 2024Q1 (0, 20, 18)
+READ nexon 2024Q1 (3, 24, 24)
+READ nexon 2024Q1 (5, 7, 7)
+READ nexon 2024Q1 (4, 27, 26)
+FACTS nexon 2024Q1 (0, 10, 10)
+FACTS nexon 2024Q1 (1, 0, 0)
+FACTS nexon 2024Q1 (3, 0, 0)
+FACTS nexon 2024Q1 (2, 55, 52)
+ASSEMBLE nexon 2024Q1 candidates 118 items 8
+AUDIT nexon 2024Q1 (2, 0, 7)
+AUDIT nexon 2024Q1 (3, 0, 1)
+AUDIT nexon 2024Q1 (0, 4, 7)
+AUDIT nexon 2024Q1 (1, 2, 11)
+AUDIT nexon 2024Q1 (5, 0, 7)
+AUDIT nexon 2024Q1 (4, 3, 10)
+VERIFY nexon 2024Q1 pass False errors 10 stats {'blocks': 55, 'batches': 6, 'source_chars': 172009, 'input_tokens': 113266, 'output_tokens': 417184, 'calls': 17, 'candidates': 118, 'facts': 52, 'facts_merged': 52, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 40, 'audit_missing_rejected_by_content_rules': 16, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 要点#3: financial restatement
+  ERR 要点#3: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 要点#8: no game-business anchor
+  ERR 复核发现未进表的重点: FC ONLINE 韩国 Q1：successful updates and sales promotions 带动超预 (B7.1)
+  ERR 复核发现未进表的重点: MapleStory franchise：为扩张该 franchise，管理层在过去一个月执行了整合 MapleStor (C.4)
+
+=== STDERR ===

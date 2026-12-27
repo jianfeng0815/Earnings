@@ -1,0 +1,26 @@
+UNIT mixi 2025Q1 files 3 blocks 90 chars 202264 batches 7
+READ mixi 2025Q1 (1, 0, 0)
+READ mixi 2025Q1 (2, 0, 0)
+READ mixi 2025Q1 (0, 1, 1)
+READ mixi 2025Q1 (3, 1, 1)
+READ mixi 2025Q1 (6, 0, 0)
+READ mixi 2025Q1 (4, 7, 7)
+READ mixi 2025Q1 (5, 7, 7)
+FACTS mixi 2025Q1 (2, 0, 0)
+FACTS mixi 2025Q1 (3, 18, 18)
+FACTS mixi 2025Q1 (1, 10, 10)
+FACTS mixi 2025Q1 (0, 20, 20)
+FACTS mixi 2025Q1 (6, 0, 0)
+FACTS mixi 2025Q1 (4, 4, 4)
+FACTS mixi 2025Q1 (5, 34, 34)
+ASSEMBLE mixi 2025Q1 candidates 16 items 5
+AUDIT mixi 2025Q1 (1, 0, 0)
+AUDIT mixi 2025Q1 (2, 0, 0)
+AUDIT mixi 2025Q1 (0, 1, 1)
+AUDIT mixi 2025Q1 (3, 1, 0)
+AUDIT mixi 2025Q1 (6, 0, 0)
+AUDIT mixi 2025Q1 (5, 1, 0)
+AUDIT mixi 2025Q1 (4, 3, 0)
+VERIFY mixi 2025Q1 pass True errors 0 stats {'blocks': 90, 'batches': 7, 'source_chars': 203664, 'input_tokens': 137722, 'output_tokens': 269780, 'calls': 22, 'candidates': 16, 'facts': 42, 'facts_merged': 42, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+
+=== STDERR ===

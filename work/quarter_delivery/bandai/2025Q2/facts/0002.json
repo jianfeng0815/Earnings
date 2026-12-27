@@ -1,0 +1,364 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "300,430",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Net Sales",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Net Sales                               280,627      611,391                  1,241,513     300,430      107.1%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "280,627",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Net Sales",
+   "col": "FY2025.3 1Q",
+   "quote": "Net Sales                               280,627"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "125,997",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Gross Profit",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Gross Profit                             110,132      254,920                   495,185     125,997      114.4%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "110,132",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Gross Profit",
+   "col": "FY2025.3 1Q",
+   "quote": "Gross Profit                             110,132"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "51,921",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Operating Profit",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Operating Profit                          44,023      113,670                   180,229       51,921      117.9%"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "44,023",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Operating Profit",
+   "col": "FY2025.3 1Q",
+   "quote": "Operating Profit                          44,023"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "54,658",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Ordinary Profit",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Ordinary Profit                           49,072      115,553                   186,470       54,658      111.4%"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "prior",
+   "raw": "49,072",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Ordinary Profit",
+   "col": "FY2025.3 1Q",
+   "quote": "Ordinary Profit                           49,072"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "38,329",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Profit Attributable to Owners of Parent",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Profit Attributable to                                         34,050       80,727                   129,301       38,329      112.6%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "34,050",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Profit Attributable to Owners of Parent",
+   "col": "FY2025.3 1Q",
+   "quote": "Profit Attributable to                                         34,050"
+  },
+  {
+   "m": "seg_toy_rev",
+   "period": "current",
+   "raw": "146,893",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Toys and Hobby",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Toys and Hobby                         132,815      291,633                   596,933     146,893      110.6%"
+  },
+  {
+   "m": "seg_toy_rev",
+   "period": "prior",
+   "raw": "132,815",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Toys and Hobby",
+   "col": "FY2025.3 1Q",
+   "quote": "Toys and Hobby                         132,815"
+  },
+  {
+   "m": "seg_digital_rev",
+   "period": "current",
+   "raw": "107,770",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Digital",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Digital                                  106,309      228,550                   455,633     107,770      101.4%"
+  },
+  {
+   "m": "seg_digital_rev",
+   "period": "prior",
+   "raw": "106,309",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Digital",
+   "col": "FY2025.3 1Q",
+   "quote": "Digital                                  106,309"
+  },
+  {
+   "m": "seg_vm_rev",
+   "period": "current",
+   "raw": "21,265",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Visual and Music (IP Production)",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Visual and Music (IP Production)           17,503       41,289                    90,738       21,265      121.5%"
+  },
+  {
+   "m": "seg_vm_rev",
+   "period": "prior",
+   "raw": "17,503",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Visual and Music (IP Production)",
+   "col": "FY2025.3 1Q",
+   "quote": "Visual and Music (IP Production)           17,503"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "period": "current",
+   "raw": "33,820",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusement",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Amusement                              33,027       71,640                   141,485       33,820      102.4%"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "period": "prior",
+   "raw": "33,027",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusement",
+   "col": "FY2025.3 1Q",
+   "quote": "Amusement                              33,027"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "9,060",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Other                                      8,307       17,395                    36,224        9,060      109.1%"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "prior",
+   "raw": "8,307",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other",
+   "col": "FY2025.3 1Q",
+   "quote": "Other                                      8,307"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "(18,379)",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Elimination and Corporate",
+   "col": "FY2026.3 1Q Results",
+   "quote": "(79,502)      (18,379)                  -"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "(17,335)",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Elimination and Corporate",
+   "col": "FY2025.3 1Q",
+   "quote": "Elimination and Corporate                 (17,335)"
+  },
+  {
+   "m": "seg_toy_op",
+   "period": "current",
+   "raw": "28,571",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Toys and Hobby",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Toys and Hobby                          26,957       59,743        102,202     17.1%       28,571      106.0%"
+  },
+  {
+   "m": "seg_toy_op",
+   "period": "prior",
+   "raw": "26,957",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Toys and Hobby",
+   "col": "FY2025.3 1Q",
+   "quote": "Toys and Hobby                          26,957"
+  },
+  {
+   "m": "seg_digital_op",
+   "period": "current",
+   "raw": "21,704",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Digital",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Digital                                   14,731       44,703          68,527     15.0%       21,704      147.3%"
+  },
+  {
+   "m": "seg_digital_op",
+   "period": "prior",
+   "raw": "14,731",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Digital",
+   "col": "FY2025.3 1Q",
+   "quote": "Digital                                   14,731"
+  },
+  {
+   "m": "seg_vm_op",
+   "period": "current",
+   "raw": "4,230",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Visual and Music (IP Production)",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Visual and Music (IP Production)             2,495        6,711          11,778     13.0%        4,230      169.6%"
+  },
+  {
+   "m": "seg_vm_op",
+   "period": "prior",
+   "raw": "2,495",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Visual and Music (IP Production)",
+   "col": "FY2025.3 1Q",
+   "quote": "Visual and Music (IP Production)             2,495"
+  },
+  {
+   "m": "seg_amuse_op",
+   "period": "current",
+   "raw": "2,073",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusement",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Amusement                               2,774         7,292           8,438      6.0%        2,073       74.7%"
+  },
+  {
+   "m": "seg_amuse_op",
+   "period": "prior",
+   "raw": "2,774",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Amusement",
+   "col": "FY2025.3 1Q",
+   "quote": "Amusement                               2,774"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "493",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other",
+   "col": "FY2026.3 1Q Results",
+   "quote": "Other                                   342        1,245           1,671      4.6%         493      143.8%"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "prior",
+   "raw": "342",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Other",
+   "col": "FY2025.3 1Q",
+   "quote": "Other                                   342"
+  },
+  {
+   "m": "seg_elim_op",
+   "period": "current",
+   "raw": "(5,150)",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Elimination and Corporate",
+   "col": "FY2026.3 1Q Results",
+   "quote": "(12,390)               -        (5,150)                  -"
+  },
+  {
+   "m": "seg_elim_op",
+   "period": "prior",
+   "raw": "(3,277)",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Elimination and Corporate",
+   "col": "FY2025.3 1Q",
+   "quote": "Elimination and Corporate                  (3,277)"
+  },
+  {
+   "m": "amuse_sss_yoy",
+   "period": "current",
+   "raw": "108.7%",
+   "factor": 1,
+   "src": "B3",
+   "row": "FY2026.3",
+   "col": "1Q (3 mo.)",
+   "quote": "FY2026.3  106.4%  111.6%  108.1%  108.7%"
+  },
+  {
+   "m": "amuse_sss_yoy",
+   "period": "prior",
+   "raw": "105.9%",
+   "factor": 1,
+   "src": "B3",
+   "row": "FY2025.3",
+   "col": "1Q (3 mo.)",
+   "quote": "FY2025.3  103.0%   98.0%  119.2%  105.9%  105.5%  113.3%  114.4%  111.2%  108.8%"
+  }
+ ]
+}

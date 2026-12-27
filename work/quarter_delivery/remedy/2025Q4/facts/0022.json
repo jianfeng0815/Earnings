@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "17.0",
+   "factor": 1,
+   "src": "G27",
+   "row": "Q4 2025: REVENUE",
+   "col": "Q4 2025",
+   "quote": "17.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "11.7",
+   "factor": 1,
+   "src": "G27",
+   "row": "Q4 2025: REVENUE",
+   "col": "Q4 2024",
+   "quote": "11.7"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "+46%",
+   "factor": 1,
+   "src": "G27",
+   "row": "Q4 2025: REVENUE",
+   "col": "Q4 2025",
+   "quote": "+46%*"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "8.7",
+   "factor": 1,
+   "src": "G27",
+   "row": "Development Fees (EURm)",
+   "col": "Q4 2025",
+   "quote": "8.7"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "10.2",
+   "factor": 1,
+   "src": "G27",
+   "row": "Development Fees (EURm)",
+   "col": "Q4 2024",
+   "quote": "10.2"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "8.4",
+   "factor": 1,
+   "src": "G27",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q4 2025",
+   "quote": "8.4"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "1.5",
+   "factor": 1,
+   "src": "G27",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q4 2024",
+   "quote": "1.5"
+  }
+ ]
+}

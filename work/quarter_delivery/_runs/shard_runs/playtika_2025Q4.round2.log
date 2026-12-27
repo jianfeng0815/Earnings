@@ -1,0 +1,8 @@
+UNIT playtika 2025Q4 files 2 blocks 87 chars 615529 batches 22
+VERIFY playtika 2025Q4 pass False errors 4 stats {'blocks': 87, 'batches': 22, 'source_chars': 616000, 'input_tokens': 456855, 'output_tokens': 569853, 'calls': 66, 'candidates': 76, 'facts': 21, 'facts_merged': 21, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 11, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 34}
+  ERR 覆盖: 第 21 批缺 facts 答案
+  ERR 覆盖: 第 21 批数字答案未做引文核对
+  ERR 要点#3: no game-business anchor
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

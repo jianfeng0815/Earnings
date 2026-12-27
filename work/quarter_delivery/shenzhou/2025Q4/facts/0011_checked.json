@@ -1,0 +1,148 @@
+{
+ "facts": [
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "1,011,766,189.66",
+   "factor": 1e-06,
+   "src": "A180",
+   "row": "利润总额",
+   "col": "本期发生额",
+   "quote": "1,011,766,189.66",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 180
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "225,600,153.57",
+   "factor": 1e-06,
+   "src": "A180",
+   "row": "所得税费用",
+   "col": "本期发生额",
+   "quote": "225,600,153.57",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 180
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "46,967,331.94",
+   "factor": 1e-06,
+   "src": "A182",
+   "row": "短期借款",
+   "col": "期末余额",
+   "quote": "46,967,331.94",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 182
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "17,118,962.49",
+   "factor": 1e-06,
+   "src": "A182",
+   "row": "短期借款",
+   "col": "期初余额",
+   "quote": "17,118,962.49",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 182
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "786,166,036.09",
+   "factor": 1e-06,
+   "src": "A182",
+   "row": "净利润",
+   "col": "本期金额",
+   "quote": "786,166,036.09",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 182
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "1,419,497,460.75",
+   "factor": 1e-06,
+   "src": "A182",
+   "row": "净利润",
+   "col": "上期金额",
+   "quote": "1,419,497,460.75",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 182
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,141,532,247.20",
+   "factor": 1e-06,
+   "src": "A183",
+   "row": "经营活动产生的现金流量净额",
+   "col": "本期金额",
+   "quote": "1,141,532,247.20",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 183
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,648,068,970.23",
+   "factor": 1e-06,
+   "src": "A183",
+   "row": "经营活动产生的现金流量净额",
+   "col": "上期金额",
+   "quote": "1,648,068,970.23",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 183
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "2,145,187,893.24",
+   "factor": 1e-06,
+   "src": "A184",
+   "row": "二、期末现金及现金等价物余额",
+   "col": "期末余额",
+   "quote": "2,145,187,893.24",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 184
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "1,817,452,339.07",
+   "factor": 1e-06,
+   "src": "A184",
+   "row": "二、期末现金及现金等价物余额",
+   "col": "期初余额",
+   "quote": "1,817,452,339.07",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 184
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "338,478,539.94",
+   "factor": 1e-06,
+   "src": "A187",
+   "row": "其中：费用化研发支出",
+   "col": "本期发生额",
+   "quote": "338,478,539.94",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 187
+  },
+  {
+   "m": "rd_exp",
+   "period": "prior",
+   "raw": "332,506,102.03",
+   "factor": 1e-06,
+   "src": "A187",
+   "row": "其中：费用化研发支出",
+   "col": "上期发生额",
+   "quote": "332,506,102.03",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 187
+  }
+ ]
+}

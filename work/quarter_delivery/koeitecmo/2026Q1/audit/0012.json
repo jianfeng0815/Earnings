@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问M&A哲学，管理层答以大小标题平衡组合扩张，《Atelier series》由约100,000 units/年增至超1 million units/年。",
+   "ok": false,
+   "reason": "basis为跨栏拼接的残句，未连续覆盖整句；把M&A答复中的Atelier KPI与另一问答的无具名组合战略表态合并，问答/答者对应和战略表态性质不支持。"
+  },
+  {
+   "text": "业绩会问答：问全球扩张挑战，管理层答上两款Nioh主推广非集团，《Nioh 3》计划自行负责全部推广",
+   "ok": true,
+   "reason": "B53中Q. Analyst D后A. President Koinuma的连续整句逐字支持last two Nioh games、upcoming Nioh 3及planning to handle all promotional work ourselves，计划状态和答者一致。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "业绩会问答：问M&A哲学，管理层答以大小标题平衡组合扩张，《Atelier series》由约100,000 units/年增至超1 million units/年。",
+   "reason": "跨栏引文未连续覆盖整句，且将M&A答复的Atelier KPI与另一问答的无具名组合战略表态拼接，问答/答者对应不成立，应删除该拼接行。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+UNIT bandai 2025Q2 files 3 blocks 40 chars 110004 batches 4
+READ bandai 2025Q2 (1, 0, 0)
+READ bandai 2025Q2 (2, 0, 0)
+READ bandai 2025Q2 (0, 2, 2)
+READ bandai 2025Q2 (3, 6, 6)
+FACTS bandai 2025Q2 (1, 52, 52)
+FACTS bandai 2025Q2 (0, 28, 28)
+FACTS bandai 2025Q2 (3, 0, 0)
+FACTS bandai 2025Q2 (2, 36, 36)
+ASSEMBLE bandai 2025Q2 candidates 8 items 4
+AUDIT bandai 2025Q2 (1, 0, 0)
+AUDIT bandai 2025Q2 (0, 1, 1)
+AUDIT bandai 2025Q2 (2, 0, 3)
+AUDIT bandai 2025Q2 (3, 4, 1)
+VERIFY bandai 2025Q2 pass False errors 4 stats {'blocks': 40, 'batches': 4, 'source_chars': 110568, 'input_tokens': 84217, 'output_tokens': 208804, 'calls': 13, 'candidates': 8, 'facts': 55, 'facts_merged': 55, 'items': 4, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 8}
+  ERR 要点#4: 禁用套话 稳健
+  ERR 复核发现未进表的重点: FY2026.3 1Q Results 的 Groupwide 具名 IP 销售 KPI（billion yen）：Mo (B2)
+  ERR 复核发现未进表的重点: FY2026.3 1Q Results 的 Home Console Game 新标题数/销量 KPI：Japan 15 (B2)
+  ERR 复核发现未进表的重点: FY2026.3 1Q Results 的 Data Carddass Sales (Units sold) 为 26  (B2)
+
+=== STDERR ===

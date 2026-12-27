@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Street Fighter 6累计全球销量突破500万份；25/9销量1,085千单位、累计5,759千单位。",
+   "ok": false,
+   "reason": "A4引文只截到new hardware，未覆盖整句；B7摘录未给出25/9、千单位、累计列头/口径，且混入Latest series entry ResidentEvilRequiem，不能逐字核验数字与范围。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "Capcom Fighting Collection 2（Nintendo Switch、PlayStation 4、Xbox One、PC）与 Onimusha 2（PlayStation 4、Nintendo Switch、Xbox One、PC）于 5 月发售。",
+   "quote": "the Company released Capcom Fighting Collection 2 (for Nintendo Switch,\nPlayStation 4, Xbox One and PC) and Onimusha 2 (for PlayStation 4, Nintendo Switch, Xbox One and PC) in May"
+  },
+  {
+   "code": "A4",
+   "fact": "Street Fighter 6 与 Kunitsu-Gami: Path of the Goddess 于 6 月在 Nintendo Switch 2 发售。",
+   "quote": "Additionally, the Company also released Street Fighter 6 and Kunitsu-Gami:\nPath of the Goddess for the Nintendo Switch 2 in June."
+  },
+  {
+   "code": "A4",
+   "fact": "Resident Evil Requiem 作为系列最新作定于 2026 年 2 月发售。",
+   "quote": "the latest title in series, Resident Evil Requiem, is scheduled for\nrelease in February 2026"
+  },
+  {
+   "code": "A5",
+   "fact": "Monster Hunter Stories 3: Twisted Reflection 预定本财年（current fiscal year）发售。",
+   "quote": "Monster Hunter Stories 3: Twisted Reflection (scheduled for release in the\ncurrent fiscal year)"
+  },
+  {
+   "code": "A5",
+   "fact": "Devil May Cry 5 Stylish Tribe 于 June 2025 发售并售出 11 thousand units；Shin Onimusha 3 于 October 6 开始运营并出货 18.2 thousand units。",
+   "quote": "Devil May Cry 5 Stylish Tribe, released in June 2025, sold 11 thousand units, and Shin Onimusha\n3, which began operating on October 6, shipped 18.2 thousand units, contributing to earnings."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：Street Fighter 6累计全球销量突破500万份；25/9销量1,085千单位、累计5,759千单位。",
+   "reason": "B7引文没有列头、单位、25/9或累计口径，A4也未覆盖整句；现要点无法按给定引文逐字核验，按现表述应删除。"
+  }
+ ]
+}

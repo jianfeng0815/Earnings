@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《Angry Birds 2》更新反馈：管理层答10月24日更新及活动上线约两周后，新增、活跃用户及销售较更新前改善；非一次性，计划持续实施含重大更新",
+   "ok": true,
+   "reason": "C.1 列有 Respondents，C.2 为同一块连续完整问答；10月24日、约两周、三项指标及已改善/计划继续更新均逐字一致。"
+  },
+  {
+   "text": "业绩会问答：问《Football Manager 26》评价影响及bug质控：管理层答未发现影响进度严重bug；因引擎/UI大改收到部分批评，将优先语言质量/UI并强化下作质控",
+   "ok": true,
+   "reason": "C.1/C.2 两段均为块内连续摘录且拼接覆盖整句；Football Manager 26、due to 的因果、no critical bugs 及将优先/强化的计划语气均一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "业绩会另称《Angry Birds 2》将在本次重大活动后积极开展营销以获取新用户并改善销售，但认为评估 ROAS 等结果仍需更多时间。",
+   "quote": "For Angry Birds 2, we will actively pursue marketing following this major event to acquire new users and improve\nsales, but we believe more time is needed to assess the results, such as ROAS (Return on Advertising Spend)."
+  },
+  {
+   "code": "C.1",
+   "fact": "业绩会另称《Football Manager 26》开局为系列史上最快销售速度，并将通过修复漏洞、追加功能推进本作改进。",
+   "quote": "For Football Manager 26, while  it is facing critical\nreviews due to the overhaul of development engine and UI, it was off to a good start with the fastest sales pace in\nseries history. We will proceed the improvements by fixing bugs and introducing the additional features."
+  },
+  {
+   "code": "C.2",
+   "fact": "《Sonic Rumble》11月5日上线服务，约两天后用户反馈积极、开局总体良好。",
+   "quote": "Q. How has the initial response been for Sonic Rumble?\nA. Although it has only been about two days since the service launched on November 5, user feedback has been\npositive, and it seems to have gotten off to a generally good start."
+  },
+  {
+   "code": "C.2",
+   "fact": "业绩会问答称《Super Game》正从定义上重新审视；最初设想累计销售 100.0 billion yen 与在线社区游戏，因社区功能增加开发/运营成本，正按当前市场环境调整需变更之处。",
+   "quote": "Q. How is the development progress of “Super Game”?\nA. We are reviewing it from the definition internally. While we initially envisioned “cumulative sales of 100.0 billion\nyen” and “games that foster online communities,” implementing community features increases development and\noperational costs. Therefore, we are reviewing aspects that need adjustment based on the current market\nenvironment."
+  }
+ ],
+ "junk": []
+}

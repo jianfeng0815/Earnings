@@ -1,0 +1,14 @@
+UNIT mixi 2024Q2 files 3 blocks 51 chars 95325 batches 3
+READ mixi 2024Q2 (0, 1, 1)
+READ mixi 2024Q2 (1, 3, 3)
+READ mixi 2024Q2 (2, 7, 7)
+FACTS mixi 2024Q2 (2, 12, 12)
+FACTS mixi 2024Q2 (0, 30, 30)
+FACTS mixi 2024Q2 (1, 26, 26)
+ASSEMBLE mixi 2024Q2 candidates 11 items 5
+AUDIT mixi 2024Q2 (0, 0, 0)
+AUDIT mixi 2024Q2 (1, 3, 0)
+AUDIT mixi 2024Q2 (2, 2, 1)
+VERIFY mixi 2024Q2 pass True errors 0 stats {'blocks': 51, 'batches': 3, 'source_chars': 96121, 'input_tokens': 62935, 'output_tokens': 195826, 'calls': 10, 'candidates': 11, 'facts': 44, 'facts_merged': 44, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "175,730",
+   "factor": 1,
+   "src": "A9",
+   "row": "Balance at end of period",
+   "col": "Total net assets",
+   "quote": "Balance at end of period              366         803         1,170               1,109               1,209            175,730",
+   "file": "2024Q1_earnings_MIXI_Financial_Results.txt",
+   "page": 9
+  },
+  {
+   "m": "cash_eq",
+   "period": "prior",
+   "raw": "118,703",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "FY2023",
+   "quote": "Cash and cash equivalents at end of period                               118,703                 105,688",
+   "file": "2024Q1_earnings_MIXI_Financial_Results.txt",
+   "page": 11
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "105,688",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "FY2024",
+   "quote": "Cash and cash equivalents at end of period                               118,703                 105,688",
+   "file": "2024Q1_earnings_MIXI_Financial_Results.txt",
+   "page": 11
+  }
+ ]
+}

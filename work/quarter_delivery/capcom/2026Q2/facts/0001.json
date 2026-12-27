@@ -1,0 +1,574 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "70,410",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Consolidated total (Note 3)",
+   "quote": "   Customers                 54,648       6,762       7,097     68,508       1,902     70,410    －         70,410"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "45,502",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Consolidated total (Note 3)",
+   "quote": "   Customers                 29,857       5,606       7,812     43,276       2,226     45,502    －         45,502"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "41,054",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Consolidated total (Note 3)",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "24,597",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Consolidated total (Note 3)",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "414",
+   "factor": 100,
+   "src": "B3",
+   "row": "Ordinary profit",
+   "col": "26/6",
+   "quote": "              Ordinary profit             228  70%    414    185 81%    830  12%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "228",
+   "factor": 100,
+   "src": "B3",
+   "row": "Ordinary profit",
+   "col": "25/6",
+   "quote": "              Ordinary profit             228  70%    414    185 81%    830  12%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "291",
+   "factor": 100,
+   "src": "B3",
+   "row": "Net profit attributable to owners of the parent",
+   "col": "26/6",
+   "quote": "                                  172  73%    291    119 69%    580  6%            owners of the parent"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "172",
+   "factor": 100,
+   "src": "B3",
+   "row": "Net profit attributable to owners of the parent",
+   "col": "25/6",
+   "quote": "                                  172  73%    291    119 69%    580  6%            owners of the parent"
+  },
+  {
+   "m": "seg_dc_rev",
+   "period": "current",
+   "raw": "54,648",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Digital Contents",
+   "quote": "   Customers                 54,648       6,762       7,097     68,508       1,902     70,410    －         70,410"
+  },
+  {
+   "m": "seg_dc_rev",
+   "period": "prior",
+   "raw": "29,857",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Digital Contents",
+   "quote": "   Customers                 29,857       5,606       7,812     43,276       2,226     45,502    －         45,502"
+  },
+  {
+   "m": "seg_dc_op",
+   "period": "current",
+   "raw": "37,597",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Digital Contents",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "seg_dc_op",
+   "period": "prior",
+   "raw": "20,057",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Digital Contents",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "seg_amfac_rev",
+   "period": "current",
+   "raw": "6,762",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Arcade Operations",
+   "quote": "   Customers                 54,648       6,762       7,097     68,508       1,902     70,410    －         70,410"
+  },
+  {
+   "m": "seg_amfac_rev",
+   "period": "prior",
+   "raw": "5,606",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Arcade Operations",
+   "quote": "   Customers                 29,857       5,606       7,812     43,276       2,226     45,502    －         45,502"
+  },
+  {
+   "m": "seg_amfac_op",
+   "period": "current",
+   "raw": "899",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Arcade Operations",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "seg_amfac_op",
+   "period": "prior",
+   "raw": "941",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Arcade Operations",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "seg_ammach_rev",
+   "period": "current",
+   "raw": "7,097",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Amusement Equipments",
+   "quote": "   Customers                 54,648       6,762       7,097     68,508       1,902     70,410    －         70,410"
+  },
+  {
+   "m": "seg_ammach_rev",
+   "period": "prior",
+   "raw": "7,812",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Amusement Equipments",
+   "quote": "   Customers                 29,857       5,606       7,812     43,276       2,226     45,502    －         45,502"
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "current",
+   "raw": "4,045",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Amusement Equipments",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "prior",
+   "raw": "4,910",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Amusement Equipments",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "1,902",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Other (Note 1)",
+   "quote": "   Customers                 54,648       6,762       7,097     68,508       1,902     70,410    －         70,410"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "prior",
+   "raw": "2,226",
+   "factor": 1,
+   "src": "A13",
+   "row": "Customers",
+   "col": "Other (Note 1)",
+   "quote": "   Customers                 29,857       5,606       7,812     43,276       2,226     45,502    －         45,502"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "1,266",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Other (Note 1)",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "prior",
+   "raw": "1,369",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Other (Note 1)",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "seg_adj",
+   "period": "current",
+   "raw": "(2,754)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Adjustment (Note 2)",
+   "quote": " Operating profit (loss)         37,597       899       4,045     42,543       1,266     43,809     (2,754)         41,054"
+  },
+  {
+   "m": "seg_adj",
+   "period": "prior",
+   "raw": "(2,680)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating profit (loss)",
+   "col": "Adjustment (Note 2)",
+   "quote": " Operating profit (loss)         20,057       941       4,910     25,909       1,369     27,278     (2,680)         24,597"
+  },
+  {
+   "m": "dc_package_rev",
+   "period": "current",
+   "raw": "72",
+   "factor": 100,
+   "src": "B5",
+   "row": "Package sales",
+   "col": "26/6",
+   "quote": "   Package sales                        29     -84%      89     207%      24     -73%      28     17%     72     157%       123"
+  },
+  {
+   "m": "dc_package_rev",
+   "period": "prior",
+   "raw": "28",
+   "factor": 100,
+   "src": "B5",
+   "row": "Package sales",
+   "col": "25/6",
+   "quote": "   Package sales                        29     -84%      89     207%      24     -73%      28     17%     72     157%       123"
+  },
+  {
+   "m": "dc_digital_rev",
+   "period": "current",
+   "raw": "467",
+   "factor": 100,
+   "src": "B5",
+   "row": "Digital sales (incl. digital license)",
+   "col": "26/6",
+   "quote": "    Digital sales (incl. digital license)        163     -34%     285     75%     178     -38%      264     48%    467     77%       1,367"
+  },
+  {
+   "m": "dc_digital_rev",
+   "period": "prior",
+   "raw": "264",
+   "factor": 100,
+   "src": "B5",
+   "row": "Digital sales (incl. digital license)",
+   "col": "25/6",
+   "quote": "    Digital sales (incl. digital license)        163     -34%     285     75%     178     -38%      264     48%    467     77%       1,367"
+  },
+  {
+   "m": "dc_consumer_rev",
+   "period": "current",
+   "raw": "539",
+   "factor": 100,
+   "src": "B5",
+   "row": "Consumer total",
+   "col": "26/6",
+   "quote": "   Consumer total                      192     -55%     374     95%     203     -46%      292     44%    539     85%       1,490"
+  },
+  {
+   "m": "dc_consumer_rev",
+   "period": "prior",
+   "raw": "292",
+   "factor": 100,
+   "src": "B5",
+   "row": "Consumer total",
+   "col": "25/6",
+   "quote": "   Consumer total                      192     -55%     374     95%     203     -46%      292     44%    539     85%       1,490"
+  },
+  {
+   "m": "dc_rev_deferral",
+   "period": "current",
+   "raw": "77",
+   "factor": 100,
+   "src": "B5",
+   "row": "Deferred revenue portion (*2)",
+   "col": "26/6",
+   "quote": "         Deferred revenue portion (*2)            -38             -      40              -       1     -98%      90    8900%     77     -14%"
+  },
+  {
+   "m": "dc_rev_deferral",
+   "period": "prior",
+   "raw": "90",
+   "factor": 100,
+   "src": "B5",
+   "row": "Deferred revenue portion (*2)",
+   "col": "25/6",
+   "quote": "         Deferred revenue portion (*2)            -38             -      40              -       1     -98%      90    8900%     77     -14%"
+  },
+  {
+   "m": "dc_mobile_rev",
+   "period": "current",
+   "raw": "6",
+   "factor": 100,
+   "src": "B5",
+   "row": "■ Mobile Contents",
+   "col": "26/6",
+   "quote": " ■ Mobile Contents                    6     -33%       4     -33%      10     150%       5     -50%      6     20%        32"
+  },
+  {
+   "m": "dc_mobile_rev",
+   "period": "prior",
+   "raw": "5",
+   "factor": 100,
+   "src": "B5",
+   "row": "■ Mobile Contents",
+   "col": "25/6",
+   "quote": " ■ Mobile Contents                    6     -33%       4     -33%      10     150%       5     -50%      6     20%        32"
+  },
+  {
+   "m": "units_total",
+   "period": "current",
+   "raw": "2,381",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Total unit sales",
+   "col": "26/6",
+   "quote": " Total unit sales            1,170               1,350               953               1,416               2,381                6,500"
+  },
+  {
+   "m": "units_total",
+   "period": "prior",
+   "raw": "1,416",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Total unit sales",
+   "col": "25/6",
+   "quote": " Total unit sales            1,170               1,350               953               1,416               2,381                6,500"
+  },
+  {
+   "m": "units_new",
+   "period": "current",
+   "raw": "255",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "New units",
+   "col": "26/6",
+   "quote": " New units                270     23.1%    -40.0%     370     27.4%    37.0%      27      2.9%    -92.6%      79      5.6%   190.9%     255     10.7%   222.8%     1,200     18.5%    25.0%"
+  },
+  {
+   "m": "units_new",
+   "period": "prior",
+   "raw": "79",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "New units",
+   "col": "25/6",
+   "quote": " New units                270     23.1%    -40.0%     370     27.4%    37.0%      27      2.9%    -92.6%      79      5.6%   190.9%     255     10.7%   222.8%     1,200     18.5%    25.0%"
+  },
+  {
+   "m": "units_repeat",
+   "period": "current",
+   "raw": "2,126",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Catalog units",
+   "col": "26/6",
+   "quote": " Catalog units              900     76.9%     2.3%     980     72.6%     8.9%     926     97.1%     -5.5%    1,336     94.4%    44.4%    2,126     89.3%    59.1%     5,300     81.5%     7.2%"
+  },
+  {
+   "m": "units_repeat",
+   "period": "prior",
+   "raw": "1,336",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Catalog units",
+   "col": "25/6",
+   "quote": " Catalog units              900     76.9%     2.3%     980     72.6%     8.9%     926     97.1%     -5.5%    1,336     94.4%    44.4%    2,126     89.3%    59.1%     5,300     81.5%     7.2%"
+  },
+  {
+   "m": "units_digital",
+   "period": "current",
+   "raw": "2,222",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Digital Units",
+   "col": "26/6",
+   "quote": " Digital Units               1,040     88.9%    14.3%    1,160     85.9%    11.5%     882     92.6%    -23.9%    1,348     95.2%    52.8%    2,222     93.3%    64.8%     6,200     95.4%    12.9%"
+  },
+  {
+   "m": "units_digital",
+   "period": "prior",
+   "raw": "1,348",
+   "factor": 1,
+   "src": "B6.1",
+   "row": "Digital Units",
+   "col": "25/6",
+   "quote": " Digital Units               1,040     88.9%    14.3%    1,160     85.9%    11.5%     882     92.6%    -23.9%    1,348     95.2%    52.8%    2,222     93.3%    64.8%     6,200     95.4%    12.9%"
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "62",
+   "factor": 1,
+   "src": "B8",
+   "row": "Total",
+   "col": "26/6",
+   "quote": "    Total                 45    7%      49    9%      53    8%      61    15%     62    2%       70"
+  },
+  {
+   "m": "sss_yoy",
+   "period": "current",
+   "raw": "115%",
+   "factor": 1,
+   "src": "B8",
+   "row": "Same store sales (*1)",
+   "col": "26/6",
+   "quote": "     Same store sales (*1)    130%             -    109%             -    111%             -    111%             -  115%             -    106%"
+  },
+  {
+   "m": "sss_yoy",
+   "period": "prior",
+   "raw": "111%",
+   "factor": 1,
+   "src": "B8",
+   "row": "Same store sales (*1)",
+   "col": "25/6",
+   "quote": "     Same store sales (*1)    130%             -    109%             -    111%             -    111%             -  115%             -    106%"
+  },
+  {
+   "m": "pachislot_units",
+   "period": "current",
+   "raw": "17.0",
+   "factor": 1,
+   "src": "B9",
+   "row": "Sales (thousand units)",
+   "col": "26/6",
+   "quote": "   Sales (thousand units)        2.7    -55%       3.0    11%       5.9    97%     20.2   242%    17.0    -16%      53.0"
+  },
+  {
+   "m": "pachislot_units",
+   "period": "prior",
+   "raw": "20.2",
+   "factor": 1,
+   "src": "B9",
+   "row": "Sales (thousand units)",
+   "col": "25/6",
+   "quote": "   Sales (thousand units)        2.7    -55%       3.0    11%       5.9    97%     20.2   242%    17.0    -16%      53.0"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "27,148",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) operating activities",
+   "col": "For the three months ended June 30, 2026",
+   "quote": "     Net cash provided by (used in) operating activities                             5,172                        27,148"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "5,172",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) operating activities",
+   "col": "For the three months ended June 30, 2025",
+   "quote": "     Net cash provided by (used in) operating activities                             5,172                        27,148"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "21,064",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) investing activities",
+   "col": "For the three months ended June 30, 2026",
+   "quote": "     Net cash provided by (used in) investing activities                             (11,404)                        21,064"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "(11,404)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) investing activities",
+   "col": "For the three months ended June 30, 2025",
+   "quote": "     Net cash provided by (used in) investing activities                             (11,404)                        21,064"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "(11,054)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) financing activities",
+   "col": "For the three months ended June 30, 2026",
+   "quote": "     Net cash provided by (used in) financing activities                               (9,750)                         (11,054)"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "(9,750)",
+   "factor": 1,
+   "src": "A11",
+   "row": "Net cash provided by (used in) financing activities",
+   "col": "For the three months ended June 30, 2025",
+   "quote": "     Net cash provided by (used in) financing activities                               (9,750)                         (11,054)"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "140,750",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "For the three months ended June 30, 2026",
+   "quote": "  Cash and cash equivalents at end of period                                    134,336                       140,750"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "134,336",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "For the three months ended June 30, 2025",
+   "quote": "  Cash and cash equivalents at end of period                                    134,336                       140,750"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：仁王３/ NIOH 3 定档Q4 Feb.2026，标注系列最速100万本、系列累计1,000万本突破",
+   "ok": true,
+   "reason": "C7 逐字出现产品名、【全世界累計販売本数 シリーズ最速100万本＆シリーズ累計1,000万本突破】及 Q4   Feb.2026；数值、日期、范围与 line-up 条目一致。"
+  },
+  {
+   "text": "新品管线：ぽこ あ ポケモン / Pokémon Pokopia 定档Q4 Mar.2026，发售后4天全球销量突破220万本",
+   "ok": true,
+   "reason": "C7 同条逐字出现产品名、【発売後4日間で世界販売本数220万本突破】与 Q4   Mar.2026；日期、4日/220万本和世界范围一致。"
+  },
+  {
+   "text": "产品数据：真・三國無双累计出货2,400万本以上；三國志950万本以上；信長の野望1,100万本以上",
+   "ok": true,
+   "reason": "C4 表头为累計出荷本数，三行分别逐字对应真・三國無双/2,400万本以上、三國志/950万本以上、信長の野望/1,100万本以上。"
+  },
+  {
+   "text": "产品数据：アトリエ累计出货800万本以上；「秘密」シリーズ(ライザのアトリエ)250万本以上",
+   "ok": true,
+   "reason": "C4 逐字列出アトリエ 800万本以上及 -うち「秘密」シリーズ(ライザのアトリエ) 250万本以上；产品名和数值对应。"
+  },
+  {
+   "text": "产品数据：DEAD OR ALIVE 1,100万本以上；NINJA GAIDEN 750万本以上；Wo Long: Fallen Dynasty 500万ユーザー以上",
+   "ok": true,
+   "reason": "C4 逐字列出三行，且 Wo Long 用 500万ユーザー以上，与要点一致；无额外因果或状态夸大。"
+  },
+  {
+   "text": "分析：Nioh 3与Pokémon Pokopia等主要新作对应新作发售推动主机/PC增长，另有旧作强劲表现",
+   "ok": false,
+   "reason": "E.2 原文块未给；可见 C7 仅支持两作销量/日期，E.2 为拆散片段，不能核验增长因果、完整句和答者，且属财务/业务增长复述。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C4",
+   "fact": "C4 还列出主要系列 戦国無双 的累计出货 KPI 850万本以上。",
+   "quote": "戦国無双                             850万本以上     ω-Force     『戦国無双５』"
+  },
+  {
+   "code": "C7",
+   "fact": "C7 的 FY2025 Title Line-up 列明 三國志8 REMAKE with パワーアップキット / ROMANCE OF THE THREE KINGDOMS 8 REMAKE 的 Launch date 为 Q4 Jan.2026。",
+   "quote": "三國志8 REMAKE with パワーアップキット / ROMANCE OF THE THREE KINGDOMS 8 REMAKE\n                                                                                                                               Q4   Jan.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES\n                                          PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "C7",
+   "fact": "C7 列明 真・三國無双 ORIGINS / DYNASTY WARRIORS: ORIGINS 的 Nintendo Switch™ 2 版 Launch date 为 Q4 Jan.2026。",
+   "quote": "真・三國無双 ORIGINS / DYNASTY WARRIORS: ORIGINS\n                                                                                                                               Q4   Jan.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES\n                                        Nintendo Switch™ 2"
+  },
+  {
+   "code": "C7",
+   "fact": "C7 列明 真・三國無双 ORIGINS 大型DLC 『夢幻の四英傑』 / DYNASTY WARRIORS: ORIGINS major DLC \"Visions of Four Heroes\" 的 Launch date 为 Q4 Jan.2026。",
+   "quote": "真・三國無双 ORIGINS 大型DLC 『夢幻の四英傑』 / DYNASTY WARRIORS: ORIGINS major DLC \"Visions of Four Heroes\"\n                                                                                                                               Q4   Jan.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES\n                                         PlayStationⓇ5/Nintendo Switch™ 2/Xbox Series X|S/Windows(Steam)"
+  },
+  {
+   "code": "C7",
+   "fact": "C7 列明 零 〜紅い蝶〜 REMAKE / FATAL FRAME II: Crimson Butterfly REMAKE 的 Launch date 为 Q4 Mar.2026。",
+   "quote": "零 〜紅い蝶〜 REMAKE / FATAL FRAME II: Crimson Butterfly REMAKE\n                                                                                                                               Q4   Mar.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES\n                                         PlayStationⓇ5/Nintendo Switch™ 2/Xbox Series X|S//Windows(Steam)"
+  },
+  {
+   "code": "C7",
+   "fact": "C7 列明 Winning Post 10 2026 的 Launch date 为 Q4 Mar.2026。",
+   "quote": "Winning Post 10 2026                                                                                    Q4   Mar.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES\n                                        PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™ 2/Nintendo Switch™/Windows(Steam)"
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Nioh 3与Pokémon Pokopia等主要新作对应新作发售推动主机/PC增长，另有旧作强劲表现",
+   "reason": "E.2 原文块不在本批，C7 只支持两作销量/日期；E.2 引文是拆散片段，不能核验增长原因、整句和答者，且属财务/业务增长复述。"
+  }
+ ]
+}

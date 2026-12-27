@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：计划九款新作：RF Online Next 起，后接 Game of Thrones: Kings Road、Seven Deadly Sins Origin。",
+   "ok": true,
+   "reason": "引文为 C.1 连续完整句；plans to launch nine new titles 与 starting from/followed by 三个产品名逐字支持，计划状态一致。"
+  },
+  {
+   "text": "业绩会问答：问开发策略及MMORPG占比疑虑；答九款2025新作三款为MMORPG，但开发策略未变，仍多元化类型、平台、全球市场。",
+   "ok": true,
+   "reason": "引文为 C.1 连续完整句；three of the nine titles、new launches in 2025、MMORPG 与策略不变/类型平台全球市场均有逐字依据，I believe 的问因未被要点强写为确定因果。"
+  },
+  {
+   "text": "业绩会问答：问 solo leveling 内容更新；答去年12月大更新及体验改善后，DAU恢复至七个月前、收入回升，全球用户为主。",
+   "ok": true,
+   "reason": "引文为 C.2 连续完整句；Siew Kwan 答 solo leveling，last December、seven months back、revenue recovering、Most ... global users 均支持；\"后\"保持 Ever since 的时间强度，未改成确定因果。"
+  },
+  {
+   "text": "分析：solo leveling 的DAU与收入回升，因去年12月大更新及体验改善，且恢复以全球用户为主。",
+   "ok": false,
+   "reason": "引文虽连续完整，但 Ever since 只支持自去年12月更新/体验改善以来的时间关联；\"因\"把因果强度加大，且是已入选问答的分析性复述。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Q4末产品组合收入占比列示：Marvel Contest of Champions 13%、Jackpot World 8%、Lots of Slot 8%、Cash Frenzy 7%、Solo Leveling Arise 6%、Raven 25%、Seven Deadly Sins Grand Cross 5%（按原文连写）。",
+   "quote": "At Q4 end, we're seeing a diversified portfolio of game titles, evenly generating revenue with Marvel Contest of Champions, marking 13% of the total revenue, followed by Jackpot World, 8% Lots of Slot 8% Cash Frenzy 7% Solo Leveling Arise 6% Raven 25% and Seven Deadly Sins Grand Cross 5%."
+  },
+  {
+   "code": "C.2",
+   "fact": "Seven Deadly Sins Origin 位于下半年 lineup，是 open world based subculture game；答称差异化在 IP interpretation，计划把 IP 适配 open world theme 并纳入游戏内容，投入 efforts/personnel 提供足够内容并希望长期游玩。",
+   "quote": "The first one is amongst your lineup for the second half of the year, there is a game, Seven Deadly Sins Origin, which is an open world based subculture game. I'd like to know what differentiates this game amongst all of the other subculture open world games? My second question is, you have you also have plans to launch solo leveling Arise on Steam this year. We'd like to know if this game will be this game on Steam would be operated on a separate build from the one that is operating now and also on Steam if this is a different build. This is Theo Kwan addressing your first question on seven Deadly Sins Origin. So the main differentiated point for our game seven Deadly Sins Origin as an open world subculture game is our interpretation of IP. Our plan is basically to interpret this game this IP well so that it fits into the open world theme and to be able to really incorporate all of the contents within the game. I believe that not many companies, including ourselves, have experience with this specific genre. Therefore, we are placing in a lot of efforts and as well as personnel into this game in order to be able to provide the players with sufficient content that makes the players be able to engage in the game more and to have fun within the game. In the end, we do want users to be able to play this game for in a long term."
+  },
+  {
+   "code": "C.2",
+   "fact": "问答称 solo leveling Arise 计划今年在 Steam 上线；答中称 Solo: Gathering Arise 的 Steam build 为 same genre 但 different build from mobile one，并以 differentiated content 和 improved VM 面向 Steam users。",
+   "quote": "My second question is, you have you also have plans to launch solo leveling Arise on Steam this year. We'd like to know if this game will be this game on Steam would be operated on a separate build from the one that is operating now and also on Steam if this is a different build. This is Theo Kwan addressing your first question on seven Deadly Sins Origin. So the main differentiated point for our game seven Deadly Sins Origin as an open world subculture game is our interpretation of IP. Our plan is basically to interpret this game this IP well so that it fits into the open world theme and to be able to really incorporate all of the contents within the game. I believe that not many companies, including ourselves, have experience with this specific genre. Therefore, we are placing in a lot of efforts and as well as personnel into this game in order to be able to provide the players with sufficient content that makes the players be able to engage in the game more and to have fun within the game. In the end, we do want users to be able to play this game for in a long term. This is Theo Kwan again addressing your second question on Solo: Gathering Arise. The Steam build for this game is basically the same genre, but just a different build from the mobile one. We are targeting the Steam users with differentiated content and an improved VM that fits the users on Steam."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：solo leveling 的DAU与收入回升，因去年12月大更新及体验改善，且恢复以全球用户为主。",
+   "reason": "已入选问答的分析性复述；把 Ever since 强化为确定因果\"因\"，因果强度不一致，不应作为独立产品事实进表。"
+  }
+ ]
+}

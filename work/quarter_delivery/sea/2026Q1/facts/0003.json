@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "loans_os",
+   "period": "current",
+   "raw": "9.9",
+   "factor": 1000,
+   "src": "C13",
+   "row": "Loans principal outstanding reached",
+   "col": "1Q 2026",
+   "quote": "Loans principal outstanding reached $9.9 billion at the end"
+  },
+  {
+   "m": "npl90",
+   "period": "current",
+   "raw": "1.1%",
+   "factor": 1,
+   "src": "C13",
+   "row": "NPL 90+ ratio1 stable",
+   "col": "1Q 2026",
+   "quote": "of Mar; NPL 90+ ratio1 stable at 1.1% in 1Q 2026"
+  },
+  {
+   "m": "monee_rev",
+   "period": "prior",
+   "raw": "787.1",
+   "factor": 1,
+   "src": "C15",
+   "row": "GAAP Revenue",
+   "col": "1Q 2025",
+   "quote": "787.1"
+  },
+  {
+   "m": "monee_rev",
+   "period": "current",
+   "raw": "1,241.8",
+   "factor": 1,
+   "src": "C15",
+   "row": "GAAP Revenue",
+   "col": "1Q 2026",
+   "quote": "1,241.8"
+  },
+  {
+   "m": "bookings",
+   "period": "prior",
+   "raw": "775",
+   "factor": 1,
+   "src": "C18",
+   "row": "Bookings1",
+   "col": "1Q 2025",
+   "quote": "775"
+  },
+  {
+   "m": "bookings",
+   "period": "current",
+   "raw": "931",
+   "factor": 1,
+   "src": "C18",
+   "row": "Bookings1",
+   "col": "1Q 2026",
+   "quote": "931"
+  },
+  {
+   "m": "garena_rev",
+   "period": "prior",
+   "raw": "496",
+   "factor": 1,
+   "src": "C18",
+   "row": "GAAP Revenue",
+   "col": "1Q 2025",
+   "quote": "496"
+  },
+  {
+   "m": "garena_rev",
+   "period": "current",
+   "raw": "672",
+   "factor": 1,
+   "src": "C18",
+   "row": "GAAP Revenue",
+   "col": "1Q 2026",
+   "quote": "672"
+  },
+  {
+   "m": "shopee_op",
+   "period": "prior",
+   "raw": "195,002",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2025",
+   "quote": "195,002"
+  },
+  {
+   "m": "shopee_op",
+   "period": "current",
+   "raw": "138,904",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2026",
+   "quote": "138,904"
+  },
+  {
+   "m": "monee_op",
+   "period": "prior",
+   "raw": "228,612",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2025",
+   "quote": "228,612"
+  },
+  {
+   "m": "monee_op",
+   "period": "current",
+   "raw": "265,614",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2026",
+   "quote": "265,614"
+  },
+  {
+   "m": "garena_op",
+   "period": "prior",
+   "raw": "220,031",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2025",
+   "quote": "220,031"
+  },
+  {
+   "m": "garena_op",
+   "period": "current",
+   "raw": "363,636",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2026",
+   "quote": "363,636"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "prior",
+   "raw": "264,417",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Shopee Adjusted EBITDA",
+   "col": "1Q 2025",
+   "quote": "264,417"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "current",
+   "raw": "223,174",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Shopee Adjusted EBITDA",
+   "col": "1Q 2026",
+   "quote": "223,174"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "prior",
+   "raw": "241,439",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Monee Adjusted EBITDA",
+   "col": "1Q 2025",
+   "quote": "241,439"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "current",
+   "raw": "275,243",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Monee Adjusted EBITDA",
+   "col": "1Q 2026",
+   "quote": "275,243"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "prior",
+   "raw": "458,206",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Garena Adjusted EBITDA",
+   "col": "1Q 2025",
+   "quote": "458,206"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "current",
+   "raw": "573,566",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Garena Adjusted EBITDA",
+   "col": "1Q 2026",
+   "quote": "573,566"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "prior",
+   "raw": "233,436",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Net effect of changes in deferred revenue & its related cost",
+   "col": "1Q 2025",
+   "quote": "233,436"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "current",
+   "raw": "205,983",
+   "factor": 0.001,
+   "src": "C20",
+   "row": "Net effect of changes in deferred revenue & its related cost",
+   "col": "1Q 2026",
+   "quote": "205,983"
+  },
+  {
+   "m": "op_inc",
+   "period": "prior",
+   "raw": "456,404",
+   "factor": 0.001,
+   "src": "C21",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2025",
+   "quote": "456,404"
+  },
+  {
+   "m": "op_inc",
+   "period": "current",
+   "raw": "592,987",
+   "factor": 0.001,
+   "src": "C21",
+   "row": "Operating income / (loss)",
+   "col": "1Q 2026",
+   "quote": "592,987"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "946,509",
+   "factor": 0.001,
+   "src": "C21",
+   "row": "Total Adjusted EBITDA",
+   "col": "1Q 2025",
+   "quote": "946,509"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "1,034,293",
+   "factor": 0.001,
+   "src": "C21",
+   "row": "Total Adjusted EBITDA",
+   "col": "1Q 2026",
+   "quote": "1,034,293"
+  }
+ ]
+}

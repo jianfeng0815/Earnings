@@ -1,0 +1,28 @@
+{
+ "slug": "playtika",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 27,
+  "batches": 5,
+  "source_chars": 162707,
+  "input_tokens": 139075,
+  "output_tokens": 259125,
+  "calls": 16,
+  "candidates": 25,
+  "facts": 63,
+  "facts_merged": 63,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 7,
+  "audit_missing_rejected_by_content_rules": 2,
+  "read_batches_without_candidates": 9
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_Playtika_10Q.txt",
+  "2024Q3_transcript_Playtika_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

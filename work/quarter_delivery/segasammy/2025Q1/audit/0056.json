@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问Sonic Rumble延期及测试反馈；管理层答据测试用户数据打磨并将定最佳上线时机",
+   "ok": true,
+   "reason": "D.1 的 Q 句与 A 段正文由连续跨行摘录覆盖完整句；Sonic Rumble、test launch user data、currently refining/will determine 的计划状态一致，且有管理层回答正文。"
+  },
+  {
+   "text": "业绩会问答：问Total War DLC强势能否延续至FY2026/3后；管理层答据反馈提质DLC、计划扩至其他系列驱动增长",
+   "ok": false,
+   "reason": "basis 从 'In the Total War series...' 截到 'DLC based on feedback from players' 后跳到 'will continue...'，漏掉 'resulting in high review scores and strong commercial performance. We'，不是连续摘录且未覆盖整句；不确定按 false。"
+  },
+  {
+   "text": "分析：玩家反馈推动DLC质量提升，进而带动Total War目录销售回暖",
+   "ok": false,
+   "reason": "C47 对应块本批未给，无法核验连续摘录；且要点把 D.1 的反馈提质与 C47 的 'triggered by strong sales of DLC' 串成更强因果，因果与证据不合格。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C59",
+   "fact": "Tokyo Revengers pachislot 产品列入 Titles to be Launched，属 FY2026/3 或之后预定推出的产品，安装计划为 Jul. 2025 (Plan)，并计划搭载 Lucky Trigger 3.0 Plus（称为市场最快）。",
+   "quote": "*All of the below are for pachislot, scheduled to be launched in or after FY2026/3 e Tokyo Revengers (Installation: Jul. 2025 (Plan)) • New use of popular IP •  Plan to introduce machine equipped with Lucky Trigger 3.0 Plus, the fastest in the market"
+  },
+  {
+   "code": "D.1",
+   "fact": "业绩会问答说明 Football Manager 下一作目标在 fall、欧洲足球赛季高峰发行。",
+   "quote": "Q︓When is the next title of Football Manager scheduled to be released? A︓ As with previous titles in the series, we aim to release in fall, during the peak of the European football season."
+  },
+  {
+   "code": "D.1",
+   "fact": "业绩会问答说明 Sonic Rumble 本财年聚焦 user acquisition 并计划投入大额广告费，长期 LTV 使获客贡献下一财年以后收入增长，持续广告费按 ROAS 优化。",
+   "quote": "Q︓Do new F2P titles require significant development and advertising expenses? A︓Initial development cost for F2P titles is lower compared to console titles, but cumulative costs tend to be higher due to continuous operational development expenses. For Sonic Rumble, we plan to spend large advertising expenses as we are focusing on user acquisition this fiscal year. Since the duration of life time value (LTV) is long, user acquisition will contribute to revenue growth in the next fiscal year or later. Additionally, ongoing advertising expenses will be optimized based on return on advertising spend (ROAS)."
+  },
+  {
+   "code": "D.1",
+   "fact": "业绩会问答给出 Sonic Rumble 预注册数 1.4 million，并称服务上线后计划强化 marketing campaign 获客、期待平台 feature support。",
+   "quote": "Q︓The number of pre-registrations for Sonic Rumble is 1.4 million. Is there a target number do you aim for after its launch? A︓Due to the trends seen in the casual games space, we plan to intensify the marketing campaign after the service launches to acquire additional users. We are also expecting feature support from the platform providers."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Total War DLC强势能否延续至FY2026/3后；管理层答据反馈提质DLC、计划扩至其他系列驱动增长",
+   "reason": "basis 引文跳过原文中的评价/商业表现结果和句首 We，不连续且未覆盖整句，证据不合格，不应按当前要点进表。"
+  },
+  {
+   "text": "分析：玩家反馈推动DLC质量提升，进而带动Total War目录销售回暖",
+   "reason": "属于跨引文分析，因果链与 'triggered by strong sales of DLC' 不一致，把玩家反馈强化为目录销售回暖的推动原因；C47 本批不可核验，且 D.1 引文不连续，不应进表。"
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "192,610",
+   "factor": 1,
+   "src": "A8",
+   "row": "Revenue",
+   "col": "2Q26",
+   "quote": "  Revenue                                 55,385     85,973     68,132    328,498   192,610"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "124,985",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating Expenses",
+   "col": "2Q26",
+   "quote": "    Operating Expenses                      54,482     63,260     67,387    116,402   124,985"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "67,625",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating Profit(Loss)",
+   "col": "2Q26",
+   "quote": "    Operating Profit(Loss)                     903     22,713       745    212,096    67,625"
+  },
+  {
+   "m": "fin_net",
+   "period": "current",
+   "raw": "12,165",
+   "factor": 1,
+   "src": "A8",
+   "row": "Financial Income(Loss)",
+   "col": "2Q26",
+   "quote": "     Financial Income(Loss)                     (18,559)     11,577      6,728     16,114    12,165"
+  },
+  {
+   "m": "oth_inc",
+   "period": "current",
+   "raw": "(40)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Other Income(Loss)",
+   "col": "2Q26",
+   "quote": "    Other Income(Loss)                        76       (108)       (481)         (48)        (40)"
+  },
+  {
+   "m": "eq_method",
+   "period": "current",
+   "raw": "(135)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Income(Loss) from Equity Method",
+   "col": "2Q26",
+   "quote": "    Income(Loss) from Equity Method             (145)       (158)       (396)       (165)      (135)"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "79,615",
+   "factor": 1,
+   "src": "A8",
+   "row": "Income(Loss) before Income Tax",
+   "col": "2Q26",
+   "quote": "    Income(Loss) before Income Tax            (17,725)     34,024      6,596    227,997    79,615"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "8,732",
+   "factor": 1,
+   "src": "A8",
+   "row": "Income(Loss) Tax Expenses",
+   "col": "2Q26",
+   "quote": "    Income(Loss) Tax Expenses                  (2,208)     (3,274)     10,773     57,949      8,732"
+  },
+  {
+   "m": "np_cont",
+   "period": "current",
+   "raw": "70,883",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss) from Continuing Operations",
+   "col": "2Q26",
+   "quote": "                                              (15,517)     37,298      (4,177)    170,048    70,883"
+  },
+  {
+   "m": "np_disc",
+   "period": "current",
+   "raw": "28,659",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss) from Discontinued Operations",
+   "col": "2Q26",
+   "quote": "                                                 (7,183)     (8,303)    (11,032)    (12,079)    28,659"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "99,542",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss)",
+   "col": "2Q26",
+   "quote": "    Net Profit(Loss)                           (22,700)     28,995    (15,209)    157,969    99,542"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "55,385",
+   "factor": 1,
+   "src": "A8",
+   "row": "Revenue",
+   "col": "2Q25",
+   "quote": "  Revenue                                 55,385     85,973     68,132    328,498   192,610"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "54,482",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating Expenses",
+   "col": "2Q25",
+   "quote": "    Operating Expenses                      54,482     63,260     67,387    116,402   124,985"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "903",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating Profit(Loss)",
+   "col": "2Q25",
+   "quote": "    Operating Profit(Loss)                     903     22,713       745    212,096    67,625"
+  },
+  {
+   "m": "fin_net",
+   "period": "prior",
+   "raw": "(18,559)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Financial Income(Loss)",
+   "col": "2Q25",
+   "quote": "     Financial Income(Loss)                     (18,559)     11,577      6,728     16,114    12,165"
+  },
+  {
+   "m": "oth_inc",
+   "period": "prior",
+   "raw": "76",
+   "factor": 1,
+   "src": "A8",
+   "row": "Other Income(Loss)",
+   "col": "2Q25",
+   "quote": "    Other Income(Loss)                        76       (108)       (481)         (48)        (40)"
+  },
+  {
+   "m": "eq_method",
+   "period": "prior",
+   "raw": "(145)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Income(Loss) from Equity Method",
+   "col": "2Q25",
+   "quote": "    Income(Loss) from Equity Method             (145)       (158)       (396)       (165)      (135)"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(17,725)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Income(Loss) before Income Tax",
+   "col": "2Q25",
+   "quote": "    Income(Loss) before Income Tax            (17,725)     34,024      6,596    227,997    79,615"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(2,208)",
+   "factor": -1,
+   "src": "A8",
+   "row": "Income(Loss) Tax Expenses",
+   "col": "2Q25",
+   "quote": "    Income(Loss) Tax Expenses                  (2,208)     (3,274)     10,773     57,949      8,732"
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "(15,517)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss) from Continuing Operations",
+   "col": "2Q25",
+   "quote": "                                              (15,517)     37,298      (4,177)    170,048    70,883"
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "(7,183)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss) from Discontinued Operations",
+   "col": "2Q25",
+   "quote": "                                                 (7,183)     (8,303)    (11,032)    (12,079)    28,659"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "(22,700)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net Profit(Loss)",
+   "col": "2Q25",
+   "quote": "    Net Profit(Loss)                           (22,700)     28,995    (15,209)    157,969    99,542"
+  },
+  {
+   "m": "seg_game",
+   "period": "current",
+   "raw": "191.1",
+   "factor": 1000,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "2Q26",
+   "quote": "     Revenue             54.9      79.5      63.0     328.1     191.1   -41.8%   248.1%   100.0%"
+  },
+  {
+   "m": "seg_game",
+   "period": "prior",
+   "raw": "54.9",
+   "factor": 1000,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "2Q25",
+   "quote": "     Revenue             54.9      79.5      63.0     328.1     191.1   -41.8%   248.1%   100.0%"
+  },
+  {
+   "m": "rev_bd",
+   "period": "current",
+   "raw": "55.0",
+   "factor": 1000,
+   "src": "A3",
+   "row": "Black Desert",
+   "col": "2Q26",
+   "quote": "       Black Desert         54.9      79.5      63.0      61.6      55.0   -10.7%     0.2%    28.8%"
+  },
+  {
+   "m": "rev_bd",
+   "period": "prior",
+   "raw": "54.9",
+   "factor": 1000,
+   "src": "A3",
+   "row": "Black Desert",
+   "col": "2Q25",
+   "quote": "       Black Desert         54.9      79.5      63.0      61.6      55.0   -10.7%     0.2%    28.8%"
+  },
+  {
+   "m": "rev_cd",
+   "period": "current",
+   "raw": "136.1",
+   "factor": 1000,
+   "src": "A3",
+   "row": "Crimson Desert",
+   "col": "2Q26",
+   "quote": "      Crimson Desert            -           -           -     266.5     136.1   -48.9%           -    71.2%"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "1,035",
+   "factor": 1,
+   "src": "A4",
+   "row": "Employees",
+   "col": "2Q26",
+   "quote": "  Employees            960      926      965     1,024     1,035     1.1%     7.8%    100.0%"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "960",
+   "factor": 1,
+   "src": "A4",
+   "row": "Employees",
+   "col": "2Q25",
+   "quote": "  Employees            960      926      965     1,024     1,035     1.1%     7.8%    100.0%"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "314,612",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash and cash equivalents",
+   "col": "2026.06.30",
+   "quote": "      Cash and cash equivalents                                              133,875                      314,612"
+  },
+  {
+   "m": "st_fin",
+   "period": "current",
+   "raw": "385,775",
+   "factor": 1,
+   "src": "A9",
+   "row": "ST financial instruments",
+   "col": "2026.06.30",
+   "quote": "      ST financial instruments                                                218,564                      385,775"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "72,178",
+   "factor": 1,
+   "src": "A9",
+   "row": "Account receivables",
+   "col": "2026.06.30",
+   "quote": "      Account receivables                                                     58,377                        72,178"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "71,200",
+   "factor": 1,
+   "src": "A9",
+   "row": "Long-term debt",
+   "col": "2026.06.30",
+   "quote": "      Long-term debt                                                         56,200                        71,200"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "1,046,053",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total Capital",
+   "col": "2026.06.30",
+   "quote": "  Total Capital                                                              799,103                      1,046,053"
+  }
+ ]
+}

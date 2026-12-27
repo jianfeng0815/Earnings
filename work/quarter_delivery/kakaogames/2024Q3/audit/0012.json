@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：PUBG大型联动更新影响持续，带动PC游戏收入同比增196%、环比增109%至KRW 34.2 billion。",
+   "ok": true,
+   "reason": "引文为B.1连续整句；PUBG、196%/109%/KRW 34.2 billion、PC范围及driving因果均逐字一致。"
+  },
+  {
+   "text": "产品数据：《Odin》6月底三周年更新影响持续，本土各用户群指标上行；Q4将按用户群重做内容并调职业平衡。",
+   "ok": true,
+   "reason": "引文为B.1连续三句；Odin、end of June三周年更新、domestic/all user segments及Q4 revamping/adjust balance均一致，状态无夸大。"
+  },
+  {
+   "text": "新品管线：《PoE 2》定档下月7日early access release。",
+   "ok": false,
+   "reason": "日期与slated状态吻合，但引文仅连续截到the seventh of next month的从句片段，未覆盖完整原句；按整句引文规则不合格。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "Chrono Odyssey 与 ArcheAge Chronicles 已启动开发及打磨，目标明年进行 CBT。",
+   "quote": "Development and polishing process for Chrono Odyssey and ArcheAge Chronicles have been kickstarted under the goal of running CBT next year."
+  },
+  {
+   "code": "B.1",
+   "fact": "ArcheAge War 8月开启新服务并进行大规模更新后，本土服务指标回升；全球服务侧重稳定运营并推进 Siege Warfare 等核心内容更新与服务器迁移，最近用户竞争升温、指标上行。",
+   "quote": "Following new service being opened in August and extensive update of ArcheAge War, domestic service saw a rebound in performance metrics. By delivering a combative background that reinforces the fundamental joy of PVP rivalry, and by supporting in-game convenience features reflecting user feedback, we will be able to sustain the metrics and sales revenue at a steady state. For global servicing, our focus is on stable operations while swiftly carrying out update of core contents like Siege Warfare and server migration, which all work towards providing a comfortable gaming environment for our user base. Most recently, competition among users has been heightened with metrics trending upwards. We are actively incorporating feedback that we gained from user forums and are focused on driving performance underpinned by our hardcore user base."
+  },
+  {
+   "code": "B.2",
+   "fact": "问答中称 Lionheart 正在开发移动 MMO《Project Q》，该作定档 2025 年下半年发布。",
+   "quote": "Also, secondly, Lionheart is developing a mobile MMO game title. It's called Project Q at this point, and that title is slated for release in the second half of 2025."
+  },
+  {
+   "code": "B.2",
+   "fact": "问答中说明 Chrono Odyssey 与 ArcheAge Chronicles 最初以 MMORPG/action combat on MMO servers 介绍，但开发目标是 growth RPG；为此攻城战等大规模战斗及 PVP 元素已大幅移除。",
+   "quote": "Responding to your first question now, I presume that you are mostly referring to the upcoming game titles of Chrono Odyssey and ArcheAge Chronicles, and I think that those types of concerns are formed from limited information about the new titles that are under development. You are right that both titles were initially introduced as an MMORPG with the distinction of implementing action combat on MMO servers. Both titles are developed, however, with the goal of reaching commercial success in the so-called growth RPG market, which is becoming a major genre in the global marketplace with the broadest audience in the Western world. So, the characteristics of MMORPG games, which is defined by RVRs and PVPs and warfield battle and combat, it is quite different from what you see in growth RPG. To this end, the large- scale battles such as sieges and PVP elements have been drastically removed."
+  }
+ ],
+ "junk": []
+}

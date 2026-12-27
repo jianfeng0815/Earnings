@@ -1,0 +1,30 @@
+{
+ "slug": "embracer",
+ "quarter": "2026Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 329,
+  "batches": 43,
+  "source_chars": 1369921,
+  "input_tokens": 851449,
+  "output_tokens": 1207929,
+  "calls": 130,
+  "candidates": 145,
+  "facts": 49,
+  "facts_merged": 49,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 35,
+  "audit_missing_rejected_by_content_rules": 9,
+  "read_batches_without_candidates": 104
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q1_earnings_Embracer_and_Full_Year_26.txt",
+  "2026Q1_earnings_Embracer_Annual_Report.txt",
+  "2026Q1_presentation_Embracer_Presentation.txt",
+  "2026Q1_transcript_Embracer_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

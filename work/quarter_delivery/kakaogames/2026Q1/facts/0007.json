@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "rev_pc",
+   "period": "current",
+   "raw": "27,129,334",
+   "factor": 0.001,
+   "src": "A107",
+   "row": "PC",
+   "col": "수익(매출액)",
+   "quote": "PC                              27,129,334"
+  },
+  {
+   "m": "rev_pc",
+   "period": "prior",
+   "raw": "25,777,181",
+   "factor": 0.001,
+   "src": "A107",
+   "row": "PC",
+   "col": "수익(매출액)",
+   "quote": "PC                              25,777,181"
+  },
+  {
+   "m": "rev_mobile",
+   "period": "current",
+   "raw": "51,960,250",
+   "factor": 0.001,
+   "src": "A107",
+   "row": "모바일",
+   "col": "수익(매출액)",
+   "quote": "모바일                          51,960,250"
+  },
+  {
+   "m": "rev_mobile",
+   "period": "prior",
+   "raw": "90,704,917",
+   "factor": 0.001,
+   "src": "A107",
+   "row": "모바일",
+   "col": "수익(매출액)",
+   "quote": "모바일                          90,704,917"
+  },
+  {
+   "m": "contract_liab_game",
+   "period": "current",
+   "raw": "24,278,512",
+   "factor": 0.001,
+   "src": "A108",
+   "row": "부문 게임",
+   "col": "계약부채(주2)",
+   "quote": "부문         게임                              1,621,851           24,278,512"
+  },
+  {
+   "m": "options_out",
+   "period": "current",
+   "raw": "708,496",
+   "factor": 1e-06,
+   "src": "A118",
+   "row": "주식기준보상약정 합계",
+   "col": "미행사 기말수량",
+   "quote": "713,296            4,800          708,496          707,496"
+  }
+ ]
+}

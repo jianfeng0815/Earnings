@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：本财年将就《Sonic Rumble》与Rovio合作，中期拟开发运用SEGA IP的标题产生协同。",
+   "ok": true,
+   "reason": "引文[C]为C块Rovio问答A正文的连续完整句；Sonic Rumble、Rovio、SEGA IP、this fiscal year/medium term及will/developing均逐字对应，未扩大因果或状态，且有具体产品合作。"
+  },
+  {
+   "text": "业绩会问答：问《e Hokuto No Ken 10》销售及利用，管理层答销量超计划、利用开局良好。",
+   "ok": true,
+   "reason": "C块Q/A连续摘录覆盖问答整句；产品名、Unit sales have exceeded our plan和we recognize that utilization status is off to a good start too逐字对应，答者非仅标题。"
+  },
+  {
+   "text": "业绩会问答：问《Smart Pachislot Shin Hokuto Muso》反响，管理层答利用较弱，并将经验用于下一款高博彩性标题。",
+   "ok": true,
+   "reason": "C块Q/A连续摘录覆盖完整问答；产品名、utilization status is weak和will apply the lessons learned this time to the development of the next high gambling aspect title逐字对应，计划状态与因果未夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B22",
+   "fact": "FY2025/3 Q1 Results 中，Railroad Riches（适配新视频老虎机机柜 Genesis Atmos）在美国销售强劲。",
+   "quote": "(Billion yen)                                  FY2024/3*                  FY2025/3                                                 FY2025/3 Q1 Results\n                                                             Full Year                      Full Year\n                                 Q1                   Q1\n                                                     Results                   Forecast                                           ➢Strong sales of casino machines\nSales                                 0.3        1.9         0.6        3.0\n                                             ◼Gaming machine sales:\nOperating Income                       -0.5        -1.7         -0.3        -2.0\n                                                                                              •  Sales of Railroad Riches   , compatible with new video            Non-operating income         0.3        1.4         1.4        1.0\n          Non-operating expenses         0.0        0.1         0.1        0.5                slot machine cabinet Genesis Atmos   , has been\nOrdinary Income                        -0.2        -0.4         0.9        -1.5             strong in the U.S."
+  },
+  {
+   "code": "C",
+   "fact": "Q1 业绩会问答称，Total War: WARHAMMER III 的可下载内容销售强劲，被列为若干贡献因素之一。",
+   "quote": "Q:  What are the factors behind the higher-than-expected ordinary income in the Entertainment\n     Contents business?\n A:  A major factor was that the recording of revenue from Shin Megami Tensei V Vengeance,\n     which was partially included in Q2 during the planning stage, was shifted to Q1, but the effect\n      of this is expected to be offset in Q2. Un-used expenses and the impact of foreign exchange\n      rates are other factors that also contributed. In addition, several other factors are contributing,\n     including revenue related to cinematic works in Sonic The Hedgehog franchise and strong\n     sales of downloadable content for Total War: WARHAMMER III."
+  },
+  {
+   "code": "C",
+   "fact": "Q1 业绩会问答称，Unicorn Overlord 与 Persona 5 Royal (Remaster) 在 Consumer area 重复销售中表现强劲。",
+   "quote": "Q:  What were the factors behind the strong repeat sales in the Consumer area?\n A:  Repeat sales increased YoY, but fell slightly short of the forecast. Among them, Unicorn\n      Overlord, Persona 5 Royal (Remaster), etc. performed strong. Going forward, we expect that\n     the development of our Transmedia strategy will raise touchpoints of our mainstay titles and\n      contribute to repeat sales."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称，Shin Megami Tensei V Vengeance 虽有地区差异，但整体销售保持稳健；管理层称 Q2 及以后继续争取达成高目标预测。",
+   "quote": "Q:  What are your thoughts on the sales results of Shin Megami Tensei V Vengeance?\n A:  Although there are differences between regions, overall sales have remained steady. Since\n     the forecast itself is set at a high level, we will continue to strive to achieve the forecast in Q2\n     and beyond."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答确认 Metaphor: ReFantazio 为本财年主力新作，10 月发行（release in October）。",
+   "quote": "Q: How are the current response to Metaphor: ReFantazio, the mainstay title for this fiscal year?\n A:  This is a new title by creators of the Persona franchise, and we are very confident about its\n      quality, so we have very high expectations for this title. We have been currently strengthening\n     our global promotion for its release in October. Since this is a new IP, we intend to aim for\n     increased sales by firstly raising customers’ awareness and demonstrating the quality of the\n      product."
+  }
+ ],
+ "junk": []
+}

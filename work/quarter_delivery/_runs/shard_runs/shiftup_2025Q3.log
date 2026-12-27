@@ -1,0 +1,32 @@
+UNIT shiftup 2025Q3 files 2 blocks 100 chars 210003 batches 7
+READ shiftup 2025Q3 (2, 0, 0)
+READ shiftup 2025Q3 (3, 0, 0)
+READ shiftup 2025Q3 (4, 0, 0)
+READ shiftup 2025Q3 (1, 12, 12)
+READ shiftup 2025Q3 (5, 9, 9)
+READ shiftup 2025Q3 (0, 23, 23)
+READ shiftup 2025Q3 (6, 8, 8)
+FACTS shiftup 2025Q3 (2, 0, 0)
+FACTS shiftup 2025Q3 (1, 31, 31)
+FACTS shiftup 2025Q3 (0, 41, 0)
+FACTS shiftup 2025Q3 (3, 8, 8)
+FACTS shiftup 2025Q3 (5, 20, 20)
+FACTS shiftup 2025Q3 (4, 4, 4)
+FACTS shiftup 2025Q3 (6, 28, 28)
+ASSEMBLE shiftup 2025Q3 candidates 52 items 7
+AUDIT shiftup 2025Q3 (2, 0, 0)
+AUDIT shiftup 2025Q3 (3, 0, 0)
+AUDIT shiftup 2025Q3 (4, 0, 0)
+AUDIT shiftup 2025Q3 (1, 2, 2)
+AUDIT shiftup 2025Q3 (0, 2, 3)
+AUDIT shiftup 2025Q3 (5, 1, 4)
+AUDIT shiftup 2025Q3 (6, 2, 7)
+VERIFY shiftup 2025Q3 pass False errors 6 stats {'blocks': 100, 'batches': 7, 'source_chars': 211485, 'input_tokens': 257915, 'output_tokens': 464412, 'calls': 22, 'candidates': 52, 'facts': 43, 'facts_merged': 43, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 13}
+  ERR 复核发现未进表的重点: 第13期三季度末（2025.01.01~2025.09.30）产品营业收益：《승리의 여신: 니케》1,219亿韩元、占 (A6)
+  ERR 复核发现未进表的重点: 《스텔라 블레이드》续作计划继承本作动作性，反映更扩展的世界观与升级的游戏性，并计划强化系列IP定位；公司期待由此取得本 (A22)
+  ERR 复核发现未进表的重点: 《승리의 여신: 니케》3Q25完成夏季活动及‘바니걸’活动，原创内容表现成功 (B4)
+  ERR 复核发现未进表的重点: B9业绩会问答称，’25年3季度《승리의 여신: 니케》（全球）以稳定用户指标和PLC长期化中长期live服务战略取得积 (B9)
+  ERR 复核发现未进表的重点: B9业绩会问答还称，’26年《승리의 여신: 니케》期待成果目标为与今年类似或更高水平。 (B9)
+  ERR 复核发现未进表的重点: B6 3季度经营业绩报告称，《스텔라 블레이드》PS5在夏季促销、推广效果下销售量增加，预计后续以促销为基础延续销售势。 (B6)
+
+=== STDERR ===

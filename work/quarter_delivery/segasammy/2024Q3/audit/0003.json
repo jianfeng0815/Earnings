@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Metaphor: ReFantazio》2024年10月11日发行，发售日全球销量超100万份",
+   "ok": true,
+   "reason": "B30原文/引文逐字支持产品名、Release日期、Worldwide范围和1 million units销量；连续行覆盖完整发行日与销量句，无答者或因果扩张。"
+  },
+  {
+   "text": "产品数据：《SONIC X SHADOW GENERATIONS》2024年10月25日发行，发售日全球销量超100万份",
+   "ok": true,
+   "reason": "B26/B27逐字出现大写X产品名，B28引文连续覆盖Oct. 25, 2024发行日与Worldwide sales surpassed 1 million units整句；未把评分写入要点。"
+  },
+  {
+   "text": "产品数据：e Hokuto No Ken 10 销量超3.5万台，利用率高于市场平均，占4 yen pachinko市场约5%利用率份额",
+   "ok": true,
+   "reason": "B38引文连续覆盖产品行与三条KPI，Over 35 thousand units、Trending over market average、about 5%...4 yen pachinko market均与要点对应；无因果/答者扩张。"
+  },
+  {
+   "text": "新品管线：Football Manager 25 为确保游戏质量由November推迟至2025年3月发行（计划）",
+   "ok": true,
+   "reason": "B31连续摘录覆盖Mar. 2025 (Plan)、从November推迟至March及to ensure game quality；计划/已推迟状态与因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B28",
+   "fact": "Sonic Rumble (F2P) 计划 this winter 服务上线，是首个与 Rovio 协作作品，且正在世界多地开展 preliminary test。",
+   "quote": "Sonic Rumble (F2P)\n                                                        (Service launch: this winter (Plan))\n\n                                                                • The first collaborative title with Rovio\n                                      Development: SEGA\n                                      Global Marketing: Rovio\n                                                                • Preliminary test underway in various locations in the world"
+  },
+  {
+   "code": "B29",
+   "fact": "Like a Dragon: Pirate Yakuza in Hawaii 定档 2025年2月21日（Plan），并将 multi-platform and simultaneous worldwide release。",
+   "quote": "Like a Dragon: Pirate Yakuza in Hawaii\n                                               LLC or its Affiliates                                                                  （Release: Feb. 21, 2025 (Plan))\n                                                                                                 •  Multi-platform and simultaneous worldwide\n                                                                                                            release"
+  },
+  {
+   "code": "B29",
+   "fact": "为强化销售，系列首个 Nintendo Switch 版（Like a Dragon Kiwami）已推出，并销售三种不同主题 bundle versions。",
+   "quote": "Implementation of measures to strengthen sales\n                                                       • Launched the first Nintendo Switch   version in the series (Like a Dragon Kiwami)\n                                                       • Sold three types of bundle versions with different themes"
+  },
+  {
+   "code": "B30",
+   "fact": "Persona5: The Phantom X 日服上线已决定，Release timing TBD。",
+   "quote": "Persona5: The Phantom X\n  (Service launch in Japan decided, *Release timing TBD)"
+  },
+  {
+   "code": "B31",
+   "fact": "Football Manager 25 更换开发引擎为 Unity，并明确 UI 更新、图形强化及新要素（Premier League完整授权、女子足球）等产品级变化。",
+   "quote": "Football Manager 25\n                                                       （Release: Mar. 2025 (Plan))\n\n                                                                    •  Postponed release date from November to March\n                                                            to ensure game quality\n                                                                    •  Changed the development engine to Unity\n                                        Renewal of the UI*\n                                         Enhancement of graphics\n                                                                    •    Addition of new elements\n                                   Acquired full license of Premier League\n                                   Adoption of female soccer"
+  },
+  {
+   "code": "B32",
+   "fact": "Total War: WARHAMMER III 与 Total War: PHARAOH 的主游戏销量随本财年追加 DLC 的高评价增加。",
+   "quote": " Recovery of Total War, the main IP of the Creative Assembly\n         •  As for Total War: WARHAMMER III and Total War: PHARAOH, sales of the main game\n        have increased along with the high ratings of the additional DLC*1 released this fiscal year"
+  },
+  {
+   "code": "B40",
+   "fact": "Smart Pachislot Initial D 2nd 于 2024年10月安装；Smart Pachislot Aura Battler Dunbine 计划 2024年12月安装。",
+   "quote": "            Smart Pachislot                Smart Pachislot\n                     Initial D 2nd               Aura Battler Dunbine\n               （Installation: Oct. 2024）             （Installation: Dec. 2024 (Plan)）"
+  }
+ ],
+ "junk": []
+}

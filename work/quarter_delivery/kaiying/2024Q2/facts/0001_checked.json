@@ -1,0 +1,28 @@
+{
+ "facts": [
+  {
+   "m": "shareholders",
+   "period": "current",
+   "raw": "72,441",
+   "factor": 1,
+   "src": "A50",
+   "row": "报告期末普通股股东总数",
+   "col": "报告期末普通股股东总数",
+   "quote": "72,441 报告期末表决权恢复的优先股股东总数（如有）（参见注8）",
+   "file": "2024Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "25,931,608",
+   "factor": 1e-06,
+   "src": "A50",
+   "row": "前10 名股东中存在回购专户的特别说明（如有）（参见注11）",
+   "col": "报告期末",
+   "quote": "报告期末，公司回购专用证券账户持有公司25,931,608 股股票。",
+   "file": "2024Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 50
+  }
+ ]
+}

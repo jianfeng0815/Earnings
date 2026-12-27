@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "cb",
+   "period": "current",
+   "raw": "461,853,392",
+   "factor": 0.001,
+   "src": "A139",
+   "row": "전환사채",
+   "col": "당분기말",
+   "quote": "전환사채              461,666,526         　-          186,866         　-       461,853,392",
+   "file": "2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03.txt",
+   "page": 139
+  },
+  {
+   "m": "cb",
+   "period": "prior",
+   "raw": "461,102,736",
+   "factor": 0.001,
+   "src": "A139",
+   "row": "전환사채",
+   "col": "전분기말",
+   "quote": "전환사채              460,918,223         　-          184,513         　-       461,102,736",
+   "file": "2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03.txt",
+   "page": 139
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "951",
+   "factor": 1,
+   "src": "A153",
+   "row": "(연결)당기순이익(백만원)",
+   "col": "제12기 1분기",
+   "quote": "     (연결)당기순이익(백만원)                   951       -228,746       -233,641",
+   "file": "2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03.txt",
+   "page": 153
+  },
+  {
+   "m": "ni_sep",
+   "period": "current",
+   "raw": "13,542",
+   "factor": 1,
+   "src": "A153",
+   "row": "(별도)당기순이익(백만원)",
+   "col": "제12기 1분기",
+   "quote": "     (별도)당기순이익(백만원)                 13,542       -459,574        -69,308",
+   "file": "2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03.txt",
+   "page": 153
+  }
+ ]
+}

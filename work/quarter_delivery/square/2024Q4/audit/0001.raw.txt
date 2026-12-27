@@ -1,0 +1,41 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》上线带动MMO子分部净销售/营业利润¥44.0/¥17.3 billion，同比增¥9.2/¥2.9 billion。",
+      "ok": false,
+      "reason": "A5不是本批原文块；B3/C.1只逐字写latest “FINAL FANTASY XIV” expansion pack，不含Dawntrail，产品名与引文来源不达逐字支持。"
+    },
+    {
+      "text": "产品数据：《DRAGON QUEST III HD-2D Remake》超最初预期，抵消《Life is Strange: Double Exposure》销售疲弱。",
+      "ok": true,
+      "reason": "B2连续摘录覆盖整句，逐字支持两款产品名、超最初预期及offsetting weak sales的因果关系。"
+    },
+    {
+      "text": "产品数据：《DRAGON QUEST X ONLINE》2025年1月重大更新后销售趋势良好。",
+      "ok": true,
+      "reason": "B3连续整句支持产品名、January 2025重大更新及trending well状态。"
+    },
+    {
+      "text": "新品管线：Emberstoria于2024年11月上线，目前表现良好；维持活跃用户数仍关键。",
+      "ok": true,
+      "reason": "B3连续整句支持Emberstoria、November 2024上线、performing well at present及维持活跃用户数crucial。"
+    },
+    {
+      "text": "业绩会问答：问《FINAL FANTASY XVI》扩大销售进展；管理层答用户反馈极好、未达最初销量目标，并借尖端硬件开发提升内部技能。",
+      "ok": true,
+      "reason": "B5有Main Speaker为President and Representative Director及完整A正文；问答连续摘录覆盖Q/A，支持产品名、反馈/未达目标及通过发挥尖端硬件性能开发游戏提升内部技能。"
+    },
+    {
+      "text": "业绩会问答：问《Life is Strange: Double Exposure》弱销对盈利影响；管理层答拖累相当大，销售很差且开发成本超中端作品通常水平。",
+      "ok": true,
+      "reason": "B5有Main Speaker为President and Representative Director及完整A正文；问答连续摘录覆盖Q/A，支持产品名、fairly substantial drag、very poor sales及开发成本超mid-tier title通常水平。"
+    }
+  ],
+  "missing": [],
+  "junk": [
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》上线带动MMO子分部净销售/营业利润¥44.0/¥17.3 billion，同比增¥9.2/¥2.9 billion。",
+      "reason": "产品名Dawntrail与A5依据均不在本批原文块；B3/C.1仅称latest “FINAL FANTASY XIV” expansion pack，不逐字支持该全名，不应按该表述进表。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+UNIT remedy 2024Q3 files 3 blocks 38 chars 130864 batches 4
+READ remedy 2024Q3 (2, 2, 2)
+READ remedy 2024Q3 (1, 10, 10)
+READ remedy 2024Q3 (0, 15, 15)
+READ remedy 2024Q3 (3, 29, 29)
+FACTS remedy 2024Q3 (1, 7, 7)
+FACTS remedy 2024Q3 (3, 0, 0)
+FACTS remedy 2024Q3 (0, 36, 36)
+FACTS remedy 2024Q3 (2, 12, 12)
+ASSEMBLE remedy 2024Q3 candidates 56 items 8
+AUDIT remedy 2024Q3 (2, 0, 0)
+AUDIT remedy 2024Q3 (1, 0, 3)
+AUDIT remedy 2024Q3 (0, 1, 7)
+AUDIT remedy 2024Q3 (3, 7, 7)
+VERIFY remedy 2024Q3 pass False errors 7 stats {'blocks': 38, 'batches': 4, 'source_chars': 131373, 'input_tokens': 66089, 'output_tokens': 285680, 'calls': 13, 'candidates': 56, 'facts': 40, 'facts_merged': 40, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['rev_dev_fees', 'prior'] 原文给出 [1.1, 6.714] (['A7', 'B17'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'prior'] 原文给出 [1.102, 6.7] (['A7', 'B17'])
+  ERR 数字口径冲突: ['cfo', 'prior'] 原文给出 [-5.1, -3.9] (['A3', 'B23'])
+  ERR 数字口径冲突: ['cash', 'current'] 原文给出 [21.2, 39.8] (['A3', 'B24'])
+  ERR 要点#5: non-game / empty-talk wording: 长期价值
+  ERR 要点#6: no game-business anchor
+  ERR 复核发现未进表的重点: 《Control 2》在本季被列入已宣布的自发行决定。 (C.3)
+
+=== STDERR ===

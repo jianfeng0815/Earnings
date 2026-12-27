@@ -1,0 +1,14 @@
+UNIT wemade 2026Q1 files 1 blocks 233 chars 707153 batches 22
+VERIFY wemade 2026Q1 pass False errors 10 stats {'blocks': 233, 'batches': 22, 'source_chars': 710709, 'input_tokens': 701328, 'output_tokens': 741721, 'calls': 67, 'candidates': 89, 'facts': 64, 'facts_merged': 64, 'items': 6, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 47}
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [1427.051, 11747.593863, 11747.594] (['A27', 'A116', 'A188'])
+  ERR 数字口径冲突: ['cfo_gen', 'current'] 原文给出 [20498.366, 68093.990961, 68093.991] (['A29', 'A116', 'A188'])
+  ERR 数字口径冲突: ['cfo_gen', 'prior'] 原文给出 [12236.941, 48364.657869, 48364.658] (['A29', 'A118', 'A190'])
+  ERR 数字口径冲突: ['amort', 'current'] 原文给出 [55.87, 7553.176, 7553.177] (['A60', 'A116', 'A189'])
+  ERR 数字口径冲突: ['intang_impair', 'current'] 原文给出 [2711.926, 4635.95] (['A60', 'A116', 'A189'])
+  ERR 数字口径冲突: ['digital_asset_inc', 'current'] 原文给出 [437.751, 1643.644] (['A60', 'A120', 'A191'])
+  ERR 数字口径冲突: ['digital_asset_inc', 'prior'] 原文给出 [8.443, 467.769] (['A60', 'A120', 'A191'])
+  ERR 数字口径冲突: ['sep_div_rev', 'current'] 原文给出 [55000.0, 59232.239] (['A129', 'A189'])
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

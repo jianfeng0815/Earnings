@@ -1,57 +1,62 @@
 [
-  {
-    "m": "total_assets",
-    "q": "2024Q1",
-    "kind": "Q",
-    "raw": "653,994",
-    "factor": 1.0,
-    "value": 653994.0,
-    "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2024  653,994  357,702  54.6  1,652.29"
-  },
-  {
-    "m": "net_assets",
-    "q": "2024Q1",
-    "kind": "Q",
-    "raw": "357,702",
-    "factor": 1.0,
-    "value": 357702.0,
-    "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2024  653,994  357,702  54.6  1,652.29"
-  },
-  {
-    "m": "equity_ratio",
-    "q": "2024Q1",
-    "kind": "Q",
-    "raw": "54.6",
-    "factor": 1.0,
-    "value": 54.6,
-    "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 2,
-    "quote": "  Total assets  Net assets  Equity ratio  Net assets per share\n\n  As of  Millions of yen  Millions of yen  %  Yen\n  March 31, 2024  653,994  357,702  54.6  1,652.29"
-  },
-  {
-    "m": "total_liabilities",
-    "q": "2024Q1",
-    "kind": "Q",
-    "raw": "296,292",
-    "factor": 1.0,
-    "value": 296292.0,
-    "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 8,
-    "quote": "Total liabilities as of the end of the fiscal year ended March 31, 2024 increased by ¥126,073 million from the end of\n the prior fiscal year to ¥296,292 million. This was attributable to increases in long-term borrowings, etc.."
-  },
-  {
-    "m": "current_ratio",
-    "q": "2024Q1",
-    "kind": "Q",
-    "raw": "291.5%",
-    "factor": 1.0,
-    "value": 291.5,
-    "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
-    "page": 8,
-    "quote": "The current ratio at the end of the fiscal year ended March 31, 2024 decreased by 2.6 percentage points from the end\n  of the prior fiscal year to 291.5%."
-  }
+ {
+  "m": "total_assets",
+  "q": "2024Q1",
+  "kind": "Q",
+  "raw": "653,994",
+  "factor": 1,
+  "value": 653994.0,
+  "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2024              653,994            357,702               54.6               1,652.29",
+  "restated_in": null
+ },
+ {
+  "m": "total_liabilities",
+  "q": "2024Q1",
+  "kind": "Q",
+  "raw": "296,292",
+  "factor": 1,
+  "value": 296292.0,
+  "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 8,
+  "quote": " the prior fiscal year to ¥296,292 million. This was attributable to increases in long-term borrowings, etc..",
+  "restated_in": null
+ },
+ {
+  "m": "net_assets",
+  "q": "2024Q1",
+  "kind": "Q",
+  "raw": "357,702",
+  "factor": 1,
+  "value": 357702.0,
+  "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2024              653,994            357,702               54.6               1,652.29",
+  "restated_in": null
+ },
+ {
+  "m": "equity_ratio",
+  "q": "2024Q1",
+  "kind": "Q",
+  "raw": "54.6",
+  "factor": 1,
+  "value": 54.6,
+  "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 2,
+  "quote": "  March 31, 2024              653,994            357,702               54.6               1,652.29",
+  "restated_in": null
+ },
+ {
+  "m": "current_ratio",
+  "q": "2024Q1",
+  "kind": "Q",
+  "raw": "291.5",
+  "factor": 1,
+  "value": 291.5,
+  "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "page": 8,
+  "quote": " of the prior fiscal year to 291.5%.",
+  "restated_in": null
+ }
 ]

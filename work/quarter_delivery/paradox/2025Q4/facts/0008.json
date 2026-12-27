@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "cap_dev",
+   "period": "current",
+   "raw": "1,015,110",
+   "factor": 0.001,
+   "src": "A64.1",
+   "row": "Closing residual value",
+   "col": "2025",
+   "quote": "Closing residual value            1,015,110  1,454,312   954,495   984,669"
+  },
+  {
+   "m": "cap_dev",
+   "period": "prior",
+   "raw": "1,454,312",
+   "factor": 0.001,
+   "src": "A64.1",
+   "row": "Closing residual value",
+   "col": "2024",
+   "quote": "Closing residual value            1,015,110  1,454,312   954,495   984,669"
+  },
+  {
+   "m": "licenses",
+   "period": "current",
+   "raw": "105,792",
+   "factor": 0.001,
+   "src": "A64.1",
+   "row": "Closing residual value",
+   "col": "2025",
+   "quote": "Closing residual value             105,792     52,655     52,746     23,340"
+  },
+  {
+   "m": "licenses",
+   "period": "prior",
+   "raw": "52,655",
+   "factor": 0.001,
+   "src": "A64.1",
+   "row": "Closing residual value",
+   "col": "2024",
+   "quote": "Closing residual value             105,792     52,655     52,746     23,340"
+  }
+ ]
+}

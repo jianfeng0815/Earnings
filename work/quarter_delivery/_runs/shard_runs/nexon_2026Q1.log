@@ -1,0 +1,27 @@
+UNIT nexon 2026Q1 files 4 blocks 57 chars 168419 batches 6
+READ nexon 2026Q1 (1, 28, 23)
+READ nexon 2026Q1 (0, 49, 49)
+READ nexon 2026Q1 (2, 21, 15)
+READ nexon 2026Q1 (3, 7, 7)
+READ nexon 2026Q1 (5, 33, 33)
+READ nexon 2026Q1 (4, 21, 19)
+FACTS nexon 2026Q1 (1, 11, 11)
+FACTS nexon 2026Q1 (0, 4, 4)
+FACTS nexon 2026Q1 (2, 6, 6)
+FACTS nexon 2026Q1 (4, 0, 0)
+FACTS nexon 2026Q1 (3, 38, 36)
+ASSEMBLE nexon 2026Q1 candidates 146 items 8
+AUDIT nexon 2026Q1 (2, 0, 5)
+AUDIT nexon 2026Q1 (3, 0, 7)
+AUDIT nexon 2026Q1 (1, 4, 13)
+AUDIT nexon 2026Q1 (0, 4, 14)
+AUDIT nexon 2026Q1 (4, 3, 13)
+AUDIT nexon 2026Q1 (5, 0, 19)
+VERIFY nexon 2026Q1 pass False errors 5 stats {'blocks': 57, 'batches': 6, 'source_chars': 169423, 'input_tokens': 118681, 'output_tokens': 535081, 'calls': 18, 'candidates': 146, 'facts': 38, 'facts_merged': 38, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 67, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 要点#7: non-game / empty-talk wording: 聚焦
+  ERR 复核发现未进表的重点: 《FC Franchise》Q1收入小幅同比增长，由 TOTY 和 New Year updates 的 robust  (B7)
+  ERR 复核发现未进表的重点: Project OVERKILL2：Launch Schedule 为 TBA，Region 为 TBA，IP 为 Du (B29)
+
+=== STDERR ===

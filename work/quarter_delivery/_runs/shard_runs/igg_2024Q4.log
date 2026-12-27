@@ -1,0 +1,39 @@
+UNIT igg 2024Q4 files 4 blocks 264 chars 352728 batches 11
+READ igg 2024Q4 (2, 19, 19)
+READ igg 2024Q4 (1, 31, 13)
+READ igg 2024Q4 (0, 34, 33)
+READ igg 2024Q4 (5, 0, 0)
+READ igg 2024Q4 (3, 1, 1)
+READ igg 2024Q4 (6, 0, 0)
+READ igg 2024Q4 (8, 0, 0)
+READ igg 2024Q4 (4, 3, 3)
+READ igg 2024Q4 (9, 0, 0)
+READ igg 2024Q4 (7, 3, 3)
+READ igg 2024Q4 (10, 35, 34)
+ASSEMBLE igg 2024Q4 candidates 106 items 8
+AUDIT igg 2024Q4 (2, 2, 5)
+AUDIT igg 2024Q4 (1, 1, 7)
+AUDIT igg 2024Q4 (3, 0, 0)
+AUDIT igg 2024Q4 (0, 1, 10)
+AUDIT igg 2024Q4 (6, 0, 0)
+AUDIT igg 2024Q4 (5, 0, 0)
+AUDIT igg 2024Q4 (8, 0, 0)
+AUDIT igg 2024Q4 (9, 0, 0)
+AUDIT igg 2024Q4 (7, 0, 3)
+AUDIT igg 2024Q4 (4, 0, 2)
+AUDIT igg 2024Q4 (10, 6, 9)
+VERIFY igg 2024Q4 pass False errors 12 stats {'blocks': 264, 'batches': 11, 'source_chars': 356723, 'input_tokens': 292729, 'output_tokens': 376274, 'calls': 23, 'candidates': 106, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 31, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 19}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 8 批缺 facts 答案
+  ERR 覆盖: 第 9 批缺 facts 答案
+  ERR 覆盖: 第 10 批缺 facts 答案
+  ERR 要点#7: no game-business anchor
+
+=== STDERR ===

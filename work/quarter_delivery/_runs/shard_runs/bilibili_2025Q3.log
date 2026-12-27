@@ -1,0 +1,22 @@
+UNIT bilibili 2025Q3 files 3 blocks 38 chars 131284 batches 4
+READ bilibili 2025Q3 (0, 1, 1)
+READ bilibili 2025Q3 (1, 5, 5)
+READ bilibili 2025Q3 (2, 9, 9)
+READ bilibili 2025Q3 (3, 10, 10)
+FACTS bilibili 2025Q3 (2, 34, 34)
+FACTS bilibili 2025Q3 (0, 39, 39)
+FACTS bilibili 2025Q3 (1, 28, 28)
+ASSEMBLE bilibili 2025Q3 candidates 25 items 8
+AUDIT bilibili 2025Q3 (0, 0, 0)
+AUDIT bilibili 2025Q3 (1, 1, 0)
+AUDIT bilibili 2025Q3 (2, 2, 2)
+AUDIT bilibili 2025Q3 (3, 5, 4)
+VERIFY bilibili 2025Q3 pass False errors 6 stats {'blocks': 38, 'batches': 4, 'source_chars': 131707, 'input_tokens': 84977, 'output_tokens': 237185, 'calls': 12, 'candidates': 25, 'facts': 66, 'facts_merged': 66, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [-14.0, 14.76] (['A2.1', 'B25'])
+  ERR 要点#5: non-game / empty-talk wording: 聚焦
+  ERR 要点#5: no game-business anchor
+  ERR 要点#8: no game-business anchor
+
+=== STDERR ===

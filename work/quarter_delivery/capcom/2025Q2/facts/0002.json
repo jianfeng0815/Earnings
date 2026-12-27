@@ -1,0 +1,404 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "455",
+   "factor": 100,
+   "src": "B13",
+   "row": "Net sales",
+   "col": "25/6",
+   "quote": "  Net sales                                      1,100     15.5%      1,259     14.4%      1,524     21.0%      1,696     11.3%       455        1,900   12.0%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "310",
+   "factor": 100,
+   "src": "B13",
+   "row": "Gross profit",
+   "col": "25/6",
+   "quote": "   Gross profit                                 613     16.3%       738     20.4%       846     14.7%       987     16.7%       310"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "64",
+   "factor": 100,
+   "src": "B13",
+   "row": "Sales and G&A expenses",
+   "col": "25/6",
+   "quote": "   Sales and G&A expenses                      184      1.4%       230     25.0%       275     19.8%       329     19.5%        64"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "245",
+   "factor": 100,
+   "src": "B13",
+   "row": "Operating profit",
+   "col": "25/6",
+   "quote": "   Operating profit                             429     24.0%       508     18.4%       570     12.3%       657     15.2%       245         730   11.0%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "228",
+   "factor": 100,
+   "src": "B13",
+   "row": "Ordinary profit",
+   "col": "25/6",
+   "quote": "   Ordinary profit                               443     27.2%       513     15.9%       594     15.7%       656     10.5%       228         700    6.6%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "172",
+   "factor": 100,
+   "src": "B13",
+   "row": "Net profit attributable to owners of the parent",
+   "col": "25/6",
+   "quote": "    Net profit attributable to owners of the parent                325     30.6%       367     12.9%       433     18.1%       484     11.7%       172         510    5.3%"
+  },
+  {
+   "m": "seg_dc_rev",
+   "period": "current",
+   "raw": "298",
+   "factor": 100,
+   "src": "B13",
+   "row": "Digital Contents Net sales",
+   "col": "25/6",
+   "quote": "                          Net sales                875     16.2%       981     12.1%      1,198     22.1%      1,251      4.4%       298        1,395   11.5%"
+  },
+  {
+   "m": "seg_dc_op",
+   "period": "current",
+   "raw": "200",
+   "factor": 100,
+   "src": "B13",
+   "row": "Digital Contents Operating profit",
+   "col": "25/6",
+   "quote": "   Digital Contents     Operating profit           453     22.6%       535     18.0%       598     11.8%       651      8.9%       200         727   11.6%"
+  },
+  {
+   "m": "seg_amfac_rev",
+   "period": "current",
+   "raw": "56",
+   "factor": 100,
+   "src": "B13",
+   "row": "Arcade Operations Net sales",
+   "col": "25/6",
+   "quote": "                          Net sales                124     25.7%       156     25.8%       193     23.9%       227     17.6%        56         254   11.6%"
+  },
+  {
+   "m": "seg_amfac_op",
+   "period": "current",
+   "raw": "9",
+   "factor": 100,
+   "src": "B13",
+   "row": "Arcade Operations Operating profit",
+   "col": "25/6",
+   "quote": "  Arcade Operations  Operating profit             6    337.6%        12     88.2%        18     52.2%        24     30.2%          9          27   11.0%"
+  },
+  {
+   "m": "seg_ammach_rev",
+   "period": "current",
+   "raw": "78",
+   "factor": 100,
+   "src": "B13",
+   "row": "Amusement Equipments Net sales",
+   "col": "25/6",
+   "quote": "                          Net sales                 57    -18.9%        78     35.7%        90     15.6%       156     73.1%        78         184   17.9%"
+  },
+  {
+   "m": "seg_ammach_rev",
+   "period": "prior",
+   "raw": "22",
+   "factor": 100,
+   "src": "B9",
+   "row": "Net sales",
+   "col": "24/6",
+   "quote": "   Net sales              12    608%        6     -49%        8     38%      22    147%     78    252%      184"
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "current",
+   "raw": "49",
+   "factor": 100,
+   "src": "B13",
+   "row": "Amusement Equipments Operating profit",
+   "col": "25/6",
+   "quote": "                           Operating profit            23     -2.5%        34     46.2%        41     19.9%        67     62.8%        49          74   10.4%"
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "prior",
+   "raw": "10",
+   "factor": 100,
+   "src": "B9",
+   "row": "Operating profit",
+   "col": "24/6",
+   "quote": "   Operating profit           2    242%        2     11%        6    151%      10     60%     49    353%       74"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "22",
+   "factor": 100,
+   "src": "B13",
+   "row": "Others Net sales",
+   "col": "25/6",
+   "quote": "                          Net sales                 43     43.4%        43     -0.1%        42     -3.6%        61     45.4%        22          67    9.6%"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "prior",
+   "raw": "10",
+   "factor": 100,
+   "src": "B10",
+   "row": "Net sales",
+   "col": "24/6",
+   "quote": "  Net sales               8     -5%      14     73%       9    -33%      10     13%     22    103%      67"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "13",
+   "factor": 100,
+   "src": "B13",
+   "row": "Others Operating profit",
+   "col": "25/6",
+   "quote": "  Others                Operating profit            15     53.7%        14     -5.5%         8    -38.4%        24    181.2%        13          28   12.7%"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "prior",
+   "raw": "6",
+   "factor": 100,
+   "src": "B10",
+   "row": "Operating profit",
+   "col": "24/6",
+   "quote": "  Operating profit         4     -6%       8     70%       4    -40%       6     34%     13    106%      28"
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "56",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "25/6",
+   "quote": "     Consolidated          41    2.5%      43    4.9%      47    9.3%      51    8.5%      56    9.8%       63"
+  },
+  {
+   "m": "store_count",
+   "period": "prior",
+   "raw": "51",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "24/6",
+   "quote": "     Consolidated          41    2.5%      43    4.9%      47    9.3%      51    8.5%      56    9.8%       63"
+  },
+  {
+   "m": "pachislot_units",
+   "period": "current",
+   "raw": "20.2",
+   "factor": 1,
+   "src": "B9",
+   "row": "Sales (thousand units)",
+   "col": "25/6",
+   "quote": "   Sales (thousand units)        6.0             -       2.7    -55%       3.0    11%       5.9    97%    20.2   242%      43.0"
+  },
+  {
+   "m": "pachislot_units",
+   "period": "prior",
+   "raw": "5.9",
+   "factor": 1,
+   "src": "B9",
+   "row": "Sales (thousand units)",
+   "col": "24/6",
+   "quote": "   Sales (thousand units)        6.0             -       2.7    -55%       3.0    11%       5.9    97%    20.2   242%      43.0"
+  },
+  {
+   "m": "dev_invest",
+   "period": "current",
+   "raw": "109",
+   "factor": 100,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "25/6",
+   "quote": "     Consolidated          73   18.8%      85   15.7%      92    8.3%     111   20.4%     109   -1.4%      583"
+  },
+  {
+   "m": "dev_invest",
+   "period": "prior",
+   "raw": "111",
+   "factor": 100,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "24/6",
+   "quote": "     Consolidated          73   18.8%      85   15.7%      92    8.3%     111   20.4%     109   -1.4%      583"
+  },
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "3,972",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "25/6",
+   "quote": "     Consolidated        3,319    3.7%    3,350    0.9%    3,517    5.0%    3,715    5.6%    3,972    6.9%     4,001"
+  },
+  {
+   "m": "employees",
+   "period": "prior",
+   "raw": "3,715",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "24/6",
+   "quote": "     Consolidated        3,319    3.7%    3,350    0.9%    3,517    5.0%    3,715    5.6%    3,972    6.9%     4,001"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,532",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash and deposits",
+   "col": "25/6",
+   "quote": "      Cash and deposits                             1,072     51%    1,021      -5%    1,251     23%    1,667     33%    1,532     -8%      -135"
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "544",
+   "factor": 100,
+   "src": "B12",
+   "row": "Work-in-progress for game software",
+   "col": "25/6",
+   "quote": "      Work-in-progress for game software            311     28%     385     23%     390     1%     492     26%     544    11%       52"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "115",
+   "factor": 100,
+   "src": "B12",
+   "row": "Deferred revenue",
+   "col": "25/6",
+   "quote": "      Deferred revenue                             89     34%      54     -39%       6     -87%     205    2915%     115    -44%       -90"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2,932",
+   "factor": 100,
+   "src": "B12",
+   "row": "Total assets",
+   "col": "25/6",
+   "quote": "       Total assets                                   1,873     14%    2,173     16%    2,434     12%    3,129     29%    2,932     -6%      -197"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "596",
+   "factor": 100,
+   "src": "B12",
+   "row": "Total liablities",
+   "col": "25/6",
+   "quote": "       Total liablities                                408      -5%     562     38%     483     -14%     866     79%     596    -31%      -270"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "2,335",
+   "factor": 100,
+   "src": "B12",
+   "row": "Total net assets",
+   "col": "25/6",
+   "quote": "       Total net assets                               1,464     21%    1,611     10%    1,950     21%    2,263     16%    2,335    3%       72"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "51",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from operating activities",
+   "col": "25/6",
+   "quote": "      Cash flows from operating activities            343              -55            129             94             51                -42"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "94",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from operating activities",
+   "col": "24/6",
+   "quote": "      Cash flows from operating activities            343              -55            129             94             51                -42"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-114",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from investing activities",
+   "col": "25/6",
+   "quote": "      Cash flows from investing activities               -20              -13              -18                -8            -114              -106"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-8",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from investing activities",
+   "col": "24/6",
+   "quote": "      Cash flows from investing activities               -20              -13              -18                -8            -114              -106"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-97",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from financing activities",
+   "col": "25/6",
+   "quote": "      Cash flows from financing activities               -50              -62              -87              -94              -97                  -2"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-94",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash flows from financing activities",
+   "col": "24/6",
+   "quote": "      Cash flows from financing activities               -50              -62              -87              -94              -97                  -2"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "1,343",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "25/6",
+   "quote": "      Cash and cash equivalents at end of period      914            851            947           1,102           1,343              240"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "1,102",
+   "factor": 100,
+   "src": "B12",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "24/6",
+   "quote": "      Cash and cash equivalents at end of period      914            851            947           1,102           1,343              240"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+UNIT koeitecmo 2024Q2 files 3 blocks 33 chars 100384 batches 3
+READ koeitecmo 2024Q2 (2, 10, 10)
+READ koeitecmo 2024Q2 (1, 4, 4)
+READ koeitecmo 2024Q2 (0, 9, 9)
+FACTS koeitecmo 2024Q2 (1, 18, 18)
+FACTS koeitecmo 2024Q2 (0, 64, 64)
+FACTS koeitecmo 2024Q2 (2, 46, 46)
+ASSEMBLE koeitecmo 2024Q2 candidates 23 items 5
+AUDIT koeitecmo 2024Q2 (0, 3, 1)
+AUDIT koeitecmo 2024Q2 (1, 2, 2)
+AUDIT koeitecmo 2024Q2 (2, 1, 1)
+VERIFY koeitecmo 2024Q2 pass True errors 0 stats {'blocks': 33, 'batches': 3, 'source_chars': 101147, 'input_tokens': 65192, 'output_tokens': 216343, 'calls': 10, 'candidates': 23, 'facts': 56, 'facts_merged': 56, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

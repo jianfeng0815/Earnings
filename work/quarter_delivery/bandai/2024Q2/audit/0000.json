@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《ELDEN RING》DLC《ELDEN RING SHADOW OF THE ERDTREE》发售最初三天销量超500万，全球成功带动业绩。",
+   "ok": false,
+   "reason": "A6只连续完整支持该DLC全球成功使家用机游戏业绩良好；本批无C4原文，最初三天超500万无逐字支持，C4引文断碎且未覆盖整句，数字/日期范围不合格。"
+  },
+  {
+   "text": "产品数据：新应用《THE IDOLM@STER Gakuen》开局强劲、良好。",
+   "ok": false,
+   "reason": "A6仅支持「a new app title」与「got off to a strong start」且为原句后半段；良好/great start来自本批不存在的C4断碎摘录，不逐字支持且引文不完整。"
+  },
+  {
+   "text": "产品数据：《Wangan Midnight MAXIMUM TUNE 6RR PLUS》销售强劲；较上年同期产品线差异影响业绩。",
+   "ok": true,
+   "reason": "A7引文是该块连续完整句，逐字支持街机游戏中该新作销售强劲，以及与上年同期产品线差异affected results；状态、范围和因果强度一致。"
+  },
+  {
+   "text": "分析：持续用户措施使主要应用稳定，DLC全球成功带动业绩，显示产品运营驱动结果。",
+   "ok": false,
+   "reason": "第一A6引文截断在users，未覆盖整句；「显示产品运营驱动结果」为原文无逐字支持的概括性因果结论，属于超出引文的分析/战略表述。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "本季Toys and Hobby Business中，ONE PIECE与DRAGON BALL series的集换式卡牌游戏等卡牌产品因产品线、目标群体、运营地区扩张及强化客户触点而贡献业务表现，属于本季具体卡牌游戏业务说明/产品级扩张。",
+   "quote": "In addition, card products such as trading card games of ONE PIECE and the DRAGON BALL series, capsule toys, confectionery products, and food products contributed to business performance due to the expansion of product lineups, target groups, and regions of operation, as well as the strengthening of touch points with customers."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《ELDEN RING》DLC《ELDEN RING SHADOW OF THE ERDTREE》发售最初三天销量超500万，全球成功带动业绩。",
+   "reason": "最初三天超500万只依赖本批未给出的C4断碎摘录，A6不支持该数字/日期范围；按当前表述不应进表。"
+  },
+  {
+   "text": "产品数据：新应用《THE IDOLM@STER Gakuen》开局强劲、良好。",
+   "reason": "A6仅支持strong start且引文为半句；良好/great start来自本批不存在的C4断碎摘录，当前表述不与原文逐字一致。"
+  },
+  {
+   "text": "分析：持续用户措施使主要应用稳定，DLC全球成功带动业绩，显示产品运营驱动结果。",
+   "reason": "概括性分析/无具体对象结论，「显示产品运营驱动结果」无逐字依据；第一引文截断，不属于具名产品+日期/数字/事件。"
+  }
+ ]
+}

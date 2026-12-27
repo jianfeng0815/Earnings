@@ -1,0 +1,284 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "744.7",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Revenues",
+   "col": "2026",
+   "quote": "Revenues | 744.7 | 706.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "706.0",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Revenues",
+   "col": "2025",
+   "quote": "Revenues | 744.7 | 706.0"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "current",
+   "raw": "192.2",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Cost of revenue",
+   "col": "2026",
+   "quote": "Cost of revenue | 192.2 | 197.4"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "prior",
+   "raw": "197.4",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Cost of revenue",
+   "col": "2025",
+   "quote": "Cost of revenue | 192.2 | 197.4"
+  },
+  {
+   "m": "rnd",
+   "period": "current",
+   "raw": "98.0",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Research and development",
+   "col": "2026",
+   "quote": "Research and development | 98.0 | 103.8"
+  },
+  {
+   "m": "rnd",
+   "period": "prior",
+   "raw": "103.8",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Research and development",
+   "col": "2025",
+   "quote": "Research and development | 98.0 | 103.8"
+  },
+  {
+   "m": "snm",
+   "period": "current",
+   "raw": "360.6",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Sales and marketing",
+   "col": "2026",
+   "quote": "Sales and marketing | 360.6 | 271.8"
+  },
+  {
+   "m": "snm",
+   "period": "prior",
+   "raw": "271.8",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Sales and marketing",
+   "col": "2025",
+   "quote": "Sales and marketing | 360.6 | 271.8"
+  },
+  {
+   "m": "gna",
+   "period": "current",
+   "raw": "143.5",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "General and administrative",
+   "col": "2026",
+   "quote": "General and administrative | 143.5 | 65.2"
+  },
+  {
+   "m": "gna",
+   "period": "prior",
+   "raw": "65.2",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "General and administrative",
+   "col": "2025",
+   "quote": "General and administrative | 143.5 | 65.2"
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "794.3",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Total costs and expenses",
+   "col": "2026",
+   "quote": "Total costs and expenses | 794.3 | 638.2"
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "638.2",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Total costs and expenses",
+   "col": "2025",
+   "quote": "Total costs and expenses | 794.3 | 638.2"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "(49.6)",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Operating income (loss)",
+   "col": "2026",
+   "quote": "Operating income (loss) | (49.6) | 67.8"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "67.8",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Operating income (loss)",
+   "col": "2025",
+   "quote": "Operating income (loss) | (49.6) | 67.8"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "(57.5)",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Net income (loss)",
+   "col": "2026",
+   "quote": "Net income (loss) | (57.5) | 30.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "30.6",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Net income (loss)",
+   "col": "2025",
+   "quote": "Net income (loss) | (57.5) | 30.6"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "125.2",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Adjusted EBITDA",
+   "col": "2026",
+   "quote": "Adjusted EBITDA | 125.2 | 167.3"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "167.3",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Adjusted EBITDA",
+   "col": "2025",
+   "quote": "Adjusted EBITDA | 125.2 | 167.3"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.6",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average DAUs",
+   "col": "2026",
+   "quote": "Average DAUs | 8.6 | 9.0"
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "9.0",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average DAUs",
+   "col": "2025",
+   "quote": "Average DAUs | 8.6 | 9.0"
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "387",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average DPUs (in thousands)",
+   "col": "2026",
+   "quote": "Average DPUs (in thousands) | 387 | 390"
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "390",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average DPUs (in thousands)",
+   "col": "2025",
+   "quote": "Average DPUs (in thousands) | 387 | 390"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "4.5",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average Daily Payer Conversion",
+   "col": "2026",
+   "quote": "Average Daily Payer Conversion | 4.5 | 4.3"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "4.3",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average Daily Payer Conversion",
+   "col": "2025",
+   "quote": "Average Daily Payer Conversion | 4.5 | 4.3"
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "0.94",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "ARPDAU",
+   "col": "2026",
+   "quote": "ARPDAU | 0.94 | 0.87"
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.87",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "ARPDAU",
+   "col": "2025",
+   "quote": "ARPDAU | 0.94 | 0.87"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "30.1",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average MAUs",
+   "col": "2026",
+   "quote": "Average MAUs | 30.1 | 31.8"
+  },
+  {
+   "m": "mau",
+   "period": "prior",
+   "raw": "31.8",
+   "factor": 1,
+   "src": "A11.2",
+   "row": "Average MAUs",
+   "col": "2025",
+   "quote": "Average MAUs | 30.1 | 31.8"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Monster Hunter Wilds》定档2025年2月28日上线",
+   "ok": false,
+   "reason": "B9引文只截到“the most”，未覆盖完整整句；A4引文未见于本批原文块，无法补足核验，按不确定判false。"
+  },
+  {
+   "text": "业绩会问答：问MonsterHunterWilds预期；答10月29日启动开放测试，作为系列最新作，目标稳步增加销量",
+   "ok": true,
+   "reason": "C引文连续含完整问句和回答正文，逐字支持10月29日开放测试、系列最新作及稳步增加销量目标。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B9",
+   "fact": "本季H1发行6款新作，其中包括 DeadRisingDeluxeRemaster。",
+   "quote": "      ⚫  Released 6 new titles including DeadRisingDeluxeRemasterduring H1"
+  },
+  {
+   "code": "B9",
+   "fact": "FY24 Top Title Unit Sales（千套，H1/Lifetime）：Monster Hunter: World 1,764/27,089；Monster Hunter World: Iceborne 1,444/14,044；Monster Hunter Rise 1,365/16,099；Monster Hunter Rise: Sunbreak 1,152/8,899；Resident Evil 4 832/8,013；Street Fighter 6 831/4,137；Resident Evil Village 744/10,548；Devil May Cry 5 713/8,757；Dragon's Dogma 2 695/3,318；Resident Evil 7 biohazard 674/14,069。",
+   "quote": "      ⚫ FY24 Top Title Unit Sales\n                                                               (thousand units)\n                                      Title              H1     Lifetime\n               Monster Hunter: World *１             1,764   27,089\n               Monster Hunter World: Iceborne      1,444   14,044\n               Monster Hunter Rise                 1,365   16,099\n               Monster Hunter Rise: Sunbreak       1,152    8,899\n                Resident Evil 4                     832    8,013\n                 Street Fighter 6                    831    4,137\n                Resident Evil Village                 744   10,548\n                  Devil May Cry 5 *2                   713   8,757                New title\n                                                              DeadRisingDeluxeRemaster                Dragon's Dogma 2                  695    3,318\n                Resident Evil 7 biohazard             674   14,069\n                               Figures in the above include sales of ports to additional platforms, versions with additional content, etc.\n                         *1 Includes sales of Monster Hunter World: Iceborne Master Edition\n                         *2 H1 units include Devil May Cry 5 Special Edition"
+  },
+  {
+   "code": "B11",
+   "fact": "本季6个月亮点称发行两款新智能柏青嫂机：StreetFighterVChosenshaNoMichi售出5,500台、Onimusha3售出11,000台。",
+   "quote": " ◼6 Months Highlights\n       ⚫  Released new smart pachislo machines\n             StreetFighterVChosenshaNoMichi(5,500 units sold)\n            and Onimusha3(11,000 units sold)"
+  },
+  {
+   "code": "B15",
+   "fact": "截至2024年9月30日，Capcom主要IP累计销量：ResidentEvilseries 163 million units、MonsterHunterseries 105 million units、StreetFighterseries 55 million units、MegaManSeries 42 million units、AceAttorneyseries 12 million units、DevilMayCryseries 32 million units、Marvelvs.Capcomseries 11 million units、DeadRisingseries 17 million units、Onimushaseries 8.7 million units、Dragon’sDogmaseries 12 million units。",
+   "quote": "     ResidentEvilseries:           MonsterHunterseries:          StreetFighterseries:\n      163 million units               105 million units              55 million units\n\n\n\n                                                  MonsterHunterWildsslated        Sales of ResidentEvil4surpassed                                                                        StreetFighter6\n                                                                    for February 28, 2025 launch               8 million units                                                                            Over 4 million units sold\n  MegaManSeries          42 million units    AceAttorneyseries        12 million units\n   DevilMayCryseries        32 million units     Marvelvs.Capcomseries    11 million units\n  DeadRisingseries         17 million units    Onimushaseries            8.7 million units\n   Dragon’sDogmaseries     12 million units\n\n*As of September 30, 2024"
+  },
+  {
+   "code": "B15",
+   "fact": "截至2024年9月30日，ResidentEvil4销量超过800万套，StreetFighter6销量超过400万套。",
+   "quote": "                                                  MonsterHunterWildsslated        Sales of ResidentEvil4surpassed                                                                        StreetFighter6\n                                                                    for February 28, 2025 launch               8 million units                                                                            Over 4 million units sold\n  MegaManSeries          42 million units    AceAttorneyseries        12 million units\n   DevilMayCryseries        32 million units     Marvelvs.Capcomseries    11 million units\n  DeadRisingseries         17 million units    Onimushaseries            8.7 million units\n   Dragon’sDogmaseries     12 million units\n\n*As of September 30, 2024"
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称第二季度发行4款新作，其中 Kunitsu-Gami:PathoftheGoddess 未达计划销量；DeadRisingDeluxeRemaster 销售符合计划且实体版计划11月发行；AceAttorneyInvestigationsCollection 与 Marvelvs.CapcomFighting Collection:ArcadeClassics 进展符合计划，后者实体版11月推出。",
+   "quote": "Q  Four new titles were released in the second quarter; can you provide insights on their\n   performance? In particular, can we expect Kunitsu-Gami: Path of the Goddess and Dead\n   RisingDeluxeRemasterto develop into series?\nA  Kunitsu-Gami:PathoftheGoddessreceived high ratings on review aggregation sites before\n     its release and was well received by users, but it did not meet our planned sales figures. We\n    plan to continue promoting it. DeadRisingDeluxeRemaster is selling as planned, and we\n   have a physical version scheduled  for release  in November, so we  will continue our\n    promotional efforts. AceAttorneyInvestigationsCollection and Marvelvs.CapcomFighting\n    Collection:ArcadeClassics are also progressing in-line with plans, with the latter’s physical\n    version is coming in November, so we will strengthen our sales efforts."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称 MonsterHunterWilds 与 MonsterHunter:World 的差异在支持平台，但发售环境没有很大不同，并已将 MonsterHunterWilds 的重要贡献纳入销量计划。",
+   "quote": "Q  In aiming for sales volume targets for new titles, how does the market environment for\n   MonsterHunterWildsdiffer from that of MonsterHunter:World?\nA  There are differences in supported platforms, but we believe the launch environment is not\n    very different. While we have incorporated significant contributions from Monster Hunter\n   Wildsinto our sales volume plan, we believe we can still achieve our profit targets regardless\n    of whether we meet the overall planned sales volume for new titles this fiscal year."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答具体说明 MonsterHunterseries 的销量在亚洲地区尤其增长。",
+   "quote": "Q  Which regions are seeing growth in the number of catalog titles?\nA  Unit sales in the MonsterHunterseries is growing in the Asian region in particular."
+  }
+ ],
+ "junk": []
+}

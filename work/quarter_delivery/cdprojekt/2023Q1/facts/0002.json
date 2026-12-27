@@ -1,0 +1,404 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "174757",
+   "factor": 0.001,
+   "src": "A37",
+   "row": "Sales revenue",
+   "col": "Total",
+   "quote": "Sales revenue\n135\n193\n41\n513\n(1\n94\n9)\n174\n757"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "216146",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Sales revenue",
+   "col": "Total",
+   "quote": "(3\n590)\n216\n146"
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "130595",
+   "factor": 0.001,
+   "src": "A37",
+   "row": "Sales of products",
+   "col": "Total",
+   "quote": "Sales of prod\nucts\n129\n786\n-\n809\n130\n595"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "173787",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Sales of products",
+   "col": "Total",
+   "quote": "Sales of prod\nucts\n172\n416\n-\n1\n371\n173\n787"
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "43734",
+   "factor": 0.001,
+   "src": "A37",
+   "row": "Sales of goods for resale and materials",
+   "col": "Total",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n4\n944\n41\n445\n(2\n655\n)\n43\n734"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "41724",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Sales of goods for resale and materials",
+   "col": "Total",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n5\n916\n40\n31\n9\n(4\n511)\n41\n724"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "54252",
+   "factor": 0.001,
+   "src": "A37",
+   "row": "Cost of sales of products, services, goods for resale and materials",
+   "col": "Total",
+   "quote": "Cost of sales of p\nroducts, servic\nes, go\nods for resa\nle and materials\n27\n082\n29\n043\n(1\n873)\n54\n252"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "47627",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Cost of sales of products, services, goods for resale and materials",
+   "col": "Total",
+   "quote": "Cost of sales of p\nroducts, servic\nes, go\nods for resa\nle and materials\n22\n063\n28\n768\n(3\n20\n4)\n47\n627"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "120505",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Gross profit/(loss) on sales",
+   "col": "Total",
+   "quote": "108\n111\n12\n470\n(76)\n120\n505"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "168519",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Gross profit/(loss) on sales",
+   "col": "Total",
+   "quote": "Gross profit/(lo\nss) on sales\n157\n286\n11\n619\n(386)\n168\n519"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "39048",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Selling expenses",
+   "col": "Total",
+   "quote": "Selling\nexpens\nes\n29\n271\n9\n814\n(37)\n39\n048"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "54110",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Selling expenses",
+   "col": "Total",
+   "quote": "Selling\nexpens\nes\n43 933\n10 308\n(1\n31)\n54 110"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "28486",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Administrative expenses",
+   "col": "Total",
+   "quote": "Administrative expenses\n26\n799\n1 801\n(114)\n28\n486"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "26513",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Administrative expenses",
+   "col": "Total",
+   "quote": "Administrative expenses\n25 023\n1 538\n(48)\n26 51\n3"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "24463",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Other operating income",
+   "col": "Total",
+   "quote": "Other ope\nrating income\n24\n689\n317\n(543)\n24\n46\n3"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "2590",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Other operating income",
+   "col": "Total",
+   "quote": "Other ope\nrating income\n2\n694\n1\n030\n(1\n134)\n2\n590"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "current",
+   "raw": "5897",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Other operating expenses",
+   "col": "Total",
+   "quote": "Other op\nerati\nng exp\nenses\n6\n041\n303\n(447)\n5\n897"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "5163",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Other operating expenses",
+   "col": "Total",
+   "quote": "Other op\nerati\nng exp\nenses\n5 603\n794\n(1\n234)\n5\n163"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "71539",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Operating profit/(loss)",
+   "col": "Total",
+   "quote": "Operating profi\nt\n/(loss)\n70\n691\n869\n(21)\n71\n539"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "85321",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Operating profit/(loss)",
+   "col": "Total",
+   "quote": "Operating profi\nt\n/(loss)\n85\n419\n9\n(107)\n85\n321"
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "19286",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Finance income",
+   "col": "Total",
+   "quote": "Finance incom\ne\n18\n876\n410\n-\n19\n286"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "16791",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Finance income",
+   "col": "Total",
+   "quote": "Finance incom\ne\n14\n597\n2\n194\n-\n16\n791"
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "10461",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Finance costs",
+   "col": "Total",
+   "quote": "Finance costs\n9\n573\n934\n(46)\n10\n461"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "10219",
+   "factor": 0.001,
+   "src": "A39",
+   "row": "Finance costs",
+   "col": "Total",
+   "quote": "Finance costs\n8\n203\n2\n042\n(26)\n10\n219"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "80364",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Profit/(loss) before tax",
+   "col": "Total",
+   "quote": "Profit/(loss) b\nefore tax\n79\n994\n345\n25\n80\n364"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "91893",
+   "factor": 0.001,
+   "src": "A40",
+   "row": "Profit/(loss) before tax",
+   "col": "Total",
+   "quote": "91\n893"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "10694",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Income tax",
+   "col": "Total",
+   "quote": "Income t\nax\n10\n542\n97\n55\n10\n694"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "22975",
+   "factor": 0.001,
+   "src": "A40",
+   "row": "Income tax",
+   "col": "Total",
+   "quote": "Income t\nax\n22\n964\n9\n2\n22\n975"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "69670",
+   "factor": 0.001,
+   "src": "A38",
+   "row": "Net profit/(loss)",
+   "col": "Total",
+   "quote": "Net profit/(loss)\n69\n452\n248\n(30)\n69\n670"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "68918",
+   "factor": 0.001,
+   "src": "A40",
+   "row": "Net profit/(loss)",
+   "col": "Total",
+   "quote": "Net profit/(loss)\n68\n849\n152\n(83)\n68\n918"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2307988",
+   "factor": 0.001,
+   "src": "A41",
+   "row": "TOTAL ASSETS",
+   "col": "Total",
+   "quote": "TOTAL ASSETS\n2\n235\n722\n91\n583\n(19\n317)\n2\n307\n988"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "2252549",
+   "factor": 0.001,
+   "src": "A48",
+   "row": "TOTAL ASSETS",
+   "col": "Total",
+   "quote": "TOTAL ASSETS\n2\n180\n75\n8\n93\n988\n(22\n197)\n2\n252\n549"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "32250",
+   "factor": 0.001,
+   "src": "A42",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "Total",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n32\n222\n1\n309\n(1\n281\n)\n32\n250"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "37825",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "Total",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n37\n797\n2\n626\n(2\n598)\n37\n8\n25"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "169768",
+   "factor": 0.001,
+   "src": "A43",
+   "row": "CURRENT LIABILITIES",
+   "col": "Total",
+   "quote": "CURRENT LIABILITIES\n121\n165\n51\n268\n(2\n665)\n169\n768"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "254795",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "CURRENT LIABILITIES",
+   "col": "Total",
+   "quote": "CURRENT LIABILITIES\n201\n521\n57\n799\n(4\n52\n5)\n254\n79\n5"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "2105970",
+   "factor": 0.001,
+   "src": "A42",
+   "row": "EQUITY",
+   "col": "Total",
+   "quote": "2\n082\n335\n39\n006\n(15\n37\n1\n)\n2\n1\n05\n97\n0"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "1959929",
+   "factor": 0.001,
+   "src": "A48",
+   "row": "EQUITY",
+   "col": "Total",
+   "quote": "EQUITY\n1\n941\n440\n33\n563\n(15\n074)\n1\n959\n9\n29"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "100771",
+   "factor": 0.001,
+   "src": "A42",
+   "row": "Share capital",
+   "col": "Total",
+   "quote": "Share capit\nal\n100\n771\n1\n36\n(1\n36)\n100\n771"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "100739",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "Share capital",
+   "col": "Total",
+   "quote": "Share capit\nal\n100\n739\n1\n36\n(13\n6)\n100\n739"
+  }
+ ]
+}

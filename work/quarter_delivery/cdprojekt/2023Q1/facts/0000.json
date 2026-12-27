@@ -1,0 +1,354 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "174757",
+   "factor": 0.001,
+   "src": "A1",
+   "row": "Net sales of products, services, goods for resale and materials",
+   "col": "PLN 01.01.2023–31.03.2023",
+   "quote": "Net sales of products, services, goods for resale\nand mate\nrials\n174\n757\n216\n146\n37\n178\n46\n511"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "216146",
+   "factor": 0.001,
+   "src": "A1",
+   "row": "Net sales of products, services, goods for resale and materials",
+   "col": "PLN 01.01.2022–31.03.2022",
+   "quote": "Net sales of products, services, goods for resale\nand mate\nrials\n174\n757\n216\n146\n37\n178\n46\n511"
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "130595",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Sales of products",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Sales of prod\nucts\n16\n130\n595\n173\n787"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "173787",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Sales of products",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Sales of prod\nucts\n16\n130\n595\n173\n787"
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "43734",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Sales of goods for resale and materials",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n16\n43\n734\n41\n724"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "41724",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Sales of goods for resale and materials",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n16\n43\n734\n41\n724"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "54252",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Cost of sales of products, services, goods for resale and materials",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Cost of sales of p\nroducts, servic\nes, go\nods for resa\nle and materials\n54\n252\n47\n627"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "47627",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Cost of sales of products, services, goods for resale and materials",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Cost of sales of p\nroducts, servic\nes, go\nods for resa\nle and materials\n54\n252\n47\n627"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "120505",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Gross profit/(loss) on sales",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Gross\nprofit/(lo\nss) on sale\ns\n120\n505\n168\n519"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "168519",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Gross profit/(loss) on sales",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Gross\nprofit/(lo\nss) on sale\ns\n120\n505\n168\n519"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "39048",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Selling expenses",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Selling\nexpens\nes\n17\n39\n048\n54\n110"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "54110",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Selling expenses",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Selling\nexpens\nes\n17\n39\n048\n54\n110"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "28486",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Administrative expenses",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Administrative expenses\n17\n28\n486\n26\n513"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "26513",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Administrative expenses",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Administrative expenses\n17\n28\n486\n26\n513"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "24463",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Other operating income",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Other ope\nrating income\n18\n24\n463\n2\n590"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "2590",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Other operating income",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Other ope\nrating income\n18\n24\n463\n2\n590"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "current",
+   "raw": "5897",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Other operating expenses",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Other op\nerati\nng exp\nenses\n18\n5\n897\n5\n163"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "5163",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Other operating expenses",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Other op\nerati\nng exp\nenses\n18\n5\n897\n5\n163"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "71539",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Operating profit/(loss)",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Operating profi\nt\n/(loss)\n71\n539\n85\n321"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "85321",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Operating profit/(loss)",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Operating profi\nt\n/(loss)\n71\n539\n85\n321"
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "19286",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Finance income",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Finance incom\ne\n19\n19\n286\n16\n791"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "16791",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Finance income",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Finance incom\ne\n19\n19\n286\n16\n791"
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "10461",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Finance costs",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Finance costs\n19\n10\n461\n10\n219"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "10219",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Finance costs",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Finance costs\n19\n10\n461\n10\n219"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "80364",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Profit/(loss) before tax",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Profit/(loss) b\nefore tax\n80\n364\n91\n893"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "91893",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Profit/(loss) before tax",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Profit/(loss) b\nefore tax\n80\n364\n91\n893"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "10694",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Income tax",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Income t\nax\n10\n10\n694\n22\n975"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "22975",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Income tax",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Income t\nax\n10\n10\n694\n22\n975"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "69670",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Net profit/(loss)",
+   "col": "01.01.2023–31.03.2023",
+   "quote": "Net\nprofit/(loss)\n69\n670\n68\n918"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "68918",
+   "factor": 0.001,
+   "src": "A8",
+   "row": "Net profit/(loss)",
+   "col": "01.01.2022–31.03.2022",
+   "quote": "Net\nprofit/(loss)\n69\n670\n68\n918"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2307988",
+   "factor": 0.001,
+   "src": "A2",
+   "row": "Total assets",
+   "col": "PLN 31.03.2023",
+   "quote": "Total asset\ns\n2\n307\n988\n2\n274\n124\n493\n634\n484\n898"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "32250",
+   "factor": 0.001,
+   "src": "A2",
+   "row": "Non-current liabilities",
+   "col": "PLN 31.03.2023",
+   "quote": "Non\n-\ncurrent liabilities\n32\n250\n36\n186\n6\n898\n7\n716"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "169768",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Current liabilities",
+   "col": "PLN 31.03.2023",
+   "quote": "Current liabilities\n169\n76\n8\n204\n534\n36\n310\n43\n612"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "2105970",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Equity",
+   "col": "PLN 31.03.2023",
+   "quote": "Equity\n2 105\n970\n2\n033\n404\n450\n427\n433\n571"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "100771",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Share capital",
+   "col": "PLN 31.03.2023",
+   "quote": "Share capital\n100\n771\n100\n771\n21\n553\n21\n487"
+  }
+ ]
+}

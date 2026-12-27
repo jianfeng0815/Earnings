@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Control》销量超过400万份，订阅服务让更多玩家有机会游玩",
+   "ok": true,
+   "reason": "D.1 引文为连续整句，逐字支持 Control、over 4 million units 与 via subscription services 带来更多人有游玩机会；属产品销量数据。"
+  },
+  {
+   "text": "新品管线：《Codename Condor》属《Control》系列，Q1末进全面制作；逾100人内部试玩确认核心玩法循环有吸引力",
+   "ok": true,
+   "reason": "两段 D.1 引文均为连续整句，逐字支持 Codename Condor/Control franchise、Q1 末 moved to full production、over 100 people 内部试玩及基于结果的 core game loop is engaging 确认。"
+  },
+  {
+   "text": "战略指引：2024年2月《Control》系列权利从505 Games回归Remedy：含《Control》《codename Condor》《Control 2》及未来产品",
+   "ok": false,
+   "reason": "D.1 可见引文只支持 2024年2月从 505 Games 收回权利，未逐字覆盖所列产品及未来产品范围；B6 本批不可核验，且为发行权回购/战略表态，不属本季产品事实。"
+  },
+  {
+   "text": "业绩会问答：问《Alan Wake 2》至今销量；答上次与Epic Games在2月初更新，最近信息为130万份",
+   "ok": true,
+   "reason": "D.2 连续问答含 Moderator 问题、Tero Virtala 标题和回答正文；early February、with Epic Games、1.3 million units by early February 均逐字吻合，Alan Wake 2 对象由同段问答上下文明确支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "本季《Alan Wake II》正在开发 DLC 和更新。",
+   "quote": "In Alan Wake II, we are developing currently the DLCs and updates for the game."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Control 2》团队本季收尾 proof of concept 阶段，预计 2024 年第二季度进入 production readiness 阶段。",
+   "quote": "Control 2 team has focused on finalizing the proof of concept stage, in which we are proving that the direction with the game world, game mechanics, and visual targets, they are the right ones for this game and that they are also doable. We expect production readiness stage to start during the second quarter of 2024."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Max Payne 1&2 Remake》本季处于 production readiness 阶段，开发预算与《Alan Wake II》相近，预计 2024 年第二季度进入全面制作。",
+   "quote": "Max Payne 1&2 Remake continued in the production readiness stage. It is a big game, development budget being similar to Alan Wake II. Max Payne Remake is expected to move into full production also during the second quarter of 2024."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Codename Kestrel》本季处于概念阶段，15 人团队打磨游戏概念。",
+   "quote": "Codename Kestrel continued in the concept stage, in which the team of 15 people works to refine the game concept."
+  },
+  {
+   "code": "D.2",
+   "fact": "本季业绩会问答称《Alan Wake 2》销售符合公司自身估计，且无方向性大幅变化。",
+   "quote": "Alan Wake 2 sales have been according to our own estimates, so yes. No kind of like radical changes in either of the directions."
+  },
+  {
+   "code": "D.2",
+   "fact": "本季业绩会问答称《Alan Wake 2》截至目前仍维持较高价格点，尚未进行更深折扣。",
+   "quote": "And so far, we have been able to retain, the quite high price point, of Alan Wake 2, meaning that we haven't had to go into any deeper discounts yet."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：2024年2月《Control》系列权利从505 Games回归Remedy：含《Control》《codename Condor》《Control 2》及未来产品",
+   "reason": "发行/营销/分销权回购及 franchise 战略表态，不是本季上线、定档、测试、更新、产品 KPI 或明确产品级变化；具体范围所依赖的 B6 引文本批不可核验，D.1 可见引文也不逐字覆盖该范围。"
+  }
+ ]
+}

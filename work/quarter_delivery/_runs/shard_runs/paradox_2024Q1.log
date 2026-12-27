@@ -1,0 +1,16 @@
+UNIT paradox 2024Q1 files 2 blocks 23 chars 85113 batches 3
+READ paradox 2024Q1 (0, 10, 10)
+READ paradox 2024Q1 (1, 21, 21)
+READ paradox 2024Q1 (2, 12, 12)
+FACTS paradox 2024Q1 (1, 42, 42)
+FACTS paradox 2024Q1 (0, 50, 50)
+ASSEMBLE paradox 2024Q1 candidates 43 items 8
+AUDIT paradox 2024Q1 (0, 1, 7)
+AUDIT paradox 2024Q1 (1, 4, 4)
+AUDIT paradox 2024Q1 (2, 3, 6)
+VERIFY paradox 2024Q1 pass False errors 3 stats {'blocks': 23, 'batches': 3, 'source_chars': 85389, 'input_tokens': 57213, 'output_tokens': 252253, 'calls': 9, 'candidates': 43, 'facts': 68, 'facts_merged': 68, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

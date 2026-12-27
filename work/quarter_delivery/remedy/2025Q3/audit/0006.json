@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Alan Wake 2》Q3版税收入较今年前几个季度增长，并宣布列入PlayStation Plus 10月月度游戏",
+   "ok": false,
+   "reason": "D.1连续句只支持Q3版税增长；[A5]不是本批原文块连续摘录，D.1仅称现在是10月PlayStation Plus Game，未逐字支持announced和monthly games，范围与状态不完整。"
+  },
+  {
+   "text": "战略指引：《FBC: Firebreak》下一次更新计划今年晚些时候；2026年起按商业可行性严格评估后续更新",
+   "ok": true,
+   "reason": "D.1引文为连续完整句，later this year、2026 and onwards、planned/evaluate和commercial viability均逐字一致；本批块另有FBC: Firebreak正式名，未加入答者或强因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "《Control》本季已由Remedy完全掌握发行，且作为六年前作品仍有良好销售动能。",
+   "quote": "On Control, we've been focusing on the marketing and sales since we've now been in full control, no pun intended, of the publishing of the game. We've been working with all of the sales channels there and had a great 30-year celebration activation to drive the sales. We have had good sales traction for what's now a six-year-old title."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Control》和《Max Payne》开发项目拥有较大团队，处于全面制作并朝里程碑目标推进。",
+   "quote": "As a reminder of our portfolio of the games we have in development for projects, Control and Max Payne have the bigger teams. They're in full production, and they're tracking towards their milestone goals. The new project, which we're not yet revealing anything, is in proof of concept phase with a smaller team."
+  },
+  {
+   "code": "D.2",
+   "fact": "本季问答说明《FBC: Firebreak》的人员正被调往其他团队，且目前没有其他人员削减计划。",
+   "quote": "### Aapo Kilpinen (Manager of Investor Relations and Business Development, Remedy)\n\nVery good. Moving towards FBC: Firebreak, have you made or are you planning to make personnel reductions as a result of balancing the investments made in FBC: Firebreak?\n\n### Markus Mäki (Interim CEO, Remedy)\n\nWe are moving people from Firebreak to help with some of the other teams, but we don't have any other plans at this point."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季问答明确《FBC: Firebreak》目前没有关停计划，并将继续面向玩家可用。",
+   "quote": "### Aapo Kilpinen (Manager of Investor Relations and Business Development, Remedy)\n\nYeah. Very good. A final question regarding FBC: Firebreak. Are you planning on shutting down their project at the moment?\n\n### Markus Mäki (Interim CEO, Remedy)\n\nI have absolutely no plans on shutting down the project because it's not a cost issue. We don't have an expensive, super expensive infrastructure, for example, that we would need to run, and so on. It's going to be available for the gamers going forward as well."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季问答说明《FBC: Firebreak》相关B2B收入、B2B交易收入构成游戏销售的主要部分，且版税和游戏销售未拆分披露。",
+   "quote": "We are currently reporting royalties and game sales in the same bucket, so we are not sharing details regarding that. We can, of course, say that if you're talking about the game sales, the kind of FBC: Firebreak-related B2B income, the revenue from the B2B deals, that is a major part of our game sales."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Alan Wake 2》Q3版税收入较今年前几个季度增长，并宣布列入PlayStation Plus 10月月度游戏",
+   "reason": "复合要点后半用[A5]而非本批原文块支持，且D.1只说现在是10月PlayStation Plus Game，不是宣布列入monthly games；证据不完整且状态、范围不一致，不应按现状进表。"
+  }
+ ]
+}

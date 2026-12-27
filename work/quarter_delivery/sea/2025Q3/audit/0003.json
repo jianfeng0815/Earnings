@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Naruto Shibuten Chapter 2在参与度和收入上均超过Chapter 1",
+   "ok": true,
+   "reason": "D.3 两句均为连续完整摘录；Chapter 2 went on to surpass Chapter 1 in both engagement and revenue 逐字支持发生状态和参与度、收入范围，第一句给出产品名。"
+  },
+  {
+   "text": "分析：高影响活动与反馈驱动迭代支撑Free Fire强劲表现；Chapter 2在参与度和收入超Chapter 1",
+   "ok": false,
+   "reason": "A1.1 所引句子与本批 D.3 对应句不是逐字连续摘录；将 Based on gamer feedback and performance insights 与 surpass、Free Fire 强劲表现串成反馈驱动迭代支撑的因果，强度超出引文。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.3",
+   "fact": "本季 Squid Game collaboration 纳入 Red Light, Green Light 和 The Glass Bridge 等标志性挑战",
+   "quote": "Our Squid Game collaboration incorporated iconic challenges from the blockbuster Netflix TV series such as Red Light, Green Light and The Glass Bridge."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季 Rhinelite Greenlight Challenge 被游玩超过 300 million times",
+   "quote": "The event draws strong participation, with the Rhinelite Greenlight Challenge being played more than 300 million times in the quarter."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季 Naruto Shibuten Chapter 2 基于玩家反馈与表现洞察确定新忍者角色、新攻击机制、收藏品和新一对一模式",
+   "quote": "Our Naruto Shibuten Chapter 2 event expanded on the resounding success of Chapter 1 in the first quarter of this year. Based on gamer feedback and performance insights, we identified new fun favorite ninja characters, new attack mechanics, highly sought-after collectible items, and a new one-on-one mode, letting players use signature abilities from the series."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季 Chapter 2 引入 fireballs、black fire、exploding birds 等 rogue ninja 角色专属攻击技能，并将地图重设为 desertoid version of the Ninja Village",
+   "quote": "In Chapter 2, we introduced attack skills that were specifically from the rogue ninja characters, like fireballs, black fire, and exploding birds. and redesigned the map to feature a desertoid version of the Ninja Village."
+  },
+  {
+   "code": "D.3",
+   "fact": "EA Sports FD Mobile 于 last month 在 Vienna 上线",
+   "quote": "Beyond Free Fire, we continue to expand our publishing portfolio with the launch of EA Sports FD Mobile in Vienna last month."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：高影响活动与反馈驱动迭代支撑Free Fire强劲表现；Chapter 2在参与度和收入超Chapter 1",
+   "reason": "引文不是本批对应块的逐字连续摘录，且因果强度与原文不一致，属于与引文不一致的因果，应删除。"
+  }
+ ]
+}

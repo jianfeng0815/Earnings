@@ -1,0 +1,674 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7,787,779",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Total revenue",
+   "col": "2026",
+   "quote": "  Total revenue                                                       5,259,477         7,787,779     48.1%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,259,477",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Total revenue",
+   "col": "2025",
+   "quote": "  Total revenue                                                       5,259,477         7,787,779     48.1%"
+  },
+  {
+   "m": "svc_rev",
+   "period": "current",
+   "raw": "7,130,053",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Service revenue",
+   "col": "2026",
+   "quote": "Service revenue                                                  4,798,913         7,130,053         48.6%"
+  },
+  {
+   "m": "svc_rev",
+   "period": "prior",
+   "raw": "4,798,913",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Service revenue",
+   "col": "2025",
+   "quote": "Service revenue                                                  4,798,913         7,130,053         48.6%"
+  },
+  {
+   "m": "goods_rev",
+   "period": "current",
+   "raw": "657,726",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Sales of goods",
+   "col": "2026",
+   "quote": "Sales of goods                                                   460,564          657,726         42.8%"
+  },
+  {
+   "m": "goods_rev",
+   "period": "prior",
+   "raw": "460,564",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Sales of goods",
+   "col": "2025",
+   "quote": "Sales of goods                                                   460,564          657,726         42.8%"
+  },
+  {
+   "m": "cor",
+   "period": "current",
+   "raw": "4,237,893",
+   "factor": 0.001,
+   "src": "A5",
+   "row": "Total cost of revenue",
+   "col": "2026",
+   "quote": "  Total cost of revenue                                                2,849,667         4,237,893     48.7%"
+  },
+  {
+   "m": "cor",
+   "period": "prior",
+   "raw": "2,849,667",
+   "factor": 0.001,
+   "src": "A5",
+   "row": "Total cost of revenue",
+   "col": "2025",
+   "quote": "  Total cost of revenue                                                2,849,667         4,237,893     48.7%"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "3,549,886",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Gross profit",
+   "col": "2026",
+   "quote": "Gross profit                                                     2,409,810         3,549,886         47.3%"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "2,409,810",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Gross profit",
+   "col": "2025",
+   "quote": "Gross profit                                                     2,409,810         3,549,886         47.3%"
+  },
+  {
+   "m": "sm",
+   "period": "current",
+   "raw": "(1,660,118)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Sales and marketing expenses",
+   "col": "2026",
+   "quote": "Sales and marketing expenses                                      (1,009,495)        (1,660,118)         64.5%"
+  },
+  {
+   "m": "sm",
+   "period": "prior",
+   "raw": "(1,009,495)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Sales and marketing expenses",
+   "col": "2025",
+   "quote": "Sales and marketing expenses                                      (1,009,495)        (1,660,118)         64.5%"
+  },
+  {
+   "m": "ga",
+   "period": "current",
+   "raw": "(394,385)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "General and administrative expenses",
+   "col": "2026",
+   "quote": "General and administrative expenses                                (323,342)         (394,385)         22.0%"
+  },
+  {
+   "m": "ga",
+   "period": "prior",
+   "raw": "(323,342)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "General and administrative expenses",
+   "col": "2025",
+   "quote": "General and administrative expenses                                (323,342)         (394,385)         22.0%"
+  },
+  {
+   "m": "pcl",
+   "period": "current",
+   "raw": "(555,155)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Provision for credit losses",
+   "col": "2026",
+   "quote": "Provision for credit losses                                          (323,729)         (555,155)         71.5%"
+  },
+  {
+   "m": "pcl",
+   "period": "prior",
+   "raw": "(323,729)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Provision for credit losses",
+   "col": "2025",
+   "quote": "Provision for credit losses                                          (323,729)         (555,155)         71.5%"
+  },
+  {
+   "m": "rd",
+   "period": "current",
+   "raw": "(314,160)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Research and development expenses",
+   "col": "2026",
+   "quote": "Research and development expenses                                (297,428)         (314,160)          5.6%"
+  },
+  {
+   "m": "rd",
+   "period": "prior",
+   "raw": "(297,428)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Research and development expenses",
+   "col": "2025",
+   "quote": "Research and development expenses                                (297,428)         (314,160)          5.6%"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,899,557)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Total operating expenses",
+   "col": "2026",
+   "quote": "Total operating expenses                                        (1,922,091)        (2,899,557)         50.9%"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(1,922,091)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Total operating expenses",
+   "col": "2025",
+   "quote": "Total operating expenses                                        (1,922,091)        (2,899,557)         50.9%"
+  },
+  {
+   "m": "op_inc",
+   "period": "current",
+   "raw": "650,329",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Operating income",
+   "col": "2026",
+   "quote": "Operating income                                              487,719          650,329         33.3%"
+  },
+  {
+   "m": "op_inc",
+   "period": "prior",
+   "raw": "487,719",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Operating income",
+   "col": "2025",
+   "quote": "Operating income                                              487,719          650,329         33.3%"
+  },
+  {
+   "m": "nonop",
+   "period": "current",
+   "raw": "65,537",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Non-operating income, net",
+   "col": "2026",
+   "quote": "Non-operating income, net                                         83,299           65,537         (21.3%)"
+  },
+  {
+   "m": "nonop",
+   "period": "prior",
+   "raw": "83,299",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Non-operating income, net",
+   "col": "2025",
+   "quote": "Non-operating income, net                                         83,299           65,537         (21.3%)"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(250,604)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Income tax expense",
+   "col": "2026",
+   "quote": "Income tax expense                                                (144,056)         (250,604)         74.0%"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(144,056)",
+   "factor": -0.001,
+   "src": "A3",
+   "row": "Income tax expense",
+   "col": "2025",
+   "quote": "Income tax expense                                                (144,056)         (250,604)         74.0%"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "458,116",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Net income",
+   "col": "2026",
+   "quote": "Net income                                                    414,204          458,116         10.6%"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "414,204",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Net income",
+   "col": "2025",
+   "quote": "Net income                                                    414,204          458,116         10.6%"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "917,188",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total adjusted EBITDA (1)",
+   "col": "2026",
+   "quote": "Total adjusted EBITDA (1)                                      829,244          917,188         10.6%"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "829,244",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total adjusted EBITDA (1)",
+   "col": "2025",
+   "quote": "Total adjusted EBITDA (1)                                      829,244          917,188         10.6%"
+  },
+  {
+   "m": "shopee_rev",
+   "period": "current",
+   "raw": "5.6",
+   "factor": 1000,
+   "src": "A1",
+   "row": "GAAP revenue",
+   "col": "Second Quarter 2026 Business Highlights",
+   "quote": "        o GAAP revenue was US$5.6 billion, up 48.2% year-on-year."
+  },
+  {
+   "m": "monee_rev",
+   "period": "current",
+   "raw": "1,402,830",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Monee",
+   "col": "2026",
+   "quote": "   Monee                                                           882,808         1,402,830     58.9%"
+  },
+  {
+   "m": "monee_rev",
+   "period": "prior",
+   "raw": "882,808",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Monee",
+   "col": "2025",
+   "quote": "   Monee                                                           882,808         1,402,830     58.9%"
+  },
+  {
+   "m": "garena_rev",
+   "period": "current",
+   "raw": "746,603",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Garena",
+   "col": "2026",
+   "quote": "   Garena                                                          559,118          746,603     33.5%"
+  },
+  {
+   "m": "garena_rev",
+   "period": "prior",
+   "raw": "559,118",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Garena",
+   "col": "2025",
+   "quote": "   Garena                                                          559,118          746,603     33.5%"
+  },
+  {
+   "m": "other_rev",
+   "period": "current",
+   "raw": "48,759",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Other Services(1)",
+   "col": "2026",
+   "quote": "   Other Services(1)                                                    44,832           48,759     8.8%"
+  },
+  {
+   "m": "other_rev",
+   "period": "prior",
+   "raw": "44,832",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Other Services(1)",
+   "col": "2025",
+   "quote": "   Other Services(1)                                                    44,832           48,759     8.8%"
+  },
+  {
+   "m": "shopee_op",
+   "period": "current",
+   "raw": "160,284",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Shopee",
+   "quote": "Operating income (loss)             160,284     279,031     404,156     (51,475)    (141,667)     650,329"
+  },
+  {
+   "m": "shopee_op",
+   "period": "prior",
+   "raw": "154,851",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Shopee",
+   "quote": "Operating income (loss)             154,851     243,115     275,465     (15,683)    (170,029)     487,719"
+  },
+  {
+   "m": "monee_op",
+   "period": "current",
+   "raw": "279,031",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Monee",
+   "quote": "Operating income (loss)             160,284     279,031     404,156     (51,475)    (141,667)     650,329"
+  },
+  {
+   "m": "monee_op",
+   "period": "prior",
+   "raw": "243,115",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Monee",
+   "quote": "Operating income (loss)             154,851     243,115     275,465     (15,683)    (170,029)     487,719"
+  },
+  {
+   "m": "garena_op",
+   "period": "current",
+   "raw": "404,156",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Garena",
+   "quote": "Operating income (loss)             160,284     279,031     404,156     (51,475)    (141,667)     650,329"
+  },
+  {
+   "m": "garena_op",
+   "period": "prior",
+   "raw": "275,465",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Operating income (loss)",
+   "col": "Garena",
+   "quote": "Operating income (loss)             154,851     243,115     275,465     (15,683)    (170,029)     487,719"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "current",
+   "raw": "255,419",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Shopee (1)",
+   "col": "2026",
+   "quote": "Adjusted EBITDA for Shopee (1)                                  227,694          255,419         12.2%"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "prior",
+   "raw": "227,694",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Shopee (1)",
+   "col": "2025",
+   "quote": "Adjusted EBITDA for Shopee (1)                                  227,694          255,419         12.2%"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "current",
+   "raw": "287,985",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Monee (1)",
+   "col": "2026",
+   "quote": "Adjusted EBITDA for Monee (1)                                  255,263          287,985         12.8%"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "prior",
+   "raw": "255,263",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Monee (1)",
+   "col": "2025",
+   "quote": "Adjusted EBITDA for Monee (1)                                  255,263          287,985         12.8%"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "current",
+   "raw": "429,756",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Garena (1)",
+   "col": "2026",
+   "quote": "Adjusted EBITDA for Garena (1)                                  368,190          429,756         16.7%"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "prior",
+   "raw": "368,190",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted EBITDA for Garena (1)",
+   "col": "2025",
+   "quote": "Adjusted EBITDA for Garena (1)                                  368,190          429,756         16.7%"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "current",
+   "raw": "20,269",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Net effect of changes in deferred revenue and its related cost",
+   "col": "Garena",
+   "quote": "Net effect of changes in deferred                                                           -                -      20,269                -                -      20,269"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "prior",
+   "raw": "88,344",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "Net effect of changes in deferred revenue and its related cost",
+   "col": "Garena",
+   "quote": "Net effect of changes in deferred                                                           -                -      88,344                -                -      88,344"
+  },
+  {
+   "m": "shopee_core_mkt",
+   "period": "current",
+   "raw": "4.3",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Core marketplace revenue",
+   "col": "second quarter of 2026",
+   "quote": "                        advertising revenues, was up 65.6% year-on-year to US$4.3 billion."
+  },
+  {
+   "m": "shopee_vas",
+   "period": "current",
+   "raw": "676.4",
+   "factor": 1,
+   "src": "A2",
+   "row": "Value-added services revenue",
+   "col": "second quarter of 2026",
+   "quote": "                           logistics services, was down 9.0% year-on-year to US$676.4 million as a"
+  },
+  {
+   "m": "shopee_goods",
+   "period": "current",
+   "raw": "657,726",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Sales of goods",
+   "col": "2026",
+   "quote": "  Sales of goods                                                      460,564          657,726     42.8%"
+  },
+  {
+   "m": "shopee_goods",
+   "period": "prior",
+   "raw": "460,564",
+   "factor": 0.001,
+   "src": "A4",
+   "row": "Sales of goods",
+   "col": "2025",
+   "quote": "  Sales of goods                                                      460,564          657,726     42.8%"
+  },
+  {
+   "m": "gross_orders",
+   "period": "current",
+   "raw": "4.2",
+   "factor": 1000,
+   "src": "A1",
+   "row": "Gross orders",
+   "col": "for the quarter",
+   "quote": "        o  Gross orders totaled 4.2 billion for the quarter, increasing by 27.5% year-on-year."
+  },
+  {
+   "m": "gmv",
+   "period": "current",
+   "raw": "38.3",
+   "factor": 1000,
+   "src": "A1",
+   "row": "GMV",
+   "col": "for the quarter",
+   "quote": "        o GMV was US$38.3 billion for the quarter, increasing by 28.4% year-on-year."
+  },
+  {
+   "m": "bookings",
+   "period": "current",
+   "raw": "763.5",
+   "factor": 1,
+   "src": "A2",
+   "row": "Bookings3",
+   "col": "second quarter of 2026",
+   "quote": "        o  Bookings3 were US$763.5 million, up 15.5% year-on-year."
+  },
+  {
+   "m": "qau",
+   "period": "current",
+   "raw": "666.3",
+   "factor": 1,
+   "src": "A2",
+   "row": "Quarterly active users",
+   "col": "second quarter of 2026",
+   "quote": "        o  Quarterly active users were 666.3 million, as compared to 664.8 million for the"
+  },
+  {
+   "m": "qau",
+   "period": "prior",
+   "raw": "664.8",
+   "factor": 1,
+   "src": "A2",
+   "row": "Quarterly active users",
+   "col": "second quarter of 2025",
+   "quote": "        o  Quarterly active users were 666.3 million, as compared to 664.8 million for the"
+  },
+  {
+   "m": "qpu",
+   "period": "current",
+   "raw": "68.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "Quarterly paying users",
+   "col": "second quarter of 2026",
+   "quote": "        o  Quarterly paying users were 68.1 million, up 10.2% year-on-year. Paying user ratio"
+  },
+  {
+   "m": "pay_ratio",
+   "period": "current",
+   "raw": "10.2%",
+   "factor": 1,
+   "src": "A2",
+   "row": "Paying user ratio",
+   "col": "second quarter of 2026",
+   "quote": "             was 10.2%, as compared to 9.3% for the second quarter of 2025."
+  },
+  {
+   "m": "pay_ratio",
+   "period": "prior",
+   "raw": "9.3%",
+   "factor": 1,
+   "src": "A2",
+   "row": "Paying user ratio",
+   "col": "second quarter of 2025",
+   "quote": "             was 10.2%, as compared to 9.3% for the second quarter of 2025."
+  },
+  {
+   "m": "abpu",
+   "period": "current",
+   "raw": "1.15",
+   "factor": 1,
+   "src": "A2",
+   "row": "Average bookings per user",
+   "col": "second quarter of 2026",
+   "quote": "        o  Average bookings per user were US$1.15, as compared to US$0.99 for the second"
+  },
+  {
+   "m": "abpu",
+   "period": "prior",
+   "raw": "0.99",
+   "factor": 1,
+   "src": "A2",
+   "row": "Average bookings per user",
+   "col": "second quarter of 2025",
+   "quote": "        o  Average bookings per user were US$1.15, as compared to US$0.99 for the second"
+  },
+  {
+   "m": "loans_os",
+   "period": "current",
+   "raw": "11.1",
+   "factor": 1000,
+   "src": "A2",
+   "row": "consumer and SME loans principal outstanding",
+   "col": "As of June 30, 2026",
+   "quote": "              outstanding was US$11.1 billion, up 62.5% year-on-year. This consists of US$10.0"
+  },
+  {
+   "m": "npl90",
+   "period": "current",
+   "raw": "1.0%",
+   "factor": 1,
+   "src": "A2",
+   "row": "Non-performing loans past due by more than 90 days as a percentage of consumer and SME loans principal outstanding",
+   "col": "As of June 30, 2026",
+   "quote": "               loans principal outstanding2, was 1.0%, stable quarter-on-quarter."
+  }
+ ]
+}

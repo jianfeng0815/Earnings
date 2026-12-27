@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "1,869",
+   "factor": 1,
+   "src": "B16",
+   "row": "Adjusted EBITDA",
+   "col": "FY24/25 Q1",
+   "quote": "  Adjusted EBITDA                                  1,869      2,697     10,549     10,696      Cash                                                3,221        3,952"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "2,697",
+   "factor": 1,
+   "src": "B16",
+   "row": "Adjusted EBITDA",
+   "col": "FY23/24 Q1",
+   "quote": "  Adjusted EBITDA                                  1,869      2,697     10,549     10,696      Cash                                                3,221        3,952"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "3,221",
+   "factor": 1,
+   "src": "B16",
+   "row": "Cash",
+   "col": "June 30, 2024",
+   "quote": "  Adjusted EBITDA                                  1,869      2,697     10,549     10,696      Cash                                                3,221        3,952"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "3,952",
+   "factor": 1,
+   "src": "B16",
+   "row": "Cash",
+   "col": "June 30, 2023",
+   "quote": "  Adjusted EBITDA                                  1,869      2,697     10,549     10,696      Cash                                                3,221        3,952"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "current",
+   "raw": "-1,051",
+   "factor": -1,
+   "src": "B16",
+   "row": "Net investment in intangible assets",
+   "col": "FY24/25 Q1",
+   "quote": "  Net investment in intangible assets                        -1,051          -1,911       -6,149      -6,703      Non-current liabilities to credit institutions              -1,987         -2,671"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "prior",
+   "raw": "-1,911",
+   "factor": -1,
+   "src": "B16",
+   "row": "Net investment in intangible assets",
+   "col": "FY23/24 Q1",
+   "quote": "  Net investment in intangible assets                        -1,051          -1,911       -6,149      -6,703      Non-current liabilities to credit institutions              -1,987         -2,671"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "-14,275",
+   "factor": 1,
+   "src": "B16",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "June 30, 2024",
+   "quote": "  Net investment in tangible assets                        -72         -103        -279       -524      Net Debt (-) / Net Cash (+)                        -14,275      -16,752"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "-16,752",
+   "factor": 1,
+   "src": "B16",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "June 30, 2023",
+   "quote": "  Net investment in tangible assets                        -72         -103        -279       -524      Net Debt (-) / Net Cash (+)                        -14,275      -16,752"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "47",
+   "factor": 1,
+   "src": "B16",
+   "row": "Free Cash Flow after WC",
+   "col": "FY24/25 Q1",
+   "quote": "Free Cash Flow after WC                          47       -599       2,102        155"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-599",
+   "factor": 1,
+   "src": "B16",
+   "row": "Free Cash Flow after WC",
+   "col": "FY23/24 Q1",
+   "quote": "Free Cash Flow after WC                          47       -599       2,102        155"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "战略指引：Q4游戏业务预计较Q3收入利润小幅降，基于虚拟币消费略降假设；《Pokémon Trading Card Game Pocket》2025年10月底一周年等因素致Q3举措多。",
+      "ok": false,
+      "reason": "B1 A3事实大致可对应，但 basis 是问题短语和回答行片段拼接，漏掉 While we do not disclose...、considering that Q3 was a 等关键范围/因果词，未连续覆盖 A3 完整句；按要求判 false。"
+    },
+    {
+      "text": "业绩会问答：问《Pokémon Trading Card Game Pocket》前景；新用户获取稳定、既有用户留存较上线初期降，维护MAU为重点，重视丰富收集体验提升登录频率与留存。",
+      "ok": true,
+      "reason": "B2 Q4/A4有完整问答正文，产品名、new user acquisition、retention、MAU、login frequency、user retention rates 与 enriching the collection experience 均逐字支持；引文覆盖相关完整句，因果强度仅为 initiatives that lead to improved。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B2",
+      "fact": "《Pokémon Trading Card Game Pocket》：公司称优势在 live operations，基于收到的反馈正在依次实施改进以使许多用户长期享受该作，并将继续作为中长期贡献的重要标题推进、进一步强化三家公司合作。",
+      "quote": "【Q4】     Could you tell us about the outlook forPokémon Trading Card Game Pocket?\n\n【A4】      While our new user acquisition remains steady, the retention rate of existing\n              users has declined compared to the initial launch period, and maintaining\n          MAU has been a key area of focus. Specifically, we recognize the importance\n                    of initiatives that lead to improved login frequency and user retention rates,\n             such as enriching the collection experience.\n             Our strengths lie in live operations, and based on the feedback we have\n              received, we are sequentially implementing improvements to ensure that\n           many users can enjoy the title over the long term. We will continue to work on\n                  this as an important title that contributes in the medium to long term while\n               further strengthening the partnership among the three companies."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：Q4游戏业务预计较Q3收入利润小幅降，基于虚拟币消费略降假设；《Pokémon Trading Card Game Pocket》2025年10月底一周年等因素致Q3举措多。",
+      "reason": "当前 basis 不是连续摘录且未覆盖 A3 完整句，混入 Q3 问题短语并漏掉关键范围/因果词，作为可核验要点不应进表。"
+    }
+  ]
+}

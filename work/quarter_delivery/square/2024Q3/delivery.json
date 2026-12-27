@@ -1,0 +1,29 @@
+{
+ "slug": "square",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 22,
+  "batches": 3,
+  "source_chars": 72944,
+  "input_tokens": 55685,
+  "output_tokens": 232627,
+  "calls": 10,
+  "candidates": 23,
+  "facts": 7,
+  "facts_merged": 7,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 11,
+  "audit_missing_rejected_by_content_rules": 3,
+  "read_batches_without_candidates": 3
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_Square Enix_Square_Enix_square_Half_ended_2024-09.txt",
+  "2024Q3_presentation_Square Enix_Presentation.txt",
+  "2024Q3_transcript_Square Enix_Briefing.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

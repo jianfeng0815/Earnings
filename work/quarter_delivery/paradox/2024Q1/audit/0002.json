@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：报告称 pipeline 有10 games，含 Bloodlines 2、Life by You，另有 live games DLCs。",
+   "ok": true,
+   "reason": "B.3 引文连续且起止为完整句；10 games in the pipeline、Bloodlines 2、Life by You、DLCs on the live games 均有原文，报告口径与范围无夸大。"
+  },
+  {
+   "text": "业绩会问答：问 Stellaris 扩张订阅是否好价值或实验，答仍实验、始于 Hearts of Iron IV、Europa Universalis IV，似效果尚可。",
+   "ok": true,
+   "reason": "B.4 引文连续覆盖问题句和 Fredrik 回答整句；产品名、still experimenting、started with、fairly well/from what I understand 与答者及保留语气一致。"
+  },
+  {
+   "text": "业绩会问答：问 Cities: Skylines 2 Beach Properties 退款落 Q1/Q2，答独立销售退款将在Q2体现、金额很小因购买者不多。",
+   "ok": true,
+   "reason": "B.4 引文连续含 Fredrik 问题与 Alex 回答整句；Q1/Q2、standalone sales、show up in Q2、quite small amount because not many acquired it 均逐字对应，因果和答者一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "Q1 说明提到 Big releases in Q2，列出 Life by You、Prison Architect 2，并紧接着补充「Now it's going to come... September」定档信息。",
+   "quote": "### Fredrik Wester (CEO and President, Paradox Interactive)\n\nBig releases in Q2.\n\n### Alex Bricca (CFO, Paradox Interactive)\n\nYeah, Life by You, Prison Architect 2. Now it's going to come...\n\n### Fredrik Wester (CEO and President, Paradox Interactive)\n\nSeptember."
+  },
+  {
+   "code": "B.4",
+   "fact": "本季问答补充：订阅可让玩家获取完整游戏、无需一次购买全部 DLC；Stellaris 因 strong catalog of expansions 被用于说明跨过 DLC value 门槛。",
+   "quote": "It's a good way for gamers to get access to the full game and try out the full game without having to buy all the DLCs for the game at one go. Stellaris has built up a strong catalog of expansions, so it is a good way to kind of get over the threshold of a DLC value. We believe that it creates a lot of good value for the gamers."
+  },
+  {
+   "code": "B.4",
+   "fact": "本季问答说明 Hearts of Iron 4 team 采用 parallel teams 工作流。",
+   "quote": "But we have different ways to improve this. One is that you have parallel teams on the same team. You have teams that in parallel work. For example, the Hearts of Iron team works that way, the Hearts of Iron 4 team."
+  },
+  {
+   "code": "B.4",
+   "fact": "本季问答称 Stellaris 借助 external team 在 Q1 发布 Astral Planes。",
+   "quote": "Stellaris, for example, has used an external team to help us, for example, release Astral Planes in Q1."
+  },
+  {
+   "code": "B.4",
+   "fact": "本季问答举例：content creators 合作包括 CK3 的 North African Attire，以及在 Cities: Skylines 上大量合作。",
+   "quote": "We're also working together with content creators, like we did North African Attire for CK3, but we've also worked a lot with content creators on Cities: Skylines."
+  },
+  {
+   "code": "B.4",
+   "fact": "Beach Properties 退款问答同一回答中明确 Ultimate Edition 不退款，改为给玩家 a couple of CC content creator packs and radio stations。",
+   "quote": "We're not doing any refunds on the Ultimate Edition. There, instead, we are making sure that the players are getting happy by giving them some more stuff. They're getting a couple of CC content creator packs and radio stations instead."
+  }
+ ],
+ "junk": []
+}

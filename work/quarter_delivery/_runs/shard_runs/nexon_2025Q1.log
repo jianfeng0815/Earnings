@@ -1,0 +1,21 @@
+UNIT nexon 2025Q1 files 4 blocks 50 chars 154235 batches 5
+READ nexon 2025Q1 (2, 17, 15)
+READ nexon 2025Q1 (0, 27, 26)
+READ nexon 2025Q1 (1, 43, 38)
+READ nexon 2025Q1 (3, 0, 0)
+READ nexon 2025Q1 (4, 39, 38)
+FACTS nexon 2025Q1 (0, 11, 11)
+FACTS nexon 2025Q1 (2, 18, 18)
+FACTS nexon 2025Q1 (1, 6, 6)
+FACTS nexon 2025Q1 (4, 0, 0)
+FACTS nexon 2025Q1 (3, 24, 18)
+ASSEMBLE nexon 2025Q1 candidates 117 items 8
+AUDIT nexon 2025Q1 (2, 0, 6)
+AUDIT nexon 2025Q1 (3, 0, 0)
+AUDIT nexon 2025Q1 (1, 1, 13)
+AUDIT nexon 2025Q1 (0, 5, 11)
+AUDIT nexon 2025Q1 (4, 5, 11)
+VERIFY nexon 2025Q1 pass False errors 1 stats {'blocks': 50, 'batches': 5, 'source_chars': 155074, 'input_tokens': 106024, 'output_tokens': 395358, 'calls': 16, 'candidates': 117, 'facts': 35, 'facts_merged': 35, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 41, 'audit_missing_rejected_by_content_rules': 16, 'read_batches_without_candidates': 7}
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

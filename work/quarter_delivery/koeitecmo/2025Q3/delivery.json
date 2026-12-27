@@ -1,0 +1,30 @@
+{
+ "slug": "koeitecmo",
+ "quarter": "2025Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 45,
+  "batches": 5,
+  "source_chars": 153698,
+  "input_tokens": 107014,
+  "output_tokens": 291456,
+  "calls": 16,
+  "candidates": 68,
+  "facts": 62,
+  "facts_merged": 62,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 48,
+  "audit_missing_rejected_by_content_rules": 8,
+  "read_batches_without_candidates": 7
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q3_earnings_Koei Tecmo_Financial_Highlights.txt",
+  "2025Q3_presentation_Koei Tecmo_Presentation.txt",
+  "2025Q3_presentation_Koei Tecmo_Presentation_2.txt",
+  "2025Q3_transcript_Koei Tecmo_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

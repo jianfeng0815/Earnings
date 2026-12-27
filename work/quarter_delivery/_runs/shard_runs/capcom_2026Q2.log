@@ -1,0 +1,14 @@
+UNIT capcom 2026Q2 files 3 blocks 31 chars 90156 batches 3
+READ capcom 2026Q2 (0, 9, 9)
+READ capcom 2026Q2 (2, 26, 26)
+READ capcom 2026Q2 (1, 16, 16)
+FACTS capcom 2026Q2 (0, 34, 32)
+FACTS capcom 2026Q2 (1, 57, 57)
+FACTS capcom 2026Q2 (2, 36, 36)
+ASSEMBLE capcom 2026Q2 candidates 51 items 8
+AUDIT capcom 2026Q2 (2, 2, 9)
+AUDIT capcom 2026Q2 (0, 3, 4)
+AUDIT capcom 2026Q2 (1, 4, 10)
+VERIFY capcom 2026Q2 pass True errors 0 stats {'blocks': 31, 'batches': 3, 'source_chars': 90635, 'input_tokens': 71833, 'output_tokens': 284095, 'calls': 10, 'candidates': 51, 'facts': 70, 'facts_merged': 70, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 23, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

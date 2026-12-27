@@ -1,0 +1,31 @@
+UNIT segasammy 2023Q1 files 3 blocks 102 chars 255289 batches 8
+READ segasammy 2023Q1 (1, 0, 0)
+READ segasammy 2023Q1 (3, 2, 2)
+READ segasammy 2023Q1 (2, 2, 2)
+READ segasammy 2023Q1 (0, 12, 12)
+READ segasammy 2023Q1 (6, 4, 4)
+READ segasammy 2023Q1 (4, 37, 29)
+READ segasammy 2023Q1 (5, 21, 11)
+READ segasammy 2023Q1 (7, 10, 10)
+FACTS segasammy 2023Q1 (1, 6, 6)
+FACTS segasammy 2023Q1 (0, 8, 8)
+FACTS segasammy 2023Q1 (2, 4, 4)
+FACTS segasammy 2023Q1 (5, 0, 0)
+FACTS segasammy 2023Q1 (6, 0, 0)
+FACTS segasammy 2023Q1 (3, 8, 8)
+FACTS segasammy 2023Q1 (7, 0, 0)
+FACTS segasammy 2023Q1 (4, 0, 0)
+ASSEMBLE segasammy 2023Q1 candidates 70 items 8
+AUDIT segasammy 2023Q1 (1, 0, 0)
+AUDIT segasammy 2023Q1 (2, 0, 0)
+AUDIT segasammy 2023Q1 (3, 0, 0)
+AUDIT segasammy 2023Q1 (0, 0, 8)
+AUDIT segasammy 2023Q1 (5, 2, 5)
+AUDIT segasammy 2023Q1 (6, 0, 2)
+AUDIT segasammy 2023Q1 (4, 4, 10)
+AUDIT segasammy 2023Q1 (7, 2, 1)
+VERIFY segasammy 2023Q1 pass False errors 2 stats {'blocks': 102, 'batches': 8, 'source_chars': 256831, 'input_tokens': 169334, 'output_tokens': 425319, 'calls': 25, 'candidates': 70, 'facts': 9, 'facts_merged': 9, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 10}
+  ERR 要点#8: 字数 87 > 80
+  ERR 复核发现未进表的重点: 《Pachislot Kabaneri of the Iron Fortress》2022年7月推出后维持高利用率，多次 (A5)
+
+=== STDERR ===

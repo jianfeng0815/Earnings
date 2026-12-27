@@ -1,0 +1,22 @@
+UNIT mixi 2025Q3 files 3 blocks 67 chars 139326 batches 5
+READ mixi 2025Q3 (0, 1, 1)
+READ mixi 2025Q3 (2, 2, 2)
+READ mixi 2025Q3 (1, 4, 4)
+READ mixi 2025Q3 (4, 4, 4)
+READ mixi 2025Q3 (3, 6, 6)
+FACTS mixi 2025Q3 (2, 4, 4)
+FACTS mixi 2025Q3 (1, 21, 21)
+FACTS mixi 2025Q3 (0, 26, 26)
+FACTS mixi 2025Q3 (4, 1, 1)
+FACTS mixi 2025Q3 (3, 28, 28)
+ASSEMBLE mixi 2025Q3 candidates 17 items 7
+AUDIT mixi 2025Q3 (0, 0, 1)
+AUDIT mixi 2025Q3 (2, 1, 1)
+AUDIT mixi 2025Q3 (1, 2, 1)
+AUDIT mixi 2025Q3 (4, 2, 0)
+AUDIT mixi 2025Q3 (3, 2, 1)
+VERIFY mixi 2025Q3 pass False errors 2 stats {'blocks': 67, 'batches': 5, 'source_chars': 140396, 'input_tokens': 92845, 'output_tokens': 269381, 'calls': 16, 'candidates': 17, 'facts': 50, 'facts_merged': 50, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 5}
+  ERR 要点#1: no game-business anchor
+  ERR 要点#7: 禁用套话 看好
+
+=== STDERR ===

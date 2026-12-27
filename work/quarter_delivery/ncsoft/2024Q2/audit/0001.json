@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问 Lineage M 与 Lineage 2M、Lineage W 销售差异；答后两者受激烈竞争，Lineage M 更新后流量上行",
+   "ok": true,
+   "reason": "B.2 问题正文逐字问及三款产品及销售差异；basis 为 Jang-Wook Lee 标题下连续完整回答句，fierce competition 与 with the recent successful update 未被改写为更强因果，产品名和状态一致。"
+  },
+  {
+   "text": "业绩会问答：问 Lineage M 外如何稳销售；答 Lineage 2M、Lineage W 复用类似方法，吸新促回流、加内容开新服，销售与流量有望反弹",
+   "ok": true,
+   "reason": "同块问题逐字问及 other titles apart from Lineage M 稳销售；basis 是同一回答段连续完整两句，支持 similar approach、新/流失用户、new content/new server 及 we believe 的 sales and traffic rebound，计划语气与因果强度未夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "本季问答提及 Battle Crush 近期上线且结果令人失望，并追问原因。",
+   "quote": "First one is about the disappointing results from the recent launch of Battle Crush. What do you think are the reasons for the disappointing results?"
+  },
+  {
+   "code": "B.2",
+   "fact": "本季问答明确将发布的大作包括 TACTAN 和 AION 2，并询问这些大作成功要素。",
+   "quote": "Secondly, you mentioned blockbuster games to be released, including TACTAN and AION 2. How can these blockbuster titles be successful in your opinion?"
+  },
+  {
+   "code": "B.3",
+   "fact": "Hoyeon 当前正在最终打磨并开展追加测试；实际体验玩法的玩家对游戏 build 非常积极。",
+   "quote": "Regarding Hoyeon, now we are in the process of finally polishing the game, and we are also waging marketing campaigns as well as carrying out additional testing. I understand that some communities had mixed response to the game, but those players who actually experienced the gameplay were very positive about the game build. So we are excited about the new content and the achievements it will generate."
+  },
+  {
+   "code": "B.3",
+   "fact": "回答把 LLL 和 AION 2 放在最受期待的 blockbuster IP 语境下，并称两个项目团队具备品类理解、技术专长和经验，期待团队最终推出新游戏。",
+   "quote": "Regarding the second part of your questions, the most anticipated blockbuster IPs. For LLL and AION 2, the dev team for these two projects have a strong understanding of the genre and technical expertise as well as experiences. We are excited for the project teams to finally come up with the new games."
+  },
+  {
+   "code": "B.3",
+   "fact": "Project G 正式命名为 TACTAN，定位为结合策略游戏与模拟的新品类并强调玩法卖点；完整变现方式仍在内外部深入讨论，后续将沟通新作与期待作品细节。",
+   "quote": "For Project G, which is officially named TACTAN , this is a new genre of game that combines a strategy game with a simulation. Compared to the existing strategy games that are focused on simple tactics, it has unique selling points that emphasize its gameplay. How to fully monetize the game is something that we are deeply discussing internally and externally. We will communicate the details about these new releases and anticipated titles going forward."
+  }
+ ],
+ "junk": []
+}

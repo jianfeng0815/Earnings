@@ -1,0 +1,17 @@
+UNIT capcom 2024Q4 files 3 blocks 30 chars 91799 batches 3
+READ capcom 2024Q4 (0, 8, 8)
+READ capcom 2024Q4 (1, 5, 5)
+READ capcom 2024Q4 (2, 41, 41)
+FACTS capcom 2024Q4 (2, 4, 4)
+FACTS capcom 2024Q4 (0, 7, 7)
+FACTS capcom 2024Q4 (1, 8, 8)
+ASSEMBLE capcom 2024Q4 candidates 54 items 8
+AUDIT capcom 2024Q4 (1, 0, 3)
+AUDIT capcom 2024Q4 (0, 2, 5)
+AUDIT capcom 2024Q4 (2, 6, 10)
+VERIFY capcom 2024Q4 pass False errors 3 stats {'blocks': 30, 'batches': 3, 'source_chars': 92276, 'input_tokens': 78302, 'output_tokens': 225575, 'calls': 10, 'candidates': 54, 'facts': 12, 'facts_merged': 12, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 要点#5: financial restatement
+  ERR 要点#5: no game-business anchor
+  ERR 复核发现未进表的重点: 9M Results 中，MonsterHunterseries 的 unit sales continued to g (B3)
+
+=== STDERR ===

@@ -1,3 +1,28 @@
 SHARD shard_13 units 22 workers 3 inner 3
 SHARD_ROUND shard_13 1 todo 22
 DONE century 2025Q1 pass True errors 0 rc 0 s 234.6
+DONE cyberagent 2025Q1 pass False errors 3 rc 0 s 710.1
+DONE embracer 2025Q3 pass False errors 8 rc 0 s 1293.1
+DONE igg 2026Q2 pass False errors 9 rc 0 s 899.9
+DONE cdprojekt 2026Q1 pass False errors 12 rc 0 s 1627.3
+DONE kingsoft 2024Q2 pass False errors 3 rc 0 s 399.7
+DONE konami 2026Q1 pass False errors 2 rc 0 s 1015.3
+DONE ncsoft 2024Q3 pass False errors 6 rc 0 s 645.1
+DONE kakaogames 2025Q1 pass False errors 7 rc 0 s 1770.1
+DONE ncsoft 2026Q2 pass False errors 3 rc 0 s 716.8
+DONE neowiz 2025Q4 pass True errors 0 rc 0 s 1401.1
+DONE paradox 2024Q3 pass False errors 7 rc 0 s 740.7
+DONE nexon 2025Q2 pass False errors 3 rc 0 s 1236.5
+DONE perfect 2023Q1 pass True errors 0 rc 0 s 474.1
+DONE paradox 2026Q1 pass False errors 4 rc 0 s 781.6
+DONE playtika 2024Q2 pass False errors 10 rc 0 s 809.8
+DONE sea 2023Q1 pass False errors 30 rc 0 s 602.0
+DONE remedy 2026Q2 pass None errors None rc 2 s 1162.1
+DONE shenzhou 2025Q3 pass True errors 0 rc 0 s 199.2
+DONE xindong 2026Q2 pass False errors 2 rc 0 s 435.0
+DONE shenzhou 2024Q4 pass False errors 1 rc 0 s 985.3
+DONE sea 2024Q4 pass False errors 23 rc 0 s 1136.3
+SHARD_ROUND shard_13 2 todo 2
+DONE shenzhou 2024Q4 pass False errors 1 rc 0 s 0.3
+DONE sea 2024Q4 pass False errors 23 rc 0 s 0.4
+SHARD_SUMMARY shard_13 {'pass': 19, 'fail': 3}

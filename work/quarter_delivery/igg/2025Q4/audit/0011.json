@@ -1,0 +1,77 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Fate War或于3月底/4月初大更新，数据向好则4月中/月底可能推广。",
+   "ok": true,
+   "reason": "D.3为连续完整句；Fate War、late March or early April、mid-April/end of April及likely/good chance的条件计划语气均一致。"
+  },
+  {
+   "text": "新品管线：Fate War中国大陆版号已启动申请，去年年底起提交，今年可能获批。",
+   "ok": false,
+   "reason": "原文为 We believe the submission was made starting in end of last year 等管理层弱判断，要点把去年年底起提交写成确定事实，强度不逐字一致；版号句也仅以 As for mainland China 承接。"
+  },
+  {
+   "text": "战略指引：Doomsday目前约50%月收入用于营销推广，关键节点或增投$5 million-$10 million营销投入，目标今年月收入约$20 million。",
+   "ok": true,
+   "reason": "两段引文均可在D.4按连续完整句找到；50%、$5 million-$10 million、around $20 million及may/goal的计划语气均一致。"
+  },
+  {
+   "text": "业绩会问答：问2026收入利润前景/前瞻计划，答Fate War年内大规模推广取决于优化后留存率、ROI。",
+   "ok": true,
+   "reason": "D.2引文含问题、Xu Yuan答者标题和回答正文；Fate War、during the year、depend on performance metrics与indicators such as retention rates and ROI after optimization均被连续完整覆盖。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.2",
+   "fact": "本季问答说明，Fate War 从去年Q4延续到今年Q1、过去2-3个月做了大量轻量化修改，首发时横版、大新手地图、打怪5-10小时等重SLG设计，过去一年改为竖版。",
+   "quote": "Starting from Q4 of last year and continuing through Q1 of this year, the past 2-3 months, we made extensive modifications to Fate War to make it much more lightweight. You can see that when Fate War was first launched, it was in a horizontal layout, and the beginner area was a very large map. Players had to grind monsters inside it, sometimes for 5-10 hours, and it was easy to get lost as well. This kind of design really made the game overly heavy. Over the past year, we've carried out a series of revisions. First, we switched the game to a vertical layout."
+  },
+  {
+   "code": "D.3",
+   "fact": "Fate War 12月收入约$4 million，增长稳健，并预计今年可能继续创新高。",
+   "quote": "Overall, we remain very confident in Fate War. Based on what we're seeing so far, we believe that this year the game has a strong chance to continue reaching new highs. In December, it achieved around $4 million in revenue. The growth has been quite solid. Looking ahead, we hope that this year we'll be able to see even higher and better results. Thank you."
+  },
+  {
+   "code": "D.3",
+   "fact": "Fate War 当前回收期约14-15个月，已接近内部扩大推广决策门槛。",
+   "quote": "At the moment, Fate War's payback period is roughly 14-15 months, so it's already getting quite close to our internal decision threshold for scaling up promotion."
+  },
+  {
+   "code": "D.3",
+   "fact": "Fate War 若留存或ROI不优于Doomsday，广告预算全部给Doomsday；若数据达到或超过Doomsday，则预算给Fate War。",
+   "quote": "That said, if the results are still not at a level we consider ideal, because Fate War is not our only title. Within IGG, we also have Lords Mobile and Doomsday. If Fate War's retention or ROI does not outperform Doomsday, then our advertising budget will be allocated entirely to Doomsday instead of Fate War. However, if Fate War's data reaches the level of Doomsday or even surpasses it, then the advertising budget will be directed to Fate War."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季问答具体说明，IGG在Doomsday先测试GVG、PVP等玩法，成功的玩法会直接移植到Fate War并实施。",
+   "quote": "Yes, that's right. As for Fate War, it's actually still ongoing now, meaning it's continuously being updated and iterated. As I mentioned earlier, IGG's R&D strategy is to conduct a large number of tests across many different aspects on the game Doomsday. This includes things like GVG gameplay, PVP gameplay, and various brand-new, unconventional, even quirky gameplay ideas. We test all of them in Doomsday first. After testing, some gameplay features succeed and some fail. For the ones that succeed, we directly transfer them into Fate War and implement them there."
+  },
+  {
+   "code": "D.3",
+   "fact": "本季问答说明今年最大运营成功是将第三方IP深度整合进游戏；Angry Birds出现在Lords Mobile、tokidoki等IP引入带来玩家回流和日本及年轻用户，且Lords Mobile累计超过10亿注册用户。",
+   "quote": "At the same time, our biggest operational success this year has been leveraging collaborations with third-party IPs and deeply integrating those IPs into our games. By doing so, we can borrow strength from others to successfully reactivate both new and existing users. One key difference between IGG and many other game companies, especially newer ones, is that we have a very large base of legacy users. For example, Lords Mobile has accumulated over the past 10 years, more than one billion registered users. When you introduce other well-known brands or IPs, you see situations where old players think, \"Wait, why is Angry Birds appearing in Lords Mobile? I have to go take a look.\" As a result, many of these users return. Similarly, the introduction of designer toy IPs, such as tokidoki, has brought in a large number of Japanese players, as well as younger, next-generation players globally."
+  },
+  {
+   "code": "D.3",
+   "fact": "Lords Mobile 已在3月12日更新中导入模拟经营玩法，玩家反馈积极。",
+   "quote": "Thank you, Mr. Su. The next question is: Last year, management mentioned that simulation management gameplay would be added to Lords Mobile. Could you share an update on the progress? Also, what is the company's outlook for the game's monthly revenue in 2026? Thank you.\n\n### Xu Yuan (Chief Operating Officer, IGG)\n\nRegarding the simulation management gameplay, we already introduced it in the March 12th update. Player feedback has been quite positive."
+  },
+  {
+   "code": "D.4",
+   "fact": "Lords Mobile 团队计划在清明节前后再更新，微调/调整March 12版本；玩家对模拟经营功能乐观。",
+   "quote": "That said, the Lords Mobile team has been very effective. Around the Qingming Festival, they are planning another update to fine-tune and adjust the March 12 version. From what we see now, players are actually very optimistic about the simulation management features."
+  },
+  {
+   "code": "D.4",
+   "fact": "Fate War 经今年更新将成为首款转为lightweight SLG的产品；当前管线今年预计推出2-3款lightweight SLG游戏、测试约Q3（8月/10月）开始，Doomsday中验证成功的玩法会纳入新一代轻量SLG。",
+   "quote": "Regarding lightweight SLG, we actually started moving in this direction with Fate War. Originally, Fate War was a very hardcore, heavyweight SLG. After this year's updates, Fate War will be the first title to transition into a lightweight SLG. Beyond that, we are also developing additional titles. In our current pipeline, we expect to launch 2 to 3 lightweight SLG games this year, with testing likely to begin around Q3. As for innovation, gameplay in the early stages will lean more towards simulation and management mechanics. For the mid to late game, many of the innovations and experiments we are currently conducting in Doomsday will be incorporated. Any gameplay mechanics that prove successful in Doomsday will be integrated into our new titles, including this new generation of lightweight SLG games. Overall, we expect to see testing of our next-generation SLG titles around Q3, roughly in August, October."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Fate War中国大陆版号已启动申请，去年年底起提交，今年可能获批。",
+   "reason": "把 We believe the submission was made 的管理层弱判断写成确定提交事实，未满足逐字支持；原表述应删或改写。"
+  }
+ ]
+}

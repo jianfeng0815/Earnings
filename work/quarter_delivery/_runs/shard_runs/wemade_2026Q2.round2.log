@@ -1,0 +1,6 @@
+UNIT wemade 2026Q2 files 1 blocks 267 chars 841982 batches 26
+VERIFY wemade 2026Q2 pass False errors 2 stats {'blocks': 267, 'batches': 26, 'source_chars': 846066, 'input_tokens': 846836, 'output_tokens': 746089, 'calls': 79, 'candidates': 128, 'facts': 43, 'facts_merged': 43, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 56}
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《NCard 三国：百将牌》7月正式上线，为休闲卡牌游戏。",
+   "ok": true,
+   "reason": "C.2 整句连续支持 July、officially launched、casual card game NCard 三国：百将牌；产品名、日期、状态和类型一致，未夸大答者或因果。"
+  },
+  {
+   "text": "新品管线：《Lumi Master 闪耀吧！噜咪》近期测试获全球玩家良好反馈，计划9月17日全球上线。",
+   "ok": false,
+   "reason": "内容大体支持，但引文从原句中段 simulation game 开始，漏掉“Looking at the second half of 2026, our self-developed”，未覆盖完整句；按连续摘录覆盖整句要求不成立。"
+  },
+  {
+   "text": "战略指引：《San Wang 三国志：王道天下》为新授权SLG，计划Q4推出。",
+   "ok": true,
+   "reason": "C.2 连续整句支持 San Wang 三国志：王道天下、new licensed SLG title 和 scheduled to roll out in Q4；产品名、范围、计划状态一致，未夸大答者或因果。"
+  },
+  {
+   "text": "战略指引：Bilibili World公布仙境传说3、激战：大牌英雄、三国：火凤燎原三款新作，均计划明年发布；仙境传说3已获版号。",
+   "ok": true,
+   "reason": "C.2 连续摘录覆盖 introduced three new titles at Bilibili World、三款名称、All three titles will be released next year 与 already secured its publication license；范围和产品状态一致，未夸大答者或因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "FGO、Azur Lane 等老游戏本季度持续稳定表现。",
+   "quote": "Meanwhile, our legacy titles, including FGO\nand Azur Lane, continued to deliver stable performance during the quarter."
+  }
+ ],
+ "junk": []
+}

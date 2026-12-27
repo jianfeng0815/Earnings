@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "3,976",
+   "factor": 1,
+   "src": "A10",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2026",
+   "quote": "        No. of employees (consolidated)             3,206       3,332       3,531       3,766       3,976",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 10
+  },
+  {
+   "m": "employees",
+   "period": "prior",
+   "raw": "3,766",
+   "factor": 1,
+   "src": "A10",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2025",
+   "quote": "        No. of employees (consolidated)             3,206       3,332       3,531       3,766       3,976",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 10
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "148,002",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cash and deposits",
+   "col": "As of March 31, 2026",
+   "quote": "       Cash and deposits                                                   166,783                       148,002",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "166,783",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cash and deposits",
+   "col": "As of March 31, 2025",
+   "quote": "       Cash and deposits                                                   166,783                       148,002",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "54,628",
+   "factor": 1,
+   "src": "A13",
+   "row": "Work-in-progress for game software",
+   "col": "As of March 31, 2026",
+   "quote": "        Work-in-progress for game software                                     49,209                        54,628",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "game_wip",
+   "period": "prior",
+   "raw": "49,209",
+   "factor": 1,
+   "src": "A13",
+   "row": "Work-in-progress for game software",
+   "col": "As of March 31, 2025",
+   "quote": "        Work-in-progress for game software                                     49,209                        54,628",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "9,065",
+   "factor": 1,
+   "src": "A14",
+   "row": "Deferred revenue",
+   "col": "As of March 31, 2026",
+   "quote": "       Deferred revenue                                                      20,590                          9,065",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "deferred_rev",
+   "period": "prior",
+   "raw": "20,590",
+   "factor": 1,
+   "src": "A14",
+   "row": "Deferred revenue",
+   "col": "As of March 31, 2025",
+   "quote": "       Deferred revenue                                                      20,590                          9,065",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "339,307",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total assets",
+   "col": "As of March 31, 2026",
+   "quote": "      Total assets                                                            312,982                       339,307",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "312,982",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total assets",
+   "col": "As of March 31, 2025",
+   "quote": "      Total assets                                                            312,982                       339,307",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "71,591",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total liabilities",
+   "col": "As of March 31, 2026",
+   "quote": "    Total liabilities                                                           86,678                        71,591",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "86,678",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total liabilities",
+   "col": "As of March 31, 2025",
+   "quote": "    Total liabilities                                                           86,678                        71,591",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "267,716",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total net assets",
+   "col": "As of March 31, 2026",
+   "quote": "    Total net assets                                                         226,303                       267,716",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "226,303",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total net assets",
+   "col": "As of March 31, 2025",
+   "quote": "    Total net assets                                                         226,303                       267,716",
+   "file": "2026Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  }
+ ]
+}

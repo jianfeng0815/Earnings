@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《VICTORIA 3: SPHERE OF INFLUENCE》24 June 2024；《Winds of Change for Europa 4》8 May 2024。",
+      "ok": false,
+      "reason": "日期和另一产品全称只由 A6 短行式引文给出，B.1 可见引文只是 Winds of Change for Europa 4 短语，不覆盖整句；本批连续正文只支持季度内 released，不支持 24 June 2024、8 May 2024、产品名与日期配对及新品管线/计划状态。"
+    },
+    {
+      "text": "产品数据：本季前五贡献：Age of Wonders 4、Victoria 3、Hearts of Iron 4、Stellaris、Crusader Kings 3。",
+      "ok": true,
+      "reason": "B.1 完整句逐字写明 top 5 contributors of the quarter 并列出五个具名产品，范围为 quarter，答者为 CFO 回答正文；连续摘录覆盖整句，无额外因果或数字主张。"
+    },
+    {
+      "text": "产品数据：Cities: Skylines 2收到Economy 2.0大更新，一周后补丁改善性能等问题。",
+      "ok": true,
+      "reason": "B.1 两句连续完整摘录逐字给出 Cities: Skylines 2、Economy 2.0、patch coming just the week after 与 did a lot for performance and some other issues；要点未加入不一致数字、日期或更强因果。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "本季决定取消 Life by You，相关 write-downs 为 SEK 208 million。",
+      "quote": "As you know, the big event here is that we decided to cancel Life by You. It was SEK 208 million in write-downs, which weighs heavily, obviously, on the EBIT for this quarter."
+    },
+    {
+      "code": "B.1",
+      "fact": "本季发布 the Machine Age for Stellaris 与 Eldritch Realms for Age of Wonders 4。",
+      "quote": "What did we do in the quarter? So I touched already upon Victoria 3, Sphere of Influence, but we also released the Machine Age for Stellaris, Winds of Change for Europa 4, and Eldritch Realms for Age of Wonders 4."
+    },
+    {
+      "code": "B.1",
+      "fact": "本季发布新游戏 Foundry（by Channel 3 Entertainment）。",
+      "quote": "We released a new game called Foundry by Channel 3 Entertainment."
+    },
+    {
+      "code": "B.1",
+      "fact": "本季为 Across the Obelisk 发布两个 smaller things：Nenukil, the Engineer 和 The Obsidian Uprising。",
+      "quote": "We also released two smaller things for Across the Obelisk, Nenukil, the Engineer, and The Obsidian Uprising. So we've been a busy quarter, but not super busy."
+    },
+    {
+      "code": "B.1",
+      "fact": "当前发布的 Age of Wonders 4 DLC 是首个 expansion package 的最后一个。",
+      "quote": "I think the DLC we now release for Age of Wonders 4 is the last one in the very first kind of expansion package."
+    },
+    {
+      "code": "B.1",
+      "fact": "本季 Cities: Skylines 1 和 Cities: Skylines 2 均不在单游戏 top 5；若按 franchise 合并则 well within top 5，二者 just outside top 5 且收入份额相当。",
+      "quote": "Worth mentioning, perhaps, is that we don't have neither Cities: Skylines 1 nor Cities: Skylines 2 on this top 5 list, partly because we haven't released content on them since we released Cities: Skylines 2 back in Q4, but also since we are counting each game as a separate game. If we would count franchises and add Cities: Skylines 1 and 2 together, that franchise would be well within the top 5 list. And so they are both just outside the top 5 at the moment, and they are quite even in terms of sharing the revenue. So that makes it difficult for one to break into the top five, especially when we don't release content."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《VICTORIA 3: SPHERE OF INFLUENCE》24 June 2024；《Winds of Change for Europa 4》8 May 2024。",
+      "reason": "不应以该表述进表：B.1 可见短语不覆盖整句，日期/产品全称由短行式引文拼接，且新品管线/计划状态与本批季度内 released 的连续正文不一致。"
+    }
+  ]
+}

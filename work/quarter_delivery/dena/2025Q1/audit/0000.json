@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Pokémon Trading Card Game Pocket 2024年10月30日在150个国家和地区上线。",
+   "ok": false,
+   "reason": "A6仅逐字支持产品名及2024年10月30日 newly released；150 countries and regions只见于未作为本批原文块提供的C.1引文，且C.1引文为片段、未覆盖整句，范围不能据本批块核验。"
+  },
+  {
+   "text": "分析：报告称收入和分部利润同比增加的因素之一，是Pokémon Trading Card Game Pocket表现强劲。",
+   "ok": true,
+   "reason": "A6连续摘录为完整句，factors including 与“因素之一”一致，产品名和同比增加范围逐字对应，因果强度无夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A7",
+   "fact": "漏掉 A7 对 Pokémon Trading Card Game Pocket 的本季产品级展望：公司管理该作以确保长期利润贡献，短期内预计会出现首发表现后的反作用。",
+   "quote": "In the Game Business, it is particularly difficult at present to provide a reasonable outlook, including the trends\nof Pokémon Trading Card Game Pocket, which was released in the second half of the fiscal year ended March 31,\n2025. While the said title is currently performing solidly and the Company is managing this title to ensure its\ncontribution to profits in the long term, in the short term, the Company expects that there will be a reaction from the\ninitial performance."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Pokémon Trading Card Game Pocket 2024年10月30日在150个国家和地区上线。",
+   "reason": "本批A6只支持产品及2024年10月30日上线，不支持150个国家和地区；C.1不是本批原文块且引文未覆盖整句，不应以该表述进表。"
+  }
+ ]
+}

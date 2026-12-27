@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Dead Island 2本季度上线Xbox Game Pass，自发售一年多销量超300万、玩家超700万",
+      "ok": true,
+      "reason": "A10 的连续摘录覆盖完整句，逐字支持 Dead Island 2、in the quarter、above 3 million units、over 7 million players、just over a year ago 及已发生状态。"
+    },
+    {
+      "text": "新品管线：Q1 FY 2024/25预计发行《MotoGP 24》、System Shock Remake、Ships At Sea、Gigantic: Rampage Edition",
+      "ok": true,
+      "reason": "A10 连续摘录覆盖完整句，Q1 FY 2024/25/in Q1、expected game releases 与四个产品名一致，计划状态支持且未额外声称平台范围。"
+    },
+    {
+      "text": "战略指引：Kingdom Come: Deliverance II今年晚些时候登陆PC、PlayStation、Xbox，预计为FY 2024/25关键发行之一",
+      "ok": false,
+      "reason": "A10/A11 引文第一句被截断且跨块拼接，未覆盖完整句；要点还把“in the PC/Console segment in FY 2024/25”泛化为 FY 2024/25 关键发行之一，范围不逐字支持。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A5",
+      "fact": "Star Wars: Unlimited 本季发售/上线，并支持 Tabletop Games 分部增长。",
+      "quote": "In the Tabletop Games segment, growth was supported by the launch of Star Wars: Unlimited, offset by other trading card games due to release timings."
+    },
+    {
+      "code": "A10",
+      "fact": "本季新发行收入为 SEK 692 million、同比增 27%；主要新发行收入驱动为 Star Wars: Battlefront Classic Collection、SOUTH PARK: SNOW DAY!、Tomb Raider I-III Remastered、Alone in the Dark、Deep Rock Galactic: Survivor，其他本季新发行包括 Lightyear Frontier、Outcast: A New Beginning、Expeditions: A Mudrunner Game、We are Football 2024、SpellRogue、Bears In Space。",
+      "quote": "Revenue from new releases amounted to SEK 692 million in the quarter, an increase of 27% YoY. The main revenue drivers among new releases in the quarter were Star Wars: Battlefront Classic Collection, SOUTH PARK: SNOW DAY!, Tomb Raider I-III Remastered, Alone in the Dark and Deep Rock Galactic: Survivor. Other new releases in the quarter included Lightyear Frontier, Outcast: A New Beginning, Expeditions: A Mudrunner Game, We are Football 2024, SpellRogue and Bears In Space."
+    },
+    {
+      "code": "A10",
+      "fact": "本季多款新发行产品给出相对管理层预期的业绩：Tomb Raider I-III Remastered 高于预期；Star Wars: Battlefront Classic Collection 符合预期；SOUTH PARK: SNOW DAY! 在预期内；Alone in the Dark 与 Outcast: A New Beginning 低于预期；Deep Rock Galactic: Survivor 上线且超预期；Lightyear Frontier 符合预期。",
+      "quote": "Tomb Raider I-III Remastered was positively received and performed above management expectations. Star Wars: Battlefront Classic Collection saw negative reviews from users, but performed in line with management expectations. SOUTH PARK: SNOW DAY! saw a mixed reception from critics and users but delivered within expectations. Alone in the Dark and Outcast: A New Beginning both saw a positive reception from users, but a mixed reception from critics and ultimately performed below management expectations. Deep Rock Galactic: Survivor, developed by Funday Games and published by Ghost Ship Games (Coffee Stain), launched to great reception and outperformed management expectations. Lightyear Frontier, developed and published by FRAME BREAK (Amplifier), saw a positive reception and performed well-in-line with management expectations."
+    },
+    {
+      "code": "A10",
+      "fact": "本季后目录收入 top-10 驱动产品包括 Dead Island 2、SnowRunner、Star Trek Online、Remnant II、Arizona Sunshine 2、Risk of Rain 2、Hot Wheels Unleashed 2: Turbocharged、Deep Rock Galactic、Neverwinter Online、Welcome to Bloxburg；后目录收入（含平台交易）为 SEK 1,648 million、同比 -3%。",
+      "quote": "Revenue from back catalog titles (including platform deals) amounted to SEK 1,648 million in the quarter, a decrease of -3% YoY. The top-10 back catalog revenue drivers included Dead Island 2, SnowRunner, Star Trek Online, Remnant II, Arizona Sunshine 2, Risk of Rain 2, Hot Wheels Unleashed 2: Turbocharged, Deep Rock Galactic, Neverwinter Online and Welcome to Bloxburg."
+    },
+    {
+      "code": "A10",
+      "fact": "Q1 FY 2024/25 还将全量发行 Songs of Conquest (PC only)、在 Steam 发行 Dead Island 2 并推出新 DLC (SoLA)，且 Deep Rock Galactic 第五季 ‘Drilling Deeper’ 计划在该季度发行。",
+      "quote": "Q1 FY 2024/25 is expect to be the quietest quarter of the year. New, expected game releases in Q1 include MotoGP 24, System Shock Remake (PlayStation and Xbox), Ships At Sea and Gigantic: Rampage Edition. The quarter will also see the full release of Songs of Conquest (PC only), as well as the release of Dead Island 2 on Steam alongside new DLC (SoLA). Additionally, Season 5 for Deep Rock Galactic, called ‘Drilling Deeper’ is planned for release in the quarter."
+    },
+    {
+      "code": "A11",
+      "fact": "除 Kingdom Come: Deliverance II 外，FY 2024/25 重要新发行包括 Killing Floor 3、Disney Epic Mickey: Rebrushed、Hyperlight Breaker、Gothic Remake、Titan Quest 2，另有至少三款重要未公布发行；本财年当前预计发行超过 70 个游戏项目。",
+      "quote": "Apart from Kingdom Come: Deliverance II, important new releases in FY 2024/25 include Killing Floor 3, Disney Epic Mickey: Rebrushed, Hyperlight Breaker, Gothic Remake, Titan Quest 2 alongside at least three other important, unannounced releases. In total, more than 70 game projects are currently expected to be released during the financial year."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：Kingdom Come: Deliverance II今年晚些时候登陆PC、PlayStation、Xbox，预计为FY 2024/25关键发行之一",
+      "reason": "现有引文第一句截断且跨块拼接，未覆盖完整句；要点又省略/泛化了 PC/Console segment 范围，不能按该表述逐字核验，应删除。"
+    }
+  ]
+}

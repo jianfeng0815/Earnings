@@ -1,0 +1,22 @@
+UNIT sea 2026Q2 files 4 blocks 45 chars 150096 batches 5
+READ sea 2026Q2 (1, 0, 0)
+READ sea 2026Q2 (0, 2, 2)
+READ sea 2026Q2 (2, 5, 4)
+READ sea 2026Q2 (3, 10, 10)
+READ sea 2026Q2 (4, 7, 7)
+FACTS sea 2026Q2 (0, 67, 67)
+FACTS sea 2026Q2 (1, 46, 46)
+FACTS sea 2026Q2 (2, 18, 18)
+FACTS sea 2026Q2 (3, 45, 45)
+ASSEMBLE sea 2026Q2 candidates 23 items 8
+AUDIT sea 2026Q2 (1, 0, 1)
+AUDIT sea 2026Q2 (0, 2, 0)
+AUDIT sea 2026Q2 (2, 0, 5)
+AUDIT sea 2026Q2 (4, 2, 1)
+AUDIT sea 2026Q2 (3, 4, 1)
+VERIFY sea 2026Q2 pass False errors 3 stats {'blocks': 45, 'batches': 5, 'source_chars': 150677, 'input_tokens': 91030, 'output_tokens': 330718, 'calls': 15, 'candidates': 23, 'facts': 78, 'facts_merged': 78, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 7}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 数字口径冲突: ['other_rev', 'prior'] 原文给出 [44.832, 46.475] (['A4', 'A18'])
+
+=== STDERR ===

@@ -1,0 +1,29 @@
+{
+ "slug": "square",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 31,
+  "batches": 4,
+  "source_chars": 126793,
+  "input_tokens": 85889,
+  "output_tokens": 205601,
+  "calls": 13,
+  "candidates": 31,
+  "facts": 6,
+  "facts_merged": 6,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 10,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+  "2025Q4_presentation_Square Enix_Presentation.txt",
+  "2025Q4_transcript_Square Enix_Briefing.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

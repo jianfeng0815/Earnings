@@ -1,0 +1,16 @@
+UNIT konami 2024Q2 files 2 blocks 35 chars 97781 batches 3
+READ konami 2024Q2 (1, 11, 11)
+READ konami 2024Q2 (2, 23, 22)
+READ konami 2024Q2 (0, 22, 22)
+FACTS konami 2024Q2 (0, 30, 30)
+FACTS konami 2024Q2 (1, 54, 34)
+FACTS konami 2024Q2 (2, 51, 51)
+ASSEMBLE konami 2024Q2 candidates 55 items 5
+AUDIT konami 2024Q2 (1, 1, 7)
+AUDIT konami 2024Q2 (2, 4, 11)
+AUDIT konami 2024Q2 (0, 3, 12)
+VERIFY konami 2024Q2 pass False errors 2 stats {'blocks': 35, 'batches': 3, 'source_chars': 98288, 'input_tokens': 72047, 'output_tokens': 281676, 'calls': 10, 'candidates': 55, 'facts': 58, 'facts_merged': 58, 'items': 5, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 30, 'audit_missing_rejected_by_content_rules': 8, 'read_batches_without_candidates': 3}
+  ERR raw 不在引文里: seg_adj_bp △1.0
+  ERR 要点#1: no game-business anchor
+
+=== STDERR ===

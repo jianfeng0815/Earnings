@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "501,566",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2023",
+   "col": "Total assets",
+   "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "435,492",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2022",
+   "col": "Total assets",
+   "quote": "  March 31, 2022              435,492            292,637               67.1               1,311.72",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "170,218",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total liabilities as of the end of the fiscal year ended March 31, 2023",
+   "col": "本文",
+   "quote": " the previous fiscal year to ¥170,218 million. This was attributable to increases in notes and accounts payable - trade,",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 6
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "331,347",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2023",
+   "col": "Net assets",
+   "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "292,637",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2022",
+   "col": "Net assets",
+   "quote": "  March 31, 2022              435,492            292,637               67.1               1,311.72",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "66.0",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2023",
+   "col": "Equity ratio",
+   "quote": "  March 31, 2023              501,566            331,347               66.0               1,498.75",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "67.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "March 31, 2022",
+   "col": "Equity ratio",
+   "quote": "  March 31, 2022              435,492            292,637               67.1               1,311.72",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "current_ratio",
+   "period": "current",
+   "raw": "294.1%",
+   "factor": 1,
+   "src": "A6",
+   "row": "The current ratio at the end of the fiscal year ended March 31, 2023",
+   "col": "本文",
+   "quote": " of the previous fiscal year to 294.1% due to increases in notes and accounts payable - trade, contract liabilities, and other factors.",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 6
+  }
+ ]
+}

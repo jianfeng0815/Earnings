@@ -1,0 +1,29 @@
+{
+ "slug": "capcom",
+ "quarter": "2024Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 29,
+  "batches": 3,
+  "source_chars": 89736,
+  "input_tokens": 69865,
+  "output_tokens": 281532,
+  "calls": 10,
+  "candidates": 45,
+  "facts": 74,
+  "facts_merged": 74,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 8,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 3
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q2_earnings_Capcom_Financial_Results.txt",
+  "2024Q2_presentation_Capcom_Presentation.txt",
+  "2024Q2_transcript_Capcom_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

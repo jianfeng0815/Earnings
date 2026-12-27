@@ -1,0 +1,17 @@
+UNIT bilibili 2024Q2 files 2 blocks 11 chars 78259 batches 3
+READ bilibili 2024Q2 (2, 1, 1)
+READ bilibili 2024Q2 (0, 3, 2)
+READ bilibili 2024Q2 (1, 10, 10)
+FACTS bilibili 2024Q2 (0, 59, 59)
+ASSEMBLE bilibili 2024Q2 candidates 13 items 6
+AUDIT bilibili 2024Q2 (2, 0, 0)
+AUDIT bilibili 2024Q2 (0, 1, 0)
+AUDIT bilibili 2024Q2 (1, 5, 1)
+VERIFY bilibili 2024Q2 pass False errors 5 stats {'blocks': 11, 'batches': 3, 'source_chars': 78301, 'input_tokens': 48280, 'output_tokens': 161889, 'calls': 8, 'candidates': 13, 'facts': 59, 'facts_merged': 59, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: Sanmo 8月3日上线第二赛季，第二赛季表现体现玩家持续热情和良好留存率。 (B.4)
+
+=== STDERR ===

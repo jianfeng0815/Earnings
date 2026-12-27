@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Dynasty Warriors ORIGINS》于January 17, 2025发售，并提供Digital Deluxe early access。",
+   "ok": true,
+   "reason": "C14 标题行与 Released 行连续摘录逐字给出产品名、Released on January 17, 2025 及 Digital Deluxe early access，状态明确，未引入评分或因果扩张。"
+  },
+  {
+   "text": "新品管线：《NINJA GAIDEN 2 Black》Jan.2025已发售；《NINJA GAIDEN 4》定档2025 autumn Global，含Xbox Game Pass",
+   "ok": false,
+   "reason": "C13 仅以 Pipeline/Launch 列出 Jan.2025，不能逐字证明 NINJA GAIDEN 2 Black 已发售；[D.6] 不在本批，发生状态依赖不可核验引文，按不确定判 false。"
+  },
+  {
+   "text": "产品数据：《ROMANCE OF THE THREE KINGDOMS 8 REMAKE》Oct.2024 Global发行，销量200 K Copies。",
+   "ok": true,
+   "reason": "C13 该管线条目的连续摘录给出产品名、200 K Copies、Oct.2024、Global；Launch/Region/Sales unit 字段逐字对应，无额外因果或状态扩张。"
+  },
+  {
+   "text": "产品数据：《FAIRY TAIL 2》Dec.2024 Global发行，销量120 K Copies。",
+   "ok": true,
+   "reason": "C13 该管线条目的连续摘录给出产品名、120 K Copies、Dec.2024、Global；Launch/Region/Sales unit 字段逐字对应，无额外因果或状态扩张。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C14",
+   "fact": "《Dynasty Warriors ORIGINS》demo 截至 end of Dec.24 超过 1.3 million downloads，属本季产品 KPI。",
+   "quote": "                              Fo your reference : “Dynasty Warriors 8” initial sales of 730,000 copies (released in March 2018), ”Dynasty Warriors ORIGINS” demo surpassing 1.3 million downloads(As of end of Dec.24)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Venus Vacation PRISM - DEAD OR ALIVE Xtreme -》管线定档 Early 2025，区域 Japan/Asia。",
+   "quote": "                    Venus Vacation PRISM - DEAD OR ALIVE Xtreme -                                  -\n                                                                                                                                    Early 2025       Japan/Asia         KOEI TECMO GAMES             KOEI TECMO GAMES\n                             PlayStationⓇ5/PlayStationⓇ4/Windows(DMM GAMES、Steam)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Atelier Yumia: The Alchemist of Memories & the Envisioned Land》管线定档 Mar.2025，区域 Global。",
+   "quote": "                           Atelier Yumia: The Alchemist of Memories & the Envisioned Land                 -\n                                                                                                             Mar.2025          Global           KOEI TECMO GAMES             KOEI TECMO GAMES\n                              PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Winning Post 10 2025》管线定档 Mar.2025，区域 Japan。",
+   "quote": "                    Winning Post 10 2025                                                                         -\n                                                                                                             Mar.2025        Japan          KOEI TECMO GAMES             KOEI TECMO GAMES\n                              PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Atelier Resleriana: The Red Alchemist & the White Guardian》管线定档 2025，区域 Japan。",
+   "quote": "                           Atelier Resleriana: The Red Alchemist & the White Guardian                    -\n                                                                                                             2025         Japan          KOEI TECMO GAMES             KOEI TECMO GAMES\n                               PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Windows(Steam)"
+  },
+  {
+   "code": "C13",
+   "fact": "《NINJA GAIDEN: Ragebound (IP License)》管线定档 2025 summer，区域 Global。",
+   "quote": "                   NINJA GAIDEN: Ragebound　(IP License)                                               -\n                                                                                                         2025 summer     Global           The Game Kitchen                 Dotemu                              PlayStationⓇ5/PlayStationⓇ4/Nintendo Switch™/Xbox SeriesX|S/Xbox\n                            one/Windows(Steam)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Kingdom: Hadou》上线 TBD，CBTest:Jan,2025，区域 Japan，平台 iOS/Android。",
+   "quote": "            Online     Kingdom: Hadou                                                                                 -             TBD                           Bandai Namco Entertainment                                                                                                                                     TECMO GAMES           Bandai Namco Entertainment                                                                                                               Japan           KOEI\n           mobile       iOS/Android                                                                                                 (CBTest:Jan,2025)                                                                                                                                                                          (Co-development)"
+  },
+  {
+   "code": "C13",
+   "fact": "《Unchrted Waters Densetsu (IP License)》管线 Jan.2025 在 Asia 上线，平台 iOS/Android。",
+   "quote": "                     Unchrted Waters Densetsu (IP License)                                                  -                                                                      Cayenne Entertainment                                                                                                           Jan.2025           Asia           TERAFUN GAMES                                                                                                                                                                                              Technology                              iOS/Android"
+  },
+  {
+   "code": "C13",
+   "fact": "《Three Kingdoms HEROES》管线 Jan.2025 Global，Apple Arcade。",
+   "quote": "         Other     Three Kingdoms HEROES                                                                     -\n                                                                                                                                        Jan.2025        Global          KOEI TECMO GAMES             KOEI TECMO GAMES\n                             Apple Arcade"
+  },
+  {
+   "code": "C18",
+   "fact": "本季FAQ的娱乐事业政策中，《Kingdom: Hado》被列为在线/移动板块开发新项目的具体对象；《Nobunaga's Ambition Hado》《Nobunaga's Ambition Shutsujin》《Romance of the Three Kingdoms: Hado》被列为延长生命周期并活化既有作品的对象。",
+   "quote": "                 Online    ◆Develop new projects by leveraging successful cases and expertise\n               Mobile        →”Kingdom: Hado”(※1)\n                  sector     ◆Extend the lifespan and revitalize existing titles\n                                       →”Nobunaga's Ambition Hado”,”Nobunaga's Ambition Shutsujin” ,”Romance of the Three Kingdoms: Hado”"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《NINJA GAIDEN 2 Black》Jan.2025已发售；《NINJA GAIDEN 4》定档2025 autumn Global，含Xbox Game Pass",
+   "reason": "前半《NINJA GAIDEN 2 Black》已发售状态在本批 C13 只有 Pipeline/Launch=Jan.2025，未被逐字写明 released；[D.6] 不在本批，发生状态依赖不可核验引文，整条含状态错误的合并要点应删除。"
+  }
+ ]
+}

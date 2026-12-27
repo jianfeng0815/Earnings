@@ -1,0 +1,12 @@
+UNIT gungho 2026Q1 files 2 blocks 34 chars 58267 batches 2
+READ gungho 2026Q1 (0, 4, 4)
+READ gungho 2026Q1 (1, 23, 22)
+FACTS gungho 2026Q1 (0, 51, 51)
+FACTS gungho 2026Q1 (1, 6, 6)
+ASSEMBLE gungho 2026Q1 candidates 26 items 6
+AUDIT gungho 2026Q1 (0, 3, 1)
+AUDIT gungho 2026Q1 (1, 4, 8)
+VERIFY gungho 2026Q1 pass False errors 1 stats {'blocks': 34, 'batches': 2, 'source_chars': 58759, 'input_tokens': 41603, 'output_tokens': 177621, 'calls': 7, 'candidates': 26, 'facts': 11, 'facts_merged': 11, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+  ERR 复核发现未进表的重点: 《RAGNAROK ONLINE 3》已决定由 Gravity Co., Ltd. Group 全球发行，正在准备日本服 (B18)
+
+=== STDERR ===

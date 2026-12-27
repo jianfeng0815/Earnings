@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "109,865,871",
+   "factor": 0.001,
+   "src": "A136",
+   "row": "현금및현금성자산",
+   "col": "상각후원가로 측정하는 금융자산, 범주",
+   "quote": "         현금및현금성자산         　      109,865,871        　",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 136
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "289,250,437",
+   "factor": 0.001,
+   "src": "A136",
+   "row": "현금및현금성자산",
+   "col": "상각후원가로 측정하는 금융자산, 범주",
+   "quote": "         현금및현금성자산         　      289,250,437        　",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 136
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "130,250,521",
+   "factor": 0.001,
+   "src": "A141",
+   "row": "매출채권",
+   "col": "장부금액 합계",
+   "quote": "매출채권                       130,250,521          　          130,250,521",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 141
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "102,306,131",
+   "factor": 0.001,
+   "src": "A141",
+   "row": "매출채권",
+   "col": "장부금액 합계",
+   "quote": "매출채권                       102,306,131          　          102,306,131",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 141
+  },
+  {
+   "m": "debt_ratio",
+   "period": "current",
+   "raw": "0.1762",
+   "factor": 100,
+   "src": "A131",
+   "row": "부채비율",
+   "col": "공시금액",
+   "quote": "부채비율                                                                      0.1762",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 131
+  },
+  {
+   "m": "debt_ratio",
+   "period": "prior",
+   "raw": "0.0516",
+   "factor": 100,
+   "src": "A131",
+   "row": "부채비율",
+   "col": "공시금액",
+   "quote": "부채비율                                                                      0.0516",
+   "file": "2025Q4_earnings_Shift_Up_DART_사업보고서_2025.12.txt",
+   "page": 131
+  }
+ ]
+}

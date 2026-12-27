@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：DE排期：PAWAFURU PUROYAKYU 2024-2025 Jul '24；CYGNI: All Guns Blazing Aug '24。",
+   "ok": true,
+   "reason": "B11 的 Pipeline 表连续列出两款 DE 标题及 Jul '24、Aug '24；所给引文均为该块连续字段，产品名、日期和排期状态一致。"
+  },
+  {
+   "text": "新品管线：DE排期：Professional Baseball Spirits 2024-2025 Sep '24；SILENT HILL 2全球同步 Oct '24。",
+   "ok": true,
+   "reason": "B11 支持 Professional Baseball Spirits 2024-2025 Sep '24、SILENT HILL 2 Global Oct '24/DE；A4 引文含 worldwide simultaneously，全球同步与计划状态一致。"
+  },
+  {
+   "text": "产品数据：Minecraft累计销量超3亿份；MINECRAFT DUNGEONS ARCADE Sep '24将启动运营。",
+   "ok": true,
+   "reason": "A10 引文含 Minecraft sold more than 300 million units in total 与 will launch operations for MINECRAFT DUNGEONS ARCADE；B12 连续字段给 Sep '24，数字和将启动状态一致。"
+  },
+  {
+   "text": "产品数据：eFootball™2024追加功能和游戏内活动驱动强表现，可在consoles、PC、mobile platforms游玩。",
+   "ok": true,
+   "reason": "B7 逐字为 Strong performance ... driven by additional features and in-game events；A5 回答正文支持 implemented additional functionality/in-game events 及 consoles, PC, and mobile platforms，因果强度和范围一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B11",
+   "fact": "ORE'N 在 Apr '24 于 Japan、Browser、DE 分部列示为已发布/管线标题。",
+   "quote": "          ORE'N                                             Browser          Japan        Apr '24       DE"
+  },
+  {
+   "code": "B11",
+   "fact": "The Perfect Island for Grinding 在 Jun '24 于 Japan、Mobile Browser、DE 分部列示为已发布/管线标题。",
+   "quote": "           The Perfect Island for Grinding                        Mobile Browser       Japan        Jun '24       DE"
+  },
+  {
+   "code": "B7",
+   "fact": "Yu-Gi-Oh! cards 25th anniversary project 本季继续销售并包括海外市场。",
+   "quote": "Continued sales of the Yu-Gi-Oh! cards 25th anniversary project including overseas markets"
+  },
+  {
+   "code": "B8",
+   "fact": "Momotaro Dentetsu -Medal game mo teiban!- 本季重复销售持续贡献，维持强劲表现。",
+   "quote": "Continued contribution from repeat sales of Momotaro Dentetsu -Medal game mo teiban!-, sustaining strong performance"
+  },
+  {
+   "code": "B8",
+   "fact": "新作 PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES! 宣布 July launch，融合棒球和奖牌游戏。",
+   "quote": "Announced the July launch of a new title, PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES!, merging enjoyment of\n           baseball and medal games"
+  },
+  {
+   "code": "B12",
+   "fact": "PUKURE 在 Jul '24 于 Japan 作为 Arcade Machine (Prize Game)/AM 管线列示。",
+   "quote": "                                                     Arcade Machine\n        PUKURE                                                     Japan         Jul '24     AM\n                                                                  (Prize Game)"
+  },
+  {
+   "code": "B8",
+   "fact": "Pachislot Kyokara Ore Wa!! Pachislot Hen 宣布 September release，基于漫画 Kyokara Ore Wa!!。",
+   "quote": "Announced the September release of Pachislot Kyokara Ore Wa!! Pachislot Hen, based on a popular comic, Kyokara Ore Wa!!"
+  },
+  {
+   "code": "B12",
+   "fact": "Kyokara Ore Wa!! Pachislot Hen 在 Oct '24 于 Japan 作为 Pachislot Machine/AM 管线列示。",
+   "quote": "          Kyokara Ore Wa!! Pachislot Hen                 Pachislot Machine     Japan       Oct '24     AM"
+  },
+  {
+   "code": "B9",
+   "fact": "new series Charms Full Link™ 本季 Released and recorded strong performance，灵感来自 All Aboard™series。",
+   "quote": "Released and recorded strong performance of new series Charms Full Link™, inspired by the acclaimed All Aboard™series"
+  },
+  {
+   "code": "B12",
+   "fact": "Charms Full Link™ 在 Jun '24 于 North America 作为 Gaming Content/GS 管线列示。",
+   "quote": "                                                             North\n          Charms Full Link™                         Gaming Content                  Jun '24      GS\n                                                                        America"
+  },
+  {
+   "code": "B9",
+   "fact": "SYNKROS 本季安装于 Ocean Casino Resort、JACK Cleveland Casino、JACK Thistledown Racino 等大型赌场设施。",
+   "quote": "Installed SYNKROS at large casino facilities i.e., Ocean Casino Resort in New Jersey, JACK Cleveland Casino and JACK\n          Thistledown Racino in Ohio"
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "220,445",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2024",
+   "col": "Total assets",
+   "quote": "As of December 31, 2024             220,445             175,545                  78.5"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "166,108",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total current assets",
+   "col": "3Q of FY2025 (As of December 31, 2024)",
+   "quote": "Total current assets                                            154,236                  166,108"
+  },
+  {
+   "m": "noncurrent_assets",
+   "period": "current",
+   "raw": "54,337",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total non-current assets",
+   "col": "3Q of FY2025 (As of December 31, 2024)",
+   "quote": "Total non-current assets                                          53,105                   54,337"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "31,949",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total current liabilities",
+   "col": "3Q of FY2025 (As of December 31, 2024)",
+   "quote": "Total current liabilities                                            22,992                   31,949"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "12,950",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total non-current liabilities",
+   "col": "3Q of FY2025 (As of December 31, 2024)",
+   "quote": "Total non-current liabilities                                          8,619                   12,950"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "175,545",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2024",
+   "col": "Net assets",
+   "quote": "As of December 31, 2024             220,445             175,545                  78.5"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "173,015",
+   "factor": 1,
+   "src": "A1",
+   "row": "Equity",
+   "col": "As of December 31, 2024",
+   "quote": "(Reference)   Equity: As of December 31, 2024: ¥173,015 million"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "78.5",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2024",
+   "col": "Equity ratio",
+   "quote": "As of December 31, 2024             220,445             175,545                  78.5"
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "102,834",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cash and cash equivalents",
+   "col": "3Q of FY2025 (Apr. 1, 2024 to Dec. 31, 2024)",
+   "quote": "Cash and cash equivalents                                         100,290                        102,834"
+  },
+  {
+   "m": "cash_eq",
+   "period": "prior",
+   "raw": "100,290",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cash and cash equivalents",
+   "col": "3Q of FY2024 (Apr. 1, 2023 to Dec. 31, 2023)",
+   "quote": "Cash and cash equivalents                                         100,290                        102,834"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "73,730,850",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "December 31, 2024",
+   "quote": "December 31, 2024: 73,730,850 shares"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "5,716,979",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of treasury shares at the end of the period",
+   "col": "December 31, 2024",
+   "quote": "December 31, 2024: 5,716,979 shares"
+  }
+ ]
+}

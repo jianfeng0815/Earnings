@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Sanmo前五个赛季DAU稳定；计划2月22日进入第六赛季。",
+   "ok": true,
+   "reason": "C.2引文为该块连续三句完整摘录；逐字支持Sanmo、DAUs remain stable across the first five game seasons、will enter into its sixth game season on February 22，计划状态和日期一致，未额外加因果。"
+  },
+  {
+   "text": "分析：Sanmo前五季DAU稳定源于高品质玩法与商业化平衡；S6改进基于玩家反馈。",
+   "ok": false,
+   "reason": "属于分析归纳而非产品事实；C.2的through our focus...while carefully balancing被写成“源于”，因果强度被强化；C.6只是引文，未给出该块答者/上下文，无法核验答者与该块连续摘录，故不确定判false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.6",
+   "fact": "Sanmo S6 将加入新地图、新战术、新皮肤，并引入天气系统变化以增加游戏趣味。",
+   "quote": "For example, we will have a new map, new tactics, and new skin in S6. It will also introduce a change in the weather system to increase the fun of the game."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Sanmo前五季DAU稳定源于高品质玩法与商业化平衡；S6改进基于玩家反馈。",
+   "reason": "应删除：这是基于已选事实改写出的因果/分析项，不是可直接入表的本季产品级事实；“源于”强化C.2的through/while，C.6缺少答者与原文块上下文，具体S6更新应另列事实。"
+  }
+ ]
+}

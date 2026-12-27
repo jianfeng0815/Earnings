@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问未来业绩展望；答《Seven Deadly Sins: Origin》《MONGIL STARDIVE》由Q4延至明年，增长将靠现有游戏全球扩张",
+   "ok": false,
+   "reason": "B.3有Do Gi-Wook答复、产品、Q4到明年及because of现有标题全球扩张逐字依据，事实不是禁入项；但第2、3条basis是同一长句的截断片段，未覆盖整句且省略主句，增长将靠的因果支撑不完整。"
+  },
+  {
+   "text": "业绩会问答：问Q4收入是否低于Q3；答预计Q4更高，《Seven Knights Re:Birth》9月全球扩张，《RF Online Next》Q4将有重大贡献",
+   "ok": false,
+   "reason": "Do Gi-Wook的B.3回答正文逐字支持higher revenue in Q4 versus Q3、9月全球扩张和RF Online Next Q4重大贡献；但三条basis均为同一完整回答句的片段，未覆盖整句，第三条还省略we also have，不满足严格引文核验。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.3/B.4",
+   "fact": "《The Seven Deadly Sins: Origin》《MONGIL STARDIVE》本季问答中明确预计2026年Q1上线（定档，不只是泛称明年）",
+   "quote": "I would also like to add that as we look to 2026, we are going to be launching The Seven Deadly Sins: Origin as well as MONGIL STARDIVE in Q1, which is going to help us to have significant growth in the top line in the first half of 2026."
+  },
+  {
+   "code": "B.3",
+   "fact": "《RF 온라인》与《레이브 투》Q4将追加全球扩张（CFO答复中的产品级变化）",
+   "quote": "좀 더 구체적으로 말씀드리면 세븐나이트 리버스가 9월 말 기준으로 글로벌 확장을 했고 RF 온라인과 레이브 투가 4분기에 추가로 글로벌 확장이 되어지면서 4분기에는 3분기 대비 큰 폭의 성장이 있을 걸로 기대하고 있습니다."
+  },
+  {
+   "code": "B.3",
+   "fact": "《Solo Leveling: Arise》Q4将有更新（本季问答中列为Q4新增事项）",
+   "quote": "If we look at what is going to be released for Q4, I can say that the global expansion of the Seven Knights Re:Birth is scheduled for November 25th, and then you also have the updates for the Solo Leveling: Arise that we can expect for the fourth quarter."
+  }
+ ],
+ "junk": []
+}

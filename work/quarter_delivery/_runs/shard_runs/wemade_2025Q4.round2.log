@@ -1,0 +1,8 @@
+UNIT wemade 2025Q4 files 1 blocks 444 chars 1332399 batches 41
+VERIFY wemade 2025Q4 pass False errors 4 stats {'blocks': 444, 'batches': 41, 'source_chars': 1339299, 'input_tokens': 1346504, 'output_tokens': 1191641, 'calls': 124, 'candidates': 159, 'facts': 54, 'facts_merged': 54, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 97}
+  ERR 数字口径冲突: ['assoc', 'current'] 原文给出 [69865.944, 69865.945] (['A44', 'A95'])
+  ERR 数字口径冲突: ['intang_impair', 'current'] 原文给出 [22943.942, 23094.121] (['A104', 'A215'])
+  ERR 数字口径冲突: ['intang_impair', 'prior'] 原文给出 [26905.381, 31770.589] (['A104', 'A217'])
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [25679.607, 25679.608] (['A183', 'A217'])
+
+=== STDERR ===

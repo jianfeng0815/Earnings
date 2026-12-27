@@ -1,0 +1,72 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Rise of the Ronin》24.3.22上线PS5，Global，由Sony Interactive Entertainment发行。",
+   "ok": true,
+   "reason": "C.6 表格同一产品行逐字给出 24.3.22、PlayStation Ⓡ5、Published by / Sony Interactive / Entertainment、Available now、Global；已上线状态与发行方一致，basis 为表格行连续字段摘录，无答者或因果强度问题。"
+  },
+  {
+   "text": "产品数据：《Rise of the Ronin》发售10天后销量开局超过《Nioh》系列，但未达计划。",
+   "ok": true,
+   "reason": "C.7 连续让步句支持 number of units sold did not reach the plan、as of the end of March, 10 days after its release、surpassed the start of “Nioh” series；本批 C.6/C.7 也支持发售状态，未写第三方评分或增强因果。"
+  },
+  {
+   "text": "产品数据：《Wo Long: Fallen Dynasty Complete Edition》over 5M players*，初上线累计含Xbox Game Pass。",
+   "ok": true,
+   "reason": "C.6 表格行与脚注逐字支持 over 5M players* 及从 \"Wo Long: Fallen Dynasty\" 最初上线起累计、包括 Xbox Game Pass；脚注引文连续覆盖整句，无数字或范围偏差。"
+  },
+  {
+   "text": "产品数据：《Fate/Samurai Remnant》23.9.29发行，销量410K，Global。",
+   "ok": true,
+   "reason": "C.6 表格该行逐字给出 Fate/Samurai Remnant、23.9.29、410K、Global；Launch date/Sales Units 对应发行与销量，无计划状态或因果夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.6",
+   "fact": "《Atelier Marie Remake: The Alchemist of Salburg》23.7.13上线，销量120K，平台 PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam，范围 Global。",
+   "quote": "        Console    Atelier Marie Remake: The Alchemist of Salburg                                             120K\n                                                                                                       23.7.13                 -\n                        PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam                                                                                          Global"
+  },
+  {
+   "code": "C.6",
+   "fact": "《NOBUNAGA’S AMBITION: AWAKENING》23.7.20上线，销量180K，平台 PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam，范围 Global。",
+   "quote": "           NOBUNAGA’S AMBITION: AWAKENING                                                    180K\n                                                                                                       23.7.20                 -\n                        PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam                                                                                          Global"
+  },
+  {
+   "code": "C.6",
+   "fact": "《Wo Long: Fallen Dynasty Complete Edition》24.2.7上线，平台 PlayStation Ⓡ5/ PlayStation Ⓡ4/Xbox Series X|S/Xbox One/Steam/Windows，范围 Global，且为 Digital Only。",
+   "quote": "         Wo Long: Fallen Dynasty Complete Edition                                                 over 5M players*\n                        PlayStation Ⓡ5/ PlayStation Ⓡ4/Xbox Series X|S/Xbox One/Steam/Windows                          24.2.7                  -                                                                                                                                                            Global                           Digital Only"
+  },
+  {
+   "code": "C.6",
+   "fact": "《Winning Post 10 2024》24.3.28上线，销量60 K，平台 PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam，范围 Japan。",
+   "quote": "             Winning Post 10 2024                                                                   60 K\n                                                                                                       24.3.28                 -\n                        PlayStation Ⓡ5/PlayStation Ⓡ4/Nintendo Switch™/Steam                                                                                    Japan"
+  },
+  {
+   "code": "C.6",
+   "fact": "《Nobunaga's Ambition: Shutsujin》23.8.31上线，平台 iOS/Android，范围 Japan，状态 Available now。",
+   "quote": "             Nobunaga's Ambition: Shutsujin                                                                Available now\n                                                                                                       23.8.31                 -\n                      iOS/Android                                                                                                                     Japan"
+  },
+  {
+   "code": "C.6",
+   "fact": "《Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator》23.9.23上线，平台 iOS/Android/Steam，与 Akatsuki Games 共同开发，范围 Global，状态 Available now。",
+   "quote": "                   Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator                       Co-develop          Available now                                                                                                       23.9.23\n                     iOS/Android/Steam                                                                                             with Akatsuki Games               Global"
+  },
+  {
+   "code": "C.7",
+   "fact": "《Rise of the Ronin》为公司首款 AAA-class open world action RPG，玩家可自由探索 Edo、Yokohama、Kyoto 三座城市。",
+   "quote": " ・\"Rise of the Ronin\" was released in March. This is our first AAA-class open\n world action RPG. Players freely explore the three cities of Edo, Yokohama,\nand Kyoto while surviving the turbulent end of the Edo period as a nameless\n \"ronin,\" wandering warrior."
+  },
+  {
+   "code": "C.7",
+   "fact": "《NOBUNAGA’S AMBITION: Shutsujin》是公司尝试新品类的 walk-game，也是首个使用 GPS 的作品，已实现稳定运营和良好盈利；因与历史遗迹及地方活动亲和性高而推进联动，并发挥 IP/品牌入口作用。",
+   "quote": "   ◆Walk-game “NOBUNAGA’S AMBITION: Shutsujin” is try into new genre for our company\n   ◆Although our first title to utilize GPS, achieved stable operation and good profitability\n  ◆Due to Title’s high affinity with historical sites and local events, proactively promoted tie-ins\n        That led the title function as an entry point for both the IP and brand"
+  },
+  {
+   "code": "C.7",
+   "fact": "《NOBUNAGA'S AMBITION: Hadou》本季表现良好，取得较高月销售额。",
+   "quote": " Major existing titles had stable performance. In particular, \"NOBUNAGA'S\nAMBITION: Hadou\" performed well, achieving the high monthly sales."
+  }
+ ],
+ "junk": []
+}

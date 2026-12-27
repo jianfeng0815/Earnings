@@ -1,0 +1,66 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Cyberpunk 2077: Ultimate Edition截至6月约70%销量来自实体版；当前季度仍以实体销量为主并有追加库存订单。",
+   "ok": true,
+   "reason": "关键数据句与当前季度句在D.1连续完整支持；约70%、As of June、实体主导及additional stock orders均一致。"
+  },
+  {
+   "text": "业绩会问答：问Hadar年底或2026年前是否作决定；答仍非游戏开发项目，是IP概念，做故事背景和玩法原型。",
+   "ok": false,
+   "reason": "引文在 to make a video game 处截断，未覆盖完整答句；且「2026年前」与原问 by the end of this year or 2026 不一致。"
+  },
+  {
+   "text": "业绩会问答：问Cyberpunk 2077在Switch platform的销量；答不披露该信息。",
+   "ok": false,
+   "reason": "问答仅拒绝披露销量信息，未提供本季产品KPI、上线/更新或具体游戏业务说明，不应进表。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "6月3日在 State of Unreal 2025 展示与 Epic Games 合作开发的 The Witcher 4 技术 demo；该 demo 在标准 PlayStation 5 上以 60 fps 运行，并展示 Unreal Engine 5 能力。",
+   "quote": "June 3 marked a milestone for CD PROJEKT RED. At State of Unreal 2025 we presented\na technical demo of The Witcher 4, developed in partnership with Epic Games. The demo\nhighlighted how our teams are pushing the boundaries of open-world game technology and\nenhancing Unreal Engine for the next generation of open-world games.\n\nThe demo ran at 60 frames per second on a standard PlayStation 5 console, showcasing the\ncapabilities of Unreal Engine 5 and the tools our respective teams are developing to create\nlarge, immersive open worlds."
+  },
+  {
+   "code": "D.1",
+   "fact": "Cyberpunk 2077: Ultimate Edition 在 The Witcher 4 技术 demo 后两天作为 Nintendo Switch 2 首发作品上线；这是公司游戏首次成为新平台首发作品，并提供新的独占玩法。",
+   "quote": "Just two days after The Witcher 4 tech demo presentation, Cyberpunk 2077: Ultimate Edition\nhad its premiere as one of the launch titles for the debuting Nintendo Switch 2 console. This\nevent was another important milestone for us, marking the very first time one of our games\nwould be a launch title on a new platform. Our developers truly made the most of the console's\nfeatures, offering new, exclusive ways to play Cyberpunk 2077."
+  },
+  {
+   "code": "D.1",
+   "fact": "Cyberpunk 2077: Ultimate Edition 的本体与扩展完整收录在 64GB 卡带中，提供 plug and play 体验。",
+   "quote": "We believe that, thanks to its high quality and Switch 2 exclusive enhancements,\nCyberpunk 2077: Ultimate Edition is well positioned to benefit from the console’s growing user\nbase.\nAs of June, the vast majority of sales — around 70% — came from physical copies sold. This\nreflects the strength of our offering. The entire game, along with its expansion, is fully contained\non a 64GB cartridge, providing a plug and play experience which players find particularly\nattractive."
+  },
+  {
+   "code": "D.1",
+   "fact": "7月17日，Cyberpunk 2077: Ultimate Edition 在搭载 Apple Silicon 处理器的多款 Mac 电脑上可用。",
+   "quote": "Shortly after the release on Nintendo Switch 2, Cyberpunk 2077: Ultimate Edition appeared on\nanother new platform. On July 17, the game became available on a wide range of Mac\ncomputers equipped with Apple Silicon processors."
+  },
+  {
+   "code": "D.1",
+   "fact": "Q3初，Cyberpunk 2077 纳入 PlayStation Plus Extra/Premium，订阅者可获本体及此前全部更新，并可购买 Phantom Liberty 扩展。",
+   "quote": "The beginning of Q3 saw Cyberpunk 2077 included in PlayStation Plus for Extra and Premium\nservice members. This gives us an opportunity to reach a broad group of PlayStation players.\nSubscribers gain access to the base game along with all previously released updates. If, after\nplaying the base game, they wish to expand their adventures in Night City, they have the option\nto purchase the Phantom Liberty expansion."
+  },
+  {
+   "code": "D.1",
+   "fact": "上月在洛杉矶 Anime Expo 宣布与 Studio TRIGGER 再合作制作设定于 Cyberpunk 2077 世界的新独立动画剧集；Cyberpunk: Edgerunners 2 将独家上线 Netflix。",
+   "quote": "Last month, at the Anime Expo convention in Los Angeles, we were thrilled to announce that\nwe were once again teaming up with Studio TRIGGER to create a new standalone anime series\nset in the world of Cyberpunk 2077. Cyberpunk: Edgerunners 2 is coming exclusively to Netflix,\nfollowing in the footsteps of the original, critically acclaimed series."
+  },
+  {
+   "code": "D.1",
+   "fact": "过去三个月开发者总数增长10%至近800人；The Witcher 4 团队增至440余人，Cyberpunk 2 项目在Q2进入预制作并新增20名成员。",
+   "quote": "Our recruitment efforts have significantly sped up over the last\nthree months, and, as a result, the total number of talented developers working across our\nprojects has grown by 10%, reaching almost 800 people.\n\nThis growth was primarily driven by our two largest development teams. The Witcher 4 team\ngrew to over 440 developers, while the Cyberpunk 2 project, which transitioned into pre-\nproduction recently in Q2, added 20 new team members."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Hadar年底或2026年前是否作决定；答仍非游戏开发项目，是IP概念，做故事背景和玩法原型。",
+   "reason": "日期范围与引文不一致且basis引文截断未覆盖完整答句；按现表述不应进表。"
+  },
+  {
+   "text": "业绩会问答：问Cyberpunk 2077在Switch platform的销量；答不披露该信息。",
+   "reason": "只说明不披露该信息，没有具名产品的日期/数字/事件或具体业务说明，属披露边界答复，不该作为本季游戏事实进表。"
+  }
+ ]
+}

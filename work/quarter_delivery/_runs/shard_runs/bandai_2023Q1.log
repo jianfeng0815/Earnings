@@ -1,0 +1,23 @@
+UNIT bandai 2023Q1 files 3 blocks 53 chars 155678 batches 5
+READ bandai 2023Q1 (1, 0, 0)
+READ bandai 2023Q1 (2, 0, 0)
+READ bandai 2023Q1 (3, 0, 0)
+READ bandai 2023Q1 (0, 3, 3)
+READ bandai 2023Q1 (4, 2, 2)
+FACTS bandai 2023Q1 (1, 18, 18)
+FACTS bandai 2023Q1 (0, 9, 9)
+FACTS bandai 2023Q1 (2, 1, 1)
+FACTS bandai 2023Q1 (4, 0, 0)
+FACTS bandai 2023Q1 (3, 2, 2)
+ASSEMBLE bandai 2023Q1 candidates 5 items 5
+AUDIT bandai 2023Q1 (2, 0, 0)
+AUDIT bandai 2023Q1 (1, 0, 0)
+AUDIT bandai 2023Q1 (0, 4, 0)
+AUDIT bandai 2023Q1 (3, 0, 9)
+AUDIT bandai 2023Q1 (4, 1, 1)
+VERIFY bandai 2023Q1 pass False errors 3 stats {'blocks': 53, 'batches': 5, 'source_chars': 156454, 'input_tokens': 112661, 'output_tokens': 184136, 'calls': 16, 'candidates': 5, 'facts': 22, 'facts_merged': 22, 'items': 5, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 11}
+  ERR 要点#5: non-game / empty-talk wording: 协同
+  ERR 复核发现未进表的重点: Super Sentai：集团wide IP 销售 FY2023.3 全年结果 6.5 billion yen，FY20 (B2)
+  ERR 复核发现未进表的重点: Pretty Cure：集团wide IP 销售 FY2023.3 全年结果 5.6 billion yen，FY202 (B2)
+
+=== STDERR ===

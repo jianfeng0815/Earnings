@@ -1,0 +1,29 @@
+{
+ "slug": "konami",
+ "quarter": "2026Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 118,
+  "batches": 12,
+  "source_chars": 365347,
+  "input_tokens": 251155,
+  "output_tokens": 379023,
+  "calls": 37,
+  "candidates": 102,
+  "facts": 6,
+  "facts_merged": 6,
+  "items": 5,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 51,
+  "audit_missing_rejected_by_content_rules": 16,
+  "read_batches_without_candidates": 26
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q1_earnings_Konami_Earnings_Release.txt",
+  "2026Q1_earnings_Konami_Financial.txt",
+  "2026Q1_earnings_Konami_Financial_Results.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

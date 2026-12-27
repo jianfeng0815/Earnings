@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：问新作上线节奏与预期；答Battle Crush将于6月全球上线，从Battle Crush起一年六个月约10款",
+      "ok": true,
+      "reason": "引文均为B.2连续完整句；Battle Crush、June、one year and six months、about 10 titles及will be releasing/global launch均逐字对应，无额外因果。"
+    },
+    {
+      "text": "业绩会问答：问Blade & Soul 2中国预期；答4月9日预约最多100万用户，5月9日首轮CBT，修订商业化、移除自动狩猎、测新build",
+      "ok": true,
+      "reason": "B.2完整连续句覆盖回答正文；April 9th、China、up to one million users、May 9th、started CBT、revising/removed/testing逐字支持，问句也在块内支持中国预期。"
+    },
+    {
+      "text": "新品管线：今年将有三款：Battle Crush、Blade & Soul S与legacy IP新游；2025年将发Project G、Aion 2、LLL",
+      "ok": true,
+      "reason": "B.2引文均连续完整；three titles、产品名、for this year、2025、will be releasing、megahits include逐字支持，计划状态和范围未夸大。"
+    },
+    {
+      "text": "战略指引：推进TL、Blade & Soul 2、Lineage 2M区域扩张",
+      "ok": true,
+      "reason": "B.2为完整连续句；TL、Blade & Soul 2、Lineage 2M与going to move forward with regional expansion逐字支持，属有具体对象的产品区域扩张计划。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.3",
+      "fact": "Lineage 2M：本季问答称正与东南亚知名公司合作推进该区域扩张",
+      "quote": "As Mr. Park mentioned, we are also working with a renowned company in Southeast Asia for the expansion of Lineage 2M in the region."
+    },
+    {
+      "code": "B.4",
+      "fact": "Battle Crush与TL：本季问答称Battle Crush也将开发并在主机发行，TL将跟进",
+      "quote": "For instance, Battle Crush will also be developed on console and released. TL will follow suit."
+    },
+    {
+      "code": "B.4",
+      "fact": "TL：本季问答称其全球用户CBT和技术测试结果未出现韩国市场那种典型NC游戏偏见性批评",
+      "quote": "A little more about TL. In Korea, many users criticized TL for being the typical NC game. However, when you look at the results of the CBT and the technical test on TL across global users, there were no criticisms based on those typical biases that we see in Korea."
+    }
+  ],
+  "junk": []
+}

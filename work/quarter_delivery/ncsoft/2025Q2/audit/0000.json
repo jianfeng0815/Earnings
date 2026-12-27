@@ -1,0 +1,81 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Lineage 2M 在 SEA 成功上线，主要带动 Asia sales 环比增23%、同比增21%至 KRW 69.1 billion",
+   "ok": true,
+   "reason": "A6 引文为连续完整句，逐字支持 Lineage 2M、SEA 成功上线及 mainly driven by 与 23%/21%/KRW 69.1 billion。"
+  },
+  {
+   "text": "产品数据：Lineage W 销售额较上一季度下降10%，进入下行稳定期",
+   "ok": true,
+   "reason": "B.1 引文为完整句，逐字支持 Lineage W 销售额环比下降10%及进入 downward stabilization。"
+  },
+  {
+   "text": "新品管线：Aion 2 计划 Q4 在 Korea 和 Taiwan 上线",
+   "ok": false,
+   "reason": "basis 从完整句中截取 as our flagship MMORPG 到 in Q4，既无完整句首也截掉后半句，未覆盖整句；不确定按 false。"
+  },
+  {
+   "text": "新品管线：2026 年计划自 Aion 2 Q4 上线起按季度发行七款新作：Breakers、Time Takers、LLL、四款 spinoff games",
+   "ok": true,
+   "reason": "B.1 完整句逐字支持 2026、Aion 2's launch in Q4、seven new titles、Breakers、Time Takers、LLL、four spinoff games 及 quarter by quarter。"
+  },
+  {
+   "text": "战略指引：2026 年计划在中国发行 Lineage M 和 Lineage 2M，在 Southeast Asia 发行 Lineage W",
+   "ok": true,
+   "reason": "B.1 完整句逐字支持 2026、China、Southeast Asia 及 Lineage M、Lineage 2M、Lineage W 的 release 计划状态。"
+  },
+  {
+   "text": "业绩会问答：问含 TT 的主要作品档期变化；答 Breakers 到明年一季度，LLL 和 Time Takers 到明年三季度",
+   "ok": false,
+   "reason": "basis 结尾截断 BM Park 回答句，Time Takers 后还有变更原因和否认开发延迟；且未含 CFO 对 LLL 明年年中、最晚三季度的补充，未完整覆盖整句和状态。"
+  },
+  {
+   "text": "业绩会问答：问档期变化；答 GTA 6 档期或影响安排，两款未公开新作年底测试、明年公开，或依测试结果取消两款",
+   "ok": true,
+   "reason": "B.2 连续摘录含 BM Park 回答正文，所引答案句为完整句；Depending on、could be、test rounds、reveal next year、could be canceled depending on testing results 均逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "Q2 PC online game sales 达 KRW 91.7 billion、环比增10%、同比增6%，由 Lineage 2、Aion、Blade and Soul 的强势表现带动。",
+   "quote": "[Foreign language] PC online game sales were KRW 91.7 billion, up 10% QoQ and 6% YoY by strong performances of Lineage 2, Aion, and Blade and Soul."
+  },
+  {
+   "code": "B.1",
+   "fact": "Q2 Royalty sales 降至 KRW 42.3 billion、环比降6%，原因包括 Throne and Liberty 全球上线拉动效应减弱及 Lineage M royalty sales 下滑。",
+   "quote": "[Foreign language] Royalty sales fell 6% QoQ to KRW 42.3 billion as the boost from Throne and Liberty's global release tapered off and Lineage M's royalty sales declined [Foreign language] in Q2."
+  },
+  {
+   "code": "B.1",
+   "fact": "Q2 业绩会说明 PC Blade and Soul、Neo、Aion Classic 随着全球活动爬坡表现稳健。",
+   "quote": "[Foreign language] Through our Q2 earnings, we were able to reaffirm the strength of our legacy IPs. Lineage 2M expanded its service into Southeast Asia and delivered remarkable growth, while PC Blade and Soul, Neo, and Aion Classic have also been posting solid performances as they ramp up their global activities."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答中 CFO Won-Jun Hong 补充 LLL 将于明年年中发行，最晚第三季度。",
+   "quote": "### Won-Jun Hong (CFO, NCSOFT)\n\n[Foreign language] More specifically for LLL, it will be released in the mid next year. By latest it will be the third quarter."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答中 BM Park 表示 Project Tecton/Tecton 已被放弃，原因是提升玩法质量和评估标准提高，核心团队将利用 RTS 经验开发新游戏而非继续 Tecton。",
+   "quote": "### Junhyun Kim (Equity Research Analyst, HSBC)\n\n[Foreign language] Thank you for the opportunity. I have two questions. First, I saw the news report mentioning that Project Tecton has been dropped and I was wondering if it was due to the publishing matters or is there any other reasons that you made the decision? Was it related to profit or other factors? Also, are you still going to release the spinoff that was supposed to be released in the fourth quarter this year? Secondly, you have transitioned towards the multi-studio system and I believe that this will lead to a faster development of new IPs and I was wondering when we would be able to see the tangible outcome impacting the development cycle getting much shorter for the new titles.\n\n### BM Park (Co-CEO, NCSOFT)\n\n[Foreign language] Regarding your question about Tecton, we have made that decision because we wanted to improve the gameplay quality and our bar to evaluate the gameplay quality has been raised. We thought that maybe with the core game members, based on their know-how that was accumulated for the RTS genre, it would be more effective to create a new game instead of continuing to develop Tecton. This is also the outcome of our data-driven gameplay review approach."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答中 BM Park 说明 Aion 2 更偏 PvE 和 dungeon content、不同于 PvP-focused Lineage-like game；8 月 livestream 提到 battle pass、customization、skins 为优先，且可能含 P2W 内容；9 月另一直播将讲高层次 monetization scheme。",
+   "quote": "### BM Park (Co-CEO, NCSOFT)\n\n[Foreign language] I believe that your question entails a lot of different aspects. Regarding Aion 2, there will be another live stream held in September and at this opportunity we are going to talk about high level information of our monetization scheme. When we are discussing more details regarding the launch timing we will be able to share more information over this aspect. I want to emphasize today that Aion 2 is more focused on PvE and dungeon content and that is different from the PvP focused Lineage-like game. We are fully aware that many users are concerned about our business model. I want to reiterate that there will be no, and in August in our livestream in August we mentioned about the battle pass, customization, and skins and these will be our priorities. Although there could be some elements of P2W content and monetization scheme involved in Aion 2."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Aion 2 计划 Q4 在 Korea 和 Taiwan 上线",
+   "reason": "引文只是完整句中的片段，未覆盖整句；当前要点不能按该 basis 进表，应改用完整句重做。"
+  },
+  {
+   "text": "业绩会问答：问含 TT 的主要作品档期变化；答 Breakers 到明年一季度，LLL 和 Time Takers 到明年三季度",
+   "reason": "BM Park 回答正文被截断，未覆盖整句，且漏掉 CFO 对 LLL 明年年中、最晚三季度的补充；当前档期和状态表述不能逐字核验。"
+  }
+ ]
+}

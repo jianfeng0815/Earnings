@@ -1,0 +1,23 @@
+UNIT segasammy 2024Q4 files 3 blocks 46 chars 138566 batches 5
+READ segasammy 2024Q4 (1, 0, 0)
+READ segasammy 2024Q4 (0, 5, 5)
+READ segasammy 2024Q4 (2, 21, 21)
+READ segasammy 2024Q4 (3, 17, 17)
+READ segasammy 2024Q4 (4, 10, 9)
+FACTS segasammy 2024Q4 (2, 4, 4)
+FACTS segasammy 2024Q4 (1, 3, 3)
+FACTS segasammy 2024Q4 (3, 0, 0)
+FACTS segasammy 2024Q4 (0, 23, 23)
+ASSEMBLE segasammy 2024Q4 candidates 52 items 8
+AUDIT segasammy 2024Q4 (1, 0, 0)
+AUDIT segasammy 2024Q4 (2, 5, 2)
+AUDIT segasammy 2024Q4 (0, 1, 5)
+AUDIT segasammy 2024Q4 (3, 1, 7)
+AUDIT segasammy 2024Q4 (4, 3, 2)
+VERIFY segasammy 2024Q4 pass False errors 4 stats {'blocks': 46, 'batches': 5, 'source_chars': 139283, 'input_tokens': 96054, 'output_tokens': 303642, 'calls': 15, 'candidates': 52, 'facts': 23, 'facts_merged': 23, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 要点#7: non-game / financial / vanity topic: 营业利润
+  ERR 要点#7: non-game / empty-talk wording: 营业利润
+
+=== STDERR ===

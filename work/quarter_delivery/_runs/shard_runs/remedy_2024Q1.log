@@ -1,0 +1,36 @@
+UNIT remedy 2024Q1 files 4 blocks 52 chars 165721 batches 6
+READ remedy 2024Q1 (1, 2, 2)
+READ remedy 2024Q1 (3, 2, 2)
+READ remedy 2024Q1 (0, 15, 15)
+READ remedy 2024Q1 (2, 4, 4)
+READ remedy 2024Q1 (4, 21, 21)
+READ remedy 2024Q1 (5, 12, 12)
+FACTS remedy 2024Q1 (2, 11, 10)
+FACTS remedy 2024Q1 (0, 36, 36)
+FACTS remedy 2024Q1 (4, 2, 2)
+FACTS remedy 2024Q1 (1, 17, 17)
+FACTS remedy 2024Q1 (3, 19, 19)
+ASSEMBLE remedy 2024Q1 candidates 56 items 8
+AUDIT remedy 2024Q1 (1, 0, 0)
+AUDIT remedy 2024Q1 (3, 0, 0)
+AUDIT remedy 2024Q1 (2, 0, 1)
+AUDIT remedy 2024Q1 (0, 4, 4)
+AUDIT remedy 2024Q1 (4, 4, 6)
+AUDIT remedy 2024Q1 (5, 1, 4)
+VERIFY remedy 2024Q1 pass False errors 14 stats {'blocks': 52, 'batches': 6, 'source_chars': 166431, 'input_tokens': 79850, 'output_tokens': 397344, 'calls': 18, 'candidates': 56, 'facts': 41, 'facts_merged': 41, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 15, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 数字口径冲突: ['rev', 'current'] 原文给出 [10.8, 12.7] (['A3', 'B12', 'C4', 'C11', 'C17'])
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [6.9, 10.8] (['A3', 'B12', 'C4', 'C11'])
+  ERR 数字口径冲突: ['rev_dev_fees', 'current'] 原文给出 [1.8, 8.961, 11.6] (['A7', 'B11', 'C11'])
+  ERR 数字口径冲突: ['rev_dev_fees', 'prior'] 原文给出 [0.5, 6.44, 9.0] (['A7', 'B11', 'C11'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'current'] 原文给出 [1.0, 1.834, 9.0] (['A7', 'B11', 'C11'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'prior'] 原文给出 [0.471, 1.8, 6.4] (['A7', 'B11', 'C11'])
+  ERR 数字口径冲突: ['ebit', 'current'] 原文给出 [-2.1, 2.8] (['A3', 'B13', 'C13'])
+  ERR 数字口径冲突: ['ebit', 'prior'] 原文给出 [-5.6, -2.1] (['A3', 'B13', 'C4', 'C13'])
+  ERR 数字口径冲突: ['cfo', 'prior'] 原文给出 [-3.9, -3.8, 0.1] (['A3', 'B15', 'C4', 'C15'])
+  ERR 数字口径冲突: ['cash', 'current'] 原文给出 [17.0, 21.7] (['A3', 'B16', 'C16'])
+  ERR 数字口径冲突: ['cash_liquid_inv', 'current'] 原文给出 [27.4, 31.7] (['B16', 'C16'])
+  ERR 复核发现未进表的重点: 本季业绩会问答称《Alan Wake 2》销售符合公司自身估计，且无方向性大幅变化。 (D.2)
+
+=== STDERR ===

@@ -1,0 +1,46 @@
+UNIT igg 2025Q4 files 4 blocks 284 chars 392099 batches 13
+READ igg 2025Q4 (2, 23, 23)
+READ igg 2025Q4 (0, 24, 24)
+READ igg 2025Q4 (3, 0, 0)
+READ igg 2025Q4 (5, 0, 0)
+READ igg 2025Q4 (1, 16, 8)
+READ igg 2025Q4 (7, 0, 0)
+READ igg 2025Q4 (6, 0, 0)
+READ igg 2025Q4 (9, 0, 0)
+READ igg 2025Q4 (8, 3, 3)
+READ igg 2025Q4 (4, 7, 7)
+READ igg 2025Q4 (10, 15, 15)
+READ igg 2025Q4 (12, 3, 3)
+READ igg 2025Q4 (11, 23, 20)
+ASSEMBLE igg 2025Q4 candidates 103 items 8
+AUDIT igg 2025Q4 (0, 1, 9)
+AUDIT igg 2025Q4 (3, 0, 0)
+AUDIT igg 2025Q4 (2, 0, 9)
+AUDIT igg 2025Q4 (5, 0, 0)
+AUDIT igg 2025Q4 (1, 0, 7)
+AUDIT igg 2025Q4 (6, 0, 0)
+AUDIT igg 2025Q4 (4, 0, 0)
+AUDIT igg 2025Q4 (7, 0, 0)
+AUDIT igg 2025Q4 (9, 0, 0)
+AUDIT igg 2025Q4 (8, 0, 0)
+AUDIT igg 2025Q4 (10, 3, 3)
+AUDIT igg 2025Q4 (12, 1, 2)
+AUDIT igg 2025Q4 (11, 4, 9)
+VERIFY igg 2025Q4 pass False errors 17 stats {'blocks': 284, 'batches': 13, 'source_chars': 396380, 'input_tokens': 310642, 'output_tokens': 452793, 'calls': 27, 'candidates': 103, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 37, 'audit_missing_rejected_by_content_rules': 10, 'read_batches_without_candidates': 23}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 8 批缺 facts 答案
+  ERR 覆盖: 第 9 批缺 facts 答案
+  ERR 覆盖: 第 10 批缺 facts 答案
+  ERR 覆盖: 第 11 批缺 facts 答案
+  ERR 覆盖: 第 12 批缺 facts 答案
+  ERR 要点#6: no game-business anchor
+  ERR 要点#7: financial restatement
+
+=== STDERR ===

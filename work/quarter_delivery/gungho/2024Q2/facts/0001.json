@@ -1,0 +1,84 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "226.8",
+   "factor": 100,
+   "src": "B19",
+   "row": "Net Sales",
+   "col": "2024.2Q",
+   "quote": "226.8"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "257.3",
+   "factor": 100,
+   "src": "B19",
+   "row": "Net Sales",
+   "col": "2023.2Q",
+   "quote": "257.3"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "43.2",
+   "factor": 100,
+   "src": "B19",
+   "row": "Operating Profit",
+   "col": "2024.2Q",
+   "quote": "43.2"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "59.4",
+   "factor": 100,
+   "src": "B19",
+   "row": "Operating Profit",
+   "col": "2023.2Q",
+   "quote": "59.4"
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "current",
+   "raw": "13,437",
+   "factor": 1,
+   "src": "B20",
+   "row": "Excluding Gravity",
+   "col": "2Q",
+   "quote": "13,437"
+  },
+  {
+   "m": "rev_gravity",
+   "period": "current",
+   "raw": "9,243",
+   "factor": 1,
+   "src": "B20",
+   "row": "Gravity",
+   "col": "2Q",
+   "quote": "9,243"
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "prior",
+   "raw": "12,909",
+   "factor": 1,
+   "src": "B20",
+   "row": "Excluding Gravity",
+   "col": "2Q",
+   "quote": "12,909"
+  },
+  {
+   "m": "rev_gravity",
+   "period": "prior",
+   "raw": "12,827",
+   "factor": 1,
+   "src": "B20",
+   "row": "Gravity",
+   "col": "2Q",
+   "quote": "12,827"
+  }
+ ]
+}

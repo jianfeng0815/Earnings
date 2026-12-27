@@ -1,0 +1,31 @@
+{
+ "slug": "sea",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 166,
+  "batches": 35,
+  "source_chars": 1019681,
+  "input_tokens": 740504,
+  "output_tokens": 658661,
+  "calls": 104,
+  "candidates": 33,
+  "facts": 78,
+  "facts_merged": 78,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 15,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 83
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_Sea_20F.txt",
+  "2025Q4_earnings_Sea_SEC_6K_ex99-1.txt",
+  "2025Q4_presentation_Sea_Presentation.txt",
+  "2025Q4_presentation_Sea_Presentation_2.txt",
+  "2025Q4_transcript_Sea_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

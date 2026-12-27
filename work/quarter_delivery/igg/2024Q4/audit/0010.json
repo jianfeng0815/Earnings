@@ -1,0 +1,87 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Lords Mobile》/《Doomsday》/《Viking Rise》MAU为7/4/2.2 million；Doomsday年初仅2.7 million",
+   "ok": true,
+   "reason": "D.1 引文为连续完整句，逐字含产品名、7/4/2.2 million、31st December last year 与 2.7 million；范围/状态一致。"
+  },
+  {
+   "text": "新品管线：《Frozen War》上周启动首轮测试，收入已超HKD 10,000；《Tycoon Master》上周启动双平台测试",
+   "ok": true,
+   "reason": "D.1 两段均为连续完整句，逐字支持 Frozen War 首轮测试上周、收入 over HKD 10,000 already，及 Tycoon Master 上周 dual-platform tests；无额外因果/数字。"
+  },
+  {
+   "text": "新品管线：PSS为暂定名，今年8月将推出、具体名称待确认；PSS预计2H25发布",
+   "ok": false,
+   "reason": "D.1 'and this August...' 从句中开始未覆盖整句；'expected to release in 2H25...' 的[B11]引文本批 D 块未见且为片段，不能逐字核到 PSS预计2H25发布/完整句。"
+  },
+  {
+   "text": "战略指引：三款旗舰升级计划：《Lords Mobile》首轮3月至4月完成，本月31日前首发、约4月15日二轮；Doomsday Q2、Viking Rise Q3",
+   "ok": true,
+   "reason": "D.1 连续完整句逐字支持三旗舰 massive upgrading 及 Lords Mobile 3-4月/31日/4月15日、Doomsday Q2、Viking Rise Q3；[A3]同句在 D.1 可见，状态均为 will/be released。"
+  },
+  {
+   "text": "业绩会问答：问Doomsday和Viking Rise的ARPU/留存率，答两者ARPU均升；Doomsday留存由去年初22%升至年底28%-29%甚至30%",
+   "ok": true,
+   "reason": "D.3 引文包含问题、Xu Yuan 标题和回答正文，连续完整句支持 ARPU both increasing 与 Doomsday 22%→28%-29%/even 30%；答者和数字一致，无额外因果。"
+  },
+  {
+   "text": "业绩会问答：问2025月流水目标，答Doomsday现约HKD 12 million-HKD 13 million，下半年望达HKD 15 million",
+   "ok": true,
+   "reason": "D.4 连续完整句支持 2025 monthly gross billing targets 问句及 Doomsday now HKD 12-13m、second half hope HKD 15m；问答正文存在，状态/数字吻合。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.4",
+   "fact": "业绩会问答称《Lords Mobile》当前月流水约 HKD 13 million，4 月中旬新版本升级后再看实际表现；若流水好将增加广告投入。",
+   "quote": "For now, the Lords Mobile will be more conservative, around HKD 13 million. Maybe after mid-April, with the new upgrading of version, we will also look at its actual performance. If the billing is good, we will increase the ads input so that the revenue will be pushed up further."
+  },
+  {
+   "code": "D.4",
+   "fact": "业绩会问答称《Viking Rise》月流水为 HKD 8 million，希望回到 HKD 10 million，Q3 或 Q4 可能有更高结果。",
+   "quote": "For Viking Rise, the gross billing monthly is HKD 8 million. We hope that it will go back to HKD 10 million, and maybe for Q3 or maybe Q4, there will be higher results."
+  },
+  {
+   "code": "D.4",
+   "fact": "业绩会问答称《Doomsday》今年 4 月至 5 月将进行结构变化，希望带来正面结果并推高增长率。",
+   "quote": "For this April to May, Doomsday will also have a structure change. We hope that there will be positive results, pushing up our growth rate."
+  },
+  {
+   "code": "D.3",
+   "fact": "业绩会问答称《Frozen War》首轮测试后未来数周将继续升级、修 bug 和调整，管理层希望 4 月出现良好增长。",
+   "quote": "The third one is Frozen War. We just released last week. This one is a relatively new one, it shows a good potential. For the first round of tests, actually, there would be a lot of bugs in the first round of tests, that is very normal. In the coming weeks, we will continue to upgrade and correct these bugs and adjust them. We hope that maybe from next month, April, it will come up with good growth."
+  },
+  {
+   "code": "D.3",
+   "fact": "业绩会问答称《Tycoon Master》留存和购买表现较好，DAU 约 1,000 时带来一定流水，DAU 增 3-5 倍时基于当前数据流水可线性增长。",
+   "quote": "For Tycoon Master is another one, because it's the casual game, actually we did not try these categories before. Now in terms of the retention and purchase, results are quite good. It shows a very good linear correlation. For example, when the DAUs are around 1,000, they will bring about a certain growth billing. If the DAU is increased by three to five times, then in terms of its linear results, based on our current data, we can see that the growth billing can realize linear growth. For Tycoon Master, we also have a full expectation of its results."
+  },
+  {
+   "code": "D.3",
+   "fact": "业绩会问答称三个新游戏中《PSS》留存表现突出、远超预期，为留存表现最好的两款之一。",
+   "quote": "Just now you also asked about the three new games, which one will have the best performance. Now they all just started, and in terms of retention rate, the best performing include two. The one, PSS, is having a very prominent result. It is far exceeding our expectation."
+  },
+  {
+   "code": "D.2",
+   "fact": "PPT 说明《PSS》正在早期小规模测试且结果相当优秀。",
+   "quote": "Let's turn to page 24. This is about our heavyweight game called PSS for the second half of this year. For this game, it is based on European mythology. It has an art style of cuteness plus cruelty. It combines the games like Viking Rise and other SLG. For the early test stage, actually we are running that, in terms of the small-scale test, the results are quite excellent. We believe that for the second half of this year, it will bring new growth for IGG."
+  },
+  {
+   "code": "D.2",
+   "fact": "PPT 称《Frozen War》是今年上半年发行的游戏，并采用冬季与 Doomsday 背景。",
+   "quote": "Let's turn to page 21. This is the game that we released for the first half of this year. That is Frozen War. It is with the background of the winter and Doomsday."
+  },
+  {
+   "code": "D.4",
+   "fact": "业绩会问答称《Doomsday》和《Viking Rise》已达重返中国市场的标准，但《Doomsday》无法通过审查、《Viking Rise》因维京文化在国内不占优势；《Tycoon Master》今年有希望，全球成功后可能回归中国市场。",
+   "quote": "In our bucket list, \"Doomsday\" and \"Viking Rise\" already reached the standards to return to our China market. For the launcher of these two games, like \"Doomsday,\" they cannot pass the censorship. For \"Viking Rise,\" they actually are of the Viking culture. Actually, it's not very popular in the domestic market, so we do not enjoy an advantage to return to the China market. This year we have \"Tycoon Master.\" It is very hopeful. After we secured success globally, then we can secure the censorship in China market, then we may return to China."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：PSS为暂定名，今年8月将推出、具体名称待确认；PSS预计2H25发布",
+   "reason": "本批 D 块不能连续完整核验 PSS预计2H25发布，[B11] 为未见片段且 D.1 引文从 and 起未覆盖整句，按不确定应删除/改写，不应以该表述进表。"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "rev_ytd",
+   "period": "prior",
+   "raw": "2,555,157,356.09",
+   "factor": 1e-06,
+   "src": "A132",
+   "row": "合计",
+   "col": "收入",
+   "quote": "    合计             2,578,013,164.35       454,232,392.02     2,555,157,356.09       459,614,326.99",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 132
+  },
+  {
+   "m": "cogs_ytd",
+   "period": "prior",
+   "raw": "459,614,326.99",
+   "factor": 1e-06,
+   "src": "A132",
+   "row": "合计",
+   "col": "成本",
+   "quote": "    合计             2,578,013,164.35       454,232,392.02     2,555,157,356.09       459,614,326.99",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 132
+  },
+  {
+   "m": "intang",
+   "period": "current",
+   "raw": "319,572,854.94",
+   "factor": 1e-06,
+   "src": "A121",
+   "row": "1.期末账面价值",
+   "col": "合计",
+   "quote": "  1.期末账面价值             274,948,268.10                                 25,917,431.90      15,348,309.45       3,279,585.80         79,259.69       319,572,854.94",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 121
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "21,996,773.55",
+   "factor": 1e-06,
+   "src": "A125",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": "       合计                                     21,996,773.55",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 125
+  },
+  {
+   "m": "ap",
+   "period": "current",
+   "raw": "523,714,510.07",
+   "factor": 1e-06,
+   "src": "A126",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": "       合计                                    523,714,510.07                      450,272,452.15",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 126
+  },
+  {
+   "m": "contract_liab",
+   "period": "current",
+   "raw": "206,997,264.02",
+   "factor": 1e-06,
+   "src": "A127",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": "       合计                                    206,997,264.02                      180,054,712.70",
+   "file": "2025Q2_earnings_恺英网络_Semi_Annual_Report.txt",
+   "page": 127
+  }
+ ]
+}

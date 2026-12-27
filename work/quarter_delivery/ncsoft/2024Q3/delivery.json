@@ -1,0 +1,28 @@
+{
+ "slug": "ncsoft",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 14,
+  "batches": 2,
+  "source_chars": 58160,
+  "input_tokens": 44358,
+  "output_tokens": 157268,
+  "calls": 6,
+  "candidates": 17,
+  "facts": 26,
+  "facts_merged": 26,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 8,
+  "audit_missing_rejected_by_content_rules": 2,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_NCSOFT_Earnings_Release.txt",
+  "2024Q3_transcript_NCSOFT_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

@@ -1,0 +1,11 @@
+UNIT dena 2026Q2 files 2 blocks 19 chars 60400 batches 2
+READ dena 2026Q2 (0, 1, 1)
+READ dena 2026Q2 (1, 3, 3)
+FACTS dena 2026Q2 (0, 14, 14)
+FACTS dena 2026Q2 (1, 17, 17)
+ASSEMBLE dena 2026Q2 candidates 4 items 5
+AUDIT dena 2026Q2 (0, 1, 1)
+AUDIT dena 2026Q2 (1, 4, 0)
+VERIFY dena 2026Q2 pass True errors 0 stats {'blocks': 19, 'batches': 2, 'source_chars': 60674, 'input_tokens': 41407, 'output_tokens': 143817, 'calls': 7, 'candidates': 4, 'facts': 19, 'facts_merged': 19, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

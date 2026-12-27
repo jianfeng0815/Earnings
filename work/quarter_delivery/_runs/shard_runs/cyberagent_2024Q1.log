@@ -1,0 +1,23 @@
+UNIT cyberagent 2024Q1 files 5 blocks 58 chars 132722 batches 5
+READ cyberagent 2024Q1 (1, 0, 0)
+READ cyberagent 2024Q1 (0, 0, 0)
+READ cyberagent 2024Q1 (2, 1, 1)
+READ cyberagent 2024Q1 (4, 4, 4)
+READ cyberagent 2024Q1 (3, 21, 21)
+FACTS cyberagent 2024Q1 (1, 11, 11)
+FACTS cyberagent 2024Q1 (0, 11, 11)
+FACTS cyberagent 2024Q1 (2, 42, 42)
+FACTS cyberagent 2024Q1 (3, 22, 22)
+ASSEMBLE cyberagent 2024Q1 candidates 26 items 7
+AUDIT cyberagent 2024Q1 (2, 0, 0)
+AUDIT cyberagent 2024Q1 (0, 0, 0)
+AUDIT cyberagent 2024Q1 (1, 0, 0)
+AUDIT cyberagent 2024Q1 (3, 5, 4)
+AUDIT cyberagent 2024Q1 (4, 4, 1)
+VERIFY cyberagent 2024Q1 pass False errors 4 stats {'blocks': 58, 'batches': 5, 'source_chars': 133566, 'input_tokens': 93036, 'output_tokens': 237048, 'calls': 15, 'candidates': 26, 'facts': 43, 'facts_merged': 43, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 9}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 要点#6: non-game / financial / vanity topic: 营业利润
+  ERR 要点#6: non-game / empty-talk wording: 营业利润
+
+=== STDERR ===

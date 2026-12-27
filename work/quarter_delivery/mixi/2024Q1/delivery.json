@@ -1,0 +1,29 @@
+{
+ "slug": "mixi",
+ "quarter": "2024Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 87,
+  "batches": 6,
+  "source_chars": 195162,
+  "input_tokens": 130289,
+  "output_tokens": 299393,
+  "calls": 19,
+  "candidates": 17,
+  "facts": 42,
+  "facts_merged": 42,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 4,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 10
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q1_earnings_MIXI_Financial_Results.txt",
+  "2024Q1_presentation_MIXI_Presentation.txt",
+  "2024Q1_transcript_MIXI_QA.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

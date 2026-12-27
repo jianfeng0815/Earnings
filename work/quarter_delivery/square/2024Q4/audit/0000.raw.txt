@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》上线带动MMO子分部净销售/营业利润¥44.0/¥17.3 billion，同比增¥9.2/¥2.9 billion。",
+      "ok": false,
+      "reason": "A5引文连续覆盖整句，仅逐字支持Dawntrail上线使MMO净销售/营业利润同比上升；¥44.0/¥17.3/¥9.2/¥2.9 billion所依赖的B3引文不在本批原文块且无法证明为该块连续摘录并覆盖整句，不确定判false。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A5",
+      "fact": "2024年11月发售的《DRAGON QUEST III HD-2D Remake》销量强于最初假设，并作为主要原因之一使HD Game子分部营业利润增加。",
+      "quote": "However, sub-segment operating income increased mainly due to lower development cost amortization and advertising expenses compared with the same period of the previous year, as well as stronger sales of the November 2024 release “DRAGON QUEST III HD-2D Remake” than initially assumed."
+    },
+    {
+      "code": "A5",
+      "fact": "《Emberstoria》于2024年11月上线；但Games for Smart Devices/PC Browser子分部净销售和利润仍同比下降。",
+      "quote": "In the Games for Smart Devices/PC Browser sub-segment, net sales and profits declined compared with the same period of the previous fiscal year despite the launch of “Emberstoria” in November 2024."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》上线带动MMO子分部净销售/营业利润¥44.0/¥17.3 billion，同比增¥9.2/¥2.9 billion。",
+      "reason": "关键产品金额只能由本批不存在的B3片段拼接核验，按本批原文无法逐字证明数字及因果拼接，不应进表。"
+    }
+  ]
+}

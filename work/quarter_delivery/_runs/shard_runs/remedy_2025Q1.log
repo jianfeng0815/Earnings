@@ -1,0 +1,29 @@
+UNIT remedy 2025Q1 files 3 blocks 46 chars 134604 batches 5
+READ remedy 2025Q1 (2, 2, 2)
+READ remedy 2025Q1 (1, 12, 12)
+READ remedy 2025Q1 (0, 10, 10)
+READ remedy 2025Q1 (3, 20, 20)
+READ remedy 2025Q1 (4, 10, 9)
+FACTS remedy 2025Q1 (1, 11, 11)
+FACTS remedy 2025Q1 (3, 0, 0)
+FACTS remedy 2025Q1 (0, 74, 74)
+FACTS remedy 2025Q1 (2, 12, 12)
+ASSEMBLE remedy 2025Q1 candidates 53 items 0
+AUDIT remedy 2025Q1 (2, 0, 0)
+AUDIT remedy 2025Q1 (0, 0, 8)
+AUDIT remedy 2025Q1 (1, 0, 7)
+AUDIT remedy 2025Q1 (3, 0, 8)
+AUDIT remedy 2025Q1 (4, 0, 5)
+VERIFY remedy 2025Q1 pass False errors 10 stats {'blocks': 46, 'batches': 5, 'source_chars': 135216, 'input_tokens': 75567, 'output_tokens': 330687, 'calls': 15, 'candidates': 53, 'facts': 74, 'facts_merged': 74, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 28, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 5}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 数字口径冲突: ['rev_dev_fees', 'current'] 原文给出 [2.6, 10.749] (['A15', 'B15'])
+  ERR 数字口径冲突: ['rev_dev_fees', 'prior'] 原文给出 [1.8, 8.961] (['A15', 'B15'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'current'] 原文给出 [2.648, 10.8] (['A15', 'B15'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'prior'] 原文给出 [1.834, 9.0] (['A15', 'B15'])
+  ERR 数字口径冲突: ['cfo', 'prior'] 原文给出 [3.3, 8.0] (['A3', 'B4', 'B19'])
+  ERR 数字口径冲突: ['cash', 'prior'] 原文给出 [16.992, 20.1] (['A13', 'B20'])
+  ERR 复核发现未进表的重点: 本季评论说明：Control 2 与 Max Payne 1 & 2 remake 的更高开发费、Alan Wake 2 (A3)
+  ERR 复核发现未进表的重点: FBC: Firebreak 团队与上线后支持：CEO Tero Virtala 称 direct team size  (C.3)
+
+=== STDERR ===

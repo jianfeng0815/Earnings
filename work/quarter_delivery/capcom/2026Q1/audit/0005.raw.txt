@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《PRAGMATA》首16天销量达200万份",
+      "ok": true,
+      "reason": "C.1 的 A 答文连续摘录覆盖整句，明确 Sales of PRAGMATA reached 2 million units in the first 16 days after its launch；产品、数字、时间和已发生状态一致。"
+    },
+    {
+      "text": "战略指引：计划截至2027年3月31日财年旧作销量5300万份，借新作、影视、电竞等协同扩大Resident Evil、Monster Hunter等主要IP销量",
+      "ok": false,
+      "reason": "引文连续且覆盖整句，但原文是除扩大主要 IP 外，catalog sales 将通过协同措施继续增长，并另列 53 million units 计划；要点把协同措施说成扩大 Resident Evil / Monster Hunter 主要 IP 销量的因果，因果和范围不一致。"
+    },
+    {
+      "text": "战略指引：《PRAGMATA》基于强劲开局，将分析并考虑系列化可能性",
+      "ok": true,
+      "reason": "C.1 的 A 答文连续摘录覆盖整句，Based on this strong start 与 will continue our analysis and consider the possibility of developing it into a series 完全对应；计划状态和因果强度一致。"
+    },
+    {
+      "text": "业绩会问答：问截至2027年3月31日财年增长驱动；答除PRAGMATA外新作含《Onimusha:WayoftheSword》及未公布作品",
+      "ok": true,
+      "reason": "C.1 连续摘录含完整 Q 与 A 第一句，Q/A、日期、PRAGMATA、Onimusha:WayoftheSword 与 unannounced titles 范围和答者均一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "Q&A 说明 ResidentEvil 系列在截至 2026 年 3 月 31 日财年占公司总销量超过一半，且系列累计销量现已超过 2 亿份。",
+      "quote": "The ResidentEvil series accounted for more than half of our total unit sales for the fiscal year ended March 31, 2026, and cumulative sales of the series have now exceeded 200 million units."
+    },
+    {
+      "code": "C.1",
+      "fact": "Q&A 说明随着 ResidentEvilRequiem 发售，ResidentEvil 系列旧作销量继续表现强劲，并计划未来为 ResidentEvilRequiem 发布追加内容。",
+      "quote": "With the launch of ResidentEvilRequiem, catalog sales of the series have continued to perform strongly as well. We are also planning to release additional content for ResidentEvilRequiem in the future and believe there is further room for growth."
+    },
+    {
+      "code": "C.1",
+      "fact": "Amusement Equipments 问答称截至 2027 年 3 月 31 日财年计划每季度稳步推出一款新机、合计四款，且 smart pachislo BiohazardRE:3 已于 May 推出。",
+      "quote": "For the fiscal year ending March 31, 2027, we are not factoring in repeat sales at this point, and aim to achieve our plan by steadily launching one new machine per quarter, for a total of four new machines. We have already launched the smart pachislo BiohazardRE:3in May."
+    },
+    {
+      "code": "C.2",
+      "fact": "真人电影 StreetFighter 定档 2026 年 10 月上映。",
+      "quote": "The live-action movie StreetFighter is scheduled for release in October 2026, but at this point revenue from this is not included in our plan for the fiscal year ending March 31, 2027."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：计划截至2027年3月31日财年旧作销量5300万份，借新作、影视、电竞等协同扩大Resident Evil、Monster Hunter等主要IP销量",
+      "reason": "协同措施的因果对象与引文不一致：原文是 catalog sales 借新作、影视、电竞等联动增长，扩大主要 IP 销量只是 In addition to 的并列事项；不应按该表述进表。"
+    }
+  ]
+}

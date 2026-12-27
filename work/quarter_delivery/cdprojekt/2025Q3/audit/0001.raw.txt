@@ -1,0 +1,76 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《Cyberpunk 2077》5周年前夕销量突破3500万份，口径仅含直接购买、不含订阅目录下载。",
+      "ok": true,
+      "reason": "Cyberpunk 2077、eve of its 5th anniversary、35 million copies sold 与口径逐字对应；两段为连续摘录并覆盖核心完整句。"
+    },
+    {
+      "text": "产品数据：《Cyberpunk》基础版入PlayStation Plus Extra/Premium，Ultimate Edition在Nintendo Switch 2和Mac确认收入。",
+      "ok": true,
+      "reason": "整句连续摘录；base edition of Cyberpunk、PlayStation Plus Extra/Premium、Ultimate Edition、Nintendo Switch 2/Mac 与 booked income 均逐字对应。"
+    },
+    {
+      "text": "新品管线：《Cyberpunk 2》preproduction阶段谈进入下一阶段为时过早，将适时更新。",
+      "ok": true,
+      "reason": "Q3 问题与 MN 回答正文连续摘录；Cyberpunk 2/CP2、preproduction work、too early to talk about entering any next stage、proper update when that time comes 均对应。"
+    },
+    {
+      "text": "战略指引：《The Witcher 4》处于full-scale production，且不在2026年上线；目标发行日未披露。",
+      "ok": true,
+      "reason": "7 问题与 MN 回答连续摘录覆盖整句；The Witcher 4、full-scale production phase、not launching in 2026、not disclosing target release date 均逐字支持。"
+    },
+    {
+      "text": "战略指引：公司仍计划在six-year period内推出The Witcher trilogy，并缩短TW4、TW5、TW6间隔。",
+      "ok": true,
+      "reason": "问题句与 MN 答案句分别连续完整；six-year period、launch the whole trilogy、shorter development time between TW4 and TW5/TW5 and TW6 及 plan/would plan 状态对应。"
+    },
+    {
+      "text": "业绩会问答：问《CP2077》PlayStation授权Q3 2025贡献能否量化：PN称不披露金额且非唯一驱动，另有旧平台CP与Nintendo Switch 2 version。",
+      "ok": false,
+      "reason": "Q4/PN 回答正文连续完整，产品名、Q3 2025、付款/报酬不披露、非唯一驱动及旧平台CP/NS2 version 逐字支持；但该要点属 payment/remuneration、bottom line、revenue growth drivers 的纯财务复述，按规则 false。"
+    },
+    {
+      "text": "业绩会问答：问PS Plus收益是否只在Q3：管理层答非一次性，且Q3 ’25及The Witcher games的Q3 ’24均100%确认。",
+      "ok": false,
+      "reason": "纯财务/收入确认复述；basis 从半句 we run – 开始，未覆盖 Q1/PN 完整答复，且'非一次性'与完整答复 To a certain degree, it is one-oY 及本季全额确认不一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "2025Q3 的 7 月，《Cyberpunk 2077》被引入 PlayStation Plus Extra/Premium catalogue，且为公司首次把该游戏作为订阅服务提供。",
+      "quote": "Staying on the Cyberpunk sales topic, let me brieﬂy walk you through the game's performance on\nthe PlayStation platform – as you probably know, in July we introduced Cyberpunk 2077 to the\nPlayStation Plus Extra and Premium catalogue - for the ﬁrst time ever oYering the game as part of\na subscription service."
+    },
+    {
+      "code": "C.1",
+      "fact": "本季《Cyberpunk 2》波士顿团队目前超过80人、90%以上为 Senior-level；完成核心领导团队建设后，正转向招聘更多 mid-entry level roles 以继续 pre-production works。",
+      "quote": "Currently, the Boston-based part of the Cyberpunk 2 team consists of over 80 members, with\nmore than 90% of them holding Senior-level positions. Having accomplished our goal of building\na strong leadership team at its core, we are now shifting to hiring more mid-entry level roles to\ncarry on with pre-production works."
+    },
+    {
+      "code": "C.1",
+      "fact": "过去三个月超过50名开发者加入，其中多数进入《Cyberpunk 2》团队；项目继续 pre-production phase works。",
+      "quote": "Over this year, our recruitment eYorts have shifted into higher gear, driven by the needs of our\nexpanding projects. This trend was maintained over the past three months, with over 50 talented\ndevelopers joining the studio and its teams. The majority of new hires are part of the Cyberpunk\n2 team, as the project continues its pre-production phase works."
+    },
+    {
+      "code": "C.2",
+      "fact": "Q5 中 MN 说明《Cyberpunk》基础版上 PS Plus 不含资料片，订阅上线通常冲击当期销量；管理层相信本次订阅实现 surplus，并创造更多销售《Phantom Liberty》资料片副本的机会，有利 CP77 长期表现。",
+      "quote": "Q5: After adding Cyberpunk to PS Plus subscription, has the Company seen a decline in CP sales\non PS5?\n\nMN: So, there’s always a hit to current sales of the game when you launch on a subscription basis.\nWe launched the base game on PS Plus – without the expansion – however what should be taken\ninto account when planning is that we do want to generate a surplus vs. what the game would\nnormally at a given moment in time, and we believe we did that with this particular entry into\nsubscription, and also created more opportunity to sell additional copies of the Phantom Liberty\nexpansion within that timeframe. So, this is beneficial for the bottom line, for the Company and\nfor long-term performance of CP77 as well."
+    },
+    {
+      "code": "C.3",
+      "fact": "Q8 中 MN 明确 Sirius 处于 development、Hadar 仍处于 IP preproduction；Fool’s Theory 多数团队目前参与另一项目并支持《The Witcher 4》，TW1 remake 仅有限或较小团队。",
+      "quote": "MN: As for Hadar and Sirius – they’re in their respective stages of – for Sirius – development, and\nfor Hadar – still, IP preproduction, if you want to call it that way. In terms of Fool’s Theory – I think\nwe stated in the past that the majority of the team is currently involved in the other project, and\nalso support for The Witcher 4, so there is some limited team working on TW1, but since it’s very\nmuch tied with TW4 development – this is also why we made this move, and we have explained\nthat in the past – so, for TW1 per se, it’s a smaller group of people."
+    }
+  ],
+  "junk": [
+    {
+      "text": "业绩会问答：问《CP2077》PlayStation授权Q3 2025贡献能否量化：PN称不披露金额且非唯一驱动，另有旧平台CP与Nintendo Switch 2 version。",
+      "reason": "纯财务复述：围绕付款/报酬、bottom line 和收入增长驱动，不构成本季产品上线/定档/测试/更新/KPI或明确产品级变化。"
+    },
+    {
+      "text": "业绩会问答：问PS Plus收益是否只在Q3：管理层答非一次性，且Q3 ’25及The Witcher games的Q3 ’24均100%确认。",
+      "reason": "纯财务/收入确认复述且概括误导：完整答复称本季全额确认并 To a certain degree, it is one-oY，basis 只截半句；不应作为产品事实进表。"
+    }
+  ]
+}

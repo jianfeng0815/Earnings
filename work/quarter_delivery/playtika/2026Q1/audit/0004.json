@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：Disney Solitaire获重投用户获取，回报支持投入，ROI为组合内最佳之一",
+   "ok": true,
+   "reason": "B.1连续摘录覆盖两句整句，逐字支持产品、重投UA、回报支持投入和组合内最佳ROI之一；状态、范围、因果强度一致，无答者或数字误称。"
+  },
+  {
+   "text": "分析：Disney Solitaire收入环比大增，可由重投UA、Q4回本支持及回报几乎未恶化解释",
+   "ok": false,
+   "reason": "B.1连续但不覆盖整条要点；本批可见引文只支持重投UA/ROI，不支持$123.3 million、72.1%、Q4 paybacks或回报几乎未恶化，也不支持可由…解释收入大增的因果；B.2/B.4不是本批原文块。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "本季电话会称 Disney Solitaire 是公司 15 年历史上规模化最快的游戏，并继续超预期。",
+   "quote": "Disney Solitaire has scaled faster than any title in our 15 years history and continues to outperform expectation."
+  },
+  {
+   "code": "B.1",
+   "fact": "Slotomania 本季 Q1 环比增长 4%，兑现上季给出的 Q1 环比改善预期。",
+   "quote": "Last quarter, we told you to expect quarter-over-quarter improvement in Q1, we deliver it. Slotomania grew 4% quarter-over-quarter in the first quarter."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Disney Solitaire收入环比大增，可由重投UA、Q4回本支持及回报几乎未恶化解释",
+   "reason": "复合分析性归因，不属于本季产品事实；B.1仅支持重投UA和ROI，B.2/B.4不在本批原文块，本批不支持收入环比、Q4回本、little degradation及可由…解释的因果，属与引文不一致的因果/数字。"
+  }
+ ]
+}

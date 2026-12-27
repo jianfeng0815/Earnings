@@ -1,0 +1,424 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "191107",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales revenue",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Sales revenue\n191\n107\n180\n091"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "180091",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales revenue",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Sales revenue\n191\n107\n180\n091"
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "184935",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales of products",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Sales of prod\nucts\n184\n935\n178\n069"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "178069",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales of products",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Sales of prod\nucts\n184\n935\n178\n069"
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "6172",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales of goods for resale and materials",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n6\n172\n2\n022"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "2022",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Sales of goods for resale and materials",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n6\n172\n2\n022"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "13880",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Cost of products, goods for resale and materials sold",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Cost of produc\nts, goods fo\nr resale a\nnd materials sold\n13\n880\n15\n081"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "15081",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Cost of products, goods for resale and materials sold",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Cost of produc\nts, goods fo\nr resale a\nnd materials sold\n13\n880\n15\n081"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "177227",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Gross profit on sales",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Gross profit o\nn sales\n177\n2\n27\n1\n65\n010"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "165010",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Gross profit on sales",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Gross profit o\nn sales\n177\n2\n27\n1\n65\n010"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "24559",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Selling expenses",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Selling\nexpens\nes\n24\n559\n22\n216"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "22216",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Selling expenses",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Selling\nexpens\nes\n24\n559\n22\n216"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "52240",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Total administrative expenses, including:",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Total administrative expenses, including:\n52\n240\n47\n479"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "47479",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Total administrative expenses, including:",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Total administrative expenses, including:\n52\n240\n47\n479"
+  },
+  {
+   "m": "research_cost",
+   "period": "current",
+   "raw": "8955",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "costs of research projects",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "c\nosts of research projects\n8\n9\n55\n8\n198"
+  },
+  {
+   "m": "research_cost",
+   "period": "prior",
+   "raw": "8198",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "costs of research projects",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "c\nosts of research projects\n8\n9\n55\n8\n198"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "4838",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Other operating income",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Other ope\nrating income\n4\n838\n3\n339"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "3339",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Other operating income",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Other ope\nrating income\n4\n838\n3\n339"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "current",
+   "raw": "4561",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Other operating expenses",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Other op\nerati\nng exp\nenses\n4\n561\n3\n256"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "3256",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Other operating expenses",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Other op\nerati\nng exp\nenses\n4\n561\n3\n256"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "100702",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Operating profit",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Operating profit\n1\n00\n702\n95\n405"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "95405",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Operating profit",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Operating profit\n1\n00\n702\n95\n405"
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "26306",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Finance income",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Finance incom\ne\n26\n306\n39\n107"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "39107",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Finance income",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Finance incom\ne\n26\n306\n39\n107"
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "10225",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Finance costs",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Finance costs\n10\n225\n20\n566"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "20566",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Finance costs",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Finance costs\n10\n225\n20\n566"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "116783",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Profit before tax",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Profit before ta\nx\n116\n783\n113\n946"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "113946",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Profit before tax",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Profit before ta\nx\n116\n783\n113\n946"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "7637",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Income tax",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Income t\nax\nA\n7\n637\n1\n266"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "1266",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Income tax",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Income t\nax\nA\n7\n637\n1\n266"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "109146",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Net profit",
+   "col": "01.01. 2026 – 31.03. 2026",
+   "quote": "Net profit\n109\n146\n112\n680"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "112680",
+   "factor": 0.001,
+   "src": "B98",
+   "row": "Net profit",
+   "col": "01.01. 2025 – 31.03. 2025",
+   "quote": "Net profit\n109\n146\n112\n680"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3642526",
+   "factor": 0.001,
+   "src": "B100",
+   "row": "TOTAL ASSETS",
+   "col": "31.03.2026",
+   "quote": "TOTAL ASSETS\n3 642\n526\n3\n507\n4\n16\n3 045\n156"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "3045156",
+   "factor": 0.001,
+   "src": "B100",
+   "row": "TOTAL ASSETS",
+   "col": "31.03.2025*",
+   "quote": "TOTAL ASSETS\n3 642\n526\n3\n507\n4\n16\n3 045\n156"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "31800",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2026",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n31\n80\n0\n29\n408\n21\n439"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "21439",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2025*",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n31\n80\n0\n29\n408\n21\n439"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "197185",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2026",
+   "quote": "CURRENT LIABILITIES\n197\n185\n183\n1\n92\n164\n582"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "164582",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2025*",
+   "quote": "CURRENT LIABILITIES\n197\n185\n183\n1\n92\n164\n582"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "3413541",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "EQUITY",
+   "col": "31.03.2026",
+   "quote": "EQUITY\n3 413\n5\n41\n3\n294\n81\n6\n2\n859\n135"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "2859135",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "EQUITY",
+   "col": "31.03.2025*",
+   "quote": "EQUITY\n3 413\n5\n41\n3\n294\n81\n6\n2\n859\n135"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "Share capital",
+   "col": "31.03.2026",
+   "quote": "Share capit\nal\n18\n99\n911\n99\n911\n99\n911"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "B101",
+   "row": "Share capital",
+   "col": "31.03.2025*",
+   "quote": "Share capit\nal\n18\n99\n911\n99\n911\n99\n911"
+  }
+ ]
+}

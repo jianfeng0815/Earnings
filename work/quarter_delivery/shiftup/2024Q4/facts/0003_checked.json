@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "289,250,437",
+   "factor": 0.001,
+   "src": "A53",
+   "row": "보통예금 등",
+   "col": "당기말",
+   "quote": "보통예금 등                                   289,250,437                 116,136,433",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 53
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "116,136,433",
+   "factor": 0.001,
+   "src": "A53",
+   "row": "보통예금 등",
+   "col": "전기말",
+   "quote": "보통예금 등                                   289,250,437                 116,136,433",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 53
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "102,306,131",
+   "factor": 0.001,
+   "src": "A54",
+   "row": "고객과의 계약에서 생긴 매출채권",
+   "col": "당기말",
+   "quote": "고객과의 계약에서 생긴 매출채권                       102,306,131             59,892,458",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 54
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "59,892,458",
+   "factor": 0.001,
+   "src": "A54",
+   "row": "고객과의 계약에서 생긴 매출채권",
+   "col": "전기말",
+   "quote": "고객과의 계약에서 생긴 매출채권                       102,306,131             59,892,458",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 54
+  },
+  {
+   "m": "fvpl_cur",
+   "period": "current",
+   "raw": "256,438,850",
+   "factor": 0.001,
+   "src": "A53",
+   "row": "소 계",
+   "col": "당기말",
+   "quote": "      소 계                             256,438,850                       -",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 53
+  },
+  {
+   "m": "fvpl_nc",
+   "period": "prior",
+   "raw": "250,649",
+   "factor": 0.001,
+   "src": "A53",
+   "row": "채무상품",
+   "col": "전기말",
+   "quote": "채무상품                                        -                     250,649",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 53
+  },
+  {
+   "m": "lease_nc",
+   "period": "current",
+   "raw": "8,308,187",
+   "factor": 0.001,
+   "src": "A57",
+   "row": "비유동",
+   "col": "당기말",
+   "quote": "비유동                                          8,308,187                    7,344,192",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 57
+  },
+  {
+   "m": "lease_nc",
+   "period": "prior",
+   "raw": "7,344,192",
+   "factor": 0.001,
+   "src": "A57",
+   "row": "비유동",
+   "col": "전기말",
+   "quote": "비유동                                          8,308,187                    7,344,192",
+   "file": "2024Q4_earnings_Shift_Up_DART_사업보고서_2024.12.txt",
+   "page": 57
+  }
+ ]
+}

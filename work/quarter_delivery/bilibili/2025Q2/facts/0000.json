@@ -1,0 +1,634 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7,337,690",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total net revenues",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Total net revenues | 6,127,144 | 7,003,248 | 7,337,690 | 11,791,744 | 14,340,938"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "6,127,144",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total net revenues",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Total net revenues | 6,127,144 | 7,003,248 | 7,337,690 | 11,791,744 | 14,340,938"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(4,661,844)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Cost of revenues",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Cost of revenues | (4,293,943 | (4,464,150 | (4,661,844 | (8,353,183 | (9,125,994"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(4,293,943)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Cost of revenues",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Cost of revenues | (4,293,943 | (4,464,150 | (4,661,844 | (8,353,183 | (9,125,994"
+  },
+  {
+   "m": "rev_share_cost",
+   "period": "current",
+   "raw": "2.97",
+   "factor": 1000,
+   "src": "A1.1",
+   "row": "Revenue-sharing costs, a key component of cost of revenues",
+   "col": "Second Quarter 2025 Financial Results",
+   "quote": "Revenue-sharing costs, a key component of cost of revenues, were RMB2.97 billion (US$414.0 million), representing an increase of 19% from"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "2,675,846",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Gross profit",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Gross profit | 1,833,201 | 2,539,098 | 2,675,846 | 3,438,561 | 5,214,944"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "1,833,201",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Gross profit",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Gross profit | 1,833,201 | 2,539,098 | 2,675,846 | 3,438,561 | 5,214,944"
+  },
+  {
+   "m": "gpm",
+   "period": "current",
+   "raw": "36.5%",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Gross profit margin",
+   "col": "Second Quarter 2025 Highlights",
+   "quote": "Gross profit margin reached 36.5%, improving from 29.9% in the same period of 2024."
+  },
+  {
+   "m": "gpm",
+   "period": "prior",
+   "raw": "29.9%",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Gross profit margin",
+   "col": "same period of 2024",
+   "quote": "Gross profit margin reached 36.5%, improving from 29.9% in the same period of 2024."
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,424,234)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Total operating expenses",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Total operating expenses | (2,418,336 | (2,524,090 | (2,424,234 | (4,842,292 | (4,948,324"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(2,418,336)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Total operating expenses",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Total operating expenses | (2,418,336 | (2,524,090 | (2,424,234 | (4,842,292 | (4,948,324"
+  },
+  {
+   "m": "sm_exp",
+   "period": "current",
+   "raw": "(1,048,189)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Sales and marketing expenses",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Sales and marketing expenses | (1,035,596 | (1,166,975 | (1,048,189 | (1,962,655 | (2,215,164"
+  },
+  {
+   "m": "sm_exp",
+   "period": "prior",
+   "raw": "(1,035,596)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Sales and marketing expenses",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Sales and marketing expenses | (1,035,596 | (1,166,975 | (1,048,189 | (1,962,655 | (2,215,164"
+  },
+  {
+   "m": "ga_exp",
+   "period": "current",
+   "raw": "(509,631)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "General and administrative expenses",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "General and administrative expenses | (488,039 | (515,638 | (509,631 | (1,019,816 | (1,025,269"
+  },
+  {
+   "m": "ga_exp",
+   "period": "prior",
+   "raw": "(488,039)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "General and administrative expenses",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "General and administrative expenses | (488,039 | (515,638 | (509,631 | (1,019,816 | (1,025,269"
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "(866,414)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Research and development expenses",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Research and development expenses | (894,701 | (841,477 | (866,414 | (1,859,821 | (1,707,891"
+  },
+  {
+   "m": "rd_exp",
+   "period": "prior",
+   "raw": "(894,701)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Research and development expenses",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Research and development expenses | (894,701 | (841,477 | (866,414 | (1,859,821 | (1,707,891"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "251,612",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "(Loss)/profit from operations",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "(Loss)/profit from operations | (585,135 | 15,008 | 251,612 | (1,403,731 | 266,620"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "(585,135)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "(Loss)/profit from operations",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "(Loss)/profit from operations | (585,135 | 15,008 | 251,612 | (1,403,731 | 266,620"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "current",
+   "raw": "573,151",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted (loss)/profit from operations",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Adjusted (loss)/profit from operations | (283,880 | 342,465 | 573,151 | (796,114 | 915,616"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "prior",
+   "raw": "(283,880)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted (loss)/profit from operations",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Adjusted (loss)/profit from operations | (283,880 | 342,465 | 573,151 | (796,114 | 915,616"
+  },
+  {
+   "m": "other_inc",
+   "period": "current",
+   "raw": "(6,972)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total other (expenses)/income, net",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Total other (expenses)/income, net | (29,168 | (14,097 | (6,972 | 26,359 | (21,069"
+  },
+  {
+   "m": "other_inc",
+   "period": "prior",
+   "raw": "(29,168)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total other (expenses)/income, net",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Total other (expenses)/income, net | (29,168 | (14,097 | (6,972 | 26,359 | (21,069"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "244,640",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "(Loss)/profit before income tax",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "(Loss)/profit before income tax | (614,303 | 911 | 244,640 | (1,377,372 | 245,551"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(614,303)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "(Loss)/profit before income tax",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "(Loss)/profit before income tax | (614,303 | 911 | 244,640 | (1,377,372 | 245,551"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(26,357)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Income tax benefit/(expense)",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Income tax benefit/(expense) | 6,154 | (11,588 | (26,357 | 4,592 | (37,945"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "6,154",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Income tax benefit/(expense)",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Income tax benefit/(expense) | 6,154 | (11,588 | (26,357 | 4,592 | (37,945"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "218,283",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net (loss)/profit",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Net (loss)/profit | (608,149 | (10,677 | 218,283 | (1,372,780 | 207,606"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "(608,149)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net (loss)/profit",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Net (loss)/profit | (608,149 | (10,677 | 218,283 | (1,372,780 | 207,606"
+  },
+  {
+   "m": "np_attr",
+   "period": "current",
+   "raw": "219,002",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders | (608,700 | (9,102 | 219,002 | (1,357,245 | 209,900"
+  },
+  {
+   "m": "np_attr",
+   "period": "prior",
+   "raw": "(608,700)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Net (loss)/profit attributable to the Bilibili Inc.’s shareholders | (608,700 | (9,102 | 219,002 | (1,357,245 | 209,900"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "561,329",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted net (loss)/profit",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Adjusted net (loss)/profit | (270,990 | 361,513 | 561,329 | (726,872 | 922,842"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "prior",
+   "raw": "(270,990)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted net (loss)/profit",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Adjusted net (loss)/profit | (270,990 | 361,513 | 561,329 | (726,872 | 922,842"
+  },
+  {
+   "m": "adj_npm",
+   "period": "current",
+   "raw": "5.2%",
+   "factor": 1,
+   "src": "B5",
+   "row": "NPM (1)",
+   "col": "25Q2",
+   "quote": "5.2%"
+  },
+  {
+   "m": "adj_npm",
+   "period": "prior",
+   "raw": "-4.4%",
+   "factor": 1,
+   "src": "B5",
+   "row": "NPM (1)",
+   "col": "24Q2",
+   "quote": "-4.4%"
+  },
+  {
+   "m": "rev_vas",
+   "period": "current",
+   "raw": "2,836,596",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Value-added services (VAS)",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Value-added services (VAS) | 2,565,888 | 2,807,340 | 2,836,596 | 5,094,797 | 5,643,936"
+  },
+  {
+   "m": "rev_vas",
+   "period": "prior",
+   "raw": "2,565,888",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Value-added services (VAS)",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Value-added services (VAS) | 2,565,888 | 2,807,340 | 2,836,596 | 5,094,797 | 5,643,936"
+  },
+  {
+   "m": "rev_ads",
+   "period": "current",
+   "raw": "2,448,888",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Advertising",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Advertising | 2,037,491 | 1,997,635 | 2,448,888 | 3,706,075 | 4,446,523"
+  },
+  {
+   "m": "rev_ads",
+   "period": "prior",
+   "raw": "2,037,491",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Advertising",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Advertising | 2,037,491 | 1,997,635 | 2,448,888 | 3,706,075 | 4,446,523"
+  },
+  {
+   "m": "rev_games",
+   "period": "current",
+   "raw": "1,612,333",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Mobile games",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Mobile games | 1,007,367 | 1,731,155 | 1,612,333 | 1,990,177 | 3,343,488"
+  },
+  {
+   "m": "rev_games",
+   "period": "prior",
+   "raw": "1,007,367",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Mobile games",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Mobile games | 1,007,367 | 1,731,155 | 1,612,333 | 1,990,177 | 3,343,488"
+  },
+  {
+   "m": "rev_ip",
+   "period": "current",
+   "raw": "439,873",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "IP derivatives and others",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "IP derivatives and others | 516,398 | 467,118 | 439,873 | 1,000,695 | 906,991"
+  },
+  {
+   "m": "rev_ip",
+   "period": "prior",
+   "raw": "516,398",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "IP derivatives and others",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "IP derivatives and others | 516,398 | 467,118 | 439,873 | 1,000,695 | 906,991"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "109.4",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Average daily active users (DAUs)",
+   "col": "Second Quarter 2025 Highlights",
+   "quote": "Average daily active users (DAUs) were 109.4 million, representing an increase of 7% year over year."
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "102",
+   "factor": 1,
+   "src": "B4",
+   "row": "DAUs (mn)",
+   "col": "24Q2",
+   "quote": "102"
+  },
+  {
+   "m": "daily_time",
+   "period": "current",
+   "raw": "105",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Average daily time spent",
+   "col": "Second Quarter 2025",
+   "quote": "Average daily time spent was 105 minutes, up 6"
+  },
+  {
+   "m": "daily_time",
+   "period": "prior",
+   "raw": "99",
+   "factor": 1,
+   "src": "B4",
+   "row": "Average Daily Time Spent Per User",
+   "col": "24Q2",
+   "quote": "99"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "363",
+   "factor": 1,
+   "src": "B3",
+   "row": "MAUs (1) (2)",
+   "col": "25Q2",
+   "quote": "363mn"
+  },
+  {
+   "m": "mpu",
+   "period": "current",
+   "raw": "31",
+   "factor": 1,
+   "src": "B3",
+   "row": "MPUs (1) (3)",
+   "col": "25Q2",
+   "quote": "31mn"
+  },
+  {
+   "m": "cash_td_sti",
+   "period": "current",
+   "raw": "22.29",
+   "factor": 1000,
+   "src": "A1.1",
+   "row": "Cash and cash equivalents, time deposits and short-term investments",
+   "col": "June 30, 2025",
+   "quote": "June 30, 2025, the Company had cash and cash equivalents, time deposits and short-term investments of RMB22.29 billion (US$3.11 billion)."
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "10,675,615",
+   "factor": 0.001,
+   "src": "A2.2",
+   "row": "Cash and cash equivalents",
+   "col": "June 30, 2025",
+   "quote": "Cash and cash equivalents | 10,249,382 | 10,675,615"
+  },
+  {
+   "m": "time_deposits",
+   "period": "current",
+   "raw": "7,396,047",
+   "factor": 0.001,
+   "src": "A2.2",
+   "row": "Time deposits",
+   "col": "June 30, 2025",
+   "quote": "Time deposits | 3,588,475 | 7,396,047"
+  },
+  {
+   "m": "st_invest",
+   "period": "current",
+   "raw": "4,219,143",
+   "factor": 0.001,
+   "src": "A2.2",
+   "row": "Short-term investments",
+   "col": "June 30, 2025",
+   "quote": "Short-term investments | 2,706,535 | 4,219,143"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "38,793,783",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total assets",
+   "col": "June 30, 2025",
+   "quote": "Total assets | 32,698,500 | 38,793,783"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "24,638,025",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total liabilities",
+   "col": "June 30, 2025",
+   "quote": "Total liabilities | 18,594,587 | 24,638,025"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "4,239,833",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Deferred revenue",
+   "col": "June 30, 2025",
+   "quote": "Deferred revenue | 3,802,307 | 4,239,833"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "1,734,988",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Short-term loans and current portion of long-term debt",
+   "col": "June 30, 2025",
+   "quote": "Short-term loans and current portion of long-term debt | 1,571,836 | 1,734,988"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "8,088,858",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Long-term debt",
+   "col": "June 30, 2025",
+   "quote": "Long-term debt | 3,264,153 | 8,088,858"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "14,155,758",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total shareholders’ equity",
+   "col": "June 30, 2025",
+   "quote": "Total shareholders’ equity | 14,103,913 | 14,155,758"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "current",
+   "raw": "419,443,582",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Weighted average number of ordinary shares, basic | 416,287,273 | 420,086,397 | 419,443,582 | 415,780,807 | 419,763,214"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "prior",
+   "raw": "416,287,273",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Weighted average number of ordinary shares, basic | 416,287,273 | 420,086,397 | 419,443,582 | 415,780,807 | 419,763,214"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "437,370,780",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "For the Three Months Ended June 30, 2025",
+   "quote": "Weighted average number of ordinary shares, diluted | 416,287,273 | 420,086,397 | 437,370,780 | 415,780,807 | 431,601,628"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "416,287,273",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "For the Three Months Ended June 30, 2024",
+   "quote": "Weighted average number of ordinary shares, diluted | 416,287,273 | 420,086,397 | 437,370,780 | 415,780,807 | 431,601,628"
+  }
+ ]
+}

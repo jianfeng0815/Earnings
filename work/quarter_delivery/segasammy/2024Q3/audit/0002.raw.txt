@@ -1,0 +1,86 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《Metaphor: ReFantazio》2024年10月11日发行，发售日全球销量超100万份",
+      "ok": false,
+      "reason": "B15 仅连续列明 Oct. 11, 2024、Global、Multi-platform；本批无发售日 Worldwide sales surpassed 1 million units in its release date，B30 引文不在本批，百万销量/实际发行状态无法逐字核验。"
+    },
+    {
+      "text": "产品数据：《SONIC X SHADOW GENERATIONS》2024年10月25日发行，发售日全球销量超100万份",
+      "ok": false,
+      "reason": "B15 仅连续列明 Oct. 25, 2024、Global、Multi-platform；本批无发售日百万销量句，B28 引文不在本批，百万销量/实际发行状态无法逐字核验。"
+    },
+    {
+      "text": "新品管线：《Like a Dragon: Pirate Yakuza in Hawaii》定档2025年2月21日全球多平台（计划）",
+      "ok": true,
+      "reason": "B15 表格行连续列明产品名、Feb. 21, 2025、Global、Multi-platform；块题 Roll-out Schedule 与 Launch 列支持计划排期，无答者/因果强度问题。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B15",
+      "fact": "《TWO POINT MUSEUM》排期 Mar. 5, 2025，Global、Multi-platform",
+      "quote": "TWO POINT MUSEUM                                 Mar. 5, 2025       Global           Multi-platform"
+    },
+    {
+      "code": "B15",
+      "fact": "《Football Manager 25》排期 Mar. 2025，Global、Multi-platform",
+      "quote": "Football Manager 25                                     Mar. 2025        Global           Multi-platform"
+    },
+    {
+      "code": "B15",
+      "fact": "《Sonic Rumble》排期 This Winter，Global，iOS/Android/PC",
+      "quote": "Sonic Rumble                                           This Winter        Global        iOS/Android/PC"
+    },
+    {
+      "code": "B18",
+      "fact": "《Smart Pachislot Shin Hokuto Muso》Jul. 2024 装机，17,398 units，High，New Series",
+      "quote": "Smart Pachislot Shin Hokuto Muso                              Jul. 2024      17,398 units       High       New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《★e Hokuto No Ken 10》Aug. 2024 装机，35,320 units，High，New Series",
+      "quote": "★e Hokuto No Ken 10                                 Aug. 2024      35,320 units      High        New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《P IKUSA no KO Legend of Oda Nobunaga》Sep. 2024 装机，7,554 units，High Middle，New Series",
+      "quote": "P IKUSA no KO Legend of Oda Nobunaga              Sep. 2024       7,554 units    High Middle     New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《Smart Pachislot Initial D 2nd》计划 Oct. 2024 装机，Medium，New Series",
+      "quote": "Smart Pachislot Initial D 2nd                                Oct. 2024               -          Medium      New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《Smart Pachislot Aura Battler Dunbine》计划 Dec. 2024 装机，Medium，New Series",
+      "quote": "Smart Pachislot Aura Battler Dunbine                    Dec. 2024              -          Medium      New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《P Monster Hunter Rise》计划 Nov. 2024 装机，Middle，New Series",
+      "quote": "P Monster Hunter Rise                                 Nov. 2024               -             Middle       New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《★P The Rising of the Shield Hero》计划 Dec. 2024 装机，High Middle，New Series",
+      "quote": "★P The Rising of the Shield Hero                       Dec. 2024              -          High Middle     New Series"
+    },
+    {
+      "code": "B18",
+      "fact": "《★P BLACK LAGOON4 EXTRA BULLET 129ver.》计划 Jan. 2025 装机，Light，Specification Change",
+      "quote": "★P BLACK LAGOON4 EXTRA BULLET 129ver.            Jan. 2025               -               Light          Specification Change"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：《Metaphor: ReFantazio》2024年10月11日发行，发售日全球销量超100万份",
+      "reason": "本批不支持发售日全球销量超100万份；B30 引文非本批、不能作为连续摘录核验，关键 KPI 不应进表。"
+    },
+    {
+      "text": "产品数据：《SONIC X SHADOW GENERATIONS》2024年10月25日发行，发售日全球销量超100万份",
+      "reason": "本批不支持发售日全球销量超100万份；B28 引文非本批、不能作为连续摘录核验，关键 KPI 不应进表。"
+    }
+  ]
+}

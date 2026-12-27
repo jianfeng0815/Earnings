@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Seven Knights Re:BIRTH定5月15日、Game of Thrones: Kingsroad定5月21日发布",
+   "ok": false,
+   "reason": "basis只摘A8前两行并停在including，未连续覆盖完整bullet句；日期和will be released虽可支持，但引文不完整。"
+  },
+  {
+   "text": "新品管线：The King of Fighters AFK将在2Q25发布；2H25计划推5款新作，含The Seven Deadly Sins: Origin",
+   "ok": true,
+   "reason": "A8完整bullet逐字支持2Q25、will be released、2H25 five additional new titles、including The Seven Deadly Sins: Origin及scheduled to be launched，覆盖计划状态和范围。"
+  },
+  {
+   "text": "产品数据：RF ONLINE NEXT于3月20日上线，为收入同比增长驱动之一；仅计入10日仍占总收入3%",
+   "ok": true,
+   "reason": "B.1两句均为完整连续句，逐字支持March 20th、driven by、3% of the total revenue及only 10 days in this quarter。"
+  },
+  {
+   "text": "产品数据：Solo Leveling:ARISE收入环比增长，因留存改善和动画第二季发布",
+   "ok": true,
+   "reason": "B.1完整句逐字支持QoQ、improvements in user retention、release of the anime Season 2及driven by因果。"
+  },
+  {
+   "text": "产品数据：主要收入游戏分布：MARVEL Contest of Champions占9%",
+   "ok": false,
+   "reason": "A5引文只到逗号，是Top revenue generators列表的截断片段，未覆盖到etc.的整句。"
+  },
+  {
+   "text": "业绩会问答：问新作自支付系统是否变更；CEO答RF ONLINE NEXT仅移动支付，PC支付看市场趋势与PC用户需求",
+   "ok": true,
+   "reason": "B.1韩文回答正文与B.2的CEO Kim英文回答覆盖问句重述、RF ONLINE NEXT only mobile payment及market trends/needs of PC users，且有回答正文。"
+  },
+  {
+   "text": "分析：RF ONLINE NEXT上线使韩国、MMORPG收入占比均环比+1%P",
+   "ok": false,
+   "reason": "A6两处引文不是连续完整句，且“基于已选事实”非原文引文；due to the release of RF ONLINE NEXT在basis中未逐字支持韩国占比也由该产品导致的因果强度。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A5",
+   "fact": "A5 还列明1Q25末主要收入游戏占比：Solo Leveling:ARISE 8%、Jackpot World 8%、Lotsa Slots 8%、Cash Frenzy 8%、The Seven Deadly Sins: GRAND CROSS 5%、Raven2 5%、Harry Potter: Hogwarts Mystery 3%。",
+   "quote": "GAME        •  Top revenue generators were evenly distributed: MARVEL Contest of Champions 9%,\n               Solo Leveling:ARISE 8%, Jackpot World 8%, Lotsa Slots 8%, Cash Frenzy 8%,\nPORTFOLIO   The Seven Deadly Sins: GRAND CROSS 5%, Raven2 5%, RF ONLINE NEXT 3%,\n               Harry Potter: Hogwarts Mystery 3%, etc."
+  },
+  {
+   "code": "A8",
+   "fact": "A8 2Q25 管线图示给出 Seven Knights Re:BIRTH、Game of Thrones: Kingsroad、The King of Fighters AFK 的地区/品类/平台标注（含 (Steam)）。",
+   "quote": "                                          2Q25\n\n         Seven Knights Re:BIRTH               Game of Thrones: Kingsroad                 The King of Fighters AFK\n\n                                  Korea                                         Western                                            Global\n                                                                     Open World                                               Collectible                             Turn-based RPG\n                                                                                        Action RPG                                    AFK RPG\n\n                                                                                                     (Steam)"
+  },
+  {
+   "code": "A8",
+   "fact": "A8 2H25 五款新作管线图示还列明其余具名新作：VAMPIR、MONGIL: STAR DIVE、Project SOL、Solo Leveling:ARISE。",
+   "quote": "                                           2H25\n\n                                                The Seven Deadly Sins:       VAMPIR            MONGIL: STAR DIVE                                          Project SOL           Solo Leveling:ARISE                                                                   Origin"
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：RF ONLINE NEXT上线使韩国、MMORPG收入占比均环比+1%P",
+   "reason": "这是分析性因果条目，basis含非原文的“基于已选事实”，A6引文未连续覆盖整句且因果强度外推，不该作为表内产品事实。"
+  }
+ ]
+}

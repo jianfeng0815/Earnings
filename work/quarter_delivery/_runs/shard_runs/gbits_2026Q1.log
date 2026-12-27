@@ -1,0 +1,17 @@
+UNIT gbits 2026Q1 files 1 blocks 23 chars 33943 batches 2
+READ gbits 2026Q1 (1, 0, 0)
+READ gbits 2026Q1 (0, 17, 17)
+FACTS gbits 2026Q1 (1, 6, 6)
+FACTS gbits 2026Q1 (0, 59, 59)
+ASSEMBLE gbits 2026Q1 candidates 17 items 6
+AUDIT gbits 2026Q1 (1, 0, 0)
+AUDIT gbits 2026Q1 (0, 6, 8)
+VERIFY gbits 2026Q1 pass False errors 6 stats {'blocks': 23, 'batches': 2, 'source_chars': 34279, 'input_tokens': 45645, 'output_tokens': 112385, 'calls': 7, 'candidates': 17, 'facts': 59, 'facts_merged': 59, 'items': 6, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['cash_eq_end', 'current'] 原文给出 [20.829449, 4681.55418] (['A16', 'A22'])
+  ERR 数字口径冲突: ['cash_eq_end', 'prior'] 原文给出 [90.977135, 2815.068281] (['A16', 'A22'])
+  ERR 要点#5: non-game / financial / vanity topic: 营业收入
+  ERR 要点#5: non-game / empty-talk wording: 营业收入
+  ERR 要点#6: non-game / financial / vanity topic: 营业收入
+  ERR 要点#6: non-game / empty-talk wording: 营业收入
+
+=== STDERR ===

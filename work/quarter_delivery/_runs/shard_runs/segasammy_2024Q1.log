@@ -1,0 +1,30 @@
+UNIT segasammy 2024Q1 files 3 blocks 109 chars 246748 batches 8
+READ segasammy 2024Q1 (1, 0, 0)
+READ segasammy 2024Q1 (2, 3, 3)
+READ segasammy 2024Q1 (3, 3, 3)
+READ segasammy 2024Q1 (0, 17, 17)
+READ segasammy 2024Q1 (5, 3, 3)
+READ segasammy 2024Q1 (4, 14, 13)
+READ segasammy 2024Q1 (7, 10, 9)
+READ segasammy 2024Q1 (6, 11, 5)
+FACTS segasammy 2024Q1 (1, 6, 6)
+FACTS segasammy 2024Q1 (2, 0, 0)
+FACTS segasammy 2024Q1 (0, 8, 8)
+FACTS segasammy 2024Q1 (4, 0, 0)
+FACTS segasammy 2024Q1 (5, 0, 0)
+FACTS segasammy 2024Q1 (3, 8, 8)
+FACTS segasammy 2024Q1 (7, 0, 0)
+FACTS segasammy 2024Q1 (6, 0, 0)
+ASSEMBLE segasammy 2024Q1 candidates 53 items 8
+AUDIT segasammy 2024Q1 (1, 0, 0)
+AUDIT segasammy 2024Q1 (2, 1, 0)
+AUDIT segasammy 2024Q1 (3, 1, 2)
+AUDIT segasammy 2024Q1 (0, 1, 5)
+AUDIT segasammy 2024Q1 (5, 0, 0)
+AUDIT segasammy 2024Q1 (4, 2, 5)
+AUDIT segasammy 2024Q1 (6, 1, 6)
+AUDIT segasammy 2024Q1 (7, 3, 3)
+VERIFY segasammy 2024Q1 pass False errors 1 stats {'blocks': 109, 'batches': 8, 'source_chars': 248395, 'input_tokens': 160223, 'output_tokens': 429174, 'calls': 25, 'candidates': 53, 'facts': 9, 'facts_merged': 9, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 21, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 10}
+  ERR 要点#6: non-game / empty-talk wording: 聚焦
+
+=== STDERR ===

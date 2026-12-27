@@ -1,0 +1,16 @@
+UNIT capcom 2025Q4 files 3 blocks 30 chars 98171 batches 3
+READ capcom 2025Q4 (0, 10, 10)
+READ capcom 2025Q4 (2, 24, 24)
+READ capcom 2025Q4 (1, 15, 15)
+FACTS capcom 2025Q4 (1, 2, 2)
+FACTS capcom 2025Q4 (0, 7, 7)
+FACTS capcom 2025Q4 (2, 12, 12)
+ASSEMBLE capcom 2025Q4 candidates 49 items 7
+AUDIT capcom 2025Q4 (0, 4, 3)
+AUDIT capcom 2025Q4 (1, 3, 4)
+AUDIT capcom 2025Q4 (2, 2, 8)
+VERIFY capcom 2025Q4 pass False errors 2 stats {'blocks': 30, 'batches': 3, 'source_chars': 98665, 'input_tokens': 74377, 'output_tokens': 221009, 'calls': 10, 'candidates': 49, 'facts': 12, 'facts_merged': 12, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 15, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+  ERR 要点#1: no game-business anchor
+  ERR 复核发现未进表的重点: 业绩会问答称 DevilMayCryseries 目录销售本财年上半年超出初始预期，受第一季度动画上线同步的定价措施推动 (C)
+
+=== STDERR ===

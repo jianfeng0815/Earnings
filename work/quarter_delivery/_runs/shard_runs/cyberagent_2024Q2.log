@@ -1,0 +1,23 @@
+UNIT cyberagent 2024Q2 files 5 blocks 68 chars 172557 batches 6
+READ cyberagent 2024Q2 (0, 0, 0)
+READ cyberagent 2024Q2 (1, 0, 0)
+READ cyberagent 2024Q2 (2, 0, 0)
+READ cyberagent 2024Q2 (3, 2, 2)
+READ cyberagent 2024Q2 (5, 5, 5)
+READ cyberagent 2024Q2 (4, 4, 3)
+FACTS cyberagent 2024Q2 (0, 9, 9)
+FACTS cyberagent 2024Q2 (1, 9, 9)
+FACTS cyberagent 2024Q2 (2, 10, 10)
+FACTS cyberagent 2024Q2 (3, 38, 38)
+FACTS cyberagent 2024Q2 (4, 3, 3)
+FACTS cyberagent 2024Q2 (5, 18, 18)
+ASSEMBLE cyberagent 2024Q2 candidates 10 items 4
+AUDIT cyberagent 2024Q2 (0, 0, 0)
+AUDIT cyberagent 2024Q2 (1, 0, 0)
+AUDIT cyberagent 2024Q2 (2, 0, 0)
+AUDIT cyberagent 2024Q2 (3, 0, 1)
+AUDIT cyberagent 2024Q2 (5, 2, 3)
+AUDIT cyberagent 2024Q2 (4, 2, 3)
+VERIFY cyberagent 2024Q2 pass True errors 0 stats {'blocks': 68, 'batches': 6, 'source_chars': 173521, 'input_tokens': 110778, 'output_tokens': 289657, 'calls': 19, 'candidates': 10, 'facts': 42, 'facts_merged': 42, 'items': 4, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 12}
+
+=== STDERR ===

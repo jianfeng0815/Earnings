@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "contract_liab_game",
+   "period": "current",
+   "raw": "26,705,000",
+   "factor": 0.001,
+   "src": "A248",
+   "row": "게임",
+   "col": "계약부채(주2)",
+   "quote": "부문         게임                              1,736,583           26,705,000",
+   "file": "2025Q4_earnings_Kakao_Games_DART_사업보고서_2025.12.txt",
+   "page": 248
+  },
+  {
+   "m": "contract_liab_game",
+   "period": "prior",
+   "raw": "27,410,036",
+   "factor": 0.001,
+   "src": "A248",
+   "row": "게임",
+   "col": "계약부채(주2)",
+   "quote": "부문         게임                              1,859,484           27,410,036",
+   "file": "2025Q4_earnings_Kakao_Games_DART_사업보고서_2025.12.txt",
+   "page": 248
+  },
+  {
+   "m": "options_out",
+   "period": "current",
+   "raw": "713,296",
+   "factor": 1e-06,
+   "src": "A245",
+   "row": "주식기준보상약정 합계",
+   "col": "미행사 기말수량",
+   "quote": "주식기준보상약정 합계                 　                　          825,433          112,137          713,296          712,296",
+   "file": "2025Q4_earnings_Kakao_Games_DART_사업보고서_2025.12.txt",
+   "page": 245
+  }
+ ]
+}

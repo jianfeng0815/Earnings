@@ -1,0 +1,26 @@
+UNIT gbits 2024Q1 files 1 blocks 23 chars 36848 batches 2
+READ gbits 2024Q1 (1, 0, 0)
+READ gbits 2024Q1 (0, 14, 13)
+FACTS gbits 2024Q1 (1, 17, 17)
+FACTS gbits 2024Q1 (0, 48, 48)
+ASSEMBLE gbits 2024Q1 candidates 13 items 6
+AUDIT gbits 2024Q1 (1, 0, 0)
+AUDIT gbits 2024Q1 (0, 6, 6)
+VERIFY gbits 2024Q1 pass False errors 20 stats {'blocks': 23, 'batches': 2, 'source_chars': 37201, 'input_tokens': 46691, 'output_tokens': 112938, 'calls': 7, 'candidates': 13, 'facts': 48, 'facts_merged': 48, 'items': 6, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['op_profit', 'current'] 原文给出 [125.973637, 350.09932] (['A15', 'A22'])
+  ERR 数字口径冲突: ['op_profit', 'prior'] 原文给出 [245.854399, 457.269365] (['A15', 'A22'])
+  ERR 数字口径冲突: ['pbt', 'current'] 原文给出 [125.835412, 350.238882] (['A15', 'A22'])
+  ERR 数字口径冲突: ['pbt', 'prior'] 原文给出 [245.676784, 456.674841] (['A15', 'A22'])
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [8.302707, 51.30805] (['A15', 'A22'])
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [10.693181, 75.750995] (['A15', 'A22'])
+  ERR 数字口径冲突: ['net_income', 'current'] 原文给出 [117.532706, 298.930831] (['A15', 'A22'])
+  ERR 数字口径冲突: ['net_income', 'prior'] 原文给出 [234.983603, 380.923846] (['A15', 'A22'])
+  ERR 数字口径冲突: ['ocf', 'current'] 原文给出 [25.066423, 230.570534] (['A17', 'A23'])
+  ERR 数字口径冲突: ['ocf', 'prior'] 原文给出 [8.404892, 245.586232] (['A17', 'A23'])
+  ERR 数字口径冲突: ['cfi', 'current'] 原文给出 [-287.984114, 19.011077] (['A17', 'A23'])
+  ERR 数字口径冲突: ['cfi', 'prior'] 原文给出 [-320.808524, -23.100431] (['A17', 'A23'])
+  ERR 数字口径冲突: ['cff', 'current'] 原文给出 [-17.831443, -14.25206] (['A18', 'A24'])
+  ERR 数字口径冲突: ['cff', 'prior'] 原文给出 [-10.624978, -8.661875] (['A18', 'A24'])
+  ERR 数字口径冲突: ['cash_eq_end', 'current'] 原文给出 [201.507991, 2330.270081] (['A18', 'A24'])
+
+=== STDERR ===

@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Chrono Odyssey》2025年6月首次全球CBT近200万名测试申请者；核心用户内测定明年初，年底前分享改进和开发状态。",
+   "ok": false,
+   "reason": "本批可核到的B.1引文是连续整句，但仅支持first CBT反馈及年底前分享状态；2025年6月、近200万申请者、明年初核心用户内测没有本批连续整句支撑，数字/日期/计划状态不足。"
+  },
+  {
+   "text": "产品数据：《PUBG》旺季流量稳定，联动更新推动Q3 PC游戏收入同比增25%、环比增188%至KRW 42.7 billion。",
+   "ok": true,
+   "reason": "两条B.1引文均为连续整句，逐字支持PUBG旺季流量稳定、collaboration update、Q3 PC收入25% YoY、188% QoQ、KRW 42.7 billion及on the back of/drove的因果强度；不是纯财务复述。"
+  },
+  {
+   "text": "产品数据：《Path of Exile 2》8月第二次大规模更新聚焦玩法多样化、系统便利性改善，带动核心用户回归并维持高留存。",
+   "ok": true,
+   "reason": "B.1连续两句逐字支持Path of Exile 2、August、second large-scale update、玩法多样化/系统便利性、As a result的核心用户回归与high retention rate。"
+  },
+  {
+   "text": "战略指引：《Odin Domestic》Q4拟通过new classes、class change和P2P trading system等更新维持长期运营和收入韧性。",
+   "ok": true,
+   "reason": "B.1连续引文覆盖整句，逐字支持Odin Domestic、In the fourth quarter、new classes/class change/P2P trading system等更新及will maintain的长期运营/收入韧性计划状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "《Odin》韩国市场在竞品多发新作下仍保持稳健收入和指标。",
+   "quote": "In mobile games, Odin in the domestic market kept its solid revenue and metrics despite competitors releasing multiple new titles."
+  },
+  {
+   "code": "B.1",
+   "fact": "《ArcheAge War》和《Odin Global》表现向下趋稳，带动移动游戏收入同比下降34%、环比下降16%至KRW 84.8 billion。",
+   "quote": "Performance from ArcheAge War and Odin Global stabilized downwards, driving mobile game revenue down 34% year on year and 16% QoQ to KRW 84.8 billion."
+  },
+  {
+   "code": "B.1",
+   "fact": "《Odin Domestic》6月四周年更新影响持续，高密度PVP内容server invasion扩大核心用户时长并维持流量/用户活跃等质量指标。",
+   "quote": "Odin Domestic saw impact from four-year anniversary update in June persist. High-density PVP content like the server invasion helped to expand core users' time spent and sustain quality metrics like traffic and user activity, reaffirming the power of updates and long-term competitiveness of the IP."
+  },
+  {
+   "code": "B.1",
+   "fact": "《ArcheAge War》10月通过服务器整合配置新的竞争动态，并围绕大规模国家战玩法稳定指标。",
+   "quote": "ArcheAge War has configured new competitive dynamics by way of server integration back in October, and now we're focusing on keeping the performance metrics stable by building upon the fun of large-scale nation versus nation combat."
+  },
+  {
+   "code": "B.1",
+   "fact": "《ArcheAge Chronicles》为面向西方核心用户群的测试提升build completeness。",
+   "quote": "ArcheAge Chronicles is scaling up its build completeness in time for the test against Western core user base."
+  },
+  {
+   "code": "B.1",
+   "fact": "XLGAMES新品《THE CUBE, SAVE US Demo》通过Steam Next Fest成功发布。",
+   "quote": "A new title from XLGAMES, THE CUBE, SAVE US Demo, has been successfully released through Steam Next Fest as we expand our reach into the global PC portfolio."
+  },
+  {
+   "code": "B.1",
+   "fact": "《Path of Exile 2》官方发布前将继续基于社区沟通改善内容深度并调整游戏平衡。",
+   "quote": "Path of Exile 2 went through its second large-scale update in August, focusing on diversifying play patterns and improving overall system convenience. As a result, we drove core users to return back to the game and have sustained high retention rate. Also, based on stronger communication with the community, we will continue to improve on the depth of the content and adjust game balance until the time for the official release."
+  }
+ ],
+ "junk": []
+}

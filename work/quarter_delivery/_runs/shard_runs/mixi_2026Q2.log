@@ -1,0 +1,23 @@
+UNIT mixi 2026Q2 files 3 blocks 75 chars 154975 batches 5
+READ mixi 2026Q2 (1, 1, 1)
+READ mixi 2026Q2 (0, 2, 2)
+READ mixi 2026Q2 (2, 2, 2)
+READ mixi 2026Q2 (3, 7, 7)
+READ mixi 2026Q2 (4, 4, 4)
+FACTS mixi 2026Q2 (0, 0, 0)
+FACTS mixi 2026Q2 (1, 30, 30)
+FACTS mixi 2026Q2 (4, 0, 0)
+FACTS mixi 2026Q2 (2, 15, 15)
+FACTS mixi 2026Q2 (3, 4, 4)
+ASSEMBLE mixi 2026Q2 candidates 16 items 3
+AUDIT mixi 2026Q2 (0, 0, 1)
+AUDIT mixi 2026Q2 (1, 0, 1)
+AUDIT mixi 2026Q2 (2, 1, 1)
+AUDIT mixi 2026Q2 (3, 1, 2)
+AUDIT mixi 2026Q2 (4, 2, 2)
+VERIFY mixi 2026Q2 pass False errors 3 stats {'blocks': 75, 'batches': 5, 'source_chars': 156069, 'input_tokens': 103330, 'output_tokens': 294815, 'calls': 16, 'candidates': 16, 'facts': 27, 'facts_merged': 27, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 5}
+  ERR 数字口径冲突: ['seg_inv_rev', 'prior'] 原文给出 [582.0, 2055.0] (['A13', 'B20', 'B39'])
+  ERR 数字口径冲突: ['seg_inv_ebitda', 'prior'] 原文给出 [39.0, 1505.0] (['A13', 'B20', 'B39'])
+  ERR 复核发现未进表的重点: 《FamilyAlbum》截至June 30, 2026海外用户占总用户42.7%，北美约占总用户20% (B37)
+
+=== STDERR ===

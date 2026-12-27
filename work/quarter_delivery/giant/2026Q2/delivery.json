@@ -1,0 +1,27 @@
+{
+ "slug": "giant",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 154,
+  "batches": 11,
+  "source_chars": 336077,
+  "input_tokens": 323420,
+  "output_tokens": 372379,
+  "calls": 34,
+  "candidates": 33,
+  "facts": 27,
+  "facts_merged": 27,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 10,
+  "audit_missing_rejected_by_content_rules": 3,
+  "read_batches_without_candidates": 29
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_巨人网络_Semi_Annual_Report.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

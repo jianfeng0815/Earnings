@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《DRAGON BALL: Sparking! ZERO》销售出色，部分推广含合作开发；与动画 Dragon Ball DAIMA 达成200万下载。",
+   "ok": false,
+   "reason": "basis虽能在B9/B10找到，但均为片段且未覆盖整句/完整bullet；跨块拼接把B9销售与推广、B10下载混成一个产品数据，2 million downloads未明确归属《DRAGON BALL: Sparking! ZERO》，也未支持“与动画达成”的因果/关联强度。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B14",
+   "fact": "正在开发 THE IDOLM@STER TOURS。",
+   "quote": "Developing THE IDOLM@STER TOURS"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《DRAGON BALL: Sparking! ZERO》销售出色，部分推广含合作开发；与动画 Dragon Ball DAIMA 达成200万下载。",
+   "reason": "不应进表：引文未覆盖整句且跨B9/B10拼接；2 million downloads只与anime Dragon Ball DAIMA同现，未具名游戏产品、未明确是《DRAGON BALL: Sparking! ZERO》的KPI，B9的Some promotions也不是产品级数据。"
+  }
+ ]
+}

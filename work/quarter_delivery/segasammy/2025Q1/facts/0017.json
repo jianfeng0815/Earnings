@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "644.7",
+   "factor": 1000,
+   "src": "B45.1",
+   "row": "2025",
+   "col": "Assets",
+   "quote": "644.7"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "653.9",
+   "factor": 1000,
+   "src": "B45.1",
+   "row": "2024",
+   "col": "Assets",
+   "quote": "653.9"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "263,173",
+   "factor": 1,
+   "src": "B46.1",
+   "row": "Total liabilities",
+   "col": "2025",
+   "quote": "263,173"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "296,292",
+   "factor": 1,
+   "src": "B46.1",
+   "row": "Total liabilities",
+   "col": "2024",
+   "quote": "296,292"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "381.6",
+   "factor": 1000,
+   "src": "B45.1",
+   "row": "2025",
+   "col": "Net assets",
+   "quote": "381.6"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "357.7",
+   "factor": 1000,
+   "src": "B45.1",
+   "row": "2024",
+   "col": "Net assets",
+   "quote": "357.7"
+  }
+ ]
+}

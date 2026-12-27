@@ -1,0 +1,134 @@
+{
+ "facts": [
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "100062",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Net profit /(loss)",
+   "col": "01.01.2024–31.03.2024",
+   "quote": "Net profit /(loss)\n10\n0 0\n62\n69 400"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "69400",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Net profit /(loss)",
+   "col": "01.01.2023–31.03.2023*",
+   "quote": "Net profit /(loss)\n10\n0 0\n62\n69 400"
+  },
+  {
+   "m": "cash_reserves",
+   "period": "current",
+   "raw": "1446129",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "The total value of financial reserves in the form of Cash and cash equivalents, bank deposits over 3 months and liquid financial assets in the form of the purchased Treasury bonds",
+   "col": "as at 31 March 2024",
+   "quote": "The tot\nal value\nof financ\nial rese\nrves in th\ne form of\nC\nash and cash equivalents, bank dep\nosits over\n3 months\nand liquid financial\nassets in the f\norm of\nthe\npurchase\nd\nTreasury\nbonds\n(collectively included in curre\nnt and non\n-\ncurrent\nO\nther financial asset\ns\n) h\ne\nld\nby th\ne Group as at 31\nMarch\n2024 amoun\nted\nto PLN 1\n446\n1\n29 thou\nsand"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2723219",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "TOTAL ASSETS",
+   "col": "31.03.2024",
+   "quote": "TOTAL ASSETS\n2 723\n219\n2 6\n13 50\n0\n2 313 495"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "2313495",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "TOTAL ASSETS",
+   "col": "31.03.2023*",
+   "quote": "TOTAL ASSETS\n2 723\n219\n2 6\n13 50\n0\n2 313 495"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "35814",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n35 814\n38\n774\n32 25\n0"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "32250",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2023*",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n35 814\n38\n774\n32 25\n0"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "180320",
+   "factor": 0.001,
+   "src": "A18",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "CURRENT LIABILITIES\n180 320\n171 5\n03\n177 4\n83"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "177483",
+   "factor": 0.001,
+   "src": "A18",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2023*",
+   "quote": "CURRENT LIABILITIES\n180 320\n171 5\n03\n177 4\n83"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "2507085",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "EQUITY",
+   "col": "31.03.2024",
+   "quote": "EQUITY\n2 507\n0\n85\n2 403 223\n2 103 762"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "2103762",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "EQUITY",
+   "col": "31.03.2023*",
+   "quote": "EQUITY\n2 507\n0\n85\n2 403 223\n2 103 762"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Share capital",
+   "col": "31.03.2024",
+   "quote": "Share capit\nal\n11\n,\n22\n99 911\n99 911\n1\n00 771"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "100771",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Share capital",
+   "col": "31.03.2023*",
+   "quote": "Share capit\nal\n11\n,\n22\n99 911\n99 911\n1\n00 771"
+  }
+ ]
+}

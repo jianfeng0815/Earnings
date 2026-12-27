@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "intang",
+   "period": "current",
+   "raw": "179,234,535",
+   "factor": 0.001,
+   "src": "A64",
+   "row": "분기말 순장부가액",
+   "col": "합 계",
+   "quote": "분기말 순장부가액           755,760  72,734,783  28,156,587  77,587,405  179,234,535",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 64
+  },
+  {
+   "m": "intang",
+   "period": "prior",
+   "raw": "167,562,761",
+   "factor": 0.001,
+   "src": "A64",
+   "row": "분기말 순장부가액",
+   "col": "합 계",
+   "quote": "분기말 순장부가액          292,310  73,275,890  30,642,829   63,351,732  167,562,761",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 64
+  },
+  {
+   "m": "amort",
+   "period": "current",
+   "raw": "(1,925,053)",
+   "factor": -0.001,
+   "src": "A64",
+   "row": "무형자산상각비",
+   "col": "합 계",
+   "quote": "무형자산상각비              (56,521)          -  (1,868,532)          -   (1,925,053)",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 64
+  },
+  {
+   "m": "amort",
+   "period": "prior",
+   "raw": "(2,357,737)",
+   "factor": -0.001,
+   "src": "A64",
+   "row": "무형자산상각비",
+   "col": "합 계",
+   "quote": "무형자산상각비              (18,319)         -  (2,339,418)          -   (2,357,737)",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 64
+  },
+  {
+   "m": "intang_impair",
+   "period": "current",
+   "raw": "(511,564)",
+   "factor": -0.001,
+   "src": "A64",
+   "row": "무형자산손상차손(환입)",
+   "col": "합 계",
+   "quote": "무형자산손상차손(환입)          -          -          -    (511,564)     (511,564)",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 64
+  },
+  {
+   "m": "borrow_nc",
+   "period": "current",
+   "raw": "9,500,000",
+   "factor": 0.001,
+   "src": "A70",
+   "row": "장기차입금",
+   "col": "당분기말",
+   "quote": "장기차입금                                      9,500,000                 103,600,000",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 70
+  },
+  {
+   "m": "lease_nc",
+   "period": "current",
+   "raw": "7,497,874",
+   "factor": 0.001,
+   "src": "A72",
+   "row": "비유동",
+   "col": "당분기말",
+   "quote": "비유동                                          7,497,874                    8,329,136",
+   "file": "2024Q1_earnings_WeMade_DART_분기보고서_2024.03.txt",
+   "page": 72
+  }
+ ]
+}

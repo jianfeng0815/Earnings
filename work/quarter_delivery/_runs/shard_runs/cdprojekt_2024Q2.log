@@ -1,0 +1,30 @@
+UNIT cdprojekt 2024Q2 files 4 blocks 125 chars 201775 batches 7
+READ cdprojekt 2024Q2 (0, 0, 0)
+READ cdprojekt 2024Q2 (3, 0, 0)
+READ cdprojekt 2024Q2 (2, 0, 0)
+READ cdprojekt 2024Q2 (4, 0, 0)
+READ cdprojekt 2024Q2 (1, 3, 3)
+READ cdprojekt 2024Q2 (5, 6, 6)
+READ cdprojekt 2024Q2 (6, 15, 15)
+FACTS cdprojekt 2024Q2 (1, 5, 5)
+FACTS cdprojekt 2024Q2 (2, 1, 1)
+FACTS cdprojekt 2024Q2 (0, 7, 7)
+FACTS cdprojekt 2024Q2 (5, 6, 6)
+FACTS cdprojekt 2024Q2 (4, 0, 0)
+FACTS cdprojekt 2024Q2 (3, 1, 1)
+ASSEMBLE cdprojekt 2024Q2 candidates 24 items 7
+AUDIT cdprojekt 2024Q2 (0, 0, 0)
+AUDIT cdprojekt 2024Q2 (2, 0, 0)
+AUDIT cdprojekt 2024Q2 (3, 0, 0)
+AUDIT cdprojekt 2024Q2 (4, 0, 0)
+AUDIT cdprojekt 2024Q2 (1, 0, 2)
+AUDIT cdprojekt 2024Q2 (5, 3, 0)
+AUDIT cdprojekt 2024Q2 (6, 4, 6)
+VERIFY cdprojekt 2024Q2 pass False errors 5 stats {'blocks': 125, 'batches': 7, 'source_chars': 203699, 'input_tokens': 233922, 'output_tokens': 276779, 'calls': 21, 'candidates': 24, 'facts': 8, 'facts_merged': 8, 'items': 7, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 6 批数字答案未做引文核对
+  ERR 要点#3: no game-business anchor
+  ERR 要点#4: no game-business anchor
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

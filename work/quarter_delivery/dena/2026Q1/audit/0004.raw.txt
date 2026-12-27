@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：问FY2026营业利润同比预降背景；答游戏业务收入利润预降，因《Pokémon Trading Card Game Pocket》上财年主要在上半年的显著初始表现已计入",
+      "ok": true,
+      "reason": "B1 引文连续覆盖 Q1 与 A1 首句，Okamura、FY2026、Game Business、产品名、previous FY/first half、expect/as 因果均一致；是具名产品业务说明。"
+    },
+    {
+      "text": "业绩会问答：问是否提高成功率；答Soft Launch Strategy分析用户反应、按专有里程碑筛选，FY2026预计1-2款正式运营",
+      "ok": false,
+      "reason": "B2 问题引文仅取句尾「probability of success?」，未连续覆盖 Q6 完整句；且要点无具名产品，只是 Soft Launch Strategy/未命名 titles 预期，按规则 false。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B1",
+      "fact": "本季问答另称《Pokémon Trading Card Game Pocket》的表现将继续成为游戏业务驱动，且 soft launch strategy 新作正在推进。",
+      "quote": "Okamura: For the Game Business, we expect a decrease in revenue and\nprofit, as the significant initial performance of Pokémon Trading Card Game\nPocket in the previous FY, primarily in the first half, has been taken into\naccount.\nWe expect performance of this title will continue to be the driver for the\nbusiness, although the new titles from the soft launch strategy are in progress."
+    }
+  ],
+  "junk": [
+    {
+      "text": "业绩会问答：问是否提高成功率；答Soft Launch Strategy分析用户反应、按专有里程碑筛选，FY2026预计1-2款正式运营",
+      "reason": "B2 问题引文只截句尾，未覆盖完整问句；内容是没有具名产品的 Soft Launch Strategy 过程及 1-2 个未命名 titles 预期，属于不应进表的策略/未具名预期。"
+    }
+  ]
+}

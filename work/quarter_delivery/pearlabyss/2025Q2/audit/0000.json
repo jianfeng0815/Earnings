@@ -1,0 +1,72 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Crimson Desert延一季度至Q1 2026；因线下发行、配音、主机认证等准备耗时超预期",
+   "ok": false,
+   "reason": "引文[B1]截在逗号前，不是完整句摘录；C.2支持延期原因和一季度，但未给Q1 2026完整定档句。"
+  },
+  {
+   "text": "新品管线：EVE Frontier列Demo test；Q3将继续Founder's Access并验证游戏",
+   "ok": true,
+   "reason": "A4整行列Demo test，C.1两句连续完整；Q3继续Founder's Access与验证游戏均有逐字支持。"
+  },
+  {
+   "text": "战略指引：Black Desert console推出PlayStation 5和Xbox Series X|S，年内提供PC level内容",
+   "ok": false,
+   "reason": "三条basis均为截断句或断头，B4还停在and we；PS5/Xbox与年内PC level内容本身有原文，但引文未覆盖整句。"
+  },
+  {
+   "text": "业绩会问答：问Crimson Desert能否Q1 of 2026上线；CEO答内部已定日期，延期不超一季度",
+   "ok": false,
+   "reason": "B6问句只摘that...短语且未具名Crimson Desert；C.2把一句拆成两段；延期不超一季度把do our best承诺写成确定结论。"
+  },
+  {
+   "text": "业绩会问答：问Q4承诺失守及GTA 5类情况会否重演；CEO答属战略选择、准备耗时超预期",
+   "ok": false,
+   "reason": "多处引文为跨行截断或断头，GTA 5类似情况问句未覆盖整句；C.2的### Heo Jin-young (CEO, Pearl Abyss)标题式引文不在本批块中。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B2",
+   "fact": "2Q25 Black Desert PC 新增 Land of the Morning Light Donghae Golden Pig King Boss 难度并改进 Siege War 与 Node War。",
+   "quote": "Black Desert in Q2 added a new difficulty level to Land of the Morning Light Donghae Golden Pig King Boss, improved Siege War and Node War, and heightened gameplay for users."
+  },
+  {
+   "code": "B2",
+   "fact": "2Q25 Black Desert 移动端更新 Rabam skills 与 Atoraxxion: Vahmalkea，后者支持五名队员连续共同游玩。",
+   "quote": "In case of mobile, we updated Rabam skills where strong attacks could be made, as well as Atoraxxion: Vahmalkea, where five party members can play the game together consecutively and added more fun to the game."
+  },
+  {
+   "code": "B2",
+   "fact": "2Q25 EVE Online 上线 Legion expansion pack（freelancer mission 和 new warships），并通过游戏内活动及产品构成调整实现自 2016 年 Q4 以来最佳表现。",
+   "quote": "For EVE Online, we launched the Legion expansion pack, including freelancer mission and new warships, and through diverse events in the game, as well as changing of the product composition, demonstrated the best performance since Q4 of 2016."
+  },
+  {
+   "code": "B4",
+   "fact": "3Q25/7月 Black Desert PC 已上线新职业 Wukong，并计划展示 naval PVP Blue Battlefield、更新新地区 Edania。",
+   "quote": "Black Desert in July launched new class, Wukong, which uses powerful as the major weapon, and is planning to showcase our naval PVP content, Blue Battlefield, which is a PVP content which takes place at sea. In addition, we plan to update Edania, a new region, and with the playing method, which is different from the existing Black Desert hunting ground, as well as a difficulty level which encourages player sense of challenge."
+  },
+  {
+   "code": "B4",
+   "fact": "3Q25 Black Desert console 基于新设备快速更新新职业 Deadeye、Wukong 与新 Exalted Land Ulukita。",
+   "quote": "In case of Black Desert console, based on new devices, new class Deadeye and Wukong, as well as new Exalted Land Ulukita, was quickly updated and is providing an environment where console users can enjoy content like PC users and become duly immersed."
+  },
+  {
+   "code": "B4",
+   "fact": "3Q25 Black Desert 移动端披露 LoML 新地区 Seoul 与 new quest Seonin，且 LoML Seoul 已于 7 月更新并复刻 Gwanghwamun 与 Gyeongbokgung Palace。",
+   "quote": "In case of mobile, we hosted the Heidel Ball and revealed second half update plans, including Land of the Morning Light, new region Seoul, and new quest, Seonin. In particular, we recreated Gwanghwamun and Gyeongbokgung Palace in Land of the Morning Light, Seoul, which was updated in July, and provided a realistic experience of actually traveling in Seoul."
+  },
+  {
+   "code": "B4",
+   "fact": "3Q25 EVE 计划对 Q2 的 Legion 扩展包进行追加更新，并举办 Annual Alliance Tournament。",
+   "quote": "For EVE, we plan to have the Legion expansion pack additional updates that was given in Q2, and hold the Annual Alliance Tournament, an annual PVP game."
+  },
+  {
+   "code": "B4",
+   "fact": "3Q25 Black Desert 在上述更新后 all metrics 从 Heidel Ball 起增长并带动收入，公司预计 Q3 Black Desert 表现显著增长。",
+   "quote": "With a wealth of these updates, all the metrics have been increasing from Heidel Ball and is leading to revenues, and we expect Q3 Black Desert performance to significantly increase."
+  }
+ ],
+ "junk": []
+}

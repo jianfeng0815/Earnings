@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Kingdom Come: Deliverance II》于4 February成功发布，为FY 2024/25关键发行。",
+   "ok": true,
+   "reason": "A8 三行引文连续构成完整句，逐字支持产品名、key game release of FY 2024/25、4 February 与 successfully released。"
+  },
+  {
+   "text": "新品管线：Killing Floor 3定档25 March 2025，计划Q4末跨平台发行。",
+   "ok": true,
+   "reason": "A8 两行引文连续构成完整句，逐字支持 got a release date、planned launch across platforms late in Q4 与 25 March 2025。"
+  },
+  {
+   "text": "产品数据：《Kingdom Come: Deliverance II》首24小时售出超1 million copies、迄今接近2 million，Steam峰值同时在线超250,000",
+   "ok": false,
+   "reason": "basis 跳跃拼接：首行截断前句后跳至 The game has by today sold，省略中间内容，不是连续摘录且未覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A8",
+   "fact": "Q4 新品发行名单还包括 Star Wars: Jedi Power Battles、Tomb Raider IV-VI Remastered，以及 Wreckfest 2（early access on PC）。",
+   "quote": "In Q4, new releases include, Hyper Light Breaker, Star Wars: Jedi Power Battles, Kingdom\n                           Come: Deliverance II, Tomb Raider IV-VI Remastered, Killing Floor 3 and Wreckfest 2 (early\n                              access on PC)."
+  },
+  {
+   "code": "A8",
+   "fact": "Hyper Light Breaker 由 Hearth Machine 开发、Arc Games 发行，于 14 January 2025 在 Steam（PC）以 early access 发布。",
+   "quote": "Hyper Light Breaker, developed by external studio Hearth Machine and\n                                published by Arc Games, was released in early access on Steam (PC) on 14 January 2025."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Kingdom Come: Deliverance II》首24小时售出超1 million copies、迄今接近2 million，Steam峰值同时在线超250,000",
+   "reason": "basis 跳跃拼接，首行截断前句且省略中间内容，不是连续摘录且未覆盖整句；当前条目按引文规则应删除。"
+  }
+ ]
+}

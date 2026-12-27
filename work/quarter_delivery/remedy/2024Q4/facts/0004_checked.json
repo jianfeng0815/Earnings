@@ -1,0 +1,148 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "99,333",
+   "factor": 0.001,
+   "src": "B4",
+   "row": "Balance sheet total",
+   "col": "2024",
+   "quote": "Balance sheet total                                     99,333           79,260           99,552",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "79,260",
+   "factor": 0.001,
+   "src": "B4",
+   "row": "Balance sheet total",
+   "col": "2023",
+   "quote": "Balance sheet total                                     99,333           79,260           99,552",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "25,277",
+   "factor": 0.001,
+   "src": "B4",
+   "row": "Net cash",
+   "col": "2024",
+   "quote": "Net cash                                                25,277            23,762          49,860",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "23,762",
+   "factor": 0.001,
+   "src": "B4",
+   "row": "Net cash",
+   "col": "2023",
+   "quote": "Net cash                                                25,277            23,762          49,860",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "70.9%",
+   "factor": 1,
+   "src": "B4",
+   "row": "Equity ratio, %",
+   "col": "2024",
+   "quote": "Equity ratio, %                                        70.9%           85.5%          88.8%",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "85.5%",
+   "factor": 1,
+   "src": "B4",
+   "row": "Equity ratio, %",
+   "col": "2023",
+   "quote": "Equity ratio, %                                        70.9%           85.5%          88.8%",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-36.9%",
+   "factor": 1,
+   "src": "B4",
+   "row": "Net gearing, %",
+   "col": "2024",
+   "quote": "Net gearing, %                                        -36.9%            -35.1%           -56.4%",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-35.1%",
+   "factor": 1,
+   "src": "B4",
+   "row": "Net gearing, %",
+   "col": "2023",
+   "quote": "Net gearing, %                                        -36.9%            -35.1%           -56.4%",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,574,151",
+   "factor": 1e-06,
+   "src": "B4",
+   "row": "Number of shares at the end of the period",
+   "col": "2024",
+   "quote": "Number of shares at the end of the period                    13,574,151          13,490,151       13,448,600",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,490,151",
+   "factor": 1e-06,
+   "src": "B4",
+   "row": "Number of shares at the end of the period",
+   "col": "2023",
+   "quote": "Number of shares at the end of the period                    13,574,151          13,490,151       13,448,600",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 4
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "367",
+   "factor": 1,
+   "src": "B5",
+   "row": "Headcount at the end of the period",
+   "col": "2024",
+   "quote": "the period                        367        352       334",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 5
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "352",
+   "factor": 1,
+   "src": "B5",
+   "row": "Headcount at the end of the period",
+   "col": "2023",
+   "quote": "the period                        367        352       334",
+   "file": "2024Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 5
+  }
+ ]
+}

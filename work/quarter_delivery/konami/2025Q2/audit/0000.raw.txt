@@ -1,0 +1,124 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《METAL GEAR SOLID Δ: SNAKE EATER》定档Aug '25全球发行，并公布新功能集。",
+      "ok": false,
+      "reason": "A4连续覆盖整句并支持August 2025与new feature set，但未写全球；B11非本批原文块连续整句，Global/Aug '25/DE无法核验。"
+    },
+    {
+      "text": "新品管线：《SILENT HILL f》计划Sep '25全球发行，首次把系列设定在日本。",
+      "ok": false,
+      "reason": "A9摘录从句中series开始，未覆盖整句；Sep 2025与首设日本可支持，但全球发行只靠B11表格片段，本批无该块且非整句。"
+    },
+    {
+      "text": "产品数据：《eFootball™》系列累计下载超8.5亿次；《eFootball™》更新支持所有兼容主机/PC跨平台联机。",
+      "ok": false,
+      "reason": "A5覆盖下载数/更新整句，但跨平台联机/兼容表述依赖B7；B7不在本批且非完整句，A5只称online play on all supported home console and PC versions。"
+    },
+    {
+      "text": "产品数据：《PROFESSIONAL BASEBALL SPIRITS A (ACE)》上线10周年，推出Ichiro、Hideki Matsui联动。",
+      "ok": true,
+      "reason": "A5连续完整句逐字支持产品名、10th anniversary since launch及rolled out collaborative initiatives with Ichiro/Hideki Matsui，无额外因果或范围。"
+    },
+    {
+      "text": "产品数据：Falling Coins Link™ series北美销售稳定，接替上财年表现强劲的Charms Full Link™ series。",
+      "ok": true,
+      "reason": "A6连续摘录覆盖两个完整句，支持北美销售稳定、succeeds Charms Full Link及previous fiscal year performed strongly；产品名和状态一致。"
+    },
+    {
+      "text": "分析：Falling Coins Link™ series北美销售稳定，因素之一是接替上财年强劲的Charms Full Link™ series。",
+      "ok": false,
+      "reason": "A6仅并列陈述销售稳定与接替关系/上财年强劲，没有因素之一或因果强度；属强加因果。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A9",
+      "fact": "SILENT HILL 本季已开始开发系列首作重制版（首作原于1999年发行）。",
+      "quote": "We have also begun development on a remake of the first entry in the series, SILENT HILL, which was originally released in 1999."
+    },
+    {
+      "code": "A9",
+      "fact": "eFootball™ series 的30周年将作为持续举措被积极推广。",
+      "quote": "we will actively promote the 30th anniversary of the eFootball™ series"
+    },
+    {
+      "code": "A6",
+      "fact": "本季销售 DIMENSION 49™ 与 DIMENSION 27™，前者配49英寸超高清竖屏，后者组合三块27英寸显示器。",
+      "quote": "Under these circumstances, in our sales of slot machines, we sold the DIMENSION 49™ featuring a 49-inch ultra-high definition portrait display, and the DIMENSION 27™, which combines three 27-inch monitors."
+    },
+    {
+      "code": "A6",
+      "fact": "SYNKROS® 本季新安装于 Illinois 和 New Mexico 的多家赌场设施。",
+      "quote": "SYNKROS®, our casino management system, has been newly installed at multiple casino facilities in Illinois and New Mexico."
+    },
+    {
+      "code": "A6",
+      "fact": "SYNK Vision™ 的功能本季扩展至 table games。",
+      "quote": "We expanded the feature of SYNK Vision™, the player facial recognition solution for slot machines, to table games."
+    },
+    {
+      "code": "A5",
+      "fact": "eBaseball™: POWER PROS BATTER UP!! 本季作为 redemption game 在美国市场推出。",
+      "quote": "Furthermore, we launched the redemption game eBaseball™: POWER PROS BATTER UP!!, themed around the PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES!, to the U.S. market."
+    },
+    {
+      "code": "A10",
+      "fact": "Monster Retsuden Oreca Battle 2 的机台安装数将继续扩大。",
+      "quote": "In video games targeted at amusement facilities, we will continue to expand the number of installed Monster Retsuden Oreca Battle 2 cabinets."
+    },
+    {
+      "code": "A10",
+      "fact": "Monster Retsuden Oreca Battle 2 Pandora no Medal 将上线，允许使用玩家在 Monster Retsuden Oreca Battle 2 中创建的原创卡片游玩。",
+      "quote": "Furthermore, we will launch Monster Retsuden Oreca Battle 2 Pandora no Medal, a medal game that allows players to use the original cards that they created in Monster Retsuden Oreca Battle 2 to play the game."
+    },
+    {
+      "code": "A10",
+      "fact": "Momotaro Dentetsu World -Chikyuu mo Medal mo Mawatteru! 将开始运营。",
+      "quote": "Following the popular Momotaro Dentetsu -Medal game mo teiban!, the latest title Momotaro Dentetsu World -Chikyuu mo Medal mo Mawatteru! will begin operation."
+    },
+    {
+      "code": "A10",
+      "fact": "ColorCoLotta Tropical Resort 作为 ColorCoLotta series 最新作将投放市场。",
+      "quote": "Additionally, we will introduce the latest releases of popular medal games, including ColorCoLotta Tropical Resort, the newest installment in the ColorCoLotta series, to the market."
+    },
+    {
+      "code": "A10",
+      "fact": "基于 Watashi no Shiawasena Kekkon 和 Tensei Shitara Ken Deshita 的 smart slot machines 将开始运营。",
+      "quote": "In the pachinko and pachislot machine space, smart slot machines based on the popular anime Watashi no Shiawasena Kekkon and Tensei Shitara Ken Deshita will begin operation."
+    },
+    {
+      "code": "A10",
+      "fact": "K'Pow Pig™ series 将从澳大利亚市场推向北美市场。",
+      "quote": "Moreover, we will continue to make efforts to enable more customers to enjoy popular content, such as by launching the K'Pow Pig™ series, which is well received in the Australian market, to the North American market."
+    },
+    {
+      "code": "A5",
+      "fact": "GITADORA -ARENA MODEL- 本季运营维持稳定表现。",
+      "quote": "Under these circumstances, in our video game business targeting amusement facilities, the operation of GITADORA -ARENA MODEL-, the latest title in the GITADORA series released in the previous fiscal year, has maintained steady performance."
+    },
+    {
+      "code": "A5",
+      "fact": "PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES! NITOURYU! 与 Momotaro Dentetsu -Medal game mo teiban! 本季维持强劲表现。",
+      "quote": "In the medal game business, titles such as PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES! NITOURYU!, and Momotaro Dentetsu -Medal game mo teiban! have maintained strong performance."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《METAL GEAR SOLID Δ: SNAKE EATER》定档Aug '25全球发行，并公布新功能集。",
+      "reason": "全球发行依赖不可核验的B11表格片段；A4只支持August 2025和新功能集，范围与引文不符。"
+    },
+    {
+      "text": "新品管线：《SILENT HILL f》计划Sep '25全球发行，首次把系列设定在日本。",
+      "reason": "A9引文未覆盖完整句且全球发行依赖B11表格片段；范围与引文不合。"
+    },
+    {
+      "text": "产品数据：《eFootball™》系列累计下载超8.5亿次；《eFootball™》更新支持所有兼容主机/PC跨平台联机。",
+      "reason": "跨平台联机/兼容表述依赖B7非完整句且本批无该块；A5只说online play on all supported home console and PC versions。"
+    },
+    {
+      "text": "分析：Falling Coins Link™ series北美销售稳定，因素之一是接替上财年强劲的Charms Full Link™ series。",
+      "reason": "原文无因果，因素之一强加因果强度。"
+    }
+  ]
+}

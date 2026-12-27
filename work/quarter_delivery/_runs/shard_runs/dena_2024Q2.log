@@ -1,0 +1,13 @@
+UNIT dena 2024Q2 files 3 blocks 19 chars 62010 batches 2
+READ dena 2024Q2 (0, 0, 0)
+READ dena 2024Q2 (1, 1, 1)
+FACTS dena 2024Q2 (0, 14, 14)
+FACTS dena 2024Q2 (1, 0, 0)
+ASSEMBLE dena 2024Q2 candidates 1 items 0
+AUDIT dena 2024Q2 (0, 0, 0)
+AUDIT dena 2024Q2 (1, 0, 3)
+VERIFY dena 2024Q2 pass False errors 2 stats {'blocks': 19, 'batches': 2, 'source_chars': 62270, 'input_tokens': 42557, 'output_tokens': 73199, 'calls': 7, 'candidates': 1, 'facts': 14, 'facts_merged': 14, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+  ERR 复核发现未进表的重点: Pococha Japan 截至 2024 年 6 月 30 日在日本拥有 608 万次下载。 (C)
+  ERR 复核发现未进表的重点: IRIAM 截至 2024 年 6 月 30 日达成 349 万下载并持续活跃使用。 (C)
+
+=== STDERR ===

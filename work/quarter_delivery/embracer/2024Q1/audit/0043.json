@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问管线延迟风险；答55%在Q3、15%在Q4，有信心年内交付Kingdom Come, Deliverance 2与Killing Fork 3",
+   "ok": false,
+   "reason": "F.4问句basis只截取'there could be...'后半句，未覆盖完整问题句；整句连续引文要求不满足。"
+  },
+  {
+   "text": "业绩会问答：问Kingdom Come与Killing Floor首年成功率；答以Dead Island、Remnant合并效应对比，Dead Island 2集团迄今最强",
+   "ok": true,
+   "reason": "F.6问句与Lars所引答句为连续完整摘录，逐字支持first year、combined effects、Dead Island/Remnant及greatest title so far for the group。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "F.6",
+   "fact": "业绩会问答说明Kingdom Come 2已开发多年，且因产品开发是长期投入，本年无法再增加一款产品。",
+   "quote": "A title like Kingdom Come 2 has been under development for a good number of years. And obviously, even if I wished, I can't add another one into the year because it's a long-term investment to get those products."
+  },
+  {
+   "code": "F.6",
+   "fact": "后续问答称Kingdom Come 2（原文转录为'Kingdom come to'）有望在该水平之上甚至表现更好，但达到预期仍需卖出可观份数，且不提供具体百万销量数字。",
+   "quote": "And I think... Kingdom come to or are up on that level. And I'm quite bullish, actually, that it could perform even better. I think it will be an amazing game. But still, to reach our expectations, it needs to sell a decent amount of copies. Sorry for not providing a specific number of millions but it would be just too speculative from my side."
+  },
+  {
+   "code": "F.6",
+   "fact": "本季问答说明Pokemon trading cards是重要产品、业务无变化；若有变化只是产品发行或出货时点。",
+   "quote": "Just on the tabletop, I was also asking, Star Wars up, something else down in such trading cups. I just want to work out what's going on with Pokemon trading cards.\n\n**Lars** (Group CEO of Embracer Group):\nAbsolute no drama. It's obviously a very important product for us. We have no change in that business that we see. If there is any changes, there is more timing of... of releases or shipment of products."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问管线延迟风险；答55%在Q3、15%在Q4，有信心年内交付Kingdom Come, Deliverance 2与Killing Fork 3",
+   "reason": "问题引文不完整，无法按整句连续摘录核验'管线延迟风险'；当前要点不应进表。"
+  }
+ ]
+}

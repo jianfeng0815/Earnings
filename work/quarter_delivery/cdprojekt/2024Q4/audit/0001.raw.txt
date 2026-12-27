@@ -1,0 +1,104 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Cyberpunk 2077于11月宣布累计售出超过3000万份，Phantom Liberty累计售出超过800万份",
+      "ok": true,
+      "reason": "引文连续且覆盖整句；in November、over 30 million / over 8 million、Cyberpunk 2077 / Phantom Liberty 与累计销量逐字对应。"
+    },
+    {
+      "text": "产品数据：Cyberpunk和Phantom Liberty为2024年销售主驱动力，带来589 million PLN",
+      "ok": false,
+      "reason": "纯财务复述（589 million PLN 收入拆分）；'2024年'未由该句逐字限定，且引文夹带下一句。"
+    },
+    {
+      "text": "产品数据：The Witcher products family 2024年163 million PLN销售，仍为强劲且稳定贡献者、略高于上一年",
+      "ok": false,
+      "reason": "纯财务复述（163 million PLN 收入及同比），不属于产品事实。"
+    },
+    {
+      "text": "新品管线：The Witcher 4于11月宣布进入全面制作阶段，团队超400名开发者",
+      "ok": true,
+      "reason": "引文连续覆盖三句；November、full-scale production phase、over 400 devs 及项目名/发生状态一致。"
+    },
+    {
+      "text": "新品管线：Orion近概念阶段末尾，未来数周进pre-production；2024年10月以来增速最高，计划到2025年底新Cyberpunk游戏团队翻倍",
+      "ok": true,
+      "reason": "两段引文各自连续且覆盖整句；concept/pre-production、coming weeks、since October 2024、by the end of 2025、double 均逐字对应，计划状态未夸大。"
+    },
+    {
+      "text": "战略指引：Cyberpunk 2077今年计划登陆macOS，将可在Mac App Store、GOG.COM、Steam、Epic Store购买",
+      "ok": true,
+      "reason": "引文连续覆盖两句；Cyberpunk 2077、this year、macOS、四家商店与 will be available 逐字支持，有具体对象且计划状态一致。"
+    },
+    {
+      "text": "业绩会问答：问TW4发行日及Sirius影响，PN答暂不公布精确日、不会在2026年12月31日前推出；无关联、独立且Sirius主要在北美开发",
+      "ok": false,
+      "reason": "引文在 'own;' 处分号截断，未覆盖完整答句；'2026年12月31日前' 与原文 within the timeframe ... ends on 31 December 2026 的窗口不严格一致。"
+    },
+    {
+      "text": "业绩会问答：问新Witcher三部曲能否六年窗口发完，MN答暂无证据表明不可能，UE5经验良好且按计划推进",
+      "ok": false,
+      "reason": "MN 答句引文在 'as planned' 处截断，未覆盖整句（后接 and any hiccups... / so nothing changes...）。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "12月The Game Awards公开 The Witcher 4 首个大型预告片，Ciri 为主角开启新篇章",
+      "quote": "The cherry on top came in December, when at The Game Awards event, we unveiled the ﬁrst,\nmassive trailer of The Witcher 4. It marks the beginning of a new saga with Ciri as the protagonist\nand a natural successor to Geralt, embarking on her own journey to become a professional\nmonster slayer."
+    },
+    {
+      "code": "C.1",
+      "fact": "12月 Cyberpunk 2077（the game）发布 Update 2.2 重大更新，新增功能及大量玩法/技术改进",
+      "quote": "On that note, in December we released another major update for the game – called Update 2.2\nand - which introduced new features, and a whole range of additional gameplay and technical\nimprovements."
+    },
+    {
+      "code": "C.1",
+      "fact": "The Witcher Remake 开发暂时与 The Witcher 4 整合，The Fool's Theory 小部分团队目前支持 TW4，目标备齐资产/工具/管线",
+      "quote": "Moving on to the next project, The Witcher Remake. Due to production process dependencies -\namong others related to assets and technology - we have decided to temporarily integrate its\ndevelopment with ongoing work on The Witcher 4. As a result, a small portion of The Fool's Theory\nteam is currently supporting The Witcher 4 team. Our goal is to have the necessary assets, tools,\nand pipelines ready for more ehicient development of The Witcher Remake."
+    },
+    {
+      "code": "C.1",
+      "fact": "第三IP Hadar 今年聚焦新IP/剧情并原型化专属玩法，因工作量增加近期发布新岗位招聘",
+      "quote": "Moving to the 3rd IP. The vision of Hadar has progressed over the last year, becoming more\ndetailed. Internal assumptions and ideas have been forged into main pillars that guide us\nforward. This year, the team’s focus is on further development of our new IP and work on\nthe game's story, while prototyping some gameplay solutions speciﬁc to Hadar. The aforementioned\nactivities require a greater workload, hence the recent recruitment announcements for new\npositions."
+    },
+    {
+      "code": "C.1",
+      "fact": "Project Sirius 因团队整合出现项目领导层变动，项目本身继续推进",
+      "quote": "Although this naturally entails some changes in the\nproject leadership - the project itself is proceeding."
+    },
+    {
+      "code": "C.2",
+      "fact": "PN在Q1补充：相关团队调整将提升 Sirius 团队与 CDPR 流程/系统及开发方式的一致性、效率",
+      "quote": "we believe the changes will bring more ehiciency and more alignment to the Sirius team\nwith CD PROJEKT RED procedures and systems – and the way we develop games."
+    },
+    {
+      "code": "C.3",
+      "fact": "PN答Q6：目前大部分开发项目支出来自旗舰产品 TW4 与 Orion，其他项目规模小得多",
+      "quote": "Most investment expenditures on development projects come from the major products we\nare involved in – TW4 and Orion as of right now; the other projects are much smaller than the\nﬂagship titles we’re working on."
+    },
+    {
+      "code": "C.3",
+      "fact": "MN答Q9：TW4 及近期项目无 genAI 实施；去年设AI研究团队、数个研究项目在研但不一定聚焦生成式AI",
+      "quote": "I think we mentioned before that last year we set up a team that’s investigating the potential\nuse of AI solutions in our future products – including development of our own customized AI\nmodels – and we have several research projects underway; however, they are not necessarily\nfocused on generative AI. genAI, to be honest, is quite tricky when it comes to legal IP ownership\nand so on – and many other aspects – so when it comes to implementation of any genAI in actual\ngames, we really have nothing happening when it comes to TW4 or any projects in the near future.\nShould the legal status of that change, we may look at it, but there’s nothing happening with genAI\nspeciﬁcally. There are various other tools we’re looking at, or using, but not so much genAI-\noriented."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Cyberpunk和Phantom Liberty为2024年销售主驱动力，带来589 million PLN",
+      "reason": "纯财务复述：589 million PLN 为财报收入拆分，不是本季产品事实；且'2024年'与引文范围不符。"
+    },
+    {
+      "text": "产品数据：The Witcher products family 2024年163 million PLN销售，仍为强劲且稳定贡献者、略高于上一年",
+      "reason": "纯财务复述：The Witcher 产品族 163 million PLN 收入与同比属财务数据，不进表。"
+    },
+    {
+      "text": "业绩会问答：问TW4发行日及Sirius影响，PN答暂不公布精确日、不会在2026年12月31日前推出；无关联、独立且Sirius主要在北美开发",
+      "reason": "引文在 'own;' 处分号截断未覆盖完整答句，且'2026年12月31日前'与原文 timeframe ending 31 December 2026 的推出窗口不一致，当前形式不可核验，应删除/重取完整引文。"
+    },
+    {
+      "text": "业绩会问答：问新Witcher三部曲能否六年窗口发完，MN答暂无证据表明不可能，UE5经验良好且按计划推进",
+      "reason": "MN 答句引文截断于 'as planned'，未覆盖整句（后接 and any hiccups... / so nothing changes...），不能以该 basis 作为已核验要点进表。"
+    }
+  ]
+}

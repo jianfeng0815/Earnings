@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Age of Wonders 4》扩展票二：Herald of Glory、Ways of War预计Q4，Giant Kings定档Q2 2025。",
+   "ok": false,
+   "reason": "Giant Kings定档Q2 2025把原文Giant Kings in Q2 2025强化为定档；后半引文只截到短语，未覆盖完整句。"
+  },
+  {
+   "text": "新品管线：《Age of Wonders 4》扩展票二：Archon Prophecy定档Q3 2025。",
+   "ok": false,
+   "reason": "两条引文不连续且Archon Prophecy in Q3 2025只截半句；原文仅说in Q3 2025，未逐字给出定档。"
+  },
+  {
+   "text": "业绩会问答：问八主管线是否含Arc，Fredrik答Arc因kill ratio高难预测不计入；Starminer、Escape the Mad Empire亦不计入。",
+   "ok": true,
+   "reason": "Fredrik回答正文连续完整，八主管线、Arc排除范围、kill ratio因果和两款游戏不计入均逐字一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.4",
+   "fact": "Mechabellum 于本季度进行 1.0 发布。",
+   "quote": "I mentioned Mechabellum releasing in the quarter in 1.0."
+  },
+  {
+   "code": "B.4",
+   "fact": "Tlatoani 当天发布，为小型 Aztec city builder。",
+   "quote": "We're releasing a smaller game today called an Aztec city builder called Tlatoani, and we have a couple of others, like Escape the Mad Empire and Starminer, that have been getting some traction recently, and we haven't given any release dates for those titles."
+  },
+  {
+   "code": "B.4",
+   "fact": "本季问答说明 Cities 1 与 Cities 2 均为前五大收入贡献者。",
+   "quote": "So Alex, Cities 1 and 2 were both among top five revenue contributors."
+  },
+  {
+   "code": "B.4",
+   "fact": "Cities: Skylines 2 已开始添加 region packs，至今选择不收费以提升玩家体验。",
+   "quote": "We have started to add content in form of region packs, but we have chosen so far to not charge for it because we want to increase the player experience for Cities: Skylines 2."
+  },
+  {
+   "code": "B.4",
+   "fact": "Cities: Skylines 1 在 October 推出一些 content creator packs，因为仍有大量玩家且想要更多内容。",
+   "quote": "Meanwhile, for Cities: Skylines 1, in October, we came out with some content creator packs because we have still a lot of players on Cities: Skylines 1, and they want more content."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Age of Wonders 4》扩展票二：Herald of Glory、Ways of War预计Q4，Giant Kings定档Q2 2025。",
+   "reason": "当前要点不该进表：Giant Kings定档状态无逐字支持，且Giant Kings in Q2 2025引文未覆盖完整句。"
+  },
+  {
+   "text": "新品管线：《Age of Wonders 4》扩展票二：Archon Prophecy定档Q3 2025。",
+   "reason": "当前要点不该进表：Archon Prophecy in Q3 2025仅是半句摘录，且与产品名引文拼凑；定档状态无逐字支持。"
+  }
+ ]
+}

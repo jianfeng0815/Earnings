@@ -1,0 +1,42 @@
+UNIT embracer 2025Q2 files 3 blocks 72 chars 310698 batches 10
+READ embracer 2025Q2 (2, 0, 0)
+READ embracer 2025Q2 (3, 0, 0)
+READ embracer 2025Q2 (4, 0, 0)
+READ embracer 2025Q2 (5, 0, 0)
+READ embracer 2025Q2 (1, 43, 43)
+READ embracer 2025Q2 (7, 0, 0)
+READ embracer 2025Q2 (0, 14, 13)
+READ embracer 2025Q2 (6, 20, 14)
+READ embracer 2025Q2 (8, 9, 9)
+READ embracer 2025Q2 (9, 5, 5)
+FACTS embracer 2025Q2 (2, 26, 26)
+FACTS embracer 2025Q2 (0, 24, 24)
+FACTS embracer 2025Q2 (1, 14, 14)
+FACTS embracer 2025Q2 (3, 0, 0)
+FACTS embracer 2025Q2 (4, 0, 0)
+FACTS embracer 2025Q2 (5, 14, 14)
+FACTS embracer 2025Q2 (6, 6, 6)
+FACTS embracer 2025Q2 (8, 0, 0)
+FACTS embracer 2025Q2 (7, 14, 14)
+ASSEMBLE embracer 2025Q2 candidates 84 items 7
+AUDIT embracer 2025Q2 (2, 0, 0)
+AUDIT embracer 2025Q2 (3, 0, 0)
+AUDIT embracer 2025Q2 (4, 0, 0)
+AUDIT embracer 2025Q2 (5, 0, 0)
+AUDIT embracer 2025Q2 (1, 0, 3)
+AUDIT embracer 2025Q2 (7, 0, 0)
+AUDIT embracer 2025Q2 (0, 2, 5)
+AUDIT embracer 2025Q2 (6, 1, 7)
+AUDIT embracer 2025Q2 (8, 4, 3)
+AUDIT embracer 2025Q2 (9, 1, 1)
+VERIFY embracer 2025Q2 pass False errors 8 stats {'blocks': 72, 'batches': 10, 'source_chars': 311641, 'input_tokens': 178425, 'output_tokens': 534833, 'calls': 30, 'candidates': 84, 'facts': 53, 'facts_merged': 53, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 20}
+  ERR 覆盖: 第 9 批缺 facts 答案
+  ERR 覆盖: 第 9 批数字答案未做引文核对
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [-134.0, 134.0] (['A12', 'A23'])
+  ERR 数字口径冲突: ['np', 'prior'] 原文给出 [-2181.0, -1865.0] (['A12', 'A23'])
+  ERR 数字口径冲突: ['cash', 'prior'] 原文给出 [3203.0, 3221.0] (['A13', 'A24', 'B13'])
+  ERR 数字口径冲突: ['adj_ebitda', 'prior'] 原文给出 [1529.0, 1530.0] (['A41', 'B13'])
+  ERR 要点#2: no game-business anchor
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

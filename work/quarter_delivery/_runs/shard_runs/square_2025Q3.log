@@ -1,0 +1,25 @@
+UNIT square 2025Q3 files 3 blocks 38 chars 172565 batches 6
+READ square 2025Q3 (0, 2, 2)
+READ square 2025Q3 (2, 3, 3)
+READ square 2025Q3 (1, 6, 6)
+READ square 2025Q3 (5, 0, 0)
+READ square 2025Q3 (3, 6, 6)
+READ square 2025Q3 (4, 3, 3)
+FACTS square 2025Q3 (2, 0, 0)
+FACTS square 2025Q3 (1, 0, 0)
+FACTS square 2025Q3 (0, 6, 6)
+FACTS square 2025Q3 (3, 0, 0)
+FACTS square 2025Q3 (5, 0, 0)
+FACTS square 2025Q3 (4, 0, 0)
+ASSEMBLE square 2025Q3 candidates 20 items 7
+AUDIT square 2025Q3 (0, 0, 0)
+AUDIT square 2025Q3 (2, 3, 1)
+AUDIT square 2025Q3 (1, 3, 4)
+AUDIT square 2025Q3 (3, 1, 2)
+AUDIT square 2025Q3 (5, 0, 2)
+AUDIT square 2025Q3 (4, 2, 1)
+VERIFY square 2025Q3 pass False errors 2 stats {'blocks': 38, 'batches': 6, 'source_chars': 173260, 'input_tokens': 108042, 'output_tokens': 279762, 'calls': 19, 'candidates': 20, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 8}
+  ERR 复核发现未进表的重点: 《Daemons of the Shadow Realm (Yomi no Tsugai)》累计发行量已超过400万册， (C.7)
+  ERR 复核发现未进表的重点: 《Life is Strange》与 Amazon MGM Studios 合作的真人剧改编已决定。 (C.7)
+
+=== STDERR ===

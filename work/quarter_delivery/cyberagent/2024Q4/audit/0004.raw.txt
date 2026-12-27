@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Chiikawa 将很快发布",
+      "ok": false,
+      "reason": "引文[E]只是长句中的连续片段，未覆盖完整句；按整句引文要求判 false。"
+    },
+    {
+      "text": "新品管线：Sakamoto Days 将于今年春季发布",
+      "ok": false,
+      "reason": "引文省略“and anime,”且未覆盖完整句；“we will be releasing this spring”的宾语在片段中不够明确，需靠编号页补证。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C30",
+      "fact": "Shadowverse: Worlds Beyond：按 C37 的版权编号 7，对应 C30 的 7. Mobile/PC - Spring 2025，即该作计划于 2025 春季在 Mobile/PC 发布。",
+      "quote": "7. Mobile/PC - Spring 2025"
+    },
+    {
+      "code": "C30",
+      "fact": "Jujutsu Kaisen Phantom Parade：按 C37 的版权编号 6（Published by BILIBILI HK LIMITED），对应 C30 的 6. Mobile -Nov.2024，即本季 2024 年 11 月的 Mobile 发布/上线事项。",
+      "quote": "6. Mobile -Nov.2024"
+    }
+  ],
+  "junk": []
+}

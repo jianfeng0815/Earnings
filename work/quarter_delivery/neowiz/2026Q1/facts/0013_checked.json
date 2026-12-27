@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "rev_q3",
+   "period": "current",
+   "raw": "101.4",
+   "factor": 1000,
+   "src": "B5",
+   "row": "Revenue",
+   "col": "Q1 2026",
+   "quote": "Q1 2026 Revenue KRW 101.4 billion, Operating Profit KRW 7.0 billion, Net Profit KRW 15.5 billion",
+   "file": "2026Q1_presentation_Neowiz_Presentation.txt",
+   "page": 5
+  },
+  {
+   "m": "op_q3",
+   "period": "current",
+   "raw": "7.0",
+   "factor": 1000,
+   "src": "B5",
+   "row": "Operating Profit",
+   "col": "Q1 2026",
+   "quote": "Q1 2026 Revenue KRW 101.4 billion, Operating Profit KRW 7.0 billion, Net Profit KRW 15.5 billion",
+   "file": "2026Q1_presentation_Neowiz_Presentation.txt",
+   "page": 5
+  },
+  {
+   "m": "net_q3",
+   "period": "current",
+   "raw": "15.5",
+   "factor": 1000,
+   "src": "B5",
+   "row": "Net Profit",
+   "col": "Q1 2026",
+   "quote": "Q1 2026 Revenue KRW 101.4 billion, Operating Profit KRW 7.0 billion, Net Profit KRW 15.5 billion",
+   "file": "2026Q1_presentation_Neowiz_Presentation.txt",
+   "page": 5
+  },
+  {
+   "m": "opex_q3",
+   "period": "current",
+   "raw": "94,464",
+   "factor": 1,
+   "src": "B7",
+   "row": "Operating Expenses",
+   "col": "Q1 2026",
+   "quote": "Operating Expenses       78,802         91,424        100,947        101,572         94,464        19.9%         -7.0%",
+   "file": "2026Q1_presentation_Neowiz_Presentation.txt",
+   "page": 7
+  },
+  {
+   "m": "opex_q3",
+   "period": "prior",
+   "raw": "78,802",
+   "factor": 1,
+   "src": "B7",
+   "row": "Operating Expenses",
+   "col": "Q1 2025",
+   "quote": "Operating Expenses       78,802         91,424        100,947        101,572         94,464        19.9%         -7.0%",
+   "file": "2026Q1_presentation_Neowiz_Presentation.txt",
+   "page": 7
+  }
+ ]
+}

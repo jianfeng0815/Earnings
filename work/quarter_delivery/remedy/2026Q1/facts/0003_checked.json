@@ -1,0 +1,112 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "43.6",
+   "factor": 1,
+   "src": "B26",
+   "row": "Revenue (M€)",
+   "col": "Q1 2026",
+   "quote": "43.6",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 26
+  },
+  {
+   "m": "capdev_payments",
+   "period": "prior",
+   "raw": "2.2",
+   "factor": 1,
+   "src": "B22",
+   "row": "Capitalized Dev Cost (EURm) unnetted",
+   "col": "Q1 2025",
+   "quote": "2.2",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 22
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "8.3",
+   "factor": 1,
+   "src": "B25",
+   "row": "Cash Flow from Operations (EURm)",
+   "col": "Q1 2026",
+   "quote": "8.3",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 25
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "-6.6",
+   "factor": 1,
+   "src": "B25",
+   "row": "Cash Flow from Operations (EURm)",
+   "col": "Q1 2025",
+   "quote": "-6.6",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 25
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-3.2",
+   "factor": 1,
+   "src": "B24",
+   "row": "MOVEMENT OF CASH FLOWS",
+   "col": "Cash Flow from Investments",
+   "quote": "-3.2",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 24
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-0.4",
+   "factor": 1,
+   "src": "B24",
+   "row": "MOVEMENT OF CASH FLOWS",
+   "col": "Cash Flow from Financing",
+   "quote": "-0.4",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 24
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "14.4",
+   "factor": 1,
+   "src": "B24",
+   "row": "Cash and Cash Equivalents (EURm)",
+   "col": "Q1 2026",
+   "quote": "14.4",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 24
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "current",
+   "raw": "34.0",
+   "factor": 1,
+   "src": "B24",
+   "row": "MOVEMENT OF CASH FLOWS",
+   "col": "Q1 2026",
+   "quote": "34.0",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 24
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "36.5",
+   "factor": 1,
+   "src": "B24",
+   "row": "MOVEMENT OF CASH FLOWS",
+   "col": "Q1 2025",
+   "quote": "36.5",
+   "file": "2026Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 24
+  }
+ ]
+}

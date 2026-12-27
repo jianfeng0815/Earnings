@@ -1,0 +1,28 @@
+{
+ "facts": [
+  {
+   "m": "capdev_balance",
+   "period": "current",
+   "raw": "20,169",
+   "factor": 0.001,
+   "src": "B33",
+   "row": "Carrying amount at December 31",
+   "col": "Capitalized development costs 2025",
+   "quote": "Carrying amount at December 31      20,169          26,829",
+   "file": "2025Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 33
+  },
+  {
+   "m": "capdev_balance",
+   "period": "prior",
+   "raw": "26,829",
+   "factor": 0.001,
+   "src": "B33",
+   "row": "Carrying amount at December 31",
+   "col": "Capitalized development costs 2024",
+   "quote": "Carrying amount at December 31      20,169          26,829",
+   "file": "2025Q4_earnings_Remedy_Annual_Report_2.txt",
+   "page": 33
+  }
+ ]
+}

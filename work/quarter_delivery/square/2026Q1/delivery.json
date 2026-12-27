@@ -1,0 +1,30 @@
+{
+ "slug": "square",
+ "quarter": "2026Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 83,
+  "batches": 11,
+  "source_chars": 324790,
+  "input_tokens": 201380,
+  "output_tokens": 408642,
+  "calls": 34,
+  "candidates": 47,
+  "facts": 10,
+  "facts_merged": 10,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 17,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 15
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2026-.txt",
+  "2026Q1_presentation_Square Enix_Presentation.txt",
+  "2026Q1_presentation_Square Enix_Presentation_2.txt",
+  "2026Q1_transcript_Square Enix_Briefing.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

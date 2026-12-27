@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Free Fire第一季度平均MAU同比增长24%。",
+   "ok": true,
+   "reason": "B.1 引文为连续整句，逐字支持 Free Fire、first quarter、average MAU、24% year-on-year；属产品 KPI，非排除项。"
+  },
+  {
+   "text": "战略指引：管理层预计Free Fire全年双位数增长，Q1强势趋势延续至Q2至今。",
+   "ok": true,
+   "reason": "B.2 引文是 Q&A 回答正文的连续摘录，覆盖 trends continued in Q2 so far 及 expected...specifically for Free Fire...double-digit growth...for the whole year 整句；发生/预期状态和强度一致。"
+  },
+  {
+   "text": "战略指引：Free Fire于1月推Chaos、4月推Macadric版本，分别允许投票决定关键事件和在Euro PVP外组队对抗机械怪物。",
+   "ok": true,
+   "reason": "B.1 两句引文为连续摘录，覆盖 January/Chaos/vote for key events 及 April/Macadric/team up to combat the mechanical monster in addition to the Euro PVP gameplay 整句；launched 为已发生状态，产品上下文由 Free Fire 段落支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "本季 Q&A 具体说明：管理层将 Free Fire 当前增长/趋势归因于过去两年未急于变现、以用户体验为中心持续微调产品，并通过调研玩家喜好和反馈持续打磨游戏的积累。",
+   "quote": "And I think the current growth and the trend is pretty much kind of a reflection of what not just what we have done in the past quarter, and it's actually reflected what we have done in the past two years, right? And we have gone through some challenges and faced some tremendous headwind, especially after COVID, right? But I think we always believe, okay, ambition and our aspiration is building Free Fire into an evergreen franchise. So with that kind of fundamental belief, and we didn't rush to monetize, think the gain weight may kind of continually go down until until it's completely gone. And we very, very much focus on all the user experience and try to fine-tune the product and with a very, very much user-centric approach. And in the past two years, we have conducted a lot of study trips and surveys and go to talk to the gamers ask them what they like and what they don't like about Briefwire, why they play and why they do not play. And the tremendous development effort is also spent on continually fine-tuning the game based on the feedback we've received. I think that that is kind of what we have seen now is an accumulated result through this effort."
+  },
+  {
+   "code": "B.3",
+   "fact": "本季 Q&A 补充：管理层称相关趋势不是单一市场、发生在 Free Fire 运营的所有市场；年内将尽力继续推动 Free Fire 用户基础和货币化增长。",
+   "quote": "And this is a trend that not just happens basically on a single market, and actually it happened across all the markets and we have the game operated. So in summary, I think based on what has happened in the market and what we have done for Free Fire, it's pretty much a very, very good product market speed. And I think we make Free Fire as an ideal product for gamers at the right timing when they have a strong appetite to enjoy the gameplay. So we will do our best to continue this trend and hopefully to continue to grow Free Fire, the user base, and also the monetization part as well for the rest of the year."
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,28 @@
+{
+ "facts": [
+  {
+   "m": "inventory",
+   "period": "current",
+   "raw": "200,302,392.49",
+   "factor": 1e-06,
+   "src": "A112",
+   "row": "合计",
+   "col": "期末余额 账面价值",
+   "quote": " 合计             226,094,205.01    25,791,812.52   200,302,392.49   202,149,970.56    25,192,069.68   176,957,900.88",
+   "file": "2026Q2_earnings_神州泰岳_Semi_Annual_Report.txt",
+   "page": 112
+  },
+  {
+   "m": "oncfa",
+   "period": "current",
+   "raw": "849,892,827.02",
+   "factor": 1e-06,
+   "src": "A115",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": " 合计                                                          849,892,827.02                         595,131,329.88",
+   "file": "2026Q2_earnings_神州泰岳_Semi_Annual_Report.txt",
+   "page": 115
+  }
+ ]
+}

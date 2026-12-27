@@ -1,0 +1,26 @@
+UNIT xindong 2024Q2 files 2 blocks 153 chars 218501 batches 7
+READ xindong 2024Q2 (1, 0, 0)
+READ xindong 2024Q2 (2, 0, 0)
+READ xindong 2024Q2 (3, 1, 1)
+READ xindong 2024Q2 (5, 0, 0)
+READ xindong 2024Q2 (6, 0, 0)
+READ xindong 2024Q2 (0, 26, 26)
+READ xindong 2024Q2 (4, 17, 17)
+ASSEMBLE xindong 2024Q2 candidates 44 items 8
+AUDIT xindong 2024Q2 (1, 0, 0)
+AUDIT xindong 2024Q2 (2, 0, 0)
+AUDIT xindong 2024Q2 (3, 0, 0)
+AUDIT xindong 2024Q2 (5, 0, 0)
+AUDIT xindong 2024Q2 (6, 0, 0)
+AUDIT xindong 2024Q2 (4, 0, 10)
+AUDIT xindong 2024Q2 (0, 8, 3)
+VERIFY xindong 2024Q2 pass False errors 7 stats {'blocks': 153, 'batches': 7, 'source_chars': 220824, 'input_tokens': 150471, 'output_tokens': 168769, 'calls': 15, 'candidates': 44, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 15}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+
+=== STDERR ===

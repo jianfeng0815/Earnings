@@ -1,0 +1,184 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "246,206",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net Sales",
+   "col": "FY2026 Q2",
+   "quote": "Net Sales                                   246,206            217,372            13.3%           232,377             6.0%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "217,372",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net Sales",
+   "col": "FY2025 Q2",
+   "quote": "Net Sales                                   246,206            217,372            13.3%           232,377             6.0%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "79,928",
+   "factor": 1,
+   "src": "B10",
+   "row": "Gross profit",
+   "col": "FY2026 Q2",
+   "quote": "Gross profit            79,928             65,827            21.4%            74,973             6.6%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "65,827",
+   "factor": 1,
+   "src": "B10",
+   "row": "Gross profit",
+   "col": "FY2025 Q2",
+   "quote": "Gross profit            79,928             65,827            21.4%            74,973             6.6%"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "50,864",
+   "factor": 1,
+   "src": "B10",
+   "row": "SG&A expenses",
+   "col": "FY2026 Q2",
+   "quote": "SG&A expenses            50,864             44,959            13.1%            51,578             -1.4%"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "44,959",
+   "factor": 1,
+   "src": "B10",
+   "row": "SG&A expenses",
+   "col": "FY2025 Q2",
+   "quote": "SG&A expenses            50,864             44,959            13.1%            51,578             -1.4%"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "29,064",
+   "factor": 1,
+   "src": "B10",
+   "row": "Operating income",
+   "col": "FY2026 Q2",
+   "quote": "Operating income                             29,064             20,868            39.3%            23,395            24.2%"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "20,868",
+   "factor": 1,
+   "src": "B10",
+   "row": "Operating income",
+   "col": "FY2025 Q2",
+   "quote": "Operating income                             29,064             20,868            39.3%            23,395            24.2%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "29,708",
+   "factor": 1,
+   "src": "B10",
+   "row": "Ordinary income",
+   "col": "FY2026 Q2",
+   "quote": "Ordinary income                              29,708             20,371            45.8%            24,212            22.7%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "20,371",
+   "factor": 1,
+   "src": "B10",
+   "row": "Ordinary income",
+   "col": "FY2025 Q2",
+   "quote": "Ordinary income                              29,708             20,371            45.8%            24,212            22.7%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "current",
+   "raw": "92",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary income",
+   "col": "FY2026 Q2",
+   "quote": "Extraordinary income              92               508            -81.7%               0         35,488.2%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "prior",
+   "raw": "508",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary income",
+   "col": "FY2025 Q2",
+   "quote": "Extraordinary income              92               508            -81.7%               0         35,488.2%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "current",
+   "raw": "1,527",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary loss",
+   "col": "FY2026 Q2",
+   "quote": "Extraordinary loss             1,527               380           301.7%             229           564.1%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "prior",
+   "raw": "380",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary loss",
+   "col": "FY2025 Q2",
+   "quote": "Extraordinary loss             1,527               380           301.7%             229           564.1%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "28,274",
+   "factor": 1,
+   "src": "B10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2026 Q2",
+   "quote": "28,274             20,499            37.9%            23,982            17.9%"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "20,499",
+   "factor": 1,
+   "src": "B10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2025 Q2",
+   "quote": "28,274             20,499            37.9%            23,982            17.9%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "14,874",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2026 Q2",
+   "quote": "14,874             10,792            37.8%            12,462            19.4%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "10,792",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2025 Q2",
+   "quote": "14,874             10,792            37.8%            12,462            19.4%"
+  }
+ ]
+}

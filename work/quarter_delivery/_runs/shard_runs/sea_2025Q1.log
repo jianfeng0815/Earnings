@@ -1,0 +1,27 @@
+UNIT sea 2025Q1 files 2 blocks 12 chars 81061 batches 3
+READ sea 2025Q1 (0, 2, 2)
+READ sea 2025Q1 (1, 10, 10)
+READ sea 2025Q1 (2, 6, 6)
+FACTS sea 2025Q1 (0, 66, 66)
+ASSEMBLE sea 2025Q1 candidates 18 items 8
+AUDIT sea 2025Q1 (0, 0, 1)
+AUDIT sea 2025Q1 (1, 5, 2)
+AUDIT sea 2025Q1 (2, 4, 1)
+VERIFY sea 2025Q1 pass False errors 23 stats {'blocks': 12, 'batches': 3, 'source_chars': 81117, 'input_tokens': 53319, 'output_tokens': 167613, 'calls': 8, 'candidates': 18, 'facts': 66, 'facts_merged': 66, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR raw 不在引文里: cor (2,604,907)
+  ERR raw 不在引文里: cor (2,180,579)
+  ERR raw 不在引文里: sm (929,699)
+  ERR raw 不在引文里: sm (769,635)
+  ERR raw 不在引文里: ga (307,189)
+  ERR raw 不在引文里: ga (290,854)
+  ERR raw 不在引文里: pcl (281,944)
+  ERR raw 不在引文里: pcl (161,767)
+  ERR raw 不在引文里: rd (295,858)
+  ERR raw 不在引文里: rd (304,379)
+  ERR raw 不在引文里: opex (1,779,789)
+
+=== STDERR ===

@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "744.7",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Total revenues",
+   "col": "2026",
+   "quote": "Total revenues | 744.7 | 706.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "706.0",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Total revenues",
+   "col": "2025",
+   "quote": "Total revenues | 744.7 | 706.0"
+  },
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "24.2",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Total interest and other, net",
+   "col": "2026",
+   "quote": "Total interest and other, net | 24.2 | 26.7"
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "26.7",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Total interest and other, net",
+   "col": "2025",
+   "quote": "Total interest and other, net | 24.2 | 26.7"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "(73.8)",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Income before income taxes",
+   "col": "2026",
+   "quote": "Income before income taxes | ( 73.8 ) | 41.1"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "41.1",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Income before income taxes",
+   "col": "2025",
+   "quote": "Income before income taxes | ( 73.8 ) | 41.1"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(16.3)",
+   "factor": -1,
+   "src": "A10.3",
+   "row": "Provision for income taxes",
+   "col": "2026",
+   "quote": "Provision for income taxes | ( 16.3 ) | 10.5"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "10.5",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Provision for income taxes",
+   "col": "2025",
+   "quote": "Provision for income taxes | ( 16.3 ) | 10.5"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "current",
+   "raw": "291.8",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "2026",
+   "quote": "Direct-to-consumer platforms | 291.8 | 179.2"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "prior",
+   "raw": "179.2",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "2025",
+   "quote": "Direct-to-consumer platforms | 291.8 | 179.2"
+  }
+ ]
+}

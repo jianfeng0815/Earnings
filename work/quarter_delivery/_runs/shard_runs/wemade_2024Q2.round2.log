@@ -1,0 +1,5 @@
+UNIT wemade 2024Q2 files 1 blocks 264 chars 571675 batches 18
+VERIFY wemade 2024Q2 pass False errors 1 stats {'blocks': 264, 'batches': 18, 'source_chars': 575759, 'input_tokens': 731555, 'output_tokens': 679754, 'calls': 55, 'candidates': 128, 'facts': 50, 'facts_merged': 50, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 32}
+  ERR 数字口径冲突: ['fvpl_nc', 'current'] 原文给出 [309668.979501, 309668.98, 313114.088] (['A45', 'A47', 'A70', 'A112'])
+
+=== STDERR ===

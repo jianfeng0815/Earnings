@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "3,355",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net sales",
+   "col": "Apr-Jun 2025",
+   "quote": "3,355"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "4,893",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net sales",
+   "col": "Apr-Jun 2024",
+   "quote": "4,893"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "90",
+   "factor": 1,
+   "src": "A23",
+   "row": "Other operating income",
+   "col": "Apr-Jun 2025",
+   "quote": "90"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "115",
+   "factor": 1,
+   "src": "A23",
+   "row": "Other operating income",
+   "col": "Apr-Jun 2024",
+   "quote": "115"
+  },
+  {
+   "m": "goods_resale",
+   "period": "current",
+   "raw": "-1,028",
+   "factor": -1,
+   "src": "A23",
+   "row": "Goods for resale",
+   "col": "Apr-Jun 2025",
+   "quote": "-1,028"
+  },
+  {
+   "m": "goods_resale",
+   "period": "prior",
+   "raw": "-998",
+   "factor": -1,
+   "src": "A23",
+   "row": "Goods for resale",
+   "col": "Apr-Jun 2024",
+   "quote": "-998"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "current",
+   "raw": "-776",
+   "factor": -1,
+   "src": "A23",
+   "row": "Other external expenses",
+   "col": "Apr-Jun 2025",
+   "quote": "-776"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "prior",
+   "raw": "-1,280",
+   "factor": -1,
+   "src": "A23",
+   "row": "Other external expenses",
+   "col": "Apr-Jun 2024",
+   "quote": "-1,280"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "-1,462",
+   "factor": -1,
+   "src": "A23",
+   "row": "Personnel expenses",
+   "col": "Apr-Jun 2025",
+   "quote": "-1,462"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-3,002",
+   "factor": -1,
+   "src": "A23",
+   "row": "Personnel expenses",
+   "col": "Apr-Jun 2024",
+   "quote": "-3,002"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-983",
+   "factor": -1,
+   "src": "A23",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Apr-Jun 2025",
+   "quote": "-983"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-1,312",
+   "factor": -1,
+   "src": "A23",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Apr-Jun 2024",
+   "quote": "-1,312"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-257",
+   "factor": 1,
+   "src": "A23",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Apr-Jun 2025",
+   "quote": "-257"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-1,453",
+   "factor": 1,
+   "src": "A23",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Apr-Jun 2024",
+   "quote": "-1,453"
+  },
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "-279",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net financial items",
+   "col": "Apr-Jun 2025",
+   "quote": "-279"
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "-278",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net financial items",
+   "col": "Apr-Jun 2024",
+   "quote": "-278"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-536",
+   "factor": 1,
+   "src": "A23",
+   "row": "Profit/loss before tax",
+   "col": "Apr-Jun 2025",
+   "quote": "-536"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "-1,731",
+   "factor": 1,
+   "src": "A23",
+   "row": "Profit/loss before tax",
+   "col": "Apr-Jun 2024",
+   "quote": "-1,731"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "126",
+   "factor": -1,
+   "src": "A23",
+   "row": "Income tax",
+   "col": "Apr-Jun 2025",
+   "quote": "126"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "-134",
+   "factor": -1,
+   "src": "A23",
+   "row": "Income tax",
+   "col": "Apr-Jun 2024",
+   "quote": "-134"
+  },
+  {
+   "m": "np_cont",
+   "period": "current",
+   "raw": "-410",
+   "factor": 1,
+   "src": "A23",
+   "row": "Profit for the year continuing operations",
+   "col": "Apr-Jun 2025",
+   "quote": "-410"
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "-1,865",
+   "factor": 1,
+   "src": "A23",
+   "row": "Profit for the year continuing operations",
+   "col": "Apr-Jun 2024",
+   "quote": "-1,865"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "-410",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net profit/loss for the period",
+   "col": "Apr-Jun 2025",
+   "quote": "-410"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "-2,181",
+   "factor": 1,
+   "src": "A23",
+   "row": "Net profit/loss for the period",
+   "col": "Apr-Jun 2024",
+   "quote": "-2,181"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "6,879",
+   "factor": 1,
+   "src": "A24",
+   "row": "Cash and cash equivalents",
+   "col": "Jun 30, 2025",
+   "quote": "6,879"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "3,203",
+   "factor": 1,
+   "src": "A24",
+   "row": "Cash and cash equivalents",
+   "col": "Jun 30, 2024",
+   "quote": "3,203"
+  }
+ ]
+}

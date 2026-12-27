@@ -1,0 +1,12 @@
+UNIT netmarble 2025Q1 files 2 blocks 13 chars 44553 batches 2
+READ netmarble 2025Q1 (1, 5, 5)
+READ netmarble 2025Q1 (0, 17, 17)
+FACTS netmarble 2025Q1 (0, 52, 52)
+ASSEMBLE netmarble 2025Q1 candidates 22 items 8
+AUDIT netmarble 2025Q1 (1, 2, 1)
+AUDIT netmarble 2025Q1 (0, 7, 3)
+VERIFY netmarble 2025Q1 pass False errors 2 stats {'blocks': 13, 'batches': 2, 'source_chars': 44694, 'input_tokens': 35464, 'output_tokens': 181397, 'calls': 6, 'candidates': 22, 'facts': 52, 'facts_merged': 52, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+
+=== STDERR ===

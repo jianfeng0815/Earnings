@@ -1,0 +1,75 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：26年下半年计划推出包括나혼자만레벨업: KARMA、샹그릴라프론티어: 일곱최강종、프로젝트이지스를포함한3款新作",
+   "ok": true,
+   "reason": "B8引文为连续完整项目符号句，逐字给出26년하반기、三款产品名、신작3종及출시할예정，计划状态一致。"
+  },
+  {
+   "text": "产品数据：SOL: enchant于6月上线，上线后韩国收入贡献环比提升1个百分点。",
+   "ok": false,
+   "reason": "第一条引文只到reached，未覆盖完整句；第二条是地区收入占比变动的财务/范围复述，不能作为SOL产品数据。"
+  },
+  {
+   "text": "产品数据：The Seven Deadly Sins: Origin获完整季度收入贡献，占总收入7%。",
+   "ok": true,
+   "reason": "C.1引文为连续完整句，逐字支持产品名、full-quarter revenue contribution和7% of total revenue，无额外因果或状态。"
+  },
+  {
+   "text": "产品数据：The Seven Deadly Sins: GRAND CROSS运营7年，2024-2026年收入超1000亿韩元且逐年增长。",
+   "ok": true,
+   "reason": "C.2引文为连续摘录并覆盖相关整句，逐字支持服务七年、2024/2025/2026每年超KRW 100 billion及year-by-year增长；答者正文为CEO回答。"
+  },
+  {
+   "text": "业绩会问答：问2027新作开发状态/数量；答已预先缩减下半年阵容并收紧发行标准。",
+   "ok": false,
+   "reason": "虽有CEO回答正文，但无具名产品/产品KPI，属无具体对象的阵容缩减与发行标准战略表态，不属本季具体游戏业务事实。"
+  },
+  {
+   "text": "业绩会问答：问下半年调整新作阵容是否拖累收入；答Q3/Q4地区扩张仍按计划推进，地区扩张已执行，2026年剩余扩张按计划，调整阵容不等于收入下滑。",
+   "ok": false,
+   "reason": "basis未显示该问题为实际问答，只在回答中提到市场担忧；且无具名产品，Q3/Q4地区扩张和收入不下滑是战略/财务表态。"
+  },
+  {
+   "text": "分析：The Seven Deadly Sins: GRAND CROSS收入显著增长，受去年以来留存改善举措与七周年更新支持。",
+   "ok": true,
+   "reason": "C.1引文为连续完整句，逐字支持产品名、significant revenue growth、supported by retention improvement initiatives since last year及seventh anniversary update，因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B7",
+   "fact": "2Q26新作上线中还包括具名产品몬길: STAR DIVE，是未进表的本季上线事实。",
+   "quote": "- 신작(몬길: STAR DIVE, SOL: enchant 등) 출시등으로전분기대비증가"
+  },
+  {
+   "code": "B8",
+   "fact": "26년하반기신작三款的地区/品类细分：나혼자만레벨업: KARMA为글로벌/로그라이트액션RPG，샹그릴라프론티어: 일곱최강종为일본/수집형RPG，프로젝트이지스为글로벌/수집형RPG。",
+   "quote": "26년하반기신작\n\n\n      나혼자만레벨업: KARMA         샹그릴라프론티어: 일곱최강종           프로젝트이지스\n\n\n\n\n            글로벌                       일본                       글로벌\n\n          로그라이트액션RPG                    수집형RPG                       수집형RPG"
+  },
+  {
+   "code": "C.1",
+   "fact": "截至2Q末主要游戏收入占比还有Marvel Contest of Champions 9%、Lotsa Slots/Jackpot World/Cash Frenzy各7%、The Seven Deadly Sins: GRAND CROSS 5%。",
+   "quote": "As of the end of the second quarter, revenue contribution by major titles was as follows, Marvel Contest of Champions accounted for 9% of revenue, followed by The Seven Deadly Sins: Origin, Lotsa Slots, Jackpot World, and Cash Frenzy at 7% each, and The Seven Deadly Sins: GRAND CROSS at 5%, demonstrating the continued diversification of our game portfolio."
+  },
+  {
+   "code": "C.1",
+   "fact": "Q2 Marvel Contest of Champions通过seasonal promotions维持增长势头，是具名产品的本季live service说明。",
+   "quote": "In Q2, the new titles that we launched, as well as our existing games, delivered strong live service performance. Marvel Contest of Champions sustained its growth momentum through seasonal promotions."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：SOL: enchant于6月上线，上线后韩国收入贡献环比提升1个百分点。",
+   "reason": "第一条basis为半句，第二条是地区收入占比纯财务复述，不是产品级KPI/上线事实；引文不能覆盖整句。"
+  },
+  {
+   "text": "业绩会问答：问2027新作开发状态/数量；答已预先缩减下半年阵容并收紧发行标准。",
+   "reason": "无具名产品的2027/下半年阵容与发行标准战略表态，不属本季产品级事实。"
+  },
+  {
+   "text": "业绩会问答：问下半年调整新作阵容是否拖累收入；答Q3/Q4地区扩张仍按计划推进，地区扩张已执行，2026年剩余扩张按计划，调整阵容不等于收入下滑。",
+   "reason": "将回答中的市场担忧包装成问答，且为无具名产品的地区扩张/收入战略财务表态。"
+  }
+ ]
+}

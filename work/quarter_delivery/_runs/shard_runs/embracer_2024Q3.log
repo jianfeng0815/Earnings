@@ -1,0 +1,47 @@
+UNIT embracer 2024Q3 files 3 blocks 85 chars 390892 batches 13
+READ embracer 2024Q3 (2, 5, 5)
+READ embracer 2024Q3 (3, 0, 0)
+READ embracer 2024Q3 (4, 0, 0)
+READ embracer 2024Q3 (5, 0, 0)
+READ embracer 2024Q3 (6, 0, 0)
+READ embracer 2024Q3 (0, 25, 13)
+READ embracer 2024Q3 (7, 0, 0)
+READ embracer 2024Q3 (9, 0, 0)
+READ embracer 2024Q3 (1, 66, 66)
+READ embracer 2024Q3 (8, 0, 0)
+READ embracer 2024Q3 (10, 16, 16)
+READ embracer 2024Q3 (11, 8, 8)
+READ embracer 2024Q3 (12, 8, 7)
+FACTS embracer 2024Q3 (1, 0, 0)
+FACTS embracer 2024Q3 (2, 0, 0)
+FACTS embracer 2024Q3 (0, 22, 22)
+FACTS embracer 2024Q3 (3, 24, 24)
+FACTS embracer 2024Q3 (5, 0, 0)
+FACTS embracer 2024Q3 (6, 0, 0)
+FACTS embracer 2024Q3 (4, 78, 0)
+FACTS embracer 2024Q3 (8, 0, 0)
+FACTS embracer 2024Q3 (7, 79, 0)
+FACTS embracer 2024Q3 (10, 0, 0)
+FACTS embracer 2024Q3 (9, 12, 12)
+ASSEMBLE embracer 2024Q3 candidates 115 items 8
+AUDIT embracer 2024Q3 (2, 0, 2)
+AUDIT embracer 2024Q3 (3, 0, 0)
+AUDIT embracer 2024Q3 (4, 0, 0)
+AUDIT embracer 2024Q3 (5, 0, 0)
+AUDIT embracer 2024Q3 (6, 0, 0)
+AUDIT embracer 2024Q3 (7, 0, 0)
+AUDIT embracer 2024Q3 (0, 3, 8)
+AUDIT embracer 2024Q3 (1, 1, 9)
+AUDIT embracer 2024Q3 (9, 0, 0)
+AUDIT embracer 2024Q3 (8, 0, 0)
+AUDIT embracer 2024Q3 (10, 1, 8)
+AUDIT embracer 2024Q3 (11, 1, 5)
+AUDIT embracer 2024Q3 (12, 2, 4)
+VERIFY embracer 2024Q3 pass False errors 5 stats {'blocks': 85, 'batches': 13, 'source_chars': 391985, 'input_tokens': 230698, 'output_tokens': 609844, 'calls': 38, 'candidates': 115, 'facts': 46, 'facts_merged': 46, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 34, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 27}
+  ERR 覆盖: 第 11 批缺 facts 答案
+  ERR 覆盖: 第 11 批数字答案未做引文核对
+  ERR 覆盖: 第 12 批缺 facts 答案
+  ERR 覆盖: 第 12 批数字答案未做引文核对
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,27 @@
+UNIT cdprojekt 2023Q1 files 3 blocks 147 chars 223203 batches 7
+READ cdprojekt 2023Q1 (1, 1, 1)
+READ cdprojekt 2023Q1 (3, 5, 5)
+READ cdprojekt 2023Q1 (4, 0, 0)
+READ cdprojekt 2023Q1 (0, 12, 12)
+READ cdprojekt 2023Q1 (2, 21, 21)
+READ cdprojekt 2023Q1 (5, 3, 3)
+READ cdprojekt 2023Q1 (6, 18, 18)
+FACTS cdprojekt 2023Q1 (0, 35, 35)
+FACTS cdprojekt 2023Q1 (1, 14, 14)
+FACTS cdprojekt 2023Q1 (2, 40, 40)
+FACTS cdprojekt 2023Q1 (3, 2, 2)
+FACTS cdprojekt 2023Q1 (6, 0, 0)
+FACTS cdprojekt 2023Q1 (5, 0, 0)
+FACTS cdprojekt 2023Q1 (4, 28, 28)
+ASSEMBLE cdprojekt 2023Q1 candidates 60 items 8
+AUDIT cdprojekt 2023Q1 (1, 0, 0)
+AUDIT cdprojekt 2023Q1 (0, 0, 1)
+AUDIT cdprojekt 2023Q1 (4, 0, 0)
+AUDIT cdprojekt 2023Q1 (3, 0, 1)
+AUDIT cdprojekt 2023Q1 (2, 3, 4)
+AUDIT cdprojekt 2023Q1 (5, 2, 0)
+AUDIT cdprojekt 2023Q1 (6, 3, 6)
+VERIFY cdprojekt 2023Q1 pass False errors 1 stats {'blocks': 147, 'batches': 7, 'source_chars': 225733, 'input_tokens': 269970, 'output_tokens': 420927, 'calls': 22, 'candidates': 60, 'facts': 51, 'facts_merged': 51, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 9}
+  ERR 复核发现未进表的重点: 本季文字问答说明，今年第一季度 9 million PLN 金额中大部分用于面向《Phantom Liberty》发布的 (C.2)
+
+=== STDERR ===

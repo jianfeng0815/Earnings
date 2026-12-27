@@ -1,0 +1,116 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《ARC Raiders》定档2025年10月30日全球发行，地区Korea、Japan、Global1。",
+   "ok": false,
+   "reason": "A2引文截到October 30，未覆盖完整句；本批原文块未见B27，2025年份和Korea、Japan、Global1地区不能按块逐字核验。"
+  },
+  {
+   "text": "新品管线：《THE FINALS》7月获中国ISBN版号，Tencent 8月8日开启closed alpha test。",
+   "ok": true,
+   "reason": "A7引文连续覆盖整句，THE FINALS、China、July、Tencent、August 8、closed alpha test及过去发生状态均逐字支持，无不当因果。"
+  },
+  {
+   "text": "产品数据：韩国《Dungeon&Fighter (PC)》Q2创季度收入新高，MAUs和PUs近翻倍，收入同比增132%。",
+   "ok": true,
+   "reason": "A4引文连续覆盖整句；Korea、record-high quarterly revenue、MAUs/PUs nearly doubled、132% year-over-year均支持，Q2语境由本块及B5明确，因果数字一致。"
+  },
+  {
+   "text": "产品数据：韩国《MapleStory》6月夏季更新带动活跃玩家增长，PC Cafes份额25%创新高，Q2收入同比增91%创Q2纪录。",
+   "ok": true,
+   "reason": "A5引文连续覆盖整句；June、25%、PC Cafes、91% year over year、Q2 record及delivered/As a result的已发生因果逐字支持。"
+  },
+  {
+   "text": "产品数据：《Global MapleStory》Q2西方市场收入同比增36%，20th Anniversary与collaboration带动玩家基数显著增加。",
+   "ok": false,
+   "reason": "A5引文在player base后截断，未覆盖整句；B17不在本批原文块，且把20th Anniversary/collaboration表述为带动玩家基数增加，与A5的with promotional initiatives及B17的driven by 36% Y/Y因果对象不一致。"
+  },
+  {
+   "text": "战略指引：《Dungeon&Fighter》系列预计Q3收入同比降约45%，再次因2024手游上线。",
+   "ok": true,
+   "reason": "A4引文连续覆盖两句；Looking ahead to Q3、approximately 45%、again due to the 2024 mobile launch均逐字支持，计划状态和因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "《Woochi the Wayfarer》本周宣布，为面向全球PC和主机的全新AAA动作冒险游戏。",
+   "quote": "Also, this week, we\n\nannounced Woochi the Wayfarer - an all-new AAA action-adventure game set in the\n\nJoseon era for a global audience on PC and consoles."
+  },
+  {
+   "code": "A3",
+   "fact": "《Dungeon&Fighter Franchise》Q2近期内容更新推动《Dungeon&Fighter (PC)》收入同比增长67%，系列总收入因2024手游上线同比下降40%。",
+   "quote": "Dungeon&Fighter Franchise:\n\nPlayer enthusiasm for recent content updates delivered solid recovery and 67% year-\n\nover-year revenue growth on Dungeon&Fighter (PC). However, total-franchise\n\nrevenue declined by 40% year over year due to the mobile launch in 2024."
+  },
+  {
+   "code": "A4",
+   "fact": "《Dungeon&Fighter (PC)》中国Q2收入超预期并双位数同比增长，劳动节更新表现稳健；周年更新使6月MAUs和PUs达年内最高，Q3韩国和中国预计继续同比增长但环比下降。",
+   "quote": "       In China, Q2 revenue exceeded our expectations and marked strong double-\n\n        digit growth year over year, driven by the solid performance of the Labor Day\n\n      update. Also, the Anniversary update was particularly effective, attracting\n\n       returning users and pushing both June MAUs and PUs to their highest levels\n\n       this year.\n\n      For Q3, we anticipate continued year-over-year growth both in Korea and\n\n      China while expecting a sequential decline."
+  },
+  {
+   "code": "A4",
+   "fact": "《Dungeon&Fighter Mobile》Q2周年更新留存不如预期；Q3由7月等级上限提升等系列更新驱动逐季小幅收入增长，Tencent共同开发新内容计划今年稍晚上线。",
+   "quote": "   ●  Dungeon&Fighter Mobile: While the Q2 Anniversary update was less effective\n      than expected at retaining returning players, we see improved prospects in Q3\n       driven by a series of updates beginning with the July level-cap increase. We\n       anticipate each update will drive modest sequential revenue growth.\n\n       Additionally, we are making progress in the co-development of new content\n      with Tencent, which is scheduled to go live later this year."
+  },
+  {
+   "code": "A4",
+   "fact": "《MapleStory》系列Q2收入同比增长60%，由韩国核心PC与MapleStory Worlds区域扩张驱动；Q3预计同比增长约70%。",
+   "quote": "In Q2, the MapleStory franchise delivered another exceptional performance, with\n\nrevenue growing 60% year over year, driven by strong growth in the core PC game in\n\nKorea and the regional expansion of MapleStory Worlds. In Q3, we expect the\n\nfranchise to accelerate the momentum with approximately 70% year-over-year\n\ngrowth."
+  },
+  {
+   "code": "A5",
+   "fact": "韩国《MapleStory》Q3计划追加内容以维持玩家参与，Q3收入预计同比翻倍以上。",
+   "quote": "Our team is planning additional content releases in Q3 to maintain this\n      strong player engagement and we expect Q3 revenue to more than double\n      year over year."
+  },
+  {
+   "code": "A5",
+   "fact": "《MapleStory Worlds》Q2超预期、同比增长超过7倍；今年Europe和Asia上线后收入稳健，台湾Artale表现优异，Q3动能预计延续。",
+   "quote": "   ●  MapleStory Worlds: The service has significantly exceeded our expectations\n      achieving over 7x year-over-year growth. Following the rollout this year in\n      Europe and Asia1, the service is generating solid revenue with a growing and\n      deeply engaged player base. In Taiwan, \"Artale,\" a user-generated initiative\n      based on legacy content, performed exceptionally well. We expect the\n     momentum to continue in Q3."
+  },
+  {
+   "code": "A6",
+   "fact": "《MapleStory: Idle RPG》为手机idle游戏，计划今年稍晚全球发行。",
+   "quote": "   ●  MapleStory: Idle RPG: This MapleStory spinoff is a mobile experience in the\n        idle game genre. Scheduled for global2 release later this year, the game is\n\n      created through our strategic partnership with Korea-based Able Games, a\n\n       rapidly-growing developer of idle games."
+  },
+  {
+   "code": "A6",
+   "fact": "《FC ONLINE》7周年内容更新带动Q2收入同比和环比增长；Q3计划以TOTS更新维持玩家参与，并安排9月传奇选手推广。",
+   "quote": "FC ONLINE exceeded our expectations with a 7th anniversary content update that\n\ndelivered both year-over-year and quarter-over-quarter Q2 revenue growth, despite\n\ntypically lower seasonality. Looking ahead to Q3, we expect to maintain player\n\nengagement with our TOTS (Team of the Season) update and marketing initiative of\n\nthe legendary players’ exhibition match planned for September."
+  },
+  {
+   "code": "A6",
+   "fact": "《MABINOGI MOBILE》3月上线后Q2超预期，MAUs、PUs和ARPPU强劲；Q3预计环比放缓但仍有显著贡献。",
+   "quote": "   ●  MABINOGI MOBILE: The focus on peaceful lifestyle elements differentiates\n       this game from traditional MMORPGs which are focused on combat, and\n      resonates well with players. Following the highly successful March launch, the\n     game exceeded our outlook, with strong MAUs, PUs, and ARPPU. In Q3, we\n      expect some moderation sequentially but a significant contribution."
+  },
+  {
+   "code": "A6",
+   "fact": "《Vindictus: Defying Fate》近期6月alpha test获得玩家热情，支撑Mabinogi IP表现。",
+   "quote": "The highly successful March launch of\n\nMABINOGI MOBILE and player enthusiasm for the recent June alpha test of\n\nVindictus: Defying Fate give us confidence that the Mabinogi franchise could\n\npotentially join Dungeon&Fighter, FC and MapleStory as a fourth pillar of sustainable\n\nrevenue for our company."
+  },
+  {
+   "code": "A7",
+   "fact": "《The First Descendant》8月7日上线大型Season 3，预计季度收入环比接近三倍。",
+   "quote": "   ●  The First Descendant: Q2 results came within the expected range. On August\n        7, we launched the large-scale Season 3, which we anticipate will almost triple\n       quarterly revenue sequentially."
+  },
+  {
+   "code": "A7",
+   "fact": "《THE FINALS》6月Season 7更新带动Q2收入超预期，开发团队与Live Operations协作使游戏恢复同比增长轨迹。",
+   "quote": "   ●  THE FINALS: Q2 revenue exceeded our outlook, driven by the well-received\n     Season 7 update introduced in June. The continued efforts of the\n      development team, supported by Nexon's Live Operations, have returned THE\n      FINALS to a year-over-year growth trajectory."
+  },
+  {
+   "code": "A7",
+   "fact": "《ARC Raiders》5月技术测试显示强参与和高满意度，团队正为发行增补内容并打磨。",
+   "quote": "   ●  ARC Raiders: Following the successful tech test in May which revealed strong\n     engagement and high player satisfaction, the ARC Raiders team is adding\n      content and polishing the game ahead of the October 30 release."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《ARC Raiders》定档2025年10月30日全球发行，地区Korea、Japan、Global1。",
+   "reason": "A2引文不是完整句，且本批原文块未提供可核验2025年份和Korea、Japan、Global1范围的B27连续整句，当前表述不应进表。"
+  },
+  {
+   "text": "产品数据：《Global MapleStory》Q2西方市场收入同比增36%，20th Anniversary与collaboration带动玩家基数显著增加。",
+   "reason": "A5引文截断整句，且把20th Anniversary与collaboration写成玩家基数增长的明确原因，与A5/B17的因果对象不一致，属与引文不一致的因果表述。"
+  }
+ ]
+}

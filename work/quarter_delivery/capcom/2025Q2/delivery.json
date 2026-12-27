@@ -1,0 +1,29 @@
+{
+ "slug": "capcom",
+ "quarter": "2025Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 31,
+  "batches": 3,
+  "source_chars": 91376,
+  "input_tokens": 71888,
+  "output_tokens": 272368,
+  "calls": 10,
+  "candidates": 47,
+  "facts": 70,
+  "facts_merged": 70,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 25,
+  "audit_missing_rejected_by_content_rules": 2,
+  "read_batches_without_candidates": 3
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q2_earnings_Capcom_Financial_Results.txt",
+  "2025Q2_presentation_Capcom_Presentation.txt",
+  "2025Q2_transcript_Capcom_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

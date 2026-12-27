@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：计划尽早发布global MONSTER STRIKE印度版本",
+   "ok": false,
+   "reason": "B24引文为图表跨栏片段，混入Focus investment into the app，未连续覆盖该要点的完整句；不确定按false。"
+  },
+  {
+   "text": "产品数据：MONSTER STRIKE销售同比降5.9%，尽管MAU良好，因ARPU下降；Kotodaman销售和收益同比增长因运营结构改善",
+   "ok": true,
+   "reason": "B17连续三条bullet逐字覆盖整句，产品名、5.9%、MAU/ARPU、Kotodaman销售收益及因果一致。"
+  },
+  {
+   "text": "产品数据：New Year's characters销售超上年，因10周年措施带来MAU增长及年末起促销效果",
+   "ok": true,
+   "reason": "B17口述连续三行覆盖整句；New Year's characters、previous year's level、10th anniversary measures、promotions since the year end和因果均逐字一致。"
+  },
+  {
+   "text": "战略指引：截至FY2024拟发多个spinoff titles扩MONSTER STRIKE IP；因难获国内市场未达预期，FY2025起拟聚焦app投资",
+   "ok": false,
+   "reason": "B24逐字支持此前难获国内市场导致未达预期和FY2025 onward聚焦app，但未逐字支持由该原因导致FY2025聚焦app投资的因果链；图表为跨栏片段，按不确定false。"
+  },
+  {
+   "text": "分析：成功实施10周年活动与有吸引力联动维持MONSTER STRIKE FY24 MAU高于上财年，但ARPU降使销售同比降5.9%。",
+   "ok": true,
+   "reason": "B18整句与B17连续bullet分别逐字支持10周年活动/联动使FY24 MAU高于上财年及ARPU下降致销售降5.9%；数字、范围、因果一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B5",
+   "fact": "FY24 Q4业绩说明明确MONSTER STRIKE Series的withdrawal（撤出/关闭）已发生，构成系列级产品变化。",
+   "quote": "   EBITDA and operating income increased like for like due to a decrease in related costs\n    resulting from the withdrawal of the MONSTER STRIKE Series."
+  },
+  {
+   "code": "B24",
+   "fact": "本季数字娱乐策略说明中，MIXI计划在日本为吸引用户并进一步改版MONSTER STRIKE，积极投资游戏本体及包括动画、活动在内的media mix。",
+   "quote": "   In Japan, in order to attract users to MONSTER STRIKE and further revamp the game,\n   we will aggressively invest in the game as well as media mix, including animation and\n    events."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：计划尽早发布global MONSTER STRIKE印度版本",
+   "reason": "B24引文是图表跨栏拼接片段，未覆盖完整句，不能按现有引文逐字支持该要点；不应按现有表述进表。"
+  },
+  {
+   "text": "战略指引：截至FY2024拟发多个spinoff titles扩MONSTER STRIKE IP；因难获国内市场未达预期，FY2025起拟聚焦app投资",
+   "reason": "因果链与引文不一致且强度过强，原文只分别说明过去未达预期和FY2025 onward策略；应删除或重写。"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：WITCHER GAMES全球销量9000万份，其中THE WITCHER 3: WILD HUNT 6500万份",
+   "ok": true,
+   "reason": "C6 的图表文本逐字含 90 MILLION、WITCHER GAMES SOLD WORLDWIDE, INCLUDING:、65 MILLION、OF THE WITCHER 3: WILD HUNT；连续覆盖销量表述，SOLD/WORLDWIDE 支持已发生全球销量。"
+  },
+  {
+   "text": "战略指引：THE WITCHER到2028年每年重大发行，列September 29, 2026、2027、2028及TARGET RELEASE DATE",
+   "ok": true,
+   "reason": "C10 逐字含 THE WITCHER:、A MAJOR RELEASE EVERY YEAR THROUGH 2028、September 29, 2026、2027、2028 与 TARGET RELEASE DATE；THROUGH/TARGET 支持目标计划状态，且无额外因果或答者。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C3",
+   "fact": "Cyberpunk 2077 与 Cyberpunk 2077: Phantom Liberty 的本季销售 KPI 截至日期/口径漏记：分别截至 3 July 2026 与 2 September 2026，统计单独销售及 Ultimate Edition bundle 中的副本。",
+   "quote": "*as of 3 July 2026 – Cyberpunk 2077                                                                   *as of 2 September 2026 – Cyberpunk 2077: Phantom Liberty\n                                                                                                                                          (copies of the expansion sold separately & in the Ultimate Edition bundle)                          (copies of the game sold separately & in the Ultimate Edition bundle)"
+  }
+ ],
+ "junk": []
+}

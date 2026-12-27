@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：MONSTER STRIKE于2025年5月全球累计用户超6400万",
+   "ok": true,
+   "reason": "B45 标题逐字给出 MONSTER STRIKE；脚注 'Exceeded a cumulative 64 million users globally in May 2025' 为连续完整摘录，支持 6400万、全球、2025年5月及已发生状态；无答者/因果或数字冲突。"
+  },
+  {
+   "text": "新品管线：MONSTER STRIKE正准备在印度发布",
+   "ok": true,
+   "reason": "B32 引文为连续段落且覆盖 'We are also preparing the release in India, and we will pursue business growth globally.' 整句；MONSTER STRIKE 逐字出现，preparing/in India 支持准备状态和范围，未夸大为已发布或定档，无因果或数字冲突。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B32",
+   "fact": "本季总结中 MONSTER STRIKE 的 MAU 下滑、盈利能力改善。",
+   "quote": "In Digital Entertainment, although MAU for MONSTER STRIKE declined, profitability\n    improved."
+  }
+ ],
+ "junk": []
+}

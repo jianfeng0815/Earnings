@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《CP 2077 + expansion》销售115 672、252 737、251 278，变动137 065/118%。",
+   "ok": false,
+   "reason": "B7 行为连续表格行且数字吻合，但只是损益表销售收入/变动的纯财务复述，不是完整句；basis 未覆盖表头期间/列范围、PLN thousands 单位与 *estimation 脚注，按规则一律 false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B2",
+   "fact": "截至 2025-11-26 的 Cyberpunk 2077 销量 KPI 口径：单独销售的游戏本体以及 Ultimate Edition bundle 中包含的份数。",
+   "quote": "                      COPIES SOLD*\n\n\n\n\n                                                                    * as of 26 November 2025 - Cyberpunk 2077\n                                       (copies of the game sold separately and in the Ultimate Edition bundle)2"
+  },
+  {
+   "code": "B4",
+   "fact": "10.2025 标注 Cyberpunk 2 的 Boston 团队扩张/奠基，图表以 0–350 规模轴并按 Warsaw & Vancouver 与 Boston 跟踪 Cyberpunk 2 team size。",
+   "quote": "Laying the foundations for Cyberpunk 2\nThe process of scaling up the Boston team\n\n\n           350\n                                                                                                                                                                                                                                                                                                                                                              10.2025\n           300\n\n\n\n           250\n\n\n\n           200\n\n\n\n             150\n\n\n\n             100\n\n\n\n            50\n\n\n\n             0\n                        2023                   2024                   2025                   2026                   2027\n\n                                             Cyberpunk 2 team size - Warsaw & Vancouver      Cyberpunk 2 team size - Boston"
+  },
+  {
+   "code": "B5",
+   "fact": "截至 2025-07-31 与 2025-10-31，持续项目开发团队总人数由 799 增至 851；The Witcher 4 为 444→447、Cyberpunk 2 为 116→135、Sirius 为 51→56、Hadar 为 22→29。",
+   "quote": "Development teams engaged in ongoing projects\n\n\n                                                                                                       No. of\n                                                                                                       developers\n\n\n\n                                               444                                      116         51  22         149          17       July 31, 2025                                                                                       799\n\n\n\n                                                447                                    135         56   29          162         22  October 31, 2025                                                                                               851\n\n\n\n                                     The Witcher 4    Cyberpunk 2      Sirius    Hadar     Shared Services*     Other"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《CP 2077 + expansion》销售115 672、252 737、251 278，变动137 065/118%。",
+   "reason": "纯财务复述；属于损益表销售收入分项，不是本季产品级上线/定档/测试/更新/KPI/业务说明/变化，且缺日期/范围/估计口径，应删除。"
+  }
+ ]
+}

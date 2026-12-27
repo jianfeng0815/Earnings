@@ -1,0 +1,30 @@
+{
+ "slug": "cdprojekt",
+ "quarter": "2025Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 57,
+  "batches": 5,
+  "source_chars": 158683,
+  "input_tokens": 166237,
+  "output_tokens": 363577,
+  "calls": 16,
+  "candidates": 63,
+  "facts": 8,
+  "facts_merged": 8,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 20,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 5
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q2_earnings_CD Projekt_cdprojekt_Consolidated.txt",
+  "2025Q2_earnings_CD Projekt_cdprojekt_Consolidated_extracted.txt",
+  "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "2025Q2_transcript_CD Projekt_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

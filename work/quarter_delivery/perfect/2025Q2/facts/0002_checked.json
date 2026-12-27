@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "4,363,008,750.71",
+   "factor": 1e-06,
+   "src": "A42",
+   "row": "负债合计",
+   "col": "期末余额",
+   "quote": "负债合计                                                                4,363,008,750.71              4,496,058,836.16",
+   "file": "2025Q2_earnings_完美世界_Semi_Annual_Report.txt",
+   "page": 42
+  },
+  {
+   "m": "equity_parent",
+   "period": "current",
+   "raw": "6,913,681,127.89",
+   "factor": 1e-06,
+   "src": "A42",
+   "row": "归属于母公司所有者权益合计",
+   "col": "期末余额",
+   "quote": "归属于母公司所有者权益合计                                            6,913,681,127.89              6,752,408,376.06",
+   "file": "2025Q2_earnings_完美世界_Semi_Annual_Report.txt",
+   "page": 42
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "3,284,310,428.59",
+   "factor": 1e-06,
+   "src": "A48",
+   "row": "六、期末现金及现金等价物余额",
+   "col": "2025 年半年度",
+   "quote": "六、期末现金及现金等价物余额                                           3,284,310,428.59            3,123,854,321.40",
+   "file": "2025Q2_earnings_完美世界_Semi_Annual_Report.txt",
+   "page": 48
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "3,123,854,321.40",
+   "factor": 1e-06,
+   "src": "A48",
+   "row": "六、期末现金及现金等价物余额",
+   "col": "2024 年半年度",
+   "quote": "六、期末现金及现金等价物余额                                           3,284,310,428.59            3,123,854,321.40",
+   "file": "2025Q2_earnings_完美世界_Semi_Annual_Report.txt",
+   "page": 48
+  }
+ ]
+}

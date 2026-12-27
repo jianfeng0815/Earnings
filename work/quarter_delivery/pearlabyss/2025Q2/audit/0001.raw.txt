@@ -1,0 +1,97 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Black Desert IP运营收入KRW 54.9 billion环比降12.9%；EVE IP运营收入KRW 24.2 billion环比增18%",
+      "ok": false,
+      "reason": "两条basis截取同一句的并列分句、省略连接词，未连续覆盖整句；且只是IP收入/环比财务数字复述。"
+    },
+    {
+      "text": "产品数据：EVE Online推出Legion（freelancer mission、new warships），创Q4 of 2016以来最佳表现",
+      "ok": true,
+      "reason": "C.1完整句逐字支持EVE Online、Legion expansion pack、freelancer mission、new warships及best performance since Q4 of 2016，发生状态一致。"
+    },
+    {
+      "text": "新品管线：Crimson Desert延一季度至Q1 2026；因线下发行、配音、主机认证等准备耗时超预期",
+      "ok": true,
+      "reason": "C.2连续整句支持Crimson Desert延期一季度、原因和Q4承诺；同块另有'The release date has been internally confirmed for Q1 of 2026.'，日期和因果强度一致。"
+    },
+    {
+      "text": "新品管线：EVE Frontier列Demo test；Q3将继续Founder's Access并验证游戏",
+      "ok": false,
+      "reason": "A4的Demo test/Frontier Access: New era不在本批C.1/C.2；C.1仅支持Q3继续Founder's Access和verifying，逐字支持不足。"
+    },
+    {
+      "text": "战略指引：Black Desert 7月上线Wukong，计划展示Blue Battlefield并更新Edania",
+      "ok": false,
+      "reason": "basis把原句拆成非连续片段，省略'which uses powerful as the major weapon,'，未连续覆盖整句；Blue Battlefield和Edania归属还需靠上下文补全。"
+    },
+    {
+      "text": "战略指引：Black Desert console推出PlayStation 5和Xbox Series X|S，年内提供PC level内容",
+      "ok": false,
+      "reason": "basis多处截句，B4止于'and we'，第二段省略'In addition,'和句尾，且首段未写明Black Desert console；引文未连续覆盖整句。"
+    },
+    {
+      "text": "业绩会问答：问Crimson Desert能否Q1 of 2026上线；CEO答内部已定日期，延期不超一季度",
+      "ok": false,
+      "reason": "把'we will do our best ... so that we will not make ...'的承诺性表述写成确定的'延期不超一季度'，承诺强度不符；问句basis也只是片段。"
+    },
+    {
+      "text": "业绩会问答：问Q4承诺失守及GTA 5类情况会否重演；CEO答属战略选择、准备耗时超预期",
+      "ok": false,
+      "reason": "Q4承诺失守不是分析师问句内容而是CEO答句内容；GTA 5类似情况属第三方作品/提问背景，不是具体产品事实，且basis为截句拼接。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "Black Desert在Q2给Land of the Morning Light Donghae Golden Pig King Boss新增难度，并改进Siege War和Node War",
+      "quote": "Black Desert in Q2 added a new difficulty level to Land of the Morning Light Donghae Golden Pig King Boss, improved Siege War and Node War, and heightened gameplay for users."
+    },
+    {
+      "code": "C.1",
+      "fact": "mobile线更新Rabam skills和Atoraxxion: Vahmalkea，后者支持five party members连续游玩",
+      "quote": "In case of mobile, we updated Rabam skills where strong attacks could be made, as well as Atoraxxion: Vahmalkea, where five party members can play the game together consecutively and added more fun to the game."
+    },
+    {
+      "code": "C.1",
+      "fact": "EVE计划对Q2已推出的Legion expansion pack做additional updates，并举办Annual Alliance Tournament",
+      "quote": "For EVE, we plan to have the Legion expansion pack additional updates that was given in Q2, and hold the Annual Alliance Tournament, an annual PVP game."
+    },
+    {
+      "code": "C.1",
+      "fact": "Black Desert console基于new devices快速更新Deadeye、Wukong及new Exalted Land Ulukita",
+      "quote": "In case of Black Desert console, based on new devices, new class Deadeye and Wukong, as well as new Exalted Land Ulukita, was quickly updated and is providing an environment where console users can enjoy content like PC users and become duly immersed."
+    },
+    {
+      "code": "C.1",
+      "fact": "Land of the Morning Light, Seoul在July更新，并重创Gwanghwamun和Gyeongbokgung Palace",
+      "quote": "In particular, we recreated Gwanghwamun and Gyeongbokgung Palace in Land of the Morning Light, Seoul, which was updated in July, and provided a realistic experience of actually traveling in Seoul."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Black Desert IP运营收入KRW 54.9 billion环比降12.9%；EVE IP运营收入KRW 24.2 billion环比增18%",
+      "reason": "引文未连续覆盖整句；纯财务数字复述，不该进表。"
+    },
+    {
+      "text": "新品管线：EVE Frontier列Demo test；Q3将继续Founder's Access并验证游戏",
+      "reason": "Demo test/Frontier Access: New era不在本批C.1/C.2；C.1仅支持Q3 Founder's Access和verifying，逐字支持不足。"
+    },
+    {
+      "text": "战略指引：Black Desert 7月上线Wukong，计划展示Blue Battlefield并更新Edania",
+      "reason": "basis把同一句拆成非连续片段并省略中间文字，未覆盖整句；产品归属需靠上下文补全。"
+    },
+    {
+      "text": "战略指引：Black Desert console推出PlayStation 5和Xbox Series X|S，年内提供PC level内容",
+      "reason": "basis多处截句，B4止于'and we'，第二段省略句首和句尾，且首段未写明Black Desert console；引文不合格。"
+    },
+    {
+      "text": "业绩会问答：问Crimson Desert能否Q1 of 2026上线；CEO答内部已定日期，延期不超一季度",
+      "reason": "将best-efforts的进度管理承诺写成确定的延期不超一季度，状态/承诺强度不符；问句basis也非整句。"
+    },
+    {
+      "text": "业绩会问答：问Q4承诺失守及GTA 5类情况会否重演；CEO答属战略选择、准备耗时超预期",
+      "reason": "Q4承诺失守不是分析师问句内容而是答句内容；GTA 5类似情况属第三方作品/提问背景，不是本季具体产品事实，且basis为截句拼接。"
+    }
+  ]
+}

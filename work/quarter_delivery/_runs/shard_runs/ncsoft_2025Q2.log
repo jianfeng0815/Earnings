@@ -1,0 +1,13 @@
+UNIT ncsoft 2025Q2 files 2 blocks 12 chars 39300 batches 2
+READ ncsoft 2025Q2 (1, 0, 0)
+READ ncsoft 2025Q2 (0, 13, 12)
+FACTS ncsoft 2025Q2 (0, 26, 26)
+ASSEMBLE ncsoft 2025Q2 candidates 12 items 7
+AUDIT ncsoft 2025Q2 (1, 0, 0)
+AUDIT ncsoft 2025Q2 (0, 7, 6)
+VERIFY ncsoft 2025Q2 pass False errors 3 stats {'blocks': 12, 'batches': 2, 'source_chars': 39442, 'input_tokens': 25156, 'output_tokens': 117666, 'calls': 6, 'candidates': 12, 'facts': 26, 'facts_merged': 26, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: 业绩会问答中 BM Park 说明 Aion 2 更偏 PvE 和 dungeon content、不同于 PvP-fo (B.2)
+
+=== STDERR ===

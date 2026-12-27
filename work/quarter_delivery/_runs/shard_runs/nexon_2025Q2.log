@@ -1,0 +1,23 @@
+UNIT nexon 2025Q2 files 4 blocks 52 chars 155197 batches 5
+READ nexon 2025Q2 (1, 42, 35)
+READ nexon 2025Q2 (3, 0, 0)
+READ nexon 2025Q2 (2, 25, 22)
+READ nexon 2025Q2 (0, 40, 40)
+READ nexon 2025Q2 (4, 36, 36)
+FACTS nexon 2025Q2 (2, 0, 0)
+FACTS nexon 2025Q2 (1, 6, 6)
+FACTS nexon 2025Q2 (0, 11, 11)
+FACTS nexon 2025Q2 (4, 0, 0)
+FACTS nexon 2025Q2 (3, 34, 34)
+ASSEMBLE nexon 2025Q2 candidates 133 items 8
+AUDIT nexon 2025Q2 (1, 1, 9)
+AUDIT nexon 2025Q2 (2, 1, 6)
+AUDIT nexon 2025Q2 (3, 0, 0)
+AUDIT nexon 2025Q2 (0, 6, 14)
+AUDIT nexon 2025Q2 (4, 3, 12)
+VERIFY nexon 2025Q2 pass False errors 3 stats {'blocks': 52, 'batches': 5, 'source_chars': 156096, 'input_tokens': 110635, 'output_tokens': 431734, 'calls': 16, 'candidates': 133, 'facts': 35, 'facts_merged': 35, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 41, 'audit_missing_rejected_by_content_rules': 8, 'read_batches_without_candidates': 7}
+  ERR 复核发现未进表的重点: FC ONLINE1 在 Q2 2025 韩国因 7th anniversary update 超预期并同比增长。 (B14)
+  ERR 复核发现未进表的重点: THE FINALS 在 Q2 2025 北美和欧洲因 June 的 Season 7 update 超预期。 (B17)
+  ERR 复核发现未进表的重点: 业绩会问答说明《Dungeon&Fighter》(PC) 上半年大量内容更新带来 Q2 起同比显著增长与中国改善，但也因 (C.1)
+
+=== STDERR ===

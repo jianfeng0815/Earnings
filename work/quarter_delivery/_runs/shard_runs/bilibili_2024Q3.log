@@ -1,0 +1,19 @@
+UNIT bilibili 2024Q3 files 2 blocks 11 chars 78062 batches 3
+READ bilibili 2024Q3 (1, 0, 0)
+READ bilibili 2024Q3 (0, 4, 4)
+READ bilibili 2024Q3 (2, 10, 9)
+FACTS bilibili 2024Q3 (0, 59, 59)
+ASSEMBLE bilibili 2024Q3 candidates 13 items 7
+AUDIT bilibili 2024Q3 (1, 0, 0)
+AUDIT bilibili 2024Q3 (0, 2, 2)
+AUDIT bilibili 2024Q3 (2, 5, 2)
+VERIFY bilibili 2024Q3 pass False errors 7 stats {'blocks': 11, 'batches': 3, 'source_chars': 78104, 'input_tokens': 52312, 'output_tokens': 152253, 'calls': 8, 'candidates': 13, 'facts': 59, 'facts_merged': 59, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 5}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 要点#2: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: SunMall 本年下半年将开始准备国际发行，且从繁体中文版开始 (B.5)
+
+=== STDERR ===

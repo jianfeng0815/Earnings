@@ -1,0 +1,29 @@
+UNIT playtika 2024Q2 files 2 blocks 27 chars 163824 batches 5
+READ playtika 2024Q2 (0, 0, 0)
+READ playtika 2024Q2 (3, 0, 0)
+READ playtika 2024Q2 (1, 0, 0)
+READ playtika 2024Q2 (2, 1, 1)
+READ playtika 2024Q2 (4, 17, 17)
+FACTS playtika 2024Q2 (1, 10, 10)
+FACTS playtika 2024Q2 (0, 30, 30)
+FACTS playtika 2024Q2 (2, 28, 28)
+FACTS playtika 2024Q2 (3, 25, 25)
+ASSEMBLE playtika 2024Q2 candidates 18 items 8
+AUDIT playtika 2024Q2 (0, 0, 0)
+AUDIT playtika 2024Q2 (2, 0, 0)
+AUDIT playtika 2024Q2 (1, 0, 0)
+AUDIT playtika 2024Q2 (3, 0, 0)
+AUDIT playtika 2024Q2 (4, 8, 4)
+VERIFY playtika 2024Q2 pass False errors 10 stats {'blocks': 27, 'batches': 5, 'source_chars': 164025, 'input_tokens': 132919, 'output_tokens': 211023, 'calls': 15, 'candidates': 18, 'facts': 54, 'facts_merged': 54, 'items': 8, 'items_rejected_by_published_rules': 5, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 11}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 要点#1: financial restatement
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: financial restatement
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: financial restatement
+  ERR 要点#3: no game-business anchor
+  ERR 要点#5: no game-business anchor
+  ERR 要点#8: no game-business anchor
+
+=== STDERR ===

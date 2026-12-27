@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：METAL GEAR SOLID Δ: SNAKE EATER 全球出货超过200万套",
+   "ok": false,
+   "reason": "引文从 launched 开始，省略句首 Under these circumstances.../we，未覆盖 B69 原句整句；产品名和数字虽吻合，仍按规则判 false。"
+  },
+  {
+   "text": "产品数据：eFootball™ 系列截至2026年4月累计下载超过10亿次",
+   "ok": true,
+   "reason": "B69 连续整句逐字给出 eFootball™、one billion cumulative downloads 与 as of April 2026，已达成状态吻合；无额外范围、因果或答者强度。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B69",
+   "fact": "SILENT HILL f 上线，为 SILENT HILL 系列首个以日本为舞台的新心理恐怖作品",
+   "quote": "In the SILENT HILL\nseries, we launched the new psychological horror title SILENT HILL f, the series’ first title to be set in Japan."
+  },
+  {
+   "code": "B69",
+   "fact": "Momotaro Dentetsu 2: Anata no Machi mo Kitto Aru 发布，含 East Japan Map 与 West Japan Map 两张地图，并为系列史上最大内容量",
+   "quote": "In the Momotaro Dentetsu series, we released the latest title Momotaro Dentetsu 2: Anata no Machi mo\nKitto Aru, featuring two maps–“East Japan Map” and “West Japan Map”–for the largest volume of content in the\nseries’ history."
+  },
+  {
+   "code": "B69",
+   "fact": "eBaseball™: PRO SPIRIT 开始全球发行",
+   "quote": "In addition to commencing global distribution of eBaseball™: PRO SPIRIT, a full-fledged\nbaseball game, we began sales of the digital download version of SUPER BOMBERMAN COLLECTION, a\ncompilation of seven titles, including five from the SUPER BOMBERMAN series."
+  },
+  {
+   "code": "B69",
+   "fact": "SUPER BOMBERMAN COLLECTION 数字下载版开始销售，收录 7 款作品，其中 5 款来自 SUPER BOMBERMAN 系列",
+   "quote": "In addition to commencing global distribution of eBaseball™: PRO SPIRIT, a full-fledged\nbaseball game, we began sales of the digital download version of SUPER BOMBERMAN COLLECTION, a\ncompilation of seven titles, including five from the SUPER BOMBERMAN series."
+  },
+  {
+   "code": "B69",
+   "fact": "POWER PROS Adventures 上线，为训练冒险者的 training simulation RPG，设定于剑与魔法的幻想世界",
+   "quote": "In the mobile game space, we\nlaunched a new title, POWER PROS Adventures, a training simulation RPG in which players train adventurers,\nset in a fantasy world with swords and spells."
+  },
+  {
+   "code": "B69",
+   "fact": "eBaseball™: MLB PRO SPIRIT 在 March update 将球员和经理更新至 2026 season，并新增 Casual Mode，可轻松享受打击和投球动作",
+   "quote": "For eBaseball™: MLB PRO SPIRIT, in the March update, the players and managers have been updated to\nreflect the 2026 season, and a new key visual featuring cover athlete Shohei Ohtani has been released. A new\nCasual Mode has been added, allowing players to easily enjoy batting and pitching actions,"
+  }
+ ],
+ "junk": []
+}

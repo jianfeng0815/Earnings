@@ -1,0 +1,23 @@
+UNIT nexon 2024Q4 files 2 blocks 57 chars 138323 batches 5
+READ nexon 2024Q4 (1, 27, 20)
+READ nexon 2024Q4 (0, 39, 37)
+READ nexon 2024Q4 (2, 34, 30)
+READ nexon 2024Q4 (4, 8, 8)
+READ nexon 2024Q4 (3, 27, 27)
+FACTS nexon 2024Q4 (2, 0, 0)
+FACTS nexon 2024Q4 (1, 0, 0)
+FACTS nexon 2024Q4 (0, 10, 10)
+FACTS nexon 2024Q4 (4, 0, 0)
+FACTS nexon 2024Q4 (3, 38, 38)
+ASSEMBLE nexon 2024Q4 candidates 122 items 8
+AUDIT nexon 2024Q4 (2, 1, 2)
+AUDIT nexon 2024Q4 (0, 3, 10)
+AUDIT nexon 2024Q4 (1, 2, 17)
+AUDIT nexon 2024Q4 (3, 2, 3)
+AUDIT nexon 2024Q4 (4, 2, 1)
+VERIFY nexon 2024Q4 pass False errors 3 stats {'blocks': 57, 'batches': 5, 'source_chars': 139165, 'input_tokens': 102384, 'output_tokens': 379196, 'calls': 16, 'candidates': 122, 'facts': 38, 'facts_merged': 38, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 29, 'audit_missing_rejected_by_content_rules': 11, 'read_batches_without_candidates': 5}
+  ERR 要点#6: no game-business anchor
+  ERR 复核发现未进表的重点: Q4 2024 Korea：MapleStory因December大型Winter update超出outlook，玩家 (B12)
+  ERR 复核发现未进表的重点: Q4 2024 Japan：MapleStory同比增长9%、创Q4收入纪录；Hyperlocalization带来MA (B14)
+
+=== STDERR ===

@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问新增发行权地域：Powered Online自研，拟全球发行，可能逐市场逐步上线。",
+   "ok": false,
+   "reason": "产品与计划状态大体吻合，但 basis 截到「gradually so,」，原文同句继续 but like the plans...，未覆盖整句；且未逐字保留 since...so 的因果强度。"
+  },
+  {
+   "text": "业绩会问答：问新增发行权地域：Monster Hunter Outlander目标今年在东南亚、拉美、台湾上线，可能拓中东等更多市场。",
+   "ok": false,
+   "reason": "目标范围与 this year 状态大体相符，但第二段引文把原文「And for the Monster Hunter Outlander」改成「Monster Hunter Outlander,」，不是逐字连续摘录；basis 还由截断首段拼接，不能连续覆盖答者回答整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.5",
+   "fact": "本季问答说明 Monster Hunter Outlander 是 Garena 与 Tencent 的合作；Tencent 开发该游戏，并围绕 Capcom 拥有的 IP 合作。",
+   "quote": "And for the Monster Hunter Outlander, this is a great collaboration between Garena and Tencent. Tencent developed the game and also worked together with this fantastic IP owned by Capcom."
+  }
+ ],
+ "junk": []
+}

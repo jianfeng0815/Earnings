@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《Smart Pachislot Hokuto No Ken Chapter of Resurrection 2》Q3提前交付量；管理层答约8,000 units。",
+   "ok": true,
+   "reason": "连续 Q&A 摘录覆盖完整问答句；产品名、Q3、approximately 8,000 units、advance deliveries 及 were recorded 状态逐字一致，未加因果。"
+  },
+  {
+   "text": "业绩会问答：问Beacon估值差异及系统/适配问题；管理层答其为Rovio擅长的F2P休闲游戏构建，仍是运营Rovio’s titles不可或缺系统。",
+   "ok": true,
+   "reason": "连续摘录含所引完整问句和答句；Beacon、free-to-play casual games、Rovio’s titles 与 indispensable system 表述一致，答者为正文回答，无数字或额外因果。"
+  },
+  {
+   "text": "战略指引：Stakelogic计划重制《Railroad RICHES》《Super Burst》等用于social casinos，部分最早下财年Q1登陆GAN’s platform",
+   "ok": true,
+   "reason": "C.2 连续摘录覆盖 Going forward... 完整句；plans/scheduled、such as、some of the titles、as early as Q1 of the next fiscal year、产品与平台名均一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Beacon 被用于 SEGA’s mobile titles for core users 的实际安装中，与 Rovio titles 的运营/营销方法显著不同，new mobile games 尚未充分利用 Beacon，导致未达此前预期结果。",
+   "quote": "Our objective was to strengthen effective operations and\n\nglobal rollout by applying this system to SEGA’s mobile titles for core users. However, upon actual installation\n\nwith existing live titles, we found that the operational and marketing methods and approaches significantly\n\ndiffer from Rovio titles and new mobile games are yet to fully exploit Beacon. Consequently, we have\n\nunfortunately not achieved the level of results that had been expected prior to the acquisition."
+  },
+  {
+   "code": "C.1",
+   "fact": "《Smart Pachislot Hokuto No Ken Chapter of Resurrection 2》若当前强劲利用率持续，存在 repeat sales 可能。",
+   "quote": "A．For Smart Pachislot Hokuto No Ken Chapter of Resurrection 2, we believe there is a possibility for\nrepeat sales if current strong utilization continues."
+  },
+  {
+   "code": "C.1-C.2",
+   "fact": "《Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato》定档 3 月销售，已获超过 30,000 units 订单；若安装后利用率强劲，将考虑追加销售。",
+   "quote": "Smart Pachislot Kabaneri of the Iron Fortress: The\n\nBattle of Unato is scheduled for sale \n\nin March, but we have already received orders for over 30,000 units.\n\nWe will consider additional sales if utilization is strong after installation."
+  },
+  {
+   "code": "C.2",
+   "fact": "GAN 的 B2B platform 正在迁移到新 \"V2\" 版本，迁移完成后拟通过运营效率与功能强化扩大收入；B2C online casinos and sports betting 稳步增长。",
+   "quote": "For GAN, B2C online casinos and sports betting are growing steadily, and we are currently migrating the\nB2B platform (switching to the new \"V2\" version). After the migration is complete, we will aim for revenue\n\nexpansion through operational efficiency and enhanced functionality."
+  }
+ ],
+ "junk": []
+}

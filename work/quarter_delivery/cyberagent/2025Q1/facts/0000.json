@@ -1,0 +1,114 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "520,288",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total assets",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total assets                                                516,686                    520,288"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "358,758",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total current assets",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total current assets                                       358,632                    358,758"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "199,171",
+   "factor": 1,
+   "src": "A5",
+   "row": "Cash and deposits",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Cash and deposits                                       210,041                    199,171"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "161,488",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-current assets",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total non-current assets                                   158,005                    161,488"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "158,346",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total current liabilities",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total current liabilities                                     168,226                    158,346"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "99,513",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-current liabilities",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total non-current liabilities                                   97,955                     99,513"
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "162,903",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of 1H FY2025",
+   "col": "Shareholders' equity",
+   "quote": "As of 1H FY2025                   520,288            262,428            162,903                31.3"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "262,428",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total Equity",
+   "col": "1H FY2025 (As of March 31, 2025)",
+   "quote": "Total Equity                                                250,504                    262,428"
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "200,400",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash and cash equivalents at the end of period",
+   "col": "1H FY2025 (October 1, 2024 - March 31, 2025)",
+   "quote": "Cash and cash equivalents at the end of period                         205,575               200,400"
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "205,575",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash and cash equivalents at the end of period",
+   "col": "1H FY2024 (October 1, 2023 - March 31, 2024)",
+   "quote": "Cash and cash equivalents at the end of period                         205,575               200,400"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "506,480,000",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Number of shares issued and outstanding at end of period (including treasury stock)",
+   "col": "1H FY2025",
+   "quote": "1H FY2025: 506,480,000 shares                       FY2024: 506,344,400 shares"
+  }
+ ]
+}

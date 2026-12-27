@@ -1,0 +1,25 @@
+UNIT playtika 2024Q3 files 2 blocks 27 chars 162491 batches 5
+READ playtika 2024Q3 (0, 0, 0)
+READ playtika 2024Q3 (2, 1, 1)
+READ playtika 2024Q3 (3, 1, 1)
+READ playtika 2024Q3 (1, 0, 0)
+READ playtika 2024Q3 (4, 26, 23)
+FACTS playtika 2024Q3 (0, 0, 0)
+FACTS playtika 2024Q3 (2, 49, 49)
+FACTS playtika 2024Q3 (1, 33, 33)
+FACTS playtika 2024Q3 (4, 1, 1)
+FACTS playtika 2024Q3 (3, 14, 13)
+ASSEMBLE playtika 2024Q3 candidates 25 items 8
+AUDIT playtika 2024Q3 (0, 0, 0)
+AUDIT playtika 2024Q3 (1, 0, 0)
+AUDIT playtika 2024Q3 (2, 0, 0)
+AUDIT playtika 2024Q3 (3, 0, 0)
+AUDIT playtika 2024Q3 (4, 8, 7)
+VERIFY playtika 2024Q3 pass False errors 5 stats {'blocks': 27, 'batches': 5, 'source_chars': 162707, 'input_tokens': 139075, 'output_tokens': 259125, 'calls': 16, 'candidates': 25, 'facts': 63, 'facts_merged': 63, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 9}
+  ERR 要点#1: financial restatement
+  ERR 要点#1: no game-business anchor
+  ERR 要点#3: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: 本季问答中，1v1和Redecor伴随撤回营销投入在DAU口径降幅更大。 (B.2)
+
+=== STDERR ===

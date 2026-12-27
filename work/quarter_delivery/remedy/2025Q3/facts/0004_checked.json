@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "-32%",
+   "factor": 1,
+   "src": "C6",
+   "row": "in Revenue",
+   "col": "Q3 2025 HIGHLIGHTS",
+   "quote": "-32% from comparison period",
+   "file": "2025Q3_presentation_Remedy_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "6.1",
+   "factor": 1,
+   "src": "C17",
+   "row": "Development Fees (EURm)",
+   "col": "Q3 2025",
+   "quote": "6.1",
+   "file": "2025Q3_presentation_Remedy_Presentation.txt",
+   "page": 17
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "17.0",
+   "factor": 1,
+   "src": "C17",
+   "row": "Development Fees (EURm)",
+   "col": "Q3 2024",
+   "quote": "17.0*",
+   "file": "2025Q3_presentation_Remedy_Presentation.txt",
+   "page": 17
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "6.0",
+   "factor": 1,
+   "src": "C17",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q3 2025",
+   "quote": "6.0",
+   "file": "2025Q3_presentation_Remedy_Presentation.txt",
+   "page": 17
+  }
+ ]
+}

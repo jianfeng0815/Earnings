@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "accrued_exp",
+   "period": "current",
+   "raw": "326,073",
+   "factor": 0.001,
+   "src": "A71",
+   "row": "Total",
+   "col": "Group 2024",
+   "quote": " Total                       326,073   493,864     257,962     434,465",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 71
+  },
+  {
+   "m": "accrued_exp",
+   "period": "prior",
+   "raw": "493,864",
+   "factor": 0.001,
+   "src": "A71",
+   "row": "Total",
+   "col": "Group 2023",
+   "quote": " Total                       326,073   493,864     257,962     434,465",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 71
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "2,909,640",
+   "factor": 0.001,
+   "src": "A72",
+   "row": "Equity",
+   "col": "Group 2024",
+   "quote": " Equity                                2,909,640    2,620,455",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "2,620,455",
+   "factor": 0.001,
+   "src": "A72",
+   "row": "Equity",
+   "col": "Group 2023",
+   "quote": " Equity                                2,909,640    2,620,455",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3,532,350",
+   "factor": 0.001,
+   "src": "A72",
+   "row": "Total assets",
+   "col": "Group 2024",
+   "quote": " Total assets                                           3,532,350    3,580,126",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "3,580,126",
+   "factor": 0.001,
+   "src": "A72",
+   "row": "Total assets",
+   "col": "Group 2023",
+   "quote": " Total assets                                           3,532,350    3,580,126",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "82%",
+   "factor": 1,
+   "src": "A72",
+   "row": "Equity/assets ratio",
+   "col": "Group 2024",
+   "quote": " Equity/assets ratio                            82%      73%",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "73%",
+   "factor": 1,
+   "src": "A72",
+   "row": "Equity/assets ratio",
+   "col": "Group 2023",
+   "quote": " Equity/assets ratio                            82%      73%",
+   "file": "2024Q4_earnings_Paradox_Annual_Report.txt",
+   "page": 72
+  }
+ ]
+}

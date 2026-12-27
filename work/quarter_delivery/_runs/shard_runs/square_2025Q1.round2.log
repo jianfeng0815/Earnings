@@ -1,0 +1,6 @@
+UNIT square 2025Q1 files 5 blocks 129 chars 525351 batches 17
+VERIFY square 2025Q1 pass False errors 2 stats {'blocks': 129, 'batches': 17, 'source_chars': 527447, 'input_tokens': 312176, 'output_tokens': 528679, 'calls': 52, 'candidates': 52, 'facts': 7, 'facts_merged': 7, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 31}
+  ERR 要点#3: non-game / financial / vanity topic: 营业利润
+  ERR 要点#3: non-game / empty-talk wording: 营业利润
+
+=== STDERR ===

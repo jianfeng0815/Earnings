@@ -1,0 +1,8 @@
+UNIT giant 2024Q1 files 1 blocks 12 chars 27102 batches 1
+READ giant 2024Q1 (0, 0, 0)
+FACTS giant 2024Q1 (0, 65, 65)
+ASSEMBLE giant 2024Q1 candidates 0 items 0
+AUDIT giant 2024Q1 (0, 0, 0)
+VERIFY giant 2024Q1 pass True errors 0 stats {'blocks': 12, 'batches': 1, 'source_chars': 27273, 'input_tokens': 28978, 'output_tokens': 38281, 'calls': 4, 'candidates': 0, 'facts': 65, 'facts_merged': 65, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

@@ -1,0 +1,65 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Odin国内服务6月底五周年更新后重回两大应用市场流水第一",
+      "ok": false,
+      "reason": "引文仅为 C.1 长句后半，未覆盖整句；且 powered by 是因果推动，非「更新后」的时序/因果强度。"
+    },
+    {
+      "text": "产品数据：Uma Musume四周年活动后营收环比上行",
+      "ok": false,
+      "reason": "引文到 fourth anniversary event 即止，原文同一句继续 Odin 内容，未覆盖整句；证据不合格。"
+    },
+    {
+      "text": "新品管线：Q4定档三款：《Realm of Dokkaebi》10月、《ArcheAge Chronicle》Steam's early access、《Dungeon Arise》",
+      "ok": true,
+      "reason": "三处引文均为连续完整句；Q4三款、10月发行日公布及 Q4 through Steam's early access 均逐字支持，计划状态一致。"
+    },
+    {
+      "text": "新品管线：明年Q1定档三款含《Odin Q》《God Save Birmingham》；Odin Q目标1月，ArcheAge S 2026年6月进行内测、明年Q2发行时间表",
+      "ok": false,
+      "reason": "C.4 引文不在本批；可见 C.2 仅支持 Q1 三款和 Odin Q 1月目标，且称 ArcheAge S 等具体时间待公布，不支持 2026年6月内测、明年Q2时间表。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "《PUBG》本季淡季且无联动，但收入与指标保持稳定；相关PC游戏收入为223亿韩元、环比减56亿韩元、同比增75亿韩元。",
+      "quote": "Revenue from PC game fell KRW 5.6 billion QoQ, but up KRW 7.5 billion year-over-year, reporting KRW 22.3 billion. Despite weak seasonality of our main title PUBG and absence of collaborations, revenue and metrics were stable."
+    },
+    {
+      "code": "C.2",
+      "fact": "《ArcheAge Chronicle》本季明确已进行多轮全球用户测试验证游戏性和商业可行性，并改为由具备自有发行能力的 XLGAMES 直接服务/运营。",
+      "quote": "The ArcheAge Chronicle underwent a number of global user tests validating its gaming and business feasibility. We made changes so that XLGAMES, equipped with its own publishing capabilities, would be in charge of directly serving the game. XLGAMES will unveil the new title in Q4 through Steam's early access."
+    },
+    {
+      "code": "C.2",
+      "fact": "《Dungeon Arise》发行时计划展示与热门 IP 的联动以最大化初期获客。",
+      "quote": "For mobile action-adventure RPG game, Dungeon Arise, upon its release, we plan to showcase collaboration with a popular IP to maximize initial user acquisition."
+    },
+    {
+      "code": "C.2",
+      "fact": "《God Save Birmingham》6月首轮CBT获积极用户反馈与关注，计划吸收CBT反馈并在明年Q1进行抢先体验发布。",
+      "quote": "In the first CBT in June, God Save Birmingham received positive user feedback and interest, heightening expectations in the market. We will do our best to incorporate user feedback from the CBT to bring the best possible performance from early access release in the first quarter next year."
+    },
+    {
+      "code": "C.2",
+      "fact": "《ArcheAge S》《Chrono Odyssey》《Guardian Maiden》等最早年底、最迟明年上半年发行，具体时间将由业务分部后续公布。",
+      "quote": "There are other upcoming titles which include ArcheAge S, which forms part of the ArcheAge franchise, and our strategic title, Chrono Odyssey, carrying the legacy of the Odin series, and Guardian Maiden by the Kong Studios, all slated for release as early as end of the year or by the first half next year at the latest. Concrete timeline for these titles will be unveiled by the business divisions in due course."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：Odin国内服务6月底五周年更新后重回两大应用市场流水第一",
+      "reason": "引文只截同一句后半，且因果强度与 powered by 不一致，不能作为可核验入表要点。"
+    },
+    {
+      "text": "产品数据：Uma Musume四周年活动后营收环比上行",
+      "reason": "引文未覆盖整句，不能作为可核验入表要点。"
+    },
+    {
+      "text": "新品管线：明年Q1定档三款含《Odin Q》《God Save Birmingham》；Odin Q目标1月，ArcheAge S 2026年6月进行内测、明年Q2发行时间表",
+      "reason": "整条混入本批不可核验的 C.4 内容；可见原文不支持 ArcheAge S 的2026年6月内测和明年Q2发行时间表。"
+    }
+  ]
+}

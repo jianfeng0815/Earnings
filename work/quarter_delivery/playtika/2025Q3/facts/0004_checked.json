@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "1.5",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Impairment charge",
+   "col": "2025",
+   "quote": "Impairment charge | 1.5 | 29.3 | 1.9 | 36.3",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "impairment",
+   "period": "prior",
+   "raw": "29.3",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Impairment charge",
+   "col": "2024",
+   "quote": "Impairment charge | 1.5 | 29.3 | 1.9 | 36.3",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "40.3",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Interest expense and other, net",
+   "col": "2025",
+   "quote": "Interest expense and other, net | 40.3 | 33.8 | 131.6 | 77.4",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "33.8",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Interest expense and other, net",
+   "col": "2024",
+   "quote": "Interest expense and other, net | 40.3 | 33.8 | 131.6 | 77.4",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "19.0",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Provision for income taxes",
+   "col": "2025",
+   "quote": "Provision for income taxes | 19.0 | 24.4 | 41.4 | 80.0",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "24.4",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Provision for income taxes",
+   "col": "2024",
+   "quote": "Provision for income taxes | 19.0 | 24.4 | 41.4 | 80.0",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "39.1",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Net income",
+   "col": "2025",
+   "quote": "Net income | 39.1 | 39.3 | 102.9 | 178.9",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "39.3",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Net income",
+   "col": "2024",
+   "quote": "Net income | 39.1 | 39.3 | 102.9 | 178.9",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "217.5",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Adjusted EBITDA",
+   "col": "2025",
+   "quote": "Adjusted EBITDA | 217.5 | 197.2 | 551.8 | 573.8",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "197.2",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Adjusted EBITDA",
+   "col": "2024",
+   "quote": "Adjusted EBITDA | 217.5 | 197.2 | 551.8 | 573.8",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "current",
+   "raw": "32.2",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Adjusted EBITDA margin",
+   "col": "2025",
+   "quote": "Adjusted EBITDA margin | 32.2 | 31.8 | 26.6 | 30.2",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "prior",
+   "raw": "31.8",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Adjusted EBITDA margin",
+   "col": "2024",
+   "quote": "Adjusted EBITDA margin | 32.2 | 31.8 | 26.6 | 30.2",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "current",
+   "raw": "30.8",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Changes in estimated value of contingent consideration",
+   "col": "2025",
+   "quote": "Changes in estimated value of contingent consideration | 30.8 | (2.4) | 4.7 | (15.8)",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "prior",
+   "raw": "(2.4)",
+   "factor": 1,
+   "src": "A15.2",
+   "row": "Changes in estimated value of contingent consideration",
+   "col": "2024",
+   "quote": "Changes in estimated value of contingent consideration | 30.8 | (2.4) | 4.7 | (15.8)",
+   "file": "2025Q3_earnings_Playtika_10Q.txt",
+   "page": 15
+  }
+ ]
+}

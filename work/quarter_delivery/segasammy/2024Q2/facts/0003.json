@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "gm_rev",
+   "period": "current",
+   "raw": "0.6",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Sales",
+   "col": "FY2025/3 Q1 Results",
+   "quote": "Sales                                 0.3        1.9         0.6        3.0"
+  },
+  {
+   "m": "gm_rev",
+   "period": "prior",
+   "raw": "0.3",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Sales",
+   "col": "FY2024/3* Q1",
+   "quote": "Sales                                 0.3        1.9         0.6        3.0"
+  },
+  {
+   "m": "gm_ord_income",
+   "period": "current",
+   "raw": "0.9",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Ordinary Income",
+   "col": "FY2025/3 Q1 Results",
+   "quote": "Ordinary Income                        -0.2        -0.4         0.9        -1.5"
+  },
+  {
+   "m": "gm_ord_income",
+   "period": "prior",
+   "raw": "-0.2",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Ordinary Income",
+   "col": "FY2024/3* Q1",
+   "quote": "Ordinary Income                        -0.2        -0.4         0.9        -1.5"
+  },
+  {
+   "m": "gm_adj_ebitda",
+   "period": "current",
+   "raw": "0.7",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Adjusted EBITDA",
+   "col": "FY2025/3 Q1 Results",
+   "quote": "Adjusted EBITDA                          -0.2         -0.4          0.7         -1.5"
+  },
+  {
+   "m": "gm_adj_ebitda",
+   "period": "prior",
+   "raw": "-0.2",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Adjusted EBITDA",
+   "col": "FY2024/3* Q1",
+   "quote": "Adjusted EBITDA                          -0.2         -0.4          0.7         -1.5"
+  }
+ ]
+}

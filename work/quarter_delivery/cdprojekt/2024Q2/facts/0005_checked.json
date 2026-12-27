@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "cash_reserves",
+   "period": "current",
+   "raw": "1365322",
+   "factor": 0.001,
+   "src": "C6",
+   "row": "*Cash, bank deposits and bonds – total",
+   "col": "30.06.2024",
+   "quote": "*Cash, bank deposits and bonds – total                                                                         1 309 459                1 365 322           55 863             4%",
+   "file": "2024Q2_presentation_CD Projekt_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2660007",
+   "factor": 0.001,
+   "src": "C6",
+   "row": "Total assets",
+   "col": "30.06.2024",
+   "quote": "Total assets                                                             2 613 500        2 660 007           46 507            2%",
+   "file": "2024Q2_presentation_CD Projekt_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "2484354",
+   "factor": 0.001,
+   "src": "C7",
+   "row": "Equity",
+   "col": "30.06.2024",
+   "quote": "Equity                                                                  2 403 223         2 484 354               81 131             3%",
+   "file": "2024Q2_presentation_CD Projekt_Presentation.txt",
+   "page": 7
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "35890",
+   "factor": 0.001,
+   "src": "B1",
+   "row": "XIX. Zobowiązania długoterminowe",
+   "col": "30.06.2024",
+   "quote": "XIX. Zobowiązania długoterminowe                                       35 890         38 774            8 321          8 918",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_extracted.txt",
+   "page": 1
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "139763",
+   "factor": 0.001,
+   "src": "B1",
+   "row": "XX. Zobowiązania krótkoterminowe",
+   "col": "30.06.2024",
+   "quote": "XX. Zobowiązania krótkoterminowe                                       139 763       171 503          32 405        39 444",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_extracted.txt",
+   "page": 1
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "B1",
+   "row": "XXII. Kapitał zakładowy",
+   "col": "30.06.2024",
+   "quote": "XXII. Kapitał zakładowy                                                 99 911         99 911          23 165        22 979",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_extracted.txt",
+   "page": 1
+  }
+ ]
+}

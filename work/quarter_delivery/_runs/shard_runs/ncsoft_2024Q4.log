@@ -1,0 +1,11 @@
+UNIT ncsoft 2024Q4 files 2 blocks 13 chars 33767 batches 1
+READ ncsoft 2024Q4 (0, 5, 5)
+FACTS ncsoft 2024Q4 (0, 34, 34)
+ASSEMBLE ncsoft 2024Q4 candidates 5 items 5
+AUDIT ncsoft 2024Q4 (0, 5, 1)
+VERIFY ncsoft 2024Q4 pass False errors 3 stats {'blocks': 13, 'batches': 1, 'source_chars': 33939, 'input_tokens': 22754, 'output_tokens': 103512, 'calls': 4, 'candidates': 5, 'facts': 34, 'facts_merged': 34, 'items': 5, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+  ERR 要点#2: financial restatement
+  ERR 要点#2: no game-business anchor
+  ERR 要点#5: non-game / empty-talk wording: 聚焦
+
+=== STDERR ===

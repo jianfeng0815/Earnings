@@ -1,0 +1,154 @@
+{
+ "facts": [
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "24.2",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Interest and other, net",
+   "col": "2026",
+   "quote": "Interest and other, net | 24.2 | 26.7"
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "26.7",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Interest and other, net",
+   "col": "2025",
+   "quote": "Interest and other, net | 24.2 | 26.7"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(16.3)",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Provision for income taxes",
+   "col": "2026",
+   "quote": "Provision for income taxes | (16.3) | 10.5"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "10.5",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Provision for income taxes",
+   "col": "2025",
+   "quote": "Provision for income taxes | (16.3) | 10.5"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "(57.5)",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Net income (loss)",
+   "col": "2026",
+   "quote": "Net income (loss) | (57.5) | 30.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "30.6",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Net income (loss)",
+   "col": "2025",
+   "quote": "Net income (loss) | (57.5) | 30.6"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "current",
+   "raw": "95.0",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Changes in estimated value of contingent consideration",
+   "col": "2026",
+   "quote": "Changes in estimated value of contingent consideration | 95.0 | 6.9"
+  },
+  {
+   "m": "contingent_consid_chg",
+   "period": "prior",
+   "raw": "6.9",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Changes in estimated value of contingent consideration",
+   "col": "2025",
+   "quote": "Changes in estimated value of contingent consideration | 95.0 | 6.9"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "125.2",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Adjusted EBITDA",
+   "col": "2026",
+   "quote": "Adjusted EBITDA | 125.2 | 167.3"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "167.3",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Adjusted EBITDA",
+   "col": "2025",
+   "quote": "Adjusted EBITDA | 125.2 | 167.3"
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "current",
+   "raw": "16.8",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Adjusted EBITDA margin",
+   "col": "2026",
+   "quote": "Adjusted EBITDA margin | 16.8 | 23.7"
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "prior",
+   "raw": "23.7",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Adjusted EBITDA margin",
+   "col": "2025",
+   "quote": "Adjusted EBITDA margin | 16.8 | 23.7"
+  },
+  {
+   "m": "cash_sti",
+   "period": "current",
+   "raw": "779.2",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Our cash and cash equivalents and short-term investments",
+   "col": "March 31, 2026",
+   "quote": "Our cash and cash equivalents and short-term investments totaled $779.2 million and $820.2 million at March 31, 2026 and December 31, 2025, respectively."
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "378.3",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted",
+   "col": "2026",
+   "quote": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted | 378.3 | 376.0"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "376.0",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted",
+   "col": "2025",
+   "quote": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted | 378.3 | 376.0"
+  }
+ ]
+}

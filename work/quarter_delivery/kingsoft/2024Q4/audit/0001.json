@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：2025年计划：继续完善《劍網3》；《解限機》上半年上线；《劍俠情緣•零》发布；《獸獵突襲》用虚幻引擎5、预期四月登Steam及Epic游戏商城等平台。",
+   "ok": true,
+   "reason": "A30引文连续且覆盖完整句，逐字支持二零二五年展望、上半年计划、四月预期、虚幻引擎5、Steam/Epic平台及各产品计划状态。"
+  },
+  {
+   "text": "新品管线：《The Fate of Sword: Zero》2024年获得游戏审批。",
+   "ok": true,
+   "reason": "B.1连续完整句支持 The Fate of Sword: Zero、in 2024、obtained its game approval，产品名、日期和已发生状态一致。"
+  },
+  {
+   "text": "产品数据：JX3 Ultimate上线后，JX Online 3实现跨平台整合；相关IP月活跃用户超1000万。",
+   "ok": true,
+   "reason": "B.1连续完整句支持 since the launch of JX3 Ultimate、cross-platform integration 和 surpassing 10 million monthly active users，数字与状态一致。"
+  },
+  {
+   "text": "产品数据：2024年《劍網3》实现全平台打通，进一步推高玩家热情。",
+   "ok": true,
+   "reason": "A30连续摘录含二零二四年并完整覆盖《劍網3》全平台打通、进一步推高玩家热情，日期、产品名和因果强度一致。"
+  },
+  {
+   "text": "产品数据：《塵白禁區》通过产品定位、持续迭代和用户互动，初步攻入新赛道。",
+   "ok": true,
+   "reason": "A30连续完整句支持《塵白禁區》通过三项举措及“初步攻入新赛道”，因果和“初步”强度未改。"
+  },
+  {
+   "text": "业绩会问答：问2025能否延续增长；答JX3和[Chenbai Jinqu]超预期、老游戏稳定、新游测试结果好。",
+   "ok": false,
+   "reason": "引文为分散片段且第三段截断在逗号，未覆盖完整回答句；basis未含答者，并把2024 EPS超预期原因与2025展望混写，省略原文对上线后最终数据的不确定转折。"
+  },
+  {
+   "text": "战略指引：《JX Online 3》旗舰版将优化核心玩法、环境质感和氛围元素。",
+   "ok": true,
+   "reason": "B.1连续完整句支持 flagship version of JX Online 3 的 will focus on 三项优化/增强/精修，具体对象和计划状态一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A23",
+   "fact": "2024年推出的《劍網3無界》进一步提高玩家活跃度，《劍網3》表现稳健；Q4《塵白禁區》内容持续更新带动收益贡献。",
+   "quote": "二零二四年第四季度的網絡遊戲及其他業務收益為人民幣1,291.3百萬元，同比增長26%，\n環比下降24%。顯著的同比增長主要是由於：i）隨著2024年推出的《劍網3無界》進一步提\n高了玩家的活躍度，《劍網3》表現穩健；ii）二次元遊戲《塵白禁區》的收益貢獻受內容持\n續更新而帶動。環比下降主要由於某些遊戲商業化內容發佈減少所致。"
+  },
+  {
+   "code": "A30",
+   "fact": "《劍俠世界：起源》作为武侠经典传承之作持续稳定运营。",
+   "quote": "《劍俠世界：起源》作為武俠經典傳承之作，持續穩定運營，深受玩家喜\n愛。"
+  },
+  {
+   "code": "B.1",
+   "fact": "The Fate of Swords Zero 作为经典剑侠系列新手游，将于2025年上半年发布。",
+   "quote": "Our flagship sci-fi mecha game, Mecha Break, targeting the global market, is set to launch in the first half of 2025, further diversifying our game portfolio and opening up a new genre. The new mobile game from the classic Sword series, The Fate of Swords Zero, will also be released in the first half of the year, aiming to build up the legacy of Wu xia culture within established genres."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问2025能否延续增长；答JX3和[Chenbai Jinqu]超预期、老游戏稳定、新游测试结果好。",
+   "reason": "引文不连续且截断逗号，未覆盖完整回答句；未包含答者；把2024 EPS超预期原因与2025展望混为回答，并省略原文对上线后最终数据的不确定转折。"
+  }
+ ]
+}

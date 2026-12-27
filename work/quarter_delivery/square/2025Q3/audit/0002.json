@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：目录游戏销量较FY2024/3上半年增31%；《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半年贡献显著。",
+   "ok": false,
+   "reason": "关键数字和产品名有原文依据，但basis为截断片段，漏'prior to the start of the medium-term business plan.'句尾及'As noted in the unit sales discussion combining HD games and'句首，不是覆盖整句的连续完整摘录；从严判false。"
+  },
+  {
+   "text": "战略指引：《FINAL FANTASY VII REMAKE》《FINAL FANTASY VII REBIRTH》推进多平台提供，以让更多玩家体验。",
+   "ok": false,
+   "reason": "B13可找到对应策略，但首条引文标[C.6]且从句子中段起，漏'In particular, for the FINAL FANTASY VII remake project, with the final installment of the trilogy upcoming,'句首，未覆盖整句；从严判false。"
+  },
+  {
+   "text": "分析：因《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半年显著贡献，部分解释目录游戏销量增31%。",
+   "ok": false,
+   "reason": "B3不在本批；'因/部分解释31%'为推断，B13仅列两个事实并说多个目录游戏销量积累改善盈利，因果与引文不一致；引文也非连续整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12",
+   "fact": "DRAGON QUEST Smash/Grow 与 DISSIDIA DUELLUM FINAL FANTASY 处于 CBT 阶段，且本财年至今无新作上线，正在最终阶段提升质量并推进开发。",
+   "quote": "While there have been no new title launches to date in the current fiscal year, there are titles in the CBT stage such as DRAGON QUEST Smash/Grow and DISSIDIA DUELLUM FINAL FANTASY. For these titles, we are focusing on improving quality in the final stage and advancing development to translate the shift from quantity to quality into tangible results."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：因《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半年显著贡献，部分解释目录游戏销量增31%。",
+   "reason": "属于与引文不一致的因果/分析，不该进表；B13只说该作contributed significantly和多个目录游戏销量积累改善盈利，未说因该作部分解释31%增长，且B3不在本批。"
+  }
+ ]
+}

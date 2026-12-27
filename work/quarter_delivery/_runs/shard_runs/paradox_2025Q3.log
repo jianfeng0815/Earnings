@@ -1,0 +1,18 @@
+UNIT paradox 2025Q3 files 2 blocks 24 chars 92371 batches 3
+READ paradox 2025Q3 (1, 1, 1)
+READ paradox 2025Q3 (2, 19, 15)
+READ paradox 2025Q3 (0, 16, 12)
+FACTS paradox 2025Q3 (1, 68, 68)
+FACTS paradox 2025Q3 (0, 36, 36)
+ASSEMBLE paradox 2025Q3 candidates 28 items 8
+AUDIT paradox 2025Q3 (1, 0, 1)
+AUDIT paradox 2025Q3 (2, 4, 7)
+AUDIT paradox 2025Q3 (0, 4, 3)
+VERIFY paradox 2025Q3 pass False errors 5 stats {'blocks': 24, 'batches': 3, 'source_chars': 92677, 'input_tokens': 63913, 'output_tokens': 245728, 'calls': 9, 'candidates': 28, 'facts': 68, 'facts_merged': 68, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: Q3 Age of Wonders 4与Victoria 3均显示非常正向的玩家数、留存、DLC销售和DLC附着率，并继 (B.1)
+  ERR 复核发现未进表的重点: 本季问答对Victoria 3补充具体业务说明：累计财务表现曾较弱、当前表现强，管理层认为将持续多年成功，但需持续以良好 (B.3)
+
+=== STDERR ===

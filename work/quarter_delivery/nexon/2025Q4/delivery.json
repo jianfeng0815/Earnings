@@ -1,0 +1,31 @@
+{
+ "slug": "nexon",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 272,
+  "batches": 29,
+  "source_chars": 938620,
+  "input_tokens": 646224,
+  "output_tokens": 913669,
+  "calls": 87,
+  "candidates": 212,
+  "facts": 42,
+  "facts_merged": 42,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 65,
+  "audit_missing_rejected_by_content_rules": 16,
+  "read_batches_without_candidates": 59
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_Nexon_24th_Securities.txt",
+  "2025Q4_earnings_Nexon_Letter.txt",
+  "2025Q4_presentation_Nexon_Presentation.txt",
+  "2025Q4_transcript_Nexon_QA_Summary.txt",
+  "2025Q4_transcript_Nexon_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

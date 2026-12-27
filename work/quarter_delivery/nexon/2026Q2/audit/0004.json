@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ARC Raiders 7月中国Closed Alpha Test注册超目标；Frozen Trail定档early October。",
+   "ok": false,
+   "reason": "本批无 D.1 块；C.1 连续引文只支持 Frozen Trail 的 early October，不支持 ARC Raiders 7月中国 Closed Alpha Test 注册超目标，basis 不覆盖整条要点。"
+  },
+  {
+   "text": "业绩会问答：问FC世界杯获客及恢复增长，Junghun Lee答韩国热情低于预期，Team of the Season后流量收入回升，预计Q3约持平去年。",
+   "ok": true,
+   "reason": "C.1 两段连续摘录合起来覆盖问题整句及回答相关完整句；FC、World Cup、Junghun Lee、Team of the Season、Q3、last year 及发生/预期状态均逐字支持。"
+  },
+  {
+   "text": "业绩会问答：问Q3成本与增长投资，答成本增非一次性、反映收入结构变化；MapleStory: Idle RPG与MapleStory Worlds有随收入增长的可变成本。",
+   "ok": true,
+   "reason": "C.1 引文从完整 Q 到回答完整句连续；Q3 成本、not a one-off、revenue mix、具名 MapleStory: Idle RPG 与 MapleStory Worlds、variable costs scale with revenue 及 CFO 答者均支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "ARC Raiders 后续内容节奏：当前计划每年两次大型内容投放，并以约每周或双周的小更新补充。",
+   "quote": "Beyond that, we are working through multiple scenarios for what comes next for ARC\n        Raiders. Our current plan is to deliver two major content drops per year, supplemented by\n      more frequent smaller updates on a roughly weekly or biweekly basis."
+  },
+  {
+   "code": "C.2",
+   "fact": "Dungeon&Fighter 2026 年上半年 PC 和手游主要更新均未达预期。",
+   "quote": "Dungeon&Fighter's annual performance is largely driven by how players respond to major\n       seasonal updates. In the first half of 2026, both the PC and mobile major updates fell\n        short of our expectations."
+  },
+  {
+   "code": "C.2",
+   "fact": "Dungeon&Fighter 手游中国服务开发自 Q3 起转向腾讯，内容供应从下半年开始提升、交付更稳定。",
+   "quote": "Longer term, we are addressing this in two ways: first, increasing the variety and volume of\n       major seasonal content rather than centering each update on a single piece of content;\n       second, introducing sustained new play styles alongside familiar content like raids and\n\n        level-cap expansions — preserving Dungeon&Fighter's core action appeal while reaching\n       beyond  it. This matters even more for mobile, given  its larger casual player base\n      compared to PC.\n\n      One thing to watch on mobile is that since Q3, development for the China service has been\n         shifting to Tencent, and content supply is ramping up with more consistent delivery from\n        the second half."
+  },
+  {
+   "code": "C.2",
+   "fact": "Dungeon&Fighter franchise 为 Q3 准备与中国国庆档期同步的更新。",
+   "quote": "Dungeon&Fighter\n        franchise remains a key priority, and for Q3 we are preparing updates timed to National\n\n        Day, a key momentum period in China."
+  },
+  {
+   "code": "C.2",
+   "fact": "Arad: Idle RPG 年内上线推进顺利。",
+   "quote": "Finally, Arad: Idle RPG is progressing well toward its launch within the year, with further\n        franchise-expansion titles — including Dungeon&Fighter Classic and Project OVERKILL —\n\n        to be announced next year."
+  },
+  {
+   "code": "C.2",
+   "fact": "Overwatch 于 8 月 12 日在韩国 PC 上线，Q3 不预期成为主要贡献者，但预计逐步增长。",
+   "quote": "【Q】  You began publishing Overwatch on PC in Korea in partnership with Blizzard Entertainment\n     — what kind of scale should we expect in terms of revenue and operating income?\n【A】  Shiro Uemura (Chief Financial Officer)\n\n       Overwatch launched yesterday, on August 12th. As you know, it is a title with strong brand\n        recognition, so we are pleased with how smoothly the launch has gone. It is still too early\n        to say much at this point, and we do not expect it to be a major contributor in Q3 — but we\n      do expect it to grow gradually over time."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：ARC Raiders 7月中国Closed Alpha Test注册超目标；Frozen Trail定档early October。",
+   "reason": "本批无 D.1 原文块，ARC Raiders 7月中国测试无法在本批逐字核验；C.1 仅覆盖 Frozen Trail 定档，不应以整条要点进表。"
+  }
+ ]
+}

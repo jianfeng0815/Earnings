@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "20,996",
+   "factor": 0.001,
+   "src": "B42",
+   "row": "Cash and cash equivalents",
+   "col": "2024",
+   "quote": "Cash and cash equivalents                   20,996     20,066"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "20,066",
+   "factor": 0.001,
+   "src": "B42",
+   "row": "Cash and cash equivalents",
+   "col": "2023",
+   "quote": "Cash and cash equivalents                   20,996     20,066"
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,574,151",
+   "factor": 1e-06,
+   "src": "B44",
+   "row": "At Dec 31, 2024",
+   "col": "Pieces",
+   "quote": "At Dec 31, 2024                        13,574,151        80        38          118     58,344      10,065     68,409     68,528"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,490,151",
+   "factor": 1e-06,
+   "src": "B44",
+   "row": "At Dec 31, 2023",
+   "col": "Pieces",
+   "quote": "At Dec 31, 2023                      13,490,151        80        38          118       57,815        9,817      67,632      67,750"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "70.9%",
+   "factor": 1,
+   "src": "B45",
+   "row": "equity ratio",
+   "col": "2024",
+   "quote": "ratio, 70.9 % at the end of financial year 2024 (2023: 85.5%)."
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "85.5%",
+   "factor": 1,
+   "src": "B45",
+   "row": "equity ratio",
+   "col": "2023",
+   "quote": "ratio, 70.9 % at the end of financial year 2024 (2023: 85.5%)."
+  }
+ ]
+}

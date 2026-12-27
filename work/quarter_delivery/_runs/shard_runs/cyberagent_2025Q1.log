@@ -1,0 +1,22 @@
+UNIT cyberagent 2025Q1 files 4 blocks 57 chars 138576 batches 5
+READ cyberagent 2025Q1 (1, 0, 0)
+READ cyberagent 2025Q1 (2, 0, 0)
+READ cyberagent 2025Q1 (0, 0, 0)
+READ cyberagent 2025Q1 (4, 1, 1)
+READ cyberagent 2025Q1 (3, 18, 18)
+FACTS cyberagent 2025Q1 (2, 4, 4)
+FACTS cyberagent 2025Q1 (0, 11, 11)
+FACTS cyberagent 2025Q1 (1, 40, 40)
+FACTS cyberagent 2025Q1 (3, 22, 22)
+ASSEMBLE cyberagent 2025Q1 candidates 19 items 2
+AUDIT cyberagent 2025Q1 (1, 0, 0)
+AUDIT cyberagent 2025Q1 (0, 0, 0)
+AUDIT cyberagent 2025Q1 (2, 0, 1)
+AUDIT cyberagent 2025Q1 (4, 1, 2)
+AUDIT cyberagent 2025Q1 (3, 1, 8)
+VERIFY cyberagent 2025Q1 pass False errors 3 stats {'blocks': 57, 'batches': 5, 'source_chars': 139367, 'input_tokens': 87363, 'output_tokens': 218352, 'calls': 15, 'candidates': 19, 'facts': 43, 'facts_merged': 43, 'items': 2, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 11}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 数字口径冲突: ['sh_equity', 'current'] 原文给出 [150116.0, 162903.0] (['A1', 'B11'])
+
+=== STDERR ===

@@ -1,0 +1,29 @@
+{
+ "slug": "cdprojekt",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 194,
+  "batches": 9,
+  "source_chars": 284114,
+  "input_tokens": 330698,
+  "output_tokens": 576332,
+  "calls": 28,
+  "candidates": 64,
+  "facts": 56,
+  "facts_merged": 56,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 11,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 15
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_CD Projekt_Consolidated_Financial_Report.txt",
+  "2024Q3_presentation_CD Projekt_Presentation.txt",
+  "2024Q3_transcript_CD Projekt_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

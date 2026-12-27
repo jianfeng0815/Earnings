@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A119",
+   "row": "Share capital",
+   "col": "31.03.2025",
+   "quote": "Share capital\n11\n,\n22*\n99\n911\n99\n911\n99\n911",
+   "file": "2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt",
+   "page": 119
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A119",
+   "row": "Share capital",
+   "col": "31.03.2024",
+   "quote": "Share capital\n11\n,\n22*\n99\n911\n99\n911\n99\n911",
+   "file": "2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt",
+   "page": 119
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "21439",
+   "factor": 0.001,
+   "src": "A120",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2025",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n21\n439\n21\n50\n6\n35\n793",
+   "file": "2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt",
+   "page": 120
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "35793",
+   "factor": 0.001,
+   "src": "A120",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n21\n439\n21\n50\n6\n35\n793",
+   "file": "2025Q1_earnings_CD Projekt_cdprojekt_CD_PROJEKT_for.txt",
+   "page": 120
+  }
+ ]
+}

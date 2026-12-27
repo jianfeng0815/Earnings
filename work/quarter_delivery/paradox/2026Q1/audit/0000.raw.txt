@@ -1,0 +1,62 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《AGE OF WONDERS 4: RISE FROM RUIN》2026年3月9日上线PC、Xbox Series X|S、PlayStation 5",
+      "ok": true,
+      "reason": "A5产品条目逐字给出AGE OF WONDERS 4: RISE FROM RUIN、Release date: 9 March 2026及PC、Xbox Series X|S、PlayStation 5；日期、平台范围和发布状态一致。"
+    },
+    {
+      "text": "产品数据：《Rise from Ruin》本季发布，为新增DLC相较去年最大收入驱动",
+      "ok": true,
+      "reason": "A8连续左栏文本覆盖完整句，逐字支持The quarter’s release、Rise from Ruin for Age of Wonders 4、single largest revenue driver compared to the previous year及in terms of new downloadable content releases；范围与强度一致。"
+    },
+    {
+      "text": "分析：Q1唯一大型DLC与《Rise from Ruin》本季发布，解释其相较去年新增DLC最大收入驱动",
+      "ok": false,
+      "reason": "A8只给最大收入驱动；给出的B.1片段不在本批原文块且答者不可核验。把“Q1唯一大型DLC”拼接成“解释”因果，原文无此因果强度。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A3",
+      "fact": "A3 漏掉《Cities: Skylines II》自年初以来由 Iceflake Studios 基于玩家反馈交付一系列改进的本季产品级变化。",
+      "quote": "A clear example is the work on Cities:\nSkylines II, where Iceflake Studios, since the turn of\nthe year, has delivered a series of improvements\nbased on player feedback."
+    },
+    {
+      "code": "A5",
+      "fact": "A5 漏掉《CITIES: SKYLINES II – CREATOR PACK: OFFICE EVOLUTION》本季 2026年3月18日上线 PC、定价 USD 7.99。",
+      "quote": "CITIES: SKYLINES II – CREATOR PACK: OFFICE EVOLUTION\n\n                            Release date: 18 March 2026\n                             Platforms: PC\n                                Price: USD 7.99"
+    },
+    {
+      "code": "A5",
+      "fact": "A5 漏掉《CITIES: SKYLINES II – CREATOR PACK: CITY STATIONS》本季 2026年3月18日上线 PC、定价 USD 7.99。",
+      "quote": "CITIES: SKYLINES II – CREATOR PACK: CITY STATIONS\n\n                            Release date: 18 March 2026\n                             Platforms: PC\n                                Price: USD 7.99"
+    },
+    {
+      "code": "A6",
+      "fact": "A6 漏掉《CITIES: SKYLINES – RACE DAY》本季 2026年3月10日上线 PC、Xbox Series X|S、Xbox One、PlayStation 5、PlayStation 4，定价 USD 12.99。",
+      "quote": "CITIES: SKYLINES – RACE DAY\n\n                            Release date: 10 March 2026\n                             Platforms: PC, Xbox Series X|S, Xbox One, PlayStation 5, PlayStation 4\n                                Price: USD 12.99"
+    },
+    {
+      "code": "A6",
+      "fact": "A6 漏掉《CITIES: SKYLINES – CREATOR PACK: ICONIC BRUTALISM》本季 2026年3月10日上线 PC、Xbox Series X|S、Xbox One、PlayStation 5、PlayStation 4，定价 USD 5.99。",
+      "quote": "CITIES: SKYLINES – CREATOR PACK: ICONIC BRUTALISM\n\n                            Release date: 10 March 2026\n                             Platforms: PC, Xbox Series X|S, Xbox One, PlayStation 5, PlayStation 4\n                                Price: USD 5.99"
+    },
+    {
+      "code": "A6",
+      "fact": "A6 漏掉《CITIES: SKYLINES – CREATOR PACK: RENEWED HISTORY》本季 2026年3月10日上线 PC、Xbox Series X|S、Xbox One、PlayStation 5、PlayStation 4，定价 USD 5.99。",
+      "quote": "CITIES: SKYLINES – CREATOR PACK: RENEWED HISTORY\n\n                            Release date: 10 March 2026\n                             Platforms: PC, Xbox Series X|S, Xbox One, PlayStation 5, PlayStation 4\n                                Price: USD 5.99"
+    },
+    {
+      "code": "A7",
+      "fact": "A7 漏掉《HEARTS OF IRON IV: WARSHIPS OF THE PACIFIC》本季 2026年3月17日上线 PC、定价 USD 4.99。",
+      "quote": "HEARTS OF IRON IV: WARSHIPS OF THE PACIFIC\n\n                           Release date: 17 March 2026\n                            Platforms: PC\n                               Price: USD 4.99"
+    }
+  ],
+  "junk": [
+    {
+      "text": "分析：Q1唯一大型DLC与《Rise from Ruin》本季发布，解释其相较去年新增DLC最大收入驱动",
+      "reason": "不是本季具体产品事实，而是跨材料拼接出的分析因果；“解释”和业绩会答者无本批原文块逐字支撑，且与引文因果强度不一致。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+UNIT shiftup 2025Q1 files 2 blocks 101 chars 197405 batches 6
+READ shiftup 2025Q1 (2, 0, 0)
+READ shiftup 2025Q1 (3, 0, 0)
+READ shiftup 2025Q1 (4, 0, 0)
+READ shiftup 2025Q1 (1, 8, 8)
+READ shiftup 2025Q1 (0, 27, 27)
+READ shiftup 2025Q1 (5, 14, 14)
+FACTS shiftup 2025Q1 (2, 4, 4)
+FACTS shiftup 2025Q1 (1, 32, 32)
+FACTS shiftup 2025Q1 (0, 6, 6)
+FACTS shiftup 2025Q1 (4, 3, 3)
+FACTS shiftup 2025Q1 (3, 8, 8)
+FACTS shiftup 2025Q1 (5, 29, 29)
+ASSEMBLE shiftup 2025Q1 candidates 49 items 8
+AUDIT shiftup 2025Q1 (2, 0, 0)
+AUDIT shiftup 2025Q1 (3, 0, 0)
+AUDIT shiftup 2025Q1 (4, 0, 0)
+AUDIT shiftup 2025Q1 (0, 0, 1)
+AUDIT shiftup 2025Q1 (1, 1, 3)
+AUDIT shiftup 2025Q1 (5, 7, 4)
+VERIFY shiftup 2025Q1 pass False errors 3 stats {'blocks': 101, 'batches': 6, 'source_chars': 198902, 'input_tokens': 248515, 'output_tokens': 368616, 'calls': 19, 'candidates': 49, 'facts': 42, 'facts_merged': 42, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 12}
+  ERR 复核发现未进表的重点: B9问答说明<승리의 여신: 니케>’25年1季度全球服务成绩323亿韩元、YoY降11%，并列出1月新年活动、2月<에 (B9)
+  ERR 复核发现未进表的重点: B6营业收益说明：<승리의 여신: 니케>以新年原创内容及IP联动，在2季度大型活动前维持MAU稳定，并称年度计划符合业 (B6)
+  ERR 复核发现未进表的重点: B11问答说明<승리의 여신: 니케>与<스텔라 블레이드>的IP业务相关收入’25年1季度为29亿韩元、YoY增长22 (B11)
+
+=== STDERR ===

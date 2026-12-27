@@ -1,0 +1,31 @@
+{
+ "slug": "cyberagent",
+ "quarter": "2024Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 61,
+  "batches": 5,
+  "source_chars": 161159,
+  "input_tokens": 102945,
+  "output_tokens": 242844,
+  "calls": 16,
+  "candidates": 14,
+  "facts": 54,
+  "facts_merged": 54,
+  "items": 2,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 3,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 13
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q4_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+  "2024Q4_earnings_CyberAgent_Financial_Results.txt",
+  "2024Q4_presentation_CyberAgent_Presentation.txt",
+  "2024Q4_presentation_CyberAgent_Presentation_2.txt",
+  "2024Q4_transcript_CyberAgent_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "153,535",
+   "factor": 1,
+   "src": "A19",
+   "row": "Total Net Assets (Million yen)",
+   "col": "Fiscal Year 2024",
+   "quote": "   Total Net Assets (Million yen)                             149,495                      153,535",
+   "file": "2024Q4_earnings_GungHo_Financial_Results.txt",
+   "page": 19
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "149,495",
+   "factor": 1,
+   "src": "A19",
+   "row": "Total Net Assets (Million yen)",
+   "col": "Fiscal Year 2023",
+   "quote": "   Total Net Assets (Million yen)                             149,495                      153,535",
+   "file": "2024Q4_earnings_GungHo_Financial_Results.txt",
+   "page": 19
+  },
+  {
+   "m": "nci",
+   "period": "current",
+   "raw": "(24,759)",
+   "factor": -1,
+   "src": "A19",
+   "row": "(Amount from minority interests (Million yen))",
+   "col": "Fiscal Year 2024",
+   "quote": "   (Amount from minority interests                                                               (20,731)                        (24,759)    (Million yen))",
+   "file": "2024Q4_earnings_GungHo_Financial_Results.txt",
+   "page": 19
+  },
+  {
+   "m": "nci",
+   "period": "prior",
+   "raw": "(20,731)",
+   "factor": -1,
+   "src": "A19",
+   "row": "(Amount from minority interests (Million yen))",
+   "col": "Fiscal Year 2023",
+   "quote": "   (Amount from minority interests                                                               (20,731)                        (24,759)    (Million yen))",
+   "file": "2024Q4_earnings_GungHo_Financial_Results.txt",
+   "page": 19
+  },
+  {
+   "m": "overseas_ratio",
+   "period": "current",
+   "raw": "56.2%",
+   "factor": 1,
+   "src": "B7",
+   "row": "Overseas Net Sales Ratio",
+   "col": "FY2024",
+   "quote": "                 North America and Europe          Overseas Net Sales Ratio: 56.2%                 by introducing new titles",
+   "file": "2024Q4_presentation_GungHo_Presentation.txt",
+   "page": 7
+  }
+ ]
+}

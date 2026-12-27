@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Ragnarok Origin于March 26, 2024在中国上线，平台Mobile・PC。",
+   "ok": true,
+   "reason": "B12有“Ragnarok Origin Launched in China !”及“China (March 26, 2024) (Mobile・PC)”，产品、日期、地区、平台和已上线状态一致；B12引文为连续摘录。"
+  },
+  {
+   "text": "新品管线：Ragnarok Origin Integrated Version于February 29, 2024上线Mobile・PC。",
+   "ok": false,
+   "reason": "B12对应的是North・Central・South America Integrated Version，且可见引文只给(February 29, 2024) (Mobile・PC)；B5不在本批，产品/范围与上线整句未被逐字连续覆盖。"
+  },
+  {
+   "text": "产品数据：《Ninjala》1Q启动Season 16 theme “Japanese Mythology”，开展New Year 2024 Campaign。",
+   "ok": true,
+   "reason": "B10“Main Measures in 1Q”下列出Season 16 theme、New Year 2024 Campaign并有“Japanese Mythology” started；产品、1Q范围与启动/措施状态一致，引文均为连续摘录。"
+  },
+  {
+   "text": "产品数据：《DEATHVERSE: LET IT DIE》于2023.July暂停服务以反映用户反馈，现仍在开发中。",
+   "ok": true,
+   "reason": "B11有标题Under Development、2023.July、Suspended service to reflect user feedback及Now under development；产品、日期、目的和当前开发状态一致，引文为连续摘录。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B10",
+   "fact": "《Ninjala》1Q显示Strong engagement mainly by young users。",
+   "quote": "“Ninjala” Main Measures in 1Q\n                   Strong engagement mainly by young users"
+  },
+  {
+   "code": "B10",
+   "fact": "《Ninjala》1Q还开展Featured Battle Special Week。",
+   "quote": "“Ninjala” Main Measures in 1Q\n                   Strong engagement mainly by young users\n         January              February             March\n                                                                     Season 16 theme    New Year 2024 Campaign       Featured Battle Special Week"
+  },
+  {
+   "code": "B13",
+   "fact": "2024.2Q～新管线中，Ragnarok: Novice Hearts计划在日本上线。",
+   "quote": "                          2024.2Q～\n   Ragnarok: Novice Hearts                                                         Ragnarok X                            Ragnarok X   Plan to launch in\n                               Plan to launch in Japan !   Taiwan・Hong Kong・Macau !"
+  },
+  {
+   "code": "B13",
+   "fact": "2024.2Q～新管线中，Ragnarok: Rebirth计划在Southeast Asia上线。",
+   "quote": "     Ragnarok: Rebirth\n      Plan to launch in                                             Mobile/MMORPG\n      Southeast Asia !"
+  },
+  {
+   "code": "B15",
+   "fact": "《Puzzle & Dragons》于February 20, 2024迎来12th Anniversary。",
+   "quote": "“Puzzle & Dragons” 12th Anniversary\n\n                          since its launch !（February 20, 2024）  12th Anniversary"
+  },
+  {
+   "code": "B15",
+   "fact": "《Puzzle & Dragons》本季举办Various 12th anniversary events。",
+   "quote": "Various 12th\n                                                  anniversary events\n                                               were held !"
+  },
+  {
+   "code": "B17",
+   "fact": "《Summons Board》于February 10, 2024迎来10th Anniversary since its launch。",
+   "quote": "“Summons Board”\n       Various events were held                                       10th Anniversary since its launch !\n                                                (February 10, 2024）"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Ragnarok Origin Integrated Version于February 29, 2024上线Mobile・PC。",
+   "reason": "原文/B12逐字对象为North・Central・South America Integrated Version，B5不可由本批核验，B12片段不覆盖上线状态与产品整句；此省略地区的产品名改写不该进表。"
+  }
+ ]
+}

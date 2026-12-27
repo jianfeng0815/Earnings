@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Black Desert 2Q26收入55.0 billion KRW、1Q26为61.6，QoQ -10.7%、YoY 0.2%、占比28.8%",
+   "ok": true,
+   "reason": "A3表格及表头连续支持Black Desert该行55.0、61.6、-10.7%、0.2%、28.8%，单位billion KRW。"
+  },
+  {
+   "text": "产品数据：Crimson Desert 2Q26收入136.1 billion KRW、1Q26为266.5，QoQ -48.9%、占比71.2%",
+   "ok": true,
+   "reason": "A3表格及表头连续支持Crimson Desert该行136.1、266.5、-48.9%、71.2%，单位为billion KRW。"
+  },
+  {
+   "text": "产品数据：Crimson Desert 2Q26售出约2.11 million份；数字版1.72 million(82%)、实体版0.39 million(18%)",
+   "ok": true,
+   "reason": "A3连续句逐字支持2Q26约2.11 million copies及digital 1.72 million/82%、physical 0.39 million/18%。"
+  },
+  {
+   "text": "新品管线：DokeV目标2028年下半年发行；预计2027年下半年左右启动hands-on demos",
+   "ok": false,
+   "reason": "A6两句连续引文分别支持目标发行和预计启动的营销活动；但后者是including hands-on demos的full-scale marketing initiatives，要点改成单独启动hands-on demos，范围/计划对象不一致，按不确定判false。"
+  },
+  {
+   "text": "战略指引：Black Desert 2026运营收入预计KRW 239~244.6 billion，同比下降约4~7%",
+   "ok": true,
+   "reason": "A5连续句逐字支持Black Desert 2026 projected KRW 239~244.6 billion及约4~7% YoY下降。"
+  },
+  {
+   "text": "战略指引：Crimson Desert 2H26指引KRW 66.3~94.7 billion、2026修订KRW 468.9~497.3 billion",
+   "ok": true,
+   "reason": "A5表格表头及Crimson Desert行连续支持2H26(F) 66.3~94.7和Revised Guidance 2026(F) 468.9~497.3，单位billion KRW。"
+  },
+  {
+   "text": "业绩会问答：问Crimson Desert移动扩张；答暂无立即发布移动版计划，需先评估这些标准能否在移动环境完整交付",
+   "ok": true,
+   "reason": "A14 Q&A有回答正文，连续摘录支持no immediate plans发布移动版及requires prior evaluation of whether standards can be fully delivered。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "Black Desert 2Q26超指引，连续live updates包括class balance adjustments、marketplace system enhancements和Conquest Wars奖励改版。",
+   "quote": "Pearl Abyss recorded weaker performance QoQ in 2Q26, as the initial launch impact of Crimson\nDesert softened. The Black Desert franchise outperformed its guidance, supported by continuous\nlive updates including class balance adjustments, marketplace system enhancements, and\nrevamped rewards for ‘Conquest Wars’."
+  },
+  {
+   "code": "A3",
+   "fact": "Black Desert 2Q26运营聚焦内容优化，PC改版Red Battlefield匹配系统与Node/Conquest Wars，Mobile举办3,000th day of service庆祝活动并显示正面用户参与趋势。",
+   "quote": "     -   Black Desert revenue softened slightly QoQ, as its operations focused on content\n        optimization rather than major expansions. On PC, updates centered on revamping the\n        'Red Battlefield’ matching system and ‘Node/Conquest Wars’, while mobile held\n         celebratory events for its 3,000th day of service, showing positive user engagement\n         trends."
+  },
+  {
+   "code": "A3",
+   "fact": "Crimson Desert 2Q26 ASP约KRW 63 thousand，相比1Q26的KRW 74 thousand环比下降，原因包括地区定价策略、渠道销售分布和数字/实体销售占比。",
+   "quote": "The ASP in 2Q26 stood at approximately KRW 63 thousand (compared to KRW\n       74 thousand in 1Q26), declining QoQ due to factors including regional pricing strategies,\n         sales split across distribution channels, and the proportion of digital vs. physical sales."
+  },
+  {
+   "code": "A13",
+   "fact": "Crimson Desert首个DLC正在开发，目标本年内发行，结构、定价和具体发行日程将在第三季度公布；DLC总数和发行节奏尚未最终确定。",
+   "quote": "Q. Long-Term Growth Strategy and DLC Plans\nA. To expand our user base and achieve long-term revenue growth, we are preparing various\nfollow-up strategies for Crimson Desert, including DLCs and platform expansions. Given that\nCrimson Desert is an IP with substantial potential for expansion—spanning its rich world,\ncharacters, and regions—we plan to extend its product lifecycle through a steady stream of\ncontent updates.\n\n\nWe are currently developing the first DLC with the goal of delivering a new gameplay experience,\ntargeting a release within this year. Details regarding its structure, pricing, and exact release\nschedule will be shared during the third quarter.\n\n\nPlease note that plans regarding the total number of DLCs and their release cadence have not yet\nbeen finalized, as our primary focus is on ensuring the quality and successful execution of the first\nDLC. Subsequent DLC releases and operational plans will be determined based on a comprehensive\nevaluation of user feedback, sales trends, development resources, and company-wide pipelines."
+  },
+  {
+   "code": "A13",
+   "fact": "Crimson Desert在Switch 2上已达基础可玩状态，正在进行性能与质量标准技术评估，目标2027年上半年发行。",
+   "quote": "Q. Platform Expansion Plans (Nintendo Switch 2)\nA. We are striving to make Crimson Desert available across as many platforms as possible.\nHowever, platform expansion is not merely a straightforward port; the key requirement is ensuring\nthat the game's graphics, combat action, and seamless open-world experience are fully preserved\non each target device.\n\n\nIn the case of Switch 2, while optimization is required, the game is currently playable at a\nfoundational level, and technical evaluations are underway to ensure performance optimization and\ncompliance with our quality standards. While it is difficult to confirm a definitive launch schedule at\nthis time, we are working toward a release targeted for the first half of 2027. We will provide\nupdates through our official channels once details are finalized."
+  },
+  {
+   "code": "A6",
+   "fact": "Black Desert PC在3Q26举办2026 Heidel Ball并公布2H26路线图，包含新职业Agent、新地区Edania Part 2及global esports operations；Mobile计划更新World Siege War和region-tailored content。",
+   "quote": "For Black Desert PC, we held '2026 Heidel Ball' in 3Q26, unveiling our 2H26 roadmap, which\nincludes major content updates such as new class 'Agent' and new region 'Edania Part 2', as well as\nglobal esports operations. For Mobile, we plan to maintain stable live operations by delivering\nupdates such as ‘World Siege War’ and region-tailored content. While operations in the first half\nfocused primarily on refining existing content, we will strive to recover performance in the second\nhalf through a robust slate of major updates that have been under preparation."
+  },
+  {
+   "code": "A12",
+   "fact": "Black Desert近期上线第32个职业Agent并引入HyperBoost系统，用于加速新用户和回归用户成长，并观察到关键用户指标回升。",
+   "quote": "Notably, following the recent launch of our 32nd class, ‘Agent,’ and the introduction of the\n‘HyperBoost’ system—designed to accelerate the growth of new and returning users—we have\nobserved a clear rebound in key user metrics"
+  },
+  {
+   "code": "A14",
+   "fact": "本季问答称Crimson Desert多人模式扩展正在从技术与玩法角度进行广泛研究，并需综合评估服务器架构、游戏平衡、跨平台稳定性和live service运营模型。",
+   "quote": "Q. Multiplayer Expansion Plans\nA. Given Crimson Desert's dynamic action combat and expansive open-world structure, there is\nsignificant potential for expansion into multiplayer modes. However, integrating multiplayer\nfunctionality is far more complex than simply adding a new game mode; it represents a major\ntechnical initiative that requires comprehensive evaluation of server architecture, game balance,\ncross-platform stability, and live service operation models.\n\n\nAccordingly, we are currently conducting extensive research from both technical and gameplay\nperspectives."
+  },
+  {
+   "code": "A15",
+   "fact": "Crimson Desert今年Gamescom将与合作伙伴准备现场hands-on demos，具体内容和日程按合作方及活动运营时间公布。",
+   "quote": "Q. Showcase Plans for Gamescom\n\nA. At this year's Gamescom, we plan to deliver a presentation focused on our development\nexperience and technical achievements with our proprietary ‘BlackSpace Engine’. Through this\nsession, we aim to showcase our internal development capabilities and technological\ncompetitiveness to the global gaming industry.\n\n\nAdditionally, in collaboration with our partner, we are preparing on-site hands-on demos for\nCrimson Desert, offering another opportunity to engage directly with Western users and industry\npeers. Specific content details and schedules will be announced in accordance with partner and\nevent operational timelines."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：DokeV目标2028年下半年发行；预计2027年下半年左右启动hands-on demos",
+   "reason": "该表述不应进表；原文只支持DokeV 2028年下半年发行以及包括hands-on demos的full-scale marketing initiatives预计2027年下半年左右开始，要点把后一项收窄为单独启动hands-on demos，范围与计划对象不一致。"
+  }
+ ]
+}

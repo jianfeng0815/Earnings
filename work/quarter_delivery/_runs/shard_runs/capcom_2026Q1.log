@@ -1,0 +1,28 @@
+UNIT capcom 2026Q1 files 3 blocks 67 chars 175145 batches 6
+READ capcom 2026Q1 (2, 0, 0)
+READ capcom 2026Q1 (1, 2, 2)
+READ capcom 2026Q1 (0, 10, 10)
+READ capcom 2026Q1 (4, 16, 16)
+READ capcom 2026Q1 (3, 29, 29)
+READ capcom 2026Q1 (5, 6, 6)
+FACTS capcom 2026Q1 (2, 0, 0)
+FACTS capcom 2026Q1 (1, 14, 14)
+FACTS capcom 2026Q1 (0, 7, 7)
+FACTS capcom 2026Q1 (5, 0, 0)
+FACTS capcom 2026Q1 (3, 2, 2)
+FACTS capcom 2026Q1 (4, 18, 18)
+ASSEMBLE capcom 2026Q1 candidates 63 items 8
+AUDIT capcom 2026Q1 (2, 0, 0)
+AUDIT capcom 2026Q1 (1, 0, 2)
+AUDIT capcom 2026Q1 (0, 3, 6)
+AUDIT capcom 2026Q1 (3, 1, 7)
+AUDIT capcom 2026Q1 (4, 0, 2)
+AUDIT capcom 2026Q1 (5, 4, 4)
+VERIFY capcom 2026Q1 pass False errors 5 stats {'blocks': 67, 'batches': 6, 'source_chars': 176179, 'input_tokens': 129937, 'output_tokens': 358347, 'calls': 19, 'candidates': 63, 'facts': 18, 'facts_merged': 18, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 21, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 8}
+  ERR 要点#6: non-game / empty-talk wording: 协同
+  ERR 复核发现未进表的重点: ResidentEvilseries 和 DevilMayCry5 带动目录作品销量增长。 (B8)
+  ERR 复核发现未进表的重点: 《BiohazardRE:3》已于 5 月推出。 (B17)
+  ERR 复核发现未进表的重点: 《DevilMayCry》动画系列第 2 季已于 5 月开始 streaming。 (B18)
+  ERR 复核发现未进表的重点: 真人《StreetFighter》电影定于 October 16 上映。 (B18)
+
+=== STDERR ===

@@ -1,0 +1,16 @@
+UNIT nexon 2024Q3 files 2 blocks 12 chars 52468 batches 2
+READ nexon 2024Q3 (0, 23, 23)
+READ nexon 2024Q3 (1, 15, 15)
+FACTS nexon 2024Q3 (0, 2, 2)
+ASSEMBLE nexon 2024Q3 candidates 38 items 8
+AUDIT nexon 2024Q3 (0, 6, 12)
+AUDIT nexon 2024Q3 (1, 2, 10)
+VERIFY nexon 2024Q3 pass False errors 6 stats {'blocks': 12, 'batches': 2, 'source_chars': 52566, 'input_tokens': 33884, 'output_tokens': 177690, 'calls': 6, 'candidates': 38, 'facts': 2, 'facts_merged': 2, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 22, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 要点#2: financial restatement
+  ERR 要点#2: no game-business anchor
+  ERR 要点#8: no game-business anchor
+  ERR 复核发现未进表的重点: THE FINALS 随9月 Season 4 上线后 player engagement 出现大幅改善。 (B.1)
+
+=== STDERR ===

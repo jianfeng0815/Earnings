@@ -1,0 +1,32 @@
+UNIT playtika 2025Q2 files 2 blocks 31 chars 198030 batches 7
+READ playtika 2025Q2 (1, 0, 0)
+READ playtika 2025Q2 (2, 0, 0)
+READ playtika 2025Q2 (0, 0, 0)
+READ playtika 2025Q2 (4, 8, 8)
+READ playtika 2025Q2 (3, 4, 4)
+READ playtika 2025Q2 (6, 1, 1)
+READ playtika 2025Q2 (5, 16, 16)
+FACTS playtika 2025Q2 (2, 41, 41)
+FACTS playtika 2025Q2 (0, 40, 40)
+FACTS playtika 2025Q2 (1, 5, 5)
+FACTS playtika 2025Q2 (5, 0, 0)
+FACTS playtika 2025Q2 (4, 0, 0)
+FACTS playtika 2025Q2 (3, 14, 14)
+ASSEMBLE playtika 2025Q2 candidates 29 items 8
+AUDIT playtika 2025Q2 (1, 0, 0)
+AUDIT playtika 2025Q2 (0, 0, 0)
+AUDIT playtika 2025Q2 (2, 0, 0)
+AUDIT playtika 2025Q2 (3, 0, 0)
+AUDIT playtika 2025Q2 (4, 0, 1)
+AUDIT playtika 2025Q2 (6, 1, 1)
+AUDIT playtika 2025Q2 (5, 7, 5)
+VERIFY playtika 2025Q2 pass False errors 7 stats {'blocks': 31, 'batches': 7, 'source_chars': 198261, 'input_tokens': 164047, 'output_tokens': 274243, 'calls': 21, 'candidates': 29, 'facts': 63, 'facts_merged': 63, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 13}
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 6 批数字答案未做引文核对
+  ERR 要点#1: no game-business anchor
+  ERR 要点#3: financial restatement
+  ERR 要点#3: no game-business anchor
+  ERR 要点#6: non-game / empty-talk wording: 聚焦
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

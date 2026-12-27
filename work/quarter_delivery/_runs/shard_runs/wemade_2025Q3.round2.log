@@ -1,0 +1,7 @@
+UNIT wemade 2025Q3 files 1 blocks 277 chars 902124 batches 28
+VERIFY wemade 2025Q3 pass False errors 3 stats {'blocks': 277, 'batches': 28, 'source_chars': 906336, 'input_tokens': 858345, 'output_tokens': 908547, 'calls': 85, 'candidates': 120, 'facts': 50, 'facts_merged': 50, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 64}
+  ERR 数字口径冲突: ['fvpl_nc', 'current'] 原文给出 [324377.766, 328863.843] (['A30', 'A53', 'A128'])
+  ERR 要点#8: financial restatement
+  ERR 要点#8: no game-business anchor
+
+=== STDERR ===

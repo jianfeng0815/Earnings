@@ -1,0 +1,26 @@
+UNIT cmge 2026Q2 files 2 blocks 143 chars 202509 batches 7
+READ cmge 2026Q2 (2, 0, 0)
+READ cmge 2026Q2 (3, 0, 0)
+READ cmge 2026Q2 (1, 9, 9)
+READ cmge 2026Q2 (5, 0, 0)
+READ cmge 2026Q2 (6, 0, 0)
+READ cmge 2026Q2 (4, 42, 36)
+READ cmge 2026Q2 (0, 46, 30)
+ASSEMBLE cmge 2026Q2 candidates 75 items 8
+AUDIT cmge 2026Q2 (2, 0, 0)
+AUDIT cmge 2026Q2 (3, 0, 0)
+AUDIT cmge 2026Q2 (1, 1, 2)
+AUDIT cmge 2026Q2 (5, 0, 0)
+AUDIT cmge 2026Q2 (6, 0, 0)
+AUDIT cmge 2026Q2 (0, 1, 14)
+AUDIT cmge 2026Q2 (4, 7, 4)
+VERIFY cmge 2026Q2 pass False errors 7 stats {'blocks': 143, 'batches': 7, 'source_chars': 204653, 'input_tokens': 187477, 'output_tokens': 256015, 'calls': 15, 'candidates': 75, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 12, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 15}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+
+=== STDERR ===

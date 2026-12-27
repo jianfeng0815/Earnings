@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《Chrono Odyssey》/《ArcheAge Chronicles》明年发行计划，CEO答Chrono Odyssey目标2025年Q1 CBT，视首轮结果定二测。",
+   "ok": true,
+   "reason": "B.3中问句、Michael Han (CEO, Kakao Games)标题及Speaker 2回答正文连续出现；产品名、next year/2025、Q1 CBT、goal/will decide whether等计划状态和depending on因果均逐字吻合，引文覆盖完整句。"
+  },
+  {
+   "text": "业绩会问答：问两款新作商业模式，CEO答package销售、大概率完全去除pay-to-win，并借live servicing为持续收入提供基础。",
+   "ok": true,
+   "reason": "三段引文均为B.3中连续完整句，B.3上下文有CEO标题和回答正文；sales as a package、most likely completely get rid of、live servicing capabilities、provide a basis for a stream of revenue及so/which因果一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.3",
+   "fact": "Project Q 被明确为明年 upcoming，并纳入 upcoming RPG/MMORPG 产品拓展全球市场的计划。",
+   "quote": "With the upcoming RPG titles as well as the legacy game titles that we have in MMORPG, including Project Q that is upcoming next year, we are going to be tapping into and expanding into the global market."
+  },
+  {
+   "code": "B.3",
+   "fact": "Chrono Odyssey 在同次发行计划回答中还给出正式上线目标：2025年下半年。",
+   "quote": "Regarding the Chrono Odyssey, our goal basically is to go into CBT, closed beta test, by Q1 of next year, 2025. Right now, we're in the process of preparing for the testing. And depending on, of course, the result of that first round of CBT, we will decide whether we will go into the second round of CBT. Basically, our goal is to go into official release in the second half of the year."
+  },
+  {
+   "code": "B.3",
+   "fact": "ArcheAge Chronicles 计划最早2025年Q3或下半年开展CBT，首轮CBT后确定日期，目标2026年上半年或夏季发行。",
+   "quote": "For ArcheAge Chronicles, the CBT is, at this point, we're looking to run it in Q3, that's earliest Q3 of next year or second half of the year. Of course, we would have to wait and see what the outcome of that first round of CBT is, after which we will be able to fix the date. But at this point, our goal is for a release in the first half of 2026 or in the summertime of 2026."
+  }
+ ],
+ "junk": []
+}

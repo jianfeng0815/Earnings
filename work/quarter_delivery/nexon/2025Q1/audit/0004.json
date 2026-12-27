@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：MapleStory N定档5月15日；ARC Raiders 5月完成成功测试。",
+   "ok": false,
+   "reason": "D.1 的 MapleStory N 整句支持定档；但 ARC 部分所附 [B3] 逗号片段不是本批连续整句，D.1 只写 Earlier this month...large, global tech test，不能逐字支持 5月完成成功测试。"
+  },
+  {
+   "text": "新品管线：《The First Berserker: Khazan》3月28日全球上线，Q1收入低于预期；MABINOGI MOBILE 3月27日在韩国上线且显著超预期。",
+   "ok": false,
+   "reason": "两条 D.1 引文都截断完整句；[A6] 引文不在本批且 D.1 没有 Off to a great start following... 的连续文字；3月27、韩国、显著超预期需拼接不同句，basis 不逐字连续覆盖整句。"
+  },
+  {
+   "text": "战略指引：Dungeon&Fighter系列预计同比降约40%，去年Q2 Dungeon&Fighter Mobile上线令系列收入增162%。",
+   "ok": false,
+   "reason": "引文连续完整，但要点是纯财务复述、全年收入指引和去年 Q2 高基数，不是本季产品事实；且「令」把「with the launch」及 difficult comparison 的因果对象/强度改强。"
+  },
+  {
+   "text": "业绩会问答：问Khazan销售未达预期及营销策略；CEO答其为Dungeon&Fighter全球化项目，优先用户接受度而非销量。",
+   "ok": false,
+   "reason": "C 的回答正文和 CEO 答者支持 Khazan 全球化项目、用户接受度优先，但 Q 引文从 Even though 后主句开始，省略同一问题句的前置从句，不是覆盖整句的连续摘录。"
+  },
+  {
+   "text": "业绩会问答：问Dungeon&Fighter Mobile一周年关注指标；CFO答等级上限提升遏制流失，春节更新收入和DAUs均低于预期。",
+   "ok": true,
+   "reason": "C 的 Q 与 A 连续完整句逐字支持一周年问题、CFO Shiro Uemura、等级上限提升遏制流失、Lunar New Year update 后 revenue and DAUs fell short；答者与因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C",
+   "fact": "业绩会问答：Dungeon&Fighter 中国玩家基数超过韩国10倍，内容更新形成全社区动能需要更久。",
+   "quote": "The other factor is the difference in market size between China and Korea. In China, the player base for Dungeon&Fighter is more than 10 times bigger than in Korea. Therefore, we believe it will take more time to create momentum across the entire community when introducing content updates."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答：Dungeon&Fighter 韩国本季所有 KPI 改善；中国 Q1 用户数未同比增加，但内容更新和改进成长系统改善游戏内经济，DAUs 等近期 KPI 出现转机；五一更新销售强劲并预计 Q2 收入同比成长。",
+   "quote": "Toward the second half of the year, we expect Dungeon&Fighter in Korea to show solid growth, as all the KPIs improved this quarter. For Dungeon&Fighter in China, we did not see a year-over-year increase in user numbers in Q1. However, we implemented the content update and an improved progression system, which improved the in-game economy. As a result, recent KPIs, including DAUs, are showing signs of a turnaround. The Labor Day update is delivering strong sales, and we expect year-over-year revenue growth in Q2. We will continue to operate the game carefully to achieve stable growth while encouraging inactive users to return."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答：Dungeon&Fighter Mobile 中国下一步推进超本地化、内容多样化和与腾讯共同开发；一周年重点是提升玩家参与和抑制流失。",
+   "quote": "【Q】  For Dungeon&Fighter Mobile, what metrics are you focusing on for the upcoming 1st year anniversary event? 【A】  Shiro Uemura (Chief Financial Officer) For Dungeon&Fighter Mobile in China, we successfully curbed user churn last quarter by implementing a level cap increase. Following that, we aimed to recover user numbers through the Lunar New Year update, but both revenue and DAUs  fell short of our expectations. Given these circumstances, our next steps are clear. First, we will pursue a hyperlocalization strategy to further tailor our content for the evolving Chinese market. Second, we will introduce more diversified content to continuously attract users. We are working closely with our partners at Tencent through ongoing co-development. For the upcoming first anniversary, our focus is on improving player engagement and mitigating user churn."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答：腾讯正在本地化 Khazan，预注册已于4月开始。",
+   "quote": "First, our partners at Tencent are currently localizing Khazan, and preregistration began in April. With this, we are looking forward to the significant opportunities in the large market of China."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答：Project OVERKILL 与 Dungeon&Fighter: ARAD 为两款截至2027年计划发行的具体产品。",
+   "quote": "We believe Khazan has successfully fulfilled its objective as the franchise’s first strategic step toward global expansion, while also setting the stage for two upcoming titles slated for release by 2027: Project OVERKILL and Dungeon&Fighter: ARAD."
+  },
+  {
+   "code": "D.1",
+   "fact": "与腾讯合作：Dungeon&Fighter Mobile 今年稍晚在中国推出新共同开发内容；上月腾讯公布 Khazan 与 THE FINALS 的中国预注册。",
+   "quote": "And finally, we are excited about our progress on partnerships with Tencent, which includes new co-developed content for Dungeon&Fighter Mobile coming to China later this year. Additionally, last month, Tencent announced pre-registrations for Khazan and THE FINALS, specifically adapted to match the tastes of millions of players in the region."
+  },
+  {
+   "code": "D.1",
+   "fact": "Q1 产品 KPI：韩国 Dungeon&Fighter MAUs/PUs 同比翻倍且季度收入创新高；韩国 MapleStory DAUs、付费率、ARPPU 改善并带来43%同比收入增长。",
+   "quote": "Dungeon&Fighter in Korea more than doubled its MAUs and PUs versus a year ago, achieving record-high quarterly revenue. Also in Korea, MapleStory achieved strong improvements to DAUs, pay rate, and ARPPU to deliver year-over-year revenue growth of 43%."
+  },
+  {
+   "code": "D.1",
+   "fact": "PC Dungeon&Fighter 中国新年更新改善游戏内经济平衡并增加全季 DAUs；韩国新年更新令 MAUs/PUs 翻倍并推动季度收入创高。",
+   "quote": "In China, PC Dungeon&Fighter came in at the high end of our outlook, driven by the new year update which provided solid improvements to the in-game economy balance and generated an increase in DAUs throughout the quarter. In Korea, the new year update more than doubled both MAUs and PUs, driving record-high quarterly revenue."
+  },
+  {
+   "code": "D.1",
+   "fact": "MapleStory Worlds Q1 收入同比增加11%，同期服务地区扩展至欧洲。",
+   "quote": "For MapleStory Worlds, Q1 revenue increased by 11% year over year as we expanded the service region into Europe."
+  },
+  {
+   "code": "D.2",
+   "fact": "Dungeon&Fighter Mobile 将举办一周年活动以活跃用户基础并吸引新玩家。",
+   "quote": "Dungeon&Fighter Mobile will host a one-year anniversary event to energize the base and attract new players."
+  },
+  {
+   "code": "D.2",
+   "fact": "韩国 PC MapleStory 4月以大型内容更新和活动庆祝22周年，未来数月将推出包括大型夏季更新在内的新内容管线。",
+   "quote": "For the PC version of MapleStory in Korea, we expect revenue to increase year over year. In April, we celebrated its 22nd anniversary with a major content update and events. In the coming months, we will release a rich pipeline of new content including a large-scale summer update."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：Dungeon&Fighter系列预计同比降约40%，去年Q2 Dungeon&Fighter Mobile上线令系列收入增162%。",
+   "reason": "纯财务复述、全年收入指引和去年 Q2 高基数，不是本季发生或本季将发生的具名产品上线/定档/测试/更新/KPI；且因果强度被改写。"
+  }
+ ]
+}

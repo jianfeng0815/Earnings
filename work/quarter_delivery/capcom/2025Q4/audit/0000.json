@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ResidentEvilRequiem定档2026年2月27日；MonsterHunterStories3:TwistedReflection定档3月13日",
+   "ok": false,
+   "reason": "A4 仅支持 2026年2月计划发售且引文未覆盖整句；2月27日、3月13日及 MonsterHunterStories3 依赖本批不存在的 B7，不能逐字核验。"
+  },
+  {
+   "text": "新品管线：6月发售Street Fighter 6、Kunitsu-Gami: Path of the Goddess，登陆Nintendo Switch 2",
+   "ok": true,
+   "reason": "A4 引文为连续整句，逐字支持两款产品、Nintendo Switch 2、in June 与 released 状态；无答者/因果夸大。"
+  },
+  {
+   "text": "产品数据：Street Fighter 6累计全球销量超600万份；25/12销量1,685千份，累计6,360千份",
+   "ok": false,
+   "reason": "A4 仅为句中片段支持超600万且未覆盖整句；25/12 的 1,685/6,360 与口径依赖本批不存在的 B7，无法逐字核验。"
+  },
+  {
+   "text": "产品数据：Resident Evil Survival Unit于11月面向iOS/Android全球发行，累计下载超300万",
+   "ok": true,
+   "reason": "A5 引文连续覆盖两句，逐字支持产品、iOS/Android、global、November 与 surpassing 3 million；无答者/因果夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "Capcom Fighting Collection 2 与 Onimusha 2 于5月在 Nintendo Switch/PlayStation 4/Xbox One/PC 发售",
+   "quote": "In the Digital Contents business, the Company released Capcom Fighting Collection 2 (for Nintendo Switch,\nPlayStation 4, Xbox One and PC) and Onimusha 2 (for PlayStation 4, Nintendo Switch, Xbox One and PC) in May,"
+  },
+  {
+   "code": "A4",
+   "fact": "Monster Hunter Rise 与 Monster Hunter Rise: Sunbreak 单位销量继续增长，Monster Hunter Wilds 累计销量超过 1,100万份",
+   "quote": "Furthermore, unit sales of Monster Hunter Rise and Monster Hunter Rise: Sunbreak\ncontinued to increase alongside cumulative unit sales of Monster Hunter Wilds, the latest title in the Monster Hunter\nseries (released February 2025), which surpassed 11 million units."
+  },
+  {
+   "code": "A5",
+   "fact": "Devil May Cry 5 Stylish Tribe 于2025年6月发售并售出 11 thousand units；Shin Onimusha 3 于10月开始运营并出货 24 thousand units",
+   "quote": "Devil May Cry 5 Stylish Tribe, released in June 2025, sold 11 thousand units, and Shin Onimusha\n3, which began operating in October, shipped 24 thousand units, contributing to earnings."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：ResidentEvilRequiem定档2026年2月27日；MonsterHunterStories3:TwistedReflection定档3月13日",
+   "reason": "关键日期/产品名依赖本批不存在的 B7 引文；A4 又只支持 2026年2月且引文未覆盖整句，当前表述不应进表。"
+  },
+  {
+   "text": "产品数据：Street Fighter 6累计全球销量超600万份；25/12销量1,685千份，累计6,360千份",
+   "reason": "当前表述把不在本批原文块的 25/12 表格数字与 A4 片段拼接；口径/数字无法逐字核验且 A4 未覆盖整句，不应进表。"
+  }
+ ]
+}

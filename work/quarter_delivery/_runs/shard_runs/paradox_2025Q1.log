@@ -1,0 +1,16 @@
+UNIT paradox 2025Q1 files 2 blocks 26 chars 97592 batches 3
+READ paradox 2025Q1 (0, 8, 7)
+READ paradox 2025Q1 (1, 15, 15)
+READ paradox 2025Q1 (2, 8, 8)
+FACTS paradox 2025Q1 (1, 42, 42)
+FACTS paradox 2025Q1 (0, 51, 51)
+ASSEMBLE paradox 2025Q1 candidates 30 items 6
+AUDIT paradox 2025Q1 (0, 2, 5)
+AUDIT paradox 2025Q1 (1, 1, 4)
+AUDIT paradox 2025Q1 (2, 3, 2)
+VERIFY paradox 2025Q1 pass False errors 3 stats {'blocks': 26, 'batches': 3, 'source_chars': 97898, 'input_tokens': 61970, 'output_tokens': 210490, 'calls': 9, 'candidates': 30, 'facts': 69, 'facts_merged': 69, 'items': 6, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 11, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

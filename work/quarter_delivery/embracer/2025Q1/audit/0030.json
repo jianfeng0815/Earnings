@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：四作入本季收入前五：《Bus Frenzy - Traffic Jam》《Glow Fashion Idol》《Alien Invasion》《Coffee Mania》",
+   "ok": true,
+   "reason": "A12 原文一句逐字给出 top-5、four titles、in the quarter 及四个产品名；两条 basis 按原文换行顺序连续拼接覆盖该整句，无问句/答者或额外因果强度扩展。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A11",
+   "fact": "本季 Bus Frenzy - Traffic Jam 与 Coffee Mania 的 UAC 规模提升，伴随混合休闲业务增长。",
+   "quote": "The hybrid casual business grew with the increased UAC scale of the games Bus Frenzy - Traffic Jam and Coffee Mania."
+  },
+  {
+   "code": "A11",
+   "fact": "Glow Fashion Idol 在本季开始于所有主要市场进行营销，并显示出全年增长潜力。",
+   "quote": "The internally developed casual game, Glow Fashion Idol, started marketing across all major markets in the quarter and shows potential for growth throughout the year."
+  },
+  {
+   "code": "A11",
+   "fact": "Glow Fashion Idol 计划全年继续获得投资和产品改进，以延续增长。",
+   "quote": "Glow Fashion Idol will receive continued investment and product improvements throughout the year to continue its growth."
+  }
+ ],
+ "junk": []
+}

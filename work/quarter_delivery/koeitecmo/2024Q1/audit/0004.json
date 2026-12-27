@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Rise of the Ronin》发售10天后销量开局超过《Nioh》系列，但未达计划。",
+   "ok": false,
+   "reason": "关键数字和状态（10天、截至3月底、未达计划）来自本批未给的[C.7]，无法核验；[C.5]引文只是句首短语，未覆盖整句，C.5只支持2024年3月发售及销量开局超过Nioh/Nioh 2。"
+  },
+  {
+   "text": "战略指引：2024财年将通过新作发行及《Rise of the Ronin》等重复销售争取超计划。",
+   "ok": false,
+   "reason": "完整句是公司层面FY2024计划/战略表态，核心不是具体产品的本季上线、测试、更新或KPI；basis为片段且省略句末的在营手游利润提升，范围/整句覆盖不完整。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.5",
+   "fact": "《Rise of the Ronin》于2024年3月发售，作为公司对新IP、AAA级开放世界游戏的尝试。",
+   "quote": "\"Rise of the Ronin,\" which was released in March 2024, was our foray into\n the challenge of creating a new IP and AAA-class open world game."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：2024财年将通过新作发行及《Rise of the Ronin》等重复销售争取超计划。",
+   "reason": "属于公司层面的战略/经营计划表态，不是本季具名产品事实；且“新作发行”未具名，按规则不应进表。"
+  }
+ ]
+}

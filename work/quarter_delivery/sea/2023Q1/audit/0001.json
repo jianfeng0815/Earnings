@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Arena of Valor上线逾六年后季度活跃用户和流水再创新高，农历新年表现强劲。",
+   "ok": true,
+   "reason": "B.2引文为连续两句完整摘录，逐字含Arena of Valor、Lunar New Year、more than six years、new peak in quarterly active users and bookings，状态与无因果扩展一致。"
+  },
+  {
+   "text": "新品管线：Andong已开启预注册，未来数月将在东南亚发行。",
+   "ok": true,
+   "reason": "B.2引文为连续单句完整摘录；opened pre-registrations、publish across Southeast Asia in the coming months准确支持已开启与未来发行状态。"
+  },
+  {
+   "text": "新品管线：Black Clover Mobile将在全球多个市场发行；去年完成封闭测试，预注册预计上半年开放。",
+   "ok": true,
+   "reason": "B.2引文为连续两句完整摘录；Black Clover Mobile、a number of markets globally、first half of the year、closed beta test held last year及following the conclusion的先后状态均被覆盖，计划/已发生状态一致。"
+  },
+  {
+   "text": "业绩会问答：问Free Fire月活峰值是否稳定、收入何时触底；答Free Fire季度活跃用户环比初升且跨市场普遍。",
+   "ok": true,
+   "reason": "B.3问题正文及Yanjun Wang回答正文均在块内；basis为连续两句完整摘录，支持Free Fire、quarterly active user increase quarter on quarter、broadly across different markets，非只有说话人标题，也未夸大因果或数字。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "Free Fire在本季度及进入四月活跃用户基础开始出现初步复苏迹象。",
+   "quote": "In the quarter and into April, we started to see some initial signs of recovery in the active user base of our largest game, Free Fire."
+  },
+  {
+   "code": "B.2",
+   "fact": "Free Fire四月月活达到过去八个月期间新高。",
+   "quote": "In April, we also observed a positive user trend, with Free Fire achieving a new peak in monthly active users in the last eight-month period."
+  },
+  {
+   "code": "B.3",
+   "fact": "问答中管理层把Free Fire活跃用户回升解释为与近期改善并提升用户体验、留存和召回用户的努力方向一致，称这是过去一段时间的重点，且只是初步结果并会继续观察趋势。",
+   "quote": "In terms of game trends, we are very pleased to see that there's some initial sign of quarterly active user increase quarter on quarter for our game, and in particular for Free Fire, our largest game. And that increase was also broadly across different markets and not specific to any particular single market. This is, as we share on the call, quite in line with our efforts and direction of our focus recently to continue to improve and enhance our user experience to retain and re-attract our users to our game. And this has been our focus and priority in the past period. And we are pleased to see some initial results and will continue to observe the trends going forward."
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,102 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：MapleStory: Idle RPG 11月6日除部分地区/国家外全球上线；THE FINALS中国改编版定于11月18日启动Open Beta。",
+   "ok": true,
+   "reason": "C.1和D.1连续整句分别支持11月6日全球上线及排除部分地区/国家、11月18日Tencent将为中国玩家适配版THE FINALS举办Open Beta；已发生/将发生状态一致。"
+  },
+  {
+   "text": "战略指引：Q4预计获ARC Raiders、MapleStory: Idle RPG、THE FINALS中国服及MABINOGI MOBILE贡献。",
+   "ok": true,
+   "reason": "D.1连续整句为fourth quarter outlook，expect to benefit from contributions及所列产品/中国服逐字对应，预计强度一致。"
+  },
+  {
+   "text": "业绩会问答：问ARC Raiders收入是否转内购；答Q4约售5至5.5 million units，迄今已售4 million units。",
+   "ok": false,
+   "reason": "引文从问句末行截断，未覆盖完整问题句及产品名，且同一答者还回答了收入构成和减速；不满足连续整句覆盖。"
+  },
+  {
+   "text": "业绩会问答：问MapleStory: Idle RPG地区/蚕食/可持续性；答除部分地区/国家外11月6日全球上线，现在及未来无蚕食，韩台北美收入与初期留存佳。",
+   "ok": true,
+   "reason": "C.1答案连续整句支持Junghun Lee答、11月6日上线、地区排除、现在无蚕食及未来不预期蚕食、韩台北美收入与初期留存；范围和答者相符。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "ARC Raiders 于10月30日上线。",
+   "quote": "On today’s call, I’ll begin with some context, including some insights on the highly successful launch of ARC Raiders on October 30."
+  },
+  {
+   "code": "D.1",
+   "fact": "ARC Raiders 本季将在 later this month 推出第五张地图，并有新 ARC machines、新武器/装备、新任务及 Live Operations 等后续更新。",
+   "quote": "Later this month, we will introduce a fifth map, followed by updates that include new ARC machines that require adaptation and tactical planning; new weapons and gadgets; and new quests – all of it supported by world-class Live Operations for matching, balancing, cheat detection and what we call “Quality of Life Features” that constantly improve the experience."
+  },
+  {
+   "code": "C.1",
+   "fact": "ARC Raiders 截至11月9日（上线后10天）峰值同时在线用户数达700,000，留存和并发用户表现强。",
+   "quote": "We were quite surprised at how well ARC Raiders was retaining players, as our retention numbers were very strong after its launch. I also think that was evident by increasing concurrent user numbers. The fact that we had a peak of 700,000 concurrent user numbers as of November 9, 10 days after launch, tells us that players have not only purchased the game, but they are also playing it a lot, and staying inside the game. Those are all good signs."
+  },
+  {
+   "code": "C.1",
+   "fact": "ARC Raiders 当前收入主要来自 package sales，预计随 in-game items 和 DLC 销售改变，整体销售轨迹类似典型买断制游戏。",
+   "quote": "As for the current revenue composition, the majority comes from package sales, but expect it to change as we sell various in-game items and DLCs going forward. Overall, we believe ARC Raiders will follow a sales trajectory similar to typical package titles."
+  },
+  {
+   "code": "C.1",
+   "fact": "Dungeon&Fighter Mobile 首个与 Tencent 共同开发内容于9月24日上线并对玩家留存有正面影响；本季问答还明确正在敲定2026新年更新计划和后续开发路线图，并计划尽快加入 Neople 自制及更多 Tencent 共研内容。",
+   "quote": "Our first co-developed content with Tencent was released on September 24 and had a positive impact on player retention. For both PC and Mobile Dungeon&Fighter, we are now finalizing our 2026 New Year update plans and the subsequent development road map. As for Dungeon&Fighter Mobile, we are planning to add not only Neople-developed content, but also more co-developed content with Tencent as quickly as we can."
+  },
+  {
+   "code": "C.1",
+   "fact": "Dungeon&Fighter Mobile 本季问答说明 KPI 目标为提升用户数和收入，9月下旬首个共研内容后已形成良好开发节奏，2026路线图采用累积多项小更新来维持长期 live service。",
+   "quote": "Regarding KPIs, our goal is to increase user numbers and revenue. Through our co-development initiative, we have placed the highest priority on how much we can improve development speed and efficiency, and we have been closely monitoring this aspect throughout the first half of this year. As we introduced the first co-development content in late September, we believe that a good development pace has been established. Based on decades of experience in live service operations, we believe that achieving a temporary increase in user numbers and revenue through a single major update is not sufficient in terms of the long-term health of the game. With that in mind, we are creating a development roadmap for Dungeon&Fighter Mobile for 2026, taking an approach of accumulating a number of small updates to achieve a sustainable live service in the long term."
+  },
+  {
+   "code": "C.2",
+   "fact": "ARC Raiders 当前销售良好且 immediate future 没有促销计划，后续再视销售情况评估。",
+   "quote": "We will have sales promotions when the time comes. Any company that deals with packaged games, digital or in-store, will have sales promotions. For the time being, ARC Raiders is selling well, and we do not have any sales promotions planned in the immediate future, but we will assess the sales situation and make those decisions along the way."
+  },
+  {
+   "code": "C.2",
+   "fact": "中国 PC 版 Dungeon&Fighter 本季问答说明 Q2/Q3 已有明显复苏，Q4 计划侧重维护用户参与而非销售促销。",
+   "quote": "The China PC version of Dungeon&Fighter showed significant signs of recovery in Q2 and Q3, and we believe it has been progressing steadily. However, we consider the next Q1 as the most important period for revenue, so in Q4 we plan to focus on maintaining user engagement rather than sales promotions. Therefore, while there are no in-game issues, we anticipate a revenue decrease quarter over quarter."
+  },
+  {
+   "code": "D.1",
+   "fact": "MapleStory 系列 2025 年全年收入预计增长40%，创系列22年历史最高；约40%的系列收入来自韩国以外。",
+   "quote": "In total, MapleStory is tracking to grow annual revenue by 40% in 2025 – resulting in the highest annual revenue in the 22-year history of the franchise. And as a clear sign of global progress, approximately 40% of total franchise revenue is coming from outside of MapleStory’s primary market, Korea."
+  },
+  {
+   "code": "D.1",
+   "fact": "PC Dungeon&Fighter Q3 在系列内容更新带动下实现72%同比增长；中国区 Summer 与 National Day 更新带动 Q3 超预期，MAUs/PUs/ARPPU 均同比增长。",
+   "quote": "PC Dungeon&Fighter achieved 72% year-over-year revenue growth, driven by positive player reception to a series of content updates. On the other hand, total franchise revenue declined by 45% year over year due to the mobile launch in 2024. In Korea, Dungeon&Fighter delivered 145% year-over-year revenue growth. In China, Q3 revenue exceeded our expectations and marked double-digit growth year over year, driven by the successful Summer and National Day updates. As for KPIs, MAUs, PUs, and ARPPU were all up year over year."
+  },
+  {
+   "code": "D.1",
+   "fact": "Dungeon&Fighter Mobile Q3 的 level-cap release、新地下城和 raid content 等多项更新带动环比收入增长。",
+   "quote": "For Dungeon&Fighter Mobile, revenue came at the high end of our outlook. Multiple updates including a level-cap release, plus new dungeons and raid content drove quarter-over-quarter revenue growth."
+  },
+  {
+   "code": "D.1",
+   "fact": "MapleStory 系列 Q3 同比增长61%；韩国 MapleStory 在夏季更新带动下 MAUs/PUs/ARPPU 同比上升，收入约为去年同期三倍。",
+   "quote": "The MapleStory franchise sustained its momentum from the previous quarter, with 61% year over year revenue growth in Q3. In Korea, MAUs, PUs, and ARPPU were all up year over year, reflecting strong momentum from the summer updates. As a result, Korea MapleStory increased its revenue approximately three times year over year."
+  },
+  {
+   "code": "D.1",
+   "fact": "MapleStory Worlds Q3/本季实现超过8倍的同比增长。",
+   "quote": "MapleStory Worlds delivered a year-over-year growth of over 8x."
+  },
+  {
+   "code": "D.1",
+   "fact": "FC ONLINE Q3 收入同比增长并超预期，受成功的 TOTS (Team of the Season) 更新带动。",
+   "quote": "FC ONLINE revenue increased year over year in Q3, exceeding our expectations, driven by the successful TOTS (Team of the Season) update."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问ARC Raiders收入是否转内购；答Q4约售5至5.5 million units，迄今已售4 million units。",
+   "reason": "引文从问句末行截断，未覆盖完整问答与产品名，且答复还包含收入构成/减速说明；按整句覆盖要求不应保留该表述。"
+  }
+ ]
+}

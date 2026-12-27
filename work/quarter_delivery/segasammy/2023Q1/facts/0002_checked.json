@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "501,566",
+   "factor": 1,
+   "src": "A21",
+   "row": "Segment assets",
+   "col": "Amount in consolidated financial statements",
+   "quote": " Segment assets                  221,756         73,372         31,474      326,603      174,963             501,566",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 21
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "435,492",
+   "factor": 1,
+   "src": "A20",
+   "row": "Segment assets",
+   "col": "Amount in consolidated financial statements",
+   "quote": " Segment assets                  191,320         56,738         31,701      279,760      155,732             435,492",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 20
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "331,347",
+   "factor": 1,
+   "src": "A22",
+   "row": "Total of net assets in the consolidated balance sheets (Millions of yen)",
+   "col": "Current year (As of March 31, 2023)",
+   "quote": "292,637                            331,347",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 22
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "292,637",
+   "factor": 1,
+   "src": "A22",
+   "row": "Total of net assets in the consolidated balance sheets (Millions of yen)",
+   "col": "Prior year (As of March 31, 2022)",
+   "quote": "292,637                            331,347",
+   "file": "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 22
+  }
+ ]
+}

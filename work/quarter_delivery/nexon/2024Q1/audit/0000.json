@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Dungeon&Fighter Mobile 中国由Tencent发行，定档5月21日上线；The First Descendant计划今夏上线",
+   "ok": false,
+   "reason": "第二条引文截断 A2 整句（遗漏 and now ranked #7 on Steam’s wishlist），不覆盖整句；引文不完整，按不确定判 false。"
+  },
+  {
+   "text": "新品管线：HIT : The World 的 HIT2 日本服务4月17日上线；MapleStory Worlds韩国正式服务4月25日启动。",
+   "ok": true,
+   "reason": "两条引文均为 A2 连续完整摘录，逐字支持 HIT : The World/HIT2、MapleStory Worlds、Japan/Korea、April 17/25 及 launched/started 发生状态。"
+  },
+  {
+   "text": "产品数据：MapleStory PC韩国以外同比增33%且各地区季度收入创纪录；MapleStory M全球同比增65%。",
+   "ok": true,
+   "reason": "B3 引文为连续 PPT bullet，覆盖对应完整条目；33% Y/Y、65% Y/Y、outside Korea、worldwide、all regions 与增长/创纪录状态一致，无额外因果。"
+  },
+  {
+   "text": "产品数据：Blue Archive三周年更新成功带动超预期；THE FINALS 3月Season 2令玩家指标短暂提升，但留存和收入低于预期。",
+   "ok": false,
+   "reason": "A2 引文支持 THE FINALS 部分，但本批原文块未给出 B9，无法核验 Blue Archive 部分的逐字支持与整句覆盖；整条按不确定判 false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "MapleStory 韩国：1月至4月间 Net Promoter Score 提升14点；以限制变现、改善玩家参与度的策略产生了正面影响。",
+   "quote": "Also in Korea, MapleStory fell slightly below our forecast, however our strategy of throttling\n    monetization in favor of improving player engagement had a positive impact. Maplestory’s Net\n   Promoter Score6 improved by 14 points between January and April."
+  },
+  {
+   "code": "A2",
+   "fact": "Dungeon&Fighter 中国：Q2及以后持续内容更新预计进一步改善游戏内经济；公司继续修复游戏内经济平衡以恢复收入动能和活跃玩家数。",
+   "quote": "Also in China, Dungeon&Fighter revenue was at the high end of our outlook. Nexon continues\n    to work on restoring the balance of the in-game economy to recover revenue momentum and\n    the number of active players. Ongoing content updates in Q2 and onward are expected to\n    further improve the in-game economy."
+  },
+  {
+   "code": "A2",
+   "fact": "MABINOGI MOBILE：PC MMORPG 的移动版计划在未来几个季度上线。",
+   "quote": "–   MABINOGI MOBILE: A mobile version of the highly successful PC MMORPG is scheduled\n         to launch in the coming quarters."
+  },
+  {
+   "code": "B2",
+   "fact": "Dungeon&Fighter Mobile 中国 5月21日上线前已有 recent beta test 成功。",
+   "quote": "-   Successful recent beta test and the strong marketing campaign by Tencent       Launch Dungeon&Fighter Mobile                                                          give us growing confidence 2         in China on May 21"
+  },
+  {
+   "code": "B3",
+   "fact": "MapleStory 跨地区、平台与形式的团队被重组为一个组，以提升一致性、资源共享和创意协同。",
+   "quote": "•   Re-organized teams of MapleStory across regions, platforms,\n\n    and formats as one group for greater alignment, resource\n\n     sharing and creative synergy"
+  },
+  {
+   "code": "B3",
+   "fact": "MapleStory Worlds 作为内容创作和游玩平台，人气与收入快速增长。",
+   "quote": "•  MapleStory Worlds, a content creation and play platform,\n\n           rapidly grew in popularity and revenue"
+  },
+  {
+   "code": "B7.1",
+   "fact": "FC ONLINE 韩国 Q1：successful updates and sales promotions 带动超预期表现。",
+   "quote": "‐  FC ONLINE1: Exceeded outlook driven by successful updates and sales promotions."
+  }
+ ],
+ "junk": []
+}

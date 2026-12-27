@@ -1,0 +1,148 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "8,875",
+   "factor": 1,
+   "src": "A58",
+   "row": "Net sales",
+   "col": "Jan-Mar 2024",
+   "quote": "Net sales                                                                                              8,875       9,356           -5%",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 58
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "9,356",
+   "factor": 1,
+   "src": "A58",
+   "row": "Net sales",
+   "col": "Jan-Mar 2023",
+   "quote": "Net sales                                                                                              8,875       9,356           -5%",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 58
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-20,378",
+   "factor": 1,
+   "src": "A57",
+   "row": "EBIT",
+   "col": "Jan-Mar 2024",
+   "quote": "EBIT                                                                                       -20,378         -95       -20,519         194",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-95",
+   "factor": 1,
+   "src": "A57",
+   "row": "EBIT",
+   "col": "Jan-Mar 2023",
+   "quote": "EBIT                                                                                       -20,378         -95       -20,519         194",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-14,578",
+   "factor": -1,
+   "src": "A57",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2024",
+   "quote": "Depreciation, amortization and impairment                                                              -14,578        -2,122        -21,738        -6,523",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-2,122",
+   "factor": -1,
+   "src": "A57",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2023",
+   "quote": "Depreciation, amortization and impairment                                                              -14,578        -2,122        -21,738        -6,523",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "2,488",
+   "factor": 1,
+   "src": "A57",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2024",
+   "quote": "Adjusted EBITDA                                                                         2,488        1,938        11,377       9,866",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "1,938",
+   "factor": 1,
+   "src": "A57",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2023",
+   "quote": "Adjusted EBITDA                                                                         2,488        1,938        11,377       9,866",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "1,426",
+   "factor": 1,
+   "src": "A57",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2024",
+   "quote": "Adjusted EBIT                                                                                  1,426        915        7,063       6,366",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "915",
+   "factor": 1,
+   "src": "A57",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2023",
+   "quote": "Adjusted EBIT                                                                                  1,426        915        7,063       6,366",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 57
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "488",
+   "factor": 1,
+   "src": "A58",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2024",
+   "quote": "Free cash flow after working capital                                                    488          -32        1,456          -39",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 58
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-32",
+   "factor": 1,
+   "src": "A58",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2023",
+   "quote": "Free cash flow after working capital                                                    488          -32        1,456          -39",
+   "file": "2024Q1_earnings_Embracer_and_Full_Year_24.txt",
+   "page": 58
+  }
+ ]
+}

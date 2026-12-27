@@ -1,0 +1,164 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "8,875",
+   "factor": 1,
+   "src": "A41",
+   "row": "Revenue from external customers",
+   "col": "Group total",
+   "quote": "Revenue from external customers           3,126        1,366          3,117           1,265       8,875           –          –        8,875"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "9,356",
+   "factor": 1,
+   "src": "A41",
+   "row": "Revenue from external customers",
+   "col": "Group total",
+   "quote": "Revenue from external customers          3,478          1,317       3,074            1,487        9,356           –          –        9,356"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "1,426",
+   "factor": 1,
+   "src": "A41",
+   "row": "Adjusted EBIT",
+   "col": "Group total",
+   "quote": "Adjusted EBIT                          514        514       380           48       1,456           –          -30        1,426"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "915",
+   "factor": 1,
+   "src": "A41",
+   "row": "Adjusted EBIT",
+   "col": "Group total",
+   "quote": "Adjusted EBIT                        338       324       250           66        978           –          -63         915"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-20,378",
+   "factor": 1,
+   "src": "A41",
+   "row": "EBIT",
+   "col": "Group total",
+   "quote": "EBIT                                  -6,004       256       -7,034             -713     -13,494           0       -6,884      -20,378"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-95",
+   "factor": 1,
+   "src": "A41",
+   "row": "EBIT",
+   "col": "Group total",
+   "quote": "EBIT                               370         -140         -43           -203            -15           –          -80          -95"
+  },
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "1,509",
+   "factor": 1,
+   "src": "A41",
+   "row": "Net financial items",
+   "col": "Group total",
+   "quote": "Net financial items                                                                                                                            1,509"
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "753",
+   "factor": 1,
+   "src": "A41",
+   "row": "Net financial items",
+   "col": "Group total",
+   "quote": "Net financial items                                                                                                                           753"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-18,869",
+   "factor": 1,
+   "src": "A41",
+   "row": "Profit/loss before tax",
+   "col": "Group total",
+   "quote": "Profit/loss before tax                                                                                                                   -18,869"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "658",
+   "factor": 1,
+   "src": "A41",
+   "row": "Profit/loss before tax",
+   "col": "Group total",
+   "quote": "Profit/loss before tax                                                                                                                 658"
+  },
+  {
+   "m": "pcc_new",
+   "period": "current",
+   "raw": "692",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2024",
+   "col": "New releases",
+   "quote": "Jan-Mar 2024                                                            692               1,648             787           3,126"
+  },
+  {
+   "m": "pcc_new",
+   "period": "prior",
+   "raw": "544",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2023",
+   "col": "New releases",
+   "quote": "Jan-Mar 2023                                                              544               1,693                1,241          3,478"
+  },
+  {
+   "m": "pcc_catalog",
+   "period": "current",
+   "raw": "1,648",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2024",
+   "col": "Back catalog",
+   "quote": "Jan-Mar 2024                                                            692               1,648             787           3,126"
+  },
+  {
+   "m": "pcc_catalog",
+   "period": "prior",
+   "raw": "1,693",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2023",
+   "col": "Back catalog",
+   "quote": "Jan-Mar 2023                                                              544               1,693                1,241          3,478"
+  },
+  {
+   "m": "pcc_other",
+   "period": "current",
+   "raw": "787",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2024",
+   "col": "Other",
+   "quote": "Jan-Mar 2024                                                            692               1,648             787           3,126"
+  },
+  {
+   "m": "pcc_other",
+   "period": "prior",
+   "raw": "1,241",
+   "factor": 1,
+   "src": "A44",
+   "row": "Jan-Mar 2023",
+   "col": "Other",
+   "quote": "Jan-Mar 2023                                                              544               1,693                1,241          3,478"
+  }
+ ]
+}

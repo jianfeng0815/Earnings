@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Seven Knights Re:Birth》9月18日全球上线；《Vampir》8月26日发布",
+   "ok": false,
+   "reason": "两条 basis 均为句内连续片段但不覆盖完整句：分别漏掉 and has shown strong performance. 与 released on August 26th 后的完整谓语/表现；产品名、日期和已发生状态基本可对应。"
+  },
+  {
+   "text": "新品管线：《Solo Leveling:ARISE OVERDRIVE》定档11/25，计划4Q25上线",
+   "ok": false,
+   "reason": "A8 引文以 and 结尾，未覆盖同句后半 6 new titles ... will be released in 1H26；11/25 与 4Q25 的 set to launch 状态可对应，但引文非整句。"
+  },
+  {
+   "text": "产品数据：《Seven Knights Re:BIRTH》收入占比12%，为主要收入游戏",
+   "ok": false,
+   "reason": "引文止于逗号，未覆盖完整 bullet/句；虽有 Top revenue generators 和 Seven Knights Re:BIRTH 12% 片段，收入占比/主要收入游戏需更完整上下文。"
+  },
+  {
+   "text": "产品数据：《VAMPIR》收入占比9%，为主要收入游戏",
+   "ok": false,
+   "reason": "引文只有 VAMPIR 9%,，缺收入占比或 Top revenue generators 上下文，也不覆盖完整句/bullet。"
+  },
+  {
+   "text": "产品数据：《MARVEL Contest of Champions》《Jackpot World》《Lotsa Slots》《Cash Frenzy》收入占比均7%",
+   "ok": false,
+   "reason": "两段仍为版面/句内片段，未覆盖完整 bullet/句；收入占比与均7%的逐字语境（revenue contribution、each accounting for 7%）不在引文中。"
+  },
+  {
+   "text": "战略指引：《Seven Knights Re:Birth》计划以定期更新获取新增动能",
+   "ok": false,
+   "reason": "两条引文不连续，第一条只是从句片段；We plan... 句本身未点名产品，把计划对象绑定为 Seven Knights Re:Birth 是跨句推断，未逐字覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "《RF Online Next》3Q末主要游戏收入贡献为5%，是未进表的产品 KPI。",
+   "quote": "As of the end of Q3, revenue contribution by major titles was as follows: Seven Knights Re:Birth 12%, Vampir 9%, Marvel Contest of Champions, Jackpot World, Lotsa Slots, Cash Frenzy, each accounting for 7%, and RF Online Next 5%, continue to drive diversification of the game portfolio."
+  },
+  {
+   "code": "A8",
+   "fact": "1H26将发布6款新作，明确包括《The Seven Deadly Sins: Origin》《SOL: enchant》《MONGIL: STAR DIVE》等。",
+   "quote": "6 new titles (The Seven Deadly Sins: Origin, SOL: enchant, MONGIL: STAR DIVE, etc.) will be released in 1H26"
+  },
+  {
+   "code": "A8",
+   "fact": "G-Star 2025将展示5款游戏，明确包括《Solo Leveling: KARMA》《EVILBANE》等。",
+   "quote": "At G-Star 2025, 5 games (Solo Leveling: KARMA, EVILBANE, etc.) will be presented"
+  }
+ ],
+ "junk": []
+}

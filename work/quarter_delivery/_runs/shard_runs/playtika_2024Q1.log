@@ -1,0 +1,27 @@
+UNIT playtika 2024Q1 files 2 blocks 23 chars 136113 batches 5
+READ playtika 2024Q1 (2, 0, 0)
+READ playtika 2024Q1 (3, 0, 0)
+READ playtika 2024Q1 (1, 0, 0)
+READ playtika 2024Q1 (4, 14, 13)
+READ playtika 2024Q1 (0, 5, 0)
+FACTS playtika 2024Q1 (2, 6, 6)
+FACTS playtika 2024Q1 (1, 11, 11)
+FACTS playtika 2024Q1 (0, 28, 28)
+FACTS playtika 2024Q1 (3, 38, 38)
+ASSEMBLE playtika 2024Q1 candidates 13 items 8
+AUDIT playtika 2024Q1 (0, 0, 0)
+AUDIT playtika 2024Q1 (2, 0, 0)
+AUDIT playtika 2024Q1 (1, 0, 0)
+AUDIT playtika 2024Q1 (3, 0, 0)
+AUDIT playtika 2024Q1 (4, 8, 5)
+VERIFY playtika 2024Q1 pass False errors 8 stats {'blocks': 23, 'batches': 5, 'source_chars': 136269, 'input_tokens': 109085, 'output_tokens': 198875, 'calls': 15, 'candidates': 13, 'facts': 52, 'facts_merged': 52, 'items': 8, 'items_rejected_by_published_rules': 6, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 12}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: no game-business anchor
+  ERR 要点#4: no game-business anchor
+  ERR 要点#5: no game-business anchor
+  ERR 要点#8: no game-business anchor
+
+=== STDERR ===

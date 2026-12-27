@@ -1,0 +1,51 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：截至Q4末，Seven Knights Re:Birth、Marvel Contest of Champions收入贡献分别为15%、11%。",
+      "ok": true,
+      "reason": "B.1连续整句含As of the end of Q4及两款15%、11%，时点、产品名、数字与范围一致。"
+    },
+    {
+      "text": "产品数据：截至Q4末，[Vampire]与Jackpot World收入贡献各7%，Lotsa Slots与Cash Frenzy各6%。",
+      "ok": true,
+      "reason": "同一B.1整句逐字含[Vampire] and Jackpot World each at 7%、Lotsa Slots and Cash Frenzy each accounting for 6%，时点一致。"
+    },
+    {
+      "text": "新品管线：《Stone Age: Idle Adventure》与《The Seven Deadly Sins: Origin》计划2026年第一季度上线，为8款新作开端。",
+      "ok": false,
+      "reason": "B.1只支持两作Q1 2026计划上线；“为8款新作开端”依赖A9碎片，非本批连续整句且StoneAge/Stone Age拼写不一，不能逐字覆盖全要点。"
+    },
+    {
+      "text": "新品管线：Soul Enchant与MONGIL: STAR DIVE定于第二季度发行，下半年再推四款新作。",
+      "ok": true,
+      "reason": "B.1连续整句逐字支持两作second quarter scheduled release及下半年four additional new titles，计划状态一致。"
+    },
+    {
+      "text": "战略指引：现有游戏将依次推进区域扩张，[Vampire]为其中之一。",
+      "ok": true,
+      "reason": "B.1连续整句含plans...while sequentially rolling out regional expansions for existing titles, including [Vampire]，范围、计划状态与具名对象一致。"
+    },
+    {
+      "text": "业绩会问答：问2026 top line预期；CFO答《The Seven Deadly Sins: Origin》《MONGIL: STAR DIVE》两款重磅新作料推动同比增长。",
+      "ok": false,
+      "reason": "分析师问题并非问2026 top line预期；basis只覆盖CFO答复一句，不含提问，且推动因果需未引用的下一句driven by，问答与因果强度不逐字成立。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "Q4海外收入占比环比提升9个百分点，原文称反映包括Seven Knights Re:Birth在内的现有游戏全球区域扩张。",
+      "quote": "In Q4, overseas revenue as a share of total revenue increased by nine percentage points quarter on quarter, reflecting the global regional expansion of existing titles, including Seven Knights Re:Birth."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《Stone Age: Idle Adventure》与《The Seven Deadly Sins: Origin》计划2026年第一季度上线，为8款新作开端。",
+      "reason": "整条混入A9碎片拼出的8款新作开端，不是本批连续整句，且产品名拼写不一；按逐字和整句覆盖要求应删除或重做。"
+    },
+    {
+      "text": "业绩会问答：问2026 top line预期；CFO答《The Seven Deadly Sins: Origin》《MONGIL: STAR DIVE》两款重磅新作料推动同比增长。",
+      "reason": "题述问法与原文问答不符，basis未覆盖分析师问题；推动因果来自未引用下一句，属于问答/因果强度不一致，不应以该表述进表。"
+    }
+  ]
+}

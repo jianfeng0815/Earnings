@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：EVE Frontier持续Founder Access Test，12月第四次测试进入新阶段；今年继续测试，更充分准备blockchain platform",
+   "ok": false,
+   "reason": "给出的C.2连续引文只支持今年继续测试和准备blockchain platform；Founder Access Test、12月第四次测试新阶段未由本批连续完整引文逐字支持，整条要点不完整，按不确定判false。"
+  },
+  {
+   "text": "业绩会问答：问上线后路线图；答Crimson Desert上线后接连展示DokeV、PLAN 8，按需扩展DLC和multi-play",
+   "ok": true,
+   "reason": "C.2中相关问法、答者标题和回答正文引文均可核验；完整回答句逐字支持Crimson Desert、DokeV、PLAN 8、DLC、multi-play及going to/according to market needs的计划与条件强度。"
+  },
+  {
+   "text": "业绩会问答：问新作/DLC及2027/2028计划；答Crimson Desert上线后DokeV约需两年准备，今年内详细沟通",
+   "ok": false,
+   "reason": "C.3首条只是跨页句后半，未覆盖整句且未直接写出DokeV；basis未覆盖问句、2027/2028和答者，把about two years明确归给DokeV需依赖上下文推断。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "EVE 计划 2026 年以两个新 expansion packs 持续扩展游戏。",
+   "quote": "For EVE, we plan to continuously expand our game with two new expansion packs in 2026."
+  },
+  {
+   "code": "C.2",
+   "fact": "Crimson Desert 预计下月上线；1月的 Gone Gold announcement 已标志即将发行。",
+   "quote": "For Crimson Desert, with our upcoming launching next month, we plan to ramp up marketing efforts. Starting with the Gone Gold announcement in January that signaled imminent release"
+  },
+  {
+   "code": "C.2",
+   "fact": "Crimson Desert 当前处于上线前最终打磨和质量升级阶段。",
+   "quote": "Currently, for Crimson Desert, with our upcoming launch, we are in the final stages of polishing and quality upgrade level."
+  },
+  {
+   "code": "C.2",
+   "fact": "DokeV基于BlackSpace Engine快速积累资产；Crimson Desert上线后将向DokeV团队分配更多开发资源并加速进度。",
+   "quote": "DokeV is also quickly accumulating assets based on BlackSpace Engine. After launching Crimson Desert, we will allocate more development resources to the DokeV team and accelerate the progress."
+  },
+  {
+   "code": "C.2",
+   "fact": "BlackSpace Engine 已达到稳定阶段，下一款 DokeV 可专注游戏本身开发，公司预计不同项目开发时间将大幅缩短。",
+   "quote": "For Crimson Desert, because we had to develop the BlackSpace Engine in parallel, it took more time than we had expected. However, since we have reached the stabilization stage of the BlackSpace Engine, we now have an environment where from the next title, DokeV, we can concentrate our efforts on just developing the game alone. Accordingly, we believe that we will have a great reduction in the development time of different projects."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：EVE Frontier持续Founder Access Test，12月第四次测试进入新阶段；今年继续测试，更充分准备blockchain platform",
+   "reason": "该要点包含C.2引文之外的Founder Access Test/12月第四次测试新阶段等断言；给出的C.2连续引文只覆盖后半，整条作为本批要点应删除或重写。"
+  },
+  {
+   "text": "业绩会问答：问新作/DLC及2027/2028计划；答Crimson Desert上线后DokeV约需两年准备，今年内详细沟通",
+   "reason": "该要点给出的C.3首条不是整句，未直接写DokeV，且basis未覆盖问句、2027/2028和答者；按整条原文不应进表，需重写。"
+  }
+ ]
+}

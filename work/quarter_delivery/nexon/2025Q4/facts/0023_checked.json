@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "123.6",
+   "factor": 1000,
+   "src": "B5",
+   "row": "revenue",
+   "col": "Q4",
+   "quote": "Raiders contributed to revenue of ¥123.6 billion, representing year-over-year growth",
+   "file": "2025Q4_earnings_Nexon_Letter.txt",
+   "page": 5
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "7.2",
+   "factor": 1000,
+   "src": "B5",
+   "row": "operating income",
+   "col": "Q4",
+   "quote": "of 55%, and operating income of ¥7.2 billion.",
+   "file": "2025Q4_earnings_Nexon_Letter.txt",
+   "page": 5
+  },
+  {
+   "m": "maple_franchise_yoy",
+   "period": "current",
+   "raw": "54%",
+   "factor": 1,
+   "src": "B7",
+   "row": "The MapleStory franchise",
+   "col": "Q4",
+   "quote": "The MapleStory franchise grew a remarkable 54% year over year in Q4, and achieved",
+   "file": "2025Q4_earnings_Nexon_Letter.txt",
+   "page": 7
+  }
+ ]
+}

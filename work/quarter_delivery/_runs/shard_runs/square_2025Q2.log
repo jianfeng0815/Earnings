@@ -1,0 +1,18 @@
+UNIT square 2025Q2 files 3 blocks 29 chars 118979 batches 4
+READ square 2025Q2 (0, 1, 1)
+READ square 2025Q2 (1, 7, 7)
+READ square 2025Q2 (3, 3, 3)
+READ square 2025Q2 (2, 11, 11)
+FACTS square 2025Q2 (2, 9, 9)
+FACTS square 2025Q2 (1, 9, 9)
+FACTS square 2025Q2 (3, 0, 0)
+FACTS square 2025Q2 (0, 42, 42)
+ASSEMBLE square 2025Q2 candidates 22 items 6
+AUDIT square 2025Q2 (0, 0, 0)
+AUDIT square 2025Q2 (2, 2, 3)
+AUDIT square 2025Q2 (3, 2, 1)
+AUDIT square 2025Q2 (1, 2, 3)
+VERIFY square 2025Q2 pass False errors 1 stats {'blocks': 29, 'batches': 4, 'source_chars': 119488, 'input_tokens': 81848, 'output_tokens': 245209, 'calls': 13, 'candidates': 22, 'facts': 47, 'facts_merged': 47, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+  ERR 复核发现未进表的重点: 本季问答说明，多数重点游戏现已提供站外支付选项，付费用户选择站外支付的比例接近最初预期；公司不披露具体数字，并称已在一定 (B8)
+
+=== STDERR ===

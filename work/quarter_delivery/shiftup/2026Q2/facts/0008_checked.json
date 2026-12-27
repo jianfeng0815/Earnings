@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "24,995,298",
+   "factor": 0.001,
+   "src": "A116",
+   "row": "영업비용",
+   "col": "3개월",
+   "quote": "영업비용                                       24,995,298                   50,798,780",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 116
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "44,167,231",
+   "factor": 0.001,
+   "src": "A117",
+   "row": "영업비용",
+   "col": "3개월",
+   "quote": "영업비용                                       44,167,231                   60,150,494",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 117
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "28,706,639",
+   "factor": 0.001,
+   "src": "A117",
+   "row": "금융수익",
+   "col": "3개월",
+   "quote": "금융수익                                              28,706,639           51,578,666",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 117
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "8,877,627",
+   "factor": 0.001,
+   "src": "A118",
+   "row": "금융수익",
+   "col": "3개월",
+   "quote": "금융수익                                               8,877,627           16,985,189",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 118
+  },
+  {
+   "m": "oth_inc",
+   "period": "current",
+   "raw": "6,131,682",
+   "factor": 0.001,
+   "src": "A118",
+   "row": "기타수익",
+   "col": "3개월",
+   "quote": "기타수익                                               6,131,682           19,579,162",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 118
+  }
+ ]
+}

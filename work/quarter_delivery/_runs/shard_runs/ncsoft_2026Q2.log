@@ -1,0 +1,13 @@
+UNIT ncsoft 2026Q2 files 2 blocks 15 chars 50978 batches 2
+READ ncsoft 2026Q2 (0, 7, 7)
+READ ncsoft 2026Q2 (1, 32, 32)
+FACTS ncsoft 2026Q2 (0, 27, 27)
+ASSEMBLE ncsoft 2026Q2 candidates 39 items 8
+AUDIT ncsoft 2026Q2 (0, 3, 1)
+AUDIT ncsoft 2026Q2 (1, 6, 9)
+VERIFY ncsoft 2026Q2 pass False errors 3 stats {'blocks': 15, 'batches': 2, 'source_chars': 51150, 'input_tokens': 33810, 'output_tokens': 173401, 'calls': 6, 'candidates': 39, 'facts': 27, 'facts_merged': 27, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: Guild Wars 3公布后Guild Wars 2 MAU和收入达到近三年峰值；Guild Wars 3发布时Gui (B.3)
+
+=== STDERR ===

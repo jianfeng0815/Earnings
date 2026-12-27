@@ -1,0 +1,67 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Cyberpunk 2077累计销量超过3000万份。",
+      "ok": true,
+      "reason": "C.1完整句逐字支持Cyberpunk 2077和over 30 million copies sold，引文为连续整句。"
+    },
+    {
+      "text": "产品数据：Phantom Liberty本月突破800万份，距发售仅一年多。",
+      "ok": false,
+      "reason": "首条引文是完整句，但「Achieving this result just over a year after the release」只是下一句开头，未覆盖整句；按引文完整性要求判false。"
+    },
+    {
+      "text": "新品管线：10月30日宣布Cyberpunk 2077: Ultimate Edition将明年初上线Apple Silicon Mac。",
+      "ok": false,
+      "reason": "C.1只支持Recently announced、early next year和Macs with Apple Silicon，不支持10月30日；A69引文不在本批且断词、未覆盖整句。"
+    },
+    {
+      "text": "新品管线：Project Polaris数周前完成pre-production，接下来进入production phase。",
+      "ok": false,
+      "reason": "内容大体吻合，但首条引文从several weeks ago起截掉句首Moving on to The Witcher franchise -，不是原文整句；不确定一律false。"
+    },
+    {
+      "text": "业绩会问答：问Polaris进入full production后是否增员；KG答400+ developers参与且400+为目标人数。",
+      "ok": false,
+      "reason": "回答引文为长句片段且未含KG说话人，未覆盖完整回答句；原文还说we believe，要点把400+为目标人数表述得更确定。"
+    },
+    {
+      "text": "业绩会问答：问Sirius增员及峰值人数；KG答近期已批新角色，计划明年年底现有人数翻倍。",
+      "ok": true,
+      "reason": "C.3连续完整摘录覆盖Q12问题和KG完整回答；产品名、just recently greenlit、double、by the end of the next year、答者与计划状态均逐字支持。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "Cyberpunk 2077: Ultimate Edition的Mac原生版将覆盖M4芯片的新iMac、Mac mini和MacBook Pro，并针对Apple Silicon与Metal优化，首次把Night City和Dogtown带给Mac玩家。",
+      "quote": "Recently we announced that, early next year, Cyberpunk 2077: Ultimate Edition would\nbe arriving natively on Macs with Apple Silicon. This includes the new iMac, Mac mini, and MacBook\nPro, powered by the M4 family of chips. The game is optimized to take full advantage of Apple Silicon\nand Metal to bring the immersive world of Night City — and the deadly district of Dogtown — to Mac\ngamers for the very first time."
+    },
+    {
+      "code": "C.1",
+      "fact": "Project Polaris开发团队由7月底410人变为10月底400人，原文称反映完成pre-production后按production phase需要调整团队配置的自然过渡。",
+      "quote": "As for our current allocation of development teams, the differences in team sizes versus the end of\nJuly were very slight, with our main focus remaining Project Polaris.\n\nThe change from 410 developers at the end of July to 400 developers at the end of October reflects\nnatural transition, as we completed the pre-production phase and adjusted the team setup to meet\nthe current needs of the production phase."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答：KG称Orion团队目前略超1/3在Boston hub，其余2/3在加拿大和波兰。",
+      "quote": "Q4: Could you tell us what part of the team working on Orion is from the USA?\n\nKG: Currently just over 1/3 of the team works from our Boston hub, while the\nremaining 2/3 are based in Canada and Poland."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答：KG称Orion当前团队规模符合需求，除在波兰和美国常规寻才外没有扩招问题，并计划到明年年底把团队规模翻倍。",
+      "quote": "Q7: Why are you having so much trouble scaling up Orion? Lack of candidates; mismatch of wages,\nexpectations and budget…?\n\nKG: Here I can state that we do not have any issues here – apart from regular scouting for talent, as\nnormal, in Poland and in the US. The current team size is aligned with our needs and we plan to further\nexpand the team next year. We are actually going to double the size of the team by the end of the\nnext year."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答：MN称The Witcher 1 remake暂无官方声明，但工作仍在推进，The Fool’s Theory继续该remake工作。",
+      "quote": "Q17: Can you please the development status of The Witcher 1 remake?\n\nMN: We don’t have any official statements to be made – work is progressing, The Fool’s Theory is\ncontinuing their work on the remake, and obviously once we have anything to share in that regard,\nwe will."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：10月30日宣布Cyberpunk 2077: Ultimate Edition将明年初上线Apple Silicon Mac。",
+      "reason": "本批C.1不支持10月30日，A69引文不在本批且断词、未覆盖整句，按规则应删除或改为不含该日期的表述。"
+    }
+  ]
+}

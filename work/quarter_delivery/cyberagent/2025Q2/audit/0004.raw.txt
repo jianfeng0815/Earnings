@@ -1,0 +1,45 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：问新游表现：Gundam game4月16日发布后稳定；Shadowverse6月17日发布仅两周、接近第三季度末。",
+      "ok": false,
+      "reason": "D 是 Susumu Fujita 的 presentation，无 Q&A 提问或答者；且多条 basis 只是连续句片段，未覆盖整句，不支持「业绩会问答：问新游表现」。"
+    },
+    {
+      "text": "业绩会问答：问英文版海外销售：Uma Musume英文版6月26日发布，销售均在海外。",
+      "ok": false,
+      "reason": "两条 D 引文虽为整句且内容基本可核验，但 D 无业绩会问答或「问英文版海外销售」的答者回答正文，相关句子出自 CEO presentation。"
+    },
+    {
+      "text": "分析：英文版表现好带动近期强劲趋势，销售均在海外产生。",
+      "ok": false,
+      "reason": "[B35] 引文不在本批原文块，off to a good start 无法核验；且「销售均」不是 D 句对 sales 的逐字表述，按不确定判 false。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "D",
+      "fact": "公司称截至第三季度 FY2025 已发布 6 款游戏，并计划在 144 个国家发布 Hello Kitty game；该计划是本季新更新信息。",
+      "quote": "Up until the third quarter, we've released six games in FY 2025, and we plan to release Hello Kitty game in 144 countries around the world. That's a new update, new information that I would like to share at this time."
+    },
+    {
+      "code": "D",
+      "fact": "Uma Musume 英文版被明确称为继 Gundam 与 Shadowverse 之后的第三款 huge hit，属于本季对具名产品表现的明确排序/产品 KPI。",
+      "quote": "With respect to Uma Musume , on June 26th, we released an English version. This is the third huge hit next to Gundam and Shadowverse."
+    }
+  ],
+  "junk": [
+    {
+      "text": "业绩会问答：问新游表现：Gundam game4月16日发布后稳定；Shadowverse6月17日发布仅两周、接近第三季度末。",
+      "reason": "把 CEO presentation 正文包装成业绩会问答，原文没有对应 Q&A 问题或答者；多处引文也未覆盖完整句。"
+    },
+    {
+      "text": "业绩会问答：问英文版海外销售：Uma Musume英文版6月26日发布，销售均在海外。",
+      "reason": "D 没有问答环节或「问英文版海外销售」的回答正文，该要点不应作为业绩会问答进表。"
+    },
+    {
+      "text": "分析：英文版表现好带动近期强劲趋势，销售均在海外产生。",
+      "reason": "依据含本批不存在的 [B35] 引文与无法核验的 off to a good start，且把 all generated 改写成销售均产生，依据不闭合。"
+    }
+  ]
+}

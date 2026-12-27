@@ -1,0 +1,19 @@
+UNIT sea 2024Q4 files 3 blocks 133 chars 914631 batches 31
+VERIFY sea 2024Q4 pass False errors 23 stats {'blocks': 133, 'batches': 31, 'source_chars': 915412, 'input_tokens': 675615, 'output_tokens': 428088, 'calls': 92, 'candidates': 21, 'facts': 67, 'facts_merged': 67, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 77}
+  ERR 覆盖: 第 29 批缺 facts 答案
+  ERR 覆盖: 第 29 批数字答案未做引文核对
+  ERR 覆盖: 第 30 批缺 facts 答案
+  ERR 覆盖: 第 30 批数字答案未做引文核对
+  ERR raw 不在引文里: cor (2,744,976)
+  ERR raw 不在引文里: cor (2,091,841)
+  ERR raw 不在引文里: sm (1,049,726)
+  ERR raw 不在引文里: sm (967,433)
+  ERR raw 不在引文里: ga (366,259)
+  ERR raw 不在引文里: ga (232,603)
+  ERR raw 不在引文里: pcl (235,764)
+  ERR raw 不在引文里: pcl (159,988)
+  ERR raw 不在引文里: rd (301,216)
+  ERR raw 不在引文里: rd (279,806)
+  ERR raw 不在引文里: opex (1,899,709)
+
+=== STDERR ===

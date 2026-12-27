@@ -1,0 +1,28 @@
+{
+ "slug": "playtika",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 87,
+  "batches": 22,
+  "source_chars": 616000,
+  "input_tokens": 456855,
+  "output_tokens": 569853,
+  "calls": 67,
+  "candidates": 76,
+  "facts": 21,
+  "facts_merged": 21,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 11,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 34
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_Playtika_10K.txt",
+  "2025Q4_transcript_Playtika_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

@@ -1,0 +1,136 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "262,287",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2025",
+   "col": "Total assets",
+   "quote": "As of December 31, 2025             262,287              175,541                  66.3",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "168,796",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total current assets",
+   "col": "3Q of FY2026 (As of December 31, 2025)",
+   "quote": "Total current assets                                            169,931                  168,796",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "noncurrent_assets",
+   "period": "current",
+   "raw": "93,491",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-current assets",
+   "col": "3Q of FY2026 (As of December 31, 2025)",
+   "quote": "Total non-current assets                                          55,612                   93,491",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "65,087",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total current liabilities",
+   "col": "3Q of FY2026 (As of December 31, 2025)",
+   "quote": "Total current liabilities                                            31,380                   65,087",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "21,657",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-current liabilities",
+   "col": "3Q of FY2026 (As of December 31, 2025)",
+   "quote": "Total non-current liabilities                                        12,829                   21,657",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "175,541",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2025",
+   "col": "Net assets",
+   "quote": "As of December 31, 2025             262,287              175,541                  66.3",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "173,806",
+   "factor": 1,
+   "src": "A1",
+   "row": "Equity",
+   "col": "As of December 31, 2025",
+   "quote": "(Reference)   Equity: As of December 31, 2025: ¥173,806 million",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "66.3",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of December 31, 2025",
+   "col": "Equity ratio",
+   "quote": "As of December 31, 2025             262,287              175,541                  66.3",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "90,168",
+   "factor": 1,
+   "src": "A6",
+   "row": "cash and cash equivalents",
+   "col": "December 31, 2025",
+   "quote": "million from March 31, 2025 to ¥90,168 million. The status and factors for each type of cash flows are as described below.",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 6
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "71,330,850",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "December 31, 2025",
+   "quote": "December 31, 2025: 71,330,850 shares",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "6,224,404",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of treasury shares at the end of the period",
+   "col": "December 31, 2025",
+   "quote": "December 31, 2025: 6,224,404 shares",
+   "file": "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+   "page": 2
+  }
+ ]
+}

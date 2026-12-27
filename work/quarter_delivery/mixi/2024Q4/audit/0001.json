@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《MONSTER STRIKE》2024年10月全球累计用户超6300万；不含同设备重复下载，中国大陆服务2020年2月终止、2017年8月起下载不计",
+   "ok": true,
+   "reason": "B17正文点名MONSTER STRIKE，所列B35脚注逐字覆盖63 million/October 2024、同设备重复下载、mainland China/August 2017/February 2020等口径；数字、日期、范围、状态一致，且为连续脚注/整句。"
+  },
+  {
+   "text": "战略指引：《MONSTER STRIKE》Q3/Q4与热门IP联动覆盖10月、11月、12月、1月",
+   "ok": false,
+   "reason": "basis只是B17标题、月份和图表标签片段，不是覆盖整句的连续原文；正文只说ARPU因成功联动上升及将来会继续通过联动等举措争取上行，未逐字支持“战略指引”或Q3/Q4联动覆盖四个月的范围/状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B16",
+   "fact": "本季《MONSTER STRIKE》销售额同比小幅下降但超过内部目标",
+   "quote": "MONSTER STRIKE saw a slight decrease in sales year-on-year, but it exceeded\n    internal targets."
+  },
+  {
+   "code": "B16",
+   "fact": "本季《Kotodaman》销售额与利润均下降",
+   "quote": "Kotodaman saw a decrease in both sales and profit."
+  },
+  {
+   "code": "B17",
+   "fact": "本季《MONSTER STRIKE》Q3 MAU较上年同期（10周年）下降，但ARPU因成功联动上升",
+   "quote": "This is the status of MONSTER STRIKE.\n\n   Throughout third quarter, MAU decreased compared to the same quarter last year\n   when the 10th anniversary took place, but ARPU increased due to successful\n    collaborations."
+  },
+  {
+   "code": "B17",
+   "fact": "《MONSTER STRIKE》2025年初新角色销售强劲",
+   "quote": "This is the status of MONSTER STRIKE.\n\n   Throughout third quarter, MAU decreased compared to the same quarter last year\n   when the 10th anniversary took place, but ARPU increased due to successful\n    collaborations.\n    In addition, new character sales in early 2025 were also strong."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：《MONSTER STRIKE》Q3/Q4与热门IP联动覆盖10月、11月、12月、1月",
+   "reason": "basis为幻灯片标题、月份和图表标签，不构成完整回答正文或具体产品级事实；把Collaborations with popular IPs图表解读为战略指引/覆盖，范围和发生或计划状态无法逐字支持，应删除。"
+  }
+ ]
+}

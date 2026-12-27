@@ -1,0 +1,76 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Sonic Racing: CrossWorlds》定档2025年9月25日；《Football Manager 26》定档2025年11月9日",
+   "ok": false,
+   "reason": "本批只支持 Sonic Racing: CrossWorlds 2025 年发布和 Football Manager 系列下一作 FY2026/03；9/25、11/9、Football Manager 26 定档均不由本批连续整句支持，B19 引文不在本批且碎片化。"
+  },
+  {
+   "text": "产品数据：Football Manager 2024 全球累计玩家超17 million",
+   "ok": true,
+   "reason": "C47 连续摘录逐字支持产品名、surpassed、17 million、accumulated players worldwide，未额外添加日期、答者或因果。"
+  },
+  {
+   "text": "战略指引：Total War目录销售因DLC销售强劲而回暖",
+   "ok": true,
+   "reason": "C47 连续摘录逐字支持 Total War franchise、strong sales of DLC 与 triggered by 的因果强度，范围和发生状态一致，未加入答者或数字。"
+  },
+  {
+   "text": "分析：玩家反馈推动DLC质量提升，进而带动Total War目录销售回暖",
+   "ok": false,
+   "reason": "因果链与引文不一致；D.1 引文为碎片且本批不可核验，C47 只支持 DLC 强势销售触发目录销售回暖，不支持玩家反馈到质量提升再到目录回暖，也无答者或回答正文。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C43",
+   "fact": "Sonic Rumble 2025 年服务上线",
+   "quote": "•  Service launch of Sonic Rumble (2025)"
+  },
+  {
+   "code": "C44",
+   "fact": "Yakuza 0 Director's Cut 计划发布",
+   "quote": "•   Plan to release Yakuza 0 Director's Cut"
+  },
+  {
+   "code": "C44",
+   "fact": "Project Century (Title TBD)（发行日 TBD）开发中",
+   "quote": "•   \"Project Century (Title TBD)\" (release date TBD) under development"
+  },
+  {
+   "code": "C45",
+   "fact": "RAIDOU Remastered: The Mystery of the Soulless Army 于 Jun. 19, 2025 发售",
+   "quote": "•  Release RAIDOU Remastered: The Mystery of the Soulless Army (Jun. 19, 2025)"
+  },
+  {
+   "code": "C47",
+   "fact": "Football Manager 系列下一作发售时点为 FY2026/03",
+   "quote": "•  Release of next title in Football Manager series（FY2026/03）"
+  },
+  {
+   "code": "C47",
+   "fact": "Creative Assembly 开发 ALIEN: ISOLATION 续作",
+   "quote": "•   Development of sequel to ALIEN: ISOLATION by Creative Assembly"
+  },
+  {
+   "code": "C48",
+   "fact": "SHINOBI: Art of Vengeance 已公布发售，日期为 Aug. 29, 2025",
+   "quote": "Announced the release of SHINOBI: Art of Vengeance (Aug. 29, 2025)"
+  },
+  {
+   "code": "C52",
+   "fact": "Persona5: The Phantom X 服务上线为 this summer，括注说明日本版本上线时点",
+   "quote": "      Sonic Rumble                           Persona5: The Phantom X\n         （Service launch: 2025）                                   （Service launch: this summer *Launch timing of Japanese\n                                                                   version）"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Sonic Racing: CrossWorlds》定档2025年9月25日；《Football Manager 26》定档2025年11月9日",
+   "reason": "具体日期、Football Manager 26 名称和定档状态不由本批原文连续摘录支持；B19 片段不在本批且不能拼成整句。"
+  },
+  {
+   "text": "分析：玩家反馈推动DLC质量提升，进而带动Total War目录销售回暖",
+   "reason": "把 D.1 碎片和 C47 销售事实拼成更强因果链，原文不支持玩家反馈、质量提升与目录销售回暖之间的因果，也无答者或回答正文。"
+  }
+ ]
+}

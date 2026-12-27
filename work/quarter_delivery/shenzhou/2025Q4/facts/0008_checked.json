@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "inventory",
+   "period": "current",
+   "raw": "176,957,900.88",
+   "factor": 1e-06,
+   "src": "A151",
+   "row": "合计",
+   "col": "账面价值",
+   "quote": " 合计             202,149,970.56    25,192,069.68   176,957,900.88   171,650,618.97    19,129,746.58   152,520,872.39",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 151
+  },
+  {
+   "m": "inventory",
+   "period": "prior",
+   "raw": "152,520,872.39",
+   "factor": 1e-06,
+   "src": "A151",
+   "row": "合计",
+   "col": "账面价值",
+   "quote": " 合计             202,149,970.56    25,192,069.68   176,957,900.88   171,650,618.97    19,129,746.58   152,520,872.39",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 151
+  },
+  {
+   "m": "oncfa",
+   "period": "current",
+   "raw": "595,131,329.88",
+   "factor": 1e-06,
+   "src": "A154",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": " 合计                                                           595,131,329.88                          303,580,343.47",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 154
+  },
+  {
+   "m": "oncfa",
+   "period": "prior",
+   "raw": "303,580,343.47",
+   "factor": 1e-06,
+   "src": "A154",
+   "row": "合计",
+   "col": "期初余额",
+   "quote": " 合计                                                           595,131,329.88                          303,580,343.47",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 154
+  }
+ ]
+}

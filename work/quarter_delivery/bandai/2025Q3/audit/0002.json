@@ -1,0 +1,49 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《SD Gundam G Generation ETERNAL》新应用表现良好并获巨大成功。",
+   "ok": false,
+   "reason": "本批 C5 仅逐字支持“Massive success of SD Gundam G Generation ETERNAL”；A6 的“new app title ... performed well”不在本批，中文“新应用表现良好”与 basis 整句覆盖无法核验。"
+  },
+  {
+   "text": "产品数据：《ELDEN RING NIGHTREIGN》主机新作全球成功；《Tamagotchi Plaza》受欢迎。",
+   "ok": false,
+   "reason": "C5 只逐字支持 ELDEN RING NIGHTREIGN 的 Worldwide success；本批没有《Tamagotchi Plaza》受欢迎或 synergistic effect 因果，A6 引文不在本批，产品名与因果强度不一致。"
+  },
+  {
+   "text": "新品管线：《LITTLE NIGHTMARES III》《DIGIMON STORY TIME STRANGER》定档10月发行；《CODE VEIN II》定档2026年1月发行。",
+   "ok": false,
+   "reason": "LITTLE NIGHTMARES III 与 DIGIMON 的 October Release 可见；但 CODE VEIN II 与 2026（January Release）被拆成不连续片段，单独引文未覆盖定档整句，DIGIMON 引文也截断同一行后文。"
+  },
+  {
+   "text": "新品管线：《GUNDAM CARD GAME》已在54个国家和地区稳步上线。",
+   "ok": false,
+   "reason": "C9 的“Steady launch ... in 54”与“countries and regions”不连续，第二个只是碎片且附近混入 model kits 文本；未连续覆盖 54 countries and regions 整句，“已”状态也不由 Steady launch 逐字确证。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C12",
+   "fact": "C12 漏掉：正在开发新作，其中包含《ONE PIECE: Maboroshi no Hiseki to Unmei no Haguruma》，并明确是 ONE PIECE 系列首款 medal game。",
+   "quote": "Developing new titles from popular series and ONE PIECE: Maboroshi no Hiseki to\nUnmei no Haguruma, the first medal game for the ONE PIECE series."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《SD Gundam G Generation ETERNAL》新应用表现良好并获巨大成功。",
+   "reason": "仅 C5 支持巨大成功，A6 不可核验且“新应用表现良好”无本批逐字依据，按现文本应删除。"
+  },
+  {
+   "text": "产品数据：《ELDEN RING NIGHTREIGN》主机新作全球成功；《Tamagotchi Plaza》受欢迎。",
+   "reason": "本批不支持 Tamagotchi Plaza 受欢迎或协同因果，A6 不可核验，含不一致产品与因果强度，应删除。"
+  },
+  {
+   "text": "新品管线：《LITTLE NIGHTMARES III》《DIGIMON STORY TIME STRANGER》定档10月发行；《CODE VEIN II》定档2026年1月发行。",
+   "reason": "CODE VEIN II 定档部分用非连续碎片拼接，basis 未覆盖整句，不能按现文本进表。"
+  },
+  {
+   "text": "新品管线：《GUNDAM CARD GAME》已在54个国家和地区稳步上线。",
+   "reason": "54 与国家地区范围被拆成不连续碎片且状态未逐字确证，不能按现文本进表。"
+  }
+ ]
+}

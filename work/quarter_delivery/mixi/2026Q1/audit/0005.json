@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《STRIKE WORLD》为《MONSTER STRIKE》全球版，2026年4月在印度启动全面运营，并优化网络、推广玩法、增强多人体验。",
+   "ok": false,
+   "reason": "B22 原文块未给出；本批 C 只逐字支持全球版、2026年4月全面运营开始和初期阶段，不支持印度全面运营、优化网络、推广玩法、增强多人体验；C 引文还从 any sales contribution 截断整句。"
+  },
+  {
+   "text": "产品数据：《MONSTER STRIKE》2025年12月全球累计用户超6500万；不含同设备重复下载，2017年8月后中国大陆下载不计入（中国服务2020年2月终止）。",
+   "ok": true,
+   "reason": "B58 标题给出 MONSTER STRIKE；连续三行脚注完整覆盖，65 million、December 2025、August 2017、February 2020、排除范围和终止反映均逐字一致。"
+  },
+  {
+   "text": "业绩会问答：问《MONSTER STRIKE》降收、《STRIKE WORLD》印度开局及目标盈利；管理层答国内继续投资、抑制降幅并延长寿命。",
+   "ok": true,
+   "reason": "C 的 Q3 问句和 A3 回答正文连续摘录，覆盖 decline in sales from MONSTER STRIKE、STRIKE WORLD 印度 launch、achieve this target/profitability，以及 domestic 继续投资、curb the rate of decline、extend longevity；答者为 A3 且有正文。"
+  },
+  {
+   "text": "业绩会问答：问达成目标及盈利；管理层答数字娱乐净销售900亿日元以上目标含《STRIKE WORLD》（《MONSTER STRIKE》全球版）印度增长，但FY2027预测未计其销售贡献。",
+   "ok": true,
+   "reason": "C 的 A3 两句逐字支持 90+ billion yen、Digital Entertainment、STRIKE WORLD 为 MONSTER STRIKE 全球版并 developed in the Indian market、FY2027 forecast does not factor in any sales contribution；However 转折与数字一致，关键整句在连续引文中。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B57",
+   "fact": "FamilyAlbum 截至2026年4月30日总用户中42.7%来自海外、约20%来自北美；2026年5月用户数超过3000万。",
+   "quote": "Lifestyle   FamilyAlbum User Number Trend\n\n\n\n Continued growth in overseas user numbers while successfully maintaining a certain level of activity\n\n As of April 30, 2026, 42.7% of total users are from overseas, with around 20% of the total being from North America\n\n\n                                                                                                      May 2026\n  Unit: persons                                                         Exceeds 30\n   30,000,000                                                                            million"
+  },
+  {
+   "code": "C",
+   "fact": "A3 追加说明 STRIKE WORLD 服务仍处于初期上线阶段，公司对其未来收益贡献有高期待。",
+   "quote": "However, the FY2027 results forecast does not factor in\n\n    any sales contribution from STRIKE WORLD. This is because full-scale operations\n\n    began in April 2026, and the service is still in the initial launch phase. We have high\n\n    expectations for its future contribution to earnings."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《STRIKE WORLD》为《MONSTER STRIKE》全球版，2026年4月在印度启动全面运营，并优化网络、推广玩法、增强多人体验。",
+   "reason": "关键支持落在未提供的 B22，C 的连续原文不支持印度启动全面运营及网络/玩法/多人体验改进；C 引文未覆盖整句，属不该进表。"
+  }
+ ]
+}

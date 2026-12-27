@@ -1,0 +1,148 @@
+{
+ "facts": [
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "2,055",
+   "factor": 1,
+   "src": "B15",
+   "row": "Adjusted EBITDA",
+   "col": "FY24/25 Q2",
+   "quote": "Adjusted EBITDA                               2,055      2,923       9,681     10,563      Cash                                          4,052       5,520",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "2,923",
+   "factor": 1,
+   "src": "B15",
+   "row": "Adjusted EBITDA",
+   "col": "FY23/24 Q2",
+   "quote": "Adjusted EBITDA                               2,055      2,923       9,681     10,563      Cash                                          4,052       5,520",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,322",
+   "factor": 1,
+   "src": "B15",
+   "row": "Operating Cash flow",
+   "col": "FY24/25 Q2",
+   "quote": "Operating Cash flow                                1,322      2,370       7,271      8,726      Current account credit facilities                             -116              -7",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "2,370",
+   "factor": 1,
+   "src": "B15",
+   "row": "Operating Cash flow",
+   "col": "FY23/24 Q2",
+   "quote": "Operating Cash flow                                1,322      2,370       7,271      8,726      Current account credit facilities                             -116              -7",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "current",
+   "raw": "-945",
+   "factor": -1,
+   "src": "B15",
+   "row": "Net investment in intangible assets",
+   "col": "FY24/25 Q2",
+   "quote": "Net investment in intangible assets                   -945         -1,914       -5,180      -7,045      Non-current liabilities to credit institutions             -6,189        -18,743",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "prior",
+   "raw": "-1,914",
+   "factor": -1,
+   "src": "B15",
+   "row": "Net investment in intangible assets",
+   "col": "FY23/24 Q2",
+   "quote": "Net investment in intangible assets                   -945         -1,914       -5,180      -7,045      Non-current liabilities to credit institutions             -6,189        -18,743",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "-473",
+   "factor": 1,
+   "src": "B15",
+   "row": "Free Cash Flow after WC",
+   "col": "FY24/25 Q2",
+   "quote": "•   Net investment in the quarter SEK 1 billion lower versus  Free Cash Flow after WC                           -473       387       1,242       1,478",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "387",
+   "factor": 1,
+   "src": "B15",
+   "row": "Free Cash Flow after WC",
+   "col": "FY23/24 Q2",
+   "quote": "•   Net investment in the quarter SEK 1 billion lower versus  Free Cash Flow after WC                           -473       387       1,242       1,478",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "4,052",
+   "factor": 1,
+   "src": "B15",
+   "row": "Cash",
+   "col": "Sept. 30, 2024",
+   "quote": "Adjusted EBITDA                               2,055      2,923       9,681     10,563      Cash                                          4,052       5,520",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "5,520",
+   "factor": 1,
+   "src": "B15",
+   "row": "Cash",
+   "col": "Sept. 30, 2023",
+   "quote": "Adjusted EBITDA                               2,055      2,923       9,681     10,563      Cash                                          4,052       5,520",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "-13,217",
+   "factor": 1,
+   "src": "B15",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "Sept. 30, 2024",
+   "quote": "Net investment in tangible assets                       -46         -86       -239       -486      Net Debt (-) / Net Cash (+)                          -13,217      -14,624",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "-14,624",
+   "factor": 1,
+   "src": "B15",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "Sept. 30, 2023",
+   "quote": "Net investment in tangible assets                       -46         -86       -239       -486      Net Debt (-) / Net Cash (+)                          -13,217      -14,624",
+   "file": "2024Q3_presentation_Embracer_Presentation.txt",
+   "page": 15
+  }
+ ]
+}

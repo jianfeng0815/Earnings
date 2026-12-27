@@ -1,0 +1,674 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "16.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "4–6/2025",
+   "quote": " Revenue                              16.9         10.3         30.3         21.1         50.7"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "10.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "4–6/2024",
+   "quote": " Revenue                              16.9         10.3         30.3         21.1         50.7"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "63.5%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "4–6/2025",
+   "quote": " Growth in revenue, %              63.5%      16.2%      43.4%      33.7%      49.3%"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "prior",
+   "raw": "16.2%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "4–6/2024",
+   "quote": " Growth in revenue, %              63.5%      16.2%      43.4%      33.7%      49.3%"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "7,396",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Development fees",
+   "col": "4–6/2025",
+   "quote": "    Development fees                   7,396       9,436      18,146      18,397       45,609"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "9,436",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Development fees",
+   "col": "4–6/2024",
+   "quote": "    Development fees                   7,396       9,436      18,146      18,397       45,609"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "9,519",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Game sales and royalties",
+   "col": "4–6/2025",
+   "quote": "   Game sales and royalties            9,519        912      12,167       2,746        5,052"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "912",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Game sales and royalties",
+   "col": "4–6/2024",
+   "quote": "   Game sales and royalties            9,519        912      12,167       2,746        5,052"
+  },
+  {
+   "m": "other_op_income",
+   "period": "current",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Other operating income",
+   "col": "4–6/2025",
+   "quote": " Other operating income                  0          0          0          1           2"
+  },
+  {
+   "m": "other_op_income",
+   "period": "prior",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Other operating income",
+   "col": "4–6/2024",
+   "quote": " Other operating income                  0          0          0          1           2"
+  },
+  {
+   "m": "materials_services",
+   "period": "current",
+   "raw": "-3,636",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Materials and services",
+   "col": "4–6/2025",
+   "quote": " Materials and services                  -3,636       -4,198       -6,220       -8,028      -16,557"
+  },
+  {
+   "m": "materials_services",
+   "period": "prior",
+   "raw": "-4,198",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Materials and services",
+   "col": "4–6/2024",
+   "quote": " Materials and services                  -3,636       -4,198       -6,220       -8,028      -16,557"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "-6,429",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Personnel expenses",
+   "col": "4–6/2025",
+   "quote": " Personnel expenses                    -6,429       -6,687     -12,465     -13,110      -24,672"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-6,687",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Personnel expenses",
+   "col": "4–6/2024",
+   "quote": " Personnel expenses                    -6,429       -6,687     -12,465     -13,110      -24,672"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-4,667",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Depreciation and impairment",
+   "col": "4–6/2025",
+   "quote": " Depreciation and impairment            -4,667        -825       -5,955       -1,730        -6,791"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-825",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Depreciation and impairment",
+   "col": "4–6/2024",
+   "quote": " Depreciation and impairment            -4,667        -825       -5,955       -1,730        -6,791"
+  },
+  {
+   "m": "other_opex",
+   "period": "current",
+   "raw": "-2,643",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Other operating expenses",
+   "col": "4–6/2025",
+   "quote": " Other operating expenses               -2,643       -1,845       -4,838       -3,564        -6,922"
+  },
+  {
+   "m": "other_opex",
+   "period": "prior",
+   "raw": "-1,845",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Other operating expenses",
+   "col": "4–6/2024",
+   "quote": " Other operating expenses               -2,643       -1,845       -4,838       -3,564        -6,922"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "4.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "4–6/2025",
+   "quote": " EBITDA                                 4.2           -2.4           6.8           -3.6           2.5"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "-2.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "4–6/2024",
+   "quote": " EBITDA                                 4.2           -2.4           6.8           -3.6           2.5"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "24.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "4–6/2025",
+   "quote": " EBITDA, % of revenue             24.9%      -23.0%      22.4%      -16.8%       5.0%"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "-23.0%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "4–6/2024",
+   "quote": " EBITDA, % of revenue             24.9%      -23.0%      22.4%      -16.8%       5.0%"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-0.5",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "4–6/2025",
+   "quote": " Operating profit (EBIT)                    -0.5           -3.2           0.8           -5.3           -4.3"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-3.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "4–6/2024",
+   "quote": " Operating profit (EBIT)                    -0.5           -3.2           0.8           -5.3           -4.3"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "current",
+   "raw": "-2.7%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "4–6/2025",
+   "quote": " Operating profit, % of revenue         -2.7%      -31.0%       2.8%      -25.0%       -8.4%"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "prior",
+   "raw": "-31.0%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "4–6/2024",
+   "quote": " Operating profit, % of revenue         -2.7%      -31.0%       2.8%      -25.0%       -8.4%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-560",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "4–6/2025",
+   "quote": " INCOME TAXES                       -560       -2,942        539       -4,907        -3,820"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "-2,942",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "4–6/2024",
+   "quote": " INCOME TAXES                       -560       -2,942        539       -4,907        -3,820"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "-7",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Income tax",
+   "col": "4–6/2025",
+   "quote": " Income tax                                   -7        723        -516        696         224"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "723",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Income tax",
+   "col": "4–6/2024",
+   "quote": " Income tax                                   -7        723        -516        696         224"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "-0.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "4–6/2025",
+   "quote": " Result for review period                   -0.6           -2.2           0.0           -4.2           -3.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "-2.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "4–6/2024",
+   "quote": " Result for review period                   -0.6           -2.2           0.0           -4.2           -3.6"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "3.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "4–6/2025",
+   "quote": " Cash flow from operations                3.1           0.9           -3.5           4.2         11.0"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "0.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "4–6/2024",
+   "quote": " Cash flow from operations                3.1           0.9           -3.5           4.2         11.0"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-3.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from investing activities",
+   "col": "April–June 2025",
+   "quote": "In April‒June 2025, Remedy’s cash flow from investing activities amounted to EUR -3.3"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "4.5",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from investing activities",
+   "col": "comparison period",
+   "quote": "(4.5) million and cash flow from financing activities amounted to EUR -0.6 (0.0) million."
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-0.6",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from financing activities",
+   "col": "April–June 2025",
+   "quote": "(4.5) million and cash flow from financing activities amounted to EUR -0.6 (0.0) million."
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "0.0",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from financing activities",
+   "col": "comparison period",
+   "quote": "(4.5) million and cash flow from financing activities amounted to EUR -0.6 (0.0) million."
+  },
+  {
+   "m": "capex",
+   "period": "current",
+   "raw": "5.5",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "4–6/2025",
+   "quote": " Capital expenditures                      5.5           3.4           9.2         23.0*         26.6*"
+  },
+  {
+   "m": "capex",
+   "period": "prior",
+   "raw": "3.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "4–6/2024",
+   "quote": " Capital expenditures                      5.5           3.4           9.2         23.0*         26.6*"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "97.5",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "4–6/2025",
+   "quote": " Balance sheet total                     97.5         90.3         97.5         90.3         99.3"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "90.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "4–6/2024",
+   "quote": " Balance sheet total                     97.5         90.3         97.5         90.3         99.3"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "10,029",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Cash and cash equivalents",
+   "col": "June 30, 2025",
+   "quote": "   Cash and cash equivalents                    10,029            22,374               20,996"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "22,374",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Cash and cash equivalents",
+   "col": "June 30, 2024",
+   "quote": "   Cash and cash equivalents                    10,029            22,374               20,996"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "current",
+   "raw": "27.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "4–6/2025",
+   "quote": " Cash and liquid investments            27.6         23.1         27.6         23.1         41.1"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "23.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "4–6/2024",
+   "quote": " Cash and liquid investments            27.6         23.1         27.6         23.1         41.1"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "10.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "4–6/2025",
+   "quote": " Net cash                              10.0         19.0         10.0         19.0         25.3"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "19.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "4–6/2024",
+   "quote": " Net cash                              10.0         19.0         10.0         19.0         25.3"
+  },
+  {
+   "m": "receivables",
+   "period": "current",
+   "raw": "15,211",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Trade and other receivables",
+   "col": "June 30, 2025",
+   "quote": "   Trade and other receivables                   15,211            10,362                 6,237"
+  },
+  {
+   "m": "receivables",
+   "period": "prior",
+   "raw": "10,362",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Trade and other receivables",
+   "col": "June 30, 2024",
+   "quote": "   Trade and other receivables                   15,211            10,362                 6,237"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "13.5",
+   "factor": 1,
+   "src": "A9",
+   "row": "convertible loan liabilities",
+   "col": "June 30, 2025",
+   "quote": "amount contains EUR 13.5 million convertible loan liabilities and EUR 0.6 million of"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "27.9",
+   "factor": 1,
+   "src": "A9",
+   "row": "company’s liabilities",
+   "col": "June 30, 2025",
+   "quote": "The company’s liabilities on June 30, 2025, amounted to EUR 27.9 (25.0) million."
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "25.0",
+   "factor": 1,
+   "src": "A9",
+   "row": "company’s liabilities",
+   "col": "comparison period",
+   "quote": "The company’s liabilities on June 30, 2025, amounted to EUR 27.9 (25.0) million."
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "69.6",
+   "factor": 1,
+   "src": "A9",
+   "row": "equity",
+   "col": "June 30, 2025",
+   "quote": "equity EUR 69.6 (65.3) million. The company’s equity ratio was 72.8% (73.5%) and net"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "65.3",
+   "factor": 1,
+   "src": "A9",
+   "row": "equity",
+   "col": "comparison period",
+   "quote": "equity EUR 69.6 (65.3) million. The company’s equity ratio was 72.8% (73.5%) and net"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "72.8%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "4–6/2025",
+   "quote": " Equity ratio, %                    72.8%      73.5%      72.8%      73.5%      70.9%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "73.5%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "4–6/2024",
+   "quote": " Equity ratio, %                    72.8%      73.5%      72.8%      73.5%      70.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-14.4%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "4–6/2025",
+   "quote": " Net gearing, %                    -14.4%      -29.1%      -14.4%      -29.1%      -36.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-29.1%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "4–6/2024",
+   "quote": " Net gearing, %                    -14.4%      -29.1%      -14.4%      -29.1%      -36.9%"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "current",
+   "raw": "29.4",
+   "factor": 1,
+   "src": "A9",
+   "row": "capitalized product development expenses",
+   "col": "June 30, 2025",
+   "quote": "29.4 (23.2) million on June 30, 2025. The company does not have any goodwill on its"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "prior",
+   "raw": "23.2",
+   "factor": 1,
+   "src": "A9",
+   "row": "capitalized product development expenses",
+   "col": "comparison period",
+   "quote": "29.4 (23.2) million on June 30, 2025. The company does not have any goodwill on its"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "385",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "4–6/2025",
+   "quote": " Headcount at the end of period         385         361         385         361         367"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "361",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "4–6/2024",
+   "quote": " Headcount at the end of period         385         361         385         361         367"
+  },
+  {
+   "m": "fte_avg",
+   "period": "current",
+   "raw": "370",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "4–6/2025",
+   "quote": "                                   370         350         366         348         351"
+  },
+  {
+   "m": "fte_avg",
+   "period": "prior",
+   "raw": "350",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "4–6/2024",
+   "quote": "                                   370         350         366         348         351"
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,640,451",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "Number of shares at the end of period",
+   "col": "June 30, 2025",
+   "quote": " Number of shares at the end of period            13,640,451      13,552,651      13,574,151"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,552,651",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "Number of shares at the end of period",
+   "col": "June 30, 2024",
+   "quote": " Number of shares at the end of period            13,640,451      13,552,651      13,574,151"
+  }
+ ]
+}

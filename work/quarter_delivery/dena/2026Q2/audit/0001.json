@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Pokémon Trading Card Game Pocket Q1平均MAU约2300万，上季平均2400万，用户基数未显著变化。",
+   "ok": false,
+   "reason": "basis未含产品名，且连续片段截在materially，未覆盖原文含「but we do want...」的完整句；产品名与MAU归属未被逐字连续覆盖。"
+  },
+  {
+   "text": "业绩会问答：问游戏收入环比下降原因，答主因Pokémon Trading Card Game Pocket初期表现回落，仍处财年初披露预期区间内。",
+   "ok": true,
+   "reason": "Q1问句和Watanabe答句首句均为B1连续完整摘录，逐字支持QoQ范围、main factor因果强度、产品名及财年初已分享的预期区间。"
+  },
+  {
+   "text": "业绩会问答：问收入利润下降及利润率、软启动贡献，答同比降主要由Pokémon Trading Card Game Pocket驱动，利润率因产品而异，拟部分靠新作保利润。",
+   "ok": false,
+   "reason": "问题首句引文从Business revenue...开始，截掉「Could you explain...YoY and QoQ decrease in Game」，未覆盖完整问句，也未逐字覆盖YoY and QoQ/Game Business范围。"
+  },
+  {
+   "text": "战略指引：补贴用于主要面向北美市场的新手游开发与全球扩张；本财年计划上线1-2款软启动产品并进入正式运营，争取FY2028形成实质贡献。",
+   "ok": false,
+   "reason": "无具名游戏产品，属于无具体对象的补贴/软启动战略表态；且末段basis跳过「From there, we'll keep building up our efforts,」，不连续覆盖整句，答者也未覆盖。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "战略指引：补贴用于主要面向北美市场的新手游开发与全球扩张；本财年计划上线1-2款软启动产品并进入正式运营，争取FY2028形成实质贡献。",
+   "reason": "不含具名游戏产品，仅为补贴、北美市场及1-2款软启动/FY2028贡献的无具体对象战略指引，不该进表。"
+  }
+ ]
+}

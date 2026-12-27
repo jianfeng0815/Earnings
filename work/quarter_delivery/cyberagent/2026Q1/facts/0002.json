@@ -1,0 +1,224 @@
+{
+ "facts": [
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "384,557",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current assets",
+   "col": "End of Mar. 2026",
+   "quote": "Current assets                         384,557           358,758             7.2%           356,539             7.9%"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "358,758",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current assets",
+   "col": "End of Mar. 2025",
+   "quote": "Current assets                         384,557           358,758             7.2%           356,539             7.9%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "211,281",
+   "factor": 1,
+   "src": "B11",
+   "row": "(Cash deposits)",
+   "col": "End of Mar. 2026",
+   "quote": "(Cash deposits)                         211,281           199,171             6.1%           189,158            11.7%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "prior",
+   "raw": "199,171",
+   "factor": 1,
+   "src": "B11",
+   "row": "(Cash deposits)",
+   "col": "End of Mar. 2025",
+   "quote": "(Cash deposits)                         211,281           199,171             6.1%           189,158            11.7%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "171,918",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed assets",
+   "col": "End of Mar. 2026",
+   "quote": "Fixed assets                           171,918           161,488             6.5%           168,117             2.3%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "prior",
+   "raw": "161,488",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed assets",
+   "col": "End of Mar. 2025",
+   "quote": "Fixed assets                           171,918           161,488             6.5%           168,117             2.3%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "556,509",
+   "factor": 1,
+   "src": "B11",
+   "row": "Total assets",
+   "col": "End of Mar. 2026",
+   "quote": "Total assets                           556,509           520,288             7.0%           524,692             6.1%"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "520,288",
+   "factor": 1,
+   "src": "B11",
+   "row": "Total assets",
+   "col": "End of Mar. 2025",
+   "quote": "Total assets                           556,509           520,288             7.0%           524,692             6.1%"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "166,062",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current liabilities",
+   "col": "End of Mar. 2026",
+   "quote": "Current liabilities                       166,062           158,346             4.9%           152,722             8.7%"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "158,346",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current liabilities",
+   "col": "End of Mar. 2025",
+   "quote": "Current liabilities                       166,062           158,346             4.9%           152,722             8.7%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "106,062",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed liabilities",
+   "col": "End of Mar. 2026",
+   "quote": "Fixed liabilities                         106,062            99,513             6.6%           104,485             1.5%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "prior",
+   "raw": "99,513",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed liabilities",
+   "col": "End of Mar. 2025",
+   "quote": "Fixed liabilities                         106,062            99,513             6.6%           104,485             1.5%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "185,132",
+   "factor": 1,
+   "src": "B11",
+   "row": "Shareholders' equity",
+   "col": "End of Mar. 2026",
+   "quote": "Shareholders' equity                  185,132           150,116            23.3%           170,151             8.8%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "prior",
+   "raw": "150,116",
+   "factor": 1,
+   "src": "B11",
+   "row": "Shareholders' equity",
+   "col": "End of Mar. 2025",
+   "quote": "Shareholders' equity                  185,132           150,116            23.3%           170,151             8.8%"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "284,384",
+   "factor": 1,
+   "src": "B11",
+   "row": "Net Assets",
+   "col": "End of Mar. 2026",
+   "quote": "Net Assets                            284,384           262,428             8.4%           267,484             6.3%"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "262,428",
+   "factor": 1,
+   "src": "B11",
+   "row": "Net Assets",
+   "col": "End of Mar. 2025",
+   "quote": "Net Assets                            284,384           262,428             8.4%           267,484             6.3%"
+  },
+  {
+   "m": "seg_media_rev",
+   "period": "current",
+   "raw": "62.1",
+   "factor": 1000,
+   "src": "B15",
+   "row": "[Quarterly Sales]",
+   "col": "Q2",
+   "quote": "Q2 62.1"
+  },
+  {
+   "m": "seg_media_op",
+   "period": "current",
+   "raw": "5.4",
+   "factor": 1000,
+   "src": "B16",
+   "row": "[Quarterly OP]",
+   "col": "Q2",
+   "quote": "Q2 5.4"
+  },
+  {
+   "m": "seg_ad_rev",
+   "period": "current",
+   "raw": "127.7",
+   "factor": 1000,
+   "src": "B22",
+   "row": "[Quarterly Sales]",
+   "col": "Q2",
+   "quote": "Q2             billion yen (up        YoY)  127.7        8.6%"
+  },
+  {
+   "m": "seg_ad_op",
+   "period": "current",
+   "raw": "6.8",
+   "factor": 1000,
+   "src": "B23",
+   "row": "[Quarterly OP]",
+   "col": "Q2",
+   "quote": "Q2           billion yen (up                                 YoY)                                                                             4.2  6.8            13.9%"
+  },
+  {
+   "m": "seg_game_rev",
+   "period": "current",
+   "raw": "67.5",
+   "factor": 1000,
+   "src": "B27",
+   "row": "[Quarterly Sales]",
+   "col": "Q2",
+   "quote": "billion yenQ2 67.5"
+  },
+  {
+   "m": "seg_game_op",
+   "period": "current",
+   "raw": "20.9",
+   "factor": 1000,
+   "src": "B28",
+   "row": "[Quarterly OP]",
+   "col": "Q2",
+   "quote": "Q2 20.9"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：ResidentEvilRequiem定档2026年2月27日；MonsterHunterStories3:TwistedReflection定档3月13日",
+      "ok": false,
+      "reason": "A4 引文不在本批、未纳入核验；B7 项目符号连续完整但只给 February 27/March 13，未逐字覆盖 2026年2月27日。"
+    },
+    {
+      "text": "产品数据：Street Fighter 6累计全球销量超600万份；25/12销量1,685千份，累计6,360千份",
+      "ok": false,
+      "reason": "A4 引文不在本批、未纳入核验；B7 行/表头只支持 25/12=1,685、Lifetime=6,360（thousand units），且 basis 行混入 Latest series entry ResidentEvilRequiem；'全球累计销量超600万份'所需完整句无本批连续摘录。"
+    },
+    {
+      "text": "产品数据：Monster Hunter Wilds 25/12销量991千份，累计销量11,099千份",
+      "ok": true,
+      "reason": "B7 表头给出 FY26/3 Unit Sales ranking、(thousand units)、25/12、Lifetime，行连续完整给出 Monster Hunter Wilds 991 11,099，数字和范围逐字一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B7",
+      "fact": "Q3 9M Results 中，ResidentEvilseries 与 StreetFighter6 的 sales continued to grow（本季明确的产品级变化）。",
+      "quote": "   Q3 9M Results\n\n  •  Sales of the ResidentEvilseries and StreetFighter6continued to grow"
+    },
+    {
+      "code": "B7",
+      "fact": "MegaManStarForce LegacyCollection 列入 Scheduled titles for release，日期为 March 27（3月27日），为未进表的本季将发售定档。",
+      "quote": "  •  Scheduled titles for release: ResidentEvilRequiem(February 27),\n    MonsterHunterStories3:TwistedReflection(March 13), MegaManStarForce\n   LegacyCollection (March 27)"
+    },
+    {
+      "code": "B7",
+      "fact": "FY26/3 Unit Sales ranking 中，Devil May Cry 5 *2 为 25/12 2,426、Lifetime 11,002；Resident Evil 4 为 2,340、12,255；Resident Evil Village 为 2,283、13,589（thousand units）。",
+      "quote": "  FY26/3 Unit Sales ranking                     (thousand units)\n                                Title                  25/12        Lifetime\n   Devil May Cry 5 *2                       2,426       11,002\n  Resident Evil 4                          2,340       12,255\n  Resident Evil Village                     2,283       13,589"
+    },
+    {
+      "code": "B7",
+      "fact": "FY26/3 Unit Sales ranking 中，Resident Evil 7 biohazard 为 25/12 1,681、Lifetime 16,471；Resident Evil 2 为 1,461、16,871；Monster Hunter Rise 为 1,096、18,271；Resident Evil 3 为 1,089、10,994；Monster Hunter Rise: Sunbreak 为 1,031、10,908（thousand units）。",
+      "quote": "  FY26/3 Unit Sales ranking                     (thousand units)\n                                Title                  25/12        Lifetime\n   Devil May Cry 5 *2                       2,426       11,002\n  Resident Evil 4                          2,340       12,255\n  Resident Evil Village                     2,283       13,589\n   Street Fighter 6                         1,685        6,360                Latest series entry ResidentEvilRequiem\n  Resident Evil 7 biohazard                1,681       16,471\n  Resident Evil 2                          1,461       16,871\n  Monster Hunter Rise                    1,096       18,271\n  Resident Evil 3                          1,089       10,994\n  Monster Hunter Rise: Sunbreak         1,031       10,908\n  Monster Hunter Wilds                   991       11,099"
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：ResidentEvilRequiem定档2026年2月27日；MonsterHunterStories3:TwistedReflection定档3月13日",
+      "reason": "当前写法含本批未纳入核验的 A4 支撑部分，并把 February 2026 与 February 27 合并为 2026年2月27日；B7 仅给月日，按逐字核验不应以该表述进表。"
+    },
+    {
+      "text": "产品数据：Street Fighter 6累计全球销量超600万份；25/12销量1,685千份，累计6,360千份",
+      "reason": "当前写法含本批未纳入核验的 A4 'cumulative global sales ... surpassed 6 million units' 及'全球'；B7 引文未覆盖该完整句，且混入无关 Latest series entry ResidentEvilRequiem。"
+    }
+  ]
+}

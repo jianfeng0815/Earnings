@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：明年Q1定档三款含《Odin Q》《God Save Birmingham》；Odin Q目标1月，ArcheAge S 2026年6月进行内测、明年Q2发行时间表",
+   "ok": false,
+   "reason": "C.2引文不在本批；本批C.3/C.4只能支持Odin Q明年1月最佳时机及ArcheAge S 2026年6月内测、明年Q2时间表，不能核验明年Q1三款和God Save Birmingham，basis未覆盖整条。"
+  },
+  {
+   "text": "战略指引：公司计划自《Realm of Dokkaebi》10月起错开主要战略产品上线日期，确保各游戏获足够关注并出结果",
+   "ok": true,
+   "reason": "C.3引文是连续完整句，逐字支持Realm of Dokkaebi十月定档、错开主要战略产品上线日期及in order to make sure的目的因果。"
+  },
+  {
+   "text": "业绩会问答：问Odin Q是否蚕食Odin；答不与Odin竞争而扩展IP，玩法/目标用户不同、互补",
+   "ok": false,
+   "reason": "回答事实大体支持，但首段引文以块首残词sponding起始，问题正文/首句不完整，不真正覆盖整句；按严格引文要求false。"
+  },
+  {
+   "text": "业绩会问答：问MMORPG聚焦与新品类；答三支柱，含Odin/ArcheAge全球平台、Odin Q拓Western、ArcheAge S上Steam、网漫IP",
+   "ok": false,
+   "reason": "首段basis从问题句中段起始并在Odin, ArcheAge处截断，虽为连续摘录但不覆盖完整句；且夹入说话人标题/[Non-English content]，网漫IP引文只到第二支柱，不能支撑整条答三支柱要点。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.3",
+   "fact": "本季业绩会明确Odin Q开发已进入最终阶段、可发布；原考虑第四季度，现与Lionheart继续打磨以超越Odin，并称不再考虑额外改档。",
+   "quote": "Development of Odin Q is in its final stages, and it is ready to be released. We were originally thinking of releasing the game title during the fourth quarter, but Kakao Games and Lionheart, at this point, they are working together to further notch up and refine the game so that we can outperform Odin. Considering where the market is, we believe the best timing for release is actually January of next year. At this point, we are not considering making any additional timeline changes."
+  },
+  {
+   "code": "C.3",
+   "fact": "本季问答明确Existing Odin提供沉浸式广阔开放世界体验，Odin Q以quarter view based large scale combat content为核心，并计划提供全新游玩体验。",
+   "quote": "Existing Odin, it actually provided an immersive and vast open world experience, whereas for Odin Q, it is quarter view based large scale combat content that is at the very center. We are planning on offering a totally new play experience."
+  },
+  {
+   "code": "C.3",
+   "fact": "本季问答称昨日宣布与Grim Entertainment签署MOU，并披露《Realm of Dokkaebi》宇宙基于Red Eye的网漫IP《The Tale of Cultivation and Demon Extermination》。",
+   "quote": "Yesterday we announced our MOU signing with Grim Entertainment. This relates to our second pillar, which is that we will actively leverage globally acclaimed webtoon and animation IPs. Securing third-party IP is actually more than having just a well-known IP, but it actually helps to lower our new acquisition cost and it increases the likelihood of successful global expansion. Starting with the Realm of Dokkaebi, whose universe is based on Red Eye's popular webtoon IP called The Tale of Cultivation and Demon Extermination, we entered into MOU with the Grim Entertainment, who is Korea's well acclaimed webtoon producer."
+  },
+  {
+   "code": "C.3",
+   "fact": "本季问答明确ArcheAge Chronicle是对ArcheAge IP的现代诠释，而ArcheAge S延续并拓展ArcheAge original IP。",
+   "quote": "Responding to your question about ArcheAge S: The Strait of Freedom. When we look at the ArcheAge IP, ArcheAge Chronicle is the one that takes that IP and makes a modern interpretation, whereas for ArcheAge S, it actually carries on the legacy of the ArcheAge original IP, and it further builds upon it."
+  },
+  {
+   "code": "C.4",
+   "fact": "本季问答明确ArcheAge S是传统MMORPG competition-based PVP游戏，使用maritime resources，以combat and competing in order to gain为核心，是cutthroat PVP game。",
+   "quote": "ArcheAge S basically is a traditional MMORPG competition-based PVP game title. It actually uses the maritime resources, and it is all about combat and competing in order to gain, and it is a very cutthroat PVP game."
+  }
+ ],
+ "junk": []
+}

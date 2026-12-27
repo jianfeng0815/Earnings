@@ -1,0 +1,27 @@
+{
+ "slug": "gbits",
+ "quarter": "2023Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 21,
+  "batches": 2,
+  "source_chars": 35123,
+  "input_tokens": 47714,
+  "output_tokens": 128492,
+  "calls": 7,
+  "candidates": 25,
+  "facts": 48,
+  "facts_merged": 48,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 12,
+  "audit_missing_rejected_by_content_rules": 9,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2023Q1_earnings_吉比特_Quarterly_Report.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

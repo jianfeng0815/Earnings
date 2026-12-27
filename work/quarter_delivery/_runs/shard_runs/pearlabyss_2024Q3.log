@@ -1,0 +1,16 @@
+UNIT pearlabyss 2024Q3 files 3 blocks 27 chars 63885 batches 2
+READ pearlabyss 2024Q3 (1, 26, 25)
+READ pearlabyss 2024Q3 (0, 25, 24)
+FACTS pearlabyss 2024Q3 (1, 0, 0)
+FACTS pearlabyss 2024Q3 (0, 28, 28)
+ASSEMBLE pearlabyss 2024Q3 candidates 49 items 8
+AUDIT pearlabyss 2024Q3 (0, 2, 10)
+AUDIT pearlabyss 2024Q3 (1, 6, 9)
+VERIFY pearlabyss 2024Q3 pass False errors 5 stats {'blocks': 27, 'batches': 2, 'source_chars': 64243, 'input_tokens': 51271, 'output_tokens': 206593, 'calls': 7, 'candidates': 49, 'facts': 28, 'facts_merged': 28, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 19, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 2}
+  ERR 要点#3: non-game / financial / vanity topic: 营业收入
+  ERR 要点#3: non-game / empty-talk wording: 营业收入
+  ERR 要点#4: non-game / financial / vanity topic: 营业收入
+  ERR 要点#4: non-game / empty-talk wording: 营业收入
+  ERR 复核发现未进表的重点: 3Q24 Black Desert 推出 Land of the Morning Light: Seoul 更新、Dos (B2)
+
+=== STDERR ===

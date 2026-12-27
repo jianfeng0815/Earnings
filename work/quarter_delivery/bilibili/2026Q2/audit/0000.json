@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "分析：移动游戏收入降14%主要归因于《San Guo: Mou Ding Tian Xia》去年优异表现的高基数，现进入稳定成熟生命周期。",
+   "ok": false,
+   "reason": "引文为A1.1连续整句，产品名、14%同比、去年高基数、mainly attributable因果及生命周期均可对应；但主体是收入下降及财务归因，属纯财务复述，按规则判false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A1.1",
+   "fact": "本季明确的产品级变化：San Guo: Mou Ding Tian Xia 现正转入稳定且成熟的生命周期。",
+   "quote": "Revenues from mobile games were RMB1.39 billion (US$205.1 million), representing a decrease of 14% from the same period of\n2025, mainly attributable to a high base effect, reflecting the exceptional performance of\nSan Guo: Mou Ding Tian Xia\nin the prior-year period as the title now transitions into a stable and mature life cycle."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：移动游戏收入降14%主要归因于《San Guo: Mou Ding Tian Xia》去年优异表现的高基数，现进入稳定成熟生命周期。",
+   "reason": "以移动游戏收入下降和高基数效应为主体，属纯财务复述；生命周期信息应另按产品级变化列示，不应作为财务分析要点进表。"
+  }
+ ]
+}

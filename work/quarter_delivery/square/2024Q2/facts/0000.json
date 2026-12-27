@@ -1,0 +1,424 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "69,915",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net sales",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Net sales                                                                 85,669                69,915"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "85,669",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net sales",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Net sales                                                                 85,669                69,915"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "29,254",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cost of sales",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Cost of sales                                                              49,144                29,254"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "49,144",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cost of sales",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Cost of sales                                                              49,144                29,254"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "40,660",
+   "factor": 1,
+   "src": "A10",
+   "row": "Gross profit",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Gross profit                                                               36,525                40,660"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "36,525",
+   "factor": 1,
+   "src": "A10",
+   "row": "Gross profit",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Gross profit                                                               36,525                40,660"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "29,815",
+   "factor": 1,
+   "src": "A10",
+   "row": "Selling, general and administrative expenses",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Selling, general and administrative expenses                                  33,427                29,815"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "33,427",
+   "factor": 1,
+   "src": "A10",
+   "row": "Selling, general and administrative expenses",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Selling, general and administrative expenses                                  33,427                29,815"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "10,844",
+   "factor": 1,
+   "src": "A10",
+   "row": "Operating income",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Operating income                                                            3,097                10,844"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "3,097",
+   "factor": 1,
+   "src": "A10",
+   "row": "Operating income",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Operating income                                                            3,097                10,844"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "15,297",
+   "factor": 1,
+   "src": "A10",
+   "row": "Ordinary income",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Ordinary income                                                             9,178                15,297"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "9,178",
+   "factor": 1,
+   "src": "A10",
+   "row": "Ordinary income",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Ordinary income                                                             9,178                15,297"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "14,836",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit before income taxes",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Profit before income taxes                                                    9,135                14,836"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "9,135",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit before income taxes",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Profit before income taxes                                                    9,135                14,836"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "4,210",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total income taxes",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Total income taxes                                                           2,829                 4,210"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "2,829",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total income taxes",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Total income taxes                                                           2,829                 4,210"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "10,620",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit attributable to owners of parent",
+   "col": "Three months ended June 30, 2024",
+   "quote": " Profit attributable to owners of parent                                           6,300                10,620"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "6,300",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit attributable to owners of parent",
+   "col": "Three months ended June 30, 2023",
+   "quote": " Profit attributable to owners of parent                                           6,300                10,620"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "413,270",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total assets",
+   "col": "As of June 30, 2024",
+   "quote": "   Total assets                                                           410,876              413,270"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "343,259",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total current assets",
+   "col": "As of June 30, 2024",
+   "quote": "   Total current assets                                                   339,219              343,259"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "76,105",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total current liabilities",
+   "col": "As of June 30, 2024",
+   "quote": "   Total current liabilities                                                   81,559                76,105"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "88,294",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total liabilities",
+   "col": "As of June 30, 2024",
+   "quote": "  Total liabilities                                                           93,747                88,294"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "324,975",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total net assets",
+   "col": "As of June 30, 2024",
+   "quote": "  Total net assets                                                        317,129              324,975"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "78.5",
+   "factor": 1,
+   "src": "A1",
+   "row": "June 30, 2024",
+   "col": "Equity ratio",
+   "quote": "June 30, 2024                         413,270                    324,975                        78.5"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "43,905",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Digital Entertainment",
+   "quote": "Total               43,905     15,177      6,911      4,446     70,440        (525)    69,915"
+  },
+  {
+   "m": "seg_de_op",
+   "period": "current",
+   "raw": "9,771",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Digital Entertainment",
+   "quote": "Segment operating income          9,771      1,491      2,490      1,622     15,375      (4,531)    10,844"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "15,177",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Amusement",
+   "quote": "Total               43,905     15,177      6,911      4,446     70,440        (525)    69,915"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "1,491",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Amusement",
+   "quote": "Segment operating income          9,771      1,491      2,490      1,622     15,375      (4,531)    10,844"
+  },
+  {
+   "m": "seg_pub_rev",
+   "period": "current",
+   "raw": "6,911",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Publication",
+   "quote": "Total               43,905     15,177      6,911      4,446     70,440        (525)    69,915"
+  },
+  {
+   "m": "seg_pub_op",
+   "period": "current",
+   "raw": "2,490",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Publication",
+   "quote": "Segment operating income          9,771      1,491      2,490      1,622     15,375      (4,531)    10,844"
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "current",
+   "raw": "4,446",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Merchandising",
+   "quote": "Total               43,905     15,177      6,911      4,446     70,440        (525)    69,915"
+  },
+  {
+   "m": "seg_md_op",
+   "period": "current",
+   "raw": "1,622",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Merchandising",
+   "quote": "Segment operating income          9,771      1,491      2,490      1,622     15,375      (4,531)    10,844"
+  },
+  {
+   "m": "seg_adj_op",
+   "period": "current",
+   "raw": "(4,531)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Adjustment (Note 1)",
+   "quote": "Segment operating income          9,771      1,491      2,490      1,622     15,375      (4,531)    10,844"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "62,375",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Digital Entertainment",
+   "quote": "Total               62,375     13,330      5,969      4,747     86,422        (752)    85,669"
+  },
+  {
+   "m": "seg_de_op",
+   "period": "prior",
+   "raw": "2,745",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Digital Entertainment",
+   "quote": "Segment operating income          2,745      1,481      2,129      1,290      7,646      (4,548)     3,097"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "13,330",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Amusement",
+   "quote": "Total               62,375     13,330      5,969      4,747     86,422        (752)    85,669"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "1,481",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Amusement",
+   "quote": "Segment operating income          2,745      1,481      2,129      1,290      7,646      (4,548)     3,097"
+  },
+  {
+   "m": "seg_pub_rev",
+   "period": "prior",
+   "raw": "5,969",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Publication",
+   "quote": "Total               62,375     13,330      5,969      4,747     86,422        (752)    85,669"
+  },
+  {
+   "m": "seg_pub_op",
+   "period": "prior",
+   "raw": "2,129",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Publication",
+   "quote": "Segment operating income          2,745      1,481      2,129      1,290      7,646      (4,548)     3,097"
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "prior",
+   "raw": "4,747",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Merchandising",
+   "quote": "Total               62,375     13,330      5,969      4,747     86,422        (752)    85,669"
+  },
+  {
+   "m": "seg_md_op",
+   "period": "prior",
+   "raw": "1,290",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Merchandising",
+   "quote": "Segment operating income          2,745      1,481      2,129      1,290      7,646      (4,548)     3,097"
+  },
+  {
+   "m": "seg_adj_op",
+   "period": "prior",
+   "raw": "(4,548)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Adjustment (Note 1)",
+   "quote": "Segment operating income          2,745      1,481      2,129      1,290      7,646      (4,548)     3,097"
+  }
+ ]
+}

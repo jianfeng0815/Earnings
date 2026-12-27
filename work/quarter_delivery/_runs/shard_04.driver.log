@@ -1,2 +1,28 @@
 SHARD shard_04 units 22 workers 3 inner 3
 SHARD_ROUND shard_04 1 todo 22
+DONE cmge 2025Q2 pass False errors 2 rc 0 s 635.6
+DONE bandai 2026Q1 pass False errors 1 rc 0 s 732.6
+DONE cyberagent 2024Q4 pass False errors 1 rc 0 s 751.6
+DONE giant 2026Q1 pass True errors 0 rc 0 s 151.0
+DONE gbits 2026Q2 pass False errors 2 rc 0 s 847.8
+DONE kingsoft 2024Q3 pass False errors 3 rc 0 s 504.5
+DONE kakaogames 2025Q2 pass False errors 5 rc 0 s 1810.2
+DONE konami 2025Q2 pass False errors 6 rc 0 s 733.8
+DONE ncsoft 2025Q3 pass False errors 4 rc 0 s 727.5
+DONE embracer 2024Q1 pass False errors 8 rc 0 s 3076.4
+DONE neowiz 2024Q3 pass False errors 6 rc 0 s 1041.0
+DONE neowiz 2025Q2 pass False errors 1 rc 0 s 898.7
+DONE netmarble 2026Q1 pass False errors 2 rc 0 s 754.7
+DONE paradox 2025Q3 pass False errors 5 rc 0 s 799.0
+DONE perfect 2025Q1 pass False errors 2 rc 0 s 475.2
+DONE perfect 2024Q2 pass False errors 1 rc 0 s 920.6
+DONE perfect 2024Q4 pass True errors 0 rc 0 s 965.3
+DONE playtika 2024Q1 pass False errors 8 rc 0 s 600.3
+DONE playtika 2026Q2 pass False errors 7 rc 0 s 746.0
+DONE sea 2024Q1 pass False errors 4 rc 0 s 634.7
+DONE remedy 2024Q2 pass False errors 10 rc 0 s 1295.7
+DONE segasammy 2025Q2 pass False errors 5 rc 0 s 834.4
+SHARD_ROUND shard_04 2 todo 2
+DONE segasammy 2025Q2 pass True errors 0 rc 0 s 578.7
+DONE remedy 2024Q2 pass True errors 0 rc 0 s 620.7
+SHARD_SUMMARY shard_04 {'pass': 22}

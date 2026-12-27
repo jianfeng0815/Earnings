@@ -1,0 +1,324 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "731.1",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Revenues",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Revenues | 731.1 | 696.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "696.0",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Revenues",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Revenues | 731.1 | 696.0"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "current",
+   "raw": "192.9",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Cost of revenue",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Cost of revenue | 192.9 | 195.8"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "prior",
+   "raw": "195.8",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Cost of revenue",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Cost of revenue | 192.9 | 195.8"
+  },
+  {
+   "m": "rnd",
+   "period": "current",
+   "raw": "96.4",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Research and development",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Research and development | 96.4 | 114.5"
+  },
+  {
+   "m": "rnd",
+   "period": "prior",
+   "raw": "114.5",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Research and development",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Research and development | 96.4 | 114.5"
+  },
+  {
+   "m": "snm",
+   "period": "current",
+   "raw": "252.6",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Sales and marketing",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Sales and marketing | 252.6 | 257.7"
+  },
+  {
+   "m": "snm",
+   "period": "prior",
+   "raw": "257.7",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Sales and marketing",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Sales and marketing | 252.6 | 257.7"
+  },
+  {
+   "m": "gna",
+   "period": "current",
+   "raw": "54.1",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "General and administrative",
+   "col": "Three months ended June 30, 2026",
+   "quote": "General and administrative | 54.1 | 17.9"
+  },
+  {
+   "m": "gna",
+   "period": "prior",
+   "raw": "17.9",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "General and administrative",
+   "col": "Three months ended June 30, 2025",
+   "quote": "General and administrative | 54.1 | 17.9"
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "596.5",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Total costs and expenses",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Total costs and expenses | 596.5 | 586.3"
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "586.3",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Total costs and expenses",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Total costs and expenses | 596.5 | 586.3"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "134.6",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Operating income (loss)",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Operating income (loss) | 134.6 | 109.7"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "109.7",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Operating income (loss)",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Operating income (loss) | 134.6 | 109.7"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "48.0",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Net income (loss)",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Net income (loss) | 48.0 | 33.2"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "33.2",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Net income (loss)",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Net income (loss) | 48.0 | 33.2"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "206.1",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Adjusted EBITDA",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Adjusted EBITDA | 206.1 | 167.0"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "167.0",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Adjusted EBITDA",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Adjusted EBITDA | 206.1 | 167.0"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.0",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average DAUs",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Average DAUs | 8.0 | 8.8"
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "8.8",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average DAUs",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Average DAUs | 8.0 | 8.8"
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "367",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average DPUs (in thousands)",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Average DPUs (in thousands) | 367 | 378"
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "378",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average DPUs (in thousands)",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Average DPUs (in thousands) | 367 | 378"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "4.6",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average Daily Payer Conversion",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Average Daily Payer Conversion | 4.6 | 4.3"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "4.3",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average Daily Payer Conversion",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Average Daily Payer Conversion | 4.6 | 4.3"
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "1.01",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "ARPDAU",
+   "col": "Three months ended June 30, 2026",
+   "quote": "ARPDAU | 1.01 | 0.87"
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.87",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "ARPDAU",
+   "col": "Three months ended June 30, 2025",
+   "quote": "ARPDAU | 1.01 | 0.87"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "24.8",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average MAUs",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Average MAUs | 24.8 | 30.0"
+  },
+  {
+   "m": "mau",
+   "period": "prior",
+   "raw": "30.0",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "Average MAUs",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Average MAUs | 24.8 | 30.0"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "current",
+   "raw": "286.9",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Direct-to-consumer platforms | 286.9 | 175.9"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "prior",
+   "raw": "175.9",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Direct-to-consumer platforms | 286.9 | 175.9"
+  },
+  {
+   "m": "cash_sti",
+   "period": "current",
+   "raw": "438.5",
+   "factor": 1,
+   "src": "A14.2",
+   "row": "Our cash and cash equivalents and short-term investments totaled",
+   "col": "June 30, 2026",
+   "quote": "Our cash and cash equivalents and short-term investments totaled $438.5 million and $820.2 million at June 30, 2026 and December 31,"
+  },
+  {
+   "m": "cash_sti",
+   "period": "prior",
+   "raw": "820.2",
+   "factor": 1,
+   "src": "A14.2",
+   "row": "Our cash and cash equivalents and short-term investments totaled",
+   "col": "December 31, 2025",
+   "quote": "Our cash and cash equivalents and short-term investments totaled $438.5 million and $820.2 million at June 30, 2026 and December 31,"
+  }
+ ]
+}

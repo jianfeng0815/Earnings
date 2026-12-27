@@ -1,0 +1,14 @@
+UNIT ncsoft 2025Q3 files 2 blocks 12 chars 37746 batches 2
+READ ncsoft 2025Q3 (0, 15, 15)
+READ ncsoft 2025Q3 (1, 12, 12)
+FACTS ncsoft 2025Q3 (0, 26, 26)
+ASSEMBLE ncsoft 2025Q3 candidates 27 items 7
+AUDIT ncsoft 2025Q3 (0, 5, 6)
+AUDIT ncsoft 2025Q3 (1, 2, 4)
+VERIFY ncsoft 2025Q3 pass False errors 4 stats {'blocks': 12, 'batches': 2, 'source_chars': 37993, 'input_tokens': 28020, 'output_tokens': 189996, 'calls': 6, 'candidates': 27, 'facts': 26, 'facts_merged': 26, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 要点#2: non-game / empty-talk wording: 聚焦
+  ERR 复核发现未进表的重点: 业绩会问答称 Aion 2 已决定采用 less aggressive and more user-friendly 的 (B.2)
+
+=== STDERR ===

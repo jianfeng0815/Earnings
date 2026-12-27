@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Warhammer 40,000: Dawn of War 4预计由Q2改至Q3（3rd December）发行",
+   "ok": false,
+   "reason": "A2内容基本对应，但basis拆成两段且从句中开始，缺Fellowship Entertainment’s release of，并带上下一句开头The game，未连续覆盖完整句；按引文要求判false。"
+  },
+  {
+   "text": "战略指引：FY 2027/28预计发行下一款Kingdom Come、Darksiders 4与Tomb Raider: Catalyst",
+   "ok": false,
+   "reason": "basis为多段非连续摘录，未覆盖整句且缺Crystal Dynamics along with Flying Wild Hog and Eidos Montréal；FY 2027/28是下财年战略管线，下一款Kingdom Come也非具名产品。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "本季度 Gothic 1 Remake 成功新发行。",
+   "quote": "The growth in the quarter was driven by the Embracer operating segment, through a strong performance for its business areas Entertainment & Services and PC/Console, which saw the successful new release of Gothic 1 Remake."
+  },
+  {
+   "code": "A7",
+   "fact": "Stage Tour 定档 holiday 2026；Tomb Raider: Legacy of Atlantis 与 Metro 2039 均定档 February, 2027。",
+   "quote": "Stage Tour (holiday 2026), Tomb Raider: Legacy of Atlantis and Metro 2039 (both scheduled for February, 2027)."
+  },
+  {
+   "code": "A7",
+   "fact": "Magic The Gathering: The Hobbit 的 pre-orders tracking well，且其 release 定在 tomorrow, 14 August。",
+   "quote": "Within the Licensing business area, pre-orders for the trading card game Magic The Gathering: The Hobbit, from Wizards of the Coast, are tracking well, ahead of its release tomorrow, 14 August."
+  },
+  {
+   "code": "A2",
+   "fact": "Metro 2039 在 reveal 后达到 1 million wishlists，并以 record-breaking time 成为公司史上最快达到该里程碑的作品。",
+   "quote": "Momentum for Metro 2039, developed by our studio 4A Games, is strong. After its reveal, the game raced to 1 million wishlists in record-breaking time, reaching this milestone faster than any title in our history. Wishlists continue to grow ahead of expectation."
+  },
+  {
+   "code": "A6",
+   "fact": "本季 Fellowship Entertainment 的 top-5 catalog net sales drivers 包括 Kingdom Come: Deliverance II、Metro Exodus、Remnant II、Kingdom Come: Deliverance 和 Dead Island 2。",
+   "quote": "The top-5 catalog net sales drivers in the quarter included Kingdom Come: Deliverance II, Metro Exodus, Remnant II, Kingdom Come: Deliverance and Dead Island 2."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：FY 2027/28预计发行下一款Kingdom Come、Darksiders 4与Tomb Raider: Catalyst",
+   "reason": "下财年战略管线而非本季发生或本季将发生的产品事实；含未具名下一款Kingdom Come，且basis拆段不连续、未覆盖整句。"
+  }
+ ]
+}

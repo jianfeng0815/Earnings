@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Solo Leveling:ARISE收入占比13%，为Top revenue generators之一。",
+      "ok": true,
+      "reason": "A5引文为该块连续摘录且覆盖Top revenue generators整句；Solo Leveling:ARISE 13%逐字支持。"
+    },
+    {
+      "text": "产品数据：MARVEL Contest of Champions与Jackpot World收入占比各8%。",
+      "ok": true,
+      "reason": "A5引文连续覆盖整句；MARVEL Contest of Champions 8%、Jackpot World 8%逐字支持。"
+    },
+    {
+      "text": "产品数据：收入占比：Lotsa Slots、Cash Frenzy各7%，Raven2 6%。",
+      "ok": true,
+      "reason": "A5引文连续覆盖整句；Lotsa Slots 7%、Cash Frenzy 7%、Raven2 6%逐字支持。"
+    },
+    {
+      "text": "新品管线：2H24计划发布King Arthur: Legends Rise，并扩展Raven 2至Taiwan、Hong Kong、Macao。",
+      "ok": true,
+      "reason": "A8引文连续并覆盖到is planned.的整句；2H24、release、region expansion、Raven 2及三地区均逐字支持。"
+    },
+    {
+      "text": "新品管线：2025计划发布9款新作，含Game of Thrones: Kingsroad、The Seven Deadly Sins: Origin。",
+      "ok": true,
+      "reason": "A8引文连续覆盖In 2025...will be released完整发布句；9 new games、两个具名作品与未来发布状态一致。"
+    },
+    {
+      "text": "业绩会问答：问Alt9与Project SOL：Project SOL Red为Netmarble Neo新作，且与Alt9不同。",
+      "ok": true,
+      "reason": "B.1引文含回答正文而非只有标题；first question regarding Alt9 and Project SOL及Project SOL Red...Netmarble Neo...separate project from Alt9逐字支持，答者语境为CEO Kwon。"
+    },
+    {
+      "text": "业绩会问答：问Alt9 Project SOL：由CEO Kim Hyo-su开发，团队开发技能高。",
+      "ok": true,
+      "reason": "B.1引文连续覆盖完整回答段；Alt9 Project SOL is...developed by CEO Kim Hyo-su及this team has very high development skills逐字支持。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A8",
+      "fact": "G-Star 2024将展示2款游戏：Game of Thrones: Kingsroad与MONGIL: STAR DIVE。",
+      "quote": "•  At G-Star 2024, 2 games (Game of Thrones: Kingsroad, MONGIL: STAR DIVE) will be presented"
+    },
+    {
+      "code": "A8",
+      "fact": "A8的1H25/2H25新作阵容详细列出The King of Fighters AFK、RF ONLINE NEXT、The RED (TBD)、Seven Knights Re:BIRTH、MONGIL: STAR DIVE、Demis Re:Born、Solo Leveling:ARISE (Steam)，并给出品类/平台标注。",
+      "quote": "                 1H25                                          2H25\n\n    The King of Fighters AFK             RF ONLINE NEXT                           The RED (TBD)          The Seven Deadly Sins: Origin\n                                                                                                                                   Global / Open World RPG    Global / Collectible AFK RPG                Korea / MMORPG                                Korea / MMORPG\n\n  Game of Thrones: Kingsroad        Seven Knights Re:BIRTH          MONGIL: STAR DIVE            Demis Re:Born             Solo Leveling:ARISE\n    Global / Open World Action RPG          Global / Turn-based RPG               Global / Action RPG              Global / Collection RPG             Global / Action RPG\n                                                                                                                                                           (Steam)\n\n                                                                                                                            Mobile     PC      Console      G-StarLineup"
+    },
+    {
+      "code": "B.1",
+      "fact": "业绩会问答明确提及Alt9/Project SOL，并提到2025年下半年预定推出的The RED项目（分析师询问两者是否同一项目）。",
+      "quote": "첫 번째로 어제 알티나인과 프로젝트 솔이라는 프로젝트를 퍼블리싱 계약이 발표가 되었는데, 이게 2025년 하반기에 출시 예정인 더 레드 프로젝트인지 궁금하고, 그리고 앞으로 외부 게임의 퍼블리싱 수도 늘릴 계획이신지 궁금합니다."
+    }
+  ],
+  "junk": []
+}

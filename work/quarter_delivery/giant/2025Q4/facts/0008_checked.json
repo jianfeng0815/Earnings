@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "contract_liab",
+   "period": "current",
+   "raw": "1,709,601,232.68",
+   "factor": 1e-06,
+   "src": "A140",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": " 合计                                                 1,709,601,232.68                      633,543,789.64",
+   "file": "2025Q4_earnings_巨人网络_Annual_Report.txt",
+   "page": 140
+  },
+  {
+   "m": "contract_liab",
+   "period": "prior",
+   "raw": "633,543,789.64",
+   "factor": 1e-06,
+   "src": "A140",
+   "row": "合计",
+   "col": "期初余额",
+   "quote": " 合计                                                 1,709,601,232.68                      633,543,789.64",
+   "file": "2025Q4_earnings_巨人网络_Annual_Report.txt",
+   "page": 140
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "1,488,527,049.51",
+   "factor": 1e-06,
+   "src": "A145",
+   "row": "股本金额",
+   "col": "期末余额",
+   "quote": " 股本金额       1,488,527,049.51                                                          1,488,527,049.51",
+   "file": "2025Q4_earnings_巨人网络_Annual_Report.txt",
+   "page": 145
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "1,488,527,049.51",
+   "factor": 1e-06,
+   "src": "A145",
+   "row": "股本金额",
+   "col": "期初余额",
+   "quote": " 股本金额       1,488,527,049.51                                                          1,488,527,049.51",
+   "file": "2025Q4_earnings_巨人网络_Annual_Report.txt",
+   "page": 145
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+UNIT giant 2025Q3 files 1 blocks 11 chars 27524 batches 1
+READ giant 2025Q3 (0, 0, 0)
+FACTS giant 2025Q3 (0, 18, 18)
+ASSEMBLE giant 2025Q3 candidates 0 items 0
+AUDIT giant 2025Q3 (0, 0, 0)
+VERIFY giant 2025Q3 pass True errors 0 stats {'blocks': 11, 'batches': 1, 'source_chars': 27680, 'input_tokens': 27777, 'output_tokens': 20018, 'calls': 4, 'candidates': 0, 'facts': 18, 'facts_merged': 18, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

@@ -1,0 +1,12 @@
+UNIT pearlabyss 2024Q1 files 3 blocks 23 chars 53782 batches 2
+READ pearlabyss 2024Q1 (1, 27, 27)
+READ pearlabyss 2024Q1 (0, 25, 25)
+FACTS pearlabyss 2024Q1 (1, 0, 0)
+FACTS pearlabyss 2024Q1 (0, 26, 26)
+ASSEMBLE pearlabyss 2024Q1 candidates 51 items 8
+AUDIT pearlabyss 2024Q1 (0, 4, 12)
+AUDIT pearlabyss 2024Q1 (1, 7, 11)
+VERIFY pearlabyss 2024Q1 pass False errors 1 stats {'blocks': 23, 'batches': 2, 'source_chars': 54065, 'input_tokens': 44659, 'output_tokens': 215147, 'calls': 7, 'candidates': 51, 'facts': 26, 'facts_merged': 26, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 23, 'audit_missing_rejected_by_content_rules': 12, 'read_batches_without_candidates': 2}
+  ERR 要点#7: 禁用套话 看好
+
+=== STDERR ===

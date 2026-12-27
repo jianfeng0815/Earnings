@@ -1,0 +1,314 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "96,964",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Revenue",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "90,039",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Revenue",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "biz_profit",
+   "period": "current",
+   "raw": "27,647",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Business profit",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "biz_profit",
+   "period": "prior",
+   "raw": "25,149",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Business profit",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "27,732",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Operating profit",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "25,145",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Operating profit",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "27,890",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Profit before income taxes",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "26,546",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Profit before income taxes",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "19,834",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Profit for the period",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "19,160",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Profit for the period",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "19,834",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2025",
+   "col": "Profit attributable to owners of the parent",
+   "quote": "Three months ended June 30, 2025        96,964        27,647        27,732        27,890        19,834        19,834"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "19,160",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended June 30, 2024",
+   "col": "Profit attributable to owners of the parent",
+   "quote": "Three months ended June 30, 2024        90,039        25,149        25,145        26,546        19,160        19,160"
+  },
+  {
+   "m": "total_ci",
+   "period": "current",
+   "raw": "¥17,754",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total comprehensive income for the period",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Total comprehensive income for the period: Three months ended June 30, 2025: ¥17,754 million; (26.4)%"
+  },
+  {
+   "m": "total_ci",
+   "period": "prior",
+   "raw": "¥24,125",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total comprehensive income for the period",
+   "col": "Three months ended June 30, 2024",
+   "quote": "Three months ended June 30, 2024: ¥24,125 million; 26.4%"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "¥73,315",
+   "factor": 1,
+   "src": "A4",
+   "row": "Digital Entertainment",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Digital Entertainment                                 ¥64,202                   ¥73,315                     14.2"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "¥64,202",
+   "factor": 1,
+   "src": "A4",
+   "row": "Digital Entertainment",
+   "col": "Three months ended June 30, 2024",
+   "quote": "Digital Entertainment                                 ¥64,202                   ¥73,315                     14.2"
+  },
+  {
+   "m": "seg_arcade_rev",
+   "period": "current",
+   "raw": "4,554",
+   "factor": 1,
+   "src": "A4",
+   "row": "Amusement",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Amusement                                             4,915                      4,554                        (7.3)"
+  },
+  {
+   "m": "seg_arcade_rev",
+   "period": "prior",
+   "raw": "4,915",
+   "factor": 1,
+   "src": "A4",
+   "row": "Amusement",
+   "col": "Three months ended June 30, 2024",
+   "quote": "Amusement                                             4,915                      4,554                        (7.3)"
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "current",
+   "raw": "7,513",
+   "factor": 1,
+   "src": "A4",
+   "row": "Gaming & Systems",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Gaming & Systems                                      9,698                      7,513                      (22.5)"
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "prior",
+   "raw": "9,698",
+   "factor": 1,
+   "src": "A4",
+   "row": "Gaming & Systems",
+   "col": "Three months ended June 30, 2024",
+   "quote": "Gaming & Systems                                      9,698                      7,513                      (22.5)"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "current",
+   "raw": "12,079",
+   "factor": 1,
+   "src": "A4",
+   "row": "Sports",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Sports                                                11,836                    12,079                       2.1"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "prior",
+   "raw": "11,836",
+   "factor": 1,
+   "src": "A4",
+   "row": "Sports",
+   "col": "Three months ended June 30, 2024",
+   "quote": "Sports                                                11,836                    12,079                       2.1"
+  },
+  {
+   "m": "seg_de_bp",
+   "period": "current",
+   "raw": "¥27,868",
+   "factor": 1,
+   "src": "A5",
+   "row": "business profit for the three months ended June 30, 2025",
+   "col": "three months ended June 30, 2025",
+   "quote": "three months ended June 30, 2025 amounted to ¥27,868 million (a year-on-year increase of 17.0%)."
+  },
+  {
+   "m": "seg_arcade_bp",
+   "period": "current",
+   "raw": "¥547",
+   "factor": 1,
+   "src": "A6",
+   "row": "business profit for the three months ended June 30, 2025",
+   "col": "months ended June 30, 2025",
+   "quote": "months ended June 30, 2025 amounted to ¥547 million (a year-on-year decrease of 29.4%)."
+  },
+  {
+   "m": "seg_gs_bp",
+   "period": "current",
+   "raw": "¥166",
+   "factor": -1,
+   "src": "A6",
+   "row": "business loss for the three months ended June 30, 2025",
+   "col": "months ended June 30, 2025",
+   "quote": "months ended June 30, 2025 amounted to ¥166 million"
+  },
+  {
+   "m": "seg_gs_bp",
+   "period": "prior",
+   "raw": "¥1,278",
+   "factor": 1,
+   "src": "A6",
+   "row": "business profit for the three months ended June 30, 2024",
+   "col": "June 30, 2024",
+   "quote": "June 30, 2024 amounted to ¥1,278 million"
+  },
+  {
+   "m": "seg_sports_bp",
+   "period": "current",
+   "raw": "¥426",
+   "factor": 1,
+   "src": "A7",
+   "row": "business profit for the three months ended June 30, 2025",
+   "col": "months ended June 30, 2025",
+   "quote": "months ended June 30, 2025 amounted to ¥426 million (a year-on-year increase of 75.3%)."
+  },
+  {
+   "m": "pilates_studios",
+   "period": "current",
+   "raw": "64",
+   "factor": 1,
+   "src": "A7",
+   "row": "“Pilates Mirror”",
+   "col": "total number of studios",
+   "quote": "Prefecture, bringing the total number of studios to 64. “Pilates Mirror” has been well received by"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "651,547",
+   "factor": 1,
+   "src": "A1",
+   "row": "June 30, 2025",
+   "col": "Total assets",
+   "quote": "June 30, 2025                       651,547               486,132               486,116              74.6%"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "486,132",
+   "factor": 1,
+   "src": "A1",
+   "row": "June 30, 2025",
+   "col": "Total equity",
+   "quote": "June 30, 2025                       651,547               486,132               486,116              74.6%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "74.6%",
+   "factor": 1,
+   "src": "A1",
+   "row": "June 30, 2025",
+   "col": "Ratio of equity attributable to owners of the parent",
+   "quote": "June 30, 2025                       651,547               486,132               486,116              74.6%"
+  }
+ ]
+}

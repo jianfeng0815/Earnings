@@ -1,0 +1,92 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《Smart Pachislot Golden Kamuy》Apr. 2024，12,865 units，Medium New Series。",
+      "ok": true,
+      "reason": "引文为 B21 表格行从产品名到 Sort 的连续摘录，逐字覆盖要点全部字段；属具名产品 KPI，不是纯财务复述。"
+    },
+    {
+      "text": "产品数据：《P Initial D 2nd》Jun. 2024，9,082 units，High Middle New Series。",
+      "ok": true,
+      "reason": "引文为 B21 完整产品行连续摘录；★是 Lucky Trigger 标记，P Initial D 2nd 与 Jun. 2024、9,082 units、High Middle、New Series 均对应。"
+    },
+    {
+      "text": "新品管线：《Metaphor: ReFantazio》定档2024年10月11日，《SONIC X SHADOW GENERATIONS》定档2024年10月25日。",
+      "ok": true,
+      "reason": "两条 B16 引文均为 Roll-out Schedule 中的连续产品行，Launch 日期、Global、Multi-platform 与定档状态一致，无数字或因果偏差。"
+    },
+    {
+      "text": "新品管线：《e Hokuto No Ken 10》为集团首款智能柏青哥机，全国安装自2024年8月5日起。",
+      "ok": true,
+      "reason": "B20 引文连续覆盖 Nationwide installation: from Aug. 5, 2024；B19 同批明确 our first smart pachinko 与 Q2 launch 计划，支持集团首款/计划状态，未见因果或数字冲突。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B16",
+      "fact": "《Shin Megami Tensei Ⅴ Vengeance》Jun. 14, 2024 上线/Launch，Global，Multi-platform。",
+      "quote": "Shin Megami Tensei Ⅴ Vengeance                              Jun. 14, 2024         Global              Multi-platform"
+    },
+    {
+      "code": "B16",
+      "fact": "《Super Monkey Ball Banana Rumble》Jun. 25, 2024 上线/Launch，Global，Nintendo Switch™。",
+      "quote": "Super Monkey Ball Banana Rumble                              Jun. 25, 2024         Global          Nintendo Switch™"
+    },
+    {
+      "code": "B16",
+      "fact": "《Persona5：The Phantom X》Apr. 12, 2024，iOS/Android，*Licensing out。",
+      "quote": "                  F2P        Persona5：The Phantom X                                        Apr. 12, 2024                            iOS/Android      *Licensing out"
+    },
+    {
+      "code": "B16",
+      "fact": "《Sonic Rumble》This Winter 上线/Launch，Global，iOS/Android。",
+      "quote": "                                    Sonic Rumble                                                  This Winter          Global             iOS/Android"
+    },
+    {
+      "code": "B21",
+      "fact": "《Smart Pachislot Psalms of Planets Eureka Seven 4 HI-EVOLUTION》May 2024 安装，13,600 units，Medium，New Series。",
+      "quote": "Smart Pachislot Psalms of Planets Eureka Seven 4\n                                                                       May 2024              13,600 units      Medium         New Series\n                     HI-EVOLUTION"
+    },
+    {
+      "code": "B21",
+      "fact": "《Smart Pachislot BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.》Jun. 2024 安装，9,483 units，Medium，New Series。",
+      "quote": "Smart Pachislot BOFURI: I Don't Want to Get Hurt,\n                                                                                                     Jun. 2024                9,483 units      Medium         New Series\n                        so I'll Max Out My Defense."
+    },
+    {
+      "code": "B21",
+      "fact": "《Smart Pachislot Shin Hokuto Muso》Jul. 2024 计划，High，New Series。",
+      "quote": "                   In or   Smart Pachislot Shin Hokuto Muso                                               Jul. 2024                       -                  High          New Series\n                  after Q2"
+    },
+    {
+      "code": "B21",
+      "fact": "《A-SLOT+ KONOSUBA -God's blessing on this wonderful world!》Sep. 2024 计划，Low，Specification Change。",
+      "quote": "                  after Q2                     A-SLOT+ KONOSUBA -God's blessing on this wonderful world!         Sep. 2024                      -               Low          Specification Change"
+    },
+    {
+      "code": "B21",
+      "fact": "《Smart Pachislot Initial D 2nd》Oct. 2024 计划，Medium，New Series。",
+      "quote": "                        Smart Pachislot Initial D 2nd                                           Oct. 2024                       -              Medium         New Series"
+    },
+    {
+      "code": "B21",
+      "fact": "《P Bakemonogatari》Apr. 2024，5,173 units，High Middle/ Light Middle*3，New Series。",
+      "quote": "  Pachinko    Q1    P Bakemonogatari                                                   Apr. 2024               5,173 units High Middle/ Light Middle*3    New Series"
+    },
+    {
+      "code": "B21",
+      "fact": "《P The Seven deadly Sins 2 1000 Divine Cuts VER.》May 2024，3,395 units，Light Middle，Specification Change。",
+      "quote": "                    P The Seven deadly Sins 2 1000 Divine Cuts VER.               May 2024               3,395 units      Light Middle      Specification Change"
+    },
+    {
+      "code": "B21",
+      "fact": "《★Dejihane P Psalms of Planets Eureka Seven ANEMONE 99ver.》Aug. 2024 计划，Light，Specification Change。",
+      "quote": "                  after Q2                        ★Dejihane P Psalms of Planets Eureka Seven ANEMONE 99ver.        Aug. 2024                       -                     Light          Specification Change"
+    },
+    {
+      "code": "B21",
+      "fact": "《P IKUSA no KO Legend of Oda Nobunaga》Sep. 2024 计划，High Middle，New Series。",
+      "quote": "                    P IKUSA no KO Legend of Oda Nobunaga                         Sep. 2024                      -               High Middle        New Series"
+    }
+  ],
+  "junk": []
+}

@@ -1,0 +1,344 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "232,377",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net Sales",
+   "col": "FY2026 Q1",
+   "quote": "Net Sales                                   232,377           203,842            14.0%           242,037             -4.0%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "203,842",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net Sales",
+   "col": "FY2025 Q1",
+   "quote": "Net Sales                                   232,377           203,842            14.0%           242,037             -4.0%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "74,973",
+   "factor": 1,
+   "src": "B10",
+   "row": "Gross profit",
+   "col": "FY2026 Q1",
+   "quote": "Gross profit            74,973            53,979            38.9%            80,745             -7.1%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "53,979",
+   "factor": 1,
+   "src": "B10",
+   "row": "Gross profit",
+   "col": "FY2025 Q1",
+   "quote": "Gross profit            74,973            53,979            38.9%            80,745             -7.1%"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "51,578",
+   "factor": 1,
+   "src": "B10",
+   "row": "SG&A expenses",
+   "col": "FY2026 Q1",
+   "quote": "SG&A expenses            51,578            45,678            12.9%            57,842            -10.8%"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "45,678",
+   "factor": 1,
+   "src": "B10",
+   "row": "SG&A expenses",
+   "col": "FY2025 Q1",
+   "quote": "SG&A expenses            51,578            45,678            12.9%            57,842            -10.8%"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "23,395",
+   "factor": 1,
+   "src": "B10",
+   "row": "Operating income",
+   "col": "FY2026 Q1",
+   "quote": "Operating income                             23,395             8,301           181.8%            22,903             2.1%"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "8,301",
+   "factor": 1,
+   "src": "B10",
+   "row": "Operating income",
+   "col": "FY2025 Q1",
+   "quote": "Operating income                             23,395             8,301           181.8%            22,903             2.1%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "24,212",
+   "factor": 1,
+   "src": "B10",
+   "row": "Ordinary income",
+   "col": "FY2026 Q1",
+   "quote": "Ordinary income                              24,212             8,806           174.9%            23,111             4.8%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "8,806",
+   "factor": 1,
+   "src": "B10",
+   "row": "Ordinary income",
+   "col": "FY2025 Q1",
+   "quote": "Ordinary income                              24,212             8,806           174.9%            23,111             4.8%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "current",
+   "raw": "0.2",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary income",
+   "col": "FY2026 Q1",
+   "quote": "Extraordinary income                 0.2             1,711           -100.0%              59            -99.6%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "prior",
+   "raw": "1,711",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary income",
+   "col": "FY2025 Q1",
+   "quote": "Extraordinary income                 0.2             1,711           -100.0%              59            -99.6%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "current",
+   "raw": "229",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary loss",
+   "col": "FY2026 Q1",
+   "quote": "Extraordinary loss             229             1,312            -82.5%             3,700            -93.8%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "prior",
+   "raw": "1,312",
+   "factor": 1,
+   "src": "B10",
+   "row": "Extraordinary loss",
+   "col": "FY2025 Q1",
+   "quote": "Extraordinary loss             229             1,312            -82.5%             3,700            -93.8%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "23,982",
+   "factor": 1,
+   "src": "B10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2026 Q1",
+   "quote": "23,982             9,206           160.5%            19,470            23.2%"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "9,206",
+   "factor": 1,
+   "src": "B10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2025 Q1",
+   "quote": "23,982             9,206           160.5%            19,470            23.2%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "12,462",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2026 Q1",
+   "quote": "12,462             5,071           145.7%             7,564            64.7%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "5,071",
+   "factor": 1,
+   "src": "B10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2025 Q1",
+   "quote": "12,462             5,071           145.7%             7,564            64.7%"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "356,539",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current assets",
+   "col": "End of Dec. 2025",
+   "quote": "Current assets                       356,539           367,429             -3.0%           390,215             -8.6%"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "367,429",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current assets",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Current assets                       356,539           367,429             -3.0%           390,215             -8.6%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "189,158",
+   "factor": 1,
+   "src": "B11",
+   "row": "(Cash deposits)",
+   "col": "End of Dec. 2025",
+   "quote": "(Cash deposits)                      189,158           205,583             -8.0%           229,849            -17.7%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "prior",
+   "raw": "205,583",
+   "factor": 1,
+   "src": "B11",
+   "row": "(Cash deposits)",
+   "col": "End of Dec. 2024 *2",
+   "quote": "(Cash deposits)                      189,158           205,583             -8.0%           229,849            -17.7%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "168,117",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed assets",
+   "col": "End of Dec. 2025",
+   "quote": "Fixed assets                        168,117           153,766             9.3%           166,908             0.7%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "prior",
+   "raw": "153,766",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed assets",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Fixed assets                        168,117           153,766             9.3%           166,908             0.7%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "524,692",
+   "factor": 1,
+   "src": "B11",
+   "row": "Total assets",
+   "col": "End of Dec. 2025",
+   "quote": "Total assets                         524,692           521,241             0.7%           557,162             -5.8%"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "521,241",
+   "factor": 1,
+   "src": "B11",
+   "row": "Total assets",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Total assets                         524,692           521,241             0.7%           557,162             -5.8%"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "152,722",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current liabilities",
+   "col": "End of Dec. 2025",
+   "quote": "Current liabilities                     152,722           173,182            -11.8%           177,791            -14.1%"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "173,182",
+   "factor": 1,
+   "src": "B11",
+   "row": "Current liabilities",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Current liabilities                     152,722           173,182            -11.8%           177,791            -14.1%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "104,485",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed liabilities",
+   "col": "End of Dec. 2025",
+   "quote": "Fixed liabilities                       104,485            99,787             4.7%           103,689             0.8%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "prior",
+   "raw": "99,787",
+   "factor": 1,
+   "src": "B11",
+   "row": "Fixed liabilities",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Fixed liabilities                       104,485            99,787             4.7%           103,689             0.8%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "170,151",
+   "factor": 1,
+   "src": "B11",
+   "row": "Shareholders' equity",
+   "col": "End of Dec. 2025",
+   "quote": "Shareholders' equity                170,151           139,260            22.2%           166,285             2.3%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "prior",
+   "raw": "139,260",
+   "factor": 1,
+   "src": "B11",
+   "row": "Shareholders' equity",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Shareholders' equity                170,151           139,260            22.2%           166,285             2.3%"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "267,484",
+   "factor": 1,
+   "src": "B11",
+   "row": "Net Assets",
+   "col": "End of Dec. 2025",
+   "quote": "Net Assets                         267,484           248,271             7.7%           275,681             -3.0%"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "248,271",
+   "factor": 1,
+   "src": "B11",
+   "row": "Net Assets",
+   "col": "End of Dec. 2024 *2",
+   "quote": "Net Assets                         267,484           248,271             7.7%           275,681             -3.0%"
+  }
+ ]
+}

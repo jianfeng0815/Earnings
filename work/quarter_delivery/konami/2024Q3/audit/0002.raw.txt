@@ -1,0 +1,117 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《Momotaro Dentetsu - Showa Heisei Reiwa mo teiban! -》销量超过四百万份。",
+      "ok": false,
+      "reason": "B8 引文只是 bullet 句末片段，未从“Announced...”覆盖整句；虽逐字出现 four million copies，但不满足整句连续核验要求。"
+    },
+    {
+      "text": "新品管线：《eBaseball™: MLB PRO SPIRIT》定档Oct '24，覆盖10 Countries/Regions。",
+      "ok": true,
+      "reason": "B11 表格三行连续摘录覆盖该产品行，逐字支持 eBaseball™: MLB PRO SPIRIT、Oct '24、10 Countries/Regions；Pipeline/Release Date 语境支持定档。"
+    },
+    {
+      "text": "分析：《eFootball™》强劲表现由重大更新和新功能驱动。",
+      "ok": true,
+      "reason": "本批 B7 行覆盖整条 bullet，driven by 明确连接 eFootball™ 的 sustained strong performance 与 major update and new features，因果强度一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B7",
+      "fact": "本季公告 eBaseball™: MLB PRO SPIRIT，内容包含 MLB players including KONAMI baseball game ambassador Shohei Ohtani。",
+      "quote": "➢Announced                   : MLB PRO SPIRIT featuring MLB players including KONAMI baseball game ambassador Shohei Ohtani                        eBaseball™"
+    },
+    {
+      "code": "B9",
+      "fact": "本季在 Nebraska 和 Oklahoma 的 casino facilities 安装 SYNKROS。",
+      "quote": "➢Installed SYNKROS at casino facilities in Nebraska and Oklahoma"
+    },
+    {
+      "code": "B11",
+      "fact": "PAWAFURU PUROYAKYU 2024-2025 于 Jul '24 在日本发行，业务段 DE。",
+      "quote": "PAWAFURU PUROYAKYU 2024-2025                                 Japan           Jul '24       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "CYGNI: All Guns Blazing 于 Aug '24 在 Global 发行，业务段 DE。",
+      "quote": "CYGNI: All Guns Blazing                                                  Global        Aug '24       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "Castlevania Dominus Collection 于 Aug '24 在 Global 发行，业务段 DE。",
+      "quote": "Castlevania Dominus Collection                                            Global        Aug '24       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "SILENT HILL 2 定档 Oct '24，Global，业务段 DE。",
+      "quote": "SILENT HILL 2                                                           Global        Oct '24       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "Professional Baseball Spirits 2024-2025 定档 Oct '24，Japan, Asia，业务段 DE。",
+      "quote": "Professional Baseball Spirits 2024-2025                                 Japan, Asia      Oct '24       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "Yu-Gi-Oh! EARLY DAYS COLLECTION 定档 Feb '25，Global，业务段 DE。",
+      "quote": "Yu-Gi-Oh! EARLY DAYS COLLECTION                                    Global        Feb '25       DE"
+    },
+    {
+      "code": "B11",
+      "fact": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars 定档 Mar '25，Global，业务段 DE。",
+      "quote": "Suikoden I&II HD Remaster\n                                                              PlayStation®4,          Global       Mar '25       DE\n         Gate Rune and Dunan Unification Wars"
+    },
+    {
+      "code": "B11",
+      "fact": "TOKIMEKI MEMORIAL forever with you emotional 定档 2025，Japan，业务段 DE。",
+      "quote": "TOKIMEKI MEMORIAL\n                                                           Nintendo Switch™        Japan         2025       DE\n            forever with you emotional"
+    },
+    {
+      "code": "B12",
+      "fact": "PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES! 于 Jul '24 在日本上线，Arcade Machine (Medal Game)，业务段 AM。",
+      "quote": "PAWAFURU PUROYAKYU                  Arcade Machine\n                                                                     Japan             Jul '24       AM\n       KAIMAKU MEDAL SERIES!                   (Medal Game)"
+    },
+    {
+      "code": "B12",
+      "fact": "PUKURE 于 Jul '24 在日本上线，Arcade Machine (Prize Game)，业务段 AM。",
+      "quote": "Arcade Machine\n      PUKURE                                                     Japan             Jul '24       AM\n                                                              (Prize Game)"
+    },
+    {
+      "code": "B12",
+      "fact": "Kyokara Ore Wa!! Pachislot Hen 定档 Oct '24，Japan，Pachislot Machine，业务段 AM。",
+      "quote": "Kyokara Ore Wa!! Pachislot Hen                Pachislot Machine      Japan          Oct '24       AM"
+    },
+    {
+      "code": "B12",
+      "fact": "MINECRAFT DUNGEONS ARCADE 定档 Nov '24，Japan，Arcade Machine (Video Game)，业务段 AM。",
+      "quote": "Arcade Machine\n      MINECRAFT DUNGEONS ARCADE                              Japan        Nov '24       AM\n                                                        (Video Game)"
+    },
+    {
+      "code": "B12",
+      "fact": "Monster Retsuden Orecabattle 2 定档 Dec '24，Japan，Arcade Machine (Video Game)，业务段 AM。",
+      "quote": "Arcade Machine\n         Monster Retsuden Orecabattle 2                                  Japan         Dec '24       AM\n                                                        (Video Game)"
+    },
+    {
+      "code": "B12",
+      "fact": "Momotaro Dentetsu - Pachislot mo teiban! - 定档 Dec '24，Japan，Pachislot Machine，业务段 AM。",
+      "quote": "Momotaro Dentetsu - Pachislot mo teiban! -     Pachislot Machine      Japan         Dec '24       AM"
+    },
+    {
+      "code": "B12",
+      "fact": "Anima Lotta Yusya Anima to Ryu no Hiho 定档 Jan '25，Japan，Arcade Machine (Medal Game)，业务段 AM。",
+      "quote": "Arcade Machine\n        Anima Lotta Yusya Anima to Ryu no Hiho                           Japan          Jan '25       AM\n                                                     (Medal Game)"
+    },
+    {
+      "code": "B12",
+      "fact": "Bingo Frenzy Stampede™ 定档 FY2025 Q3，North America，Gaming Content，业务段 GS。",
+      "quote": "North\n         Bingo Frenzy Stampede™                  Gaming Content                  FY2025 Q3      GS\n                                                                                                                                                                                                                                        America"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：《Momotaro Dentetsu - Showa Heisei Reiwa mo teiban! -》销量超过四百万份。",
+      "reason": "当前 basis 仅截取 B8 句末短语，未覆盖整句，不满足连续摘录且覆盖整句的进表核验要求。"
+    }
+  ]
+}

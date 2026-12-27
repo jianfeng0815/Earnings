@@ -1,0 +1,29 @@
+{
+ "slug": "mixi",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 58,
+  "batches": 4,
+  "source_chars": 117064,
+  "input_tokens": 80029,
+  "output_tokens": 230281,
+  "calls": 13,
+  "candidates": 18,
+  "facts": 34,
+  "facts_merged": 34,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 7,
+  "audit_missing_rejected_by_content_rules": 5,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_MIXI_Consolidated_Financial_Results.txt",
+  "2025Q4_presentation_MIXI_Presentation.txt",
+  "2025Q4_transcript_MIXI_QA.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

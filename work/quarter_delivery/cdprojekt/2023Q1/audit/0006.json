@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《The Witcher 3: Wild Hunt》销量达5000万份；《Witchers 1, 2 and 3》三部曲总销量超7500万份。",
+   "ok": true,
+   "reason": "两段引文均为 C.1 连续完整句；The Witcher 3: Wild Hunt / Witchers 1, 2 and 3、50 million / over 75 million 与 hit/reached 状态逐字支持，未把后续第三方榜单句写入要点。"
+  },
+  {
+   "text": "业绩会问答：问《Phantom Liberty》是否Q3/Q4；MN答不具体指引发行日，6月给更多细节。",
+   "ok": true,
+   "reason": "C.1 中 P1 问题句逐字给出 Phantom Liberty 与 Q3 or Q4 of this year；basis 连续完整覆盖 MN 回答正文，答者、not guiding specifically on release dates 与 come June 给更多细节均一致。"
+  },
+  {
+   "text": "业绩会问答：问《Cyberpunk》销量是否未达新大关；MN答《The Witcher 3》新关口已公布，Cyberpunk下一轮关口再公布。",
+   "ok": true,
+   "reason": "Q2 问题与 MN 回答为 C.2 连续摘录并覆盖整句；Cyberpunk、The Witcher 3、next large level/new threshold/next-round threshold 与未来分享消息的条件状态一致，无额外因果或数字。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "截至4月底，《Phantom Liberty》团队超过320人，正在项目最终阶段，并为最大团队。",
+   "quote": "As of the end of April, the Phantom Liberty team working on the final phase of the project, was over 320-people\nstrong. Making them our biggest team."
+  },
+  {
+   "code": "C.1",
+   "fact": "《Polaris》团队仍在增长并已达到220名开发者。",
+   "quote": "The Polaris team is still growing and has reached 220 developers."
+  },
+  {
+   "code": "C.1",
+   "fact": "5月早些时候，《Sirius》评估后确定新框架，团队构成因此改变，主要在 The Molasses Flood 侧；下一次图表红部分将更小。",
+   "quote": "First, Sirius: Following the evaluation of the game, we\ndecided, earlier this May, on a new framework for the Project. As a result, the composition of\nthe team has changed – mainly on The Molasses Flood's side. Therefore, next time - the red\npart of the chart will naturally be smaller."
+  },
+  {
+   "code": "C.1",
+   "fact": "《GWENT》开发团队将继续逐步缩小到今年年底。",
+   "quote": "So the GWENT development team will continue to\ngradually decrease in size till the end of this year."
+  },
+  {
+   "code": "C.2",
+   "fact": "问答说明《Phantom Liberty》发布后将投入资源做修补与更新；部分人员加入已进入开发阶段的《Polaris》，部分加入初期列为研究阶段支出的《Orion》。",
+   "quote": "Once Phantom Liberty is released we’ll definitely have to dedicate some resources to\npatching and updating Phantom Liberty; this will be represented by the yellow service costs\npart. Some people will join Polaris – that is already in the development phase, so it should\nboost the Polaris part of the blue bar – and some will join Orion, which will initially be\npresented in green, among research-phase expenditures."
+  }
+ ],
+ "junk": []
+}

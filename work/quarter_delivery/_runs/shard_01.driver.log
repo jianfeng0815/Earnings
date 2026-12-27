@@ -1,2 +1,24 @@
 SHARD shard_01 units 21 workers 3 inner 3
 SHARD_ROUND shard_01 1 todo 21
+DONE capcom 2024Q1 pass True errors 0 rc 0 s 593.5
+DONE bilibili 2025Q3 pass False errors 6 rc 0 s 674.8
+DONE giant 2025Q1 pass True errors 0 rc 0 s 159.9
+DONE cmge 2025Q4 pass False errors 13 rc 0 s 795.0
+DONE koeitecmo 2024Q3 pass True errors 0 rc 0 s 526.9
+DONE kaiying 2025Q2 pass False errors 1 rc 0 s 905.5
+DONE konami 2024Q4 pass False errors 1 rc 0 s 692.0
+DONE koeitecmo 2026Q2 pass False errors 1 rc 0 s 1107.9
+DONE kakaogames 2025Q3 pass False errors 6 rc 0 s 1700.5
+DONE ncsoft 2026Q1 pass False errors 1 rc 0 s 593.7
+DONE netmarble 2024Q2 pass False errors 2 rc 0 s 635.9
+DONE nexon 2024Q3 pass False errors 6 rc 0 s 626.0
+DONE pearlabyss 2024Q2 pass False errors 4 rc 0 s 797.3
+DONE nexon 2025Q3 pass False errors 4 rc 0 s 1308.9
+DONE paradox 2025Q4 pass False errors 6 rc 0 s 1432.8
+DONE playtika 2025Q2 pass False errors 7 rc 0 s 782.9
+DONE sea 2024Q2 pass False errors 21 rc 0 s 606.6
+DONE segasammy 2024Q1 pass False errors 1 rc 0 s 1085.3
+DONE shenzhou 2026Q2 pass False errors 1 rc 0 s 899.7
+DONE square 2024Q4 pass False errors 2 rc 0 s 562.3
+DONE segasammy 2025Q1 pass True errors 0 rc 0 s 2947.0
+SHARD_SUMMARY shard_01 {'pass': 21}

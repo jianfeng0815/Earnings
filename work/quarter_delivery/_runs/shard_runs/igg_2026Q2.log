@@ -1,0 +1,28 @@
+UNIT igg 2026Q2 files 3 blocks 137 chars 193591 batches 7
+READ igg 2026Q2 (1, 0, 0)
+READ igg 2026Q2 (3, 0, 0)
+READ igg 2026Q2 (2, 3, 3)
+READ igg 2026Q2 (0, 13, 13)
+READ igg 2026Q2 (5, 33, 33)
+READ igg 2026Q2 (4, 30, 14)
+READ igg 2026Q2 (6, 6, 6)
+ASSEMBLE igg 2026Q2 candidates 69 items 8
+AUDIT igg 2026Q2 (1, 0, 0)
+AUDIT igg 2026Q2 (3, 0, 0)
+AUDIT igg 2026Q2 (2, 0, 1)
+AUDIT igg 2026Q2 (0, 0, 7)
+AUDIT igg 2026Q2 (4, 0, 6)
+AUDIT igg 2026Q2 (6, 2, 1)
+AUDIT igg 2026Q2 (5, 7, 11)
+VERIFY igg 2026Q2 pass False errors 9 stats {'blocks': 137, 'batches': 7, 'source_chars': 195561, 'input_tokens': 150360, 'output_tokens': 305444, 'calls': 15, 'candidates': 69, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 25, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 11}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 要点#8: non-game / financial / vanity topic: 广告投放
+  ERR 要点#8: non-game / empty-talk wording: 广告投放
+
+=== STDERR ===

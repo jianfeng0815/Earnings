@@ -1,0 +1,50 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：第四季度《Life is Strange: Reunion》与《DRAGON QUEST VII Reimagined》超预期。",
+   "ok": false,
+   "reason": "产品名与Q4超预期有片段支持，但basis从fourth quarter截到expectations，未覆盖B3完整句，漏掉and several other factors also contributed to operating income，按覆盖整句要求不成立。"
+  },
+  {
+   "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》FY2025/3上线，FY2026/3受发布反冲影响但基本符合预期。",
+   "ok": true,
+   "reason": "B3完整连续句逐字支持Dawntrail、FY2025/3上线、FY2026/3受launch recoil影响及generally in line with expectations；范围、状态和强度一致。"
+  },
+  {
+   "text": "新品管线：《FINAL FANTASY XIV: Evercold》定档2027年1月；《Expansion 8.0》计划2026年6月25日上线。",
+   "ok": false,
+   "reason": "B3仅支持FINAL FANTASY XIV: Evercold于January 2027发售；本批B1-B8不支持Expansion 8.0于June 25, 2026上线，C11表格式片段也不在本批原文块，产品/日期与可核验引文不一致。"
+  },
+  {
+   "text": "新品管线：FY2027/3《DRAGON QUEST Smash/Grow》4月21日全球上线；《DISSIDIA DUELLUM FINAL FANTASY》3月上线。",
+   "ok": false,
+   "reason": "B4整句事实可支持两款上线信息，但basis用了两个不连续片段，首段以逗号截断、后段只是the March launch短语，未连续覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B3",
+   "fact": "《DRAGON QUEST X Online》已宣布追加包，业务动能保持稳健。",
+   "quote": "We have also announced an additional package for DRAGON QUEST X Online, and momentum in the business remains solid."
+  },
+  {
+   "code": "B5",
+   "fact": "《Magic: The Gathering》与《FINAL FANTASY》联动相关版税收入对FY2026/3业绩形成重大提振。",
+   "quote": "The main factor was royalty income related to the collaboration between Magic: The Gathering and FINAL FANTASY, which provided a major boost to FY2026/3 results."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：第四季度《Life is Strange: Reunion》与《DRAGON QUEST VII Reimagined》超预期。",
+   "reason": "当前basis为截断片段，不覆盖原文整句且漏掉其他贡献因素的限定，不能作为合格进表条目。"
+  },
+  {
+   "text": "新品管线：《FINAL FANTASY XIV: Evercold》定档2027年1月；《Expansion 8.0》计划2026年6月25日上线。",
+   "reason": "混入本批原文块无法核验的Expansion 8.0/June 25, 2026信息，与B3的Evercold January 2027不一致，属不支持的产品和日期。"
+  },
+  {
+   "text": "新品管线：FY2027/3《DRAGON QUEST Smash/Grow》4月21日全球上线；《DISSIDIA DUELLUM FINAL FANTASY》3月上线。",
+   "reason": "当前basis由同一句的两个不连续片段拼出，未连续摘录并覆盖整句，不能按该引文形式进表。"
+  }
+ ]
+}

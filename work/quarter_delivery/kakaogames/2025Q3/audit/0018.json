@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Chrono Odyssey》2025年6月首次全球CBT近200万名测试申请者；核心用户内测定明年初，年底前分享改进和开发状态。",
+   "ok": false,
+   "reason": "[A39]/[B.1]不是本批B.2块的连续摘录；B.2虽连续支持early next year等句，但块内未逐字支持2025年6月、近200万、首次全球CBT或development status，仅另句说分享enhancements。"
+  },
+  {
+   "text": "新品管线：《ArcheAge Chronicles》目标2026年内上线；未对外公开已约7-8次用户测试，年底前筹备明年上半年约100名西方核心用户测试。",
+   "ok": false,
+   "reason": "[A40]不是本批B.2块引文，B.2未逐字支持2026年内上线；B.2引文连续覆盖7-8次用户测试和约100名西方用户测试筹备，但整条上线目标无法由本批块完整覆盖。"
+  },
+  {
+   "text": "战略指引：四款新作未来六个月至一年安排多项测试和增强：Project Q、Project OQ、《Chrono Odyssey》、《ArcheAge Chronicles》。",
+   "ok": true,
+   "reason": "B.2引文为连续整句摘录，逐字含四个产品名、Four titles in total、many tests being scheduled及enhancements within remaining six months to one year；无数字、状态或因果拔高。"
+  },
+  {
+   "text": "业绩会问答：问《Odin》是否开发自有payment launchers并提供游戏内支付；答需行业整体决策。",
+   "ok": true,
+   "reason": "B.2中问句及Speaker 3回答正文均为连续整句摘录；Odin、own payment launchers、payments method and scheme within the game及overall decision as well as approach by the industry as a whole逐字对应，未宣称已实施或夸大因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "《Chrono Odyssey》本季问答说明正基于已进行CBT的用户反馈改善技术稳定性、UX/UI、叙事和战斗系统，并按地区/角色特性打磨、提升内容深度和质量。",
+   "quote": "If you look at, for instance, Chrono Odyssey, basically based upon the user feedback that we gained from the CBT that we had conducted, we're working towards not only ensuring tech stability, also improving UX and UI, but as well as strengthening the narrative, the combat system, and sharpening the edges. Doing the polishing work based on the region and character specific characteristics, making improvements to scale up quality in terms of the depth of the content as well as the quality."
+  },
+  {
+   "code": "B.2",
+   "fact": "《ArcheAge Chronicles》本季问答说明已持续多项内部验证和打磨，以提升沉浸感、创作深度和技术稳定性。",
+   "quote": "Many internal validations have been ongoing, to enhance immersiveness, the depth of the creation, and of course, tech stability as well. The polishing work has been going on."
+  },
+  {
+   "code": "B.2",
+   "fact": "《ArcheAge Chronicles》计划明年继续核心系统相关测试，以改善并验证游戏能力。",
+   "quote": "Basically, we are going to carry on with core system related tests to improve and to verify the game ability in next year."
+  },
+  {
+   "code": "B.2",
+   "fact": "《Project Q》《Project OQ》本季问答称由资深MMORPG工作室开发，结构和框架在深度/完成度上较成熟，并因韩国移动MMORPG市场竞争激烈而重点做原创性、差异化；同一段原文另写《Project O》聚焦独特战斗体验及跨群体RvR战斗，两款按此前时间表开发中。",
+   "quote": "For Project Q and Project OQ, you mentioned that as well. It is being developed by a well-seasoned MMORPG game studio, so the structure and the overall framework is highly developed in terms of the depth and in terms of the level of completeness. But mobile MMORPG market in Korea is highly competitive, so we're very much focusing on creating the originality, the differentiating characteristics, and the edge that the game offers. For Project O as well, we are focusing on really making a distinct combat experience, as well as the combat and the realm versus realm type of a fight across different groups to really maximize on the fun that the game offers. So these two game titles are currently going through the development process as according to the previously said timeline."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Chrono Odyssey》2025年6月首次全球CBT近200万名测试申请者；核心用户内测定明年初，年底前分享改进和开发状态。",
+   "reason": "整条含本批B.2块不能逐字核验的2025年6月、近200万申请者、首次全球CBT和development status；[A39]/[B.1]不是该块连续摘录，不宜按本批引文入表。"
+  },
+  {
+   "text": "新品管线：《ArcheAge Chronicles》目标2026年内上线；未对外公开已约7-8次用户测试，年底前筹备明年上半年约100名西方核心用户测试。",
+   "reason": "目标2026年内上线只见[A40]而非本批B.2块；B.2引文虽支持7-8次用户测试和约100名西方用户测试筹备，但整条上线日期无法由本批引文完整逐字覆盖。"
+  }
+ ]
+}

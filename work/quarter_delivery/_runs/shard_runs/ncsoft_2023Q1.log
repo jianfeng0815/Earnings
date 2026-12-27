@@ -1,0 +1,8 @@
+UNIT ncsoft 2023Q1 files 1 blocks 7 chars 212 batches 1
+READ ncsoft 2023Q1 (0, 0, 0)
+FACTS ncsoft 2023Q1 (0, 0, 0)
+ASSEMBLE ncsoft 2023Q1 candidates 0 items 0
+AUDIT ncsoft 2023Q1 (0, 0, 0)
+VERIFY ncsoft 2023Q1 pass True errors 0 stats {'blocks': 7, 'batches': 1, 'source_chars': 341, 'input_tokens': 3729, 'output_tokens': 2116, 'calls': 4, 'candidates': 0, 'facts': 0, 'facts_merged': 0, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

@@ -1,2 +1,27 @@
 SHARD shard_07 units 22 workers 3 inner 3
 SHARD_ROUND shard_07 1 todo 22
+DONE capcom 2024Q3 pass True errors 0 rc 0 s 772.4
+DONE century 2025Q2 pass False errors 1 rc 0 s 921.0
+DONE capcom 2025Q1 pass False errors 3 rc 0 s 946.3
+DONE giant 2024Q3 pass True errors 0 rc 0 s 267.3
+DONE dena 2024Q3 pass True errors 0 rc 0 s 518.0
+DONE gbits 2024Q1 pass False errors 20 rc 0 s 516.1
+DONE kingsoft 2026Q1 pass False errors 5 rc 0 s 463.2
+DONE kaiying 2026Q2 pass False errors 1 rc 0 s 833.9
+DONE giant 2026Q2 pass False errors 1 rc 0 s 1006.0
+DONE koeitecmo 2025Q3 pass False errors 2 rc 0 s 776.4
+DONE mixi 2025Q2 pass False errors 2 rc 0 s 690.2
+DONE ncsoft 2024Q1 pass False errors 2 rc 0 s 636.0
+DONE koeitecmo 2025Q1 pass False errors 3 rc 0 s 1821.8
+DONE mixi 2026Q1 pass False errors 4 rc 0 s 1119.6
+DONE paradox 2025Q1 pass False errors 3 rc 0 s 634.0
+DONE perfect 2026Q1 pass True errors 0 rc 0 s 367.5
+DONE neowiz 2024Q2 pass True errors 0 rc 0 s 859.2
+DONE playtika 2025Q3 pass False errors 4 rc 0 s 886.8
+DONE remedy 2025Q1 pass False errors 10 rc 0 s 915.1
+DONE square 2024Q2 pass True errors 0 rc 0 s 639.6
+DONE shiftup 2025Q4 pass False errors 12 rc 0 s 1686.1
+DONE wemade 2025Q4 pass False errors 4 rc 0 s 2516.1
+SHARD_ROUND shard_07 2 todo 1
+DONE wemade 2025Q4 pass False errors 4 rc 0 s 0.4
+SHARD_SUMMARY shard_07 {'pass': 21, 'fail': 1}

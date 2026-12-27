@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问EU5上线表现及问题是否改变大战略聚焦；答大战略仍是核心、将继续投资扩展",
+   "ok": false,
+   "reason": "引文连续且答者匹配，但答案只是 grand strategy games 品类聚焦和继续投入的战略表态，无具名产品级事件、数字或日期；EU5 仅作问句背景，按规则判 false。"
+  },
+  {
+   "text": "业绩会问答：问Cities: Skylines II主机版是否由Iceflake开发及发布时间；答仍开发、进展良好，不给发行信息",
+   "ok": true,
+   "reason": "B.4 引文连续覆盖所引问答整句，逐字支持 Cities: Skylines II、console version、Iceflake、possible release、不给发行信息与进展良好。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.5",
+   "fact": "本季问答说明 Age of Wonders 4 从现在起可视为 royalty free；Cities: Skylines 近几季收入增加，Colossal Order 开发的内容仍付 royalties；Iceflake 接手开发后，自有内容销售收入不付 royalties。",
+   "quote": "Good point. Short answer, it should decrease over time. As we already mentioned, we have two main drivers as the questions suggest, revenues from Cities: Skylines and Age of Wonders 4. We already said it, Age of Wonders 4 is from now on royalty free, you could say. Cities, yes, revenues have increased over the last quarters, but there we pay royalties on the sales of content developed by Colossal Order.\n\n### Fred Wester (CEO, Paradox Interactive)\n\nRight.\n\n### Alex Bricca (CFO, Paradox Interactive)\n\nNow when we and especially Iceflake have taken over the development, it means that revenue sales on content that is produced by us, we don't pay any royalties on."
+  },
+  {
+   "code": "B.5",
+   "fact": "本季问答中的具体游戏业务说明：Transport Fever 3 组合匹配度好，已就该作与 Cities: Skylines 系列、Crusader Kings 等做 wishlist overlap 分析，并认为 Transport Fever 系列有很强 Paradox DNA。",
+   "quote": "Fred, I was wondering if you could break down your thoughts/rationale behind Transport Fever 3 in both qualitative fit in the context of Paradox portfolio more broadly, and then how you think about ROI when you consider total sales of Transport Fever 2 so far. Several questions again in one.\n\n### Fred Wester (CEO, Paradox Interactive)\n\nI think we've kind of answered this in a lot of different ways. You know what? I'll give it a new stab. First of all, I think the portfolio fit for this game is great, and we've done an extensive analysis on, for example, wishlist overlap in between this game, the Cities: Skylines series, Crusader Kings, and a lot of other games in our portfolio, and come to the conclusion that there are very few games out there that has more Paradox DNA than specifically the Transport Fever series."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问EU5上线表现及问题是否改变大战略聚焦；答大战略仍是核心、将继续投资扩展",
+   "reason": "答案属于无具名产品级对象、无日期/数字/事件的品类战略表态；EU5 只是问句背景，不应进表。"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "87.5",
+   "factor": 1,
+   "src": "A43",
+   "row": "Balance sheet total",
+   "col": "1–12/2025",
+   "quote": "Balance sheet total                                        87.5        99.3"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "99.3",
+   "factor": 1,
+   "src": "A43",
+   "row": "Balance sheet total",
+   "col": "1–12/2024",
+   "quote": "Balance sheet total                                        87.5        99.3"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "9.6",
+   "factor": 1,
+   "src": "B5",
+   "row": "Remedy’s cash position",
+   "col": "At the year-end 2025",
+   "quote": "At the year-end 2025, Remedy’s cash position was EUR 9.6 (21.0)"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "(21.0)",
+   "factor": -1,
+   "src": "B5",
+   "row": "Remedy’s cash position",
+   "col": "comparison period",
+   "quote": "At the year-end 2025, Remedy’s cash position was EUR 9.6 (21.0)"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "current",
+   "raw": "29.4",
+   "factor": 1,
+   "src": "A43",
+   "row": "Cash and liquid investments",
+   "col": "1–12/2025",
+   "quote": "Cash and liquid investments                                    29.4            41.1"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "41.1",
+   "factor": 1,
+   "src": "A43",
+   "row": "Cash and liquid investments",
+   "col": "1–12/2024",
+   "quote": "Cash and liquid investments                                    29.4            41.1"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "11.1",
+   "factor": 1,
+   "src": "A43",
+   "row": "Net cash",
+   "col": "1–12/2025",
+   "quote": "Net cash                                                                  11.1        25.3"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "25.3",
+   "factor": 1,
+   "src": "A43",
+   "row": "Net cash",
+   "col": "1–12/2024",
+   "quote": "Net cash                                                                  11.1        25.3"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "31.0",
+   "factor": 1,
+   "src": "B5",
+   "row": "The company’s liabilities",
+   "col": "At the year-end 2025",
+   "quote": "to EUR 31.0 (30.8) million. The amount contains EUR 14.8 million"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "(30.8)",
+   "factor": -1,
+   "src": "B5",
+   "row": "The company’s liabilities",
+   "col": "comparison period",
+   "quote": "to EUR 31.0 (30.8) million. The amount contains EUR 14.8 million"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "14.8",
+   "factor": 1,
+   "src": "B5",
+   "row": "convertible loan liabilities related to the agreement Remedy entered with Tencent in September 2024",
+   "col": "At the year-end 2025",
+   "quote": "to EUR 31.0 (30.8) million. The amount contains EUR 14.8 million"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "56.6",
+   "factor": 1,
+   "src": "B5",
+   "row": "equity",
+   "col": "December 31, 2025",
+   "quote": "equity was EUR 56.6 (68.5) million. The company’s"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "(68.5)",
+   "factor": -1,
+   "src": "B5",
+   "row": "equity",
+   "col": "comparison period",
+   "quote": "equity was EUR 56.6 (68.5) million. The company’s"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "67.4%",
+   "factor": 1,
+   "src": "A43",
+   "row": "Equity ratio, %",
+   "col": "1–12/2025",
+   "quote": "Equity ratio, %                                            67.4%      70.9%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "70.9%",
+   "factor": 1,
+   "src": "A43",
+   "row": "Equity ratio, %",
+   "col": "1–12/2024",
+   "quote": "Equity ratio, %                                            67.4%      70.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-19.7%",
+   "factor": 1,
+   "src": "A43",
+   "row": "Net gearing, %",
+   "col": "1–12/2025",
+   "quote": "Net gearing, %                                               -19.7%     -36.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-36.9%",
+   "factor": 1,
+   "src": "A43",
+   "row": "Net gearing, %",
+   "col": "1–12/2024",
+   "quote": "Net gearing, %                                               -19.7%     -36.9%"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "387",
+   "factor": 1,
+   "src": "A43",
+   "row": "Headcount at the end of period",
+   "col": "1–12/2025",
+   "quote": "Headcount at the end of period                             387        367"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "367",
+   "factor": 1,
+   "src": "A43",
+   "row": "Headcount at the end of period",
+   "col": "1–12/2024",
+   "quote": "Headcount at the end of period                             387        367"
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,640,451",
+   "factor": 1e-06,
+   "src": "B4",
+   "row": "Number of shares at the end of the period",
+   "col": "2025",
+   "quote": "Number of shares at the end of the period                 13,640,451           13,574,151          13,490,151"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,574,151",
+   "factor": 1e-06,
+   "src": "B4",
+   "row": "Number of shares at the end of the period",
+   "col": "2024",
+   "quote": "Number of shares at the end of the period                 13,640,451           13,574,151          13,490,151"
+  }
+ ]
+}

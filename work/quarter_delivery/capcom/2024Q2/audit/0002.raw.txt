@@ -1,0 +1,56 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《ResidentEvilVillage》系列最快仅3年达到10 million units。",
+      "ok": true,
+      "reason": "B15三段引文连续构成完整句，产品名、10 million units、3 years与became状态逐字支持。"
+    },
+    {
+      "text": "新品管线：《Monster Hunter Stories》《Monster Hunter Stories 2: Wings of Ruin》6月（June 14）登陆新增平台。",
+      "ok": false,
+      "reason": "本批可核验的B9连续句仅写titles such as MonsterHunterStoriesfor additional platforms on June 14，未逐字支持Stories 2与June 14同适用于两款；且新品管线与past/existing/catalog titles表述不一致。"
+    },
+    {
+      "text": "业绩会问答：问《MonsterHunter:World》《MonsterHunterWorld:Iceborne》畅销因《MonsterHunterWilds》？答战略打折、降至$9.99。",
+      "ok": false,
+      "reason": "答案引文截断在MonsterHunter，未覆盖含Wilds last December的整句；$9.99仅指MonsterHunter:World，要点省略in conjunction with announcement of MonsterHunter Wilds last December，因果与对象不完整。"
+    },
+    {
+      "text": "业绩会问答：问《Kunitsu-Gami:PathoftheGoddess》销售；管理层答July 19刚上线暂无法详析，新IP需加强沟通。",
+      "ok": true,
+      "reason": "C的Q/A引文连续并覆盖完整句；July 19、new IP、unable to give a detailed analysis、increase communications均逐字支持，且有回答正文。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B9",
+      "fact": "FY24 Top Title Unit Sales（thousand units）列出具名作品KPI：Monster Hunter: World 998/26,323，Monster Hunter World: Iceborne 819/13,419，Monster Hunter Rise 725/15,459，Monster Hunter Rise: Sunbreak 672/8,420，Resident Evil 4 483/7,664，Street Fighter 6 469/3,774，Dragon's Dogma 2 461/3,084。",
+      "quote": "       ⚫ FY24 Top Title Unit Sales                                                                         (thousand units)\n                                   Title               FY24    Lifetime               New release                                                                                                                Monster Hunter Stories (port)\n                                                                *１             Monster Hunter: World               998   26,323\n             Monster Hunter World: Iceborne       819   13,419\n             Monster Hunter Rise                 725   15,459\n             Monster Hunter Rise: Sunbreak        672    8,420\n\n                                                               *2             Resident Evil 4                     483    7,664\n              Street Fighter 6                    469    3,774\n             Dragon's Dogma 2                  461    3,084                     Catalog title\n                                 Figures in the above list reflect totals that include ports to additional platforms following initial title release                    Monster Hunter World: Iceborne\n                           *1 Includes sales of Monster Hunter World: Iceborne Master Edition\n                           *2 Includes sales of Resident Evil 4 Gold Edition"
+    },
+    {
+      "code": "B11",
+      "fact": "B11本季New release/Smart Slot《StreetFighterVChosenshanoMichi》售出5,500 units，该季总销量5,900 units。",
+      "quote": "       ⚫  Total 5,900 units sold (FY6/23: 2 machines, 3,000 units sold\n                (includes catalog title sales) )\n          New release StreetFighterVChosenshaNoMichisold 5,500 units\n               Licensing fees contributed to segment operating income\n\n                                                                                                 Smart Slot\n                                                                                         StreetFighterVChosenshanoMichi"
+    },
+    {
+      "code": "B15",
+      "fact": "《StreetFighter6》Year 1第四名角色Akuma于May 22 released，属于本季产品内容更新。",
+      "quote": "                      Akuma, the fourth Year 1 character for\n                       StreetFighter6was released on May 22"
+    },
+    {
+      "code": "C",
+      "fact": "业绩会问答说明《Monster Hunter Wilds》cross-play不预期因网络建设成本显著增加成本，因利用《Exoprimal》知识。",
+      "quote": "A  This  will be recorded under cost of sales. Cross-play for Monster Hunter Wilds is not\n   expected to significantly increase costs despite network construction costs, as it makes use\n    of the knowledge gained from Exoprimal."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《Monster Hunter Stories》《Monster Hunter Stories 2: Wings of Ruin》6月（June 14）登陆新增平台。",
+      "reason": "按当前表述不该进表：本批连续引文只支持MonsterHunterStoriesfor additional platforms on June 14，不支持两款作品、June 14同适用及新品管线。"
+    },
+    {
+      "text": "业绩会问答：问《MonsterHunter:World》《MonsterHunterWorld:Iceborne》畅销因《MonsterHunterWilds》？答战略打折、降至$9.99。",
+      "reason": "按当前表述不该进表：答案引文未覆盖整句，且$9.99对象与announcement of MonsterHunter Wilds last December的因果范围不完整。"
+    }
+  ]
+}

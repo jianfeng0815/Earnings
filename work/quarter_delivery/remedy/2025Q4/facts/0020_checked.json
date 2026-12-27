@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "3.1",
+   "factor": 1,
+   "src": "F34",
+   "row": "Operating Cash Flow (EURm)",
+   "col": "Q4 2025",
+   "quote": "         3.3                                                                  3.1",
+   "file": "2025Q4_earnings_Remedy_Financial_Statements_Release_2.txt",
+   "page": 34
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "8.0",
+   "factor": 1,
+   "src": "F34",
+   "row": "Operating Cash Flow (EURm)",
+   "col": "Q4 2024",
+   "quote": "                           8.0",
+   "file": "2025Q4_earnings_Remedy_Financial_Statements_Release_2.txt",
+   "page": 34
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "9.6",
+   "factor": 1,
+   "src": "F35",
+   "row": "Cash and Cash Equivalents (EURm)",
+   "col": "Q4 2025",
+   "quote": "                                                                                   10.7            10.0                            9.6",
+   "file": "2025Q4_earnings_Remedy_Financial_Statements_Release_2.txt",
+   "page": 35
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "18.8",
+   "factor": 1,
+   "src": "F35",
+   "row": "Cash and Cash Equivalents (EURm)",
+   "col": "Q4 2024",
+   "quote": "                            22.4                                                 21.2             21.0                                                                                                  18.8              17.0",
+   "file": "2025Q4_earnings_Remedy_Financial_Statements_Release_2.txt",
+   "page": 35
+  }
+ ]
+}

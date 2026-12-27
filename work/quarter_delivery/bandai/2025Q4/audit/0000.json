@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：SD Gundam G Generation ETERNAL 为网络内容新应用游戏且表现良好",
+   "ok": false,
+   "reason": "引文连续但止于逗号，未覆盖完整句（缺 attracting a new fan base.），不满足整句覆盖核验。"
+  },
+  {
+   "text": "产品数据：新作《ELDEN RING NIGHTREIGN》全球成功；Tamagotchi Plaza、DIGIMON STORY TIME STRANGER受欢迎",
+   "ok": false,
+   "reason": "引文连续但止于 became popular,，缺同一句后半（partly due to ... Business.）到句号，不覆盖整句。"
+  },
+  {
+   "text": "产品数据：Mobile Suit Gundam Extreme Versus 2 Infinite Boost 街机游戏销售强劲",
+   "ok": true,
+   "reason": "引文是 A7 的连续完整句，逐字支持 arcade games 范围、产品名及 sales ... were strong 的发生状态，无不当数字或因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "本季 Digital Business 中，DRAGON BALL series、ONE PIECE、THE IDOLM@STER series 等主要应用标题因持续的用户措施表现稳定。",
+   "quote": "In addition, major app titles such as the DRAGON BALL series, ONE PIECE and THE\n  IDOLM@STER series showed stable performance due to ongoing measures for users."
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,234 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "3,931",
+   "factor": 1,
+   "src": "A1",
+   "row": "Net sales, SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Net sales, SEK m                                                3,931       5,177     15,906      21,314"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,177",
+   "factor": 1,
+   "src": "A1",
+   "row": "Net sales, SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Net sales, SEK m                                                3,931       5,177     15,906      21,314"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-7,304",
+   "factor": 1,
+   "src": "A1",
+   "row": "EBIT1), SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "EBIT1), SEK m                                                 -7,304       4,431     -7,053      3,324"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "4,431",
+   "factor": 1,
+   "src": "A1",
+   "row": "EBIT1), SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "EBIT1), SEK m                                                 -7,304       4,431     -7,053      3,324"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "360",
+   "factor": 1,
+   "src": "A1",
+   "row": "Adjusted EBIT, SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Adjusted EBIT, SEK m                                  360      997      905      2,793"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "997",
+   "factor": 1,
+   "src": "A1",
+   "row": "Adjusted EBIT, SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Adjusted EBIT, SEK m                                  360      997      905      2,793"
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,454",
+   "factor": 1,
+   "src": "A1",
+   "row": "Cash flow from operating activities, SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Cash flow from operating activities, SEK m                       1,454       1,482     2,465     2,660"
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,482",
+   "factor": 1,
+   "src": "A1",
+   "row": "Cash flow from operating activities, SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Cash flow from operating activities, SEK m                       1,454       1,482     2,465     2,660"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "current",
+   "raw": "651",
+   "factor": 1,
+   "src": "A1",
+   "row": "Net investments in intangible assets, SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Net investments in intangible assets, SEK m                     651       786       2,913      3,389"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "prior",
+   "raw": "786",
+   "factor": 1,
+   "src": "A1",
+   "row": "Net investments in intangible assets, SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Net investments in intangible assets, SEK m                     651       786       2,913      3,389"
+  },
+  {
+   "m": "game_dev_projects",
+   "period": "current",
+   "raw": "79",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total game development projects",
+   "col": "Jan-Mar 2026",
+   "quote": "Total game development projects                            79       94        79       94"
+  },
+  {
+   "m": "game_dev_projects",
+   "period": "prior",
+   "raw": "94",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total game development projects",
+   "col": "Jan-Mar 2025",
+   "quote": "Total game development projects                            79       94        79       94"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "6,090",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total headcount",
+   "col": "Jan-Mar 2026",
+   "quote": "Total headcount                                         6,090      6,875     6,090      6,875"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "6,875",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total headcount",
+   "col": "Jan-Mar 2025",
+   "quote": "Total headcount                                         6,090      6,875     6,090      6,875"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "883",
+   "factor": 1,
+   "src": "A1",
+   "row": "Free cash flow after changes in working capital",
+   "col": "Jan-Mar 2026",
+   "quote": "capital amounted to SEK 883 million (818)."
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "818",
+   "factor": 1,
+   "src": "A1",
+   "row": "Free cash flow after changes in working capital",
+   "col": "Jan-Mar 2025",
+   "quote": "capital amounted to SEK 883 million (818)."
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "3.8",
+   "factor": 1000,
+   "src": "A4",
+   "row": "net cash position",
+   "col": "As of the end of Q4 FY 2025/26",
+   "quote": "position of SEK 3.8 billion. We remain committed toThis quarter rendered a range of impairments totaling"
+  },
+  {
+   "m": "pcc_new",
+   "period": "current",
+   "raw": "379",
+   "factor": 1,
+   "src": "A7",
+   "row": "New releases sales, SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "New releases sales, SEK m                             379        1,376       893       1,906"
+  },
+  {
+   "m": "pcc_new",
+   "period": "prior",
+   "raw": "1,376",
+   "factor": 1,
+   "src": "A7",
+   "row": "New releases sales, SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "New releases sales, SEK m                             379        1,376       893       1,906"
+  },
+  {
+   "m": "pcc_catalog",
+   "period": "current",
+   "raw": "994",
+   "factor": 1,
+   "src": "A7",
+   "row": "Back catalog sales 2), SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Back catalog sales 2), SEK m                           994       953      4,058       4,913"
+  },
+  {
+   "m": "pcc_catalog",
+   "period": "prior",
+   "raw": "953",
+   "factor": 1,
+   "src": "A7",
+   "row": "Back catalog sales 2), SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Back catalog sales 2), SEK m                           994       953      4,058       4,913"
+  },
+  {
+   "m": "pcc_other",
+   "period": "current",
+   "raw": "180",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other1), SEK m",
+   "col": "Jan-Mar 2026",
+   "quote": "Other1), SEK m                                           180        531       1,680      2,576"
+  },
+  {
+   "m": "pcc_other",
+   "period": "prior",
+   "raw": "531",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other1), SEK m",
+   "col": "Jan-Mar 2025",
+   "quote": "Other1), SEK m                                           180        531       1,680      2,576"
+  }
+ ]
+}

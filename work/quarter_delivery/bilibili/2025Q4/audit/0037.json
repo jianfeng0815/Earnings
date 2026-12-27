@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Escape from Duckov》2025年10月上线，首3周售出3mn copies，并成年度国产单机最畅销、历史前三",
+   "ok": false,
+   "reason": "本批 C18 只连续摘录到“Escape from Duckov 3mn copies sold in 3 weeks”；2025年10月上线、首3周、年度国产单机最畅销和历史前三所需整句不在本批原文块，D.2 的产品名 Escape from Duck Off 也不一致，不能逐字核验日期/范围/状态。"
+  },
+  {
+   "text": "新品管线：Exclusively Licensed Pipeline Games含NCard、San Mou (Global Version)、Lumi Master",
+   "ok": true,
+   "reason": "C18 中“Exclusively Licensed Pipeline Games”及“NCard                    San Mou (Global Version)                  Lumi Master”均为连续摘录，逐字支持该管线范围与三项产品名，无额外数字/日期/因果主张。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C18",
+   "fact": "Exclusively Licensed Legacy Games 列明具名长线游戏运营年限 KPI：San Guo: Mou Ding Tian Xia (San Mou) 1 Year、Azur Lane 8 Years、Fate / Grand Order 9 Years。",
+   "quote": "                    Exclusively Licensed Legacy Games                                    Self-developed Game\n\n                               San Guo:\n                           Mou Ding\n                                     Tian Xia\n                                  (San Mou)         Azur Lane          Fate /                                                                        Grand Order\n                                1            8          9\n                                                                  Year                      Years                 Years"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Escape from Duckov》2025年10月上线，首3周售出3mn copies，并成年度国产单机最畅销、历史前三",
+   "reason": "本批 C18 仅逐字支持 3mn copies sold in 3 weeks；上线月份、首3周、年度最畅销/历史前三和 A20.3/D.2 整句均不能由本批原文块连续核验，当前文本含未支持扩展，不应按该文本进表。"
+  }
+ ]
+}

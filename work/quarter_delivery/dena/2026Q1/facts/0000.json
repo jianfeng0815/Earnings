@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "103,046",
+   "factor": 1,
+   "src": "A2",
+   "row": "Fiscal year ended March 31, 2026",
+   "col": "Cash and cash equivalents at end of period",
+   "quote": "33,431              34,820              (58,079)            103,046"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "92,803",
+   "factor": 1,
+   "src": "A2",
+   "row": "Fiscal year ended March 31, 2025",
+   "col": "Cash and cash equivalents at end of period",
+   "quote": "38,999              (12,280)               (5,445)             92,803"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "333,244",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of March 31, 2026",
+   "col": "Total assets",
+   "quote": "333,244         240,787         232,622            69.8          2,160.86"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "394,188",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of March 31, 2025",
+   "col": "Total assets",
+   "quote": "394,188         252,875         241,734            61.3          2,163.71"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "240,787",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of March 31, 2026",
+   "col": "Total equity",
+   "quote": "333,244         240,787         232,622            69.8          2,160.86"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "252,875",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of March 31, 2025",
+   "col": "Total equity",
+   "quote": "394,188         252,875         241,734            61.3          2,163.71"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "92,456",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total liabilities",
+   "col": "at the end of the fiscal year ended March 31, 2026",
+   "quote": "to the end of the previous fiscal year to ¥92,456 million."
+  }
+ ]
+}

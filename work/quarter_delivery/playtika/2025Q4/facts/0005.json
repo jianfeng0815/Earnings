@@ -1,0 +1,74 @@
+{
+ "facts": [
+  {
+   "m": "contingent_consid_cur",
+   "period": "current",
+   "raw": "454.0",
+   "factor": 1,
+   "src": "A23.1",
+   "row": "current Contingent consideration",
+   "col": "December 31, 2025",
+   "quote": "454.0"
+  },
+  {
+   "m": "contingent_consid_nc",
+   "period": "current",
+   "raw": "280.0",
+   "factor": 1,
+   "src": "A23.1",
+   "row": "long-term Contingent consideration",
+   "col": "December 31, 2025",
+   "quote": "280.0"
+  },
+  {
+   "m": "st_investments",
+   "period": "current",
+   "raw": "136.0",
+   "factor": 1,
+   "src": "A24",
+   "row": "Total short-term investments",
+   "col": "Amortized cost",
+   "quote": "Total short-term investments | 136.0 | — | — | —"
+  },
+  {
+   "m": "goodwill",
+   "period": "current",
+   "raw": "1,695.7",
+   "factor": 1,
+   "src": "A24",
+   "row": "Balance at end of period",
+   "col": "2025",
+   "quote": "Balance at end of period | 1,695.7 | 1,692.3"
+  },
+  {
+   "m": "goodwill",
+   "period": "prior",
+   "raw": "1,692.3",
+   "factor": 1,
+   "src": "A24",
+   "row": "Balance at end of period",
+   "col": "2024",
+   "quote": "Balance at end of period | 1,695.7 | 1,692.3"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "2,378.0",
+   "factor": 1,
+   "src": "A25.1",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,378.0 | 2,390.8 | 2,388.5"
+  },
+  {
+   "m": "lt_debt",
+   "period": "prior",
+   "raw": "2,388.5",
+   "factor": 1,
+   "src": "A25.1",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,378.0 | 2,390.8 | 2,388.5"
+  }
+ ]
+}

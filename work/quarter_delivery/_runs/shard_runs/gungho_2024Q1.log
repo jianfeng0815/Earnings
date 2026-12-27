@@ -1,0 +1,11 @@
+UNIT gungho 2024Q1 files 2 blocks 31 chars 48170 batches 2
+READ gungho 2024Q1 (0, 7, 7)
+READ gungho 2024Q1 (1, 29, 29)
+FACTS gungho 2024Q1 (0, 49, 49)
+FACTS gungho 2024Q1 (1, 4, 4)
+ASSEMBLE gungho 2024Q1 candidates 36 items 6
+AUDIT gungho 2024Q1 (0, 4, 0)
+AUDIT gungho 2024Q1 (1, 4, 7)
+VERIFY gungho 2024Q1 pass True errors 0 stats {'blocks': 31, 'batches': 2, 'source_chars': 48617, 'input_tokens': 36960, 'output_tokens': 217509, 'calls': 7, 'candidates': 36, 'facts': 11, 'facts_merged': 11, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

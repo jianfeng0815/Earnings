@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Monster Hunter Now累计下载超过15 million。",
+   "ok": false,
+   "reason": "产品名与15 million虽获支持，但basis仅截到逗号，未覆盖整句（后接contributing to greater penetration and increased value for the Monster Hunter brand.），按规则判false。"
+  },
+  {
+   "text": "产品数据：Monster Hunter Puzzles: Felyne Isles 6月面向iOS和Android全球发行，累计下载超过1 million。",
+   "ok": true,
+   "reason": "A5完整句逐字支持产品名、June、for iOS and Android、globally、over 1 million cumulative downloads及released状态；无答者或额外因果被主张，引文连续且覆盖整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "Monster Hunter Wilds 为系列最新作，定档今年2月发行；Monster Hunter 系列累计销量在全球超过100 million units。",
+   "quote": "Regarding catalog titles, anticipation for Monster Hunter Wilds, the latest title in the series scheduled for release in\nFebruary this year, provided momentum for ongoing growth in the sales of Monster Hunter World: Iceborne and\nMonster Hunter Rise; at the same time, cumulative sales of the series overall surpassed 100 million units worldwide,\ncontributing to enhanced brand value for Monster Hunter titles."
+  },
+  {
+   "code": "A4",
+   "fact": "Dead Rising Deluxe Remaster 与 MARVEL vs. CAPCOM Fighting Collection: Arcade Classics 于11月发行实体版，各作品9月已有数字版发行。",
+   "quote": "In the Digital Contents business, the Company released physical versions of Dead Rising Deluxe Remaster and\nMARVEL vs. CAPCOM Fighting Collection: Arcade Classics in November, following prior digital releases of each\ntitle in September."
+  },
+  {
+   "code": "A4",
+   "fact": "Resident Evil 2 发行到 Apple devices，成为该平台 Resident Evil 系列新作。",
+   "quote": "In addition, the Company also released Resident Evil 2 onto Apple devices, representing a new\ntitle in the Resident Evil series for that platform, and garnering ongoing support from series fans."
+  },
+  {
+   "code": "A5",
+   "fact": "Amusement Equipments 业务中 Street Fighter V Chosensha no Michi 6月发行并售出5 thousand units，Onimusha 3 10月发行并售出11 thousand units。",
+   "quote": "Street Fighter V Chosensha no Michi, released in June, sold 5 thousand units, while Onimusha 3, released\nin October, sold 11 thousand units."
+  },
+  {
+   "code": "A5",
+   "fact": "Monster Hunter Rise 新 pachislo 模型11月发行并售出19 thousand units。",
+   "quote": "Further, Monster Hunter Rise, the new pachislo model released in November, sold\n19 thousand units, which contributed to earnings."
+  }
+ ],
+ "junk": []
+}

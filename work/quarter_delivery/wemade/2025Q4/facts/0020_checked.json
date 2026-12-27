@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "cfo_gen",
+   "period": "current",
+   "raw": "26,065,105",
+   "factor": 0.001,
+   "src": "A214",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "영업에서 창출된 현금흐름                                                     26,065,105",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 214
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "(27,040,444)",
+   "factor": 0.001,
+   "src": "A214",
+   "row": "당기순이익(손실)",
+   "col": "공시금액",
+   "quote": "당기순이익(손실)                                       (27,040,444)",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 214
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "29,006,496",
+   "factor": 0.001,
+   "src": "A214",
+   "row": "법인세비용 조정",
+   "col": "공시금액",
+   "quote": "법인세비용 조정                  29,006,496",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 214
+  },
+  {
+   "m": "amort",
+   "period": "current",
+   "raw": "33,172,030",
+   "factor": 0.001,
+   "src": "A215",
+   "row": "무형자산상각비에 대한 조정",
+   "col": "공시금액",
+   "quote": "33,172,030",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 215
+  },
+  {
+   "m": "cfo_gen",
+   "period": "prior",
+   "raw": "7,392,922",
+   "factor": 0.001,
+   "src": "A217",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "영업에서 창출된 현금흐름                                                      7,392,922",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 217
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "181,624,882",
+   "factor": 0.001,
+   "src": "A217",
+   "row": "당기순이익(손실)",
+   "col": "공시금액",
+   "quote": "당기순이익(손실)                                     181,624,882",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 217
+  },
+  {
+   "m": "amort",
+   "period": "prior",
+   "raw": "9,190,379",
+   "factor": 0.001,
+   "src": "A217",
+   "row": "무형자산상각비에 대한 조정",
+   "col": "공시금액",
+   "quote": "9,190,379",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 217
+  }
+ ]
+}

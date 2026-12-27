@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "103,726",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "For the six months ended September 30, 2025",
+   "quote": "Cash and cash equivalents at end of period                                    110,634                       103,726",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 11
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "110,634",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "For the six months ended September 30, 2024",
+   "quote": "Cash and cash equivalents at end of period                                    110,634                       103,726",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 11
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "57",
+   "factor": 1,
+   "src": "B8",
+   "row": "Total",
+   "col": "25/9",
+   "quote": "Total               42    2%      45    7%      49    9%      53    8%     57    8%       63",
+   "file": "2025Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
+  }
+ ]
+}

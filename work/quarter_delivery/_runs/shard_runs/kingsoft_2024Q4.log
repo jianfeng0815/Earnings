@@ -1,0 +1,15 @@
+UNIT kingsoft 2024Q4 files 2 blocks 37 chars 73587 batches 3
+READ kingsoft 2024Q4 (0, 0, 0)
+READ kingsoft 2024Q4 (2, 2, 2)
+READ kingsoft 2024Q4 (1, 15, 15)
+ASSEMBLE kingsoft 2024Q4 candidates 17 items 8
+AUDIT kingsoft 2024Q4 (0, 0, 0)
+AUDIT kingsoft 2024Q4 (2, 1, 2)
+AUDIT kingsoft 2024Q4 (1, 7, 3)
+VERIFY kingsoft 2024Q4 pass False errors 4 stats {'blocks': 37, 'batches': 3, 'source_chars': 74073, 'input_tokens': 52233, 'output_tokens': 142423, 'calls': 7, 'candidates': 17, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 5}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 复核发现未进表的重点: 业绩会问答中，管理层说明 AI 在游戏业务的应用时称，JX3 将作为例子被做成有灵魂，游戏体验将持续改善、内容更丰富。 (B.3)
+
+=== STDERR ===

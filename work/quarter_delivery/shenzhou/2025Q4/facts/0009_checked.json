@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "46,967,331.94",
+   "factor": 1e-06,
+   "src": "A167",
+   "row": "合计",
+   "col": "期末余额",
+   "quote": "合计                                                            46,967,331.94                           17,118,962.49",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 167
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "17,118,962.49",
+   "factor": 1e-06,
+   "src": "A167",
+   "row": "合计",
+   "col": "期初余额",
+   "quote": "合计                                                            46,967,331.94                           17,118,962.49",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 167
+  },
+  {
+   "m": "ap",
+   "period": "current",
+   "raw": "420,404,027.46",
+   "factor": 1e-06,
+   "src": "A168",
+   "row": "应付账款",
+   "col": "期末余额",
+   "quote": "应付账款                                                      420,404,027.46                          392,711,203.52",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 168
+  },
+  {
+   "m": "ap",
+   "period": "prior",
+   "raw": "392,711,203.52",
+   "factor": 1e-06,
+   "src": "A168",
+   "row": "应付账款",
+   "col": "期初余额",
+   "quote": "应付账款                                                      420,404,027.46                          392,711,203.52",
+   "file": "2025Q4_earnings_神州泰岳_Annual_Report.txt",
+   "page": 168
+  }
+ ]
+}

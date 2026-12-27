@@ -1,0 +1,29 @@
+{
+ "slug": "remedy",
+ "quarter": "2024Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 38,
+  "batches": 4,
+  "source_chars": 131373,
+  "input_tokens": 66089,
+  "output_tokens": 285680,
+  "calls": 13,
+  "candidates": 56,
+  "facts": 40,
+  "facts_merged": 40,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 17,
+  "audit_missing_rejected_by_content_rules": 3,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q3_earnings_Remedy_Business_Review.txt",
+  "2024Q3_presentation_Remedy_Presentation.txt",
+  "2024Q3_transcript_Remedy_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

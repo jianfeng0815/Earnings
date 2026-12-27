@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Dungeon&Fighter Mobile 5月21日中国上线，带动 Dungeon&Fighter franchise 同比增长142%",
+   "ok": true,
+   "reason": "A3 引文连续覆盖整句，逐字支持 May 21、China、142% year over year 与 due to launch 的因果。"
+  },
+  {
+   "text": "产品数据：MapleStory韩国以外revenue占franchise超40%、同比增23%，日本/北美/欧洲和Rest of World Q3 sales创新高",
+   "ok": true,
+   "reason": "A4 引文连续覆盖完整句，逐字支持 outside of Korea、more than 40%、23% year-over-year growth 及各地区 record-high Q3 sales。"
+  },
+  {
+   "text": "产品数据：The First Descendant 7月2日上线，虽低于预期仍显著贡献Q3 revenue；Western markets约占全球收入75%",
+   "ok": false,
+   "reason": "B.2 支持上线与贡献，但 A5 的75%引文只是完整句后半截，未覆盖整句，75%依据不完整。"
+  },
+  {
+   "text": "新品管线：ARC Raiders 10月27日完成large public test，较6月反馈改善，计划2025年发行",
+   "ok": true,
+   "reason": "A6 引文连续覆盖整句，逐字支持 October 27、June 对比改善、on track for a release in 2025。"
+  },
+  {
+   "text": "新品管线：MapleStory Worlds 10月北美南美soft launch；MapleStory N正准备Q4大规模测试",
+   "ok": true,
+   "reason": "A4 与 A5 引文跨页相接，拼成完整句，逐字支持 October soft launch、North and South America、large-scale Q4 test 与 MapleStory N。"
+  },
+  {
+   "text": "战略指引：Dungeon & Fighter Mobile Q4多次更新，New Year Update定档Q1 2025；预计Q4收入环比降部分因淡季",
+   "ok": true,
+   "reason": "B.2 引文连续覆盖整句，逐字支持 rest of Q4 multiple updates、Q1 2025 New Year Update 及 in part due to weak seasonality。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "Q3 三大 franchise Dungeon&Fighter、MapleStory、FC 实现15% aggregate year-over-year vertical growth，The First Descendant 带来 horizontal growth。",
+   "quote": "In Q3, Nexon demonstrated meaningful progress on key elements of our IP Growth Strategy,\nincluding 15% aggregate year-over-year vertical growth in our three major franchises –\nDungeon&Fighter, MapleStory and FC – plus horizontal growth from The First Descendant, a\nbrand-new title which demonstrated global appeal."
+  },
+  {
+   "code": "A3",
+   "fact": "PC version of Dungeon&Fighter Q4 将发布新内容并准备大型 New Year update，包含全新区域、等级上限提升和游戏内成长系统改进。",
+   "quote": "We are also committed to revitalizing growth in the PC version of Dungeon&Fighter. We are\nreleasing new content in Q4 and preparing a large New Year update which includes the release\nof a brand-new area, a level cap increase and improvements to the in-game progression system."
+  },
+  {
+   "code": "A3",
+   "fact": "The First Berserker: Khazan 在8月 gamescom、9月 Tokyo Game Show 展示，并于10月进行 beta test。",
+   "quote": "Beyond improvements to the core game, Nexon is also developing multiple new projects\ndesigned to extend vertical growth in the Dungeon&Fighter franchise. This includes The First\nBerserker: Khazan, a AAA console game which will introduce the franchise to new players,\nparticularly in Western markets and Japan. The game was showcased at gamescom in\nGermany in August and at Tokyo Game Show in September and received enthusiastic feedback\nfrom players in both markets. A beta test in October yielded valuable insights."
+  },
+  {
+   "code": "A4",
+   "fact": "10月公布 Project DW 正式名 Dungeon&Fighter: Arad，定位 PC、console、mobile 跨平台开放世界动作 RPG，并从2D side-scrolling 扩展到3D open world。",
+   "quote": "Also in October, we announced the official title of Project DW, Dungeon&Fighter: Arad. This\nopen world action RPG will be a cross-platform experience on PC, console and mobile. By\nextending the game experience from 2D side-scrolling to a 3D open world, we expect to reach a\nnew audience of global players."
+  },
+  {
+   "code": "A6",
+   "fact": "Mabinogi 正在迁移至 Unreal Engine 5；Vindictus: Defying Fate alpha test 定档2025年夏。",
+   "quote": "Our franchise expansion strategy includes an update on another popular Nexon IP, Mabinogi.\nThe team is currently working to expand creative possibilities by moving the game onto Unreal\nEngine 5 to provide greater scale and freedom for players. Investments in new content for the\nPC version and new experiences like MABINOGI MOBILE and Vindictus: Defying Fate, a sequel to\nthe original Vindictus, are expected to reach new players and retain large numbers of existing\nplayers. An alpha test is scheduled for Vindictus: Defying Fate in the summer of 2025."
+  },
+  {
+   "code": "A6",
+   "fact": "10月公布 The Kingdom of the Winds 2，开发平台为 PC 和 mobile devices，并将像素美术演进到2.5-dimensional graphics。",
+   "quote": "In October, we announced The Kingdom of the Winds 2, a sequel to the world's longest-running\ngraphic MMORPG, in development for PC and mobile devices. By evolving the game’s unique\npixel art to 2.5-dimensional graphics, the sequel offers both nostalgia and fresh game\nexperiences for the core and new players."
+  },
+  {
+   "code": "B.2",
+   "fact": "Dungeon & Fighter 中国 PC 版本游戏内经济失衡逐步改善；National Day update 未如预期打动玩家，导致增益低于展望。",
+   "quote": "For the PC version in China, the in-game economy imbalance has been gradually improving. However, the gain fell short of our outlook as the National Day update did not resonate well with players as we had expected."
+  },
+  {
+   "code": "B.2",
+   "fact": "韩国 MapleStory Q3 revenue 低于预期，但 net promoter scores 在1月至9月提升19点。",
+   "quote": "In Korea, MapleStory's Q3 revenue was below our forecast. However, the game's net promoter scores have improved by 19 points between January and September, reflecting our long-term approach to improving the player experience and satisfaction."
+  },
+  {
+   "code": "B.2",
+   "fact": "PC MapleStory 的 Winter update 定档12月，预计推动韩国以外地区收入环比增长；PC MapleStory revenues 预计同比双位数增长。",
+   "quote": "We expect MapleStory franchise revenues to decrease year-over-year. We expect PC MapleStory revenues from Korea to decrease year-over-year. However, the Winter update scheduled for release in December is expected to drive the revenue to increase sequentially despite the weak seasonality outside of Korea, that is China, Japan, North America, Europe and rest of the world. We expect PC MapleStory revenues to grow double-digit year-over-year driven by the hyper-localization strategy."
+  },
+  {
+   "code": "B.2",
+   "fact": "新 PC multiplayer online battle arena Supervive 将于今年晚些时候在韩国上线，并在 outlook 中预计贡献收入。",
+   "quote": "Also, we expect a contribution from a new PC multiplayer online battle arena Supervive, which we will launch in Korea later this year."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：The First Descendant 7月2日上线，虽低于预期仍显著贡献Q3 revenue；Western markets约占全球收入75%",
+   "reason": "A5 引文不是完整句连续摘录，缺少句首，75%数字与范围的 basis 不合格，不应按现有引文入表。"
+  }
+ ]
+}

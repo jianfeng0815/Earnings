@@ -1,0 +1,30 @@
+{
+ "slug": "remedy",
+ "quarter": "2026Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 86,
+  "batches": 8,
+  "source_chars": 242079,
+  "input_tokens": 116586,
+  "output_tokens": 559122,
+  "calls": 24,
+  "candidates": 51,
+  "facts": 74,
+  "facts_merged": 74,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 14,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 10
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q1_earnings_Remedy_Business_Review.txt",
+  "2026Q1_earnings_Remedy_Business_Review_2.txt",
+  "2026Q1_presentation_Remedy_Presentation.txt",
+  "2026Q1_transcript_Remedy_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

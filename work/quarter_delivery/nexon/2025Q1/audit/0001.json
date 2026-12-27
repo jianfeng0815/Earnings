@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Global MapleStory西方市场收入同比增长35%、创季度收入纪录，由超本地化内容带动。",
+   "ok": false,
+   "reason": "B15 只逐字给出 Q1 2025 North America and Europe 下 MapleStory 的 35% Y/Y 和 record-breaking quarterly revenue；下一行才说 Exceeded our outlook driven by the hyperlocalized content，不能把超本地化作为创纪录收入的直接因果；A5 的 Western markets/Global MapleStory 与 B15 范围拼接，且引文未覆盖完整因果句，按不确定判 false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12.1",
+   "fact": "Q1 2025 韩国 Dungeon&Fighter 的新年更新成功，推动创纪录季度收入；MAUs 和 PUs 同比翻倍以上，收入增长 93%。",
+   "quote": "Dungeon&Fighter: Significantly exceeded the outlook and achieved record-high quarterly revenue driven by the\nsuccessful new year update. Both MAUs and PUs more than doubled Y/Y, driving a 93% revenue growth"
+  },
+  {
+   "code": "B12.1",
+   "fact": "Q1 2025 韩国 MapleStory 同比增 43%，大型冬季更新带动 DAUs、付费率和 ARPPU。",
+   "quote": "MapleStory: Grew 43% Y/Y, exceeding our expectations. The large winter update drove key metrics including DAUs, pay\nrate, and ARPPU"
+  },
+  {
+   "code": "B12.1",
+   "fact": "Q1 2025 韩国 FC ONLINE 因 TOTY（Team Of The Year）功能销售稳健而超预期。",
+   "quote": "FC ONLINE1: Exceeded expectations driven by solid sales from our TOTY (Team Of The Year) feature"
+  },
+  {
+   "code": "B12.1",
+   "fact": "MABINOGI MOBILE 于 3/27 上线，开局显著超预期。",
+   "quote": "MABINOGI MOBILE (launched on 3/27) got off to a great start, significantly exceeding our outlook"
+  },
+  {
+   "code": "B13",
+   "fact": "Q1 2025 中国 Dungeon&Fighter (PC) 的新年更新获玩家认可，改善游戏内经济平衡并带来 DAUs 增加。",
+   "quote": "The new year update resonated well with players, providing solid improvements to the in-game                     PC/Console                 MOBILE\n     economy balance and generating an increase in DAUs"
+  },
+  {
+   "code": "B13",
+   "fact": "Q1 2025 中国 Dungeon&Fighter (PC) 同比 MAUs 和付费用户下降而 ARPPU 上升，环比 MAUs、付费用户和 ARPPU 因季节性上升。",
+   "quote": "Y/Y MAUs and paying users decreased while ARPPU increased. MAUs were lower than last Q1 in\n     average despite the gradual improvement in DAUs following the New Year update\n      ‐  Q/Q MAUs, paying users, and ARPPU increased due to strong seasonality"
+  },
+  {
+   "code": "B13",
+   "fact": "Q1 2025 中国 Dungeon&Fighter Mobile 低于展望，DAUs 低于预期。",
+   "quote": "•  Dungeon&Fighter Mobile:\n      ‐  Below outlook as DAUs have tracked below expectations"
+  },
+  {
+   "code": "B14",
+   "fact": "Q1 2025 日本 MapleStory 同比略增并创 Q1 收入纪录。",
+   "quote": "•  MapleStory: Grew slightly Y/Y; delivered record-breaking Q1 revenue"
+  },
+  {
+   "code": "B14",
+   "fact": "Q1 2025 日本 Blue Archive 同比下降、环比上升。",
+   "quote": "•  Blue Archive: Down Y/Y while up Q/Q"
+  },
+  {
+   "code": "B15",
+   "fact": "Q1 2025 北美和欧洲 The First Descendant 低于展望，Season 2 第二集未达预期销售水平。",
+   "quote": "•  The First Descendant: Below outlook as the second episode of Season 2 did not deliver the\n       expected level of sales"
+  },
+  {
+   "code": "B15",
+   "fact": "Q1 2025 北美和欧洲 THE FINALS 在 Season 6 更新支持下处于展望高端。",
+   "quote": "THE FINALS: At the high-end of our outlook supported by the well-received Season 6 update"
+  },
+  {
+   "code": "B16",
+   "fact": "Q1 2025 Rest of World 1 MapleStory 超展望，但同比下降至相较纪录高销售的状态。",
+   "quote": "MapleStory: Exceeded outlook while decreased Y/Y compared to the record-high"
+  },
+  {
+   "code": "B16",
+   "fact": "Q1 2025 Rest of World 1 MapleStory M 同比增长。",
+   "quote": "MapleStory M: Grew Y/Y"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：Global MapleStory西方市场收入同比增长35%、创季度收入纪录，由超本地化内容带动。",
+   "reason": "范围和因果不一致：B15 是 North America and Europe 的 MapleStory，超本地化内容只说明 Exceeded our outlook；把 A5 的 Global MapleStory/Western markets 与 B15 的 record-breaking quarterly revenue 合并成单一产品数据不符合逐字进表要求。"
+  }
+ ]
+}

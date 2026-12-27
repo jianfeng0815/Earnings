@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "498,868",
+   "factor": 1,
+   "src": "A175",
+   "row": "Cash and cash equivalents",
+   "col": "As of December 31, 2025",
+   "quote": "Cash and cash equivalents                                   331,931                           498,868",
+   "file": "2025Q4_earnings_Nexon_24th_Securities.txt",
+   "page": 175
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "331,931",
+   "factor": 1,
+   "src": "A175",
+   "row": "Cash and cash equivalents",
+   "col": "As of December 31, 2024",
+   "quote": "Cash and cash equivalents                                   331,931                           498,868",
+   "file": "2025Q4_earnings_Nexon_24th_Securities.txt",
+   "page": 175
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "75.0",
+   "factor": 1,
+   "src": "A175",
+   "row": "Equity-to-asset ratio (%) (Note 3)",
+   "col": "As of December 31, 2025",
+   "quote": "Equity-to-asset ratio (%) (Note 3)                                  81.1                                75.0",
+   "file": "2025Q4_earnings_Nexon_24th_Securities.txt",
+   "page": 175
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "81.1",
+   "factor": 1,
+   "src": "A175",
+   "row": "Equity-to-asset ratio (%) (Note 3)",
+   "col": "As of December 31, 2024",
+   "quote": "Equity-to-asset ratio (%) (Note 3)                                  81.1                                75.0",
+   "file": "2025Q4_earnings_Nexon_24th_Securities.txt",
+   "page": 175
+  }
+ ]
+}

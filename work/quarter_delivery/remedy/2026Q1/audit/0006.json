@@ -1,0 +1,60 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：管线三项：CONTROL Resonant与Max Payne 1&2 remake全面制作，New project概念验证",
+   "ok": false,
+   "reason": "D.1 只连续出现三项管线开头和 CONTROL Resonant 片段，完整句续到 D.2；A6 表格不在本批原文块，且 Max Payne 1&2 remake 与 D.2 的 Max Payne 1 & 2 Remake 不逐字一致，basis 未覆盖整句。"
+  },
+  {
+   "text": "产品数据：Control生命周期累计销量超600万份，Alan Wake 2累计销量突破600万份",
+   "ok": false,
+   "reason": "D.1 的连续整句支持 Alan Wake 2 突破 600 万份生命周期销量，但 A5 所列 Control has sold over 6 million lifetime copies. 不在本批原文块；D.1/D.2 中 CONTROL 只支持 Q1 销量更好或 Control universe 近 2000 万玩家，不能逐字支持 Control 超 600 万累计销量。"
+  },
+  {
+   "text": "产品数据：FBC: Firebreak 3月发最后大型更新Open House转维护，推Friend's Pass；PS+、Xbox Game Pass及PC/主机可购",
+   "ok": false,
+   "reason": "两条 D.1 引文连续覆盖整句并支持 3月更新、维护模式和 Friend's Pass；但 C15 的 PS+ 引文不在本批块，D.1 原文为 The game remains available on PlayStation Plus, on Xbox Game Pass, sorry, and can be purchased on PC and console platforms.，与该引文不逐字一致且非连续整句摘录。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "CONTROL Resonant 具 2026 年推出窗口，是 Remedy 最即期、最接近玩家手的焦点项目。",
+   "quote": "We have a number of exciting projects in development, but the most immediate focus for Remedy, the one closest to your players' hands, with a 2026 launch is CONTROL Resonant, obviously."
+  },
+  {
+   "code": "D.1",
+   "fact": "Control universe 生命周期累计被接近 2000 万人游玩。",
+   "quote": "The Control universe has been played by close to 20 million people over its lifetime."
+  },
+  {
+   "code": "D.1",
+   "fact": "Q1 2026 Alan Wake 2 与 Alan Wake Remastered 在 Amazon's Luna 服务可用，并产生平台协议版税。",
+   "quote": "Alan Wake 2 became available on Amazon's Luna service during Q1 alongside Alan Wake Remastered, generating a platform deal royalty."
+  },
+  {
+   "code": "D.1",
+   "fact": "Q1 CONTROL 保持销售动能且销量好于比较期，受促销和 CONTROL Resonant 带来的额外可见度推动。",
+   "quote": "You know, CONTROL retained its solid sales momentum in Q1. In fact, CONTROL actually sold better than the comparison period driven by promotions and added visibility from CONTROL Resonant, obviously."
+  },
+  {
+   "code": "D.2",
+   "fact": "本季问答中明确短期优先事项是执行 CONTROL Resonant，并以最佳方式把该作带过终点线。",
+   "quote": "Honestly, the priorities, you know, are very clear. Today it's to execute on CONTROL Resonant. We can have all the strategies in the world, if we don't make an incredible game, what's the point? I think to me today, you know, it's really to give the studio the support, the direction, the inspiration to really in a kind of, you know, get CONTROL Resonant across the finish line in the best possible way."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：管线三项：CONTROL Resonant与Max Payne 1&2 remake全面制作，New project概念验证",
+   "reason": "当前 basis 含不在本批原文块的 A6 表格，且 D.1 引文截断、未覆盖完整句，不应按该引文进表。"
+  },
+  {
+   "text": "产品数据：Control生命周期累计销量超600万份，Alan Wake 2累计销量突破600万份",
+   "reason": "Control 超 600 万累计销量没有本批原文逐字支持，A5 引文不可核验，整条产品数据要点不应保留。"
+  },
+  {
+   "text": "产品数据：FBC: Firebreak 3月发最后大型更新Open House转维护，推Friend's Pass；PS+、Xbox Game Pass及PC/主机可购",
+   "reason": "PS+、Xbox Game Pass及PC/主机可购部分的 C15 引文不在本批块且与 D.1 原文不逐字一致，当前要点不应按此 basis 进表。"
+  }
+ ]
+}

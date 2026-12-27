@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问Garena修订bookings指引；答主驱动仍是Free Fire，Q2上线新地图且各指标增长动能很强",
+   "ok": false,
+   "reason": "basis 两句只到主驱动/revised app guidance，未给出 Q2 新地图和 all metrics 增长动能的整句；答句逐字为 free file，不是 Free Fire。"
+  },
+  {
+   "text": "业绩会问答：问除Free Fire外Delta Force等表现；答虽有前景结果，Delta Force或Free City目前仍早期调优、未视为又一重磅爆款",
+   "ok": false,
+   "reason": "第三条 B.5 引文从 thing is like 到 for us 截断原句，未覆盖整句；未视为又一重磅爆款比 rather than seeing... 结论更强。"
+  },
+  {
+   "text": "分析：Free Fire用户动能、Q2新地图与7月IP联动支撑Garena修订指引信心",
+   "ok": false,
+   "reason": "A1.1/B.2 引文本批不存在；B.4 的 confidence 引文截断整句；7月IP联动、100m DAU、30%数字及综合因果不受本批逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.4",
+   "fact": "Free Fire 新地图为过去三年首个新地图，来自跨国 sizable developer team 两年开发，获新老玩家好评，并说明新玩家 boarding 与 veteran gamers retention engagement。",
+   "quote": "And we see a very, very strong momentum of growth across all the metrics for Free Fire and in Q2 we launched a new map. This is the first new map actually we have launched since like in the past three years. It has been a tremendous effort behind it and there's like a very sizable developer team across the different countries and this is the result of their two years of hard work. It's very, very well received by the gamers, both the new gamers and the old gamers. So we do focus on both the new gamer boarding experience and at the same time the retention engagement with our veteran gamers."
+  },
+  {
+   "code": "B.5",
+   "fact": "本季问答具体说明 Free Fire 为社交/团队玩法且观察到 sizable solo gamers，并提出 AI-enabled bots/AI game agent 作为队友、同伴和教练方向。",
+   "quote": "As you mentioned, from the gamers' engagement perspective, there is a very clear opportunity. We have seen in the use case, we do believe, for example, Free Fire is a very, very social game. It's designed for team play. There is much, much more fun if you play with other players. players and there's a much more combination of the strategy, the technique you can use than you play as a solo gamer. But we observe in Free Fire, we do have a very, very sizable gamers like only play solo games. I mean, they enjoy it, but I think they haven't really fully experienced the amazing part of the game. And maybe because they are shy, they don't know how to reach out to other players. So if we think like the AI-enabled bots, it's kind of like they're, it's an AI game agent, like as their teammates, as a peer, for them to play the game together, kind of play a brother's role, a sister's role, and a coach"
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Garena修订bookings指引；答主驱动仍是Free Fire，Q2上线新地图且各指标增长动能很强",
+   "reason": "basis 不完整且产品名/指引表述与引文不一致，不应作为可核验要点进表。"
+  },
+  {
+   "text": "业绩会问答：问除Free Fire外Delta Force等表现；答虽有前景结果，Delta Force或Free City目前仍早期调优、未视为又一重磅爆款",
+   "reason": "关键引文截半句，结论强度被拔高，不应进表。"
+  },
+  {
+   "text": "分析：Free Fire用户动能、Q2新地图与7月IP联动支撑Garena修订指引信心",
+   "reason": "分析型拼合、多项引文本批不可核验且因果/数字不一致，不应进表。"
+  }
+ ]
+}

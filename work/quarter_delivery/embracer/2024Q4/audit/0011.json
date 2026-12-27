@@ -1,0 +1,60 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：PC console指引：KCD2、Killing Floor 3为关键发行；Hyper Light Breaker early access或负面扰动",
+   "ok": false,
+   "reason": "两句引文虽连续且覆盖整句，但KCD2非原文逐字产品名；「战略指引」及「或负面扰动」改变了原文adjusted debit预期、计划状态和expected negative impact的因果强度。"
+  },
+  {
+   "text": "业绩会问答：问Kingdom Come Deliverance 2销量是否超预期及经验；答相较PlayOn与Warhorse预算预测超预期。",
+   "ok": false,
+   "reason": "「Kingdom Come Deliverance 2.」只是原句句尾，未覆盖整句；「销量」及百万份KPI未在basis中完整引用，标题到回答正文也非完整连续摘录。"
+  },
+  {
+   "text": "业绩会问答：问Wreckfest 2明年重要性及是否THQ最大；答财务上非最大、属mid-sized。",
+   "ok": false,
+   "reason": "「Wreckfest 2 thing.」只是答案句尾片段，未覆盖整句；问题、说话人标题和回答正文不构成完整连续摘录，且mid-sized漏掉in terms of revenue and investment的范围。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.3",
+   "fact": "本季play on partner publishing的successful releases包括拳击游戏Undisputed。",
+   "quote": "And in particular, the play on partner publishing, thanks to several successful releases, but also including the boxing game that Lars mentioned, Undisputed."
+  },
+  {
+   "code": "C.3",
+   "fact": "本季业绩会给出next year/next financial year的mid-size发行名单：Gothic 1 remake、Re-Animal、Fellowship、Deep Rock Galactic Rogue Corps、Titan Quest II、Screamer、Satisfactory上主机，以及Wreckfest 2全平台full release。",
+   "quote": "In addition, next year, we have a slate of, I would say, a very sizable slate of exciting, in terms of investment size, mid-size releases, including the Gothic 1 remake, Re-Animal from our friends in Malmö. We have Fellowship developed here in Stockholm. We have Deep Rock Galactic Rogue Corps in Denmark. We've got Titan Quest II. Screamer made with our friends at Milestone in Italy. We got Satisfactory finally on console. And we are expecting to have the full release of Wreckfest 2 across all platforms. On top of this, we have a similar amount of unannounced titles scheduled to be released next financial year. Currently scheduled to be released."
+  },
+  {
+   "code": "C.4",
+   "fact": "Kingdom Come Deliverance 2本季产品KPI：不到24小时达100万份，问答时接近200万份。",
+   "quote": "Yeah, and I guess the big topic today and also over the past couple of weeks has been Kingdom Come Deliverance 2. A million copies in less than 24 hours, approaching two millions as we speak."
+  },
+  {
+   "code": "C.5",
+   "fact": "本季问答说明CoffeeSane第三季度为one of the strongest quarter ever，adjusted EBIT由goat simulator franchise与Satisfactory的very strong performance驱动。",
+   "quote": "Yeah, so CoffeeSane had one of the strongest quarter ever in the third quarter with an amazing adjusted EBIT result driven by actually a goat simulator franchise and a very strong performance on Satisfactory."
+  },
+  {
+   "code": "C.6",
+   "fact": "本季问答说明Wreckfest过去多年在THQ Nordic内为top three or top two franchise。",
+   "quote": "And Wreckfest has been an absolute top, is it top three or top two franchise within the THQ Nordic over the past years."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：PC console指引：KCD2、Killing Floor 3为关键发行；Hyper Light Breaker early access或负面扰动",
+   "reason": "按当前文字不该进表：产品名缩写、指引标签和负面扰动因果强度均不逐字合规。"
+  },
+  {
+   "text": "业绩会问答：问Kingdom Come Deliverance 2销量是否超预期及经验；答相较PlayOn与Warhorse预算预测超预期。",
+   "reason": "basis含句尾碎片且未完整覆盖销量KPI和整句，不满足连续整句逐字核验。"
+  },
+  {
+   "text": "业绩会问答：问Wreckfest 2明年重要性及是否THQ最大；答财务上非最大、属mid-sized。",
+   "reason": "basis含「Wreckfest 2 thing.」句尾片段，问答引用不完整且范围表述不合规。"
+  }
+ ]
+}

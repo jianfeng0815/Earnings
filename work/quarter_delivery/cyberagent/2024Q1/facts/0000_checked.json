@@ -1,0 +1,136 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "495,553",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total assets",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total assets                                                475,222                    495,553",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "363,486",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total current assets",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total current assets                                       347,980                    363,486",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "204,506",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash and deposits",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Cash and deposits                                       199,579                    204,506",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "132,011",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-current assets",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total non-current assets                                   127,177                    132,011",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "164,312",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total current liabilities",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total current liabilities                                     134,219                    164,312",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "96,021",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total non-current liabilities",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total non-current liabilities                                  112,552                     96,021",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "135,217",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total shareholders' equity",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total shareholders' equity                                  133,572                    135,217",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "235,219",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total Equity",
+   "col": "2Q FY2024 (As of March 31, 2024)",
+   "quote": "Total Equity                                                228,450                    235,219",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "205,575",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cash and cash equivalents at the end of period",
+   "col": "2Q FY2024 (October 1, 2023 - March 31, 2024)",
+   "quote": "Cash and cash equivalents at the end of period                         185,281               205,575",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 10
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "185,281",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cash and cash equivalents at the end of period",
+   "col": "2Q FY2023 (October 1, 2022 - March 31, 2023)",
+   "quote": "Cash and cash equivalents at the end of period                         185,281               205,575",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 10
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "506,273,200",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "(1) Number of shares issued and outstanding at end of period (including treasury stock)",
+   "col": "2Q FY2024",
+   "quote": "2Q FY2024: 506,273,200 shares                       FY2023: 506,191,200 shares",
+   "file": "2024Q1_earnings_CyberAgent_Consolidated_Financial_Report.txt",
+   "page": 3
+  }
+ ]
+}

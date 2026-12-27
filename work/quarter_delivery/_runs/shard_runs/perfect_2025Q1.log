@@ -1,0 +1,10 @@
+UNIT perfect 2025Q1 files 1 blocks 11 chars 25373 batches 1
+READ perfect 2025Q1 (0, 2, 2)
+FACTS perfect 2025Q1 (0, 57, 57)
+ASSEMBLE perfect 2025Q1 candidates 2 items 2
+AUDIT perfect 2025Q1 (0, 2, 2)
+VERIFY perfect 2025Q1 pass False errors 2 stats {'blocks': 11, 'batches': 1, 'source_chars': 25529, 'input_tokens': 27476, 'output_tokens': 82376, 'calls': 4, 'candidates': 2, 'facts': 57, 'facts_merged': 57, 'items': 2, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 2, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 1}
+  ERR 要点#2: 禁用套话 稳健
+  ERR 复核发现未进表的重点: 报告期内移动游戏收入较上年同期下滑，受产品生命周期影响，部分抵消了上述产品产生的收入增量。 (A3)
+
+=== STDERR ===

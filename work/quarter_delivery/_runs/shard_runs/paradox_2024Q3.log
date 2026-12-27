@@ -1,0 +1,22 @@
+UNIT paradox 2024Q3 files 2 blocks 25 chars 95480 batches 4
+READ paradox 2024Q3 (1, 0, 0)
+READ paradox 2024Q3 (3, 11, 11)
+READ paradox 2024Q3 (0, 10, 9)
+READ paradox 2024Q3 (2, 13, 13)
+FACTS paradox 2024Q3 (1, 60, 60)
+FACTS paradox 2024Q3 (0, 46, 46)
+ASSEMBLE paradox 2024Q3 candidates 33 items 8
+AUDIT paradox 2024Q3 (1, 0, 0)
+AUDIT paradox 2024Q3 (2, 2, 6)
+AUDIT paradox 2024Q3 (3, 3, 5)
+AUDIT paradox 2024Q3 (0, 4, 1)
+VERIFY paradox 2024Q3 pass False errors 7 stats {'blocks': 25, 'batches': 4, 'source_chars': 95771, 'input_tokens': 64087, 'output_tokens': 262698, 'calls': 11, 'candidates': 33, 'facts': 68, 'facts_merged': 68, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 12, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 要点#7: no game-business anchor
+  ERR 要点#8: no game-business anchor
+  ERR 复核发现未进表的重点: 本季问答中，Alexander Bricca 具体说明 Stellaris 和 CK3 的 expansion pass (B.3)
+
+=== STDERR ===

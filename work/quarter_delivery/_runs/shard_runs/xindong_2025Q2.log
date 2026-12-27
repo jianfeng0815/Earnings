@@ -1,0 +1,24 @@
+UNIT xindong 2025Q2 files 2 blocks 149 chars 177656 batches 6
+READ xindong 2025Q2 (1, 0, 0)
+READ xindong 2025Q2 (2, 0, 0)
+READ xindong 2025Q2 (3, 2, 2)
+READ xindong 2025Q2 (5, 0, 0)
+READ xindong 2025Q2 (4, 20, 20)
+READ xindong 2025Q2 (0, 28, 28)
+ASSEMBLE xindong 2025Q2 candidates 50 items 7
+AUDIT xindong 2025Q2 (1, 0, 0)
+AUDIT xindong 2025Q2 (2, 0, 0)
+AUDIT xindong 2025Q2 (3, 0, 0)
+AUDIT xindong 2025Q2 (5, 0, 0)
+AUDIT xindong 2025Q2 (0, 0, 12)
+AUDIT xindong 2025Q2 (4, 7, 5)
+VERIFY xindong 2025Q2 pass False errors 7 stats {'blocks': 149, 'batches': 6, 'source_chars': 179917, 'input_tokens': 149069, 'output_tokens': 177868, 'calls': 13, 'candidates': 50, 'facts': 0, 'facts_merged': 0, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 12}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 要点#3: 字数 87 > 80
+
+=== STDERR ===

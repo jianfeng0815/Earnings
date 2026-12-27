@@ -1,0 +1,554 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "8.32",
+   "factor": 1000,
+   "src": "A1",
+   "row": "Total net revenues",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Total net revenues were RMB8.32 billion (US$1.24 billion), representing an increase of 8% from the same period of 2025."
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "5.21",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Cost of revenues",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Cost of revenues was RMB5.21 billion (US$777.8 million), representing an increase of 7% from the same period of 2025."
+  },
+  {
+   "m": "rev_share_cost",
+   "period": "current",
+   "raw": "3.11",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Revenue-sharing costs, a key component of cost of revenues",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Revenue-sharing costs, a key component of cost of revenues, were RMB3.11 billion (US$463.2 million)"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "3.10",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Gross profit",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Gross profit was RMB3.10 billion (US$462.8 million)"
+  },
+  {
+   "m": "gpm",
+   "period": "current",
+   "raw": "37.3%",
+   "factor": 1,
+   "src": "A1",
+   "row": "Gross profit margin",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Gross profit margin reached 37.3%, improving from 36.7% in the same period of 2025."
+  },
+  {
+   "m": "gpm",
+   "period": "prior",
+   "raw": "36.7%",
+   "factor": 1,
+   "src": "A1",
+   "row": "Gross profit margin",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Gross profit margin reached 37.3%, improving from 36.7% in the same period of 2025."
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "2.63",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Total operating expenses",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Total  operating expenses were RMB2.63  billion (US$392.9  million)"
+  },
+  {
+   "m": "sm_exp",
+   "period": "current",
+   "raw": "1.12",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Sales and marketing expenses",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Sales and marketing expenses were RMB1.12 billion (US$166.4 million)"
+  },
+  {
+   "m": "ga_exp",
+   "period": "current",
+   "raw": "510.9",
+   "factor": 1,
+   "src": "A2",
+   "row": "General and administrative expenses",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "General and administrative expenses were RMB510.9 million"
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "1.01",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Research and development expenses",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Research and development expenses were RMB1.01  billion"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "468.7",
+   "factor": 1,
+   "src": "A2",
+   "row": "Profit from operations",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Profit from operations was RMB468.7 million (US$69.9 million), representing an increase of 32% year over year."
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "current",
+   "raw": "807.4",
+   "factor": 1,
+   "src": "A2",
+   "row": "Adjusted profit from operations",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Adjusted profit from operations was RMB807.4 million"
+  },
+  {
+   "m": "other_inc",
+   "period": "current",
+   "raw": "56.9",
+   "factor": 1,
+   "src": "A2",
+   "row": "Total other income, net",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Total other income, net was RMB56.9 million (US$8.5 million)"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "525,569",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Profit before income tax",
+   "col": "December 31, 2025",
+   "quote": "Profit before income tax  454,641  371,493  525,569"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "454,641",
+   "factor": 0.001,
+   "src": "A7",
+   "row": "Profit before income tax",
+   "col": "December 31, 2024",
+   "quote": "Profit before income tax  454,641  371,493  525,569"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "21.5",
+   "factor": 1,
+   "src": "A2",
+   "row": "Income tax expense",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Income tax expense was RMB21.5 million (US$3.2 million)"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "504.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "Net profit",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Net profit was RMB504.1 million (US$75.2 million)"
+  },
+  {
+   "m": "np_attr",
+   "period": "current",
+   "raw": "513.9",
+   "factor": 1,
+   "src": "A2",
+   "row": "Net profit attributable to Bilibili Inc.’s shareholders",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Net profit attributable to Bilibili Inc.’s shareholders was RMB513.9 million"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "828.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "Adjusted net profit",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Adjusted net profit was RMB828.2 million (US$123.5 million)"
+  },
+  {
+   "m": "npm",
+   "period": "current",
+   "raw": "6.1%",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net profit margin",
+   "col": "December 31, 2025",
+   "quote": "Net profit margin  6.1%  4.3%  6.1%"
+  },
+  {
+   "m": "npm",
+   "period": "prior",
+   "raw": "6.1%",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net profit margin",
+   "col": "December 31, 2024",
+   "quote": "Net profit margin  6.1%  4.3%  6.1%"
+  },
+  {
+   "m": "adj_npm",
+   "period": "current",
+   "raw": "10.0%",
+   "factor": 1,
+   "src": "A10",
+   "row": "Adjusted net profit margin",
+   "col": "December 31, 2025",
+   "quote": "Adjusted net profit margin  10.2%  8.9%  10.0%"
+  },
+  {
+   "m": "adj_npm",
+   "period": "prior",
+   "raw": "10.2%",
+   "factor": 1,
+   "src": "A10",
+   "row": "Adjusted net profit margin",
+   "col": "December 31, 2024",
+   "quote": "Adjusted net profit margin  10.2%  8.9%  10.0%"
+  },
+  {
+   "m": "rev_vas",
+   "period": "current",
+   "raw": "3.15",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Revenues from VAS",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Revenues from VAS were RMB3.15 billion (US$469.6 million)"
+  },
+  {
+   "m": "rev_ads",
+   "period": "current",
+   "raw": "3.09",
+   "factor": 1000,
+   "src": "A1",
+   "row": "Revenues from advertising",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Revenues from advertising were RMB3.09 billion (US$460.4 million)"
+  },
+  {
+   "m": "rev_games",
+   "period": "current",
+   "raw": "1.41",
+   "factor": 1000,
+   "src": "A2",
+   "row": "Revenues from mobile games",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Revenues from mobile games were RMB1.41 billion (US$210.7 million)"
+  },
+  {
+   "m": "rev_ip",
+   "period": "current",
+   "raw": "670.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "Revenues from IP derivatives and others",
+   "col": "Fourth Quarter 2025 Financial Results",
+   "quote": "Revenues from IP derivatives and others were RMB670.1 million"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "123.5",
+   "factor": 1,
+   "src": "A1",
+   "row": "Average daily active users (DAUs)",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Average daily active users (DAUs) were 123.5 million"
+  },
+  {
+   "m": "daily_time",
+   "period": "current",
+   "raw": "121",
+   "factor": 1,
+   "src": "A1",
+   "row": "Average daily time spent",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "Average daily time spent was 121 minutes"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "394",
+   "factor": 1,
+   "src": "A1",
+   "row": "monthly active users",
+   "col": "Fourth Quarter 2025 Highlights",
+   "quote": "monthly active users increased to 394 million"
+  },
+  {
+   "m": "mpu",
+   "period": "current",
+   "raw": "35mn+",
+   "factor": 1,
+   "src": "B3",
+   "row": "MPU",
+   "col": "Q4 2025 at a Glance",
+   "quote": "394mn  35mn+"
+  },
+  {
+   "m": "premium_members",
+   "period": "current",
+   "raw": "24.7mn",
+   "factor": 1,
+   "src": "B15",
+   "row": "Premium Members",
+   "col": "Q4 2025",
+   "quote": "24.7mn"
+  },
+  {
+   "m": "cash_td_sti",
+   "period": "current",
+   "raw": "25.71",
+   "factor": 1000,
+   "src": "A3",
+   "row": "cash and cash equivalents, time deposits and short-term investments",
+   "col": "December 31, 2025",
+   "quote": "cash and cash equivalents, time deposits and short-term investments of RMB25.71 billion"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "6,754,445",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Cash and cash equivalents",
+   "col": "December 31, 2025",
+   "quote": "Cash and cash equivalents  12,183,538  6,754,445"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "12,183,538",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Cash and cash equivalents",
+   "col": "December 31, 2024",
+   "quote": "Cash and cash equivalents  12,183,538  6,754,445"
+  },
+  {
+   "m": "time_deposits",
+   "period": "current",
+   "raw": "7,978,501",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Time deposits",
+   "col": "December 31, 2025",
+   "quote": "Time deposits  5,522,327  7,978,501"
+  },
+  {
+   "m": "time_deposits",
+   "period": "prior",
+   "raw": "5,522,327",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Time deposits",
+   "col": "December 31, 2024",
+   "quote": "Time deposits  5,522,327  7,978,501"
+  },
+  {
+   "m": "st_invest",
+   "period": "current",
+   "raw": "10,977,596",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Short-term investments",
+   "col": "December 31, 2025",
+   "quote": "Short-term investments  6,447,197  10,977,596"
+  },
+  {
+   "m": "st_invest",
+   "period": "prior",
+   "raw": "6,447,197",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Short-term investments",
+   "col": "December 31, 2024",
+   "quote": "Short-term investments  6,447,197  10,977,596"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "45,104,758",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total assets",
+   "col": "December 31, 2025",
+   "quote": "Total assets  41,167,763  45,104,758"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "41,167,763",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total assets",
+   "col": "December 31, 2024",
+   "quote": "Total assets  41,167,763  45,104,758"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "30,570,083",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total liabilities",
+   "col": "December 31, 2025",
+   "quote": "Total liabilities  25,619,200  30,570,083"
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "25,619,200",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total liabilities",
+   "col": "December 31, 2024",
+   "quote": "Total liabilities  25,619,200  30,570,083"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "4,935,913",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Deferred revenue",
+   "col": "December 31, 2025",
+   "quote": "Deferred revenue  4,661,863  4,935,913"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "prior",
+   "raw": "4,661,863",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Deferred revenue",
+   "col": "December 31, 2024",
+   "quote": "Deferred revenue  4,661,863  4,935,913"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "4,877,509",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Short-term loans and current portion of long-term debts",
+   "col": "December 31, 2025",
+   "quote": "Short-term loans and current portion of long-term debts  4,860,846  4,877,509"
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "4,860,846",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Short-term loans and current portion of long-term debts",
+   "col": "December 31, 2024",
+   "quote": "Short-term loans and current portion of long-term debts  4,860,846  4,877,509"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "9,237,774",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Long-term debts",
+   "col": "December 31, 2025",
+   "quote": "Long-term debts  4,775,871  9,237,774"
+  },
+  {
+   "m": "lt_debt",
+   "period": "prior",
+   "raw": "4,775,871",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Long-term debts",
+   "col": "December 31, 2024",
+   "quote": "Long-term debts  4,775,871  9,237,774"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "14,534,675",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total shareholders’ equity",
+   "col": "December 31, 2025",
+   "quote": "Total shareholders’ equity  15,548,563  14,534,675"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "15,548,563",
+   "factor": 0.001,
+   "src": "A9",
+   "row": "Total shareholders’ equity",
+   "col": "December 31, 2024",
+   "quote": "Total shareholders’ equity  15,548,563  14,534,675"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "current",
+   "raw": "415,464,205",
+   "factor": 1e-06,
+   "src": "A11",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "December 31, 2025",
+   "quote": "Weighted average number of ordinary shares, basic  417,467,814  418,461,204  415,464,205"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "prior",
+   "raw": "417,467,814",
+   "factor": 1e-06,
+   "src": "A11",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "December 31, 2024",
+   "quote": "Weighted average number of ordinary shares, basic  417,467,814  418,461,204  415,464,205"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "455,505,308",
+   "factor": 1e-06,
+   "src": "A11",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "December 31, 2025",
+   "quote": "Weighted average number of ordinary shares, diluted  454,956,127  453,578,335  455,505,308"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "454,956,127",
+   "factor": 1e-06,
+   "src": "A11",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "December 31, 2024",
+   "quote": "Weighted average number of ordinary shares, diluted  454,956,127  453,578,335  455,505,308"
+  }
+ ]
+}

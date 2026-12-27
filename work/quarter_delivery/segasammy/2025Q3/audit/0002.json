@@ -1,0 +1,122 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Sonic Racing: CrossWorlds》9月25日全球多平台上线，全球销量超100万份；稍后登陆Nintendo Switch™ 2",
+   "ok": true,
+   "reason": "引文[B14]为该表连续行，给出Sep. 25, 2025、Global、Multi-platform及稍后Switch 2；[A4]/[B25]分别支撑released与Sold over 1 million units worldwide*1，数字、日期、计划状态一致。"
+  },
+  {
+   "text": "产品数据：《Sonic Rumble》11月5日全球iOS/Android/PC正式上线服务；Early Rumblers*1超1000万用户",
+   "ok": false,
+   "reason": "Early Rumblers*1超1000万用户没有任何引文支持；[B14]仅为Roll-out Schedule中的Launch/Region/Platform，[B27]只给Official service launch，未覆盖该用户KPI。"
+  },
+  {
+   "text": "产品数据：《Smart Pachislot Tokyo Revengers》2025年9月28,624台；《e Tokyo Revengers》2025年7月22,024台，均超预期",
+   "ok": true,
+   "reason": "[B18]两行连续摘录支持Sep. 2025 28,624 units与Jul. 2025 22,024 units；[A5]的both of which achieved sales over the expectations及[B17]的Titles sold exceeded initial forecasts支撑均超预期，强度一致。"
+  },
+  {
+   "text": "新品管线：《Yakuza Kiwami 3 & Dark Ties》定档2026年2月12日全球多平台上线，为Full Game",
+   "ok": true,
+   "reason": "[A4]写scheduled for release on February 12, 2026且as Full Game titles，[B14]连续行给出Feb. 12, 2026、Global、Multi-platform；[B11]/[B16]也列为Full Game/Upcoming Main Titles，定档状态一致。"
+  },
+  {
+   "text": "新品管线：《Football Manager 26》11月5日发行（部分平台或不同）；12月4日Nintendo Switch™ ver.与PS5® ver. package发行日",
+   "ok": true,
+   "reason": "[B14]连续行给出Nov. 5, 2025与Dec. 4的Switch ver.及PS5 package；[B26]的Released on November 5, 2025*1和Release date may differ on certain platforms逐字支持发行及部分平台日期可能不同。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12",
+   "fact": "Forecast 中明确《Angry Birds 2》将实施 major updates。",
+   "quote": "Implement major updates for Angry Birds 2 and"
+  },
+  {
+   "code": "B14",
+   "fact": "《SHINOBI: Art of Vengeance》2025年8月29日全球多平台上线。",
+   "quote": "SHINOBI: Art of Vengeance Aug. 29, 2025 Global Multi-platform"
+  },
+  {
+   "code": "B14",
+   "fact": "《Yakuza 0 Director's Cut》计划12月在PS5®、Xbox Series X|S和Steam发行。",
+   "quote": "Yakuza 0 Director's Cut Jun. 5, 2025 Global Multi-platform Plan to release for PS5®, Xbox Series X|S and Steam in Dec."
+  },
+  {
+   "code": "B14",
+   "fact": "《Persona 3 Reload》2025年10月23日全球在Nintendo Switch™ 2上线，并已在PS5®、PS4®、Xbox Series X|S、PC等平台提供。",
+   "quote": "Persona 3 Reload Oct. 23, 2025 Global Nintendo Switch™ 2 Available on PS5®, PS4®, Xbox Series X|S, PC, etc. as well"
+  },
+  {
+   "code": "B14",
+   "fact": "《Virtua Fighter 5 R.E.V.O. World Stage》2025年10月30日全球多平台上线；Nintendo Switch™ 2版计划今年冬季发行。",
+   "quote": "Virtua Fighter 5 R.E.V.O. World Stage Oct. 30, 2025 Global Multi-platform Release of Nintendo Switch™ 2 ver.: This winter"
+  },
+  {
+   "code": "B14",
+   "fact": "《Yakuza Kiwami》2025年11月13日全球在Nintendo Switch™ 2上线。",
+   "quote": "Yakuza Kiwami Nov. 13, 2025 Global Nintendo Switch™ 2 Already available on Nintendo Switch™, PS4®, Xbox One, and PC"
+  },
+  {
+   "code": "B14",
+   "fact": "《Yakuza Kiwami 2》2025年11月13日全球在Nintendo Switch™ 2上线。",
+   "quote": "Yakuza Kiwami 2 Nov. 13, 2025 Global Nintendo Switch™ 2 Already available on PS4®, Xbox One, and PC"
+  },
+  {
+   "code": "B14",
+   "fact": "《SEGA FOOTBALL CLUB CHAMPIONS 2026》Early 2026全球在PS5®/PS4®/iOS/Android/PC上线。",
+   "quote": "SEGA FOOTBALL CLUB CHAMPIONS 2026 Early 2026 Global PS5®/PS4®/iOS/Android/PC"
+  },
+  {
+   "code": "B18",
+   "fact": "《Dejihane P Initial D 2nd》2025年9月装机/销售3,918台，属Specification Change。",
+   "quote": "Dejihane P Initial D 2nd Sep. 2025 3,918 units Light Specification Change"
+  },
+  {
+   "code": "B18",
+   "fact": "《Smart Pachislot Bakemonogatari》Q3以后计划2025年12月安装，Medium、New Series。",
+   "quote": "Smart Pachislot Bakemonogatari Dec. 2025 - Medium New Series"
+  },
+  {
+   "code": "B18",
+   "fact": "《Smart Pachislot Hokuto No Ken Chapter of Resurrection 2》Q3以后计划2026年1月安装，High、New Series。",
+   "quote": "Smart Pachislot Hokuto No Ken Chapter of Resurrection 2 Jan. 2026 - High New Series"
+  },
+  {
+   "code": "B18",
+   "fact": "《Smart Pachislot GHOST IN THE SHELL》Q3以后计划2026年2月安装，Medium、New Series。",
+   "quote": "Smart Pachislot GHOST IN THE SHELL Feb. 2026 - Medium New Series"
+  },
+  {
+   "code": "B18",
+   "fact": "《e Aura Battler Dunbine 3 ZEROSONIC》Q3以后计划2025年10月安装，Light Middle、New Series。",
+   "quote": "e Aura Battler Dunbine 3 ZEROSONIC Oct. 2025 - Light Middle New Series"
+  },
+  {
+   "code": "B18",
+   "fact": "《P IKUSA no KO Sengokusaikyou Dodeka199ver.》Q3以后计划2025年11月安装，Light Middle、Specification Change。",
+   "quote": "P IKUSA no KO Sengokusaikyou Dodeka199ver. Nov. 2025 - Light Middle Specification Change"
+  },
+  {
+   "code": "B18",
+   "fact": "《e Hokuto No Ken 11 Bokyosei》Q3以后计划2025年12月安装，High、New Series。",
+   "quote": "e Hokuto No Ken 11 Bokyosei Dec. 2025 - High New Series"
+  },
+  {
+   "code": "B18",
+   "fact": "《e The Rising of the Shield Hero Ultimate199ver.》Q3以后计划2026年1月安装，Light Middle、Specification Change。",
+   "quote": "e The Rising of the Shield Hero Ultimate199ver. Jan. 2026 - Light Middle Specification Change"
+  },
+  {
+   "code": "B18",
+   "fact": "《e Shin Hokuto Muso Chapter 5 Mugentousou》Q3以后计划2026年2月安装，Light Middle、Specification Change。",
+   "quote": "e Shin Hokuto Muso Chapter 5 Mugentousou Feb. 2026 - Light Middle Specification Change"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Sonic Rumble》11月5日全球iOS/Android/PC正式上线服务；Early Rumblers*1超1000万用户",
+   "reason": "Early Rumblers*1超1000万用户无引文支持；B14只支持11月5日/全球/iOS/Android/PC，B27只写Official service launch，不覆盖用户数KPI，数字与状态不完整。"
+  }
+ ]
+}

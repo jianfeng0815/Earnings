@@ -1,0 +1,67 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Bingo Blitz收入$155.7 million，环比降1.2%、同比降0.4%。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持产品名、$155.7 million、环比/同比降幅；为具名产品KPI。"
+    },
+    {
+      "text": "产品数据：June's Journey收入$74.6 million，环比降2.6、同比升1.9%。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持产品名、$74.6 million、down 2.6及up 1.9%；原文2.6未带%，要点未补写。"
+    },
+    {
+      "text": "产品数据：Slotomania收入$133.8 million，环比降1.2%、同比降7.5%。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持产品名、$133.8 million及1.2%/7.5%降幅。"
+    },
+    {
+      "text": "新品管线：Claire's Chronicles计划于2025年Q2推出，为Wooga Studio剧情驱动新品。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持Claire's Chronicles、Q2 of 2025、plan to launch及Wooga Studio剧情驱动新品。"
+    },
+    {
+      "text": "战略指引：本季度D2C增长由Bingo Blitz带动，June's Journey与Solitaire Grand Harvest预计下半年放量。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持本季度已发生D2C增长归属、下半年预期放量及expect强度。"
+    },
+    {
+      "text": "战略指引：June's Journey上半年功能延期，新路线图功能计划今年夏季上线。",
+      "ok": true,
+      "reason": "B.1完整句逐字支持上半年功能延期与this summer计划上线，未改写乐观因果。"
+    },
+    {
+      "text": "业绩会问答：Clark问IGT合作内容、时点及平台；Craig答Slotomania、Caesars Casino、House of Fun拟年底至明年上线且跨平台。",
+      "ok": true,
+      "reason": "B.3中Clark问题和Craig回答正文可核验，回答引文连续完整，产品、时点、跨平台范围一致。"
+    },
+    {
+      "text": "业绩会问答：Eric问Solitaire Grand Harvest约$85 million -$86 million峰值后下滑；Craig答季度波动，将投DTC和新功能。",
+      "ok": true,
+      "reason": "B.3中Eric问题、Craig标题及回答正文可核验；问题/回答正文引文为连续完整句，数字、波动说明和DTC/新功能计划一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "Bingo Blitz本季D2C收入同比双位数增长。",
+      "quote": "Our direct-to-consumer revenue from Bingo Blitz once again grew double digits year-over-year."
+    },
+    {
+      "code": "B.1",
+      "fact": "Animals and Coins在Q2出现游戏经济挑战并已修正，季度内月环比正趋势延续到Q3。",
+      "quote": "We experienced some game economy challenges in Animals and Coins in the second quarter, which have since been corrected. We are pleased to see positive month-over-month trends within the quarter, and this positive momentum has continued into Q3."
+    },
+    {
+      "code": "B.1",
+      "fact": "June's Journey近几季收入受开发时间线挑战、未来上线推迟直接影响，工作室按下半年路线图推进。",
+      "quote": "June's Journey revenue performance in the last few quarters has been negatively impacted by some challenges the studio faced with future development timelines, which pushed out future launches and directly impacted revenue performance. The studio is on track for its second-half roadmap, and we remain optimistic about the outlook for the rest of the year for this title."
+    },
+    {
+      "code": "B.2",
+      "fact": "业绩会问答中，Bingo Blitz被说明在Q3有正向趋势。",
+      "quote": "You know, within the quarter, you look at a title like Bingo Blitz, our largest title, that was flatish year-over-year, down just 0.4%. But direct-to-consumer there grew double digits year-over-year. We're seeing positive trends into Q3, and so, you know, a lot of confidence in our, in our biggest franchise."
+    }
+  ],
+  "junk": []
+}

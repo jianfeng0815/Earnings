@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-7,304",
+   "factor": 1,
+   "src": "A44",
+   "row": "EBIT",
+   "col": "Jan-Mar 2026",
+   "quote": "EBIT                                                                                            -7,304        4,431       -7,053       3,324"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "4,431",
+   "factor": 1,
+   "src": "A44",
+   "row": "EBIT",
+   "col": "Jan-Mar 2025",
+   "quote": "EBIT                                                                                            -7,304        4,431       -7,053       3,324"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-8,022",
+   "factor": -1,
+   "src": "A44",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2026",
+   "quote": "Depreciation, amortization and impairment                                                          -8,022        -5,394        -10,914        -8,684"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-5,394",
+   "factor": -1,
+   "src": "A44",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2025",
+   "quote": "Depreciation, amortization and impairment                                                          -8,022        -5,394        -10,914        -8,684"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "1,051",
+   "factor": 1,
+   "src": "A44",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2026",
+   "quote": "Adjusted EBITDA                                                                                     1,051        1,823        3,757         6,011"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "1,823",
+   "factor": 1,
+   "src": "A44",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2025",
+   "quote": "Adjusted EBITDA                                                                                     1,051        1,823        3,757         6,011"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "360",
+   "factor": 1,
+   "src": "A44",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2026",
+   "quote": "Adjusted EBIT                                                                                    360        997        905       2,793"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "997",
+   "factor": 1,
+   "src": "A44",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2025",
+   "quote": "Adjusted EBIT                                                                                    360        997        905       2,793"
+  },
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "3,931",
+   "factor": 1,
+   "src": "A45",
+   "row": "Net sales",
+   "col": "Jan-Mar 2026",
+   "quote": "Net sales                                                                                            3,931             5,177             -24%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,177",
+   "factor": 1,
+   "src": "A45",
+   "row": "Net sales",
+   "col": "Jan-Mar 2025",
+   "quote": "Net sales                                                                                            3,931             5,177             -24%"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "883",
+   "factor": 1,
+   "src": "A45",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2026",
+   "quote": "Free cash flow after working capital                                                     883         818        50        745"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "818",
+   "factor": 1,
+   "src": "A45",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2025",
+   "quote": "Free cash flow after working capital                                                     883         818        50        745"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "79,726",
+   "factor": 1,
+   "src": "B35",
+   "row": "Revenue",
+   "col": "Q4 2024",
+   "quote": "Revenue                                     124,087          94,436          120,256           84,577            108,418          122,474          135,593            79,726           (6%)"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "84,577",
+   "factor": 1,
+   "src": "B35",
+   "row": "Revenue",
+   "col": "Q4 2023",
+   "quote": "Revenue                                     124,087          94,436          120,256           84,577            108,418          122,474          135,593            79,726           (6%)"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "33,970",
+   "factor": 1,
+   "src": "B36",
+   "row": "Total Cost of Revenue 1",
+   "col": "FY2024 Q4",
+   "quote": "Total Cost of Revenue 1                           ¥34,233        ¥32,804       ¥35,908       ¥34,993          ¥40,557        ¥44,187         ¥46,124       ¥33,970"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "34,993",
+   "factor": 1,
+   "src": "B36",
+   "row": "Total Cost of Revenue 1",
+   "col": "FY2023 Q4",
+   "quote": "Total Cost of Revenue 1                           ¥34,233        ¥32,804       ¥35,908       ¥34,993          ¥40,557        ¥44,187         ¥46,124       ¥33,970"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "40,647",
+   "factor": 1,
+   "src": "B36",
+   "row": "Total SG&A 1",
+   "col": "FY2024 Q4",
+   "quote": "Total SG&A 1                                      32,883         34,283         37,720        42,854             32,723         32,422         36,384        40,647"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "42,854",
+   "factor": 1,
+   "src": "B36",
+   "row": "Total SG&A 1",
+   "col": "FY2023 Q4",
+   "quote": "Total SG&A 1                                      32,883         34,283         37,720        42,854             32,723         32,422         36,384        40,647"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "(1,729)",
+   "factor": 1,
+   "src": "B35",
+   "row": "Operating income (loss)",
+   "col": "Q4 2024",
+   "quote": "Operating income (loss)                     56,275            27,614           46,310           4,546            29,146          45,224            51,535              (1,729)           na"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "4,546",
+   "factor": 1,
+   "src": "B35",
+   "row": "Operating income (loss)",
+   "col": "Q4 2023",
+   "quote": "Operating income (loss)                     56,275            27,614           46,310           4,546            29,146          45,224            51,535              (1,729)           na"
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "45,581",
+   "factor": 1,
+   "src": "B37",
+   "row": "Finance Income 1",
+   "col": "FY2024 Q4",
+   "quote": "Finance Income 1                               14,075        16,763         13,204          7,108         25,680         19,325         8,753        45,581"
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "7,108",
+   "factor": 1,
+   "src": "B37",
+   "row": "Finance Income 1",
+   "col": "FY2023 Q4",
+   "quote": "Finance Income 1                               14,075        16,763         13,204          7,108         25,680         19,325         8,753        45,581"
+  },
+  {
+   "m": "fin_costs",
+   "period": "current",
+   "raw": "1,592",
+   "factor": 1,
+   "src": "B37",
+   "row": "Finance Costs 2",
+   "col": "FY2024 Q4",
+   "quote": "Finance Costs 2                             422         322        6,294          11,246             518        608        20,323           1,592"
+  },
+  {
+   "m": "fin_costs",
+   "period": "prior",
+   "raw": "11,246",
+   "factor": 1,
+   "src": "B37",
+   "row": "Finance Costs 2",
+   "col": "FY2023 Q4",
+   "quote": "Finance Costs 2                             422         322        6,294          11,246             518        608        20,323           1,592"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "41,407",
+   "factor": 1,
+   "src": "B37",
+   "row": "Income / (loss) before Income Tax",
+   "col": "FY2024 Q4",
+   "quote": "Income / (loss) before Income Tax             71,903        42,827       52,859       (41,660)        54,239        61,434       38,907       41,407"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(41,660)",
+   "factor": 1,
+   "src": "B37",
+   "row": "Income / (loss) before Income Tax",
+   "col": "FY2023 Q4",
+   "quote": "Income / (loss) before Income Tax             71,903        42,827       52,859       (41,660)        54,239        61,434       38,907       41,407"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "9,226",
+   "factor": 1,
+   "src": "B37",
+   "row": "Tax expense",
+   "col": "FY2024 Q4",
+   "quote": "Tax expense                                   18,637         18,372         17,374         462          18,288       22,046             10,211         9,226"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "462",
+   "factor": 1,
+   "src": "B37",
+   "row": "Tax expense",
+   "col": "FY2023 Q4",
+   "quote": "Tax expense                                   18,637         18,372         17,374         462          18,288       22,046             10,211         9,226"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "32,029",
+   "factor": 1,
+   "src": "B37",
+   "row": "Net income / (loss) 4",
+   "col": "FY2024 Q4",
+   "quote": "Net income / (loss) 4                            52,791       24,538         35,167        (41,887)         35,918       39,878        27,023       32,029"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "(41,887)",
+   "factor": 1,
+   "src": "B37",
+   "row": "Net income / (loss) 4",
+   "col": "FY2023 Q4",
+   "quote": "Net income / (loss) 4                            52,791       24,538         35,167        (41,887)         35,918       39,878        27,023       32,029"
+  },
+  {
+   "m": "rev_pc_console",
+   "period": "current",
+   "raw": "49,553",
+   "factor": 1,
+   "src": "B35",
+   "row": "PC/Console",
+   "col": "Q4 2024",
+   "quote": "PC/Console                                 93,070           65,340          85,964          59,804             79,297            56,881            70,793            49,553             (17%)"
+  },
+  {
+   "m": "rev_pc_console",
+   "period": "prior",
+   "raw": "59,804",
+   "factor": 1,
+   "src": "B35",
+   "row": "PC/Console",
+   "col": "Q4 2023",
+   "quote": "PC/Console                                 93,070           65,340          85,964          59,804             79,297            56,881            70,793            49,553             (17%)"
+  },
+  {
+   "m": "rev_mobile",
+   "period": "current",
+   "raw": "30,173",
+   "factor": 1,
+   "src": "B35",
+   "row": "Mobile",
+   "col": "Q4 2024",
+   "quote": "Mobile                                                31,017           29,096           34,292            24,773                29,121           65,593          64,800               30,173            22%"
+  },
+  {
+   "m": "rev_mobile",
+   "period": "prior",
+   "raw": "24,773",
+   "factor": 1,
+   "src": "B35",
+   "row": "Mobile",
+   "col": "Q4 2023",
+   "quote": "Mobile                                                31,017           29,096           34,292            24,773                29,121           65,593          64,800               30,173            22%"
+  },
+  {
+   "m": "pc_mau",
+   "period": "current",
+   "raw": "13.3",
+   "factor": 1,
+   "src": "B35",
+   "row": "MAU (millions)",
+   "col": "Q4 2024",
+   "quote": "MAU (millions)                                      15.5                 14.3                     14.1                  17.4                  18.3                     14.1                  17.6                   13.3           (24%)"
+  },
+  {
+   "m": "pc_mau",
+   "period": "prior",
+   "raw": "17.4",
+   "factor": 1,
+   "src": "B35",
+   "row": "MAU (millions)",
+   "col": "Q4 2023",
+   "quote": "MAU (millions)                                      15.5                 14.3                     14.1                  17.4                  18.3                     14.1                  17.6                   13.3           (24%)"
+  },
+  {
+   "m": "pc_pu",
+   "period": "current",
+   "raw": "1.9",
+   "factor": 1,
+   "src": "B35",
+   "row": "PU (millions)",
+   "col": "Q4 2024",
+   "quote": "PU (millions)                                      3.5                 3.2                 3.3                 3.2                       3.1                2.6                2.9                      1.9            (41%)"
+  },
+  {
+   "m": "pc_pu",
+   "period": "prior",
+   "raw": "3.2",
+   "factor": 1,
+   "src": "B35",
+   "row": "PU (millions)",
+   "col": "Q4 2023",
+   "quote": "PU (millions)                                      3.5                 3.2                 3.3                 3.2                       3.1                2.6                2.9                      1.9            (41%)"
+  },
+  {
+   "m": "pc_pay_rate",
+   "period": "current",
+   "raw": "14.2%",
+   "factor": 1,
+   "src": "B35",
+   "row": "Pay Rate",
+   "col": "Q4 2024",
+   "quote": "Pay Rate                                  22.5%            22.5%            23.7%             18.2%               17.0%             18.5%             16.2%               14.2%"
+  },
+  {
+   "m": "pc_pay_rate",
+   "period": "prior",
+   "raw": "18.2%",
+   "factor": 1,
+   "src": "B35",
+   "row": "Pay Rate",
+   "col": "Q4 2023",
+   "quote": "Pay Rate                                  22.5%            22.5%            23.7%             18.2%               17.0%             18.5%             16.2%               14.2%"
+  },
+  {
+   "m": "pc_arppu",
+   "period": "current",
+   "raw": "9,942",
+   "factor": 1,
+   "src": "B35",
+   "row": "ARPPU (as-reported)",
+   "col": "Q4 2024",
+   "quote": "ARPPU (as-reported)                         15,074            9,553               11,230              8,104             12,545             9,279              11,939             9,942            23%"
+  },
+  {
+   "m": "pc_arppu",
+   "period": "prior",
+   "raw": "8,104",
+   "factor": 1,
+   "src": "B35",
+   "row": "ARPPU (as-reported)",
+   "col": "Q4 2023",
+   "quote": "ARPPU (as-reported)                         15,074            9,553               11,230              8,104             12,545             9,279              11,939             9,942            23%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "1,256,771",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total assets",
+   "col": "December 31, 2024",
+   "quote": "Total assets                                                   1,098,103             1,256,771"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "1,098,103",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total assets",
+   "col": "December 31, 2023",
+   "quote": "Total assets                                                   1,098,103             1,256,771"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "226,246",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total liabilities",
+   "col": "December 31, 2024",
+   "quote": "Investments accounted for using equity method                58,120            63,669    Total liabilities                                                  191,528           226,246"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "191,528",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total liabilities",
+   "col": "December 31, 2023",
+   "quote": "Investments accounted for using equity method                58,120            63,669    Total liabilities                                                  191,528           226,246"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "1,030,525",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total equity",
+   "col": "December 31, 2024",
+   "quote": "Total equity                                           906,575           1,030,525"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "906,575",
+   "factor": 1,
+   "src": "B39",
+   "row": "Total equity",
+   "col": "December 31, 2023",
+   "quote": "Total equity                                           906,575           1,030,525"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "331,931",
+   "factor": 1,
+   "src": "B39",
+   "row": "Cash and cash equivalents",
+   "col": "December 31, 2024",
+   "quote": "Cash and cash equivalents                                 ¥280,515              ¥331,931"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "280,515",
+   "factor": 1,
+   "src": "B39",
+   "row": "Cash and cash equivalents",
+   "col": "December 31, 2023",
+   "quote": "Cash and cash equivalents                                 ¥280,515              ¥331,931"
+  }
+ ]
+}

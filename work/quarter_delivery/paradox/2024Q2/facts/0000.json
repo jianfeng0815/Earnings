@@ -1,0 +1,454 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "575,755",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Revenues, KSEK",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Revenues, KSEK                                                 575,755       737,334     1,057,854     1,220,111     2,642,107"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "737,334",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Revenues, KSEK",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Revenues, KSEK                                                 575,755       737,334     1,057,854     1,220,111     2,642,107"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "28,897",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Operating profit, KSEK",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Operating profit, KSEK                                             28,897       292,899       183,267       448,598       657,868"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "292,899",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Operating profit, KSEK",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Operating profit, KSEK                                             28,897       292,899       183,267       448,598       657,868"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "36,823",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after financial items, KSEK",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Profit after financial items, KSEK                                    36,823       310,883       201,780       468,021       687,759"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "310,883",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after financial items, KSEK",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Profit after financial items, KSEK                                    36,823       310,883       201,780       468,021       687,759"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "27,283",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after tax, KSEK",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Profit after tax, KSEK                                              27,283       239,351       154,146       363,062       530,625"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "239,351",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after tax, KSEK",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Profit after tax, KSEK                                              27,283       239,351       154,146       363,062       530,625"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "5%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Operating margin",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Operating margin                                    5%       40%       17%       37%       25%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "40%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Operating margin",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Operating margin                                    5%       40%       17%       37%       25%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "77%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Equity/assets ratio",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Equity/assets ratio                                      77%       74%       77%       74%       73%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "74%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Equity/assets ratio",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Equity/assets ratio                                      77%       74%       77%       74%       73%"
+  },
+  {
+   "m": "avg_employees",
+   "period": "current",
+   "raw": "594",
+   "factor": 1,
+   "src": "A12",
+   "row": "Average number of employees",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Average number of employees                                     594          674          594          670          649"
+  },
+  {
+   "m": "avg_employees",
+   "period": "prior",
+   "raw": "674",
+   "factor": 1,
+   "src": "A12",
+   "row": "Average number of employees",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Average number of employees                                     594          674          594          670          649"
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "105,623,025",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "Average number of shares before dilution",
+   "col": "2024-04-01 2024-06-30",
+   "quote": "Average number of shares before dilution                       105,623,025   105,619,209   105,623,025   105,619,209   105,621,117"
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "105,619,209",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "Average number of shares before dilution",
+   "col": "2023-04-01 2023-06-30",
+   "quote": "Average number of shares before dilution                       105,623,025   105,619,209   105,623,025   105,619,209   105,621,117"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "455.8",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cost of goods sold",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "Cost of goods sold amounted to MSEK 455.8 (MSEK"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "337.8",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cost of goods sold",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "337.8)"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "66.4",
+   "factor": 1,
+   "src": "A8",
+   "row": "Selling expenses",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "Selling expenses for the period amounted to MSEK 66.4"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "90.2",
+   "factor": 1,
+   "src": "A8",
+   "row": "Selling expenses",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "(MSEK 90.2)"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "26.5",
+   "factor": 1,
+   "src": "A8",
+   "row": "Administrative expenses",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "MSEK 26.5 (MSEK 26.3)"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "26.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "Administrative expenses",
+   "col": "REVENUE AND PROFIT SECOND QUARTER",
+   "quote": "MSEK 26.5 (MSEK 26.3)"
+  },
+  {
+   "m": "other_income",
+   "period": "current",
+   "raw": "2.0",
+   "factor": 1,
+   "src": "A9",
+   "row": "Other income",
+   "col": "SECOND QUARTER",
+   "quote": "Other income amounted to MSEK 2.0 (MSEK 10.0)"
+  },
+  {
+   "m": "other_income",
+   "period": "prior",
+   "raw": "10.0",
+   "factor": 1,
+   "src": "A9",
+   "row": "Other income",
+   "col": "SECOND QUARTER",
+   "quote": "Other income amounted to MSEK 2.0 (MSEK 10.0)"
+  },
+  {
+   "m": "other_expense",
+   "period": "current",
+   "raw": "-0.1",
+   "factor": -1,
+   "src": "A9",
+   "row": "Other expenses",
+   "col": "SECOND QUARTER",
+   "quote": "other expenses to MSEK -0.1 (MSEK -0.2)"
+  },
+  {
+   "m": "other_expense",
+   "period": "prior",
+   "raw": "-0.2",
+   "factor": -1,
+   "src": "A9",
+   "row": "Other expenses",
+   "col": "SECOND QUARTER",
+   "quote": "other expenses to MSEK -0.1 (MSEK -0.2)"
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "11.2",
+   "factor": 1,
+   "src": "A9",
+   "row": "Financial income",
+   "col": "SECOND QUARTER",
+   "quote": "Financial income amounted to MSEK 11.2 (MSEK 5.5)"
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "5.5",
+   "factor": 1,
+   "src": "A9",
+   "row": "Financial income",
+   "col": "SECOND QUARTER",
+   "quote": "Financial income amounted to MSEK 11.2 (MSEK 5.5)"
+  },
+  {
+   "m": "cap_dev",
+   "period": "current",
+   "raw": "1,368.3",
+   "factor": 1,
+   "src": "A9",
+   "row": "Capitalised development",
+   "col": "FINANCIAL POSITION",
+   "quote": "Capitalised development amounted to MSEK 1,368.3"
+  },
+  {
+   "m": "cap_dev",
+   "period": "prior",
+   "raw": "1,767.5",
+   "factor": 1,
+   "src": "A9",
+   "row": "Capitalised development",
+   "col": "FINANCIAL POSITION",
+   "quote": "(MSEK 1,767.5) by the end of the period"
+  },
+  {
+   "m": "licenses",
+   "period": "current",
+   "raw": "79.9",
+   "factor": 1,
+   "src": "A9",
+   "row": "Licenses, brands, and similar rights",
+   "col": "FINANCIAL POSITION",
+   "quote": "79.9 (MSEK 122.2)"
+  },
+  {
+   "m": "licenses",
+   "period": "prior",
+   "raw": "122.2",
+   "factor": 1,
+   "src": "A9",
+   "row": "Licenses, brands, and similar rights",
+   "col": "FINANCIAL POSITION",
+   "quote": "79.9 (MSEK 122.2)"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "235.9",
+   "factor": 1,
+   "src": "A9",
+   "row": "Accounts receivable",
+   "col": "FINANCIAL POSITION",
+   "quote": "235.9)"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "2,471.4",
+   "factor": 1,
+   "src": "A9",
+   "row": "Equity",
+   "col": "FINANCIAL POSITION",
+   "quote": "Equity amounts to MSEK 2,471.4 (MSEK 2,459.9)"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "2,459.9",
+   "factor": 1,
+   "src": "A9",
+   "row": "Equity",
+   "col": "FINANCIAL POSITION",
+   "quote": "Equity amounts to MSEK 2,471.4 (MSEK 2,459.9)"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,164.2",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash and cash equivalents",
+   "col": "FINANCIAL POSITION",
+   "quote": "Cash and cash equivalents amounted to MSEK 1,164.2"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "844.2",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash and cash equivalents",
+   "col": "FINANCIAL POSITION",
+   "quote": "(MSEK 844.2)"
+  },
+  {
+   "m": "accrued_exp",
+   "period": "current",
+   "raw": "345.3",
+   "factor": 1,
+   "src": "A9",
+   "row": "Accrued expenses and prepaid income",
+   "col": "FINANCIAL POSITION",
+   "quote": "MSEK 345.3 (MSEK 385.4) by the end of the period"
+  },
+  {
+   "m": "accrued_exp",
+   "period": "prior",
+   "raw": "385.4",
+   "factor": 1,
+   "src": "A9",
+   "row": "Accrued expenses and prepaid income",
+   "col": "FINANCIAL POSITION",
+   "quote": "MSEK 345.3 (MSEK 385.4) by the end of the period"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "391.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from operating activities",
+   "col": "SECOND QUARTER",
+   "quote": "MSEK 391.1 (MSEK 421.6)"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "421.6",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from operating activities",
+   "col": "SECOND QUARTER",
+   "quote": "MSEK 391.1 (MSEK 421.6)"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-81.2",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from investing activities",
+   "col": "SECOND QUARTER",
+   "quote": "investing activities amounted to MSEK -81.2"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-172.5",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from investing activities",
+   "col": "SECOND QUARTER",
+   "quote": "(MSEK -172.5)"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-326.4",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash flow from financing activities",
+   "col": "CASH FLOW SECOND QUARTER",
+   "quote": "financing activities amounted to MSEK -326.4"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-220.4",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash flow from financing activities",
+   "col": "CASH FLOW SECOND QUARTER",
+   "quote": "-220.4) relating mainly to dividends, but also"
+  }
+ ]
+}

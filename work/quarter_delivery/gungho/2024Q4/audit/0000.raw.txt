@@ -1,0 +1,36 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《Ragnarok X》2024年11月20日日本手机上线；《The Ragnarok》《Ragnarok: Rebirth》2024年10月31日分别上线东南亚、台港澳",
+      "ok": false,
+      "reason": "首段引文截断在“series”，未覆盖同一整句；“日本手机上线”把 As for ... in Japan 的章节范围写成上线地区，且第二段引文也从句中开始，不满足连续整句覆盖。"
+    },
+    {
+      "text": "分析：《The Ragnarok》《Ragnarok: Rebirth》新上线及既有更新活动，被报告列为Ragnarok相关标题持续贡献合并业绩的原因",
+      "ok": false,
+      "reason": "basis 由多段片段拼接，漏掉 Gravity 运营从句和 Rebirth 的台港澳/日期行，不是连续摘录且未覆盖整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A6",
+      "fact": "《Ragnarok Online》于2024年12月1日迎来22周年。",
+      "quote": "including the PC online game “Ragnarok Online,” which celebrated\nits 22nd anniversary on December 1, 2024."
+    },
+    {
+      "code": "A6",
+      "fact": "《Puzzle & Dragons》当期通过追加新内容的更新、感谢庆典及与其他公司知名角色联动等活动维持长期游玩。",
+      "quote": "Regarding “Puzzle & Dragons”, we have been making efforts for ensuring players continue to enjoy the game over\n  the long term such as updates including the addition of new contents and holding events including appreciation\ncelebration and collaborations with famous characters from other companies."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《Ragnarok X》2024年11月20日日本手机上线；《The Ragnarok》《Ragnarok: Rebirth》2024年10月31日分别上线东南亚、台港澳",
+      "reason": "引文截断且范围表述超出逐字支持，不应以该要点原文进表。"
+    },
+    {
+      "text": "分析：《The Ragnarok》《Ragnarok: Rebirth》新上线及既有更新活动，被报告列为Ragnarok相关标题持续贡献合并业绩的原因",
+      "reason": "引文拼接、漏行，未覆盖完整句，不能以当前 basis 作为可核验要点进表。"
+    }
+  ]
+}

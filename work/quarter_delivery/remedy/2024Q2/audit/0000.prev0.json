@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Alan Wake 2》Night Springs expansion 于2024年6月8日发布",
+   "ok": false,
+   "reason": "[A5]是连续整句并支持6月8日发布，但[D.1]不在本批原文块且截断于which was released，未覆盖整句；按整句引文核验从严不通过。"
+  },
+  {
+   "text": "产品数据：《Alan Wake 2》Physical Deluxe Edition 定档2024年10月22日；Collector’s Edition 12月发货",
+   "ok": true,
+   "reason": "A6连续整句逐字包含Physical Deluxe Edition of Alan Wake 2、October 22, 2024、Collector’s Edition和shipping in December，计划/发货状态一致。"
+  },
+  {
+   "text": "新品管线：《Control 2》2024年第二季度转production readiness，build用于large-scale internal playtest",
+   "ok": true,
+   "reason": "A6连续摘录覆盖Control 2状态句和build段落；during the second quarter of 2024与used in a large-scale internal playtest逐字支持，用途强度一致。"
+  },
+  {
+   "text": "新品管线：Max Payne 1&2 remake于2024年第二季度转full production；Codename Condor处于full production",
+   "ok": true,
+   "reason": "两段A6引文均为连续完整摘录；Max Payne 1&2 remake在第二季度进入full production和Codename Condor in full production均逐字一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "5月宣布取消codename Kestrel，为本季明确的项目取消/产品级变化。",
+   "quote": "In May, we announced the cancellation of codename Kestrel."
+  },
+  {
+   "code": "A5",
+   "fact": "2024年6月10日Apple宣布Control Ultimate Edition将登陆Apple silicon Macs，预计2024年发布。",
+   "quote": "At their Worldwide Developer Conference on June 10, 2024, Apple announced that\nControl Ultimate Edition, developed by Apple and Remedy, is coming to Apple silicon\nMacs. The release is expected to happen in 2024."
+  },
+  {
+   "code": "A5",
+   "fact": "本季度《Alan Wake 2》完成Photo mode工作，并推进The Lake House expansion设计工作。",
+   "quote": "In the past quarter, the Alan Wake 2 development team finished work on the Night\nSprings expansion and Photo mode and progressed in the design work of the\ndevelopment of The Lake House expansion."
+  }
+ ],
+ "junk": []
+}

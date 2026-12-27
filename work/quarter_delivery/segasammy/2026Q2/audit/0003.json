@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《STRANGER THAN HEAVEN》定档Jan. 15, 2027；《Persona 4 Revival》定档Feb. 18, 2027",
+   "ok": true,
+   "reason": "B25引文为两条连续完整表格行；Roll-out Schedule/Launch 表头支持定档，产品名、日期及范围逐字一致，无答者或因果添加。"
+  },
+  {
+   "text": "新品管线：《Sonic Frontiers - Definitive Edition》FY2027/3定档Jun. 24, 2026，Global，Nintendo SwitchTM 2",
+   "ok": true,
+   "reason": "B25引文是连续完整表格行；Full Game/FY2027/3、产品名、日期、Global、Nintendo SwitchTM 2均逐字支持，Launch 表头支持定档状态。"
+  },
+  {
+   "text": "战略指引：《Sonic Racing: CrossWorlds》Season Pass 2计划发布，并计划与《Godzilla》、《Evangelion》等联动",
+   "ok": true,
+   "reason": "C8引文为连续两行完整短语；planned for release、Collaborations with “Godzilla”, “Evangelion”, and more planned逐字支持具体对象与计划状态，无因果夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B25",
+   "fact": "《Metaphor: ReFantazio》定档 Nov. 12, 2026，Global，Nintendo SwitchTM 2，且也登陆其他平台。",
+   "quote": "                                 Metaphor: ReFantazio                                Nov. 12, 2026       Global        Nintendo SwitchTM 2     Also available on other platforms"
+  },
+  {
+   "code": "B25",
+   "fact": "《Crazy Taxi: World Tour》定档 2027，Global，Multi-platform；《VIRTUA FIGHTER CROSSROADS》定档 2027，Region/Platform 均 TBD。",
+   "quote": "                  TBD     Crazy Taxi: World Tour                                 2027            Global            Multi-platform\n                           VIRTUA FIGHTER CROSSROADS                       2027         TBD           TBD"
+  },
+  {
+   "code": "C9",
+   "fact": "Announced Title Lineup 另列出《Persona 6》《Total War: WARHAMMER 40,000》《Total War: MEDIEVAL III》《Alien: Isolation 2》。",
+   "quote": " (Reference) Announced Title Lineup\n\n\n\n\n        Crazy Taxi: World Tour（2027）              VIRTUA FIGHTER CROSSROADS（2027）      Persona 6\n\n\n\n\n         Total War: WARHAMMER 40,000                  Total War: MEDIEVAL III                          Alien: Isolation 2"
+  },
+  {
+   "code": "B28",
+   "fact": "Pachislot Sales Schedule 列示：A-SLOT+ Isekai Quartet BT Apr. 2026 3,400 units；Smart Pachislot BIG DREAM THE GOLDEN PUSHER May. 2026 10,400 units；Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato Mar. 2026 6,000 units；Q2 onward 的 Smart Pachislot Lycoris Recoil Sep. 2026、Smart Pachislot Beast King Oct. 2026；累计销量 Kabaneri 40,900 units、Bakemonogatari 16,300 units。",
+   "quote": "                                                                    Title                                                 Initial Installation     Unit Sales     Specification Range*1          Sort\nPachislot     Q1     A-SLOT+ Isekai Quartet BT                                                             Apr. 2026            3,400 units        Low            New Series\n                        Smart Pachislot BIG DREAM THE GOLDEN PUSHER                              May. 2026          10,400 units          High            New Series\n                             【Additional sales】Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato       Mar. 2026           6,000 units       Medium                           -\n                            others                                                                                                                       -                2,600 units                 -                                -\n            Q2     Smart Pachislot Lycoris Recoil                                                     Sep. 2026                    -             Medium           New Series\n             onward   Smart Pachislot Beast King                                                             Oct. 2026                    -                 High            New Series\n                             【Additional sales】Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato       Mar. 2026                    -             Medium                           -\n\n         [Cumulative unit sales] Smart Pachislot Kabaneri of the Iron Fortress: The Battle of Unato: 40,900 units, Smart Pachislot Bakemonogatari: 16,300 units"
+  },
+  {
+   "code": "B28",
+   "fact": "Pachinko Sales Schedule 列示：e Record of Ragnarok Apr. 2026 3,900 units；e Bakemonogatari Oni99ver. Jun. 2026 3,000 units；Q2 onward 的 e Tokyo Revengers Christmas Showdown Arc Jul. 2026、e The Seven deadly Sins 3 Aug. 2026、e Kabaneri of the Iron Fortress 2 Rinne no Kahou 119ver. Sep. 2026、e Beast King Shishi no Ichigeki Nov. 2026，含 Specification Change/New Series 状态。",
+   "quote": "                                                                     Title                                                 Initial Installation     Unit Sales     Specification Range*2          Sort\n Pachinko     Q1     e Record of Ragnarok                                                                   Apr. 2026            3,900 units         Middle           New Series\n                       e Bakemonogatari Oni99ver.                                                               Jun. 2026            3,000 units           Light             Specification Change\n                            others                                                                                          -                1,300 units            -                        -\n            Q2     e Tokyo Revengers Christmas Showdown Arc                                                       Jul. 2026                     -                Light Middle         Specification Change\n             onward   e The Seven deadly Sins 3                                                          Aug. 2026                    -              High Middle         New Series\n                       e Kabaneri of the Iron Fortress 2 Rinne no Kahou 119ver.                              Sep. 2026                    -                    Light             Specification Change\n                       e Beast King Shishi no Ichigeki                                                        Nov. 2026                    -              High Middle         New Series"
+  }
+ ],
+ "junk": []
+}

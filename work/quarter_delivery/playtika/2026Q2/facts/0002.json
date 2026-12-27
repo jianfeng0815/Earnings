@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "66.1",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Total interest and other, net",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Total interest and other, net | 66.1 | 64.6 | 90.3 | 91.3"
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "64.6",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Total interest and other, net",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Total interest and other, net | 66.1 | 64.6 | 90.3 | 91.3"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "68.5",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Income before income taxes",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Income before income taxes | 68.5 | 45.1 | ( 5.3 ) | 86.2"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "45.1",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Income before income taxes",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Income before income taxes | 68.5 | 45.1 | ( 5.3 ) | 86.2"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "20.5",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Provision for income taxes",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Provision for income taxes | 20.5 | 11.9 | 4.2 | 22.4"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "11.9",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Provision for income taxes",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Provision for income taxes | 20.5 | 11.9 | 4.2 | 22.4"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "48.0",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Net income (loss)",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Net income (loss) | 48.0 | 33.2 | ( 9.5 ) | 63.8"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "33.2",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Net income (loss)",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Net income (loss) | 48.0 | 33.2 | ( 9.5 ) | 63.8"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "382.2",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted",
+   "col": "Three months ended June 30, 2026",
+   "quote": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted | 382.2 | 375.6 | 379.5 | 375.8"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "375.6",
+   "factor": 1,
+   "src": "A13.1",
+   "row": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted",
+   "col": "Three months ended June 30, 2025",
+   "quote": "Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted | 382.2 | 375.6 | 379.5 | 375.8"
+  }
+ ]
+}

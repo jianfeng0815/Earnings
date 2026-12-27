@@ -1,0 +1,584 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "874,756",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Revenues",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Revenues                                                                     874,756       709,095     2,191,918     2,200,943"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "709,095",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Revenues",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Revenues                                                                     874,756       709,095     2,191,918     2,200,943"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "-1,000,584",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Cost of goods sold",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Cost of goods sold                                                               -1,000,584      -262,682     -1,656,913     -1,203,649"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "-262,682",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Cost of goods sold",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Cost of goods sold                                                               -1,000,584      -262,682     -1,656,913     -1,203,649"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "-125,828",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Gross profit",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Gross profit                                                               -125,828      446,413      535,005      997,294"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "446,413",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Gross profit",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Gross profit                                                               -125,828      446,413      535,005      997,294"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "-84,487",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Selling expenses",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Selling expenses                                                                  -84,487       -58,534      -236,076      -223,881"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "-58,534",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Selling expenses",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Selling expenses                                                                  -84,487       -58,534      -236,076      -223,881"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "-28,946",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Administrative expenses",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Administrative expenses                                                           -28,946       -25,008      -110,632       -99,653"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "-25,008",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Administrative expenses",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Administrative expenses                                                           -28,946       -25,008      -110,632       -99,653"
+  },
+  {
+   "m": "other_income",
+   "period": "current",
+   "raw": "2,662",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Other income",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Other income                                                                     2,662        32,883         9,253        58,294"
+  },
+  {
+   "m": "other_income",
+   "period": "prior",
+   "raw": "32,883",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Other income",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Other income                                                                     2,662        32,883         9,253        58,294"
+  },
+  {
+   "m": "other_expense",
+   "period": "current",
+   "raw": "-8,800",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Other expenses",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Other expenses                                                                      -8,800          -494       -51,551       -10,690"
+  },
+  {
+   "m": "other_expense",
+   "period": "prior",
+   "raw": "-494",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Other expenses",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Other expenses                                                                      -8,800          -494       -51,551       -10,690"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "-245,398",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Operating profit",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Operating profit                                                           -245,398      395,260      145,999      721,364"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "395,260",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Operating profit",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Operating profit                                                           -245,398      395,260      145,999      721,364"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "-28%",
+   "factor": 1,
+   "src": "B15",
+   "row": "Operating margin",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Operating margin                                                       -28%       56%        7%       33%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "56%",
+   "factor": 1,
+   "src": "B15",
+   "row": "Operating margin",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Operating margin                                                       -28%       56%        7%       33%"
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "4,441",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Financial income",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Financial income                                                                  4,441         9,470        23,469        42,103"
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "9,470",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Financial income",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Financial income                                                                  4,441         9,470        23,469        42,103"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-241,684",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Profit after financial items",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Profit after financial items                                                  -241,684      404,295      167,397      757,303"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "404,295",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Profit after financial items",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Profit after financial items                                                  -241,684      404,295      167,397      757,303"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "40,291",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Tax",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Tax                                                                            40,291       -93,475        -41,940      -172,675"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "-93,475",
+   "factor": -0.001,
+   "src": "B16",
+   "row": "Tax",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Tax                                                                            40,291       -93,475        -41,940      -172,675"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "-201,393",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Profit for the period",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Profit for the period                                                        -201,393      310,820      125,456      584,628"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "310,820",
+   "factor": 0.001,
+   "src": "B16",
+   "row": "Profit for the period",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Profit for the period                                                        -201,393      310,820      125,456      584,628"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "883,388",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Adjustment of depreciation, amortisation and write-downs",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Adjustment of depreciation, amortisation and write-downs                        883,388       115,474     1,179,774       710,513"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "115,474",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Adjustment of depreciation, amortisation and write-downs",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Adjustment of depreciation, amortisation and write-downs                        883,388       115,474     1,179,774       710,513"
+  },
+  {
+   "m": "avg_employees",
+   "period": "current",
+   "raw": "663",
+   "factor": 1,
+   "src": "B15",
+   "row": "Average number of employees",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Average number of employees                                                  663          574          638          587"
+  },
+  {
+   "m": "avg_employees",
+   "period": "prior",
+   "raw": "574",
+   "factor": 1,
+   "src": "B15",
+   "row": "Average number of employees",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Average number of employees                                                  663          574          638          587"
+  },
+  {
+   "m": "cap_dev",
+   "period": "current",
+   "raw": "1,015,110",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Capitalised development",
+   "col": "2025-12-31",
+   "quote": " Capitalised development                                                                                    1,015,110     1,454,313"
+  },
+  {
+   "m": "cap_dev",
+   "period": "prior",
+   "raw": "1,454,313",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Capitalised development",
+   "col": "2024-12-31",
+   "quote": " Capitalised development                                                                                    1,015,110     1,454,313"
+  },
+  {
+   "m": "licenses",
+   "period": "current",
+   "raw": "105,792",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Licenses, brands and similar rights",
+   "col": "2025-12-31",
+   "quote": " Licenses, brands and similar rights                                                                          105,792        52,655"
+  },
+  {
+   "m": "licenses",
+   "period": "prior",
+   "raw": "52,655",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Licenses, brands and similar rights",
+   "col": "2024-12-31",
+   "quote": " Licenses, brands and similar rights                                                                          105,792        52,655"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "271,185",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Accounts receivable",
+   "col": "2025-12-31",
+   "quote": " Accounts receivable                                                                                       271,185       280,056"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "280,056",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Accounts receivable",
+   "col": "2024-12-31",
+   "quote": " Accounts receivable                                                                                       271,185       280,056"
+  },
+  {
+   "m": "prepaid",
+   "period": "current",
+   "raw": "63,272",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Prepaid expenses and accrued revenue",
+   "col": "2025-12-31",
+   "quote": " Prepaid expenses and accrued revenue                                                                        63,272        83,498"
+  },
+  {
+   "m": "prepaid",
+   "period": "prior",
+   "raw": "83,498",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Prepaid expenses and accrued revenue",
+   "col": "2024-12-31",
+   "quote": " Prepaid expenses and accrued revenue                                                                        63,272        83,498"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,375,272",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Cash and cash equivalents",
+   "col": "2025-12-31",
+   "quote": " Cash and cash equivalents                                                                                   1,375,272     1,469,356"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "1,469,356",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Cash and cash equivalents",
+   "col": "2024-12-31",
+   "quote": " Cash and cash equivalents                                                                                   1,375,272     1,469,356"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3,169,621",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "TOTAL ASSETS",
+   "col": "2025-12-31",
+   "quote": "TOTAL ASSETS                                                                                      3,169,621    3,532,350"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "3,532,350",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "TOTAL ASSETS",
+   "col": "2024-12-31",
+   "quote": "TOTAL ASSETS                                                                                      3,169,621    3,532,350"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "2,498,322",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Total equity",
+   "col": "2025-12-31",
+   "quote": " Total equity                                                                                        2,498,322    2,909,640"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "2,909,640",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Total equity",
+   "col": "2024-12-31",
+   "quote": " Total equity                                                                                        2,498,322    2,909,640"
+  },
+  {
+   "m": "accrued_exp",
+   "period": "current",
+   "raw": "278,362",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Accrued expenses and prepaid revenues",
+   "col": "2025-12-31",
+   "quote": " Accrued expenses and prepaid revenues                                                                     278,362       326,073"
+  },
+  {
+   "m": "accrued_exp",
+   "period": "prior",
+   "raw": "326,073",
+   "factor": 0.001,
+   "src": "B17",
+   "row": "Accrued expenses and prepaid revenues",
+   "col": "2024-12-31",
+   "quote": " Accrued expenses and prepaid revenues                                                                     278,362       326,073"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "79%",
+   "factor": 1,
+   "src": "B15",
+   "row": "Equity/assets ratio",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Equity/assets ratio                                                79%       82%       79%       82%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "82%",
+   "factor": 1,
+   "src": "B15",
+   "row": "Equity/assets ratio",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Equity/assets ratio                                                79%       82%       79%       82%"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "513,150",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from current operations",
+   "col": "2025-10-01 2025-12-31",
+   "quote": "Cash flow from current operations                                         513,150      441,797    1,236,527    1,123,520"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "441,797",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from current operations",
+   "col": "2024-10-01 2024-12-31",
+   "quote": "Cash flow from current operations                                         513,150      441,797    1,236,527    1,123,520"
+  },
+  {
+   "m": "capex_dev",
+   "period": "current",
+   "raw": "-143,587",
+   "factor": -0.001,
+   "src": "B19",
+   "row": "Investments in capitalised development",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Investments in capitalised development                                          -143,587      -158,299      -605,806      -602,509"
+  },
+  {
+   "m": "capex_dev",
+   "period": "prior",
+   "raw": "-158,299",
+   "factor": -0.001,
+   "src": "B19",
+   "row": "Investments in capitalised development",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Investments in capitalised development                                          -143,587      -158,299      -605,806      -602,509"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-145,497",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from investing activities",
+   "col": "2025-10-01 2025-12-31",
+   "quote": "Cash flow from investing activities                                          -145,497     -158,853     -752,820     -403,220"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-158,853",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from investing activities",
+   "col": "2024-10-01 2024-12-31",
+   "quote": "Cash flow from investing activities                                          -145,497     -158,853     -752,820     -403,220"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-9,807",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from financing activities",
+   "col": "2025-10-01 2025-12-31",
+   "quote": "Cash flow from financing activities                                              -9,807        -9,652     -567,115     -355,169"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-9,652",
+   "factor": 0.001,
+   "src": "B19",
+   "row": "Cash flow from financing activities",
+   "col": "2024-10-01 2024-12-31",
+   "quote": "Cash flow from financing activities                                              -9,807        -9,652     -567,115     -355,169"
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "105,623,025",
+   "factor": 1e-06,
+   "src": "B15",
+   "row": "Average number of shares before dilution",
+   "col": "2025-10-01 2025-12-31",
+   "quote": " Average number of shares before dilution                                     105,623,025   105,623,025   105,623,025   105,623,025"
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "105,623,025",
+   "factor": 1e-06,
+   "src": "B15",
+   "row": "Average number of shares before dilution",
+   "col": "2024-10-01 2024-12-31",
+   "quote": " Average number of shares before dilution                                     105,623,025   105,623,025   105,623,025   105,623,025"
+  }
+ ]
+}

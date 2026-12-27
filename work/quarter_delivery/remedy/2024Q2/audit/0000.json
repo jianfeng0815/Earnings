@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Alan Wake 2》Night Springs expansion 于2024年6月8日发布",
+   "ok": true,
+   "reason": "A5 引文是连续整句，逐字支持 released on June 8, 2024；同块 Alan Wake 2 标题及前句明确产品归属，日期与发布状态一致。"
+  },
+  {
+   "text": "产品数据：《Alan Wake 2》Physical Deluxe Edition 定档2024年10月22日；Collector’s Edition 12月发货",
+   "ok": true,
+   "reason": "A6 引文为连续整句，逐字支持 Physical Deluxe Edition of Alan Wake 2 coming on October 22, 2024 及 Collector’s Edition shipping in December；为已公告的未来定档/发货状态。"
+  },
+  {
+   "text": "产品数据：《Alan Wake 2》销售已收回大部分开发及营销费用，超过50%-80%区间",
+   "ok": false,
+   "reason": "A4 连续整句只支持 Alan Wake 2 已 recouped most of its development and marketing expenses；本批原文块不能核验“超过50%-80%区间”，数字/范围不确定。"
+  },
+  {
+   "text": "新品管线：《Control 2》2024年第二季度转production readiness，build用于large-scale internal playtest",
+   "ok": true,
+   "reason": "A6 引文连续覆盖 Control 2 的 stage gate 状态、during the second quarter of 2024 以及 build/large-scale internal playtest 整句说明，产品名、日期和状态逐字支持。"
+  },
+  {
+   "text": "新品管线：《Max Payne 1&2 remake》Q2转全面制作，《Codename Condor》处于全面制作阶段",
+   "ok": true,
+   "reason": "A6 两段引文分别连续摘录并覆盖状态项及后续整段说明，逐字支持 Max Payne 1&2 remake 在 2024 Q2 进入 full production 与 Codename Condor in full production。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "5月宣布取消 codename Kestrel，属于本季明确的产品级变化",
+   "quote": "In May, we announced the cancellation of codename Kestrel."
+  },
+  {
+   "code": "A5",
+   "fact": "2024年6月10日 WWDC 上 Apple 宣布 Control Ultimate Edition 将登陆 Apple silicon Macs，发布预计在 2024 年",
+   "quote": "At their Worldwide Developer Conference on June 10, 2024, Apple announced that\nControl Ultimate Edition, developed by Apple and Remedy, is coming to Apple silicon\nMacs. The release is expected to happen in 2024."
+  },
+  {
+   "code": "A5",
+   "fact": "《Alan Wake 2》团队完成 Photo mode 工作，并推进 The Lake House expansion 的设计工作",
+   "quote": "In the past quarter, the Alan Wake 2 development team finished work on the Night\nSprings expansion and Photo mode and progressed in the design work of the\ndevelopment of The Lake House expansion."
+  },
+  {
+   "code": "A6",
+   "fact": "《Codename Condor》开发多张地图和不同任务类型，并组织更多 internal 与 limited external playtesting 用于 feature validation 和反馈",
+   "quote": "Codename Condor\nStage gate status: in full production\n\nThe development team has worked on multiple maps and different mission types, and\nwe have organized a growing amount of internal and limited external playtesting for\nfeature validation and feedback."
+  },
+  {
+   "code": "A6",
+   "fact": "《Max Payne 1&2 remake》开发团队推进游戏从头到尾的 early functional state，并聚焦 key differentiating gameplay features",
+   "quote": "Max Payne 1&2 remake\nStage gate status: passed the production readiness stage and has progressed to the\nfull production stage during the second quarter of 2024\n\nThe development team has been working towards developing the game to an early\nfunctional state from beginning to end while focusing on key differentiating gameplay\nfeatures."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Alan Wake 2》销售已收回大部分开发及营销费用，超过50%-80%区间",
+   "reason": "A4 只逐字支持“已收回大部分开发及营销费用”；“超过50%-80%区间”只出现在未作为本批原文块给出的 D.1 basis 中，不能按本批原文块核验连续整句，数字/范围覆盖不足，不应以该表述进表。"
+  }
+ ]
+}

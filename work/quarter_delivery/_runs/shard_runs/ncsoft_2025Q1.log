@@ -1,0 +1,15 @@
+UNIT ncsoft 2025Q1 files 2 blocks 15 chars 56497 batches 2
+READ ncsoft 2025Q1 (0, 9, 9)
+READ ncsoft 2025Q1 (1, 12, 12)
+FACTS ncsoft 2025Q1 (0, 26, 26)
+ASSEMBLE ncsoft 2025Q1 candidates 21 items 8
+AUDIT ncsoft 2025Q1 (0, 3, 3)
+AUDIT ncsoft 2025Q1 (1, 5, 5)
+VERIFY ncsoft 2025Q1 pass False errors 5 stats {'blocks': 15, 'batches': 2, 'source_chars': 56654, 'input_tokens': 46959, 'output_tokens': 163766, 'calls': 6, 'candidates': 21, 'facts': 26, 'facts_merged': 26, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 复核发现未进表的重点: 问答中说明Aion 2完整继承原Aion并补实现过去技术/开发条件不足未能实现的内容；原Aion是PVE、raid更强的 (B.2)
+  ERR 复核发现未进表的重点: 问答中说明Aion 2继承并发展原Aion的高留存特性，内置丰富留存要素，并有与TL不同程度丰富的PVE、raid和迷你 (B.4)
+  ERR 复核发现未进表的重点: 问答中管理层修正销售假设：Aion 2预测数额可观，但LLL的保守销售预测并不高。 (B.4)
+
+=== STDERR ===

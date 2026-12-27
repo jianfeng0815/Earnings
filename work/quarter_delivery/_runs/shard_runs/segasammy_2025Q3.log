@@ -1,0 +1,22 @@
+UNIT segasammy 2025Q3 files 3 blocks 61 chars 149249 batches 5
+READ segasammy 2025Q3 (1, 0, 0)
+READ segasammy 2025Q3 (0, 12, 12)
+READ segasammy 2025Q3 (2, 36, 36)
+READ segasammy 2025Q3 (3, 31, 27)
+READ segasammy 2025Q3 (4, 11, 8)
+FACTS segasammy 2025Q3 (1, 0, 0)
+FACTS segasammy 2025Q3 (3, 0, 0)
+FACTS segasammy 2025Q3 (2, 4, 4)
+FACTS segasammy 2025Q3 (0, 5, 5)
+FACTS segasammy 2025Q3 (4, 0, 0)
+ASSEMBLE segasammy 2025Q3 candidates 83 items 8
+AUDIT segasammy 2025Q3 (1, 0, 0)
+AUDIT segasammy 2025Q3 (0, 3, 6)
+AUDIT segasammy 2025Q3 (2, 5, 17)
+AUDIT segasammy 2025Q3 (3, 4, 7)
+AUDIT segasammy 2025Q3 (4, 2, 4)
+VERIFY segasammy 2025Q3 pass False errors 2 stats {'blocks': 61, 'batches': 5, 'source_chars': 150191, 'input_tokens': 105221, 'output_tokens': 344786, 'calls': 16, 'candidates': 83, 'facts': 5, 'facts_merged': 5, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 34, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}
+  ERR 复核发现未进表的重点: 《PARADISE CITY》8月 drop amount 与酒店入住率均创历史新高。 (A5)
+  ERR 复核发现未进表的重点: 《Sonic Rumble》11月5日上线服务，约两天后用户反馈积极、开局总体良好。 (C.2)
+
+=== STDERR ===

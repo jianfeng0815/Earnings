@@ -1,0 +1,12 @@
+UNIT gungho 2026Q2 files 2 blocks 36 chars 62205 batches 2
+READ gungho 2026Q2 (1, 17, 17)
+READ gungho 2026Q2 (0, 16, 16)
+FACTS gungho 2026Q2 (0, 16, 15)
+FACTS gungho 2026Q2 (1, 6, 6)
+ASSEMBLE gungho 2026Q2 candidates 33 items 7
+AUDIT gungho 2026Q2 (0, 4, 2)
+AUDIT gungho 2026Q2 (1, 4, 8)
+VERIFY gungho 2026Q2 pass False errors 1 stats {'blocks': 36, 'batches': 2, 'source_chars': 62727, 'input_tokens': 43451, 'output_tokens': 207512, 'calls': 7, 'candidates': 33, 'facts': 21, 'facts_merged': 21, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 要点#7: non-game / empty-talk wording: 聚焦
+
+=== STDERR ===

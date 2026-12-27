@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Zerling本月八周年、FGO 7月底九周年，预计周年推广带来DAUs和NAUs新峰值。",
+   "ok": true,
+   "reason": "B.5 连续句群逐字覆盖 Zerling/FGO、本月/7月底、八/九周年及 with anniversary promotion 下 we believe/should welcoming DAUs and NAUs 新峰值；答者 Kali Lee 的回答正文和预期强度一致，且覆盖整句。"
+  },
+  {
+   "text": "新品管线：SAML计划今年晚些时候国际上线；四到五款新游已备发布、四到五款待审批，并探索Sunmo式新品类。",
+   "ok": false,
+   "reason": "B.2 不在本批原文块，SAML 今年晚些时候国际上线无法据本批逐字核验；且 B.5 引文末尾截在 'Sunmo'，未覆盖完整整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.5",
+   "fact": "Q1 游戏广告业务问答中，公司称扩展了 game live-streaming environment，并上线 Bilibili mini games、in-stream game live stream ads 等新格式/新广告库存。",
+   "quote": "In Q1, we announced that for a small game platform like Bilibili. Secondly, we also expanded the game live-streaming environment. So the game in Q1 should have a significant increase.\n\n Kali Lee\n Vice Chairwoman & Chief Operating Officer\n\n But we talked a little bit about our different ad verticals. First of all, games continue to remain our largest advertiser segment, and we continue to improve our conversion path and tools. and increased our market share in the game ad market. And we also launched new formats such as Bilibili mini games and also in-stream game live stream ads that help opening up new ad inventories and new opportunities."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：SAML计划今年晚些时候国际上线；四到五款新游已备发布、四到五款待审批，并探索Sunmo式新品类。",
+   "reason": "当前表述合并了本批不可见的 SAML [B.2] 事实和截断的 B.5 引文，不能由本批原文块按整句依据进表。"
+  }
+ ]
+}

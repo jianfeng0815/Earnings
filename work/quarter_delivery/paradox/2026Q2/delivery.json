@@ -1,0 +1,28 @@
+{
+ "slug": "paradox",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 26,
+  "batches": 4,
+  "source_chars": 110402,
+  "input_tokens": 68955,
+  "output_tokens": 317293,
+  "calls": 13,
+  "candidates": 38,
+  "facts": 70,
+  "facts_merged": 70,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 19,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 6
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_Paradox_Interim_Report.txt",
+  "2026Q2_transcript_Paradox_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

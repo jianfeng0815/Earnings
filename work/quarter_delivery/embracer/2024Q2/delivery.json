@@ -1,0 +1,30 @@
+{
+ "slug": "embracer",
+ "quarter": "2024Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 125,
+  "batches": 14,
+  "source_chars": 429218,
+  "input_tokens": 250619,
+  "output_tokens": 663633,
+  "calls": 43,
+  "candidates": 100,
+  "facts": 46,
+  "facts_merged": 46,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 29,
+  "audit_missing_rejected_by_content_rules": 5,
+  "read_batches_without_candidates": 26
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q2_earnings_Embracer_Interim_Report.txt",
+  "2024Q2_presentation_Embracer_Presentation.txt",
+  "2024Q2_presentation_Embracer_Presentation_2.txt",
+  "2024Q2_transcript_Embracer_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

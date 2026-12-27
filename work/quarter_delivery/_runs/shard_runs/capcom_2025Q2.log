@@ -1,0 +1,17 @@
+UNIT capcom 2025Q2 files 3 blocks 31 chars 90882 batches 3
+READ capcom 2025Q2 (0, 7, 7)
+READ capcom 2025Q2 (1, 15, 15)
+READ capcom 2025Q2 (2, 26, 25)
+FACTS capcom 2025Q2 (0, 34, 34)
+FACTS capcom 2025Q2 (1, 55, 55)
+FACTS capcom 2025Q2 (2, 40, 40)
+ASSEMBLE capcom 2025Q2 candidates 47 items 7
+AUDIT capcom 2025Q2 (0, 2, 5)
+AUDIT capcom 2025Q2 (1, 3, 11)
+AUDIT capcom 2025Q2 (2, 2, 9)
+VERIFY capcom 2025Q2 pass False errors 3 stats {'blocks': 31, 'batches': 3, 'source_chars': 91376, 'input_tokens': 71888, 'output_tokens': 272368, 'calls': 10, 'candidates': 47, 'facts': 70, 'facts_merged': 70, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 25, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 3}
+  ERR 要点#4: non-game / empty-talk wording: 协同
+  ERR 要点#6: no game-business anchor
+  ERR 复核发现未进表的重点: 6月公布 Resident Evil 系列最新作后，Resident Evil Village 与 Resident E (A4)
+
+=== STDERR ===

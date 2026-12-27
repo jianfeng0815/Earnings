@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Arena of Valor 于运营第十年的第一季度创季度 bookings 新高。",
+   "ok": true,
+   "reason": "E.2 引文为连续整句，逐字含 Arena of Valor、record high quarterly bookings、first quarter、tenth year of operation，状态为 delivered。"
+  },
+  {
+   "text": "战略指引：伴随 10th anniversary 内容年，公司预计 2026 成为 Arena of Valor 的 record year。",
+   "ok": true,
+   "reason": "E.3 引文为连续整句，含 10th anniversary、expect、2026、record year for Arena of Valor；With/伴随不是强因果，计划状态为 expect。"
+  },
+  {
+   "text": "业绩会问答：问 Arena of Valor 反弹能否延续/属一次性；答 Q1 第10年 record high bookings 且非 one-off。",
+   "ok": true,
+   "reason": "E.3 问题正文和 Forrest Lee 回答正文均在本块；回答引文连续覆盖多句，含 Q1、10th year、record high bookings、This is not a one-off。"
+  },
+  {
+   "text": "业绩会问答：问反弹是否全年延续或季节性一次性；答 Q1 季节性更强、受益于 Lunar New Year，且看内容/联动/活动节奏。",
+   "ok": true,
+   "reason": "E.3 同组问答有 rest of this year/one-off due to seasonality and promotion 的问句；Forrest Lee 回答引文连续整句，含 Q1 seasonally stronger、Lunar New Year 及 depending on timing of content release, empty collaborations, and the seasonal events。"
+  },
+  {
+   "text": "产品数据：Free Fire 1 月与 Fujitsu Kaisen 联动，加入 Jujutsu High School 地图场景与 cursed energy 资源。",
+   "ok": true,
+   "reason": "E.2 引文连续覆盖多句，逐字含 In January、Free Fire、Fujitsu Kaisen、Jujutsu High School、cursed energy resource，发生状态为 launched/transformed/introduced。"
+  },
+  {
+   "text": "产品数据：Free Fire 第一季度 Ramadan campaign 今年升级为全球活动，采用 lots of treasure 主题。",
+   "ok": true,
+   "reason": "E.2 同段前文明确 Free Fire 内容，引文连续覆盖三句，含 first quarter、Ramadan campaign、This year、scaled it into a global event、lots of treasure theme。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D1",
+   "fact": "D1 的 Garena 段显示 Q1 2026 Quarterly Active Users 为 666.5 Million（Q1 2025 为 661.8 Million，+0.7%），Quarterly Paying Users 为 72.6 Million（Q1 2025 为 64.6 Million，+12.4%）。",
+   "quote": "      666.5 Million\n              Quarterly Active Users\n\n\n          Q1                      666.5        2026\n                                             0.7%\n          Q1\n        2025                              661.8\n\n\n       MM 0  100 200 300 400 500 600 700\n\n      72.6 Million\n              Quarterly Paying Users\n\n\n        Q1                           72.6       2026\n                                                   12.4%\n        Q1\n       2025                                64.6"
+  },
+  {
+   "code": "E.2",
+   "fact": "Free Fire 1 月 Fujitsu Kaisen 联动还包含 Gojo's Unlimited Voice 玩法：可将对手拉入 separate domain 进行 one-on-one site。",
+   "quote": "For instance, Gojo's Unlimited Voice, one of the highest level techniques from the anime, allowed the players to draw their opponent into a separate domain for a one-on-one site."
+  },
+  {
+   "code": "E.2",
+   "fact": "Free Fire 第一季度 Ramadan campaign 在 matches 中加入 treasure maps，触发 team-based missions 并引导至 hidden treasure locations。",
+   "quote": "During matches, players could find treasure maps triggering team-based missions, guiding them to hidden treasure locations."
+  },
+  {
+   "code": "E.3",
+   "fact": "业绩会答复中，Arena of Valor/Garena 反弹被补充解释为 deliberate investments in content updates 和 community engagement 正在 driving real results。",
+   "quote": "We have been making deliberate investments in content updates and community engagement that are driving real results."
+  }
+ ],
+ "junk": []
+}

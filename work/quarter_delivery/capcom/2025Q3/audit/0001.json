@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ResidentEvilRequiem定档2026年2月27日，计划多平台发行。",
+   "ok": false,
+   "reason": "首条B7引文截断bullet，未覆盖完整句（后半为gamescom award获奖描述）；多平台注释需跨表行拼接，按不确定判false。"
+  },
+  {
+   "text": "新品管线：MonsterHunterStories3:TwistedReflection定档3月13日上线。",
+   "ok": true,
+   "reason": "B7连续整条bullet逐字给出产品名、March 13及scheduled to launch，数字和计划状态一致。"
+  },
+  {
+   "text": "产品数据：Street Fighter 6累计全球销量突破500万份；25/9销量1,085千单位、累计5,759千单位。",
+   "ok": false,
+   "reason": "可见B7表格行只逐字给到Street Fighter 6、1,085、5,759及表头单位，未逐字支持“累计全球销量突破500万份”的全球/突破措辞和整句覆盖；不确定判false。"
+  },
+  {
+   "text": "产品数据：Resident Evil Village的25/9销量为1,566千单位，累计销量12,872千单位。",
+   "ok": true,
+   "reason": "B7表头为25/9/Lifetime、thousand units，表格行连续逐字给出Resident Evil Village、1,566、12,872。"
+  },
+  {
+   "text": "产品数据：Monster Hunter Wilds的25/9销量为637千单位，累计销量10,745千单位。",
+   "ok": true,
+   "reason": "B7表头为25/9/Lifetime、thousand units，表格行连续逐字给出Monster Hunter Wilds、637、10,745。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B7",
+   "fact": "产品数据：Devil May Cry 5（*2）的25/9销量为2,134千单位，累计销量10,784千单位。",
+   "quote": "   Devil May Cry 5 *2                       2,134       10,784"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Resident Evil 4的25/9销量为1,266千单位，累计销量11,182千单位。",
+   "quote": "  Resident Evil 4                          1,266       11,182"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Resident Evil 7 biohazard的25/9销量为1,147千单位，累计销量15,936千单位。",
+   "quote": "  Resident Evil 7 biohazard                1,147       15,936"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Resident Evil 2的25/9销量为932千单位，累计销量16,342千单位。",
+   "quote": "  Resident Evil 2                         932       16,342"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Devil May Cry HD Collection的25/9销量为754千单位，累计销量2,925千单位。",
+   "quote": "   Devil May Cry HD Collection             754        2,925"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Resident Evil 3的25/9销量为697千单位，累计销量10,603千单位。",
+   "quote": "  Resident Evil 3                         697       10,603"
+  },
+  {
+   "code": "B7",
+   "fact": "产品数据：Monster Hunter Rise的25/9销量为643千单位，累计销量17,819千单位。",
+   "quote": "  Monster Hunter Rise                    643       17,819"
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Tomb Raider: Legacy of Atlantis定档12 February 2027，METRO 2039定档February 2027",
+   "ok": false,
+   "reason": "B11有对应表格行，但basis把日期和产品拆成四个碎片，未连续覆盖完整行/整句及Core upcoming releases、release dates上下文，不能逐字支撑'定档'和日期-产品对应。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B13",
+   "fact": "本季核心收入驱动包含 successful new release of Gothic 1 Remake、REANIMAL 目录表现及 Sled Surfers in Mobile",
+   "quote": "Core revenue drivers included the successful new release of                                                        3,134 m                                                                    Gothic 1 Remake and the catalog performance of REANIMAL,\n                                                                    along with Sled Surfers in Mobile"
+  },
+  {
+   "code": "B11",
+   "fact": "Warhammer 40 000: Dawn of War IV 计划于 3 December 2026 在 PC 发行",
+   "quote": "3 December 2026                                     Warhammer 40 000: Dawn of War IV  | PC"
+  },
+  {
+   "code": "B11",
+   "fact": "Stage Tour 计划窗口为 Holiday 2026，平台 PC, XB X|S, PS5, Switch 2",
+   "quote": "Holiday 2026                                     Stage Tour  | PC, XB X|S, PS5, Switch 2"
+  },
+  {
+   "code": "B16",
+   "fact": "Hot Wheels: Infinite Rush 计划于 10 September 2026 在 PC, XB X|S, PS5, Switch 2 发行",
+   "quote": "Hot Wheels: Infinite Rush  | PC, XB X|S, PS5, Switch 2         10 September 2026"
+  },
+  {
+   "code": "B16",
+   "fact": "Way of the Hunter 2 计划于 29 September 2026 在 PC1, XB X|S, PS5 发行",
+   "quote": "29 September 2026                                           Way of the Hunter 2  | PC1, XB X|S, PS5"
+  },
+  {
+   "code": "B16",
+   "fact": "The Guild – Europa 1410 计划于 September 2026 在 PC 开启 Early Access",
+   "quote": "September 2026                                           The Guild – Europa 1410 | PC (Early Access)"
+  },
+  {
+   "code": "B16",
+   "fact": "Destroy All Humans! 2 – Reprobed 计划于 15 September 2026 在 Switch 2 发行",
+   "quote": "15 September 2026                                           Destroy All Humans! 2 – Reprobed  | Switch 2"
+  },
+  {
+   "code": "B16",
+   "fact": "Gothic II Complete Classic 计划于 29 September 2026 在 XB One, XB X|S, PS4, PS5 发行",
+   "quote": "29 September 2026                                           Gothic II Complete Classic  | XB One, XB X|S, PS4, PS5"
+  },
+  {
+   "code": "B16",
+   "fact": "Disney Epic Mickey: Rebrushed 计划于 6 October 2026 在 Switch 2 发行",
+   "quote": "6 October 2026                                           Disney Epic Mickey: Rebrushed  | Switch 2"
+  },
+  {
+   "code": "B16",
+   "fact": "SpongeBob SquarePants: Titans of the Tide 计划于 13 October 2026 在 Switch 发行",
+   "quote": "  SpongeBob SquarePants: Titans of the Tide  | Switch    13 October 2026"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Tomb Raider: Legacy of Atlantis定档12 February 2027，METRO 2039定档February 2027",
+   "reason": "basis仅为四个词/日期碎片，不是连续整行/整句，也未覆盖发布状态上下文，按证据规则应删除。"
+  }
+ ]
+}

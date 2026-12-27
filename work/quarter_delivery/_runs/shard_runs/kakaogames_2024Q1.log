@@ -1,0 +1,49 @@
+UNIT kakaogames 2024Q1 files 2 blocks 220 chars 398430 batches 13
+READ kakaogames 2024Q1 (0, 13, 13)
+READ kakaogames 2024Q1 (3, 0, 0)
+READ kakaogames 2024Q1 (4, 0, 0)
+READ kakaogames 2024Q1 (5, 3, 3)
+READ kakaogames 2024Q1 (6, 0, 0)
+READ kakaogames 2024Q1 (1, 21, 21)
+READ kakaogames 2024Q1 (8, 0, 0)
+READ kakaogames 2024Q1 (9, 0, 0)
+READ kakaogames 2024Q1 (10, 0, 0)
+READ kakaogames 2024Q1 (7, 2, 2)
+READ kakaogames 2024Q1 (2, 21, 21)
+READ kakaogames 2024Q1 (12, 3, 3)
+READ kakaogames 2024Q1 (11, 19, 19)
+FACTS kakaogames 2024Q1 (1, 8, 8)
+FACTS kakaogames 2024Q1 (2, 20, 20)
+FACTS kakaogames 2024Q1 (0, 53, 0)
+FACTS kakaogames 2024Q1 (3, 42, 42)
+FACTS kakaogames 2024Q1 (5, 6, 6)
+FACTS kakaogames 2024Q1 (4, 10, 10)
+FACTS kakaogames 2024Q1 (6, 0, 0)
+FACTS kakaogames 2024Q1 (9, 0, 0)
+FACTS kakaogames 2024Q1 (7, 4, 4)
+FACTS kakaogames 2024Q1 (8, 6, 6)
+FACTS kakaogames 2024Q1 (10, 0, 0)
+FACTS kakaogames 2024Q1 (11, 0, 0)
+ASSEMBLE kakaogames 2024Q1 candidates 82 items 8
+AUDIT kakaogames 2024Q1 (0, 1, 0)
+AUDIT kakaogames 2024Q1 (1, 0, 3)
+AUDIT kakaogames 2024Q1 (2, 1, 3)
+AUDIT kakaogames 2024Q1 (4, 0, 0)
+AUDIT kakaogames 2024Q1 (3, 0, 0)
+AUDIT kakaogames 2024Q1 (6, 0, 0)
+AUDIT kakaogames 2024Q1 (7, 0, 0)
+AUDIT kakaogames 2024Q1 (8, 0, 0)
+AUDIT kakaogames 2024Q1 (5, 0, 0)
+AUDIT kakaogames 2024Q1 (9, 0, 0)
+AUDIT kakaogames 2024Q1 (10, 0, 0)
+AUDIT kakaogames 2024Q1 (12, 0, 0)
+AUDIT kakaogames 2024Q1 (11, 7, 5)
+VERIFY kakaogames 2024Q1 pass False errors 6 stats {'blocks': 220, 'batches': 13, 'source_chars': 401778, 'input_tokens': 519529, 'output_tokens': 641393, 'calls': 39, 'candidates': 82, 'facts': 51, 'facts_merged': 51, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 25}
+  ERR 覆盖: 第 12 批缺 facts 答案
+  ERR 覆盖: 第 12 批数字答案未做引文核对
+  ERR 数字口径冲突: ['rev_mobile', 'current'] 原文给出 [161309.592, 162767.0] (['A25', 'A75'])
+  ERR 要点#2: non-game / empty-talk wording: 聚焦
+  ERR 要点#3: 禁用套话 稳健
+  ERR 复核发现未进表的重点: 2024년 1분기 주요 제품 KPI: PC게임(카카오 배틀그라운드, 아키에이지 외) 매출액 15,575백만원 (A25)
+
+=== STDERR ===

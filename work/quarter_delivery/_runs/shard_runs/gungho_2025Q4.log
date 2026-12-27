@@ -1,0 +1,11 @@
+UNIT gungho 2025Q4 files 3 blocks 48 chars 101569 batches 3
+READ gungho 2025Q4 (1, 0, 0)
+READ gungho 2025Q4 (0, 7, 7)
+READ gungho 2025Q4 (2, 24, 23)
+FACTS gungho 2025Q4 (0, 10, 10)
+FACTS gungho 2025Q4 (1, 61, 61)
+FACTS_ERR gungho 2025Q4 2 AssertionError {'model': 'hy4-ioa', 'response_id': 'b9d163df1d0147718013051b7df1210a', 'status': 'max_tokens', 'elapsed_s': 358.55, 'usage': {'input_tokens': 8518, 'output_tokens': 64000, 'cache_read_input_tokens': 
+FACTS_DEFER gungho 2025Q4 batches [2] elapsed 359
+UNIT_DEFER gungho 2025Q4 facts 1
+
+=== STDERR ===

@@ -1,0 +1,20 @@
+UNIT gbits 2023Q1 files 1 blocks 21 chars 34800 batches 2
+READ gbits 2023Q1 (1, 0, 0)
+READ gbits 2023Q1 (0, 25, 25)
+FACTS gbits 2023Q1 (1, 9, 9)
+FACTS gbits 2023Q1 (0, 48, 48)
+ASSEMBLE gbits 2023Q1 candidates 25 items 6
+AUDIT gbits 2023Q1 (1, 0, 0)
+AUDIT gbits 2023Q1 (0, 6, 12)
+VERIFY gbits 2023Q1 pass False errors 9 stats {'blocks': 21, 'batches': 2, 'source_chars': 35123, 'input_tokens': 47714, 'output_tokens': 128492, 'calls': 7, 'candidates': 25, 'facts': 48, 'facts_merged': 48, 'items': 6, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 12, 'audit_missing_rejected_by_content_rules': 9, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['ocf', 'current'] 原文给出 [8.404892, 245.586232] (['A15', 'A21'])
+  ERR 数字口径冲突: ['ocf', 'prior'] 原文给出 [-3.291165, 327.911346] (['A15', 'A21'])
+  ERR 数字口径冲突: ['cff', 'current'] 原文给出 [-10.624978, -8.661875] (['A16', 'A22'])
+  ERR 数字口径冲突: ['cash_eq_end', 'current'] 原文给出 [289.14431, 2509.344584] (['A16', 'A22'])
+  ERR 数字口径冲突: ['cash_eq_end', 'prior'] 原文给出 [352.079804, 3211.714299] (['A16', 'A22'])
+  ERR 要点#1: non-game / financial / vanity topic: 营业收入
+  ERR 要点#1: non-game / empty-talk wording: 营业收入
+  ERR 要点#2: non-game / financial / vanity topic: 营业收入
+  ERR 要点#2: non-game / empty-talk wording: 营业收入
+
+=== STDERR ===

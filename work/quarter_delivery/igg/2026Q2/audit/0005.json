@@ -1,0 +1,118 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Doomsday: Last Survivors》收入HKD 700 million、同比增33%，月/季流水和月利润创新高，平均月流水HKD 120 million创历史新高。",
+   "ok": true,
+   "reason": "两条完整连续引文逐字支持Doomsday: Last Survivors、HKD 700 million/33%、月/季流水与月利润新高及HKD 120 million平均月流水历史新高；无因果或计划状态夸大。"
+  },
+  {
+   "text": "产品数据：截至June 30th，Lords Mobile MAU 6 million，Doomsday: Last Survivors MAU 2.5 million。",
+   "ok": false,
+   "reason": "日期与数值在原文存在，但第二条引文截断原句，未覆盖含Viking Rise、Fate War的完整MAU句，按引文覆盖规则为false。"
+  },
+  {
+   "text": "产品数据：截至June 30th，Viking Rise MAU 2.2 million，Fate War MAU 400,000。",
+   "ok": false,
+   "reason": "第二条引文是原句尾部片段，未覆盖整句且未逐字带出monthly active users口径，不能合规支持MAU。"
+  },
+  {
+   "text": "新品管线：Project SA、Project AA为两款基于《Doomsday: Last Survivors》核心优势的衍生新游，下半年潜在上线，预计至少一款下半年上线。",
+   "ok": true,
+   "reason": "完整连续句逐字支持Project SA/AA、基于Doomsday核心优势的衍生新游、下半年潜在上线及at least one上线的expect语气。"
+  },
+  {
+   "text": "战略指引：Doomsday下半年持续健康增长，年底目标月流水约$19 million- $20 million；September重大更新计划调新手体验。",
+   "ok": false,
+   "reason": "C.4引文不在本批原文；本批C.2可见句为December target而非C.4的year-end/monthly grossings口径，所给basis不能逐字核验。"
+  },
+  {
+   "text": "业绩会问答：问Project SA、Project AA上线时点；答Q4 around late November最可能AA，Q1 next year春节后或推SA。",
+   "ok": false,
+   "reason": "问句引文截断且未覆盖完整题问/SA及AA题干；虽有Xu Yuan回答正文和上线时点，仍不满足连续整句覆盖。"
+  },
+  {
+   "text": "分析：Doomsday流水与利润新高，源于前期玩法重做改善留存/付费转化并缩短广告回本，非仅靠重广告投放。",
+   "ok": false,
+   "reason": "多条引文以and/小写we起头，是截断片段不覆盖整句；Doomsday产品名、利润新高与「源于」因果归纳未被所给连续整句完整支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Viking Rise 上半年贡献 HKD 350 million 收入，Lords Mobile 贡献 HKD 1.02 billion 收入。",
+   "quote": "In addition, our two other games also delivered solid contributions. Viking Rise contributed HKD 350 million, while our classic title Lords Mobile contributed HKD 1.02 billion."
+  },
+  {
+   "code": "C.1",
+   "fact": "Doomsday 今年自1月起增长，并在 January 和 May 两次刷新 gross billings 纪录。",
+   "quote": "Doomsday has been gaining steady momentum since the beginning of this year, starting in January. It reached new record highs in gross billings twice in January and May respectively, and this was not achieved by simply spending heavily on advertising. Rather, it was driven by our R&D efforts."
+  },
+  {
+   "code": "C.1",
+   "fact": "Lords Mobile 每月贡献 HKD 180 million gross billings。",
+   "quote": "Lords Mobile also contributed HKD 180 million every month."
+  },
+  {
+   "code": "C.1",
+   "fact": "Doomsday: Last Survivors 上半年开发进度为最大亮点；经过一年多持续测试迭代，ROI 和留存显著提升，并在上半年两次创新高。",
+   "quote": "To conclude, the biggest highlight in the first half of the year was the development progress of Doomsday: Last Survivors. After more than a year of continuous testing and iteration, both ROI and retention improved significantly. As a result, we reached new highs twice in the first half of the year. Looking into the second half, we expect continued growth and aim to challenge an even higher revenue level."
+  },
+  {
+   "code": "C.2",
+   "fact": "Project AA 和 Project SA 两款新游的 initial testing day one retention rates 均优于 Doomsday。",
+   "quote": "As mentioned earlier, the day one retention rates from the initial testing of our two new games, Project AA and Project SA, are both better than those of Doomsday."
+  },
+  {
+   "code": "C.2",
+   "fact": "Doomsday 本年已做多起 IP 联动，包括年初 Attack on Titan、tokidoki，8月/8月初 Odysseus Returns story crossover；该联动带来大量新用户并使 Doomsday 创接近 $1 million 的历史最高单日收入。",
+   "quote": "On the IP collaboration front, we have actually done a significant number of crossovers this year, including the Attack on Titan collaboration at the beginning of the year, as well as some smaller ones, such as with tokidoki. Most recently, the highly successful Odysseus Returns story crossover we just launched in August. In the second half of the year, we will continue to pursue this approach of collaborating with third-party IPs, as evidenced by the Odysseus Returns story crossover we launched in early August, which was extremely successful. Not only did it bring in a significant number of new users, but it also drove Doomsday to its highest-ever single-day revenue, approaching $1 million."
+  },
+  {
+   "code": "C.2",
+   "fact": "Fate War 表现紧追 Doomsday；day one retention 达到推广门槛，day seven retention 在 mid-August 接近门槛，团队将改善 day seven/day 30 retention 至至少Doomsday水平后再扩大推广。",
+   "quote": "Yes. Fate War's performance is actually tracking very closely behind Doomsday, and the team has been continuously optimizing the game. Because Doomsday's metrics have consistently outperformed Fate War, the marketing budget has continued to be allocated toward Doomsday. That said, Fate War's day one retention has actually reached the threshold required for promotion. As for day seven retention, we came very close to hitting the threshold in mid-August, just a little behind. So it's right on the edge. Very close now. Our development team will continue to work on improving day seven and day 30 retention, with the goal of bringing both metrics at least up to Doomsday's level. At that point, we'll look to scale up promotion for Fate War."
+  },
+  {
+   "code": "C.2-C.3",
+   "fact": "Fate War 当前保持稳定，月收入约 $2 million。",
+   "quote": "At that point, we'll look to scale up promotion for Fate War. In the meantime, the game remains very stable, contributing approximately $2 million in revenue per month."
+  },
+  {
+   "code": "C.3",
+   "fact": "Viking Rise 上半年进行了用户获取策略测试优化与内容更新，近期月收入波动后调整基本完成、收入稳定；当前留存/ROI处于maintenance phase，需长期留存和中期ROI改善后才进入acceleration phase并加大买量。",
+   "quote": "Throughout the first half of the year, we've been running various tests and optimizations on our user acquisition strategy for Viking Rise. On the development side, the team has also been working on optimizations and content updates. As a result, we have seen some fluctuations in the game's monthly revenue in the near term. At this point, the adjustments are largely complete, and the game's revenue has stabilized. Going forward, we're still hoping the team can continue to improve the game's metrics. At which point, we'd be in a position to ramp up user acquisition spending. Because at the moment, looking at its retention and ROI metrics, the game is sitting in what we'd call a maintenance phase. To get it into an acceleration phase, we'd still need to see some meaningful improvement in long-term retention and medium-term ROI. For the time being, we'll be focused on keeping Viking Rise on a steady, stable trajectory, and allocating more of our marketing resources into Doomsday: Last Survivors, with the goal of getting the game to the next level first. Then we'll revisit and adjust our user acquisition spend on Viking Rise based on how the game's optimization progress plays out."
+  },
+  {
+   "code": "C.3",
+   "fact": "Lords Mobile 近期改进 onboarding experience，并把 Doomsday: Last Survivors 的 early retention design 经验应用到 Lords Mobile，目标提高 early retention/新用户/DAU和收入稳定，预计年内见到成效。",
+   "quote": "Lords Mobile has proven to be an extremely resilient title in terms of life cycle, and we do not expect to see any significant revenue decline over the next few years. We have also been putting a lot of work into improving the onboarding experience lately. The idea being that if we can get early retention up, we can bring in more new users, grow DAU, and keep revenue on a more stable footing going forward. As we mentioned earlier, our R&D strategy is about distilling the key success factors from our proven titles, and we are not just feeding those learnings from Doomsday: Last Survivors into the Project AA and Project SA projects. We have also been taking what has worked in terms of early retention design and applying those same lessons to Lords Mobile. Lords Mobile has also been continuously evolving in line with that direction, and we expect to see some encouraging results within this year."
+  },
+  {
+   "code": "C.3",
+   "fact": "Lords Mobile 生命周期已保持韧性超过10年；Doomsday 今年进入第四年但仍处于峰值并继续上行。",
+   "quote": "In fact, if you look at many of the top SLG titles out there, they tend to see revenue spike quickly after launch and then begin declining. With a typical revenue cycle of roughly two to three, maybe four years. But if you look at Lords Mobile, it's been resilient for over 10 years now. Doomsday is in its fourth year this year. By conventional wisdom, a four-year-old game should already be in decline. Yet Doomsday: Last Survivors is currently at its peak and still trending upward."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：截至June 30th，Lords Mobile MAU 6 million，Doomsday: Last Survivors MAU 2.5 million。",
+   "reason": "引文截断原句，未覆盖完整MAU句，basis不合规，不应按该要点进表。"
+  },
+  {
+   "text": "产品数据：截至June 30th，Viking Rise MAU 2.2 million，Fate War MAU 400,000。",
+   "reason": "引文为原句尾部片段且未逐字带出monthly active users口径，basis不合规。"
+  },
+  {
+   "text": "战略指引：Doomsday下半年持续健康增长，年底目标月流水约$19 million- $20 million；September重大更新计划调新手体验。",
+   "reason": "C.4引文不在本批原文，且year-end/monthly grossings口径不能由所给本批basis逐字核验，不应以不可核验basis进表。"
+  },
+  {
+   "text": "业绩会问答：问Project SA、Project AA上线时点；答Q4 around late November最可能AA，Q1 next year春节后或推SA。",
+   "reason": "问句引文截断且未覆盖完整题问与SA/AA题干，不满足连续整句覆盖要求。"
+  },
+  {
+   "text": "分析：Doomsday流水与利润新高，源于前期玩法重做改善留存/付费转化并缩短广告回本，非仅靠重广告投放。",
+   "reason": "多条引文为截断片段，产品名、利润新高与因果归纳未被连续整句完整支持，不应作为合规要点进表。"
+  }
+ ]
+}

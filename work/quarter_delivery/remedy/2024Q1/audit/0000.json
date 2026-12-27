@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：2024年2月披露：《Alan Wake 2》截至2月初售出130万份",
+   "ok": true,
+   "reason": "A4引文连续覆盖整句，逐字支持2024年2月披露、Alan Wake 2、1.3 million units及截至2月初范围；130万份与数字一致，无额外答者或因果。"
+  },
+  {
+   "text": "新品管线：《Control 2》收尾概念验证、预计2024Q2进生产准备；《Max Payne 1&2 remake》仍处生产准备、预计2024Q2进全面制作",
+   "ok": true,
+   "reason": "两段A4引文均为连续整句/段落，支持Control 2收尾proof-of-concept并在2024Q2进production readiness，及Max Payne 1&2 remake仍在production readiness并预计2024Q2进full production；计划状态一致。"
+  },
+  {
+   "text": "战略指引：2024年2月《Control》系列权利从505 Games回归Remedy：含《Control》《codename Condor》《Control 2》及未来产品",
+   "ok": true,
+   "reason": "可核验的B6引文连续覆盖整句，逐字支持February 2024、505 Games、权利类型及Control/codename Condor/Control 2/all future Control products范围；A2/B4支持reverted to Remedy；D.1不在本批，未据其核验答者/因果。"
+  },
+  {
+   "text": "战略指引：2024展望待《Control 2》《Codename Condor》业务模式及潜在协议决定后明确；收入增速与EBIT改善显著取决于自发行和/或选择新伙伴",
+   "ok": true,
+   "reason": "两段A4引文均连续覆盖整句；meaningfully dependent与显著取决于、when decision have been made与待决定后明确一致，范围限定Codename Condor/Control 2（第二句作Condor）；原文为披露而非问答，无答者要求。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "《Alan Wake 2》本季销售维持高均价，且截至第一季度末已收回相当部分开发和营销费用。",
+   "quote": "Alan Wake 2 sales have continued with a high average\nprice. At the end of the first quarter, the game had recouped a significant part of the\ndevelopment and marketing expenses."
+  },
+  {
+   "code": "A4",
+   "fact": "2024年第一季度，团队专注制作将扩展《Alan Wake 2》的下载内容（DLC）。",
+   "quote": "During the first quarter, the team focused on\nworking on the downloadable content (DLC) that will extend Alan Wake 2."
+  },
+  {
+   "code": "A4",
+   "fact": "《Codename Condor》本季进入全面制作，达到发售前最后开发阶段；广泛内部试玩显示核心循环有吸引力，并带来独特 Remedy 角度。",
+   "quote": "Codename Condor, a part of the Control franchise, moved to full production meaning it\nhas reached the final development stage before a game is launched. Based on wide\ninternal playtests, we can see that the core loop is engaging, and the game brings a\nunique Remedy angle to the genre."
+  },
+  {
+   "code": "A4",
+   "fact": "《Codename Kestrel》本季仍处于概念阶段，团队继续打磨游戏概念。",
+   "quote": "Codename Kestrel continued in the concept stage. The team works to refine the game\nconcept."
+  }
+ ],
+ "junk": []
+}

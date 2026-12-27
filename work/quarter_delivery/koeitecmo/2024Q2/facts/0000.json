@@ -1,0 +1,644 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "17,607",
+   "factor": 1,
+   "src": "A6",
+   "row": "Net sales",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Net sales                                                                   18,297                        17,607"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "18,297",
+   "factor": 1,
+   "src": "A6",
+   "row": "Net sales",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Net sales                                                                   18,297                        17,607"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "6,840",
+   "factor": 1,
+   "src": "A6",
+   "row": "Cost of sales",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Cost of sales                                                                  6,297                          6,840"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "6,297",
+   "factor": 1,
+   "src": "A6",
+   "row": "Cost of sales",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Cost of sales                                                                  6,297                          6,840"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "10,766",
+   "factor": 1,
+   "src": "A6",
+   "row": "Gross profit",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Gross profit                                                                 11,999                        10,766"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "11,999",
+   "factor": 1,
+   "src": "A6",
+   "row": "Gross profit",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Gross profit                                                                 11,999                        10,766"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "5,043",
+   "factor": 1,
+   "src": "A6",
+   "row": "Selling, general and administrative expenses",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Selling, general and administrative expenses                                      4,492                          5,043"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "4,492",
+   "factor": 1,
+   "src": "A6",
+   "row": "Selling, general and administrative expenses",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Selling, general and administrative expenses                                      4,492                          5,043"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "5,723",
+   "factor": 1,
+   "src": "A6",
+   "row": "Operating profit",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Operating profit                                                               7,506                          5,723"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "7,506",
+   "factor": 1,
+   "src": "A6",
+   "row": "Operating profit",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Operating profit                                                               7,506                          5,723"
+  },
+  {
+   "m": "nonop_inc",
+   "period": "current",
+   "raw": "13,792",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total non-operating income",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Total non-operating income                                                11,489                        13,792"
+  },
+  {
+   "m": "nonop_inc",
+   "period": "prior",
+   "raw": "11,489",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total non-operating income",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Total non-operating income                                                11,489                        13,792"
+  },
+  {
+   "m": "nonop_exp",
+   "period": "current",
+   "raw": "812",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total non-operating expenses",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Total non-operating expenses                                                4,308                         812"
+  },
+  {
+   "m": "nonop_exp",
+   "period": "prior",
+   "raw": "4,308",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total non-operating expenses",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Total non-operating expenses                                                4,308                         812"
+  },
+  {
+   "m": "ord_profit",
+   "period": "current",
+   "raw": "18,703",
+   "factor": 1,
+   "src": "A6",
+   "row": "Ordinary profit",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Ordinary profit                                                              14,687                        18,703"
+  },
+  {
+   "m": "ord_profit",
+   "period": "prior",
+   "raw": "14,687",
+   "factor": 1,
+   "src": "A6",
+   "row": "Ordinary profit",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Ordinary profit                                                              14,687                        18,703"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "5,065",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total income taxes",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Total income taxes                                                             4,135                          5,065"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "4,135",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total income taxes",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Total income taxes                                                             4,135                          5,065"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "13,638",
+   "factor": 1,
+   "src": "A6",
+   "row": "Profit attributable to owners of parent",
+   "col": "For the three months ended June 30, 2024",
+   "quote": "Profit attributable to owners of parent                                          10,552                        13,638"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "10,552",
+   "factor": 1,
+   "src": "A6",
+   "row": "Profit attributable to owners of parent",
+   "col": "For the three months ended June 30, 2023",
+   "quote": "Profit attributable to owners of parent                                          10,552                        13,638"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "current",
+   "raw": "16,581",
+   "factor": 1,
+   "src": "B5",
+   "row": "Entertainment Sales",
+   "col": "FY24 Q1",
+   "quote": "Entertainment              Sales                17,117     16,581       (536)"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "prior",
+   "raw": "17,117",
+   "factor": 1,
+   "src": "B5",
+   "row": "Entertainment Sales",
+   "col": "FY23 Q1",
+   "quote": "Entertainment              Sales                17,117     16,581       (536)"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "current",
+   "raw": "5,701",
+   "factor": 1,
+   "src": "B5",
+   "row": "Entertainment Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "Operating Profit        7,329      5,701       (1,627)"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "prior",
+   "raw": "7,329",
+   "factor": 1,
+   "src": "B5",
+   "row": "Entertainment Operating Profit",
+   "col": "FY23 Q1",
+   "quote": "Operating Profit        7,329      5,701       (1,627)"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "757",
+   "factor": 1,
+   "src": "B5",
+   "row": "Amusement Sales",
+   "col": "FY24 Q1",
+   "quote": "Amusement                 Sales              907      757        (150)"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "907",
+   "factor": 1,
+   "src": "B5",
+   "row": "Amusement Sales",
+   "col": "FY23 Q1",
+   "quote": "Amusement                 Sales              907      757        (150)"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "15",
+   "factor": 1,
+   "src": "B5",
+   "row": "Amusement Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "Operating Profit        203         15        (188)"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "203",
+   "factor": 1,
+   "src": "B5",
+   "row": "Amusement Operating Profit",
+   "col": "FY23 Q1",
+   "quote": "Operating Profit        203         15        (188)"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "current",
+   "raw": "280",
+   "factor": 1,
+   "src": "B5",
+   "row": "Real Estate Sales",
+   "col": "FY24 Q1",
+   "quote": "Real Estate                  Sales               301      280           (21)"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "prior",
+   "raw": "301",
+   "factor": 1,
+   "src": "B5",
+   "row": "Real Estate Sales",
+   "col": "FY23 Q1",
+   "quote": "Real Estate                  Sales               301      280           (21)"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "current",
+   "raw": "65",
+   "factor": 1,
+   "src": "B5",
+   "row": "Real Estate Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "Operating Profit           31       65        34"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "prior",
+   "raw": "31",
+   "factor": 1,
+   "src": "B5",
+   "row": "Real Estate Operating Profit",
+   "col": "FY23 Q1",
+   "quote": "Operating Profit           31       65        34"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "current",
+   "raw": "78",
+   "factor": 1,
+   "src": "B5",
+   "row": "Others Sales",
+   "col": "FY24 Q1",
+   "quote": "Others                        Sales               80       78            (2)"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "prior",
+   "raw": "80",
+   "factor": 1,
+   "src": "B5",
+   "row": "Others Sales",
+   "col": "FY23 Q1",
+   "quote": "Others                        Sales               80       78            (2)"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "current",
+   "raw": "(58)",
+   "factor": 1,
+   "src": "B5",
+   "row": "Others Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "Operating Profit           (57)       (58)             (1)"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "prior",
+   "raw": "(57)",
+   "factor": 1,
+   "src": "B5",
+   "row": "Others Operating Profit",
+   "col": "FY23 Q1",
+   "quote": "Operating Profit           (57)       (58)             (1)"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "(90)",
+   "factor": 1,
+   "src": "B5",
+   "row": "Corporate & Elimination Sales",
+   "col": "FY24 Q1",
+   "quote": "Corporate & Elimination   Sales                 (109)       (90)         19"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "(109)",
+   "factor": 1,
+   "src": "B5",
+   "row": "Corporate & Elimination Sales",
+   "col": "FY23 Q1",
+   "quote": "Corporate & Elimination   Sales                 (109)       (90)         19"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "current",
+   "raw": "6,651",
+   "factor": 1,
+   "src": "B6",
+   "row": "Console",
+   "col": "FY24 Q1",
+   "quote": "9.3%                                              6,087      6,651     564"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "prior",
+   "raw": "6,087",
+   "factor": 1,
+   "src": "B6",
+   "row": "Console",
+   "col": "FY23 Q1",
+   "quote": "9.3%                                              6,087      6,651     564"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "current",
+   "raw": "2,811",
+   "factor": 1,
+   "src": "B6",
+   "row": "Physical package etc[1]",
+   "col": "FY24 Q1",
+   "quote": "36.0%                     Console           Physical package etc[1]        2,067       2,811     744"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "prior",
+   "raw": "2,067",
+   "factor": 1,
+   "src": "B6",
+   "row": "Physical package etc[1]",
+   "col": "FY23 Q1",
+   "quote": "36.0%                     Console           Physical package etc[1]        2,067       2,811     744"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "current",
+   "raw": "3,260",
+   "factor": 1,
+   "src": "B6",
+   "row": "DL[2]",
+   "col": "FY24 Q1",
+   "quote": "-5.0%                                                DL[2]                  3,430     3,260      (170)"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "prior",
+   "raw": "3,430",
+   "factor": 1,
+   "src": "B6",
+   "row": "DL[2]",
+   "col": "FY23 Q1",
+   "quote": "-5.0%                                                DL[2]                  3,430     3,260      (170)"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "current",
+   "raw": "580",
+   "factor": 1,
+   "src": "B6",
+   "row": "DLC[3]",
+   "col": "FY24 Q1",
+   "quote": "-1.7%                                            DLC[3]                 590      580        (10)"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "prior",
+   "raw": "590",
+   "factor": 1,
+   "src": "B6",
+   "row": "DLC[3]",
+   "col": "FY23 Q1",
+   "quote": "-1.7%                                            DLC[3]                 590      580        (10)"
+  },
+  {
+   "m": "om_rev",
+   "period": "current",
+   "raw": "9,830",
+   "factor": 1,
+   "src": "B6",
+   "row": "Online/Mobile",
+   "col": "FY24 Q1",
+   "quote": "-10.1%                                               10,930     9,830     (1,100)"
+  },
+  {
+   "m": "om_rev",
+   "period": "prior",
+   "raw": "10,930",
+   "factor": 1,
+   "src": "B6",
+   "row": "Online/Mobile",
+   "col": "FY23 Q1",
+   "quote": "-10.1%                                               10,930     9,830     (1,100)"
+  },
+  {
+   "m": "online_rev",
+   "period": "current",
+   "raw": "110",
+   "factor": 1,
+   "src": "B6",
+   "row": "Online[4]",
+   "col": "FY24 Q1",
+   "quote": "Online/            Online[4]                                                                  -31.3%                                                160         110       (50)"
+  },
+  {
+   "m": "online_rev",
+   "period": "prior",
+   "raw": "160",
+   "factor": 1,
+   "src": "B6",
+   "row": "Online[4]",
+   "col": "FY23 Q1",
+   "quote": "Online/            Online[4]                                                                  -31.3%                                                160         110       (50)"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "current",
+   "raw": "9,720",
+   "factor": 1,
+   "src": "B6",
+   "row": "Mobile[5]",
+   "col": "FY24 Q1",
+   "quote": "-9.7%                    Mobile            Mobile[5]                10,770     9,720    (1,050)"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "prior",
+   "raw": "10,770",
+   "factor": 1,
+   "src": "B6",
+   "row": "Mobile[5]",
+   "col": "FY23 Q1",
+   "quote": "-9.7%                    Mobile            Mobile[5]                10,770     9,720    (1,050)"
+  },
+  {
+   "m": "goods_rev",
+   "period": "current",
+   "raw": "100",
+   "factor": 1,
+   "src": "B6",
+   "row": "Events & Goods",
+   "col": "FY24 Q1",
+   "quote": "Events & Goods                                                                       0.0%                                                100       100       0"
+  },
+  {
+   "m": "goods_rev",
+   "period": "prior",
+   "raw": "100",
+   "factor": 1,
+   "src": "B6",
+   "row": "Events & Goods",
+   "col": "FY23 Q1",
+   "quote": "Events & Goods                                                                       0.0%                                                100       100       0"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "2,736",
+   "factor": 1,
+   "src": "B4",
+   "row": "Headcount*Excluding temporary employees.",
+   "col": "FY24 Q1",
+   "quote": "Headcount*Excluding temporary employees.         2,536      2,736    200   7.9%              No change"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "2,536",
+   "factor": 1,
+   "src": "B4",
+   "row": "Headcount*Excluding temporary employees.",
+   "col": "FY23 Q1",
+   "quote": "Headcount*Excluding temporary employees.         2,536      2,736    200   7.9%              No change"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "15,936",
+   "factor": 1,
+   "src": "A4",
+   "row": "Cash and deposits",
+   "col": "As of June 30, 2024",
+   "quote": "Cash and deposits                                                     11,702                        15,936"
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "59,063",
+   "factor": 1,
+   "src": "A4",
+   "row": "Securities",
+   "col": "As of June 30, 2024",
+   "quote": "Securities                                                            58,393                        59,063"
+  },
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "115,539",
+   "factor": 1,
+   "src": "A4",
+   "row": "Investment securities",
+   "col": "As of June 30, 2024",
+   "quote": "Investment securities                                              106,590                       115,539"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "255,675",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total assets",
+   "col": "As of June 30, 2024",
+   "quote": "Total assets                                                            245,802                       255,675"
+  },
+  {
+   "m": "st_borrowings",
+   "period": "current",
+   "raw": "9,000",
+   "factor": 1,
+   "src": "A5",
+   "row": "Short-term borrowings",
+   "col": "As of June 30, 2024",
+   "quote": "Short-term borrowings                                                                           -                          9,000"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "77,921",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total liabilities",
+   "col": "As of June 30, 2024",
+   "quote": "Total liabilities                                                           70,250                        77,921"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "177,753",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total net assets",
+   "col": "As of June 30, 2024",
+   "quote": "Total net assets                                                         175,552                       177,753"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "336,096,924",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "1) Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "June 30, 2024",
+   "quote": "June 30, 2024:                      336,096,924 shares"
+  }
+ ]
+}

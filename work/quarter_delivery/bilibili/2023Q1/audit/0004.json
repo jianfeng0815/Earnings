@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问后续游戏pipeline及战略；答 Pretty Derby 上线前本地化收尾。",
+   "ok": true,
+   "reason": "B.12 问句和 B.13 中 Kali Lee 回答句均为连续完整摘录；Pretty Derby、上线前最后本地化工作及发布准备状态逐字匹配。"
+  },
+  {
+   "text": "业绩会问答：问游戏战略及pipeline；答 Capeland Records、Eruso 为自研例，各约三年、下一款大概后年发布。",
+   "ok": true,
+   "reason": "B.12 问句与 B.13 回答段连续覆盖整句；Capeland Records、Eruso、each game about three years、probably ... around the year after next 逐字匹配，计划/概率强度一致。"
+  },
+  {
+   "text": "分析：自研周期长源于只交付高质量游戏，解释下一款自研发布偏后。",
+   "ok": false,
+   "reason": "无具名产品的战略/因果分析；把原文 so cycle 与后句的并列结果强化为解释发布偏后，因果强度不一致，属无具体对象表态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.13",
+   "fact": "两款自研标题 Alkaline Records 与 Eruso 将在 later this summer 发布。",
+   "quote": "And we also have two self-developed titles, Alkaline Records, which is the female romance game, and also Eruso, an ACG card game, which will be published later this summer."
+  },
+  {
+   "code": "B.13",
+   "fact": "Honkai Star Reel by Nihayu 在 Bilibili 取得 2.8 million 首日下载，创游戏发行业务新纪录。",
+   "quote": "Honkai Star Reel by Nihayu is a great example of that, which achieved a whopping 2.8 million first day download on Bilibili, setting a new record for our game distribution business."
+  },
+  {
+   "code": "B.13",
+   "fact": "发行游戏 Reverse 1999 于昨日刚发布。",
+   "quote": "And just yesterday, our distribution game, Reverse 1999, was published with great initial feedback."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：自研周期长源于只交付高质量游戏，解释下一款自研发布偏后。",
+   "reason": "无具名产品和日期/数字/事件，属无具体对象战略/因果分析；原文只明确高质量策略使周期较长，未直接把该策略作为下一款发布偏后的原因，不应进表。"
+  }
+ ]
+}

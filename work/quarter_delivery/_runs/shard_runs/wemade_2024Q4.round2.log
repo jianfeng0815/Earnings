@@ -1,0 +1,7 @@
+UNIT wemade 2024Q4 files 1 blocks 460 chars 1435619 batches 44
+VERIFY wemade 2024Q4 pass False errors 3 stats {'blocks': 460, 'batches': 44, 'source_chars': 1442823, 'input_tokens': 1457836, 'output_tokens': 1205129, 'calls': 133, 'candidates': 131, 'facts': 72, 'facts_merged': 72, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 106}
+  ERR 数字口径冲突: ['fvpl_nc', 'current'] 原文给出 [320742.977, 323914.877] (['A49', 'A183'])
+  ERR 数字口径冲突: ['fvpl_nc', 'prior'] 原文给出 [301532.868, 306584.359] (['A49', 'A183'])
+  ERR 要点#3: no game-business anchor
+
+=== STDERR ===

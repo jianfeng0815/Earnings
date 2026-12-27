@@ -1,0 +1,344 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "29,597",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net sales",
+   "col": "Current 3 months",
+   "quote": "Net sales                                                                        43,858                    29,597"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "43,858",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net sales",
+   "col": "Previous 3 months",
+   "quote": "Net sales                                                                        43,858                    29,597"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "11,099",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cost of sales",
+   "col": "Current 3 months",
+   "quote": "Cost of sales                                                                    13,587                    11,099"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "13,587",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cost of sales",
+   "col": "Previous 3 months",
+   "quote": "Cost of sales                                                                    13,587                    11,099"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "18,497",
+   "factor": 1,
+   "src": "A9",
+   "row": "Gross profit",
+   "col": "Current 3 months",
+   "quote": "Gross profit                                                                     30,271                    18,497"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "30,271",
+   "factor": 1,
+   "src": "A9",
+   "row": "Gross profit",
+   "col": "Previous 3 months",
+   "quote": "Gross profit                                                                     30,271                    18,497"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "5,608",
+   "factor": 1,
+   "src": "A9",
+   "row": "Selling, general and administrative expenses",
+   "col": "Current 3 months",
+   "quote": "Selling, general and administrative expenses                                           6,224                      5,608"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "6,224",
+   "factor": 1,
+   "src": "A9",
+   "row": "Selling, general and administrative expenses",
+   "col": "Previous 3 months",
+   "quote": "Selling, general and administrative expenses                                           6,224                      5,608"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "12,889",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating income",
+   "col": "Current 3 months",
+   "quote": "Operating income                                                                24,047                    12,889"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "24,047",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating income",
+   "col": "Previous 3 months",
+   "quote": "Operating income                                                                24,047                    12,889"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "13,487",
+   "factor": 1,
+   "src": "A9",
+   "row": "Ordinary income",
+   "col": "Current 3 months",
+   "quote": "Ordinary income                                                                 25,865                    13,487"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "25,865",
+   "factor": 1,
+   "src": "A9",
+   "row": "Ordinary income",
+   "col": "Previous 3 months",
+   "quote": "Ordinary income                                                                 25,865                    13,487"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "9,975",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net income attributable to owners of the parent",
+   "col": "Current 3 months",
+   "quote": "Net income attributable to owners of the parent                                      18,163                      9,975"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "18,163",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net income attributable to owners of the parent",
+   "col": "Previous 3 months",
+   "quote": "Net income attributable to owners of the parent                                      18,163                      9,975"
+  },
+  {
+   "m": "units_total",
+   "period": "current",
+   "raw": "9.53",
+   "factor": 100,
+   "src": "A4",
+   "row": "unit sales",
+   "col": "",
+   "quote": "unit sales of 9.53 million units, down from 13.5 million units in the same period of the previous fiscal year when Street"
+  },
+  {
+   "m": "units_total",
+   "period": "prior",
+   "raw": "13.5",
+   "factor": 100,
+   "src": "A4",
+   "row": "unit sales",
+   "col": "",
+   "quote": "unit sales of 9.53 million units, down from 13.5 million units in the same period of the previous fiscal year when Street"
+  },
+  {
+   "m": "seg_dc_rev",
+   "period": "current",
+   "raw": "21,416",
+   "factor": 1,
+   "src": "A5",
+   "row": "segment net sales",
+   "col": "",
+   "quote": "As a result, segment net sales were 21,416 million yen (down 43.5% year-over-year), and operating income was 12,821"
+  },
+  {
+   "m": "seg_dc_op",
+   "period": "current",
+   "raw": "12,821",
+   "factor": 1,
+   "src": "A5",
+   "row": "operating income",
+   "col": "",
+   "quote": "As a result, segment net sales were 21,416 million yen (down 43.5% year-over-year), and operating income was 12,821"
+  },
+  {
+   "m": "units_repeat",
+   "period": "current",
+   "raw": "9.26",
+   "factor": 100,
+   "src": "A5",
+   "row": "sales of catalog titles",
+   "col": "",
+   "quote": "titles got off to a solid start thanks to promoting pricing measures, amounting to 9.26 million units, compared to 9.8"
+  },
+  {
+   "m": "units_repeat",
+   "period": "prior",
+   "raw": "9.8",
+   "factor": 100,
+   "src": "A5",
+   "row": "sales of catalog titles",
+   "col": "",
+   "quote": "titles got off to a solid start thanks to promoting pricing measures, amounting to 9.26 million units, compared to 9.8"
+  },
+  {
+   "m": "seg_amfac_rev",
+   "period": "current",
+   "raw": "4,864",
+   "factor": 1,
+   "src": "A5",
+   "row": "segment net sales",
+   "col": "",
+   "quote": "As a result, segment net sales were 4,864 million yen (up 18.1% year-over-year), and operating income was 516 million"
+  },
+  {
+   "m": "seg_amfac_op",
+   "period": "current",
+   "raw": "516",
+   "factor": 1,
+   "src": "A5",
+   "row": "operating income",
+   "col": "",
+   "quote": "As a result, segment net sales were 4,864 million yen (up 18.1% year-over-year), and operating income was 516 million"
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "51",
+   "factor": 1,
+   "src": "A5",
+   "row": "total number of stores",
+   "col": "",
+   "quote": "and opened a new area at Plaza Capcom Ikebukuro (Tokyo) in May, bringing the total number of stores to 51."
+  },
+  {
+   "m": "seg_ammach_rev",
+   "period": "current",
+   "raw": "2,220",
+   "factor": 1,
+   "src": "A5",
+   "row": "segment net sales",
+   "col": "",
+   "quote": "As a result, segment net sales were 2,220 million yen (up 147.2% year-over-year), and operating income was 1,083"
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "current",
+   "raw": "1,083",
+   "factor": 1,
+   "src": "A5",
+   "row": "operating income",
+   "col": "",
+   "quote": "As a result, segment net sales were 2,220 million yen (up 147.2% year-over-year), and operating income was 1,083"
+  },
+  {
+   "m": "pachislot_units",
+   "period": "current",
+   "raw": "5",
+   "factor": 1,
+   "src": "A5",
+   "row": "Sales of 5 thousand units of the new model Street Fighter V Chosensha no Michi",
+   "col": "",
+   "quote": "Sales of 5 thousand units of the new model Street Fighter V Chosensha no Michi, which was released in June, contributed to earnings."
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "1,097",
+   "factor": 1,
+   "src": "A6",
+   "row": "segment net sales",
+   "col": "",
+   "quote": "As a result, segment net sales were 1,097 million yen (up 13.3% year-over-year), and operating income was 664 million"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "664",
+   "factor": 1,
+   "src": "A6",
+   "row": "operating income",
+   "col": "",
+   "quote": "As a result, segment net sales were 1,097 million yen (up 13.3% year-over-year), and operating income was 664 million"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "127,528",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash on hand and in banks",
+   "col": "Current fiscal year",
+   "quote": "Cash on hand and in banks                                               125,191                   127,528"
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "44,921",
+   "factor": 1,
+   "src": "A7",
+   "row": "Work in progress for game software",
+   "col": "Current fiscal year",
+   "quote": "Work in progress for game software                                        39,035                    44,921"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "240,795",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total assets",
+   "col": "Current fiscal year",
+   "quote": "Total assets                                                               243,476                   240,795"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "558",
+   "factor": 1,
+   "src": "A8",
+   "row": "Deferred income",
+   "col": "Current fiscal year",
+   "quote": "Deferred income                                                        683                     558"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "42,185",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total liabilities",
+   "col": "Current fiscal year",
+   "quote": "Total liabilities                                                              48,394                    42,185"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "198,610",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total net assets",
+   "col": "Current fiscal year",
+   "quote": "Total net assets                                                            195,081                   198,610"
+  }
+ ]
+}

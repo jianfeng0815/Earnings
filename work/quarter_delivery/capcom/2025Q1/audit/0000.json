@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Monster Hunter Wilds 2025年2月发行，全球销量超1000万份",
+   "ok": true,
+   "reason": "A4 连续完整句逐字给出 February 2025、worldwide sales surpassed 10 million units 与 released 状态，产品名和范围一致；要点无额外因果。"
+  },
+  {
+   "text": "产品数据：Monster Hunter Now 累计下载超1500万次，上一财年发行",
+   "ok": true,
+   "reason": "A4 连续完整句逐字给出 Monster Hunter Now、previous fiscal year 与 cumulative downloads exceeded 15 million；状态和数字一致。"
+  },
+  {
+   "text": "新品管线：Street Fighter 6、Kunitsu-Gami: Path of the Goddess 定档6月5日登陆Nintendo Switch 2",
+   "ok": false,
+   "reason": "A7 仅说 will launch ... for the Nintendo Switch 2 in June；本批无 B8 块，且 Switch 2 to release on June 5 非产品级连续整句，不能支持定档6月5日。"
+  },
+  {
+   "text": "分析：Monster Hunter Wilds预期及发布促销，为旧作销量增长提供动能",
+   "ok": false,
+   "reason": "A4 引文截断整句，只支持 anticipation ... momentum；C.1/管理层问答不在本批，发布促销、答者与合并因果强度均无逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "Monster Hunter 系列整体全球累计销量突破 1 亿份，相关旧作包括 Monster Hunter World: Iceborne 与 Monster Hunter Rise",
+   "quote": "Regarding catalog titles, anticipation for Monster Hunter Wilds provided momentum for ongoing growth in the\nsales of Monster Hunter World: Iceborne and Monster Hunter Rise; as a result, cumulative sales of the series\noverall surpassed 100 million units worldwide, helping to enhance the brand value of Monster Hunter."
+  },
+  {
+   "code": "A4",
+   "fact": "Monster Hunter Puzzles: Felyne Isles 于 2024 年 6 月面向 iOS/Android 全球发布，已实现超过 100 万次下载",
+   "quote": "In addition, the Company released Monster Hunter\nPuzzles: Felyne Isles (for iOS and Android) globally in June 2024, which has achieved over 1 million downloads."
+  },
+  {
+   "code": "A5",
+   "fact": "Amusement Equipments 机型 KPI：Street Fighter V Chosensha no Michi 2024年6月发售、销量5千台；Onimusha 3 2024年10月发售、销量1.1万台；Monster Hunter Rise 2024年11月发售、销量2.1万台；Resident Evil 5 2025年3月发售、销量1.2万台",
+   "quote": "Street Fighter V Chosensha no Michi, released in June 2024, sold 5 thousand units, while Onimusha 3,\nreleased in October 2024, sold 11 thousand units. Further, Monster Hunter Rise, released in November 2024,\ngarnered acclaim from the market, leading to sales of 21 thousand units. Moreover, Resident Evil 5, released in\nMarch 2025, sold 12 thousand units, demonstrating the contribution of new models to earnings."
+  },
+  {
+   "code": "A7",
+   "fact": "展望列出 Capcom Fighting Collection 2（Nintendo Switch、PlayStation 4、Xbox One、PC）与 Onimusha 2（PlayStation 4、Nintendo Switch、Xbox One、PC）为今年5月的产品安排并给出平台范围",
+   "quote": "In the Digital Contents business, in addition to Capcom Fighting Collection 2 (for Nintendo Switch, PlayStation 4,\nXbox One and PC) and Onimusha 2 (for PlayStation 4, Nintendo Switch, Xbox One and PC) in May this year, the\nCompany will also launch Street Fighter 6 and Kunitsu-Gami: Path of the Goddess for the Nintendo Switch 2 in\nJune."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Street Fighter 6、Kunitsu-Gami: Path of the Goddess 定档6月5日登陆Nintendo Switch 2",
+   "reason": "日期错配：A7 只支持 6月、B8 不在本批且不是完整句；把硬件发售片段拼成游戏定档 6月5日，日期和状态不逐字。"
+  },
+  {
+   "text": "分析：Monster Hunter Wilds预期及发布促销，为旧作销量增长提供动能",
+   "reason": "分析类因果与所谓管理层问答拼接；A4 引文不覆盖整句，C.1 非本批块，不能核验答者与发布促销，属于不一致因果/不合规问答。"
+  }
+ ]
+}

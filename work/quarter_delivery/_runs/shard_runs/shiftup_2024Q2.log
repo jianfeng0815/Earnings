@@ -1,0 +1,10 @@
+UNIT shiftup 2024Q2 files 1 blocks 3 chars 8120 batches 1
+READ shiftup 2024Q2 (0, 7, 7)
+FACTS shiftup 2024Q2 (0, 32, 32)
+ASSEMBLE shiftup 2024Q2 candidates 7 items 3
+AUDIT shiftup 2024Q2 (0, 3, 0)
+VERIFY shiftup 2024Q2 pass False errors 2 stats {'blocks': 3, 'batches': 1, 'source_chars': 8162, 'input_tokens': 12645, 'output_tokens': 62839, 'calls': 4, 'candidates': 7, 'facts': 32, 'facts_merged': 32, 'items': 3, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

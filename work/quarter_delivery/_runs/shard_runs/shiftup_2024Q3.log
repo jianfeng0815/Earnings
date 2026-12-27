@@ -1,0 +1,32 @@
+UNIT shiftup 2024Q3 files 2 blocks 97 chars 193523 batches 6
+READ shiftup 2024Q3 (2, 0, 0)
+READ shiftup 2024Q3 (3, 0, 0)
+READ shiftup 2024Q3 (4, 0, 0)
+READ shiftup 2024Q3 (1, 17, 17)
+READ shiftup 2024Q3 (5, 12, 12)
+READ shiftup 2024Q3 (0, 17, 17)
+FACTS shiftup 2024Q3 (1, 28, 28)
+FACTS shiftup 2024Q3 (2, 9, 9)
+FACTS shiftup 2024Q3 (0, 41, 0)
+FACTS shiftup 2024Q3 (4, 37, 0)
+FACTS shiftup 2024Q3 (5, 32, 32)
+FACTS shiftup 2024Q3 (3, 4, 4)
+ASSEMBLE shiftup 2024Q3 candidates 46 items 6
+AUDIT shiftup 2024Q3 (2, 0, 0)
+AUDIT shiftup 2024Q3 (3, 0, 0)
+AUDIT shiftup 2024Q3 (4, 0, 0)
+AUDIT shiftup 2024Q3 (0, 1, 3)
+AUDIT shiftup 2024Q3 (5, 2, 1)
+AUDIT shiftup 2024Q3 (1, 4, 1)
+VERIFY shiftup 2024Q3 pass False errors 9 stats {'blocks': 97, 'batches': 6, 'source_chars': 194966, 'input_tokens': 260377, 'output_tokens': 418685, 'calls': 19, 'candidates': 46, 'facts': 37, 'facts_merged': 37, 'items': 6, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 5, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 12}
+  ERR 数字口径冲突: ['fin_inc', 'current'] 原文给出 [2598.101242, 3574.506019] (['A32', 'B3'])
+  ERR 数字口径冲突: ['fin_inc', 'prior'] 原文给出 [67.096332, 1095.986989] (['A32', 'B3'])
+  ERR 数字口径冲突: ['oth_inc', 'current'] 原文给出 [65.587144, 1041.991921] (['A32', 'B3'])
+  ERR 数字口径冲突: ['oth_inc', 'prior'] 原文给出 [2416.064068, 3444.954725] (['A32', 'B3'])
+  ERR 要点#4: no game-business anchor
+  ERR 复核发现未进表的重点: 2024.01.01~2024.09.30第12期3季度末产品收入KPI：<승리의 여신: 니케> IP 1,092亿韩 (A8)
+  ERR 复核发现未进表的重点: <스텔라 블레이드> 上市后持续进行多种免费内容补丁和季节活动，是本季明确的产品更新。 (A15)
+  ERR 复核发现未进表的重点: 本季新业务计划：<스텔라 블레이드>计划开发多种衍生作品并推进<스텔라 블레이드> IP扩张。 (A29)
+  ERR 复核发现未进表的重点: 스텔라블레이드 3Q24收入占比38.9%、3Q24累计收入占比30.2%。 (B3)
+
+=== STDERR ===

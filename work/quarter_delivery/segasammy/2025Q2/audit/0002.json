@@ -1,0 +1,117 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Sonic Racing: CrossWorlds定档Sep. 25, 2025，Nintendo Switch™ 2版稍后推出。",
+   "ok": true,
+   "reason": "B15同一表格行逐字给出产品名、Sep. 25, 2025及Will be available on Nintendo Switch™ 2 at a later date；Roll-out Schedule/Launch支持定档与稍后可用状态，备注句连续完整。"
+  },
+  {
+   "text": "产品数据：Persona5: The Phantom X上线首日下载超150万（截至Jun. 26）。",
+   "ok": true,
+   "reason": "B17逐字给出Jun. 26, 2025: Official service launch*及Exceeded 1.5 million downloads on the first day of launch (as of Jun. 26)；两段下载引文合并覆盖完整bullet，数字、日期、发生状态一致。"
+  },
+  {
+   "text": "产品数据：Dejihane P Hokuto No Ken Jibo于May. 2025安装7,650 units",
+   "ok": true,
+   "reason": "B21同一表格行连续列有Dejihane P Hokuto No Ken Jibo、May. 2025、7,650 units，并属Q1销售日程；要点是对Installation月份和Unit Sales数量的压缩表述，产品名、日期、数字与发生状态均可核验。"
+  },
+  {
+   "text": "分析：Persona5: The Phantom X开局强于预期可由首日下载超150万解释。",
+   "ok": false,
+   "reason": "引文[A4]不在本批原文块；本批可核验的B17只给下载数，B12/B13只给started steadily/steady start，未逐字给出“可由首日下载解释”的因果，因果强度与引文不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B15",
+   "fact": "Yakuza 0 Director's Cut定档Jun. 5, 2025（Global/Nintendo SwitchTM 2）。",
+   "quote": "Yakuza 0 Director's Cut                                    Jun. 5, 2025        Global       Nintendo SwitchTM 2"
+  },
+  {
+   "code": "B15",
+   "fact": "Puyo Puyo™Tetris®2S定档Jun. 5, 2025（Global/Nintendo SwitchTM 2）。",
+   "quote": "Puyo Puyo™Tetris®2S                                    Jun. 5, 2025        Global       Nintendo SwitchTM 2"
+  },
+  {
+   "code": "B15",
+   "fact": "RAIDOU Remastered: The Mystery of the Soulless Army定档Jun. 19, 2025（Global/Multi-platform）。",
+   "quote": "RAIDOU Remastered: The Mystery of the Soulless Army     Jun. 19, 2025        Global            Multi-platform"
+  },
+  {
+   "code": "B15",
+   "fact": "SHINOBI: Art of Vengeance定档Aug. 29, 2025（Global/Multi-platform）。",
+   "quote": "SHINOBI: Art of Vengeance                              Aug. 29, 2025       Global            Multi-platform"
+  },
+  {
+   "code": "B15",
+   "fact": "Persona 3 Reload定档Oct. 23, 2025的Nintendo Switch™ 2版（Global；Available on PS5®, Xbox Series X|S, PC, etc.）。",
+   "quote": "Persona 3 Reload                                          Oct. 23, 2025        Global       Nintendo Switch™ 2   Available on PS5®, Xbox Series X|S, PC, etc."
+  },
+  {
+   "code": "B15",
+   "fact": "Virtua Fighter 5 R.E.V.O. World Stage定档Oct. 30, 2025（Global；PC: available now / Nintendo Switch™ 2: release date to be determined）。",
+   "quote": "Virtua Fighter 5 R.E.V.O. World Stage                       Oct. 30, 2025        Global     PS5®、Xbox Series X|S PC: available now / Nintendo Switch™ 2: release date to be determined"
+  },
+  {
+   "code": "B15",
+   "fact": "Yakuza Kiwami定档Nov. 13, 2025的Nintendo Switch™ 2版（Global；Available on Nintendo Switch™, PS4®, Xbox One, and PC）。",
+   "quote": "Yakuza Kiwami                                        Nov. 13, 2025       Global       Nintendo Switch™ 2   Available on Nintendo Switch™, PS4®, Xbox One, and PC"
+  },
+  {
+   "code": "B19",
+   "fact": "Yakuza Kiwami 2定档Nov. 13, 2025，为Nintendo Switch 2 compatible version of previously released title。",
+   "quote": "Yakuza Kiwami 2                          Football Manager                     SEGA FOOTBALL CLUB CHAMPIONS 2025\n    (Nov. 13, 2025, Nintendo Switch  2 compatible version of        (Title TBD, Fall 2025)                                             (2025)\n   previously released title)"
+  },
+  {
+   "code": "B19",
+   "fact": "Football Manager (Title TBD)定档Fall 2025。",
+   "quote": "Football Manager                     SEGA FOOTBALL CLUB CHAMPIONS 2025\n    (Nov. 13, 2025, Nintendo Switch  2 compatible version of        (Title TBD, Fall 2025)                                             (2025)"
+  },
+  {
+   "code": "B15",
+   "fact": "Sonic Rumble定档2025（Global/iOS/Android/PC，F2P）。",
+   "quote": "Sonic Rumble                                         2025           Global         iOS/Android/PC"
+  },
+  {
+   "code": "B15",
+   "fact": "SEGA FOOTBALL CLUB CHAMPIONS 2025定档2025（Global/PS5®/PS4®/iOS/Android/PC，F2P）。",
+   "quote": "SEGA FOOTBALL CLUB CHAMPIONS 2025                 2025           Global      PS5®/PS4®/iOS/Android/PC"
+  },
+  {
+   "code": "B21",
+   "fact": "P Zombie Land Saga在Q1销售日程中为Apr. 2025，Unit Sales 4,004 units（Light Middle/New Series）。",
+   "quote": "P Zombie Land Saga                                                   Apr. 2025       4,004 units      Light Middle         New Series"
+  },
+  {
+   "code": "B21",
+   "fact": "Dejihane P Monster Hunter Rise在Q1销售日程中为Jun. 2025，Unit Sales 3,343 units（Light/Specification Change）。",
+   "quote": "Dejihane P Monster Hunter Rise                                       Jun. 2025       3,343 units          Light            Specification Change"
+  },
+  {
+   "code": "B22",
+   "fact": "Smart Pachislot Tokyo Revengers计划Installation: Sep. 2025 (Plan)，且为First release of new pachislot cabinet；Sales Status: Performing strong, exceeding initial forecast。",
+   "quote": "Smart Pachislot Tokyo Revengers\n                                                                                                     (Installation: Sep. 2025 (Plan))\n                                                                      •  First release of new pachislot cabinet\n                                                              •  Sales Status: Performing strong,\n                                                              exceeding initial forecast"
+  },
+  {
+   "code": "B22",
+   "fact": "e Tokyo Revengers Installation: Jul. 2025，Machine equipped with Lucky Trigger 3.0 Plus；Sales Status: Exceeding initial forecast，Additional sales planned due to its popularity。",
+   "quote": "e Tokyo Revengers\n                                                                                                     (Installation: Jul. 2025)\n                                                                      •  Machine equipped with Lucky Trigger\n                                                    3.0 Plus\n                                                                      •  Sales Status: Exceeding initial\n                                                                          forecast. Additional sales planned\n                                                         due to its popularity"
+  },
+  {
+   "code": "B21",
+   "fact": "Dejihane P Initial D 2nd计划Sep. 2025（In or after Q2；Light/Specification Change）。",
+   "quote": "Dejihane P Initial D 2nd                                            Sep. 2025              -                 Light            Specification Change"
+  },
+  {
+   "code": "B21",
+   "fact": "e Aura Battler Dunbine 3 ZEROSONIC计划Oct. 2025（In or after Q2；Light Middle/New Series）。",
+   "quote": "e Aura Battler Dunbine 3 ZEROSONIC                                   Oct. 2025               -             Light Middle         New Series"
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Persona5: The Phantom X开局强于预期可由首日下载超150万解释。",
+   "reason": "强加因果且引文[A4]非本批原文块；本批只分别可核验下载数/上线表现，未逐字说明“由首日下载解释”，属于与引文不一致的因果强度，应删除。"
+  }
+ ]
+}

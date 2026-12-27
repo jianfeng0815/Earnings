@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "226,303",
+   "factor": 1,
+   "src": "A22",
+   "row": "Total amount of net assets",
+   "col": "Current fiscal year",
+   "quote": "Total amount of net assets                                         195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 22
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "195,081",
+   "factor": 1,
+   "src": "A22",
+   "row": "Total amount of net assets",
+   "col": "Previous fiscal year",
+   "quote": "Total amount of net assets                                         195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 22
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "150,426",
+   "factor": 1,
+   "src": "A18",
+   "row": "Cash and cash equivalents at end of year",
+   "col": "Current fiscal year",
+   "quote": "Cash and cash equivalents at end of year                                    109,091              150,426",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "109,091",
+   "factor": 1,
+   "src": "A18",
+   "row": "Cash and cash equivalents at end of year",
+   "col": "Previous fiscal year",
+   "quote": "Cash and cash equivalents at end of year                                    109,091              150,426",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 18
+  }
+ ]
+}

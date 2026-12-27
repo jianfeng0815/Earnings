@@ -1,0 +1,8 @@
+UNIT pearlabyss 2026Q1 files 1 blocks 8 chars 20595 batches 1
+READ pearlabyss 2026Q1 (0, 22, 22)
+FACTS pearlabyss 2026Q1 (0, 32, 32)
+ASSEMBLE pearlabyss 2026Q1 candidates 22 items 8
+AUDIT pearlabyss 2026Q1 (0, 8, 8)
+VERIFY pearlabyss 2026Q1 pass True errors 0 stats {'blocks': 8, 'batches': 1, 'source_chars': 20707, 'input_tokens': 20150, 'output_tokens': 100921, 'calls': 4, 'candidates': 22, 'facts': 32, 'facts_merged': 32, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

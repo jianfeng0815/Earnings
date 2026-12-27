@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《Pokémon Trading Card Game Pocket》留存率或数字；管理层答不披露具体留存率，但相较其他DeNA游戏很高",
+   "ok": true,
+   "reason": "B2 Q7/A7为连续整句摘录，specific retention rate or other figures、do not disclose、very high retention rate compared to other DeNA games均逐字一致。"
+  },
+  {
+   "text": "业绩会问答：问《Pokémon Trading Card Game Pocket》起飞但Q3促销广告费环比降；管理层答：三家公司分工、营销经公司间讨论，DeNA承担部分Q3营销费",
+   "ok": true,
+   "reason": "B1 Q4/A4连续摘录覆盖相关完整句，taken off、Q3 declined quarter-over-quarter、three companies、discussion between the companies、a portion... borne by DeNA in Q3均逐字支持，未夸大因果。"
+  },
+  {
+   "text": "分析：《Pokémon Trading Card Game Pocket》强劲表现，可由各方经验、核心能力与团队协作解释",
+   "ok": false,
+   "reason": "可见B1连续整句是A1完整句，逐字说明的是“in our view”下game is being enjoyed...的原因；要点把Q1/财务性强劲表现片段与A1拼成分析，因果、答者与引文覆盖不稳。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B1",
+   "fact": "业绩会问答说明《Pokémon Trading Card Game Pocket》由The Pokémon Company、Creatures Inc.与DeNA共同开发，且管理层称该作在日本和全球被众多人享受。",
+   "quote": " Q1      Please share the backdrop for the strong performance of Pokémon Trading\n       Game Pocket in the Game Business.\n\n A1     Pokémon Trading Card Game Pocket is a title co-developed by The Pokémon\n         Company, Creatures Inc., and DeNA, and in our view the game is being enjoyed by\n         so many people both in Japan and globally as a result of each company bringing\n            their experience and core competencies together as well as due to the teamwork\n         between the companies."
+  },
+  {
+   "code": "B1",
+   "fact": "业绩会问答说明：相较2024年12月26日《Notice Regarding Game Business Outlook》披露的数字，实际结果更高；该展望基于截至2024年11月的结果及未来计划措施，年末几乎各作品均有措施、难预测；《Pokémon Trading Card Game Pocket》表现良好且其他作品亦有贡献，带来当日公布结果。",
+   "quote": " Q3     Compared to the figures stated in the disclosure of December 26, 2024 titled “Notice\n         Regarding Game Business Outlook” your actual results were higher. Please share the\n          factors behind this.\n\n A3     The outlook in the disclosure you mention was calculated based on results through\n        November 2024 and with consideration for future planned measures, etc., but\n          towards the year-end almost all titles tend to have many measures being\n          implemented, so it can be difficult to forecast. Pokémon Trading Card Game Pocket\n         has performed well, and other titles also contributed, which led to the results\n         announced today."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：《Pokémon Trading Card Game Pocket》强劲表现，可由各方经验、核心能力与团队协作解释",
+   "reason": "属跨引文合成分析，不该进表；A1连续整句只在“in our view”下说明被众多人享受的原因，A5/强劲表现部分为财务性片段，不能逐字支撑该因果结论。"
+  }
+ ]
+}

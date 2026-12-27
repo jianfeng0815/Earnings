@@ -1,0 +1,614 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "6,851,868",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Total revenue",
+   "col": "2025",
+   "quote": "Total revenue | 4,950,436 | 6,851,868 | 38.4"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "4,950,436",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Total revenue",
+   "col": "2024",
+   "quote": "Total revenue | 4,950,436 | 6,851,868 | 38.4"
+  },
+  {
+   "m": "svc_rev",
+   "period": "current",
+   "raw": "6,211,237",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Service revenue",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Service revenue | 4,478,639 | 6,211,237 | 38.7 | 15,261,263 | 20,913,061 | 37.0"
+  },
+  {
+   "m": "svc_rev",
+   "period": "prior",
+   "raw": "4,478,639",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Service revenue",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Service revenue | 4,478,639 | 6,211,237 | 38.7 | 15,261,263 | 20,913,061 | 37.0"
+  },
+  {
+   "m": "goods_rev",
+   "period": "current",
+   "raw": "640,631",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Sales of goods",
+   "col": "2025",
+   "quote": "Sales of goods | 471,797 | 640,631 | 35.8"
+  },
+  {
+   "m": "goods_rev",
+   "period": "prior",
+   "raw": "471,797",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Sales of goods",
+   "col": "2024",
+   "quote": "Sales of goods | 471,797 | 640,631 | 35.8"
+  },
+  {
+   "m": "cor",
+   "period": "current",
+   "raw": "3,853,488",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Total cost of revenue",
+   "col": "2025",
+   "quote": "Total cost of revenue | 2,744,976 | 3,853,488 | 40.4"
+  },
+  {
+   "m": "cor",
+   "period": "prior",
+   "raw": "2,744,976",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Total cost of revenue",
+   "col": "2024",
+   "quote": "Total cost of revenue | 2,744,976 | 3,853,488 | 40.4"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "2,998,380",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Gross profit",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Gross profit | 2,205,460 | 2,998,380 | 36.0 | 7,205,088 | 10,243,737 | 42.2"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "2,205,460",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Gross profit",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Gross profit | 2,205,460 | 2,998,380 | 36.0 | 7,205,088 | 10,243,737 | 42.2"
+  },
+  {
+   "m": "sm",
+   "period": "current",
+   "raw": "(1,402,710)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Sales and marketing expenses",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Sales and marketing expenses | (1,049,726 | (1,402,710 | 33.6 | (3,472,686 | (4,492,203 | 29.4"
+  },
+  {
+   "m": "sm",
+   "period": "prior",
+   "raw": "(1,049,726)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Sales and marketing expenses",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Sales and marketing expenses | (1,049,726 | (1,402,710 | 33.6 | (3,472,686 | (4,492,203 | 29.4"
+  },
+  {
+   "m": "ga",
+   "period": "current",
+   "raw": "(387,233)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "General and administrative expenses",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "General and administrative expenses | (366,259 | (387,233 | 5.7 | (1,267,706 | (1,357,791 | 7.1"
+  },
+  {
+   "m": "ga",
+   "period": "prior",
+   "raw": "(366,259)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "General and administrative expenses",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "General and administrative expenses | (366,259 | (387,233 | 5.7 | (1,267,706 | (1,357,791 | 7.1"
+  },
+  {
+   "m": "pcl",
+   "period": "current",
+   "raw": "(393,118)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Provision for credit losses",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Provision for credit losses | (235,764 | (393,118 | 66.7 | (776,937 | (1,372,616 | 76.7"
+  },
+  {
+   "m": "pcl",
+   "period": "prior",
+   "raw": "(235,764)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Provision for credit losses",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Provision for credit losses | (235,764 | (393,118 | 66.7 | (776,937 | (1,372,616 | 76.7"
+  },
+  {
+   "m": "rd",
+   "period": "current",
+   "raw": "(277,588)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Research and development expenses",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Research and development expenses | (301,216 | (277,588 | (7.8 | %) | (1,206,050 | (1,157,149 | (4.1 | %)"
+  },
+  {
+   "m": "rd",
+   "period": "prior",
+   "raw": "(301,216)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Research and development expenses",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Research and development expenses | (301,216 | (277,588 | (7.8 | %) | (1,206,050 | (1,157,149 | (4.1 | %)"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,433,143)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Total operating expenses",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Total operating expenses | (1,899,709 | (2,433,143 | 28.1 | (6,542,936 | (8,258,431 | 26.2"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(1,899,709)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Total operating expenses",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Total operating expenses | (1,899,709 | (2,433,143 | 28.1 | (6,542,936 | (8,258,431 | 26.2"
+  },
+  {
+   "m": "op_inc",
+   "period": "current",
+   "raw": "565,237",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Operating income",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Operating income | 305,751 | 565,237 | 84.9 | 662,152 | 1,985,306 | 199.8"
+  },
+  {
+   "m": "op_inc",
+   "period": "prior",
+   "raw": "305,751",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Operating income",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Operating income | 305,751 | 565,237 | 84.9 | 662,152 | 1,985,306 | 199.8"
+  },
+  {
+   "m": "nonop",
+   "period": "current",
+   "raw": "61,876",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Non-operating income, net",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Non-operating income, net | 28,222 | 61,876 | 119.2 | 116,631 | 295,553 | 153.4"
+  },
+  {
+   "m": "nonop",
+   "period": "prior",
+   "raw": "28,222",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Non-operating income, net",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Non-operating income, net | 28,222 | 61,876 | 119.2 | 116,631 | 295,553 | 153.4"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(209,614)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Income tax expense",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Income tax expense | (89,198 | (209,614 | 135.0 | (321,168 | (651,081 | 102.7"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(89,198)",
+   "factor": -0.001,
+   "src": "B1.1",
+   "row": "Income tax expense",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Income tax expense | (89,198 | (209,614 | 135.0 | (321,168 | (651,081 | 102.7"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "410,877",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Net income",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Net income | 237,592 | 410,877 | 72.9 | 447,827 | 1,610,894 | 259.7"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "237,592",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Net income",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Net income | 237,592 | 410,877 | 72.9 | 447,827 | 1,610,894 | 259.7"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "787,138",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Total adjusted EBITDA (1)",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Total adjusted EBITDA (1) | 590,921 | 787,138 | 33.2 | 1,961,880 | 3,437,145 | 75.2"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "590,921",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Total adjusted EBITDA (1)",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Total adjusted EBITDA (1) | 590,921 | 787,138 | 33.2 | 1,961,880 | 3,437,145 | 75.2"
+  },
+  {
+   "m": "shopee_rev",
+   "period": "current",
+   "raw": "5.0",
+   "factor": 1000,
+   "src": "B1.1",
+   "row": "Shopee GAAP revenue",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "GAAP revenue was US$5.0 billion, up 35.8% year-on-year."
+  },
+  {
+   "m": "monee_rev",
+   "period": "current",
+   "raw": "1,131,855",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Monee",
+   "col": "2025",
+   "quote": "Monee | 733,326 | 1,131,855 | 54.3"
+  },
+  {
+   "m": "monee_rev",
+   "period": "prior",
+   "raw": "733,326",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Monee",
+   "col": "2024",
+   "quote": "Monee | 733,326 | 1,131,855 | 54.3"
+  },
+  {
+   "m": "garena_rev",
+   "period": "current",
+   "raw": "701,025",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Garena",
+   "col": "2025",
+   "quote": "Garena | 519,064 | 701,025 | 35.1"
+  },
+  {
+   "m": "garena_rev",
+   "period": "prior",
+   "raw": "519,064",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Garena",
+   "col": "2024",
+   "quote": "Garena | 519,064 | 701,025 | 35.1"
+  },
+  {
+   "m": "other_rev",
+   "period": "current",
+   "raw": "42,229",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Other Services (1)",
+   "col": "2025",
+   "quote": "Other Services (1) | 33,719 | 42,229 | 25.2"
+  },
+  {
+   "m": "other_rev",
+   "period": "prior",
+   "raw": "33,719",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Other Services (1)",
+   "col": "2024",
+   "quote": "Other Services (1) | 33,719 | 42,229 | 25.2"
+  },
+  {
+   "m": "shopee_op",
+   "period": "current",
+   "raw": "121,082",
+   "factor": 0.001,
+   "src": "B3.1",
+   "row": "Operating income (loss)",
+   "col": "Shopee",
+   "quote": "Operating income (loss) | 121,082 | 252,778 | 378,764 | (36,809 | (150,578 | 565,237"
+  },
+  {
+   "m": "monee_op",
+   "period": "current",
+   "raw": "252,778",
+   "factor": 0.001,
+   "src": "B3.1",
+   "row": "Operating income (loss)",
+   "col": "Monee",
+   "quote": "Operating income (loss) | 121,082 | 252,778 | 378,764 | (36,809 | (150,578 | 565,237"
+  },
+  {
+   "m": "garena_op",
+   "period": "current",
+   "raw": "378,764",
+   "factor": 0.001,
+   "src": "B3.1",
+   "row": "Operating income (loss)",
+   "col": "Garena",
+   "quote": "Operating income (loss) | 121,082 | 252,778 | 378,764 | (36,809 | (150,578 | 565,237"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "current",
+   "raw": "202,457",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Shopee (1)",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Adjusted EBITDA for Shopee (1) | 152,209 | 202,457 | 33.0 | 155,775 | 880,623 | 465.3"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "prior",
+   "raw": "152,209",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Shopee (1)",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Adjusted EBITDA for Shopee (1) | 152,209 | 202,457 | 33.0 | 155,775 | 880,623 | 465.3"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "current",
+   "raw": "263,070",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Monee (1)",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Adjusted EBITDA for Monee (1) | 210,979 | 263,070 | 24.7 | 712,242 | 1,018,084 | 42.9"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "prior",
+   "raw": "210,979",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Monee (1)",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Adjusted EBITDA for Monee (1) | 210,979 | 263,070 | 24.7 | 712,242 | 1,018,084 | 42.9"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "current",
+   "raw": "363,791",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Garena (1)",
+   "col": "For the Three Months ended December 31, 2025",
+   "quote": "Adjusted EBITDA for Garena (1) | 289,730 | 363,791 | 25.6 | 1,199,166 | 1,656,131 | 38.1"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "prior",
+   "raw": "289,730",
+   "factor": 0.001,
+   "src": "B1.1",
+   "row": "Adjusted EBITDA for Garena (1)",
+   "col": "For the Three Months ended December 31, 2024",
+   "quote": "Adjusted EBITDA for Garena (1) | 289,730 | 363,791 | 25.6 | 1,199,166 | 1,656,131 | 38.1"
+  },
+  {
+   "m": "shopee_core_mkt",
+   "period": "current",
+   "raw": "3.6",
+   "factor": 1000,
+   "src": "B1.1",
+   "row": "Core marketplace revenue",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Core marketplace revenue, mainly consisting of transaction-based fees and advertising revenues, was up 50.2% year-on-year to US$3.6 billion."
+  },
+  {
+   "m": "shopee_vas",
+   "period": "current",
+   "raw": "735.0",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Value-added services revenue",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Value-added services revenue, mainly consisting of revenues related to logistics services, was down 7.5% year-on-year to US$735.0 million as a result of higher revenue net-off against shipping subsidies."
+  },
+  {
+   "m": "shopee_goods",
+   "period": "current",
+   "raw": "640,631",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Sales of goods",
+   "col": "2025",
+   "quote": "Sales of goods | 471,797 | 640,631 | 35.8"
+  },
+  {
+   "m": "shopee_goods",
+   "period": "prior",
+   "raw": "471,797",
+   "factor": 0.001,
+   "src": "B2.1",
+   "row": "Sales of goods",
+   "col": "2024",
+   "quote": "Sales of goods | 471,797 | 640,631 | 35.8"
+  },
+  {
+   "m": "gross_orders",
+   "period": "current",
+   "raw": "4.0",
+   "factor": 1000,
+   "src": "B1.1",
+   "row": "Gross orders",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Gross orders totaled 4.0 billion for the quarter, increasing by 30.5% year-on-year."
+  },
+  {
+   "m": "gmv",
+   "period": "current",
+   "raw": "36.7",
+   "factor": 1000,
+   "src": "B1.1",
+   "row": "GMV",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "GMV was US$36.7 billion for the quarter, increasing by 28.6% year-on-year."
+  },
+  {
+   "m": "bookings",
+   "period": "current",
+   "raw": "672.4",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Bookings 3",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Bookings 3 were US$672.4 million, up 23.8% year-on-year."
+  },
+  {
+   "m": "qau",
+   "period": "current",
+   "raw": "633.3",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Quarterly active users",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Quarterly active users were 633.3 million, up 2.5% year-on-year."
+  },
+  {
+   "m": "qpu",
+   "period": "current",
+   "raw": "58.0",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Quarterly paying users",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Quarterly paying users were 58.0 million, up 15.0% year-on-year."
+  },
+  {
+   "m": "pay_ratio",
+   "period": "current",
+   "raw": "9.2%",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Paying user ratio",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Paying user ratio was 9.2%, as compared to 8.2% for the fourth quarter of 2024."
+  },
+  {
+   "m": "pay_ratio",
+   "period": "prior",
+   "raw": "8.2%",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Paying user ratio",
+   "col": "for the fourth quarter of 2024",
+   "quote": "Paying user ratio was 9.2%, as compared to 8.2% for the fourth quarter of 2024."
+  },
+  {
+   "m": "abpu",
+   "period": "current",
+   "raw": "1.06",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Average bookings per user",
+   "col": "Fourth Quarter 2025 Business Highlights",
+   "quote": "Average bookings per user were US$1.06, as compared to US$0.88 for the fourth quarter of 2024."
+  },
+  {
+   "m": "abpu",
+   "period": "prior",
+   "raw": "0.88",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Average bookings per user",
+   "col": "for the fourth quarter of 2024",
+   "quote": "Average bookings per user were US$1.06, as compared to US$0.88 for the fourth quarter of 2024."
+  },
+  {
+   "m": "loans_os",
+   "period": "current",
+   "raw": "9.2",
+   "factor": 1000,
+   "src": "B1.1",
+   "row": "consumer and SME loans principal outstanding",
+   "col": "As of December 31, 2025",
+   "quote": "2025, consumer and SME loans principal outstanding was US$9.2 billion, up 80.4% year-on-year. This consists of US$8.2 billion on-book and US$1.0 billion off-book loans principal"
+  },
+  {
+   "m": "npl90",
+   "period": "current",
+   "raw": "1.1%",
+   "factor": 1,
+   "src": "B1.1",
+   "row": "Non-performing loans past due by more than 90 days as a percentage of consumer and SME loans principal outstanding, which includes both on-book and off-book loans principal outstanding 2",
+   "col": "As of December 31, 2025",
+   "quote": "SME loans principal outstanding, which includes both on-book and off-book loans principal outstanding 2 , was 1.1%,"
+  }
+ ]
+}

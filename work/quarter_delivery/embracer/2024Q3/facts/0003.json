@@ -1,0 +1,244 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "8,552",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net sales",
+   "col": "Jul-Sep 2024",
+   "quote": "Net sales                                                        3 ,4       8,552"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "10,831",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net sales",
+   "col": "Jul-Sep 2023",
+   "quote": "Net sales                                                        3 ,4       8,552         10,831"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "107",
+   "factor": 1,
+   "src": "A29",
+   "row": "Other operating income",
+   "col": "Jul-Sep 2024",
+   "quote": "Other operating income                                                                107"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "131",
+   "factor": 1,
+   "src": "A29",
+   "row": "Other operating income",
+   "col": "Jul-Sep 2023",
+   "quote": "Other operating income                                                                107             131"
+  },
+  {
+   "m": "goods_resale",
+   "period": "current",
+   "raw": "-3,528",
+   "factor": -1,
+   "src": "A29",
+   "row": "Goods for resale",
+   "col": "Jul-Sep 2024",
+   "quote": "Goods for resale                                                                     -3,528"
+  },
+  {
+   "m": "goods_resale",
+   "period": "prior",
+   "raw": "-4,049",
+   "factor": -1,
+   "src": "A29",
+   "row": "Goods for resale",
+   "col": "Jul-Sep 2023",
+   "quote": "Goods for resale                                                                     -3,528        -4,049"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "current",
+   "raw": "-1,740",
+   "factor": -1,
+   "src": "A29",
+   "row": "Other external expenses",
+   "col": "Jul-Sep 2024",
+   "quote": "Other external expenses                                                 7         -1,740"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "prior",
+   "raw": "-2,420",
+   "factor": -1,
+   "src": "A29",
+   "row": "Other external expenses",
+   "col": "Jul-Sep 2023",
+   "quote": "Other external expenses                                                 7         -1,740       -2,420"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "-2,226",
+   "factor": -1,
+   "src": "A29",
+   "row": "Personnel expenses",
+   "col": "Jul-Sep 2024",
+   "quote": "Personnel expenses                                               8       -2,226"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-3,644",
+   "factor": -1,
+   "src": "A29",
+   "row": "Personnel expenses",
+   "col": "Jul-Sep 2023",
+   "quote": "Personnel expenses                                               8       -2,226        -3,644"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-1,411",
+   "factor": -1,
+   "src": "A29",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jul-Sep 2024",
+   "quote": "Depreciation, amortization and impairment                                                                -1,411"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-3,049",
+   "factor": -1,
+   "src": "A29",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jul-Sep 2023",
+   "quote": "Depreciation, amortization and impairment                                                                -1,411        -3,049"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "468",
+   "factor": 1,
+   "src": "A29",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Jul-Sep 2024",
+   "quote": "Operating profit/loss (EBIT)                                                468"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-836",
+   "factor": 1,
+   "src": "A29",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Jul-Sep 2023",
+   "quote": "Operating profit/loss (EBIT)                                                468        -836"
+  },
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "-921",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net financial items",
+   "col": "Jul-Sep 2024",
+   "quote": "Net financial items                                                          10          -921"
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "161",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net financial items",
+   "col": "Jul-Sep 2023",
+   "quote": "Net financial items                                                          10          -921            161"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-452",
+   "factor": 1,
+   "src": "A29",
+   "row": "Profit/loss before tax",
+   "col": "Jul-Sep 2024",
+   "quote": "Profit/loss before tax                                                            -452"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "-675",
+   "factor": 1,
+   "src": "A29",
+   "row": "Profit/loss before tax",
+   "col": "Jul-Sep 2023",
+   "quote": "Profit/loss before tax                                                            -452        -675"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "62",
+   "factor": 1,
+   "src": "A29",
+   "row": "Income tax",
+   "col": "Jul-Sep 2024",
+   "quote": "Income tax                                                               62"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "113",
+   "factor": 1,
+   "src": "A29",
+   "row": "Income tax",
+   "col": "Jul-Sep 2023",
+   "quote": "Income tax                                                               62             113"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "-390",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net profit/loss for the period",
+   "col": "Jul-Sep 2024",
+   "quote": "Net profit/loss for the period                                                     -390"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "-562",
+   "factor": 1,
+   "src": "A29",
+   "row": "Net profit/loss for the period",
+   "col": "Jul-Sep 2023",
+   "quote": "Net profit/loss for the period                                                     -390        -562"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "4,052",
+   "factor": 1,
+   "src": "A30",
+   "row": "Cash and cash equivalents",
+   "col": "Sep 30, 2024",
+   "quote": "Cash and cash equivalents                                                                                4,052"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "5,520",
+   "factor": 1,
+   "src": "A30",
+   "row": "Cash and cash equivalents",
+   "col": "Sep 30, 2023",
+   "quote": "Cash and cash equivalents                                                                                4,052        5,520"
+  }
+ ]
+}

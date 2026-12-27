@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "141,833,425",
+   "factor": 0.001,
+   "src": "A54",
+   "row": "지역 합계",
+   "col": "수익(매출액)",
+   "quote": "지역 합계                                                                141,833,425",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 54
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "161,299,381",
+   "factor": 0.001,
+   "src": "A54",
+   "row": "지역 합계",
+   "col": "수익(매출액)",
+   "quote": "지역 합계                                                                161,299,381",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 54
+  },
+  {
+   "m": "fvpl_nc",
+   "period": "current",
+   "raw": "325,039,790",
+   "factor": 0.001,
+   "src": "A55",
+   "row": "비유동금융자산",
+   "col": "당기손익인식금융자산",
+   "quote": "비유동금융자산                                325,039,790                   66,461,806",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 55
+  },
+  {
+   "m": "fvpl_nc",
+   "period": "prior",
+   "raw": "306,481,246",
+   "factor": 0.001,
+   "src": "A55",
+   "row": "비유동금융자산",
+   "col": "당기손익인식금융자산",
+   "quote": "비유동금융자산                                  306,481,246                   76,370,208",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 55
+  },
+  {
+   "m": "ppe",
+   "period": "current",
+   "raw": "114,667,425",
+   "factor": 0.001,
+   "src": "A62",
+   "row": "유형자산",
+   "col": "장부금액 합계",
+   "quote": "유형자산                                147,194,638      (32,527,213)      114,667,425",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 62
+  },
+  {
+   "m": "ppe",
+   "period": "prior",
+   "raw": "77,954,635",
+   "factor": 0.001,
+   "src": "A62",
+   "row": "유형자산",
+   "col": "장부금액 합계",
+   "quote": "유형자산                                109,592,858      (31,638,223)       77,954,635",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 62
+  }
+ ]
+}

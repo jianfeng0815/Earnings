@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "226305",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Sales revenue",
+   "col": "Total continuing operations",
+   "quote": "Sales revenue\n181\n101\n48\n682\n(3\n478)\n226\n305"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "226785",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Sales revenue",
+   "col": "Total continuing operations",
+   "quote": "Sales revenue\n187\n238\n44\n234\n(4\n687)\n226\n785"
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "179832",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Sales of products",
+   "col": "Total",
+   "quote": "Sales of prod\nucts\n178\n069\n-\n1\n763\n179\n832"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "185591",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Own production",
+   "col": "Total continuing operations",
+   "quote": "Own produ\nction\n183\n766\n-\n1\n825\n185\n591"
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "45104",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Sales of goods for resale and materials",
+   "col": "Total",
+   "quote": "Sales of good\ns for resale\nand materials\n2\n022\n48\n262\n(5\n180\n)\n45\n104"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "40566",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Third party production",
+   "col": "Total continuing operations",
+   "quote": "Third part\ny producti\non\n2\n897\n44\n132\n(6\n46\n3)\n40\n5\n66"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "22553",
+   "factor": 0.001,
+   "src": "A21",
+   "row": "Income tax expense",
+   "col": "01.01.2025–31.03.2025",
+   "quote": "Income tax\nexpense\n22\n553\n(5\n348)"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(5348)",
+   "factor": -0.001,
+   "src": "A21",
+   "row": "Income tax expense",
+   "col": "01.01.2024–31.03.2024",
+   "quote": "Income tax\nexpense\n22\n553\n(5\n348)"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "86003",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Net profit /(loss)",
+   "col": "01.01.2025–31.03.2025",
+   "quote": "Net profit /(loss)\n86\n003\n100\n062"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "100062",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Net profit /(loss)",
+   "col": "01.01.2024–31.03.2024",
+   "quote": "Net profit /(loss)\n86\n003\n100\n062"
+  },
+  {
+   "m": "rev_box",
+   "period": "current",
+   "raw": "6794",
+   "factor": 0.001,
+   "src": "A35",
+   "row": "Games - box issues",
+   "col": "Total continuing operations",
+   "quote": "Games\n-\nbox issues\n6\n794\n-\n-\n6\n794"
+  },
+  {
+   "m": "rev_box",
+   "period": "prior",
+   "raw": "10820",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Games - box issues",
+   "col": "Total continuing operations",
+   "quote": "Games\n-\nbox issues\n10\n820\n-\n-\n10\n820"
+  },
+  {
+   "m": "rev_digital",
+   "period": "prior",
+   "raw": "205857",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Games - digital issues",
+   "col": "Total continuing operations",
+   "quote": "Games\n-\ndigital issues\n166\n36\n3\n44\n132\n(4\n638)\n205\n857"
+  },
+  {
+   "m": "rev_channel_other",
+   "period": "current",
+   "raw": "5948",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Other revenue",
+   "col": "Total continuing operations",
+   "quote": "Other revenue\n5 800\n420\n(272)\n5\n948"
+  },
+  {
+   "m": "rev_channel_other",
+   "period": "prior",
+   "raw": "10108",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "Other revenue",
+   "col": "Total continuing operations",
+   "quote": "Other revenue\n10\n055\n102\n(49)\n10\n108"
+  },
+  {
+   "m": "cash_reserves",
+   "period": "current",
+   "raw": "1489078",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "The total value of financial reserves in the form of Cash and cash equivalents, bank deposits over 3 months and liquid financial assets in the form of purchased Treasury bonds",
+   "col": "as at 31 March 2025",
+   "quote": "The total v\nalue of financial re\nserves in the form of\nCash and cash equiva\nlents, bank deposits o\nver 3 months\nand liquid financial\nassets in the form of purchased Treasury bonds (collectively included in current and non\n-\ncurrent\nOther financ\nial assets\n)\nheld by\nthe Group as at 31\nMarch 2025 amounted to PLN 1\n489\n07\n8 thousand"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3119131",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "TOTAL EQUITY AND LIABILITIES",
+   "col": "31.03.2025",
+   "quote": "TOTAL EQU\nITY AND LIABILITIES\n3\n119\n131\n3 042\n424\n2\n723\n219"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "2723219",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "TOTAL EQUITY AND LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "TOTAL EQU\nITY AND LIABILITIES\n3\n119\n131\n3 042\n424\n2\n723\n219"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "22348",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2025",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n22\n348\n22\n574\n35\n814"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "35814",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n22\n348\n22\n574\n35\n814"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "204205",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2025",
+   "quote": "CURRENT LIABILITIES\n204\n205\n219\n183\n180\n320"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "180320",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "CURRENT LIABILITIES",
+   "col": "31.03.2024",
+   "quote": "CURRENT LIABILITIES\n204\n205\n219\n183\n180\n320"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "2892578",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "EQUITY",
+   "col": "31.03.2025",
+   "quote": "EQUITY\n2\n892\n578\n2\n800\n66\n7\n2\n507\n085"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "2507085",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "EQUITY",
+   "col": "31.03.2024",
+   "quote": "EQUITY\n2\n892\n578\n2\n800\n66\n7\n2\n507\n085"
+  },
+  {
+   "m": "share_capital",
+   "period": "current",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Share capital",
+   "col": "31.03.2025",
+   "quote": "Share capit\nal\n11\n,\n22\n99\n911\n99\n911\n99\n911"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Share capital",
+   "col": "31.03.2024",
+   "quote": "Share capit\nal\n11\n,\n22\n99\n911\n99\n911\n99\n911"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+UNIT cdprojekt 2024Q3 files 3 blocks 194 chars 281087 batches 9
+READ cdprojekt 2024Q3 (2, 1, 1)
+READ cdprojekt 2024Q3 (1, 3, 2)
+READ cdprojekt 2024Q3 (4, 0, 0)
+READ cdprojekt 2024Q3 (5, 0, 0)
+READ cdprojekt 2024Q3 (6, 0, 0)
+READ cdprojekt 2024Q3 (0, 13, 13)
+READ cdprojekt 2024Q3 (3, 26, 26)
+READ cdprojekt 2024Q3 (7, 5, 5)
+READ cdprojekt 2024Q3 (8, 19, 17)
+FACTS cdprojekt 2024Q3 (2, 67, 0)
+FACTS cdprojekt 2024Q3 (3, 0, 0)
+FACTS cdprojekt 2024Q3 (0, 39, 39)
+FACTS cdprojekt 2024Q3 (5, 0, 0)
+FACTS cdprojekt 2024Q3 (1, 18, 18)
+FACTS cdprojekt 2024Q3 (4, 21, 21)
+FACTS cdprojekt 2024Q3 (6, 1, 0)
+FACTS cdprojekt 2024Q3 (7, 27, 27)
+FACTS cdprojekt 2024Q3 (8, 65, 0)
+ASSEMBLE cdprojekt 2024Q3 candidates 64 items 8
+AUDIT cdprojekt 2024Q3 (2, 0, 0)
+AUDIT cdprojekt 2024Q3 (1, 0, 1)
+AUDIT cdprojekt 2024Q3 (4, 0, 0)
+AUDIT cdprojekt 2024Q3 (5, 0, 0)
+AUDIT cdprojekt 2024Q3 (6, 0, 0)
+AUDIT cdprojekt 2024Q3 (0, 0, 2)
+AUDIT cdprojekt 2024Q3 (7, 0, 1)
+AUDIT cdprojekt 2024Q3 (3, 3, 3)
+AUDIT cdprojekt 2024Q3 (8, 6, 5)
+VERIFY cdprojekt 2024Q3 pass False errors 4 stats {'blocks': 194, 'batches': 9, 'source_chars': 284114, 'input_tokens': 330698, 'output_tokens': 576332, 'calls': 28, 'candidates': 64, 'facts': 56, 'facts_merged': 56, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 11, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}
+  ERR 要点#5: no game-business anchor
+  ERR 要点#6: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 要点#8: 字数 82 > 80
+
+=== STDERR ===

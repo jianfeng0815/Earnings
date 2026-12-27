@@ -1,0 +1,16 @@
+UNIT pearlabyss 2026Q2 files 1 blocks 18 chars 38686 batches 2
+READ pearlabyss 2026Q2 (1, 4, 4)
+READ pearlabyss 2026Q2 (0, 24, 22)
+FACTS pearlabyss 2026Q2 (1, 0, 0)
+FACTS pearlabyss 2026Q2 (0, 34, 34)
+ASSEMBLE pearlabyss 2026Q2 candidates 26 items 7
+AUDIT pearlabyss 2026Q2 (1, 0, 5)
+AUDIT pearlabyss 2026Q2 (0, 7, 9)
+VERIFY pearlabyss 2026Q2 pass False errors 5 stats {'blocks': 18, 'batches': 2, 'source_chars': 38947, 'input_tokens': 36233, 'output_tokens': 161267, 'calls': 7, 'candidates': 26, 'facts': 34, 'facts_merged': 34, 'items': 7, 'items_rejected_by_published_rules': 4, 'audit_missing_locatable': 14, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 2}
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: no game-business anchor
+  ERR 要点#5: financial restatement
+  ERR 要点#5: no game-business anchor
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,11 @@
+UNIT xindong 2026Q2 files 1 blocks 41 chars 39247 batches 2
+READ xindong 2026Q2 (1, 0, 0)
+READ xindong 2026Q2 (0, 16, 16)
+ASSEMBLE xindong 2026Q2 candidates 16 items 6
+AUDIT xindong 2026Q2 (1, 0, 0)
+AUDIT xindong 2026Q2 (0, 6, 7)
+VERIFY xindong 2026Q2 pass False errors 2 stats {'blocks': 41, 'batches': 2, 'source_chars': 39853, 'input_tokens': 38198, 'output_tokens': 79917, 'calls': 5, 'candidates': 16, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+
+=== STDERR ===

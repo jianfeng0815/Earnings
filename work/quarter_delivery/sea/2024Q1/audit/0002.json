@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问每用户平均收入低于历史趋势是否新趋势；答Free Fire第七年仍吸新、新玩家支出低，Q1用户强增长且变现无特别问题。",
+   "ok": true,
+   "reason": "B.4 问句与 MC 回答正文逐字覆盖；Free Fire、seventh year、新玩家相对低平均支出、Q1 strong user growth、nothing specifically about monetization 均有连续完整句支持。"
+  },
+  {
+   "text": "业绩会问答：问Free Fire若印度重上线对用户和增长增量；答正与监管及伙伴定计划，未纳入今年双位数增长指引，若成功用户和流水有显著上行空间。",
+   "ok": false,
+   "reason": "B.5 首条引文从中途起且截断在 the India，未覆盖整句/未引 B.6 续句；印度重上线段落只出现 re-fire/free bar 等，Free Fire 不逐字支持。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "业绩会问答：问Free Fire若印度重上线对用户和增长增量；答正与监管及伙伴定计划，未纳入今年双位数增长指引，若成功用户和流水有显著上行空间。",
+   "reason": "按此表述和 basis 不应保留：产品名不逐字支持，且支撑未纳入指引的引文截断、不覆盖整句。"
+  }
+ ]
+}

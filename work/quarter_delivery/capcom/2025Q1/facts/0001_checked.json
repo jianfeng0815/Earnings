@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "3,766",
+   "factor": 1,
+   "src": "A9",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2025",
+   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 9
+  },
+  {
+   "m": "employees",
+   "period": "prior",
+   "raw": "3,531",
+   "factor": 1,
+   "src": "A9",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2024",
+   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 9
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "166,783",
+   "factor": 1,
+   "src": "A12",
+   "row": "Cash on hand and in banks",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Cash on hand and in banks                                              125,191                  166,783",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "125,191",
+   "factor": 1,
+   "src": "A12",
+   "row": "Cash on hand and in banks",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Cash on hand and in banks                                              125,191                  166,783",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "49,209",
+   "factor": 1,
+   "src": "A12",
+   "row": "Work in progress for game software",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Work in progress for game software                                        39,035                    49,209",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "game_wip",
+   "period": "prior",
+   "raw": "39,035",
+   "factor": 1,
+   "src": "A12",
+   "row": "Work in progress for game software",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Work in progress for game software                                        39,035                    49,209",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "312,982",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Total assets                                                               243,476                  312,982",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "243,476",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Total assets                                                               243,476                  312,982",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "20,590",
+   "factor": 1,
+   "src": "A13",
+   "row": "Deferred revenue",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Deferred revenue                                                      683                    20,590",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "deferred_rev",
+   "period": "prior",
+   "raw": "683",
+   "factor": 1,
+   "src": "A13",
+   "row": "Deferred revenue",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Deferred revenue                                                      683                    20,590",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "86,678",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total liabilities",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Total liabilities                                                            48,394                    86,678",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "48,394",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total liabilities",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Total liabilities                                                            48,394                    86,678",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "226,303",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total net assets",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Total net assets                                                          195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "195,081",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total net assets",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Total net assets                                                          195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  }
+ ]
+}

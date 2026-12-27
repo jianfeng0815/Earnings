@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：DARK SOULS series September 2011 to March 2025累计总出货39.71 million units",
+   "ok": false,
+   "reason": "B4.2有产品名、日期和数字，但basis为分散片段，不是连续摘录覆盖整句；且原文Note限定overseas sales（excluding domestic sales by FromSoftware, Inc.），要点漏掉该口径。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B4.2",
+   "fact": "TEKKEN series 本季产品 KPI：March 1995 to March 2025 累计总出货 61.00 million units",
+   "quote": "· TEKKEN series\n        Cumulative total number of shipments,\n        March 1995 to March 2025                    61.00 million units"
+  },
+  {
+   "code": "B4.2",
+   "fact": "Tales of... series 本季产品 KPI：December 1995 to March 2025 累计总出货 31.21 million units",
+   "quote": "· Tales of... series\n        Cumulative total number of shipments,\n        December 1995 to March 2025                31.21 million units"
+  },
+  {
+   "code": "B4.2",
+   "fact": "NARUTO-related series 本季产品 KPI：January 2009 to March 2025 累计总出货 37.86 million units",
+   "quote": "· NARUTO-related series\n        Cumulative total number of shipments,\n        January 2009 to March 2025                  37.86 million units"
+  },
+  {
+   "code": "B4.2",
+   "fact": "ONE PIECE Treasure Cruise 本季产品 KPI：May 2014 to March 2025 累计总下载 100.00 million downloads",
+   "quote": "· ONE PIECE Treasure Cruise\n        Cumulative total number of downloads,\n       May 2014 to March 2025               100.00 million downloads"
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,26 @@
+UNIT bandai 2024Q2 files 3 blocks 44 chars 115021 batches 4
+READ bandai 2024Q2 (1, 0, 0)
+READ bandai 2024Q2 (2, 2, 2)
+READ bandai 2024Q2 (0, 4, 4)
+READ bandai 2024Q2 (3, 3, 3)
+FACTS bandai 2024Q2 (2, 36, 36)
+FACTS bandai 2024Q2 (1, 52, 52)
+FACTS bandai 2024Q2 (0, 26, 26)
+FACTS bandai 2024Q2 (3, 0, 0)
+ASSEMBLE bandai 2024Q2 candidates 9 items 6
+AUDIT bandai 2024Q2 (1, 0, 0)
+AUDIT bandai 2024Q2 (3, 2, 0)
+AUDIT bandai 2024Q2 (2, 2, 0)
+AUDIT bandai 2024Q2 (0, 4, 1)
+VERIFY bandai 2024Q2 pass False errors 9 stats {'blocks': 44, 'batches': 4, 'source_chars': 115645, 'input_tokens': 88859, 'output_tokens': 192149, 'calls': 13, 'candidates': 9, 'facts': 58, 'facts_merged': 58, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 6}
+  ERR 数字口径冲突: ['seg_toy_rev', 'current'] 原文给出 [106309.0, 132815.0] (['A6', 'A18', 'B1.1'])
+  ERR 数字口径冲突: ['seg_toy_op', 'current'] 原文给出 [14731.0, 26957.0] (['A6', 'A18', 'B1.1'])
+  ERR 数字口径冲突: ['seg_digital_rev', 'current'] 原文给出 [106309.0, 132815.0] (['A6', 'A18', 'B1.1'])
+  ERR 数字口径冲突: ['seg_digital_op', 'current'] 原文给出 [14731.0, 26957.0] (['A6', 'A18', 'B1.1'])
+  ERR 数字口径冲突: ['seg_toy_rev', 'prior'] 原文给出 [68040.0, 120372.0] (['A17', 'B1.1'])
+  ERR 数字口径冲突: ['seg_toy_op', 'prior'] 原文给出 [2661.0, 23629.0] (['A17', 'B1.1'])
+  ERR 数字口径冲突: ['seg_digital_rev', 'prior'] 原文给出 [68040.0, 120372.0] (['A17', 'B1.1'])
+  ERR 数字口径冲突: ['seg_digital_op', 'prior'] 原文给出 [2661.0, 23629.0] (['A17', 'B1.1'])
+  ERR raw 不在引文里: equity_ratio 72.8%
+
+=== STDERR ===

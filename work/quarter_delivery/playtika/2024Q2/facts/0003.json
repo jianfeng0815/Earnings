@@ -1,0 +1,254 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "627.0",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Revenues",
+   "col": "2024",
+   "quote": "Revenues | 627.0 | 642.8 | 1,278.2 | 1,299.0"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "642.8",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Revenues",
+   "col": "2023",
+   "quote": "Revenues | 627.0 | 642.8 | 1,278.2 | 1,299.0"
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "486.3",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Total cost and expenses",
+   "col": "2024",
+   "quote": "Total cost and expenses | 486.3 | 503.6 | 1,039.4 | 1,007.4"
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "503.6",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Total cost and expenses",
+   "col": "2023",
+   "quote": "Total cost and expenses | 486.3 | 503.6 | 1,039.4 | 1,007.4"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "140.7",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Operating income",
+   "col": "2024",
+   "quote": "Operating income | 140.7 | 139.2 | 238.8 | 291.6"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "139.2",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Operating income",
+   "col": "2023",
+   "quote": "Operating income | 140.7 | 139.2 | 238.8 | 291.6"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "86.6",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Net income",
+   "col": "2024",
+   "quote": "Net income | 86.6 | 75.7 | 139.6 | 159.8"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "75.7",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Net income",
+   "col": "2023",
+   "quote": "Net income | 86.6 | 75.7 | 139.6 | 159.8"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "191.0",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Credit Adjusted EBITDA",
+   "col": "2024",
+   "quote": "Credit Adjusted EBITDA | 191.0 | 215.0 | 376.6 | 437.7"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "215.0",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Credit Adjusted EBITDA",
+   "col": "2023",
+   "quote": "Credit Adjusted EBITDA | 191.0 | 215.0 | 376.6 | 437.7"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.1",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average DAUs",
+   "col": "2024",
+   "quote": "Average DAUs | 8.1 | 8.6 | 8.4 | 8.8"
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "8.6",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average DAUs",
+   "col": "2023",
+   "quote": "Average DAUs | 8.1 | 8.6 | 8.4 | 8.8"
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "298",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average DPUs (in thousands)",
+   "col": "2024",
+   "quote": "Average DPUs (in thousands) | 298 | 307 | 303 | 317"
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "307",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average DPUs (in thousands)",
+   "col": "2023",
+   "quote": "Average DPUs (in thousands) | 298 | 307 | 303 | 317"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "3.7",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average Daily Payer Conversion",
+   "col": "2024",
+   "quote": "Average Daily Payer Conversion | 3.7 | 3.6 | 3.6 | 3.6"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "3.6",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average Daily Payer Conversion",
+   "col": "2023",
+   "quote": "Average Daily Payer Conversion | 3.7 | 3.6 | 3.6 | 3.6"
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "0.85",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "ARPDAU",
+   "col": "2024",
+   "quote": "ARPDAU | 0.85 | 0.83 | 0.83 | 0.81"
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.83",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "ARPDAU",
+   "col": "2023",
+   "quote": "ARPDAU | 0.85 | 0.83 | 0.83 | 0.81"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "27.7",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average MAUs",
+   "col": "2024",
+   "quote": "Average MAUs | 27.7 | 28.3 | 30.3 | 29.2"
+  },
+  {
+   "m": "mau",
+   "period": "prior",
+   "raw": "28.3",
+   "factor": 1,
+   "src": "A12.3",
+   "row": "Average MAUs",
+   "col": "2023",
+   "quote": "Average MAUs | 27.7 | 28.3 | 30.3 | 29.2"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "current",
+   "raw": "173.7",
+   "factor": 1,
+   "src": "A11.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "2024",
+   "quote": "Direct-to-consumer platforms | 173.7 | 165.3 | 345.2 | 316.8"
+  },
+  {
+   "m": "rev_dtc",
+   "period": "prior",
+   "raw": "165.3",
+   "factor": 1,
+   "src": "A11.3",
+   "row": "Direct-to-consumer platforms",
+   "col": "2023",
+   "quote": "Direct-to-consumer platforms | 173.7 | 165.3 | 345.2 | 316.8"
+  },
+  {
+   "m": "cash_sti",
+   "period": "current",
+   "raw": "1,100.4",
+   "factor": 1,
+   "src": "A13.2",
+   "row": "cash and cash equivalents and short-term investments",
+   "col": "June 30, 2024",
+   "quote": "Our cash and cash equivalents and short-term investments totaled $1,100.4 million and $1,029.7 million at June 30, 2024 and December 31, 2023, respectively."
+  },
+  {
+   "m": "cash_sti",
+   "period": "prior",
+   "raw": "1,029.7",
+   "factor": 1,
+   "src": "A13.2",
+   "row": "cash and cash equivalents and short-term investments",
+   "col": "December 31, 2023",
+   "quote": "Our cash and cash equivalents and short-term investments totaled $1,100.4 million and $1,029.7 million at June 30, 2024 and December 31, 2023, respectively."
+  },
+  {
+   "m": "st_investments",
+   "period": "current",
+   "raw": "390.1",
+   "factor": 1,
+   "src": "A13.3",
+   "row": "short-term investments",
+   "col": "June 30, 2024",
+   "quote": "We also had short-term investments of $390.1 million as of June 30, 2024."
+  }
+ ]
+}

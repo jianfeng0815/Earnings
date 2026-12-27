@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "210,041",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash and deposits",
+   "col": "FY2024",
+   "quote": "    Cash and deposits                                                199,579                    210,041",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "cash_deposits",
+   "period": "prior",
+   "raw": "199,579",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash and deposits",
+   "col": "FY2023",
+   "quote": "    Cash and deposits                                                199,579                    210,041",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "97,955",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-current liabilities",
+   "col": "FY2024",
+   "quote": "      Total non-current liabilities                                          112,552                     97,955",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "fixed_liab",
+   "period": "prior",
+   "raw": "112,552",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-current liabilities",
+   "col": "FY2023",
+   "quote": "      Total non-current liabilities                                          112,552                     97,955",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "211,135",
+   "factor": 1,
+   "src": "A2",
+   "row": "FY2024",
+   "col": "Cash and cash equivalents at the end of the year",
+   "quote": " FY2024                      53,231                 (38,331)                  (5,195)                211,135",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "201,780",
+   "factor": 1,
+   "src": "A2",
+   "row": "FY2023",
+   "col": "Cash and cash equivalents at the end of the year",
+   "quote": " FY2023                      20,822                 (40,290)                53,491               201,780",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "506,344,400",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "(1) Number of shares issued at end of year (including treasury stock)",
+   "col": "FY2024:",
+   "quote": "    FY2024: 506,344,400                   FY2023: 506,191,200",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 3
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "506,191,200",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "(1) Number of shares issued at end of year (including treasury stock)",
+   "col": "FY2023:",
+   "quote": "    FY2024: 506,344,400                   FY2023: 506,191,200",
+   "file": "2024Q3_earnings_CyberAgent_Financial_Results.txt",
+   "page": 3
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "facts": [
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "106200",
+   "factor": 0.001,
+   "src": "A19",
+   "row": "Net profit",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Net profit\n1\n06\n200\n1\n11\n795"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "180091",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Sales revenue",
+   "col": "restated data",
+   "quote": "Sales revenue\n226\n305\n(46\n214\n)\n180\n091"
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "178069",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Sales of products",
+   "col": "restated data",
+   "quote": "Sales of prod\nucts\n179\n832\n(1\n763)\n178\n069"
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "2022",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Sales of goods for resale and materials",
+   "col": "restated data",
+   "quote": "Sales of good\ns for resal\ne and m\naterials\n45\n104\n(43\n08\n2)\n2\n022"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "13989",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Cost of products, goods for resale and materials sold",
+   "col": "restated data",
+   "quote": "Cost of produc\nts, goods fo\nr resale a\nnd materials sold\n46 463\n(32\n474)\n13\n989"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "166102",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Gross profit on sales",
+   "col": "restated data",
+   "quote": "Gross profit o\nn sales\n179\n842\n(13\n740)\n166\n102"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "22051",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Selling expenses",
+   "col": "restated data",
+   "quote": "Selling\nexpens\nes\n31\n670\n(9\n61\n9)\n22\n051"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "49930",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Administrative expenses",
+   "col": "restated data",
+   "quote": "Administrative expenses\n53\n028\n(3\n09\n8)\n49\n930"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "3133",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Other operating income",
+   "col": "restated data",
+   "quote": "Other ope\nrating income\n1\n937\n1\n196\n3\n133"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "3248",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Other operating expenses",
+   "col": "restated data",
+   "quote": "Other op\nerati\nng exp\nenses\n1\n494\n1\n754\n3\n248"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "94013",
+   "factor": 0.001,
+   "src": "A32",
+   "row": "Operating profit",
+   "col": "restated data",
+   "quote": "Operating profit\n95\n594\n(1\n581\n)\n94\n013"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "39104",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Finance income",
+   "col": "restated data",
+   "quote": "(849)\n39\n104"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "20578",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Finance costs",
+   "col": "restated data",
+   "quote": "Finance costs\n22\n236\n(1\n658)\n20\n578"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "112539",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Profit before tax",
+   "col": "restated data",
+   "quote": "Profit before ta\nx\n113\n311\n(772\n)\n112\n5\n39"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "1324",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Income tax",
+   "col": "restated data",
+   "quote": "Income t\nax\n27\n308\n(25\n984)\n1\n324"
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "111215",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Net profit on continuing operations",
+   "col": "restated data",
+   "quote": "Net profit\non\ncontinuing\nopera\ntions\n86\n003\n25\n212\n111\n215"
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "580",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Net profit on discontinued operations",
+   "col": "restated data",
+   "quote": "Net p\nrofit on\ndiscont\ninued\noperat\nions\n-\n5\n80\n580"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "111795",
+   "factor": 0.001,
+   "src": "A33",
+   "row": "Net profit",
+   "col": "restated data",
+   "quote": "Net profit\n86\n003\n25\n792\n1\n11\n795"
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A19",
+   "row": "Equity as at 31.03.2025",
+   "col": "Share capital",
+   "quote": "Equity\nas at 31.\n03.2025\n99\n911\n2\n069\n0\n34\n116\n700\n-\n57\n748\n(2\n444)\n439\n018\n111\n795\n2\n891\n762"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "3118315",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "TOTAL ASSETS",
+   "col": "restated data",
+   "quote": "TOTAL ASSETS\n3\n119\n131\n(\n816)\n3\n118\n31\n5"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "2891762",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "EQUITY",
+   "col": "restated data",
+   "quote": "EQUITY\n2\n892\n578\n(816\n)\n2\n891\n762"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "22348",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "NON-CURRENT LIABILITIES",
+   "col": "restated data",
+   "quote": "NON\n-\nCURRENT LIABILITIES\n22\n348\n-\n22\n348"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "204205",
+   "factor": 0.001,
+   "src": "A36",
+   "row": "CURRENT LIABILITIES",
+   "col": "restated data",
+   "quote": "CURRENT LIABILITIES\n204\n205\n-\n204\n2\n05"
+  }
+ ]
+}

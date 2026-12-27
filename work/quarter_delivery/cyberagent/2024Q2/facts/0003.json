@@ -1,0 +1,384 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "190,379",
+   "factor": 1,
+   "src": "C10",
+   "row": "Net Sales",
+   "col": "FY2024 Q3",
+   "quote": "Net Sales                               190,379           171,738            10.9%           215,129            -11.5%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "171,738",
+   "factor": 1,
+   "src": "C10",
+   "row": "Net Sales",
+   "col": "FY2023 Q3",
+   "quote": "Net Sales                               190,379           171,738            10.9%           215,129            -11.5%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "49,032",
+   "factor": 1,
+   "src": "C10",
+   "row": "Gross profit",
+   "col": "FY2024 Q3",
+   "quote": "Gross profit            49,032            41,264            18.8%            65,559            -25.2%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "41,264",
+   "factor": 1,
+   "src": "C10",
+   "row": "Gross profit",
+   "col": "FY2023 Q3",
+   "quote": "Gross profit            49,032            41,264            18.8%            65,559            -25.2%"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "40,455",
+   "factor": 1,
+   "src": "C10",
+   "row": "SG&A expenses",
+   "col": "FY2024 Q3",
+   "quote": "SG&A expenses            40,455            39,828             1.6%            44,488             -9.1%"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "39,828",
+   "factor": 1,
+   "src": "C10",
+   "row": "SG&A expenses",
+   "col": "FY2023 Q3",
+   "quote": "SG&A expenses            40,455            39,828             1.6%            44,488             -9.1%"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "8,577",
+   "factor": 1,
+   "src": "C10",
+   "row": "Operating income",
+   "col": "FY2024 Q3",
+   "quote": "Operating income                           8,577             1,435           497.5%            21,070            -59.3%"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "1,435",
+   "factor": 1,
+   "src": "C10",
+   "row": "Operating income",
+   "col": "FY2023 Q3",
+   "quote": "Operating income                           8,577             1,435           497.5%            21,070            -59.3%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "9,169",
+   "factor": 1,
+   "src": "C10",
+   "row": "Ordinary income",
+   "col": "FY2024 Q3",
+   "quote": "Ordinary income                            9,169             1,568           484.5%            21,310            -57.0%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "1,568",
+   "factor": 1,
+   "src": "C10",
+   "row": "Ordinary income",
+   "col": "FY2023 Q3",
+   "quote": "Ordinary income                            9,169             1,568           484.5%            21,310            -57.0%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "current",
+   "raw": "8",
+   "factor": 1,
+   "src": "C10",
+   "row": "Extraordinary income",
+   "col": "FY2024 Q3",
+   "quote": "Extraordinary income               8              65            -87.2%             133            -93.7%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "prior",
+   "raw": "65",
+   "factor": 1,
+   "src": "C10",
+   "row": "Extraordinary income",
+   "col": "FY2023 Q3",
+   "quote": "Extraordinary income               8              65            -87.2%             133            -93.7%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "current",
+   "raw": "155",
+   "factor": 1,
+   "src": "C10",
+   "row": "Extraordinary loss",
+   "col": "FY2024 Q3",
+   "quote": "Extraordinary loss             155             238            -35.0%             1,903            -91.8%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "prior",
+   "raw": "238",
+   "factor": 1,
+   "src": "C10",
+   "row": "Extraordinary loss",
+   "col": "FY2023 Q3",
+   "quote": "Extraordinary loss             155             238            -35.0%             1,903            -91.8%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "9,022",
+   "factor": 1,
+   "src": "C10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2024 Q3",
+   "quote": "9,022             1,395           546.5%            19,539            -53.8%"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "1,395",
+   "factor": 1,
+   "src": "C10",
+   "row": "Income before income taxes and non-controlling interests",
+   "col": "FY2023 Q3",
+   "quote": "9,022             1,395           546.5%            19,539            -53.8%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "5,959",
+   "factor": 1,
+   "src": "C10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2024 Q3",
+   "quote": "5,959             703           747.0%            10,338            -42.4%"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "703",
+   "factor": 1,
+   "src": "C10",
+   "row": "Net income attributable to owners of the parent *",
+   "col": "FY2023 Q3",
+   "quote": "5,959             703           747.0%            10,338            -42.4%"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "360,018",
+   "factor": 1,
+   "src": "C11",
+   "row": "Current assets",
+   "col": "End of Jun. 2024",
+   "quote": "Current assets                             360,018           343,857             4.7%           368,366             -2.3%"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "343,857",
+   "factor": 1,
+   "src": "C11",
+   "row": "Current assets",
+   "col": "End of Jun. 2023",
+   "quote": "Current assets                             360,018           343,857             4.7%           368,366             -2.3%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "206,055",
+   "factor": 1,
+   "src": "C11",
+   "row": "（Cash deposits）",
+   "col": "End of Jun. 2024",
+   "quote": "（Cash deposits）                           206,055           203,842             1.1%           204,506             0.8%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "prior",
+   "raw": "203,842",
+   "factor": 1,
+   "src": "C11",
+   "row": "（Cash deposits）",
+   "col": "End of Jun. 2023",
+   "quote": "（Cash deposits）                           206,055           203,842             1.1%           204,506             0.8%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "136,685",
+   "factor": 1,
+   "src": "C11",
+   "row": "Fixed assets",
+   "col": "End of Jun. 2024",
+   "quote": "Fixed assets                               136,685           120,723            13.2%           131,353             4.1%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "prior",
+   "raw": "120,723",
+   "factor": 1,
+   "src": "C11",
+   "row": "Fixed assets",
+   "col": "End of Jun. 2023",
+   "quote": "Fixed assets                               136,685           120,723            13.2%           131,353             4.1%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "496,756",
+   "factor": 1,
+   "src": "C11",
+   "row": "Total assets",
+   "col": "End of Jun. 2024",
+   "quote": "Total assets                               496,756           464,650             6.9%           499,775             -0.6%"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "464,650",
+   "factor": 1,
+   "src": "C11",
+   "row": "Total assets",
+   "col": "End of Jun. 2023",
+   "quote": "Total assets                               496,756           464,650             6.9%           499,775             -0.6%"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "156,265",
+   "factor": 1,
+   "src": "C11",
+   "row": "Current liabilities",
+   "col": "End of Jun. 2024",
+   "quote": "Current liabilities                           156,265           122,818            27.2%           164,312             -4.9%"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "122,818",
+   "factor": 1,
+   "src": "C11",
+   "row": "Current liabilities",
+   "col": "End of Jun. 2023",
+   "quote": "Current liabilities                           156,265           122,818            27.2%           164,312             -4.9%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "95,441",
+   "factor": 1,
+   "src": "C11",
+   "row": "Fixed liabilities",
+   "col": "End of Jun. 2024",
+   "quote": "Fixed liabilities                              95,441           112,531            -15.2%            96,021             -0.6%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "prior",
+   "raw": "112,531",
+   "factor": 1,
+   "src": "C11",
+   "row": "Fixed liabilities",
+   "col": "End of Jun. 2023",
+   "quote": "Fixed liabilities                              95,441           112,531            -15.2%            96,021             -0.6%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "145,398",
+   "factor": 1,
+   "src": "C11",
+   "row": "Shareholders' equity",
+   "col": "End of Jun. 2024",
+   "quote": "Shareholders' equity                      145,398           135,012             7.7%           139,439             4.3%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "prior",
+   "raw": "135,012",
+   "factor": 1,
+   "src": "C11",
+   "row": "Shareholders' equity",
+   "col": "End of Jun. 2023",
+   "quote": "Shareholders' equity                      145,398           135,012             7.7%           139,439             4.3%"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "245,049",
+   "factor": 1,
+   "src": "C11",
+   "row": "Net Assets",
+   "col": "End of Jun. 2024",
+   "quote": "Net Assets                                245,049           229,301             6.9%           239,441             2.3%"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "229,301",
+   "factor": 1,
+   "src": "C11",
+   "row": "Net Assets",
+   "col": "End of Jun. 2023",
+   "quote": "Net Assets                                245,049           229,301             6.9%           239,441             2.3%"
+  },
+  {
+   "m": "seg_ad_rev",
+   "period": "current",
+   "raw": "112.1",
+   "factor": 1000,
+   "src": "C17",
+   "row": "[Quarterly Sales]",
+   "col": "3Q",
+   "quote": "Q3112.1"
+  },
+  {
+   "m": "seg_ad_rev",
+   "period": "prior",
+   "raw": "105.4",
+   "factor": 1000,
+   "src": "C17",
+   "row": "[Quarterly Sales]",
+   "col": "3Q",
+   "quote": "105.4           ＋6.4%"
+  },
+  {
+   "m": "seg_ad_op",
+   "period": "current",
+   "raw": "5.9",
+   "factor": 1000,
+   "src": "C18",
+   "row": "[Quarterly OP]",
+   "col": "3Q",
+   "quote": "Q35.9"
+  },
+  {
+   "m": "seg_game_rev",
+   "period": "current",
+   "raw": "38.8",
+   "factor": 1000,
+   "src": "C21",
+   "row": "[Quarterly Sales]",
+   "col": "3Q",
+   "quote": "Q3 38.8"
+  }
+ ]
+}

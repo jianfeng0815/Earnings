@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "sep_rev",
+   "period": "current",
+   "raw": "109,173,221",
+   "factor": 0.001,
+   "src": "A128",
+   "row": "영업수익",
+   "col": "공시금액",
+   "quote": "           영업수익                                            109,173,221",
+   "file": "2026Q1_earnings_WeMade_DART_분기보고서_2026.03.txt",
+   "page": 128
+  },
+  {
+   "m": "sep_rev",
+   "period": "prior",
+   "raw": "200,856,600",
+   "factor": 0.001,
+   "src": "A129",
+   "row": "영업수익",
+   "col": "공시금액",
+   "quote": "           영업수익                                            200,856,600",
+   "file": "2026Q1_earnings_WeMade_DART_분기보고서_2026.03.txt",
+   "page": 129
+  },
+  {
+   "m": "sep_div_rev",
+   "period": "current",
+   "raw": "55,000,000",
+   "factor": 0.001,
+   "src": "A129",
+   "row": "배당수익(매출액)",
+   "col": "공시금액",
+   "quote": "                          배당수익(매출액)                 55,000,000",
+   "file": "2026Q1_earnings_WeMade_DART_분기보고서_2026.03.txt",
+   "page": 129
+  },
+  {
+   "m": "sep_div_rev",
+   "period": "prior",
+   "raw": "120,000,000",
+   "factor": 0.001,
+   "src": "A129",
+   "row": "배당수익(매출액)",
+   "col": "공시금액",
+   "quote": "                          배당수익(매출액)                120,000,000",
+   "file": "2026Q1_earnings_WeMade_DART_분기보고서_2026.03.txt",
+   "page": 129
+  }
+ ]
+}

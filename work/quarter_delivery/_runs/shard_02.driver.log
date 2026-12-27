@@ -1,2 +1,24 @@
 SHARD shard_02 units 21 workers 3 inner 3
 SHARD_ROUND shard_02 1 todo 21
+DONE bandai 2023Q1 pass False errors 3 rc 0 s 563.0
+DONE bandai 2025Q2 pass False errors 4 rc 0 s 603.0
+DONE bilibili 2024Q2 pass False errors 5 rc 0 s 654.7
+DONE bilibili 2023Q1 pass False errors 31 rc 0 s 871.1
+DONE century 2024Q2 pass True errors 0 rc 0 s 1014.8
+DONE bandai 2024Q1 pass False errors 1 rc 0 s 2288.2
+DONE century 2024Q4 pass False errors 1 rc 0 s 1136.3
+DONE dena 2024Q4 pass False errors 3 rc 0 s 487.4
+DONE gbits 2023Q1 pass False errors 9 rc 0 s 603.9
+DONE cyberagent 2025Q3 pass None errors None rc 2 s 930.5
+DONE gbits 2025Q2 pass False errors 2 rc 0 s 905.3
+DONE mixi 2024Q2 pass True errors 0 rc 0 s 570.0
+DONE gungho 2025Q2 pass True errors 0 rc 0 s 833.0
+DONE nexon 2024Q2 pass True errors 0 rc 0 s 473.9
+DONE mixi 2025Q1 pass True errors 0 rc 0 s 723.2
+DONE perfect 2024Q1 pass True errors 0 rc 0 s 180.2
+DONE pearlabyss 2025Q3 pass False errors 3 rc 0 s 777.2
+DONE square 2025Q3 pass False errors 2 rc 0 s 749.7
+DONE shenzhou 2024Q2 pass True errors 0 rc 0 s 919.3
+DONE square 2025Q4 pass True errors 0 rc 0 s 601.9
+DONE square 2026Q1 pass True errors 0 rc 0 s 1081.5
+SHARD_SUMMARY shard_02 {'pass': 20, 'fail': 1}

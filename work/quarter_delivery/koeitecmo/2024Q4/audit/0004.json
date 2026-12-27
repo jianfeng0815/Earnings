@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：FY2024 Q4计划发行超五款，major title为《Dynasty Warriors: ORIGINS》。",
+   "ok": true,
+   "reason": "D.4两条相邻引文合成完整句，逐字支持 fiscal year 2024/fourth quarter、over five titles、plan to release、产品名和 major title；无额外答者或因果断言。"
+  },
+  {
+   "text": "战略指引：《Dynasty Warriors: ORIGINS》目标本财年实现100万份销量。",
+   "ok": false,
+   "reason": "D.4引文只说 major title 不含销量目标；[D.5]引文不属本批可核验原文，且本批D.3可见表述是 over one million copies within the fiscal year，与要点数字/范围和引文整句覆盖不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.4",
+   "fact": "《ROMANCE OF THE THREE KINGDOMS 8 REMAKE》Oct.2024全球上线，销量200 K Copies。",
+   "quote": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE\n                                                                                                                  200 K Copies      Oct.2024          Global          KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《FAIRY TAIL 2》Dec.2024全球上线，销量120 K Copies。",
+   "quote": "FAIRY TAIL 2\n                                                                                                                  120 K Copies     Dec.2024          Global          KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Dynasty Warriors ORIGINS》于January 17, 2025发售，并带 Digital Deluxe early access。",
+   "quote": "“Dynasty Warriors ORIGINS”\n         Released on January 17, 2025, with Digital Deluxe early access"
+  },
+  {
+   "code": "D.4",
+   "fact": "《NINJA GAIDEN 2 Black》Jan.2025全球上线。",
+   "quote": "NINJA GAIDEN 2 Black                                                                         -           Jan.2025       Global          KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Venus Vacation PRISM - DEAD OR ALIVE Xtreme -》Early 2025定档Japan/Asia。",
+   "quote": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -                                  -\n                                                                                                                                             Early 2025       Japan/Asia         KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Atelier Yumia: The Alchemist of Memories & the Envisioned Land》Mar.2025全球上线。",
+   "quote": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land                 -\n                                                                                                                     Mar.2025          Global          KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Winning Post 10 2025》Mar.2025日本上线。",
+   "quote": "Winning Post 10 2025                                                                          -\n                                                                                                                     Mar.2025        Japan          KOEI TECMO GAMES             KOEI TECMO GAMES"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Unchrted Waters Densetsu (IP License)》Jan.2025亚洲上线，平台iOS/Android。",
+   "quote": "Unchrted Waters Densetsu (IP License)                                                  -\n                                                                                                                   Jan.2025           Asia            TERAFUN GAMES             CayenneTechnologyEntertainment                                        iOS/Android"
+  },
+  {
+   "code": "D.4",
+   "fact": "《Three Kingdoms HEROES》Jan.2025全球上线，平台Apple Arcade。",
+   "quote": "Three Kingdoms HEROES                                                                     -\n                                                                                                                                                  Jan.2025        Global          KOEI TECMO GAMES             KOEI TECMO GAMES\n                                       Apple Arcade"
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：《Dynasty Warriors: ORIGINS》目标本财年实现100万份销量。",
+   "reason": "当前表述的销量目标未被本批 basis 逐字支持，D.5引文不可核验且数字/计划状态与可见原文不一致，不应按此要点进表。"
+  }
+ ]
+}

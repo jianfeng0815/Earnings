@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "617,760",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "As of September 30, 2024",
+   "quote": "617,760",
+   "file": "2024Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 12
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "449,807",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total equity",
+   "col": "As of September 30, 2024",
+   "quote": "449,807",
+   "file": "2024Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 12
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "402,452",
+   "factor": 1,
+   "src": "A15",
+   "row": "Balance at September 30, 2023",
+   "col": "Total equity",
+   "quote": "¥402,452",
+   "file": "2024Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 15
+  }
+ ]
+}

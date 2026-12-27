@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Ragnarok: The New World》2026年1月15日台港澳上线；《Ragnarok Origin Classic》2026年3月26日韩国、台港澳、东南亚上线",
+   "ok": false,
+   "reason": "引文是A5连续片段，但只从titles, such as...开始，省略前半句In addition...rolling out global services of new titles，不覆盖整句；产品名、日期、地区与launch状态本身可对应。"
+  },
+  {
+   "text": "产品数据：《Puzzle & Dragons》持续举办每季原创、周年及与其他公司著名角色联动，维护和增加MAU、强化品牌，销售保持强劲",
+   "ok": true,
+   "reason": "引文是A5连续摘录且覆盖两句整句；产品名、活动类型、MAU/品牌动作和Sales remained strong均逐字支持，未加具体MAU数值或错误因果强度。"
+  },
+  {
+   "text": "分析：《Puzzle & Dragons》与《Ragnarok Online》(in Japan)销售强劲由活动/campaign支撑，显示存量运营驱动",
+   "ok": false,
+   "reason": "B22原文块未给，无法核验其引文为块内连续整句；且把A5的as和B22的due to the campaign统一概括为活动/campaign支撑并推出显示存量运营驱动，分析因果强度原文未逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A5",
+   "fact": "《Puzzle & Dragons》于2026年2月20日迎来14周年上线纪念（14th launch anniversary）",
+   "quote": "“Puzzle & Dragons” celebrated its 14th launch anniversary on February 20, 2026, and we have continued working\nto maintain and increase MAU (Monthly Active User: the number of users who log into the game at least once a month)\nand strengthen the game’s brand in order to maximize its existing value."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：《Puzzle & Dragons》与《Ragnarok Online》(in Japan)销售强劲由活动/campaign支撑，显示存量运营驱动",
+   "reason": "分析性概括而非本季具名产品事实；B22引文无可核验原文块，显示存量运营驱动及统一的活动/campaign支撑因果未逐字支持。"
+  }
+ ]
+}

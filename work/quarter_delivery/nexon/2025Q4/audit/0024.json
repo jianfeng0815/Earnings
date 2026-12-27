@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ARC Raiders 10月30日上线；THE FINALS 11月18日在中国推出Open Beta，现已服务。",
+   "ok": false,
+   "reason": "C8 的 October 30 依据只截到 Since its October 30 launch, the game sustained，未覆盖整句；完整句后半是 Steam Top Sellers/PlayStation/Xbox 排名，属第三方榜单。THE FINALS 部分虽吻合，但整条引文不合格。"
+  },
+  {
+   "text": "产品数据：ARC Raiders至今售出1400万单位，1月峰值同时在线960,000，约600万周活跃用户至今。",
+   "ok": false,
+   "reason": "数字和日期基本吻合，但第二条 basis 从 including 开始，未覆盖完整句 Showed exceptional retention and strong player metrics...，按引文覆盖整句要求判 false。"
+  },
+  {
+   "text": "产品数据：Dungeon&Fighter (PC) 韩国年收入增108%，第20年创收入新高；Q4经new raid content增56%。",
+   "ok": true,
+   "reason": "C5 的 Dungeon&Fighter (PC)/Korea 下两条完整 bullet 连续支持 108% Y/Y、20th year record-high、56% Y/Y through new raid content；范围、数字和因果强度一致。"
+  },
+  {
+   "text": "战略指引：MapleStory franchise Q1收入预计同比约30%，含MapleStory: Idle RPG强力贡献。",
+   "ok": false,
+   "reason": "本批 C6 只支持 MapleStory Franchise Q1 approx 30% Y/Y growth；不支持 including a strong contribution from MapleStory: Idle RPG 的包含/强力因果，C6 对 Idle RPG 仅写 Expect solid contribution to continue in Q1；B7 不在本批。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C5",
+   "fact": "Dungeon&Fighter (PC) 中国 Q4 和全年收入同比双位数增长，并全年保持玩家参与。",
+   "quote": "• China\n          • Q4 and full-year revenue both grew double-digit Y/Y, delivering\n          solid recovery and maintaining player engagement throughout\n        the year"
+  },
+  {
+   "code": "C5",
+   "fact": "Dungeon&Fighter (PC) Q1 预计由包含 packaged items 销售的 New Year update 带动同比增长。",
+   "quote": "•  In Q1, anticipate Y/Y growth driven by the New Year update which\n  includes sales of packaged items"
+  },
+  {
+   "code": "C6",
+   "fact": "Korea MapleStory Q4 收入同比增14%，随冬季更新实现 PC Cafes 45%份额。",
+   "quote": "Korea MapleStory\n• Q4 revenue grew 14% Y/Y with the winter update; achieved a record-breaking\n  45% share in PC Cafes"
+  },
+  {
+   "code": "C6",
+   "fact": "Korea MapleStory Q1 预计由 Q4 延续的冬季更新支持玩家参与保持稳健。",
+   "quote": "•  In Q1, expect player engagement to remain solid supported by the winter update\n  continued from Q4"
+  },
+  {
+   "code": "C6",
+   "fact": "Global MapleStory Q4 收入同比增24%，西方市场由 major winter update 驱动创季度收入新高。",
+   "quote": "Global MapleStory\n• Q4 revenue grew 24% Y/Y\n•  Achieved record-high quarterly revenue in the West driven by a\n  major winter update"
+  },
+  {
+   "code": "C6",
+   "fact": "MapleStory Worlds Q4 收入同比约翻倍，全年收入因 regional expansion 增至三倍以上。",
+   "quote": "MapleStory Worlds1\n• Revenue roughly doubled Y/Y in Q4\n•  Full year revenue more than tripled Y/Y driven by regional expansion"
+  },
+  {
+   "code": "C6",
+   "fact": "MapleStory: Idle RPG 完成 exceptional launch 并在全球市场获得良好接受。",
+   "quote": "•  Delivered an exceptional launch and was well received in global markets"
+  },
+  {
+   "code": "C8",
+   "fact": "THE FINALS 12月引入 Season 9 update 推动收入同比增长。",
+   "quote": "THE FINALS\n• Revenue grew Y/Y driven by the Season 9 update\n  introduced in December"
+  },
+  {
+   "code": "C12",
+   "fact": "MABINOGI MOBILE 12月下旬发布 Sanrio collaboration，并带来贡献。",
+   "quote": "•  Mabinogi: MABINOGI MOBILE made a good contribution from the Sanrio collaboration released\n   in late December"
+  },
+  {
+   "code": "C13",
+   "fact": "Dungeon&Fighter (PC) 中国 Q4 收入同比双位数增长、保持玩家参与；Y/Y paying users 和 ARPPU 上升、MAU 下降；Q/Q MAUs、paying users 和 ARPPU 因季节性下降。",
+   "quote": "•  Dungeon&Fighter (PC):\n      ‐  Up double digit Y/Y, maintaining player engagement throughout Q4\n      ‐  Y/Y paying users and ARPPU increased while MAU decreased\n      ‐  Q/Q MAUs, paying users, and ARPPU decreased due to seasonality"
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：MapleStory franchise Q1收入预计同比约30%，含MapleStory: Idle RPG强力贡献。",
+   "reason": "franchise 收入/战略指引的纯财务复述，且本批 C6 不支持包含 MapleStory: Idle RPG 强力贡献的因果；B7 不可核验，不应进表。"
+  }
+ ]
+}

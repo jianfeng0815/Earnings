@@ -1,0 +1,28 @@
+UNIT igg 2024Q2 files 4 blocks 130 chars 203272 batches 7
+READ igg 2024Q2 (2, 0, 0)
+READ igg 2024Q2 (3, 3, 3)
+READ igg 2024Q2 (1, 19, 19)
+READ igg 2024Q2 (0, 24, 24)
+READ igg 2024Q2 (4, 13, 7)
+READ igg 2024Q2 (6, 11, 11)
+READ igg 2024Q2 (5, 16, 16)
+ASSEMBLE igg 2024Q2 candidates 79 items 8
+AUDIT igg 2024Q2 (2, 0, 0)
+AUDIT igg 2024Q2 (3, 0, 1)
+AUDIT igg 2024Q2 (1, 1, 6)
+AUDIT igg 2024Q2 (0, 2, 11)
+AUDIT igg 2024Q2 (4, 1, 5)
+AUDIT igg 2024Q2 (6, 1, 4)
+AUDIT igg 2024Q2 (5, 3, 9)
+VERIFY igg 2024Q2 pass False errors 9 stats {'blocks': 130, 'batches': 7, 'source_chars': 205135, 'input_tokens': 155396, 'output_tokens': 341413, 'calls': 15, 'candidates': 79, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 32, 'audit_missing_rejected_by_content_rules': 9, 'read_batches_without_candidates': 9}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 要点#2: 字数 81 > 80
+  ERR 要点#7: no game-business anchor
+
+=== STDERR ===

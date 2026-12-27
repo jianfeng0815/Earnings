@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "41,658",
+   "factor": 1,
+   "src": "B5",
+   "row": "Net Sales",
+   "col": "FY24 Q4 (Jan 2024 - Mar 2024)",
+   "quote": "Net Sales               42,065              41,658             (1.0%)"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "42,065",
+   "factor": 1,
+   "src": "B5",
+   "row": "Net Sales",
+   "col": "FY23 Q4 (Jan 2023 - Mar 2023)",
+   "quote": "Net Sales               42,065              41,658             (1.0%)"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "9,817",
+   "factor": 1,
+   "src": "B5",
+   "row": "EBITDA",
+   "col": "FY24 Q4 (Jan 2024 - Mar 2024)",
+   "quote": "EBITDA                 7,006               9,817           +40.1%"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "7,006",
+   "factor": 1,
+   "src": "B5",
+   "row": "EBITDA",
+   "col": "FY23 Q4 (Jan 2023 - Mar 2023)",
+   "quote": "EBITDA                 7,006               9,817           +40.1%"
+  },
+  {
+   "m": "op_inc",
+   "period": "current",
+   "raw": "8,701",
+   "factor": 1,
+   "src": "B5",
+   "row": "Operating Income",
+   "col": "FY24 Q4 (Jan 2024 - Mar 2024)",
+   "quote": "Operating Income         5,747               8,701           +51.4%"
+  },
+  {
+   "m": "op_inc",
+   "period": "prior",
+   "raw": "5,747",
+   "factor": 1,
+   "src": "B5",
+   "row": "Operating Income",
+   "col": "FY23 Q4 (Jan 2023 - Mar 2023)",
+   "quote": "Operating Income         5,747               8,701           +51.4%"
+  },
+  {
+   "m": "ord_inc",
+   "period": "current",
+   "raw": "7,492",
+   "factor": 1,
+   "src": "B5",
+   "row": "Ordinary Income",
+   "col": "FY24 Q4 (Jan 2024 - Mar 2024)",
+   "quote": "Ordinary Income          5,376               7,492           +39.3%"
+  },
+  {
+   "m": "ord_inc",
+   "period": "prior",
+   "raw": "5,376",
+   "factor": 1,
+   "src": "B5",
+   "row": "Ordinary Income",
+   "col": "FY23 Q4 (Jan 2023 - Mar 2023)",
+   "quote": "Ordinary Income          5,376               7,492           +39.3%"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "2,414",
+   "factor": 1,
+   "src": "B5",
+   "row": "Profit Attributable to Owners of Parent",
+   "col": "FY24 Q4 (Jan 2024 - Mar 2024)",
+   "quote": "to Owners of             3,140               2,414             (23.1%)"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "3,140",
+   "factor": 1,
+   "src": "B5",
+   "row": "Profit Attributable to Owners of Parent",
+   "col": "FY23 Q4 (Jan 2023 - Mar 2023)",
+   "quote": "to Owners of             3,140               2,414             (23.1%)"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "current",
+   "raw": "9,456",
+   "factor": 1,
+   "src": "B9",
+   "row": "Net Sales",
+   "col": "FY2024 Q4",
+   "quote": "Net Sales   4,047    3,953    4,831    5,672    6,350    6,644    7,270    8,377    7,544    7,505    8,409    9,456"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "prior",
+   "raw": "8,377",
+   "factor": 1,
+   "src": "B9",
+   "row": "Net Sales",
+   "col": "FY2023 Q4",
+   "quote": "Net Sales   4,047    3,953    4,831    5,672    6,350    6,644    7,270    8,377    7,544    7,505    8,409    9,456"
+  },
+  {
+   "m": "seg_sports_ebitda",
+   "period": "current",
+   "raw": "767",
+   "factor": 1,
+   "src": "B9",
+   "row": "EBITDA",
+   "col": "FY2024 Q4",
+   "quote": "EBITDA    (681)    (1,485)   (2,051)    (930)    (653)    (725)     64      213     (277)    (599)     (16)     767"
+  },
+  {
+   "m": "seg_sports_ebitda",
+   "period": "prior",
+   "raw": "213",
+   "factor": 1,
+   "src": "B9",
+   "row": "EBITDA",
+   "col": "FY2023 Q4",
+   "quote": "EBITDA    (681)    (1,485)   (2,051)    (930)    (653)    (725)     64      213     (277)    (599)     (16)     767"
+  },
+  {
+   "m": "seg_life_rev",
+   "period": "current",
+   "raw": "2,736",
+   "factor": 1,
+   "src": "B14",
+   "row": "Net Sales",
+   "col": "FY2024 Q4",
+   "quote": "Net Sales   1,722     1,165     4,027     1,459     1,847     1,660     5,830     2,325     2,421     2,129     6,131     2,736"
+  },
+  {
+   "m": "seg_life_rev",
+   "period": "prior",
+   "raw": "2,325",
+   "factor": 1,
+   "src": "B14",
+   "row": "Net Sales",
+   "col": "FY2023 Q4",
+   "quote": "Net Sales   1,722     1,165     4,027     1,459     1,847     1,660     5,830     2,325     2,421     2,129     6,131     2,736"
+  },
+  {
+   "m": "seg_life_ebitda",
+   "period": "current",
+   "raw": "(747)",
+   "factor": 1,
+   "src": "B14",
+   "row": "EBITDA",
+   "col": "FY2024 Q4",
+   "quote": "EBITDA     159      (110)     503      (623)     (173)      (60)     1,001     (852)     (374)     (308)     747      (747)"
+  },
+  {
+   "m": "seg_life_ebitda",
+   "period": "prior",
+   "raw": "(852)",
+   "factor": 1,
+   "src": "B14",
+   "row": "EBITDA",
+   "col": "FY2023 Q4",
+   "quote": "EBITDA     159      (110)     503      (623)     (173)      (60)     1,001     (852)     (374)     (308)     747      (747)"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "29,088",
+   "factor": 1,
+   "src": "B17",
+   "row": "Net Sales",
+   "col": "FY2024 Q4",
+   "quote": "Net Sales    22,596    18,102    20,643    29,876    22,478    25,129    25,848    30,917    18,847    24,204    26,690    29,088"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "30,917",
+   "factor": 1,
+   "src": "B17",
+   "row": "Net Sales",
+   "col": "FY2023 Q4",
+   "quote": "Net Sales    22,596    18,102    20,643    29,876    22,478    25,129    25,848    30,917    18,847    24,204    26,690    29,088"
+  },
+  {
+   "m": "seg_de_ebitda",
+   "period": "current",
+   "raw": "14,282",
+   "factor": 1,
+   "src": "B17",
+   "row": "EBITDA",
+   "col": "FY2024 Q4",
+   "quote": "EBITDA      10,586    7,293     7,663    13,305    10,750    9,774    11,281    11,696    6,954     6,485    10,797    14,282"
+  },
+  {
+   "m": "seg_de_ebitda",
+   "period": "prior",
+   "raw": "11,696",
+   "factor": 1,
+   "src": "B17",
+   "row": "EBITDA",
+   "col": "FY2023 Q4",
+   "quote": "EBITDA      10,586    7,293     7,663    13,305    10,750    9,774    11,281    11,696    6,954     6,485    10,797    14,282"
+  },
+  {
+   "m": "seg_inv_rev",
+   "period": "current",
+   "raw": "354",
+   "factor": 1,
+   "src": "B20",
+   "row": "Net Sales",
+   "col": "FY2024 Q4",
+   "quote": "Net Sales  313  1,237  81   390   355    790    (28)    354"
+  },
+  {
+   "m": "seg_inv_rev",
+   "period": "prior",
+   "raw": "390",
+   "factor": 1,
+   "src": "B20",
+   "row": "Net Sales",
+   "col": "FY2023 Q4",
+   "quote": "Net Sales  313  1,237  81   390   355    790    (28)    354"
+  },
+  {
+   "m": "seg_inv_ebitda",
+   "period": "current",
+   "raw": "(247)",
+   "factor": 1,
+   "src": "B20",
+   "row": "EBITDA",
+   "col": "FY2024 Q4",
+   "quote": "EBITDA   179   932   (99)  (459)   216    481    (345)   (247)"
+  },
+  {
+   "m": "seg_inv_ebitda",
+   "period": "prior",
+   "raw": "(459)",
+   "factor": 1,
+   "src": "B20",
+   "row": "EBITDA",
+   "col": "FY2023 Q4",
+   "quote": "EBITDA   179   932   (99)  (459)   216    481    (345)   (247)"
+  }
+ ]
+}

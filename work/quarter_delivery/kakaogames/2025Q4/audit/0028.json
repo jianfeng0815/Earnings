@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ArcheAge Chronicles上半年external tests、计划2026年第四季度上线；'크로노 오디세이'拟2027年上线并持续反馈改进",
+   "ok": true,
+   "reason": "B.1 两整句和 A292 整句连续，逐字支持上半年 external tests、Q4 2026 计划、2027 年预定及反馈改进。"
+  },
+  {
+   "text": "新品管线：SMiniz上周开启预注册；Dungeons Arise计划Q2展示，Project OQ和Odin Q计划下半年展示",
+   "ok": true,
+   "reason": "B.1 完整句连续逐字支持 SMiniz 上周预注册及 Q2/下半年展示安排。"
+  },
+  {
+   "text": "产品数据：PUBG: BATTLEGROUNDS联动更新带动PC游戏收入同比增长45%",
+   "ok": true,
+   "reason": "B.1 完整句逐字给出 PC games yoy growth 45% on PUBG: BATTLEGROUNDS's collaboration update；因果强度未超出 on，且非纯总财务复述。"
+  },
+  {
+   "text": "战略指引：Path of Exile 2去年12月第三弹资料片推出新内容和新职业，正式上线前将继续按反馈更新",
+   "ok": true,
+   "reason": "B.1 两整句连续，逐字支持 Last December、third expansion pack update、new content/new class 与正式上线前按反馈更新。"
+  },
+  {
+   "text": "业绩会问答：问新作排期可信度，CEO答Odin Q end of Q2上线计划略调，追加技术开发打磨，其他lineup同步",
+   "ok": true,
+   "reason": "B.2 问答正文和上下文给出 Odin Q 与 CEO 回答；引文为连续整句，支持 slight change、additional development/refining、other lineups aligned。"
+  },
+  {
+   "text": "业绩会问答：问排期可信度，CEO答ArcheAge Chronicles、Chrono Odyssey经测试优化并调整timeline以降低运营风险",
+   "ok": true,
+   "reason": "B.2 问答正文和引文连续完整，逐字支持产品名、测试优化、timeline adjusted 与 minimize operational risk。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "THE CUBE, SAVE US 定档 Steam 平台 Early Access rollout，原文说明在服务运营和 system 相关最终阶段之后推进。",
+   "quote": "THE CUBE, SAVE US is slated for an Early Access rollout on Steam platform following final stages of service operations and system"
+  },
+  {
+   "code": "B.1",
+   "fact": "Chrono Odyssey 发布开发者笔记并向社区说明进度，且面向核心西方用户反复测试，聚焦稳定性与游戏深度。",
+   "quote": "Chrono Odyssey released the developer's note, sharing with the community on the progress of the game and had repeated tests against the core Western user base, focusing on gaining stability and completing the depth of the game."
+  },
+  {
+   "code": "B.1",
+   "fact": "ODIN: VALHALLA RISING 国内服务收入排名因缺少大更新小幅调整，但核心用户流量稳定，并预计随大更新里程碑出现动能。",
+   "quote": "Domestic ODIN: VALHALLA RISING service revenue ranking went through a slight adjustment due to the lack of major updates. Despite the release of competing titles, its core user traffic is stable, and we expect to be able to see momentum in line with the major update milestone."
+  },
+  {
+   "code": "B.1",
+   "fact": "ArcheAge WAR 去年12月开新服并整合全球服务；后续将保障服务器稳定、重构竞争格局并围绕重点内容更新。",
+   "quote": "ArcheAge WAR opened a new server last December, integrating global services as part of aligning the operational framework. Upon this basis, we will ensure operational stability of servers, reconfigure competition landscape, and conduct updates around key content offerings so as to enhance user engagement and to improve traffic quality."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答补充 Odin Q 从本土发行扩展为全球 one build rollout，范围含 Taiwan and Japan，并着眼 MMORPG 大规模 PVP 长期运营。",
+   "quote": "To be a little more specific, if you look at Odin Q, in order for us to actually maximize the scale of initial success of this single title and to make sure that we have the right environment to allow MMORPGs large scale PVP content to work over the longer term, we decided to actually expand on our initial plan and do a global one build rollout, including countries like Taiwan and Japan, and not just limiting to a domestic release."
+  }
+ ],
+ "junk": []
+}

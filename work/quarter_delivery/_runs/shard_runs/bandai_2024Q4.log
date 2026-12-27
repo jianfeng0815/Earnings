@@ -1,0 +1,23 @@
+UNIT bandai 2024Q4 files 3 blocks 65 chars 132536 batches 5
+READ bandai 2024Q4 (1, 0, 0)
+READ bandai 2024Q4 (3, 0, 0)
+READ bandai 2024Q4 (4, 0, 0)
+READ bandai 2024Q4 (0, 7, 7)
+READ bandai 2024Q4 (2, 3, 3)
+FACTS bandai 2024Q4 (1, 0, 0)
+FACTS bandai 2024Q4 (0, 10, 10)
+FACTS bandai 2024Q4 (4, 0, 0)
+FACTS bandai 2024Q4 (3, 0, 0)
+FACTS bandai 2024Q4 (2, 36, 36)
+ASSEMBLE bandai 2024Q4 candidates 10 items 4
+AUDIT bandai 2024Q4 (1, 0, 0)
+AUDIT bandai 2024Q4 (3, 0, 0)
+AUDIT bandai 2024Q4 (4, 0, 0)
+AUDIT bandai 2024Q4 (0, 2, 1)
+AUDIT bandai 2024Q4 (2, 2, 2)
+VERIFY bandai 2024Q4 pass False errors 3 stats {'blocks': 65, 'batches': 5, 'source_chars': 133475, 'input_tokens': 96952, 'output_tokens': 174028, 'calls': 16, 'candidates': 10, 'facts': 46, 'facts_merged': 46, 'items': 4, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 11}
+  ERR 要点#4: 字数 89 > 80
+  ERR 复核发现未进表的重点: 本季全标题重复销售量为22.54 million units，DL ratio to full package为65%。 (C4)
+  ERR 复核发现未进表的重点: FY2025.3 3Q(9mo.)家用电子游戏Group Total新标题168款、销量32,758千份；全年预测226 (B2)
+
+=== STDERR ===

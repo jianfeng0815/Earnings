@@ -1,0 +1,97 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：MapleStory Franchise PC/mobile注册用户超2.5亿、累计流水超50亿美元；MapleStory同比增10%创Q4收入纪录",
+   "ok": false,
+   "reason": "B44引文不在本批原文块，2.5亿注册用户/50亿美元累计流水无法由本批逐字支持；B15的10%增长属于Q4 2024 North America and Europe下MapleStory，要点泛化且basis未覆盖完整项目句。"
+  },
+  {
+   "text": "战略指引：Q1 2025收入预期同比增长，主要由China Dungeon&Fighter Mobile与Korea MapleStory增长驱动",
+   "ok": true,
+   "reason": "B21标题与下一行headline为连续原文，逐字给出Q1 2025、Y/Y Revenue Increase、Primarily Driven by、China Dungeon&Fighter Mobile和Growth in Korea MapleStory；Expect状态与因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12",
+   "fact": "Q4 2024 Korea：FC ONLINE1收入同比增长，但October branding campaign未带来预期销售水平。",
+   "quote": "‐  FC ONLINE1: Revenue increased Y/Y, but October branding campaign did not deliver the expected level of sales."
+  },
+  {
+   "code": "B12",
+   "fact": "Q4 2024 Korea：Wars of Prasia同比下降，原因是与Q4 2023发布后动能仍强的基数比较困难。",
+   "quote": "‐  Wars of Prasia: Down Y/Y due to a challenging comparison with Q4 2023 when the momentum following the\n             launch remained strong."
+  },
+  {
+   "code": "B12",
+   "fact": "Q4 2024 Korea mobile收入同比下降34%、环比下降20%，同比下滑主要来自Wars of Prasia、The Kingdom of the Wind: Yeon、FC ONLINE M3、HIT2。",
+   "quote": "       •  Mobile revenues down 34% Y/Y and 20% Q/Q\n               ‐   Y/Y, revenue decrease primarily in Wars of Prasia, The Kingdom of the Wind: Yeon, FC ONLINE M3, HIT2"
+  },
+  {
+   "code": "B13",
+   "fact": "Q4 2024 China：Dungeon&Fighter Mobile略低于outlook，late November的Level Cap increase后活跃玩家稳定。",
+   "quote": "Q4 2024 China – Highlights\n\nBelow Outlook Primarily Due to Dungeon&Fighter (PC) and Dungeon&Fighter Mobile\n\n•  Dungeon&Fighter Mobile:\n                                                                        Revenue Ranking by Region2      ‐   Slightly below outlook\n      ‐  Active players stabilized following the Level Cap increase in late November"
+  },
+  {
+   "code": "B13",
+   "fact": "Q4 2024 China：Dungeon&Fighter (PC)低于outlook；December的IP collaboration和packaged-item sales未达预期；Y/Y与Q/Q的MAUs、paying users、ARPPU均下降（Q/Q因typical seasonality）。",
+   "quote": "•  Dungeon&Fighter (PC):\n      ‐  Below outlook as an IP collaboration and packaged-item sales in December did not meet our\n      expectations\n      ‐  Y/Y MAUs, paying users, and ARPPU decreased\n      ‐  Q/Q MAUs, paying users, and ARPPU decreased due to typical seasonality"
+  },
+  {
+   "code": "B14",
+   "fact": "Q4 2024 Japan：整体略低于outlook，原因是The First Descendant。",
+   "quote": "Q4 2024 Japan – Highlights\n\n    Slightly Below Outlook Due to The First Descendant"
+  },
+  {
+   "code": "B15",
+   "fact": "Q4 2024 North America and Europe：The First Descendant低于outlook，因lack of content导致流量降幅大于预期。",
+   "quote": "       •  The First Descendant: Below outlook due to a greater-than-expected decline in traffic\n        attributable to lack of content"
+  },
+  {
+   "code": "B15",
+   "fact": "Q4 2024 North America and Europe：THE FINALS在预期范围内，Retention和player engagement保持稳定。",
+   "quote": "       •  THE FINALS: Within the expected range. Retention and player engagement remained\n        stable"
+  },
+  {
+   "code": "B15",
+   "fact": "Q4 2024 North America and Europe：MapleStory玩家对2H发布的两个updates反应热烈。",
+   "quote": "       •  MapleStory:\n                ‐  Players responded enthusiastically to two updates released in 2H"
+  },
+  {
+   "code": "B16",
+   "fact": "Q4 2024 Rest of World：MapleStory同比增长5%。",
+   "quote": "      •  MapleStory: Grew 5% Y/Y"
+  },
+  {
+   "code": "B16",
+   "fact": "Q4 2024 Rest of World：MapleStory M超出outlook且同比增长。",
+   "quote": "      •  MapleStory M: Exceeded outlook and grew Y/Y"
+  },
+  {
+   "code": "B18",
+   "fact": "FY 2024：创纪录收入由Dungeon&Fighter Mobile在中国的Strong launch和The First Descendant的Global launch驱动。",
+   "quote": "FY 2024 Financial Results\nRecord Revenues Driven by Strong Launch of Dungeon&Fighter Mobile in China and Global Launch of The First Descendant"
+  },
+  {
+   "code": "B18",
+   "fact": "FY 2024：Dungeon&Fighter franchise同比增长53%；Dungeon&Fighter Mobile在中国的Strong launch被Dungeon&Fighter (PC)收入下滑抵消。",
+   "quote": "•  Dungeon&Fighter franchise grew 53% Y/Y                             •  Decreased Y/Y. Revenue increase was more                 •  Increased Y/Y primarily due to\n      ‐  Strong launch of Dungeon&Fighter Mobile in China was offset     than offset by HR Costs1 increase                                                   ‐  Increased FX gain; recording a gain of ¥30.9\n     by a revenue decline in Dungeon&Fighter (PC)"
+  },
+  {
+   "code": "B18",
+   "fact": "FY 2024：MapleStory franchise同比下降17%；Global MapleStory、MapleStory M和MapleStory Worlds增长被Korea MapleStory下滑抵消。",
+   "quote": "•  MapleStory franchise declined 17% Y/Y                   new talent for both new and live games, as                                                                                                               on the AGBO investment in 2023, which was\n      ‐  Growth in Global MapleStory, MapleStory M, and MapleStory        well as performance-based bonuses for the                  not repeated in 2024\n      Worlds was offset by a decline in Korea MapleStory"
+  },
+  {
+   "code": "B21",
+   "fact": "Q1 2025 Outlook：三大franchise合计预计同比增长13%至25%，由Dungeon&Fighter Mobile、The First Berserker: Khazan和Korea MapleStory增长驱动。",
+   "quote": " •  Three largest franchises in aggregate are            •  Expect increased HR costs and marketing expenses                  •  Expect a Y/Y decrease\n\n   expected to grow 13% to 25% Y/Y, driven by                                                                               •  In Q1 2024, we recorded a ¥10.7 billion FX gain\n   Dungeon&Fighter Mobile, The First Berserker:\n   Khazan and growth in Korea MapleStory"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：MapleStory Franchise PC/mobile注册用户超2.5亿、累计流水超50亿美元；MapleStory同比增10%创Q4收入纪录",
+   "reason": "B44引文不在本批，生命周期累计注册/流水也不是本季发生或本季将发生的产品事实；且把累计franchise数据与B15北美欧洲地区Q4 MapleStory表现混为一条，范围和引文覆盖均不成立。"
+  }
+ ]
+}

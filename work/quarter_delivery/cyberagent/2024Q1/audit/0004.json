@@ -1,0 +1,49 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Granblue Fantasy: Relink》购买量80%来自海外，用户基础扩大，中国、美国见良好势能。",
+   "ok": false,
+   "reason": "E 引文虽支持 80% overseas 与 user base expanding，但 C22 引文不在本批 E 块，E 引文未含产品名，且“China, U.S.”与 traction 的连接非逐字完整表述。"
+  },
+  {
+   "text": "业绩会问答：关于游戏业务表现，管理层答《Granblue Fantasy: Relink》主机大热、主要标题周年活动贡献，本季佳绩延续。",
+   "ok": false,
+   "reason": "E 为业绩说明演讲，无问答正文/答者；“业绩会问答/管理层答”不符，且“佳绩延续”非逐字表述。"
+  },
+  {
+   "text": "业绩会问答：关于游戏业务销售，管理层答《Umamusume》大热已一年，销售及营业利润表现良好。",
+   "ok": false,
+   "reason": "E 无问答回答正文；“管理层答”不符，且该句为业绩说明中的销售/营业利润表现复述。"
+  },
+  {
+   "text": "分析：《Granblue Fantasy: Relink》主机大热与主要标题周年活动，均贡献本季游戏业务佳绩。",
+   "ok": false,
+   "reason": "原文只明确 anniversary events contributed；将 Relink 大热也说成“均贡献”加强因果，C22 引文也不在本批原文块内可核验。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "E",
+   "fact": "《Umamusume》电影定档 5 月 24 日发布",
+   "quote": "May 24th, we will release the Umamusume movie, but we want to nurture this IP, so that it'll be loved for a very long time."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Granblue Fantasy: Relink》购买量80%来自海外，用户基础扩大，中国、美国见良好势能。",
+   "reason": "C22 引文无法在本批原文块核验，E 引文未覆盖产品名，依据不合格。"
+  },
+  {
+   "text": "业绩会问答：关于游戏业务表现，管理层答《Granblue Fantasy: Relink》主机大热、主要标题周年活动贡献，本季佳绩延续。",
+   "reason": "E 为业绩说明演讲，无问答正文/答者，属于所谓问答，且含概括性“佳绩延续”。"
+  },
+  {
+   "text": "业绩会问答：关于游戏业务销售，管理层答《Umamusume》大热已一年，销售及营业利润表现良好。",
+   "reason": "E 无问答回答正文；“管理层答”不符，且主要是销售/营业利润表现复述。"
+  },
+  {
+   "text": "分析：《Granblue Fantasy: Relink》主机大热与主要标题周年活动，均贡献本季游戏业务佳绩。",
+   "reason": "因果强度被加强：原文只明确 anniversary events contributed，C22 引文也不在本批块内可核验。"
+  }
+ ]
+}

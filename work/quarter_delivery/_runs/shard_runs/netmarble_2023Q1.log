@@ -1,0 +1,8 @@
+UNIT netmarble 2023Q1 files 1 blocks 12 chars 26116 batches 1
+READ netmarble 2023Q1 (0, 28, 25)
+FACTS netmarble 2023Q1 (0, 51, 51)
+ASSEMBLE netmarble 2023Q1 candidates 25 items 6
+AUDIT netmarble 2023Q1 (0, 6, 4)
+VERIFY netmarble 2023Q1 pass True errors 0 stats {'blocks': 12, 'batches': 1, 'source_chars': 26287, 'input_tokens': 19996, 'output_tokens': 114898, 'calls': 4, 'candidates': 25, 'facts': 51, 'facts_merged': 51, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

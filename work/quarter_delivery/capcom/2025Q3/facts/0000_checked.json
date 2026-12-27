@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "57",
+   "factor": 1,
+   "src": "A5",
+   "row": "number of locations",
+   "col": "",
+   "quote": "In total, four stores were opened, bringing the number of locations to 57.",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 5
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "130,735",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash and deposits",
+   "col": "As of September 30, 2025",
+   "quote": "       Cash and deposits                                                   166,783                       130,735",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "62,542",
+   "factor": 1,
+   "src": "A7",
+   "row": "Work-in-progress for game software",
+   "col": "As of September 30, 2025",
+   "quote": "        Work-in-progress for game software                                     49,209                        62,542",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "6,497",
+   "factor": 1,
+   "src": "A7",
+   "row": "Deferred revenue",
+   "col": "As of September 30, 2025",
+   "quote": "        Deferred revenue                                                      20,590                          6,497",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "298,852",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total assets",
+   "col": "As of September 30, 2025",
+   "quote": "     Total assets                                                            312,982                       298,852",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "53,664",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total liabilities",
+   "col": "As of September 30, 2025",
+   "quote": "     Total liabilities                                                           86,678                        53,664",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "245,188",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total net assets",
+   "col": "As of September 30, 2025",
+   "quote": "   Total net assets                                                         226,303                       245,188",
+   "file": "2025Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 8
+  }
+ ]
+}

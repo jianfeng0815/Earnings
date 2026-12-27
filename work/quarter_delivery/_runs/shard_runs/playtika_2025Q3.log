@@ -1,0 +1,30 @@
+UNIT playtika 2025Q3 files 2 blocks 34 chars 218965 batches 7
+READ playtika 2025Q3 (0, 0, 0)
+READ playtika 2025Q3 (2, 0, 0)
+READ playtika 2025Q3 (1, 0, 0)
+READ playtika 2025Q3 (3, 0, 0)
+READ playtika 2025Q3 (5, 0, 0)
+READ playtika 2025Q3 (4, 8, 7)
+READ playtika 2025Q3 (6, 23, 23)
+FACTS playtika 2025Q3 (2, 38, 38)
+FACTS playtika 2025Q3 (1, 36, 36)
+FACTS playtika 2025Q3 (0, 58, 0)
+FACTS playtika 2025Q3 (4, 14, 14)
+FACTS playtika 2025Q3 (6, 0, 0)
+FACTS playtika 2025Q3 (3, 1, 1)
+FACTS playtika 2025Q3 (5, 7, 7)
+ASSEMBLE playtika 2025Q3 candidates 30 items 7
+AUDIT playtika 2025Q3 (0, 0, 0)
+AUDIT playtika 2025Q3 (1, 0, 0)
+AUDIT playtika 2025Q3 (2, 0, 0)
+AUDIT playtika 2025Q3 (3, 0, 0)
+AUDIT playtika 2025Q3 (5, 0, 0)
+AUDIT playtika 2025Q3 (4, 0, 2)
+AUDIT playtika 2025Q3 (6, 7, 6)
+VERIFY playtika 2025Q3 pass False errors 4 stats {'blocks': 34, 'batches': 7, 'source_chars': 219211, 'input_tokens': 178349, 'output_tokens': 280027, 'calls': 22, 'candidates': 30, 'facts': 57, 'facts_merged': 57, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 17}
+  ERR 要点#3: financial restatement
+  ERR 要点#3: no game-business anchor
+  ERR 要点#4: financial restatement
+  ERR 要点#4: no game-business anchor
+
+=== STDERR ===

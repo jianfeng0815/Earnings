@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "1,571,836",
+   "factor": 0.001,
+   "src": "A43.1",
+   "row": "Total",
+   "col": "Balance at December 31, 2024",
+   "quote": "Total | 7,455,753 | 1,571,836"
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "7,455,753",
+   "factor": 0.001,
+   "src": "A43.1",
+   "row": "Total",
+   "col": "Balance at December 31, 2023",
+   "quote": "Total | 7,455,753 | 1,571,836"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "3,264,153",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Total",
+   "col": "December 31, 2024",
+   "quote": "Total | 646 | 3,264,153"
+  },
+  {
+   "m": "lt_debt",
+   "period": "prior",
+   "raw": "646",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Total",
+   "col": "December 31, 2023",
+   "quote": "Total | 646 | 3,264,153"
+  }
+ ]
+}

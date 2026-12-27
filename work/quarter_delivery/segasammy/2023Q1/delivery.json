@@ -1,0 +1,29 @@
+{
+ "slug": "segasammy",
+ "quarter": "2023Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 102,
+  "batches": 8,
+  "source_chars": 256831,
+  "input_tokens": 169334,
+  "output_tokens": 425319,
+  "calls": 25,
+  "candidates": 70,
+  "facts": 9,
+  "facts_merged": 9,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 26,
+  "audit_missing_rejected_by_content_rules": 6,
+  "read_batches_without_candidates": 10
+ },
+ "benchmark": null,
+ "materials": [
+  "2023Q1_earnings_Sega Sammy_Financial_Results.txt",
+  "2023Q1_presentation_Sega Sammy_Presentation.txt",
+  "2023Q1_transcript_Sega Sammy_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

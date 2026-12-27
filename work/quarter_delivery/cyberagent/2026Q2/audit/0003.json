@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：hololive Dreams 7月23日全球同步上线（部分地区除外），商店为 App Store、Google Play、Steam®，首日下载超100万。",
+   "ok": false,
+   "reason": "B33/D 对日期、范围、商店和数字有支持，但引文[D]在 'on the first day' 处截断，未覆盖完整句；严格按引文覆盖要求判 false。"
+  },
+  {
+   "text": "新品管线：Granblue Fantasy: Relink - Endless Ragnarok 7月9日全球同步发行。",
+   "ok": false,
+   "reason": "引文[D]只截到产品名，未覆盖完整句；B34 明示 'Certain regions are excluded'，'全球同步发行' 范围遗漏限定，且'新品管线'与7月9日已发行状态不严谨。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B34",
+   "fact": "Granblue Fantasy: Relink - Endless Ragnarok 发售平台包括 Nintendo Switch 2、PlayStation®5、PlayStation®4 和 Steam®，且部分地区除外。",
+   "quote": "*1 Available on Nintendo Switch   2, PlayStation®5, PlayStation®4, and Steam®. Certain regions are excluded.                                                                                                                         3333*2 \"Granblue Fantasy: Relink”, \"Granblue Fantasy: Relink - Endless Ragnarok\": © Cygames, Inc."
+  },
+  {
+   "code": "D",
+   "fact": "hololive Dreams 为与 COVER 共同开发的标题。",
+   "quote": "On July 23rd, we began providing the title \"hololive Dreams,\" we jointly developed with COVER."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：Granblue Fantasy: Relink - Endless Ragnarok 7月9日全球同步发行。",
+   "reason": "引文[D]截断且未纳入 B34 的 'Certain regions are excluded' 与平台范围，'新品管线'也不符合已发行状态；不应按该表述进表。"
+  }
+ ]
+}

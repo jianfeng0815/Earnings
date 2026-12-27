@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "战略指引：The Witcher 4团队约500人，按生产需求补缺招聘，外包用量低于计划",
+      "ok": true,
+      "reason": "引文为KG回答的连续完整摘录，逐字支持The Witcher 4约500人、按缺口招聘和当前外包低于计划。"
+    },
+    {
+      "text": "业绩会问答：问为何让《The Witcher 3: Wild Hunt - Complete Edition》上Xbox Game Pass；MN答近11年且多数时间售含两扩展完整版",
+      "ok": false,
+      "reason": "引文虽连续，但停在“as you know”处，MN同一回答整句后接新玩家、代际差距和The Witcher 4内容，未覆盖整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.4",
+      "fact": "Q12及IR注释说明，Cyberpunk 2077 的 PS5 Pro update 实际由 Virtuos 开发，发言中提到的 Yigsoft 为误称。",
+      "quote": "Q12: Is the technological update for Cyberpunk 2077 being developed by Virtuos?\n\nMN: I’m assuming this is about the PS5 Pro update – as discussed during the conference – so the\nanswer is no; this is developed by a different partner – actually; the answer is: we’re partly developing\nit in-house, in collaboration with an external partner – specifically, this is Yigsoft from Hungary [IR\ncomment: Yigsoft was mentioned in error; the Cyberpunk 2077 update for PS5 Pro is actually being\ndeveloped by Virtuos]."
+    },
+    {
+      "code": "C.4",
+      "fact": "Q15中MN进一步说明，《The Witcher 3: Wild Hunt - Complete Edition》作为Xbox Game Pass offering更具吸引力，是为弥合代际差距、让新玩家在The Witcher 4发售前熟悉The Witcher冒险。",
+      "quote": "Q15: Why did you decide to make The Witcher 3: Wild Hunt - Complete Edition available on Xbox Game\n Pass? Typically, in such partnerships, you’ve made the base game available, hoping to boost DLC sales.\nCould this be related to the planned new content for existing games?\n\nMN: I like that question; it’s very detailed – but the truth is, the game has been out there for almost\n11 years – 11 years in May this year – and for most of that time we’ve been selling the complete\nversion, with two expansions, as you know – and I think we’ve just come to that moment in the\nlifecycle of the game where this was more attractive from the new players’ perspective – as we’ve\nmentioned, we want to bridge that generational gap; this is a more attractive offering – to allow them\nto familiarize themselves with The Witcher adventures before the upcoming release of The Witcher 4."
+    }
+  ],
+  "junk": []
+}

@@ -1,0 +1,10 @@
+UNIT square 2025Q2 files 3 blocks 29 chars 118979 batches 4
+READ square 2025Q2 (1, 8, 8)
+ASSEMBLE square 2025Q2 重答未改善，保留原稿 [] ['要点#5: non-game / financial / vanity topic: 支付比例', '要点#5: non-game / empty-talk wording: 支付比例']
+AUDIT square 2025Q2 (0, 0, 0)
+AUDIT square 2025Q2 (2, 2, 4)
+AUDIT square 2025Q2 (1, 2, 1)
+AUDIT square 2025Q2 (3, 2, 1)
+VERIFY square 2025Q2 pass True errors 0 stats {'blocks': 29, 'batches': 4, 'source_chars': 119488, 'input_tokens': 87503, 'output_tokens': 269215, 'calls': 14, 'candidates': 23, 'facts': 47, 'facts_merged': 47, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 6}
+
+=== STDERR ===

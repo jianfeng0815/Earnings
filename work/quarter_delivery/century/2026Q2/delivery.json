@@ -1,0 +1,27 @@
+{
+ "slug": "century",
+ "quarter": "2026Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 186,
+  "batches": 13,
+  "source_chars": 427674,
+  "input_tokens": 437986,
+  "output_tokens": 317358,
+  "calls": 40,
+  "candidates": 27,
+  "facts": 31,
+  "facts_merged": 31,
+  "items": 5,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 4,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 32
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q2_earnings_世纪华通_Semi_Annual_Report.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

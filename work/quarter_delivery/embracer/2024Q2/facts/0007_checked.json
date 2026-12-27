@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7,933",
+   "factor": 1,
+   "src": "A51",
+   "row": "Net sales",
+   "col": "Apr-Jun 2024",
+   "quote": "Net sales                                                                                               7,933      10,450         -24%",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 51
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "10,450",
+   "factor": 1,
+   "src": "A51",
+   "row": "Net sales",
+   "col": "Apr-Jun 2023",
+   "quote": "Net sales                                                                                               7,933      10,450         -24%",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 51
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-1,607",
+   "factor": -1,
+   "src": "A50",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Apr-Jun 2024",
+   "quote": "Depreciation, amortization and impairment                                                                                -1,607           -1,781       -21,738",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-1,781",
+   "factor": -1,
+   "src": "A50",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Apr-Jun 2023",
+   "quote": "Depreciation, amortization and impairment                                                                                -1,607           -1,781       -21,738",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-1,440",
+   "factor": 1,
+   "src": "A50",
+   "row": "EBIT",
+   "col": "Apr-Jun 2024",
+   "quote": "EBIT                                                                                                              -1,440         421      -20,519",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "421",
+   "factor": 1,
+   "src": "A50",
+   "row": "EBIT",
+   "col": "Apr-Jun 2023",
+   "quote": "EBIT                                                                                                              -1,440         421      -20,519",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "828",
+   "factor": 1,
+   "src": "A50",
+   "row": "Adjusted EBIT",
+   "col": "Apr-Jun 2024",
+   "quote": "Adjusted EBIT                                                                                               828        1,673       7,063",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "1,673",
+   "factor": 1,
+   "src": "A50",
+   "row": "Adjusted EBIT",
+   "col": "Apr-Jun 2023",
+   "quote": "Adjusted EBIT                                                                                               828        1,673       7,063",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "1,869",
+   "factor": 1,
+   "src": "A50",
+   "row": "Adjusted EBITDA",
+   "col": "Apr-Jun 2024",
+   "quote": "Adjusted EBITDA                                                                                           1,869       2,697        11,377",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "2,697",
+   "factor": 1,
+   "src": "A50",
+   "row": "Adjusted EBITDA",
+   "col": "Apr-Jun 2023",
+   "quote": "Adjusted EBITDA                                                                                           1,869       2,697        11,377",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "-177",
+   "factor": 1,
+   "src": "A53.1",
+   "row": "Cash flow from operating activities, SEK m",
+   "col": "2024/2025 Apr-Jun",
+   "quote": "Cash flow from operating activities, SEK m                                    3,825         4,070         5,383           1,359        2,250         2,477           1,801        7,888              -177",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 53
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,359",
+   "factor": 1,
+   "src": "A53.1",
+   "row": "Cash flow from operating activities, SEK m",
+   "col": "2023/2024 Apr-Jun",
+   "quote": "Cash flow from operating activities, SEK m                                    3,825         4,070         5,383           1,359        2,250         2,477           1,801        7,888              -177",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 53
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "47",
+   "factor": 1,
+   "src": "A51",
+   "row": "Free cash flow after working capital",
+   "col": "Apr-Jun 2024",
+   "quote": "Free cash flow after working capital                                                                    47        -599        1,456",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 51
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-599",
+   "factor": 1,
+   "src": "A51",
+   "row": "Free cash flow after working capital",
+   "col": "Apr-Jun 2023",
+   "quote": "Free cash flow after working capital                                                                    47        -599        1,456",
+   "file": "2024Q2_earnings_Embracer_Interim_Report.txt",
+   "page": 51
+  }
+ ]
+}

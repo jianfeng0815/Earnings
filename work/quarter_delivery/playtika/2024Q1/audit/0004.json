@@ -1,0 +1,81 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Bingo Blitz收入$157.5 million，环比增长4.8%、同比下降1%；其D2C收入同比双位数增长",
+   "ok": true,
+   "reason": "两段连续完整句逐字支持Bingo Blitz收入、环比/同比及D2C同比双位数增长。"
+  },
+  {
+   "text": "产品数据：Solitaire Grand Harvest收入$77.8 million，环比增长2.7%、同比下降8.9%",
+   "ok": true,
+   "reason": "完整连续句逐字支持金额及2.7%环比、8.9%同比。"
+  },
+  {
+   "text": "产品数据：Slotomania收入$135.4 million，环比下降1.1%、同比下降7.6%",
+   "ok": true,
+   "reason": "完整连续句逐字支持金额及1.1%环比、7.6%同比。"
+  },
+  {
+   "text": "战略指引：Slotomania已因竞争格局增加效果营销投入，目标提高安装量和参与度并稳固竞争市场地位",
+   "ok": true,
+   "reason": "两句连续完整句逐字支持竞争格局、已增加投入及aimed at installs/engagement/solidifying position，因果和计划强度一致。"
+  },
+  {
+   "text": "战略指引：报告称Solitaire Grand Harvest和June's Journey的D2C处早期，未来几季预计贡献增量收入",
+   "ok": true,
+   "reason": "完整连续句逐字支持两款游戏D2C处于early innings及coming quarters的expect incremental revenue contribution。"
+  },
+  {
+   "text": "业绩会问答：问为何不加大Slotomania及旧组合投放；答将给工作室更多独立性",
+   "ok": false,
+   "reason": "引文从问题句中段开始并截断Robert Antokol回答，未覆盖整句/完整答语；要点漏掉后续具名Bingo、Slotomania团队与Slotomania投放说明，问答概括不完整。"
+  },
+  {
+   "text": "业绩会问答：问Solitaire、June's Journey的D2C爬坡及占比；答30%目标不变，12-14个月D2C再加两款游戏",
+   "ok": true,
+   "reason": "问题与Robert Antokol回答的关键句为连续完整摘录，26%-27%占比问句、30%目标不变及12-14 months再加两款均有逐字支持，计划状态一致。"
+  },
+  {
+   "text": "分析：Bingo Blitz同比略降因对比历史最高收入季度；去年Q4环比稳定后转强劲环比增长显韧性",
+   "ok": false,
+   "reason": "把原文the comparison is against的说明强化为因的因果结论，且属依据已选数据的分析归纳，非逐字产品事实；因果强度不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.1",
+   "fact": "本季D2C业务在Bingo Blitz、Slotomania、Caesars Casino、House of Fun、World Series of Poker实现环比增长。",
+   "quote": "The strength in D2C was led by existing games on our platforms as we experienced sequential growth in our D2C business across Bingo Blitz, Slotomania, Caesars Casino, House of Fun, and World Series of Poker."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季休闲游戏环比增长由Bingo Blitz、Solitaire Grand Harvest和Animals & Coins带动。",
+   "quote": "The sequential growth in our casual games was led by Bingo Blitz, Solitaire Grand Harvest, and Animals & Coins."
+  },
+  {
+   "code": "B.1",
+   "fact": "本季社交赌场主题游戏环比增长由World Series of Poker、Governor of Poker 3和Caesars Casino带动。",
+   "quote": "The sequential growth in social casino-themed games was led by World Series of Poker, Governor of Poker 3, and Caesars Casino."
+  },
+  {
+   "code": "B.2",
+   "fact": "本季问答称当天正在再建两个团队分别对接Bingo和Slotomania，并以不同方式工作、做更好测试；对Slotomania上季投入不足要改变做法，工作室独立性可帮助增长业务。",
+   "quote": "The change that we're doing today, actually, we're building another two teams that will work, one of them with Bingo and one of them with Slotomania Slotomania. Each of them will work a little bit differently than the others. It will give us, as a company, a better view on the market to do better tests. And by the way, for Slotomania, in the last quarter, we've always been critical why we are not investing enough, if the market is not good enough. And I think we need to do things a little bit differently. And now, with the independency of the studio, I feel it can help us to grow the business because we believe in the game, we believe in the studio, and we have big hopes for the future."
+  },
+  {
+   "code": "B.3",
+   "fact": "本季问答中，Craig Abrahams在谈同比增量支出时称Bingo Blitz表现良好并正在投入。",
+   "quote": "No. I think if you look at the incremental spend year over year, a good portion of that was dedicated towards our newly acquired titles as we're investing there for growth. I think we've called out Slotomania in the past as well as having increased marketing budgets. We're also seeing good results at Bingo Blitz and are investing there."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问为何不加大Slotomania及旧组合投放；答将给工作室更多独立性",
+   "reason": "引文不覆盖完整问答且截断后续具体产品业务说明；该概括偏组织表态，缺少完整答语中的具名产品级变化，不该进表。"
+  },
+  {
+   "text": "分析：Bingo Blitz同比略降因对比历史最高收入季度；去年Q4环比稳定后转强劲环比增长显韧性",
+   "reason": "属基于已选收入数据的分析归纳，并把原文比较基准说明强化为因果判断，不是逐字支持的产品事实。"
+  }
+ ]
+}

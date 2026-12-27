@@ -1,0 +1,24 @@
+UNIT square 2023Q1 files 3 blocks 46 chars 167301 batches 6
+READ square 2023Q1 (1, 0, 0)
+READ square 2023Q1 (0, 7, 7)
+READ square 2023Q1 (3, 2, 2)
+READ square 2023Q1 (2, 6, 6)
+READ square 2023Q1 (5, 3, 3)
+READ square 2023Q1 (4, 7, 7)
+FACTS square 2023Q1 (1, 0, 0)
+FACTS square 2023Q1 (0, 0, 0)
+FACTS square 2023Q1 (2, 0, 0)
+FACTS square 2023Q1 (5, 0, 0)
+FACTS square 2023Q1 (4, 47, 0)
+FACTS square 2023Q1 (3, 55, 0)
+ASSEMBLE square 2023Q1 candidates 25 items 6
+AUDIT square 2023Q1 (1, 0, 0)
+AUDIT square 2023Q1 (0, 1, 1)
+AUDIT square 2023Q1 (3, 2, 0)
+AUDIT square 2023Q1 (2, 2, 2)
+AUDIT square 2023Q1 (5, 1, 1)
+AUDIT square 2023Q1 (4, 0, 2)
+VERIFY square 2023Q1 pass False errors 1 stats {'blocks': 46, 'batches': 6, 'source_chars': 168081, 'input_tokens': 111058, 'output_tokens': 271077, 'calls': 19, 'candidates': 25, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 8}
+  ERR 要点#5: no game-business anchor
+
+=== STDERR ===

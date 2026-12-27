@@ -1,0 +1,15 @@
+UNIT pearlabyss 2024Q2 files 3 blocks 25 chars 58952 batches 2
+READ pearlabyss 2024Q2 (1, 29, 27)
+READ pearlabyss 2024Q2 (0, 30, 29)
+FACTS pearlabyss 2024Q2 (1, 0, 0)
+FACTS pearlabyss 2024Q2 (0, 24, 24)
+ASSEMBLE pearlabyss 2024Q2 candidates 55 items 8
+AUDIT pearlabyss 2024Q2 (0, 1, 19)
+AUDIT pearlabyss 2024Q2 (1, 8, 13)
+VERIFY pearlabyss 2024Q2 pass False errors 4 stats {'blocks': 25, 'batches': 2, 'source_chars': 59280, 'input_tokens': 50321, 'output_tokens': 208357, 'calls': 7, 'candidates': 55, 'facts': 24, 'facts_merged': 24, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 32, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 2}
+  ERR 要点#1: non-game / financial / vanity topic: 营业收入
+  ERR 要点#1: non-game / empty-talk wording: 营业收入
+  ERR 要点#2: non-game / financial / vanity topic: 营业收入
+  ERR 要点#2: non-game / empty-talk wording: 营业收入
+
+=== STDERR ===

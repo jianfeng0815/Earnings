@@ -1,0 +1,26 @@
+UNIT igg 2025Q2 files 4 blocks 138 chars 218095 batches 7
+READ igg 2025Q2 (2, 0, 0)
+READ igg 2025Q2 (3, 3, 3)
+READ igg 2025Q2 (4, 3, 3)
+READ igg 2025Q2 (1, 19, 19)
+READ igg 2025Q2 (0, 39, 38)
+READ igg 2025Q2 (6, 22, 21)
+READ igg 2025Q2 (5, 25, 23)
+ASSEMBLE igg 2025Q2 candidates 107 items 7
+AUDIT igg 2025Q2 (2, 0, 0)
+AUDIT igg 2025Q2 (3, 0, 1)
+AUDIT igg 2025Q2 (1, 2, 5)
+AUDIT igg 2025Q2 (4, 0, 1)
+AUDIT igg 2025Q2 (0, 1, 16)
+AUDIT igg 2025Q2 (6, 3, 15)
+AUDIT igg 2025Q2 (5, 2, 7)
+VERIFY igg 2025Q2 pass False errors 7 stats {'blocks': 138, 'batches': 7, 'source_chars': 220080, 'input_tokens': 165267, 'output_tokens': 367469, 'calls': 15, 'candidates': 107, 'facts': 0, 'facts_merged': 0, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 44, 'audit_missing_rejected_by_content_rules': 10, 'read_batches_without_candidates': 9}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+
+=== STDERR ===

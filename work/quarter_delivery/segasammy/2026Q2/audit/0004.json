@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Persona 5 Royal（含Remaster ver.）》列示1,030、700、350、1,820、1,600、1,740、1,420、8,660",
+   "ok": true,
+   "reason": "C13连续表格行与产品名主体及八个数字一致，属产品销量KPI；“含”仅对应Including，未改变状态或范围。"
+  },
+  {
+   "text": "产品数据：《Sonic Frontiers》列示0、0、0、3,200、760、620、360、4,940",
+   "ok": true,
+   "reason": "C13连续表格行逐字列示Sonic Frontiers及八个数字，状态为列示，无额外因果或答者问题。"
+  },
+  {
+   "text": "产品数据：《Persona 3 Reload（含Nintendo Switch 2 version）》列示0、0、0、0、1,220、790、960、2,970",
+   "ok": true,
+   "reason": "C13连续表格行与产品名主体、Nintendo Switch 2 version说明及八个数字一致；“含”对应Including。"
+  },
+  {
+   "text": "业绩会问答：问目录销售能否维持；答整体大致符合预测，特别由Persona 5 Royal和Persona 3 Reload驱动",
+   "ok": true,
+   "reason": "D.1连续摘录含完整Q和A正文；A明确largely in line with the forecast与driven particularly by两个产品，答者与因果强度未被夸大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C10",
+   "fact": "定档：STRANGER THAN HEAVEN在Jan. 2027 Release",
+   "quote": "New  STRANGER                                                     May 2026         Jun. 2026                              Jan. 2027\n                     THAN                                                                           Wishlist launch     SGF/XBOX Games Showcase 2026     Release\n                    HEAVEN"
+  },
+  {
+   "code": "C10",
+   "fact": "定档：Persona 4 Revival在Feb. 2027 Release",
+   "quote": "Jul. 2025                                Jun. 2026                                  Feb. 2027                       Persona 4                                                     Wishlist launch                          SGF*1/ XBOX Games Showcase 2026         Release\n                            Revival"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：SONIC X SHADOW GENERATIONS (Including Nintendo SwitchTM 2 version) 的repeat unit sales列示2,250、820、3,070",
+   "quote": "SONIC X SHADOW GENERATIONS (Including Nintendo SwitchTM 2 version)                                             2,250        820       3,070"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Metaphor: ReFantazio的repeat unit sales列示1,980、480、2,460",
+   "quote": "Metaphor: ReFantazio                                                                              1,980        480       2,460"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Like a Dragon: Infinite ∞ Wealth的repeat unit sales列示0、0、0、0、1,180、480、390、2,050",
+   "quote": "Like a Dragon: Infinite ∞ Wealth                   0          0          0          0 1,180        480        390       2,050"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Like a Dragon Gaiden: The Man Who Erased His Name的repeat unit sales列示0、0、0、0、740、220、90、1,050",
+   "quote": "Like a Dragon Gaiden: The Man Who Erased His Name  0          0          0          0  740        220         90       1,050"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Sonic Superstars的repeat unit sales列示0、0、0、0、1,810、640、430、2,880",
+   "quote": "Sonic Superstars                             0          0          0          0 1,810        640        430       2,880"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Total War: WARHAMMER III的repeat unit sales列示0、0、960、580、420、370、370、2,700",
+   "quote": "Total War: WARHAMMER III                      0          0  960        580        420        370        370       2,700"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Shin Megami Tensei V (Including Vengeance)的repeat unit sales列示0、0、990、150、10、960、330、2,440",
+   "quote": "Shin Megami Tensei V (Including Vengeance)             0          0  990        150         10        960        330       2,440"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Team Sonic Racing*1的repeat unit sales列示1,380、870、520、310、200、220、130、3,500",
+   "quote": "Team Sonic Racing*1                   1,380        870        520        310        200        220        130       3,500"
+  },
+  {
+   "code": "C13",
+   "fact": "产品KPI：Total War: THREE KINGDOMS的repeat unit sales列示2,100、410、230、220、160、70、130、3,320",
+   "quote": "Total War: THREE KINGDOMS           2,100        410        230        220        160         70        130       3,320"
+  }
+ ],
+ "junk": []
+}

@@ -1,0 +1,37 @@
+UNIT remedy 2024Q2 files 4 blocks 73 chars 231018 batches 8
+READ remedy 2024Q2 (2, 2, 2)
+READ remedy 2024Q2 (3, 3, 3)
+READ remedy 2024Q2 (1, 8, 8)
+READ remedy 2024Q2 (0, 11, 11)
+READ remedy 2024Q2 (4, 7, 7)
+READ remedy 2024Q2 (5, 4, 4)
+READ remedy 2024Q2 (6, 19, 19)
+READ remedy 2024Q2 (7, 7, 7)
+FACTS remedy 2024Q2 (1, 21, 20)
+FACTS remedy 2024Q2 (0, 64, 64)
+FACTS remedy 2024Q2 (2, 10, 10)
+FACTS remedy 2024Q2 (3, 13, 13)
+FACTS remedy 2024Q2 (4, 4, 4)
+FACTS remedy 2024Q2 (5, 10, 10)
+ASSEMBLE remedy 2024Q2 candidates 61 items 8
+AUDIT remedy 2024Q2 (2, 0, 2)
+AUDIT remedy 2024Q2 (1, 0, 2)
+AUDIT remedy 2024Q2 (3, 1, 1)
+AUDIT remedy 2024Q2 (0, 4, 4)
+AUDIT remedy 2024Q2 (4, 0, 2)
+AUDIT remedy 2024Q2 (5, 0, 1)
+AUDIT remedy 2024Q2 (7, 1, 5)
+AUDIT remedy 2024Q2 (6, 3, 7)
+VERIFY remedy 2024Q2 pass False errors 10 stats {'blocks': 73, 'batches': 8, 'source_chars': 232026, 'input_tokens': 117793, 'output_tokens': 521229, 'calls': 23, 'candidates': 61, 'facts': 66, 'facts_merged': 66, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 12, 'read_batches_without_candidates': 8}
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 6 批数字答案未做引文核对
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 7 批数字答案未做引文核对
+  ERR 数字口径冲突: ['ebit', 'current'] 原文给出 [-4.8, -3.2] (['A3', 'B15', 'C4', 'C15'])
+  ERR 数字口径冲突: ['ebit', 'prior'] 原文给出 [-4.8, -3.2] (['A3', 'B4', 'B15', 'C4', 'C15'])
+  ERR 数字口径冲突: ['cfo', 'prior'] 原文给出 [-7.0, 0.1] (['A3', 'B4', 'C4', 'C19'])
+  ERR 要点#5: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: 截至报告发布时，《Alan Wake 2》已收回大部分开发和营销费用。 (A4)
+
+=== STDERR ===

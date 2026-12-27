@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问MonsterHunterWilds发行是否带动旧作及本财年延续；答发布促销带动Monster Hunter系列旧作销量提升",
+   "ok": true,
+   "reason": "C.1 连续摘录包含完整问句和答句首句；MonsterHunterWilds、this fiscal year、past entries、contributed to increased sales 与答者 A 正文逐字一致，因果强度未夸大。"
+  },
+  {
+   "text": "业绩会问答：问20.5 billion yen递延收入构成及确认；答多数为Monster Hunter Wilds免费更新，随更新发布确认、日程待公告",
+   "ok": true,
+   "reason": "C.1 连续摘录与问答正文一致；20.5 billion yen、fiscal year ending March 2026、Monster Hunter Wilds、free title updates、gradually will be recognized、future announcements 均有逐字依据，属具体免费更新说明而非纯财务复述。"
+  },
+  {
+   "text": "分析：Monster Hunter Wilds预期及发布促销，为旧作销量增长提供动能",
+   "ok": false,
+   "reason": "A4 不在本批；C.1 引文只是答句中段且不覆盖整句，本批可见文字仅支持 promotional measures contributed to increased sales，不能逐字支持 anticipation/动能或 Iceborne、Rise 具体旧作。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "业绩会问答称 StreetFighter6 和 Kunitsu-Gami:PathoftheGoddess 将随 Nintendo Switch 2 一同发行，且 Street Fighter 6 将支持 cross-play。",
+   "quote": "A  StreetFighter6and Kunitsu-Gami:PathoftheGoddesswill be released alongside the Nintendo\n    Switch 2. Street Fighter 6 will support cross-play, among other features, demonstrating the\n    potential of leveraging the capabilities of this new hardware."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Monster Hunter Wilds预期及发布促销，为旧作销量增长提供动能",
+   "reason": "A4 不可核验，C.1 引文不覆盖整句且混合了 anticipation/provided momentum 与 contributed 的不同因果及具体旧作范围，属与引文不一致的要点。"
+  }
+ ]
+}

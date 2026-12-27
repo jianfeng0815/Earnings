@@ -1,0 +1,464 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "433,994",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Revenues, KSEK",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "433,994"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "426,442",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Revenues, KSEK",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "426,442"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "217.1",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cost of goods sold",
+   "col": "current",
+   "quote": "Cost of goods sold amounted to MSEK 217.1"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "254.5",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cost of goods sold",
+   "col": "prior",
+   "quote": "254.5), attributable to game development,"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "44.2",
+   "factor": 1,
+   "src": "A7",
+   "row": "Selling expenses",
+   "col": "current",
+   "quote": "Selling expenses for the period amounted to MSEK 44.2"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "65.5",
+   "factor": 1,
+   "src": "A7",
+   "row": "Selling expenses",
+   "col": "prior",
+   "quote": "(MSEK 65.5). The decrease is related to the comparison"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "22.1",
+   "factor": 1,
+   "src": "A7",
+   "row": "Administrative expenses",
+   "col": "current",
+   "quote": "MSEK 22.1 (MSEK 22.8). Costs for administration are"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "22.8",
+   "factor": 1,
+   "src": "A7",
+   "row": "Administrative expenses",
+   "col": "prior",
+   "quote": "MSEK 22.1 (MSEK 22.8). Costs for administration are"
+  },
+  {
+   "m": "other_income",
+   "period": "current",
+   "raw": "1.7",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other income",
+   "col": "current",
+   "quote": "Other income amounted to MSEK 1.7 (MSEK 1.9), and"
+  },
+  {
+   "m": "other_income",
+   "period": "prior",
+   "raw": "1.9",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other income",
+   "col": "prior",
+   "quote": "Other income amounted to MSEK 1.7 (MSEK 1.9), and"
+  },
+  {
+   "m": "other_expense",
+   "period": "current",
+   "raw": "-9.4",
+   "factor": -1,
+   "src": "A7",
+   "row": "other expenses",
+   "col": "current",
+   "quote": "other expenses to MSEK -9.4 (MSEK -0.2). Other income"
+  },
+  {
+   "m": "other_expense",
+   "period": "prior",
+   "raw": "-0.2",
+   "factor": -1,
+   "src": "A7",
+   "row": "other expenses",
+   "col": "prior",
+   "quote": "other expenses to MSEK -9.4 (MSEK -0.2). Other income"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "142,838",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Operating profit, KSEK",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "142,838"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "85,363",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Operating profit, KSEK",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "85,363"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "33%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Operating margin",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "33%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "20%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Operating margin",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "20%"
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "9.2",
+   "factor": 1,
+   "src": "A8",
+   "row": "Financial income",
+   "col": "current",
+   "quote": "Financial income amounted to MSEK 9.2 (MSEK 5.8)"
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "5.8",
+   "factor": 1,
+   "src": "A8",
+   "row": "Financial income",
+   "col": "prior",
+   "quote": "Financial income amounted to MSEK 9.2 (MSEK 5.8)"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "151,228",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after financial items, KSEK",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "151,228"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "88,465",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after financial items, KSEK",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "88,465"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "119,661",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after tax, KSEK",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "119,661"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "69,294",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Profit after tax, KSEK",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "69,294"
+  },
+  {
+   "m": "avg_employees",
+   "period": "current",
+   "raw": "584",
+   "factor": 1,
+   "src": "A12",
+   "row": "Average number of employees",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "584"
+  },
+  {
+   "m": "avg_employees",
+   "period": "prior",
+   "raw": "634",
+   "factor": 1,
+   "src": "A12",
+   "row": "Average number of employees",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "634"
+  },
+  {
+   "m": "cap_dev",
+   "period": "current",
+   "raw": "1,387.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "Capitalised development",
+   "col": "current",
+   "quote": "Capitalised development amounted to MSEK 1,387.3"
+  },
+  {
+   "m": "cap_dev",
+   "period": "prior",
+   "raw": "1,785.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Capitalised development",
+   "col": "prior",
+   "quote": "(MSEK 1,785.7) by the end of the period. The item"
+  },
+  {
+   "m": "licenses",
+   "period": "current",
+   "raw": "65.8",
+   "factor": 1,
+   "src": "A8",
+   "row": "Licenses, brands, and similar rights",
+   "col": "current",
+   "quote": "65.8 (MSEK 127.0)."
+  },
+  {
+   "m": "licenses",
+   "period": "prior",
+   "raw": "127.0",
+   "factor": 1,
+   "src": "A8",
+   "row": "Licenses, brands, and similar rights",
+   "col": "prior",
+   "quote": "65.8 (MSEK 127.0)."
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "202.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Accounts receivable",
+   "col": "current",
+   "quote": "Accounts receivable amounted to MSEK 202.7"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "219.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "Accounts receivable",
+   "col": "prior",
+   "quote": "219.3)"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,190.4",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash and cash equivalents",
+   "col": "current",
+   "quote": "Cash and cash equivalents amounted to MSEK 1,190.4"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "734.9",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash and cash equivalents",
+   "col": "prior",
+   "quote": "(MSEK 734.9)."
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "2,590.0",
+   "factor": 1,
+   "src": "A8",
+   "row": "Equity",
+   "col": "current",
+   "quote": "Equity amounts to MSEK 2,590.0 (MSEK 2,528.5)."
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "2,528.5",
+   "factor": 1,
+   "src": "A8",
+   "row": "Equity",
+   "col": "prior",
+   "quote": "Equity amounts to MSEK 2,590.0 (MSEK 2,528.5)."
+  },
+  {
+   "m": "accrued_exp",
+   "period": "current",
+   "raw": "290.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Accrued expenses and prepaid income",
+   "col": "current",
+   "quote": "MSEK 290.7 (MSEK 417.0) by the end of the period."
+  },
+  {
+   "m": "accrued_exp",
+   "period": "prior",
+   "raw": "417.0",
+   "factor": 1,
+   "src": "A8",
+   "row": "Accrued expenses and prepaid income",
+   "col": "prior",
+   "quote": "MSEK 290.7 (MSEK 417.0) by the end of the period."
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "80%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Equity/assets ratio",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "80%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "74%",
+   "factor": 1,
+   "src": "A12",
+   "row": "Equity/assets ratio",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "74%"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "153.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from operating activities",
+   "col": "current",
+   "quote": "153.7 (MSEK 260.1), primarily attributable to the"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "260.1",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from operating activities",
+   "col": "prior",
+   "quote": "153.7 (MSEK 260.1), primarily attributable to the"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-115.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from investing activities",
+   "col": "current",
+   "quote": "investing activities amounted to MSEK -115.3"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-359.1",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from investing activities",
+   "col": "prior",
+   "quote": "-359.1). Cash flow from investing activities"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-9.6",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from financing activities",
+   "col": "current",
+   "quote": "to MSEK -9.6 (MSEK -9.5) relating mainly to"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-9.5",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash flow from financing activities",
+   "col": "prior",
+   "quote": "to MSEK -9.6 (MSEK -9.5) relating mainly to"
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "105,623,025",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "Average number of shares before dilution",
+   "col": "2024-07-01 2024-09-30",
+   "quote": "105,623,025"
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "105,623,025",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "Average number of shares before dilution",
+   "col": "2023-07-01 2023-09-30",
+   "quote": "105,623,025"
+  }
+ ]
+}

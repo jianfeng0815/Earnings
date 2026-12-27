@@ -1,0 +1,20 @@
+UNIT remedy 2026Q2 files 4 blocks 84 chars 245411 batches 8
+READ remedy 2026Q2 (0, 10, 10)
+READ remedy 2026Q2 (1, 6, 5)
+READ remedy 2026Q2 (2, 12, 9)
+READ remedy 2026Q2 (3, 1, 1)
+READ remedy 2026Q2 (6, 15, 15)
+READ remedy 2026Q2 (4, 9, 9)
+READ remedy 2026Q2 (5, 7, 7)
+READ remedy 2026Q2 (7, 15, 14)
+FACTS remedy 2026Q2 (2, 7, 7)
+FACTS remedy 2026Q2 (1, 30, 30)
+FACTS remedy 2026Q2 (0, 66, 66)
+FACTS remedy 2026Q2 (4, 9, 9)
+FACTS_ERR remedy 2026Q2 3 AssertionError {'model': 'hy4-ioa', 'response_id': 'e43bc1d955d6402895c316e87d4ea93b', 'status': 'max_tokens', 'elapsed_s': 313.68, 'usage': {'input_tokens': 5761, 'output_tokens': 64000, 'cache_read_input_tokens': 
+FACTS remedy 2026Q2 (5, 11, 11)
+FACTS remedy 2026Q2 (6, 4, 4)
+FACTS_DEFER remedy 2026Q2 batches [3] elapsed 613
+UNIT_DEFER remedy 2026Q2 facts 1
+
+=== STDERR ===

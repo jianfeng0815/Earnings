@@ -1,0 +1,11 @@
+UNIT dena 2024Q3 files 3 blocks 20 chars 63644 batches 2
+READ dena 2024Q3 (0, 0, 0)
+READ dena 2024Q3 (1, 5, 5)
+FACTS dena 2024Q3 (1, 4, 4)
+FACTS dena 2024Q3 (0, 43, 43)
+ASSEMBLE dena 2024Q3 candidates 5 items 4
+AUDIT dena 2024Q3 (0, 0, 0)
+AUDIT dena 2024Q3 (1, 4, 3)
+VERIFY dena 2024Q3 pass True errors 0 stats {'blocks': 20, 'batches': 2, 'source_chars': 63918, 'input_tokens': 43312, 'output_tokens': 112785, 'calls': 7, 'candidates': 5, 'facts': 45, 'facts_merged': 45, 'items': 4, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+
+=== STDERR ===

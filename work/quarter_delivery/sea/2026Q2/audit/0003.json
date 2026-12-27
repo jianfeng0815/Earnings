@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Power World Online为开放世界多人生存冒险，Garena开发发行、PocketPair授权。",
+   "ok": false,
+   "reason": "属性本身在 D.2 有逐字支持，但 basis 引文从同一句中部开始；原文前接“We announced two mobile games, both built on strong globally recognized IP,”，未覆盖整句，且新品/已宣布状态未被该引文完整覆盖。"
+  },
+  {
+   "text": "新品管线：Monster Hunter Outlanders为Tencent开发的生存狩猎动作游戏，基于Capcom标志性系列。",
+   "ok": true,
+   "reason": "D.2 引文为连续完整句，逐字支持产品名、survival-hunting action game、developed by Tencent 及 Capcom's iconic franchise；无额外数字/答者/因果主张。"
+  },
+  {
+   "text": "产品数据：Free Fire本季Undersea Mystery把主题嵌入地图，新增海底领域及hydro zones、fishing ponds装备搜寻。",
+   "ok": true,
+   "reason": "两条 D.2 引文均为连续完整句，支持本季 Undersea Mystery、地图内主题、new undersea realm 及 hydro zones/fishing ponds 的装备搜寻；无不一致数字或因果。"
+  },
+  {
+   "text": "产品数据：Free Fire的Fire Kickoff把足球场、一对一足球对决和足球形态加入地图玩法。",
+   "ok": true,
+   "reason": "D.2 第二条引文连续覆盖完整句，支持 Fire Kickoff 的 football field、one-on-one football showdown、new football form 及地图相关玩法；Free Fire 上下文由第一条连续完整摘录支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.2",
+   "fact": "Free Fire 本季产品 KPI：发言称其 Now in its ninth year，并 continuing to join over 100 million average daily active users（超过 1 亿 average daily active users）。",
+   "quote": "Free Fire anchored this strong performance. Now in its ninth year, it is still expanding its reach and scale globally continuing to join over 100 million average daily active users."
+  }
+ ],
+ "junk": []
+}

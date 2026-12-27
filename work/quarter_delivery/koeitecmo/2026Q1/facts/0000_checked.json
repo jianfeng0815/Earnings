@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "24,034",
+   "factor": 1,
+   "src": "A4",
+   "row": "Cash and deposits",
+   "col": "As of March 31, 2025",
+   "quote": "Cash and deposits                                                     24,034                        61,275",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "61,275",
+   "factor": 1,
+   "src": "A4",
+   "row": "Cash and deposits",
+   "col": "As of March 31, 2026",
+   "quote": "Cash and deposits                                                     24,034                        61,275",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "securities",
+   "period": "prior",
+   "raw": "20,454",
+   "factor": 1,
+   "src": "A4",
+   "row": "Securities",
+   "col": "As of March 31, 2025",
+   "quote": "Securities                                                            20,454                        53,882",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "53,882",
+   "factor": 1,
+   "src": "A4",
+   "row": "Securities",
+   "col": "As of March 31, 2026",
+   "quote": "Securities                                                            20,454                        53,882",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "inv_securities",
+   "period": "prior",
+   "raw": "99,409",
+   "factor": 1,
+   "src": "A4",
+   "row": "Investment securities",
+   "col": "As of March 31, 2025",
+   "quote": "Investment securities                                               99,409                       101,687",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "101,687",
+   "factor": 1,
+   "src": "A4",
+   "row": "Investment securities",
+   "col": "As of March 31, 2026",
+   "quote": "Investment securities                                               99,409                       101,687",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "209,828",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total assets",
+   "col": "As of March 31, 2025",
+   "quote": "Total assets                                                            209,828                       313,662",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "313,662",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total assets",
+   "col": "As of March 31, 2026",
+   "quote": "Total assets                                                            209,828                       313,662",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 4
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "20,407",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total liabilities",
+   "col": "As of March 31, 2025",
+   "quote": "Total liabilities                                                           20,407                        41,125",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 5
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "41,125",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total liabilities",
+   "col": "As of March 31, 2026",
+   "quote": "Total liabilities                                                           20,407                        41,125",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 5
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "189,421",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total net assets",
+   "col": "As of March 31, 2025",
+   "quote": "Total net assets                                                         189,421                       272,536",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 5
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "272,536",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total net assets",
+   "col": "As of March 31, 2026",
+   "quote": "Total net assets                                                         189,421                       272,536",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 5
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "336,096,924",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of March 31, 2025",
+   "quote": "As of March 31, 2025                                                           336,096,924 shares",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "336,096,924",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of March 31, 2026",
+   "quote": "As of March 31, 2026                                                           336,096,924 shares",
+   "file": "2026Q1_earnings_Koei Tecmo_Financial_Highlights.txt",
+   "page": 2
+  }
+ ]
+}

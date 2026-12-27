@@ -1,0 +1,42 @@
+UNIT cdprojekt 2026Q2 files 4 blocks 255 chars 368591 batches 12
+READ cdprojekt 2026Q2 (0, 0, 0)
+READ cdprojekt 2026Q2 (3, 0, 0)
+READ cdprojekt 2026Q2 (4, 0, 0)
+READ cdprojekt 2026Q2 (5, 0, 0)
+READ cdprojekt 2026Q2 (1, 2, 2)
+READ cdprojekt 2026Q2 (2, 1, 1)
+READ cdprojekt 2026Q2 (8, 0, 0)
+READ cdprojekt 2026Q2 (7, 1, 1)
+READ cdprojekt 2026Q2 (6, 2, 2)
+READ cdprojekt 2026Q2 (9, 5, 5)
+READ cdprojekt 2026Q2 (10, 17, 17)
+READ cdprojekt 2026Q2 (11, 18, 18)
+FACTS cdprojekt 2026Q2 (1, 0, 0)
+FACTS cdprojekt 2026Q2 (2, 1, 1)
+FACTS cdprojekt 2026Q2 (0, 5, 5)
+FACTS cdprojekt 2026Q2 (4, 5, 5)
+FACTS cdprojekt 2026Q2 (6, 0, 0)
+FACTS cdprojekt 2026Q2 (3, 0, 0)
+FACTS cdprojekt 2026Q2 (5, 7, 7)
+FACTS cdprojekt 2026Q2 (7, 1, 1)
+FACTS cdprojekt 2026Q2 (10, 3, 3)
+FACTS cdprojekt 2026Q2 (8, 0, 0)
+FACTS cdprojekt 2026Q2 (9, 57, 0)
+ASSEMBLE cdprojekt 2026Q2 candidates 46 items 8
+AUDIT cdprojekt 2026Q2 (0, 0, 0)
+AUDIT cdprojekt 2026Q2 (3, 0, 0)
+AUDIT cdprojekt 2026Q2 (2, 0, 0)
+AUDIT cdprojekt 2026Q2 (5, 0, 0)
+AUDIT cdprojekt 2026Q2 (4, 0, 0)
+AUDIT cdprojekt 2026Q2 (7, 0, 0)
+AUDIT cdprojekt 2026Q2 (6, 0, 0)
+AUDIT cdprojekt 2026Q2 (1, 0, 1)
+AUDIT cdprojekt 2026Q2 (8, 0, 0)
+AUDIT cdprojekt 2026Q2 (9, 2, 1)
+AUDIT cdprojekt 2026Q2 (10, 4, 6)
+AUDIT cdprojekt 2026Q2 (11, 2, 10)
+VERIFY cdprojekt 2026Q2 pass False errors 2 stats {'blocks': 255, 'batches': 12, 'source_chars': 372525, 'input_tokens': 427757, 'output_tokens': 494638, 'calls': 36, 'candidates': 46, 'facts': 8, 'facts_merged': 8, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 18, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 22}
+  ERR 覆盖: 第 11 批缺 facts 答案
+  ERR 覆盖: 第 11 批数字答案未做引文核对
+
+=== STDERR ===

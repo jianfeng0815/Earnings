@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "11,413,954",
+   "factor": 0.001,
+   "src": "A316",
+   "row": "법인세비용(수익)",
+   "col": "공시금액",
+   "quote": "법인세비용(수익)                                                            11,413,954",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 316
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "25,650,050",
+   "factor": 0.001,
+   "src": "A316",
+   "row": "법인세비용(수익)",
+   "col": "공시금액",
+   "quote": "법인세비용(수익)                                                            25,650,050",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 316
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "119,127,215,444",
+   "factor": 1e-06,
+   "src": "A322",
+   "row": "당기순이익(손실)",
+   "col": "보통주",
+   "quote": "당기순이익(손실)                                                       119,127,215,444",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 322
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "(205,822,717,370)",
+   "factor": 1e-06,
+   "src": "A322",
+   "row": "당기순이익(손실)",
+   "col": "보통주",
+   "quote": "당기순이익(손실)                                                        (205,822,717,370)",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 322
+  }
+ ]
+}

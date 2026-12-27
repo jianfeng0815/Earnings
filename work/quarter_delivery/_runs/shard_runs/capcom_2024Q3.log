@@ -1,0 +1,14 @@
+UNIT capcom 2024Q3 files 3 blocks 30 chars 90713 batches 3
+READ capcom 2024Q3 (0, 8, 8)
+READ capcom 2024Q3 (1, 22, 19)
+READ capcom 2024Q3 (2, 28, 28)
+FACTS capcom 2024Q3 (0, 7, 7)
+FACTS capcom 2024Q3 (2, 4, 4)
+FACTS capcom 2024Q3 (1, 8, 8)
+ASSEMBLE capcom 2024Q3 candidates 55 items 7
+AUDIT capcom 2024Q3 (1, 0, 3)
+AUDIT capcom 2024Q3 (2, 2, 8)
+AUDIT capcom 2024Q3 (0, 6, 2)
+VERIFY capcom 2024Q3 pass True errors 0 stats {'blocks': 30, 'batches': 3, 'source_chars': 91190, 'input_tokens': 74009, 'output_tokens': 277621, 'calls': 10, 'candidates': 55, 'facts': 12, 'facts_merged': 12, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

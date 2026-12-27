@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：FBC: Firebreak 6月17日上线，前10天超100万玩家，多数来自PlayStation和Xbox服务",
+      "ok": false,
+      "reason": "C.1引文逐字支持10天百万玩家和服务来源，但引文[A4]不是本批原文块中的连续摘录，改写了日期、数字和句子；上线日期相关原文整句也未被basis完整覆盖。"
+    },
+    {
+      "text": "业绩会问答：问FBC: Firebreak首发问题是否意外或为何不改期；CEO答评估可上线，但未正确识别部分问题严重性",
+      "ok": false,
+      "reason": "C.3确有Tero Virtala (CEO, Remedy)的完整回答且内容大体支持，但basis引文从小写were开始并截断在a launch，未覆盖问题句首及and that was the basis for the decision，未满足连续摘录覆盖整句。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "FBC: Firebreak本季上线产品形态与平台范围：三玩家合作FPS、Remedy首款自发行且首款多人游戏，登陆PC、PlayStation 5、Xbox Series X and S，并在主机订阅服务上可用。",
+      "quote": "As a reminder to everyone, FBC: Firebreak is a three-player cooperative first-person shooter set in the world of Control. It's our first self-published game and also our first multiplayer game. The game is available on PC, PlayStation 5, and Xbox Series X and S, also on the consoles available on the subscription services."
+    },
+    {
+      "code": "C.1",
+      "fact": "FBC: Firebreak主机端属于PlayStation Plus Extra/Premium与Xbox Game Pass Ultimate。",
+      "quote": "Beyond PC, looking at consoles, Firebreak is part of PlayStation Plus for Extra and Premium members and part of Xbox Game Pass Ultimate."
+    },
+    {
+      "code": "C.1",
+      "fact": "FBC: Firebreak 9月下旬将有更大的重大更新，作为下一步关键节点。",
+      "quote": "Looking ahead, a larger major update late September will be the next key step for FBC: Firebreak."
+    },
+    {
+      "code": "C.2",
+      "fact": "FBC: Firebreak上线后不到两个月已推出补丁，且继续开发以使游戏更好更大。",
+      "quote": "To address the issues, make the game better and bigger, and bring in elements we believe are right for the game, we continue developing FBC: Firebreak. We have already, during a bit less than two months' time, rolled out patches and communicated on how the game will continue to develop."
+    },
+    {
+      "code": "C.2",
+      "fact": "Control在第二季度累计销量超过500万份。",
+      "quote": "In the second quarter of the year, Control sold well and exceeded 5 million lifetime copies sold."
+    },
+    {
+      "code": "C.2",
+      "fact": "本季开发项目状态：FBC: Firebreak进入上线后开发阶段，Control 2朝下一里程碑推进并持续改进玩法、环境和任务，Max Payne 1 and 2 remake仍处全面制作。",
+      "quote": "Looking at the games we now have in development, there was overall good development progress with our projects. We have already discussed with FBC: Firebreak, which is now in post-launch development phase. Control 2 is tracking towards its next milestones, focuses on overhaul all the time, improving the gameplay, the game's environments, the game's missions, and Max Payne 1 and 2 remake project remains in full production."
+    },
+    {
+      "code": "C.3",
+      "fact": "业绩会问答中，FBC: Firebreak上市前消费者测试被说明为广泛，测试识别出早期体验慢等开发需求，但未充分判断部分主题的重要性及优先级，缓慢早期体验的重要性在用户测试中没有被排得足够高。",
+      "quote": "### Aapo Kilpinen (Manager of Investor Relations, Remedy)\n\nExcellent. Thank you so much, Tero and Santtu. Now we are moving towards the Q&A part of the presentation. If you have any questions, please leave those in the field below the webcast. We already have some good questions here, so let's get started. Tero, the first question is in relation to FBC: Firebreak. You had tested FBC: Firebreak extensively in advance, and before the release, you seemed enthusiastic about the feedback received. How was the poor early experience of the game not identified during the gameplay?\n\n### Tero Virtala (CEO, Remedy)\n\nFair question. I would say that when we go into consumer tests, they are extensive, typically quite extensive tests, especially in the last months where we are testing a number of things from the technical side, from the core experience of the game, from the progression to the early experience. Now, looking back, we had information that the early experience felt slow in a way; it wasn't exactly how it optimally would be. I think the user testing in itself worked out in identifying the issues. Where we did not succeed and need to learn from is to identify how important some of these topics are and what we prioritized. The user testing provided us with important development needs, which we then prioritized and addressed. Now, seeing how impactful and problematic the slow early phase is, it is clear that the importance of that in our user testing wasn't prioritized high enough and therefore acted early enough."
+    }
+  ],
+  "junk": []
+}

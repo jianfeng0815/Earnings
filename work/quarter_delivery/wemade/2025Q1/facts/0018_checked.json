@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "sep_ni",
+   "period": "current",
+   "raw": "111,319,904,395",
+   "factor": 1e-06,
+   "src": "A189",
+   "row": "당기순이익(손실)",
+   "col": "보통주",
+   "quote": "당기순이익(손실)                                                       111,319,904,395",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 189
+  },
+  {
+   "m": "sep_ni",
+   "period": "prior",
+   "raw": "44,931,720,178",
+   "factor": 1e-06,
+   "src": "A189",
+   "row": "당기순이익(손실)",
+   "col": "보통주",
+   "quote": "당기순이익(손실)                                                         44,931,720,178",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 189
+  },
+  {
+   "m": "sep_div_rev",
+   "period": "current",
+   "raw": "120,000,000",
+   "factor": 0.001,
+   "src": "A193",
+   "row": "전체 특수관계자 합계",
+   "col": "배당금수익, 특수관계자거래",
+   "quote": "전체 특수관계자 합계                                                       2,087,438          120,000,000            1,216,103               14,250           28,461,942               90,144",
+   "file": "2025Q1_earnings_WeMade_DART_분기보고서_2025.03.txt",
+   "page": 193
+  }
+ ]
+}

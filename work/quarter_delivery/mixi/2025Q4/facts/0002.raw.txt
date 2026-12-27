@@ -1,0 +1,274 @@
+{
+  "facts": [
+    {
+      "m": "outsourcing_cost",
+      "period": "current",
+      "raw": "11,536",
+      "factor": 1,
+      "src": "B27",
+      "row": "Outsourcing (Costs)",
+      "col": "FY2026 Q3",
+      "quote": "Outsourcing (Costs)     6,557   7,520   8,802   7,116   5,955   7,020   8,539   7,238   6,125   6,404   11,536"
+    },
+    {
+      "m": "outsourcing_cost",
+      "period": "prior",
+      "raw": "8,539",
+      "factor": 1,
+      "src": "B27",
+      "row": "Outsourcing (Costs)",
+      "col": "FY2025 Q3",
+      "quote": "Outsourcing (Costs)     6,557   7,520   8,802   7,116   5,955   7,020   8,539   7,238   6,125   6,404   11,536"
+    },
+    {
+      "m": "ad_exp",
+      "period": "current",
+      "raw": "9,089",
+      "factor": 1,
+      "src": "B27",
+      "row": "Advertising Expenses (SG&A Expenses)",
+      "col": "FY2026 Q3",
+      "quote": "Advertising Expenses (SG&A Expenses)   3,487   7,119   5,822   4,142   3,325   4,831   4,892   4,679   4,181   6,151   9,089"
+    },
+    {
+      "m": "ad_exp",
+      "period": "prior",
+      "raw": "4,892",
+      "factor": 1,
+      "src": "B27",
+      "row": "Advertising Expenses (SG&A Expenses)",
+      "col": "FY2025 Q3",
+      "quote": "Advertising Expenses (SG&A Expenses)   3,487   7,119   5,822   4,142   3,325   4,831   4,892   4,679   4,181   6,151   9,089"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "current",
+      "raw": "20,400",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Net Sales                        10,157                        20,400               +100.8%"
+    },
+    {
+      "m": "seg_sports_rev",
+      "period": "prior",
+      "raw": "10,157",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Net Sales                        10,157                        20,400               +100.8%"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "current",
+      "raw": "1,477",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Segment Profit (Loss) (EBITDA)             395                           1,477                +273.4%"
+    },
+    {
+      "m": "seg_sports_ebitda",
+      "period": "prior",
+      "raw": "395",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Segment Profit (Loss) (EBITDA)             395                           1,477                +273.4%"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "current",
+      "raw": "5,598",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Net Sales                         5,942                          5,598                   (5.8%)"
+    },
+    {
+      "m": "seg_life_rev",
+      "period": "prior",
+      "raw": "5,942",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Net Sales                         5,942                          5,598                   (5.8%)"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "current",
+      "raw": "1,079",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Segment Profit (Loss) (EBITDA)              1,008                          1,079                +7.0%"
+    },
+    {
+      "m": "seg_life_ebitda",
+      "period": "prior",
+      "raw": "1,008",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Segment Profit (Loss) (EBITDA)              1,008                          1,079                +7.0%"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "current",
+      "raw": "21,992",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Net Sales                        25,316                        21,992                  (13.1%)"
+    },
+    {
+      "m": "seg_de_rev",
+      "period": "prior",
+      "raw": "25,316",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Net Sales                        25,316                        21,992                  (13.1%)"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "current",
+      "raw": "10,477",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Segment Profit (Loss) (EBITDA)             12,303                        10,477                  (14.8%)"
+    },
+    {
+      "m": "seg_de_ebitda",
+      "period": "prior",
+      "raw": "12,303",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Segment Profit (Loss) (EBITDA)             12,303                        10,477                  (14.8%)"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "current",
+      "raw": "999",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Net Sales                       99                         999                +906.4%"
+    },
+    {
+      "m": "seg_inv_rev",
+      "period": "prior",
+      "raw": "99",
+      "factor": 1,
+      "src": "B28",
+      "row": "Net Sales",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Net Sales                       99                         999                +906.4%"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "current",
+      "raw": "(81)",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2026 (Oct 2025 - Dec 2025)",
+      "quote": "Segment Profit (Loss) (EBITDA)             178                             (81)                           -"
+    },
+    {
+      "m": "seg_inv_ebitda",
+      "period": "prior",
+      "raw": "178",
+      "factor": 1,
+      "src": "B28",
+      "row": "Segment Profit (Loss) (EBITDA)",
+      "col": "FY2025 (Oct 2024 - Dec 2024)",
+      "quote": "Segment Profit (Loss) (EBITDA)             178                             (81)                           -"
+    },
+    {
+      "m": "total_assets",
+      "period": "current",
+      "raw": "262,287",
+      "factor": 1,
+      "src": "B29",
+      "row": "Total Assets",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Total Assets                   225,544                    262,287                                       -"
+    },
+    {
+      "m": "current_assets",
+      "period": "current",
+      "raw": "168,796",
+      "factor": 1,
+      "src": "B29",
+      "row": "Current Assets",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Current Assets                  169,931                    168,796                                       -"
+    },
+    {
+      "m": "noncurrent_assets",
+      "period": "current",
+      "raw": "93,491",
+      "factor": 1,
+      "src": "B29",
+      "row": "Non-Current Assets",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Non-Current Assets                55,612                     93,491                Increasedue to acquisitionin goodwill ofandsubsidiariesother items"
+    },
+    {
+      "m": "current_liab",
+      "period": "current",
+      "raw": "65,087",
+      "factor": 1,
+      "src": "B29",
+      "row": "Current Liabilities",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Current Liabilities                 31,380                     65,087                       Increase in borrowings"
+    },
+    {
+      "m": "noncurrent_liab",
+      "period": "current",
+      "raw": "21,657",
+      "factor": 1,
+      "src": "B29",
+      "row": "Non-Current Liabilities",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Non-Current Liabilities               12,829                     21,657                                        -"
+    },
+    {
+      "m": "net_assets",
+      "period": "current",
+      "raw": "175,541",
+      "factor": 1,
+      "src": "B29",
+      "row": "Net Assets",
+      "col": "FY2026 (End of Dec 2025)",
+      "quote": "Net Assets                   181,333                    175,541                                       -"
+    },
+    {
+      "m": "cash_eq",
+      "period": "current",
+      "raw": "90,168",
+      "factor": 1,
+      "src": "B29",
+      "row": "Cash and Cash Equivalents at End of Period",
+      "col": "FY2026 (Apr 2025 - Dec 2025)",
+      "quote": "102,834                     90,168                              -               End of Period"
+    }
+  ]
+}

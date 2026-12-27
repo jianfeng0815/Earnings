@@ -1,0 +1,154 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "5,386",
+   "factor": 1,
+   "src": "A48",
+   "row": "Net sales",
+   "col": "Jan-Mar 2025",
+   "quote": "Net sales                                                                                    5,386            5,757                -6%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,757",
+   "factor": 1,
+   "src": "A48",
+   "row": "Net sales",
+   "col": "Jan-Mar 2024",
+   "quote": "Net sales                                                                                    5,386            5,757                -6%"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-5,662",
+   "factor": -1,
+   "src": "A47",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2025",
+   "quote": "Depreciation, amortization and impairment                                             -5,662             -7,493            -9,234              -13,771"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-7,493",
+   "factor": -1,
+   "src": "A47",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2024",
+   "quote": "Depreciation, amortization and impairment                                             -5,662             -7,493            -9,234              -13,771"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "4,322",
+   "factor": 1,
+   "src": "A47",
+   "row": "EBIT",
+   "col": "Jan-Mar 2025",
+   "quote": "EBIT                                                                        4,322           -13,344           3,535           -14,400"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-13,344",
+   "factor": 1,
+   "src": "A47",
+   "row": "EBIT",
+   "col": "Jan-Mar 2024",
+   "quote": "EBIT                                                                        4,322           -13,344           3,535           -14,400"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "current",
+   "raw": "1,077",
+   "factor": 1,
+   "src": "A47",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2025",
+   "quote": "Adjusted EBIT                                                                        1,077            1,046           3,344           4,984"
+  },
+  {
+   "m": "adj_ebit",
+   "period": "prior",
+   "raw": "1,046",
+   "factor": 1,
+   "src": "A47",
+   "row": "Adjusted EBIT",
+   "col": "Jan-Mar 2024",
+   "quote": "Adjusted EBIT                                                                        1,077            1,046           3,344           4,984"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "1,952",
+   "factor": 1,
+   "src": "A47",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2025",
+   "quote": "Adjusted EBITDA                                                                  1,952           2,006           6,754            8,931"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "2,006",
+   "factor": 1,
+   "src": "A47",
+   "row": "Adjusted EBITDA",
+   "col": "Jan-Mar 2024",
+   "quote": "Adjusted EBITDA                                                                  1,952           2,006           6,754            8,931"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "956",
+   "factor": 1,
+   "src": "A48",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2025",
+   "quote": "Free cash flow after working capital                                         956             -272              1,351              -819"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-272",
+   "factor": 1,
+   "src": "A48",
+   "row": "Free cash flow after working capital",
+   "col": "Jan-Mar 2024",
+   "quote": "Free cash flow after working capital                                         956             -272              1,351              -819"
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,671",
+   "factor": 1,
+   "src": "A50.1",
+   "row": "Cash flow from operating activities, SEK m",
+   "col": "Jan-Mar",
+   "quote": "Cash flow from operating activities, SEK m                      3,825         4,070         5,383         7,888         5,694          -362         470            1,712            1,671        3,492"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "7,180",
+   "factor": 1,
+   "src": "A50.1",
+   "row": "Total",
+   "col": "Jan-Mar",
+   "quote": "Total                                                    6,325         12,760         16,601        12,069         9,692         8,440       8,009        7,873         7,180         7,180"
+  },
+  {
+   "m": "game_dev_projects",
+   "period": "current",
+   "raw": "108",
+   "factor": 1,
+   "src": "A50.1",
+   "row": "Total",
+   "col": "Jan-Mar",
+   "quote": "Total                                                    160         223           221             141             141           127          128           118         108         108"
+  }
+ ]
+}

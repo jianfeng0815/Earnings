@@ -1,0 +1,11 @@
+UNIT segasammy 2025Q2 files 3 blocks 45 chars 115888 batches 4
+READ segasammy 2025Q2 (0, 11, 11)
+READ segasammy 2025Q2 (3, 18, 18)
+ASSEMBLE segasammy 2025Q2 重答未改善，保留原稿 [] []
+AUDIT segasammy 2025Q2 (1, 0, 0)
+AUDIT segasammy 2025Q2 (0, 3, 4)
+AUDIT segasammy 2025Q2 (3, 2, 8)
+AUDIT segasammy 2025Q2 (2, 4, 17)
+VERIFY segasammy 2025Q2 pass True errors 0 stats {'blocks': 45, 'batches': 4, 'source_chars': 116590, 'input_tokens': 92431, 'output_tokens': 341639, 'calls': 15, 'candidates': 57, 'facts': 57, 'facts_merged': 57, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 29, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 10}
+
+=== STDERR ===

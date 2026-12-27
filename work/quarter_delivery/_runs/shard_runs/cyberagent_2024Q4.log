@@ -1,0 +1,21 @@
+UNIT cyberagent 2024Q4 files 5 blocks 61 chars 160300 batches 5
+READ cyberagent 2024Q4 (2, 0, 0)
+READ cyberagent 2024Q4 (0, 0, 0)
+READ cyberagent 2024Q4 (1, 0, 0)
+READ cyberagent 2024Q4 (3, 0, 0)
+READ cyberagent 2024Q4 (4, 14, 14)
+FACTS cyberagent 2024Q4 (2, 40, 40)
+FACTS cyberagent 2024Q4 (1, 57, 57)
+FACTS cyberagent 2024Q4 (0, 57, 57)
+FACTS cyberagent 2024Q4 (4, 22, 22)
+FACTS cyberagent 2024Q4 (3, 12, 12)
+ASSEMBLE cyberagent 2024Q4 candidates 14 items 2
+AUDIT cyberagent 2024Q4 (2, 0, 0)
+AUDIT cyberagent 2024Q4 (0, 0, 0)
+AUDIT cyberagent 2024Q4 (1, 0, 0)
+AUDIT cyberagent 2024Q4 (3, 0, 1)
+AUDIT cyberagent 2024Q4 (4, 2, 2)
+VERIFY cyberagent 2024Q4 pass False errors 1 stats {'blocks': 61, 'batches': 5, 'source_chars': 161159, 'input_tokens': 102945, 'output_tokens': 242844, 'calls': 16, 'candidates': 14, 'facts': 54, 'facts_merged': 54, 'items': 2, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+  ERR 数字口径冲突: ['sh_equity', 'current'] 原文给出 [142991.0, 152859.0, 156590.0] (['A2', 'B1', 'C11'])
+
+=== STDERR ===

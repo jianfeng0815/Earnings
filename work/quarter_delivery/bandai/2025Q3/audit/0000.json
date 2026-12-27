@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《SD Gundam G Generation ETERNAL》新应用表现良好并获巨大成功。",
+   "ok": false,
+   "reason": "A6 仅截到逗号、未覆盖整句；本批可见原文只支持 new app/performed well，「并获巨大成功」依赖未给出的 C5 片段，不能核验为该块连续整句。"
+  },
+  {
+   "text": "产品数据：《ELDEN RING NIGHTREIGN》主机新作全球成功；《Tamagotchi Plaza》受欢迎。",
+   "ok": true,
+   "reason": "A6 连续整句逐字支持 In home console games、new title ELDEN RING NIGHTREIGN was a worldwide success 与 Tamagotchi Plaza became popular；无数字/日期/答者或因果夸大。"
+  },
+  {
+   "text": "分析：《Tamagotchi Plaza》受欢迎，报告称因与Toys and Hobby Business的话题协同效应。",
+   "ok": true,
+   "reason": "A6 连续整句逐字支持 became popular due to the synergistic effect of the topic with the Toys and Hobby Business；「报告称因」与 due to 的因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "本季 Digital Business 网络内容中，DRAGON BALL 系列、ONE PIECE 和 THE IDOLM@STER 系列等主要应用标题因持续面向用户的措施表现稳定。",
+   "quote": "In addition, major app titles such as the DRAGON BALL series, ONE PIECE and THE IDOLM@STER\n  series showed stable performance due to ongoing measures for users."
+  },
+  {
+   "code": "A7",
+   "fact": "本季 Amusement Business 中，街机游戏《Mobile Suit Gundam Extreme Versus 2 Infinite Boost》销售强劲。",
+   "quote": "In arcade games, sales of Mobile Suit Gundam Extreme Versus 2 Infinite Boost were strong."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《SD Gundam G Generation ETERNAL》新应用表现良好并获巨大成功。",
+   "reason": "可见 A6 引文不是整句且只支持 performed well；「并获巨大成功」所依赖的 C5 未作为本批原文块给出，无法核验连续整句，不应以该表述进表。"
+  }
+ ]
+}

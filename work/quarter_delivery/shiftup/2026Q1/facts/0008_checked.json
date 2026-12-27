@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "cash_from_ops",
+   "period": "current",
+   "raw": "80,876,030",
+   "factor": 0.001,
+   "src": "A108",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "영업에서 창출된 현금흐름                                                     80,876,030",
+   "file": "2026Q1_earnings_Shift_Up_DART_분기보고서_2026.03.txt",
+   "page": 108
+  },
+  {
+   "m": "cash_from_ops",
+   "period": "prior",
+   "raw": "64,346,078",
+   "factor": 0.001,
+   "src": "A109",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "영업에서 창출된 현금흐름                                                     64,346,078",
+   "file": "2026Q1_earnings_Shift_Up_DART_분기보고서_2026.03.txt",
+   "page": 109
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "37,796",
+   "factor": 1,
+   "src": "A117",
+   "row": "(연결)당기순이익(백만원)",
+   "col": "제14기 1분기",
+   "quote": "(연결)당기순이익(백만원)                 37,796        191,430            -",
+   "file": "2026Q1_earnings_Shift_Up_DART_분기보고서_2026.03.txt",
+   "page": 117
+  },
+  {
+   "m": "cancel_shares",
+   "period": "current",
+   "raw": "330,000",
+   "factor": 1e-06,
+   "src": "A118",
+   "row": "자기주식의 소각",
+   "col": "(주2)",
+   "quote": "2026년 3월 31일 보통주 330,000주(자기주식)를 소각하였습니다. 배당가능이익 범위내에서 취득한",
+   "file": "2026Q1_earnings_Shift_Up_DART_분기보고서_2026.03.txt",
+   "page": 118
+  }
+ ]
+}

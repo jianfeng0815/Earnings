@@ -1,0 +1,55 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：PRAGMATA 4月17日登陆PlayStation 5、XBOX Series X|S、PC和Nintendo Switch 2。",
+   "ok": false,
+   "reason": "A4逐字只给in April；4月17日依赖的B7不是本批原文块中的连续整句，日期不受本批块逐字支持。"
+  },
+  {
+   "text": "产品数据：Devil May Cry 5累计销量超过14 million units，受登陆新硬件支持。",
+   "ok": false,
+   "reason": "数字和产品名可见，但A4引文停在new hardware，截断完整支持句，不覆盖整句且未完整覆盖支持因素。"
+  },
+  {
+   "text": "分析：因积极定价措施，ResidentEvilRequiem累计销量超过8 million units",
+   "ok": false,
+   "reason": "A4逐字为Resident Evil Requiem，而要点写ResidentEvilRequiem；产品名不满足逐字支持，basis还列无本批可核验正文的B7。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "PRAGMATA 本季全球销量超过2.5 million units。",
+   "quote": "In the Digital Contents business, the Company released all-new IP PRAGMATA (for PlayStation 5, XBOX Series X|S,\nPC, and Nintendo Switch 2) in April, representing a novel science-fiction action-adventure game. The Company built\na fanbase for the game through robust promotional activities and other measures, leading to a favorable performance\nof over 2.5 million units sold worldwide."
+  },
+  {
+   "code": "A4",
+   "fact": "Devil May Cry 5 Devil Hunter Edition 于6月在 Nintendo Switch 2 发行，进一步扩展 Devil May Cry 系列多平台支持。",
+   "quote": "In addition, the Company released Devil May Cry 5 Devil Hunter Edition\nfor Nintendo Switch 2 in June, further expanding multi-platform support for its major Devil May Cry series."
+  },
+  {
+   "code": "A4",
+   "fact": "Monster Hunter Wilds: Ascendance 被公布 2027 release window，定位为 Monster Hunter Wilds 的 massive expansion。",
+   "quote": "Unit sales of past titles in\nthe Monster Hunter series also increased after the Company announced a 2027 release window for Monster Hunter\nWilds: Ascendance, a massive expansion for Monster Hunter Wilds, which is a major title in the same flagship series\nthat was released in 2025."
+  },
+  {
+   "code": "A5",
+   "fact": "Biohazard RE:3 作为 new smart pachislo model 于5月发行，销量 17 thousand units。",
+   "quote": "In May, the Company released Biohazard RE:3, a new smart\npachislo model that leverages the Company’s major Resident Evil series IP. This model sold 17 thousand units,\ncontributing to revenue."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：PRAGMATA 4月17日登陆PlayStation 5、XBOX Series X|S、PC和Nintendo Switch 2。",
+   "reason": "4月17日只来自不可核验为连续整句的B7短句，A4仅支持in April；日期/引文不合格，不应按当前表述进表。"
+  },
+  {
+   "text": "产品数据：Devil May Cry 5累计销量超过14 million units，受登陆新硬件支持。",
+   "reason": "引文截断完整因果句，只保留部分支持因素，核验不合格，不应按该引文进表。"
+  },
+  {
+   "text": "分析：因积极定价措施，ResidentEvilRequiem累计销量超过8 million units",
+   "reason": "产品名写作ResidentEvilRequiem，原文逐字为Resident Evil Requiem；名称不符且basis含不可核验B7，不应进表。"
+  }
+ ]
+}

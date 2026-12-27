@@ -1,0 +1,85 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Kingdom Come: Deliverance II》定档2025年2月11日全球发行，平台列PC、PS5、XB X|S",
+   "ok": false,
+   "reason": "A10只连续给出平台行，A8本批只写11th of February 2025 release；确认global release的A2不在本批原文块，不能核验其连续整句与范围。"
+  },
+  {
+   "text": "新品管线：《Star Wars: Unlimited Set 3, Twilight of the Republic》将在2024末季、Q3 fiscal year发布",
+   "ok": false,
+   "reason": "A12连续完整句只支持last quarter of calendar 2024；Q3 fiscal year来自不在本批原文块的D.2，无法核验该引文及范围。"
+  },
+  {
+   "text": "战略指引：Satisfactory仍Early Access，完整版预计本季发布，主机版本年晚些时候推出",
+   "ok": false,
+   "reason": "A8引文从while开始，只是原句后半、不覆盖整句；D.1不在本批原文块，本批也不支持consoles later in the year。"
+  },
+  {
+   "text": "战略指引：Dead Island 2免费更新和game mode定于October 22nd上线，带来新内容与功能",
+   "ok": true,
+   "reason": "A8引文为连续完整句，逐字支持Dead Island 2、free update and game mode、October 22nd、bringing a wave of new content and features及计划状态。"
+  },
+  {
+   "text": "产品数据：Board Game Arena近期突破10M lifetime users，BGA每月five million hours played",
+   "ok": true,
+   "reason": "A13两句连续完整，逐字支持Board Game Arena/BGA、10M lifetime users recently、five million hours played each month及发生状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A8",
+   "fact": "本季（Q2）新发行包括 Disney Epic Mickey: Rebrushed、Monster Jam Showdown、Space for Sale、Warhammer 40,000: Speed Freeks、Nobody Wants to Die。",
+   "quote": "In Q2, new releases include Disney Epic Mickey: Rebrushed, Monster Jam Showdown, Space for Sale, Warhammer 40,000: Speed Freeks and Nobody Wants to Die."
+  },
+  {
+   "code": "A8",
+   "fact": "Remnant II 的第三个也是最终 DLC The Dark Horizon 本季设定发布。",
+   "quote": "Additionally, the third and final DLC for Remnant II, called The Dark Horizon, is set for release, while the full release of Satisfactory (currently in Early Access) is also expected in the quarter."
+  },
+  {
+   "code": "A9",
+   "fact": "本季已完成并发行游戏的释放包括 Gigantic: Rampage Edition、Dead Island 2 DLC、Remnant II DLC。",
+   "quote": "The finalized value of the completed and released games during the quarter amounted to SEK 336 million (803), driven by the release of Gigantic: Rampage Edition, Dead Island 2 DLC and Remnant II DLC."
+  },
+  {
+   "code": "A11",
+   "fact": "Mobile Games 本季最强产品为 Sudoku.com、BlockuDoku、Alien Invasion、Art Puzzle、Jigsaw Puzzles。",
+   "quote": "The strongest titles in the quarter were Sudoku.com, BlockuDoku, Alien Invasion, Art Puzzle and Jigsaw Puzzles."
+  },
+  {
+   "code": "A13",
+   "fact": "Asmodee 本季上市新作包括 CATAN – New Energies、Star Wars: Bounty Hunter、Harmonies、Word Traveler、Let’s Hit Each Other with Fake Swords、Dixit Universe Access+。",
+   "quote": "Asmodee had a strong pipeline of novelties and new releases in the quarter. A number of new titles reached the market including CATAN – New Energies from CATAN Studio, Star Wars: Bounty Hunter from Zygomatic, Harmonies from Libellud, Word Traveler from Office Dog, Let’s Hit Each Other with Fake Swords from Exploding Kittens and a new addition to the Access+ range: Dixit Universe Access+."
+  },
+  {
+   "code": "A13",
+   "fact": "7月 Asmodee 已发行 Star Wars: Unlimited Set 2 Shadows of the Galaxy、Arkham Horror RPG、The Mandalorian™: Adventures、Survive the Island。",
+   "quote": "In July Asmodee released Star Wars: Unlimited Set 2 Shadows of the Galaxy, receiving positive reviews from the community, Arkham Horror RPG, The Mandalorian™: Adventures and Survive the Island."
+  },
+  {
+   "code": "A13",
+   "fact": "LEGO 合作的首款产品 Monkey Palace 定于 coming quarter 发布并开启合作。",
+   "quote": "In early August Asmodee announced that they have entered a multi-year partnership with the LEGO Group, joining forces to create and distribute new shared play experiences. The partnership will create an exciting range of high-quality LEGO board games for all types of players. Monkey Palace, slated to release in the coming quarter, will kick off the partnership and will be followed next year with a new LEGO boardgame in development named Brick Like This!."
+  },
+  {
+   "code": "A14",
+   "fact": "The Lord of the Rings: Return to Moria™ 本月将在 Steam 和 Xbox 发行。",
+   "quote": "The most recent partner release, the PC/Console game: The Lord of the Rings: Return to Moria™ is set for release on Steam and Xbox this month, providing an opportunity to broaden the player base and financial performance."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Kingdom Come: Deliverance II》定档2025年2月11日全球发行，平台列PC、PS5、XB X|S",
+   "reason": "全球发行与完整定档句依赖本批原文块看不到的A2引文；本批A8/A10不能逐字核验该范围状态及整句。"
+  },
+  {
+   "text": "新品管线：《Star Wars: Unlimited Set 3, Twilight of the Republic》将在2024末季、Q3 fiscal year发布",
+   "reason": "Q3 fiscal year依赖本批原文块看不到的D.2引文；本批A12只支持last quarter of calendar 2024。"
+  },
+  {
+   "text": "战略指引：Satisfactory仍Early Access，完整版预计本季发布，主机版本年晚些时候推出",
+   "reason": "A8引文截断原句、不覆盖整句；主机版本年晚些时候只见于本批原文块看不到的D.1，无法核验。"
+  }
+ ]
+}

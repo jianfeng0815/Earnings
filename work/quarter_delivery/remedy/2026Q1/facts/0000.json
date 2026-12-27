@@ -1,0 +1,744 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "13.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "Revenue",
+   "col": "January–March 2026",
+   "quote": "Revenue decreased by -1.9% to EUR 13.1 (13.4) million."
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "(13.4)",
+   "factor": 1,
+   "src": "A2",
+   "row": "Revenue",
+   "col": "comparison period in the previous year",
+   "quote": "Revenue decreased by -1.9% to EUR 13.1 (13.4) million."
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "-1.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2026",
+   "quote": "Growth in revenue, %                                       -1.9%        24.1%        17.5%"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "prior",
+   "raw": "24.1%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2025",
+   "quote": "Growth in revenue, %                                       -1.9%        24.1%        17.5%"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "8.2",
+   "factor": 1,
+   "src": "A8",
+   "row": "Development fees",
+   "col": "January–March 2026",
+   "quote": "8.2 (10.7) million. Game sales and royalties increased to EUR 5.0 (2.6) million. For the"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "(10.7)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Development fees",
+   "col": "comparison period",
+   "quote": "8.2 (10.7) million. Game sales and royalties increased to EUR 5.0 (2.6) million. For the"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "5.0",
+   "factor": 1,
+   "src": "A8",
+   "row": "Game sales and royalties",
+   "col": "January–March 2026",
+   "quote": "8.2 (10.7) million. Game sales and royalties increased to EUR 5.0 (2.6) million. For the"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "(2.6)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Game sales and royalties",
+   "col": "comparison period",
+   "quote": "8.2 (10.7) million. Game sales and royalties increased to EUR 5.0 (2.6) million. For the"
+  },
+  {
+   "m": "other_op_income",
+   "period": "current",
+   "raw": "65",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Other operating income",
+   "col": "1–3/2026",
+   "quote": "Other operating income                                    65            0            0"
+  },
+  {
+   "m": "other_op_income",
+   "period": "prior",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Other operating income",
+   "col": "1–3/2025",
+   "quote": "Other operating income                                    65            0            0"
+  },
+  {
+   "m": "materials_services",
+   "period": "current",
+   "raw": "-1,228",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Materials and services",
+   "col": "1–3/2026",
+   "quote": "Materials and services                                        -1,228         -2,585       -12,240"
+  },
+  {
+   "m": "materials_services",
+   "period": "prior",
+   "raw": "-2,585",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Materials and services",
+   "col": "1–3/2025",
+   "quote": "Materials and services                                        -1,228         -2,585       -12,240"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "6.3",
+   "factor": 1,
+   "src": "A8",
+   "row": "Personnel expenses",
+   "col": "January–March 2026",
+   "quote": "external development expenses in the game projects. Personnel expenses, at EUR 6.3"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-6,036",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Personnel expenses",
+   "col": "1–3/2025",
+   "quote": "Personnel expenses                                          -6,341         -6,036       -24,896"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "1.9",
+   "factor": 1,
+   "src": "A8",
+   "row": "Depreciation expenses",
+   "col": "January–March 2026",
+   "quote": "number of personnel during the reporting period. Depreciation expenses were EUR 1.9"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-1,288",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Depreciation, amortization and impairment",
+   "col": "1–3/2025",
+   "quote": "Depreciation, amortization and impairment                     -1,901         -1,288       -26,206"
+  },
+  {
+   "m": "other_opex",
+   "period": "current",
+   "raw": "2.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Other operating expenses",
+   "col": "January–March 2026",
+   "quote": "Firebreak related depreciation. Other operating expenses, at EUR 2.7 million, also"
+  },
+  {
+   "m": "other_opex",
+   "period": "prior",
+   "raw": "-2,195",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Other operating expenses",
+   "col": "1–3/2025",
+   "quote": "Other operating expenses                                     -2,707         -2,195       -11,031"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "2.9",
+   "factor": 1,
+   "src": "A2",
+   "row": "EBITDA",
+   "col": "January–March 2026",
+   "quote": "EBITDA was EUR 2.9 (2.6) million."
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "(2.6)",
+   "factor": 1,
+   "src": "A2",
+   "row": "EBITDA",
+   "col": "comparison period in the previous year",
+   "quote": "EBITDA was EUR 2.9 (2.6) million."
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "22.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "1–3/2026",
+   "quote": "EBITDA, % of revenue                                   22.3%        19.3%        19.1%"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "19.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "1–3/2025",
+   "quote": "EBITDA, % of revenue                                   22.3%        19.3%        19.1%"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "1.0",
+   "factor": 1,
+   "src": "A2",
+   "row": "Operating profit (EBIT)",
+   "col": "January–March 2026",
+   "quote": "Operating profit (EBIT) was EUR 1.0 (1.3) million, and the operating profit margin"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "(1.3)",
+   "factor": 1,
+   "src": "A2",
+   "row": "Operating profit (EBIT)",
+   "col": "comparison period in the previous year",
+   "quote": "Operating profit (EBIT) was EUR 1.0 (1.3) million, and the operating profit margin"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "current",
+   "raw": "7.8%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2026",
+   "quote": "Operating profit, % of revenue                              7.8%         9.7%        -25.0%"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "prior",
+   "raw": "9.7%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2025",
+   "quote": "Operating profit, % of revenue                              7.8%         9.7%        -25.0%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "752",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "1–3/2026",
+   "quote": "PROFIT (LOSS) BEFORE INCOME TAXES                   752         1,099       -15,703"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "1,099",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "1–3/2025",
+   "quote": "PROFIT (LOSS) BEFORE INCOME TAXES                   752         1,099       -15,703"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "-276",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Income taxes",
+   "col": "1–3/2026",
+   "quote": "Income taxes                                               -276          -509         2,673"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "-509",
+   "factor": -0.001,
+   "src": "A14",
+   "row": "Income taxes",
+   "col": "1–3/2025",
+   "quote": "Income taxes                                               -276          -509         2,673"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "0.5",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2026",
+   "quote": "Result for review period                                             0.5             0.6           -13.0"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "0.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2025",
+   "quote": "Result for review period                                             0.5             0.6           -13.0"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "8.3",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from operations",
+   "col": "January–March 2026",
+   "quote": "Cash flow from operations was EUR 8.3 (-6.6) million."
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "(-6.6)",
+   "factor": 1,
+   "src": "A2",
+   "row": "Cash flow from operations",
+   "col": "comparison period in the previous year",
+   "quote": "Cash flow from operations was EUR 8.3 (-6.6) million."
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-3.2",
+   "factor": 1,
+   "src": "A8",
+   "row": "Remedy’s cash flow from investing activities",
+   "col": "January–March 2026",
+   "quote": "EUR -3.2 (-3.4) million and cash flow from financing activities amounted to EUR -0.4"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "(-3.4)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Remedy’s cash flow from investing activities",
+   "col": "comparison period",
+   "quote": "EUR -3.2 (-3.4) million and cash flow from financing activities amounted to EUR -0.4"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-0.4",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from financing activities",
+   "col": "January–March 2026",
+   "quote": "EUR -3.2 (-3.4) million and cash flow from financing activities amounted to EUR -0.4"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "(-0.3)",
+   "factor": 1,
+   "src": "A8",
+   "row": "cash flow from financing activities",
+   "col": "comparison period",
+   "quote": "(-0.3) million. In the comparison period, the cash flow from investing activities"
+  },
+  {
+   "m": "net_cash_flow",
+   "period": "current",
+   "raw": "4.7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Remedy’s net cash flow",
+   "col": "January–March 2026",
+   "quote": "In January‒March 2026, Remedy’s net cash flow was EUR 4.7 (-10.3) million. Cash"
+  },
+  {
+   "m": "net_cash_flow",
+   "period": "prior",
+   "raw": "(-10.3)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Remedy’s net cash flow",
+   "col": "comparison period",
+   "quote": "In January‒March 2026, Remedy’s net cash flow was EUR 4.7 (-10.3) million. Cash"
+  },
+  {
+   "m": "capex",
+   "period": "current",
+   "raw": "3.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2026",
+   "quote": "Capital expenditures                                                3.3             3.8           14.3"
+  },
+  {
+   "m": "capex",
+   "period": "prior",
+   "raw": "3.8",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2025",
+   "quote": "Capital expenditures                                                3.3             3.8           14.3"
+  },
+  {
+   "m": "capdev_payments",
+   "period": "current",
+   "raw": "-3,031",
+   "factor": -0.001,
+   "src": "A17",
+   "row": "Includes capitalized development costs",
+   "col": "January-March 2026",
+   "quote": "*Includes capitalized development costs in January-March 2026 EUR -3,031 (in January-March 2025 EUR"
+  },
+  {
+   "m": "capdev_payments",
+   "period": "prior",
+   "raw": "-3,049",
+   "factor": -0.001,
+   "src": "A17",
+   "row": "Includes capitalized development costs",
+   "col": "January-March 2025",
+   "quote": "-3,049) thousand."
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "86.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2026",
+   "quote": "Balance sheet total                                              86.1           97.4           87.5"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "97.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2025",
+   "quote": "Balance sheet total                                              86.1           97.4           87.5"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "14,389",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Cash and cash equivalents",
+   "col": "March 31, 2026",
+   "quote": "Cash and cash equivalents                    14,389             10,704                9,641"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "10,704",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Cash and cash equivalents",
+   "col": "March 31, 2025",
+   "quote": "Cash and cash equivalents                    14,389             10,704                9,641"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "current",
+   "raw": "34.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "1–3/2026",
+   "quote": "Cash and liquid investments                                      34.0           28.0           29.4"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "28.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "1–3/2025",
+   "quote": "Cash and liquid investments                                      34.0           28.0           29.4"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "15.9",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2026",
+   "quote": "Net cash                                                       15.9           12.3           11.1"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "12.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2025",
+   "quote": "Net cash                                                       15.9           12.3           11.1"
+  },
+  {
+   "m": "receivables",
+   "period": "current",
+   "raw": "8,258",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Trade and other receivables",
+   "col": "March 31, 2026",
+   "quote": "Trade and other receivables                     8,258             15,492              15,402"
+  },
+  {
+   "m": "receivables",
+   "period": "prior",
+   "raw": "15,492",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Trade and other receivables",
+   "col": "March 31, 2025",
+   "quote": "Trade and other receivables                     8,258             15,492              15,402"
+  },
+  {
+   "m": "payables",
+   "period": "current",
+   "raw": "9,982",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Trade and other payables",
+   "col": "March 31, 2026",
+   "quote": "Trade and other payables                       9,982              11,467              12,491"
+  },
+  {
+   "m": "payables",
+   "period": "prior",
+   "raw": "11,467",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Trade and other payables",
+   "col": "March 31, 2025",
+   "quote": "Trade and other payables                       9,982              11,467              12,491"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "14,921",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Convertible bonds",
+   "col": "March 31, 2026",
+   "quote": "Convertible bonds                            14,921              13,402              14,838"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "prior",
+   "raw": "13,402",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Convertible bonds",
+   "col": "March 31, 2025",
+   "quote": "Convertible bonds                            14,921              13,402              14,838"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "28,524",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL LIABILITIES",
+   "col": "March 31, 2026",
+   "quote": "TOTAL LIABILITIES                           28,524              27,617              30,954"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "27,617",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL LIABILITIES",
+   "col": "March 31, 2025",
+   "quote": "TOTAL LIABILITIES                           28,524              27,617              30,954"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "57,616",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL EQUITY",
+   "col": "March 31, 2026",
+   "quote": "TOTAL EQUITY                               57,616              69,785              56,594"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "69,785",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL EQUITY",
+   "col": "March 31, 2025",
+   "quote": "TOTAL EQUITY                               57,616              69,785              56,594"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "68.6%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2026",
+   "quote": "Equity ratio, %                                         68.6%        73.9%        67.4%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "73.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2025",
+   "quote": "Equity ratio, %                                         68.6%        73.9%        67.4%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-27.7%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2026",
+   "quote": "Net gearing, %                                           -27.7%        -17.6%        -19.7%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-17.6%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2025",
+   "quote": "Net gearing, %                                           -27.7%        -17.6%        -19.7%"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "current",
+   "raw": "22.1",
+   "factor": 1,
+   "src": "A9",
+   "row": "The total amount of capitalized product development expenses",
+   "col": "March 31, 2026",
+   "quote": "development expenses was EUR 22.1 (29.3) million on March 31, 2026. Currently, the"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "prior",
+   "raw": "(29.3)",
+   "factor": 1,
+   "src": "A9",
+   "row": "The total amount of capitalized product development expenses",
+   "col": "comparison period",
+   "quote": "development expenses was EUR 22.1 (29.3) million on March 31, 2026. Currently, the"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "391",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2026",
+   "quote": "Headcount at the end of period                               391          373          387"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "373",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2025",
+   "quote": "Headcount at the end of period                               391          373          387"
+  },
+  {
+   "m": "fte_avg",
+   "period": "current",
+   "raw": "374",
+   "factor": 1,
+   "src": "A9",
+   "row": "The average number of personnel (FTE)",
+   "col": "reporting period",
+   "quote": "(FTE) was 374 (363) during the reporting period, growing 3.0%."
+  },
+  {
+   "m": "fte_avg",
+   "period": "prior",
+   "raw": "(363)",
+   "factor": 1,
+   "src": "A9",
+   "row": "The average number of personnel (FTE)",
+   "col": "comparison period",
+   "quote": "(FTE) was 374 (363) during the reporting period, growing 3.0%."
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,640,451",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "Number of shares at the end of period",
+   "col": "March 31, 2026",
+   "quote": "Number of shares at the end of period           13,640,451      13,585,151      13,640,451"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,585,151",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "Number of shares at the end of period",
+   "col": "March 31, 2025",
+   "quote": "Number of shares at the end of period           13,640,451      13,585,151      13,640,451"
+  }
+ ]
+}

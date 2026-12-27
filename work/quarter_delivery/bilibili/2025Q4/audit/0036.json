@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《San Guo: Mou Ding Tian Xia》2024年6月上线，2025形成全年贡献",
+   "ok": false,
+   "reason": "A26.1不在本批原文块，June 2024上线无法核验；B1.1引文只是连续句中片段，未覆盖整句，省略primarily driven及并列的Escape from Duckov因素，也未给出上线月份。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B1.1",
+   "fact": "《Escape from Duckov》作为公司自研游戏于2025年第四季度上线",
+   "quote": "and the launch of its\nin-house\ndeveloped game,\nEscape from Duckov\n, in the\nfourth quarter of 2025."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《San Guo: Mou Ding Tian Xia》2024年6月上线，2025形成全年贡献",
+   "reason": "2024年6月上线是往期上线，2025全年贡献属于收入贡献/财务口径；不是本季上线、定档、测试、更新或产品KPI，且可见引文未覆盖整句。"
+  }
+ ]
+}

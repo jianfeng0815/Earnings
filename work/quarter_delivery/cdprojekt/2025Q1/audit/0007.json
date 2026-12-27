@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Phantom Liberty自2023年9月发行以来全球销量超1000万份，20个多月达成。",
+   "ok": false,
+   "reason": "事实数字日期基本支持，但 basis 从原句中段起，未覆盖原文完整句；按要求不合规判 false。"
+  },
+  {
+   "text": "产品数据：The Witcher 3全球销量现已超过6000万份。",
+   "ok": false,
+   "reason": "产品名、6000万份和现在完成状态支持，但引文截掉主句引导语，未覆盖原文整句。"
+  },
+  {
+   "text": "产品数据：The Witcher 3: Wild Hunt过去十年产生2.4 billion PLN收入。",
+   "ok": false,
+   "reason": "纯财务复述/往期累计收入，不是本季发生或将发生的产品事实；规则一律 false。"
+  },
+  {
+   "text": "战略指引：截至4月底开发团队超730人，The Witcher 4团队超420人专注制作；Cyberpunk 2进入预制作，为今年主要招聘重点。",
+   "ok": true,
+   "reason": "连续完整摘录两句，730/420/截至4月底/制作阶段/预制作/今年招聘重点及 will be 计划状态均逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "4月2日 Nintendo Direct 公布 Cyberpunk 2077: Ultimate Edition 为 Nintendo Switch 2 首发游戏，并将于 2025年6月5日随主机推出。",
+   "quote": "On April 2nd, during the highly anGcipated Nintendo Direct conference, we revealed that\nCyberpunk 2077: UlGmate EdiGon would be a launch Gtle for the brand-new Nintendo Switch\n2, debuGng alongside the console on June 5th, 2025 – which is just a week away!"
+  },
+  {
+   "code": "C.1",
+   "fact": "Cyberpunk 2077: Ultimate Edition 的 Nintendo Switch 2 体验并非简单移植，而是针对 Nintendo Switch 2 的创新功能专门定制。",
+   "quote": "This isn't just a simple port. Our teams have worked diligently to tailor the Cyberpunk 2077:\nUlGmate EdiGon experience speciﬁcally for the innovaGve capabiliGes of Nintendo Switch 2."
+  },
+  {
+   "code": "C.1",
+   "fact": "Cyberpunk 2 此前代号 Project Orion，几周前成功结束概念阶段。",
+   "quote": "I'm pleased to share that\nCyberpunk 2, which we had previously referred to as Project Orion, successfully concluded its\nconcept phase a few weeks ago and has transiGoned into pre-producGon. Thus, we are well\non our way towards delivering the next big Cyberpunk game in due Gme."
+  },
+  {
+   "code": "C.2",
+   "fact": "本季问答说明：三个未公布项目指此前任何沟通中未具体暗示/提及的项目；Hadar 因已被长期谈论而不属于这三个未公布项目。",
+   "quote": "Q2: What exactly do you understand by the three unannounced projects? For example – do\nyou count a project like Hadar in the number – which is not revealed yet, but menGoned in\nthe pipeline – or projects that you have not menGoned before?\n\nMN: I’m happy to deal with this one. Unannounced projects are projects which have not\nbeen hinted at speciﬁcally at any point. So, Hadar would not be one of those projects because\nalthough we have not said anything speciﬁc about Hadar or delved into any details involving\nit, we have been talking about it for a while. So, these are projects that have not been\nmenGoned in any kind of communicaGon by us before. I hope that addresses the quesGon."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：The Witcher 3: Wild Hunt过去十年产生2.4 billion PLN收入。",
+   "reason": "纯财务复述/往期累计收入，不应作为游戏行业财报 Model 的本季产品事实进表。"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "312,982",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2025",
+   "col": "Total assets",
+   "quote": "Year ended March 31, 2025              312,982                     226,303                     72.3                    540.68",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "243,476",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2024",
+   "col": "Total assets",
+   "quote": "Year ended March 31, 2024              243,476                     195,081                     80.1                    466.44",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "86,678",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total liabilities as of the end of the fiscal year ended March 31, 2025",
+   "col": "",
+   "quote": "end of the previous fiscal year to 86,678 million yen. The primary increases were 19,907 million yen in deferred",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 6
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "226,303",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2025",
+   "col": "Net assets",
+   "quote": "Year ended March 31, 2025              312,982                     226,303                     72.3                    540.68",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "195,081",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2024",
+   "col": "Net assets",
+   "quote": "Year ended March 31, 2024              243,476                     195,081                     80.1                    466.44",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "150,426",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2025",
+   "col": "Ending balance of cash and cash equivalents",
+   "quote": "Year ended March 31, 2025               67,618                         (7,273)                  (18,735)                  150,426",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "109,091",
+   "factor": 1,
+   "src": "A1",
+   "row": "Year ended March 31, 2024",
+   "col": "Ending balance of cash and cash equivalents",
+   "quote": "Year ended March 31, 2024               36,921                         (5,962)                  (15,969)                  109,091",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "53",
+   "factor": 1,
+   "src": "A5",
+   "row": "total number of stores",
+   "col": "",
+   "quote": "closing 1 store, bringing the total number of stores to 53.",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 5
+  }
+ ]
+}

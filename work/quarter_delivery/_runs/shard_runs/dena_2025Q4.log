@@ -1,0 +1,15 @@
+UNIT dena 2025Q4 files 3 blocks 21 chars 73144 batches 3
+READ dena 2025Q4 (0, 1, 1)
+READ dena 2025Q4 (2, 1, 1)
+READ dena 2025Q4 (1, 4, 4)
+FACTS dena 2025Q4 (0, 4, 4)
+FACTS dena 2025Q4 (1, 4, 4)
+ASSEMBLE dena 2025Q4 candidates 6 items 3
+AUDIT dena 2025Q4 (2, 0, 1)
+AUDIT dena 2025Q4 (0, 1, 0)
+AUDIT dena 2025Q4 (1, 2, 1)
+VERIFY dena 2025Q4 pass False errors 2 stats {'blocks': 21, 'batches': 3, 'source_chars': 73478, 'input_tokens': 48872, 'output_tokens': 123545, 'calls': 9, 'candidates': 6, 'facts': 6, 'facts_merged': 6, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 2, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+
+=== STDERR ===

@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Remnant 2》、Payday 3去年1.4 billion净销售；今年新游Epic Mickey、Monster Jam、Satisfactory为0.3 billion",
+   "ok": false,
+   "reason": "引文连续覆盖两句且产品名/数字一致，但属净销售贡献的纯财务复述，规则要求 false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "LEGO Monkey Palace 和 the Lord of the Rings Duel for Middle-Earth 两款桌游在 Q3 首日正式上架，9 月底已有向经销商的提前铺货。",
+   "quote": "LEGO Monkey Palace and the Lord of the Rings Duel for Middle-Earth. Both games were officially hitting the stores in the first days of Q3, but we did have early sell-in to resellers towards the end of September."
+  },
+  {
+   "code": "C.2",
+   "fact": "Star Wars Unlimited 的 set three, Twilight of the First Republic 将在 Q3 发行。",
+   "quote": "In Q3, alongside Monkey Palace and Lord of the Rings Duel for Middle-Earth, most notable release is the highly expected Star Wars Unlimited, which will release its set three, Twilight of the First Republic."
+  },
+  {
+   "code": "C.2",
+   "fact": "本季明确第二款 Lord of the Rings 游戏 The Fellowship of the Ring（trick-taking game）预计 Q4 上架。",
+   "quote": "We also look forward for the release of our second Lord of the Rings game, The Fellowship of the Ring, a trick-taking game that is expected to hit the shelves in Q4."
+  },
+  {
+   "code": "C.2",
+   "fact": "Tomba Special Edition 于 8 月 1 日推出，且管理层称除核心实体业务外也将带来数字业务。",
+   "quote": "And here on screen you can see two recent releases of Tomba Special Edition, one of my favorite games from the 90s. launched August 1st. core physical business to a lot of fans, but also it will generate digital business."
+  },
+  {
+   "code": "C.2",
+   "fact": "Sonic Generations Collector's Edition 与 Sega 合作在本季发行。",
+   "quote": "And in collaboration with our dear business partner of Sega, they released Sonic Generations Collector's Edition during the quarter to a lot of excited fans."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Remnant 2》、Payday 3去年1.4 billion净销售；今年新游Epic Mickey、Monster Jam、Satisfactory为0.3 billion",
+   "reason": "纯财务净销售贡献复述；无本季上线/定档/测试/更新或具体游戏业务说明，按规则应删除。"
+  }
+ ]
+}

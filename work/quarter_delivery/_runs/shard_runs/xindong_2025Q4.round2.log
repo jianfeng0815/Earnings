@@ -1,0 +1,16 @@
+UNIT xindong 2025Q4 files 1 blocks 201 chars 310387 batches 10
+VERIFY xindong 2025Q4 pass False errors 12 stats {'blocks': 201, 'batches': 10, 'source_chars': 313514, 'input_tokens': 260913, 'output_tokens': 187070, 'calls': 21, 'candidates': 26, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 24}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 6 批缺 facts 答案
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 8 批缺 facts 答案
+  ERR 覆盖: 第 9 批缺 facts 答案
+  ERR 要点#5: 禁用套话 表现强劲
+  ERR 要点#8: 禁用套话 亮眼
+
+=== STDERR ===

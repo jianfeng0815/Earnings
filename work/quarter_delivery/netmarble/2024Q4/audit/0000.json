@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：收入贡献前列：MARVEL Contest of Champions 13%、Jackpot World 8%、Lotsa Slots 8%。",
+   "ok": true,
+   "reason": "A6引文为从bullet到etc.的连续摘录并覆盖整句；三款名称及13%/8%/8%与Top revenue generators列表一致。"
+  },
+  {
+   "text": "产品数据：收入贡献前列另含 The Seven Deadly Sins: GRAND CROSS 5%。",
+   "ok": true,
+   "reason": "同一A6连续整句引文；The Seven Deadly Sins: GRAND CROSS 5%在同一Top revenue generators列表中，范围和状态一致。"
+  },
+  {
+   "text": "新品管线：RF ONLINE NEXT 将于3月20日上线，开启9款新游发布。",
+   "ok": true,
+   "reason": "A9引文为连续整句；RF ONLINE NEXT (Mar. 20th)、Starting with、9 new games和will be released均对应，开启为顺承非强因果。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A6",
+   "fact": "A6 的 Top revenue generators 还列出 Cash Frenzy 7%、Solo Leveling:ARISE 6%、Raven2 5% 等收入贡献产品 KPI。",
+   "quote": "•  Top revenue generators were evenly distributed: MARVEL Contest of Champions 13%,\n                  Jackpot World 8%, Lotsa Slots 8%, Cash Frenzy 7%, Solo Leveling:ARISE 6%, Raven2 5%,"
+  },
+  {
+   "code": "A9",
+   "fact": "Game of Thrones: Kingsroad 与 The Seven Deadly Sins: Origin 被明确列为本次将发布的新游名称。",
+   "quote": "•  Starting with the launch of RF ONLINE NEXT (Mar. 20th), 9 new games including\n             Game of Thrones: Kingsroad and The Seven Deadly Sins: Origin will be released"
+  },
+  {
+   "code": "A9",
+   "fact": "1H25/2H25 NEW LINEUPS 还列出 The RED (TBD)、MONGIL: STAR DIVE、Seven Knights Re:BIRTH、The King of Fighters AFK、Project SOL、Solo Leveling:ARISE 等新品。",
+   "quote": "                   1H25                                          2H25\n\n\n\n\n          RF ONLINE NEXT        Game of Thrones: Kingsroad           The RED (TBD)       The Seven Deadly Sins: Origin     MONGIL: STAR DIVE\n                                                                                                                  Global / Open World RPG            Global / Action RPG            Korea / MMORPG              Global / Open World Action RPG            Korea / MMORPG\n\n\n\n\n        Seven Knights Re:BIRTH        The King of Fighters AFK                  Project SOL             Solo Leveling:ARISE\n                                                                                      Global / MMORPG              Global / Action RPG           Global / Turn-based RPG          Global / Collectible AFK RPG\n                                                                                                                              (Steam)"
+  }
+ ],
+ "junk": []
+}

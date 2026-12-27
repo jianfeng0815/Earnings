@@ -1,0 +1,46 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《GRANBLUE FANTASY: Relink - Endless Ragnarok》计划于2026年7月9日全球同步发行（部分地区除外）",
+   "ok": true,
+   "reason": "B32两条引文均为连续整句/整行，分别逐字给出Scheduled for、global simultaneous release、July 9, 2026、except for certain regions及产品名。"
+  },
+  {
+   "text": "新品管线：《Umamusume: Pretty Derby》英文版于2025年6月上线",
+   "ok": false,
+   "reason": "首条引文只截到drove，未覆盖B29整句；Eng. Ver.缩写不逐字给出产品名；2025年6月上线为往期事实。"
+  },
+  {
+   "text": "产品数据：《Umamusume: Pretty Derby》英文版成功推动海外销售同比增长3.5倍",
+   "ok": true,
+   "reason": "B29引文为连续跨两行整句，逐字支持英文版、success drove、overseas sales up 3.5 times year-over-year及因果强度。"
+  },
+  {
+   "text": "产品数据：《Granblue Fantasy: Relink - Endless Ragnarok》前作系列全球销量超过200万份",
+   "ok": false,
+   "reason": "D的两条引文都只是句子片段，未覆盖整句；漏掉will launch和We have high hopes for this title as的上下文，产品名与previous series也靠拼接。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D",
+   "fact": "《Maidens of a Hollow Dream》本季事前登录/预约进展良好。",
+   "quote": "Advance sign-up for Maidens of a Hollow Dream is tracking well."
+  },
+  {
+   "code": "B30+B39+B31",
+   "fact": "《GRANBLUE FANTASY》的「10.PC for Steam*Overseas only」对应2026年3月，且计划全球同步发行（部分地区除外）。",
+   "quote": "10.PC for Steam*Overseas only                                                                            13. Release date TBD\n                                                                                                    March 2026"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Umamusume: Pretty Derby》英文版于2025年6月上线",
+   "reason": "2025年6月为往期上线，非本季发生/将发生；且引文截断整句、Eng. Ver.缩写不逐字支持产品名。"
+  },
+  {
+   "text": "产品数据：《Granblue Fantasy: Relink - Endless Ragnarok》前作系列全球销量超过200万份",
+   "reason": "引文为两句中的片段拼接，未覆盖整句；two million units是往期前作销量说明，因果/上下文需靠被截去的as结构补足，不能按此表述进表。"
+  }
+ ]
+}

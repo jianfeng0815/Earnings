@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "29,006,496",
+   "factor": 0.001,
+   "src": "A179",
+   "row": "법인세비용(수익)",
+   "col": "공시금액",
+   "quote": "29,006,496",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 179
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(25,679,608)",
+   "factor": -0.001,
+   "src": "A183",
+   "row": "법인세비용(수익) 합계",
+   "col": "공시금액",
+   "quote": "(25,679,608)",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 183
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "(18,618,755,668)",
+   "factor": 1e-06,
+   "src": "A187",
+   "row": "지배기업의 소유주에게 귀속되는 당기순이익(손실)",
+   "col": "보통주",
+   "quote": "(18,618,755,668)",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 187
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "188,419,075,520",
+   "factor": 1e-06,
+   "src": "A187",
+   "row": "지배기업의 소유주에게 귀속되는 당기순이익(손실)",
+   "col": "보통주",
+   "quote": "188,419,075,520",
+   "file": "2025Q4_earnings_WeMade_DART_사업보고서_2025.12.txt",
+   "page": 187
+  }
+ ]
+}

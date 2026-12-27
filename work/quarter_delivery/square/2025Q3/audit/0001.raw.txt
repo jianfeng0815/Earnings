@@ -1,0 +1,51 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半财年发售，首发销售强劲推动业绩改善。",
+      "ok": true,
+      "reason": "B3三行引文连续覆盖完整句，逐字支持产品名、in the first half的已发售状态、strong initial sales与contributed to improved performance；无新增数字、答者或更强计划状态，因果强度未超出contributed to。"
+    },
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》2024年7月发售后，MMO结果反作用下滑并大致符合预期。",
+      "ok": false,
+      "reason": "引文本身连续且逐字支持产品名、July 2024、For MMOs范围、reactionary decline following the release及largely in line with expectations；但该要点是对MMO业绩结果反作用下滑和符合预期的纯财务/业绩复述，且发售为2024年往期，按规则不该进表。"
+    },
+    {
+      "text": "分析：因《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半年显著贡献，部分解释目录游戏销量增31%。",
+      "ok": false,
+      "reason": "B3引文只是片段strong initial sales contributed to，B13引文不在本批原文块且不能核验为连续整句；本批原文块看不到31%、整个上半年贡献显著及部分解释这一因果，属于跨块拼接出的新增分析和不可核验数字/因果强度。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B3",
+      "fact": "本财年上半年唯一全新 HD 标题是《FINAL FANTASY TACTICS - The Ivalice Chronicles》；尽管该期间 HD 净销售额下降 ¥3.5 billion，公司认为 HD 游戏销售趋势稳健。",
+      "quote": "Net sales decreased by ¥ 3.5 billion; however, given that the only brand-new title released in the first half was FINAL FANTASY TACTICS - The Ivalice Chronicles, we recognize that HD game sales trends remained solid."
+    },
+    {
+      "code": "B3",
+      "fact": "下半财年计划推出多款标题；《DRAGON QUEST I & II HD-2D Remake》已于 October 发售，第三、第四季度（尤其第四季度）《DRAGON QUEST VII Reimagined》的销售走势将很重要。",
+      "quote": "In the second half, we plan to launch multiple titles. In the third and fourth quarters, particularly the fourth quarter, we believe that, in addition to DRAGON QUEST I & II HD-2D Remake, which was released in October, sales trends for DRAGON QUEST VII Reimagined will be important."
+    },
+    {
+      "code": "B4",
+      "fact": "本季 MMO 更新：Patch 7.3 于 August 5 交付；同段列明 FINAL FANTASY XIV、DRAGON QUEST X Online、FINAL FANTASY XI 持续稳健。",
+      "quote": "Meanwhile, we have received reports that the community has become more active since Patch 7.3, which was delivered on August 5. Each of FINAL FANTASY XIV, DRAGON QUEST X Online, and FINAL FANTASY XI continues to perform steadily."
+    },
+    {
+      "code": "B4",
+      "fact": "1H FY2026/3 分地区总销量为 9.93 million units，同比下降约 0.76 million units；该数为 HD games 与 MMOs 合计，上年同期含《FINAL FANTASY XIV: Dawntrail》扩张包销量，剔除该影响后以新 HD 标题为中心的表现超过上年同期。",
+      "quote": "Total unit sales by region for the 1H FY2026/3 were 9.93 million units (down approximately 0.76 million units YoY). However, this figure is the combined total for HD games and MMOs, and the prior-year period included unit sales from the previously released expansion package FINAL FANTASY XIV: Dawntrail. Excluding that impact, performance centered on new HD titles exceeded the prior-year period in the 1H FY2026/3."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：《FINAL FANTASY XIV: Dawntrail》2024年7月发售后，MMO结果反作用下滑并大致符合预期。",
+      "reason": "纯财务/业绩复述，且产品发售为2024年往期，不是本季上线/定档/测试/更新/产品 KPI；按规则应删除。"
+    },
+    {
+      "text": "分析：因《FINAL FANTASY TACTICS - The Ivalice Chronicles》上半年显著贡献，部分解释目录游戏销量增31%。",
+      "reason": "引文碎片且本批原文块无B13连续整句；31%与部分解释因果不能由本批原文块逐字核验，属于与可见引文不一致的数字/因果和拼接分析。"
+    }
+  ]
+}

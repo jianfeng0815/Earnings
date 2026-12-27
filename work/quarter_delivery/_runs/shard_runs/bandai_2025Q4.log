@@ -1,0 +1,17 @@
+UNIT bandai 2025Q4 files 3 blocks 44 chars 110728 batches 4
+READ bandai 2025Q4 (1, 0, 0)
+READ bandai 2025Q4 (2, 1, 1)
+READ bandai 2025Q4 (0, 8, 8)
+READ bandai 2025Q4 (3, 7, 7)
+FACTS bandai 2025Q4 (0, 5, 5)
+FACTS bandai 2025Q4 (2, 36, 36)
+FACTS bandai 2025Q4 (1, 8, 8)
+FACTS bandai 2025Q4 (3, 0, 0)
+ASSEMBLE bandai 2025Q4 candidates 16 items 6
+AUDIT bandai 2025Q4 (1, 0, 0)
+AUDIT bandai 2025Q4 (2, 1, 0)
+AUDIT bandai 2025Q4 (0, 3, 1)
+AUDIT bandai 2025Q4 (3, 2, 2)
+VERIFY bandai 2025Q4 pass True errors 0 stats {'blocks': 44, 'batches': 4, 'source_chars': 111352, 'input_tokens': 86782, 'output_tokens': 181989, 'calls': 13, 'candidates': 16, 'facts': 45, 'facts_merged': 45, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 6}
+
+=== STDERR ===

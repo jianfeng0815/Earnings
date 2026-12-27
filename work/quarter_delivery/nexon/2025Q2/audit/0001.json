@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Global MapleStory》Q2西方市场收入同比增36%，20th Anniversary与collaboration带动玩家基数显著增加。",
+   "ok": false,
+   "reason": "A5不在本批原文块，不能作为本批连续摘录核验；B17虽连续覆盖MapleStory条项，却只支持36% Y/Y由20th Anniversary和collaboration events驱动，不支持Global MapleStory、Western markets收入或活动带动玩家基数显著增加，因果拼接不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B14",
+   "fact": "Dungeon&Fighter 在 Q2 2025 韩国连续第二个季度创收入新高，MAUs 和 PUs 同比接近翻倍并带动 132% revenue growth。",
+   "quote": "           ‐  Dungeon&Fighter: Exceeded outlook and set record-high revenue for second consecutive quarter.\n        Both MAUs and PUs nearly doubled Y/Y, driving 132% revenue growth"
+  },
+  {
+   "code": "B14",
+   "fact": "MapleStory 在 Q2 2025 韩国同比增长 91% 并创 Q2 纪录，显著超过预期。",
+   "quote": "           ‐  MapleStory: Grew 91% Y/Y and set Q2 record, significantly exceeding our expectations."
+  },
+  {
+   "code": "B14",
+   "fact": "FC ONLINE1 在 Q2 2025 韩国因 7th anniversary update 超预期并同比增长。",
+   "quote": "‐  FC ONLINE1: Exceeded expectations and grew Y/Y driven by 7th anniversary update"
+  },
+  {
+   "code": "B14",
+   "fact": "MABINOGI MOBILE 在 Q2 2025 韩国保持势头，以 strong MAUs、PUs 和 ARPPU 超出 outlook。",
+   "quote": "      ‐  MABINOGI MOBILE maintained momentum, exceeding our outlook with strong MAUs, PUs and ARPPU"
+  },
+  {
+   "code": "B15",
+   "fact": "Dungeon&Fighter (PC) 在 Q2 2025 中国超出 outlook 且 up Y/Y；Labor Day update 带来 strong sales，Anniversary update 召回 dormant users，June MAUs 和 PUs 达到 highest point this year。",
+   "quote": "•  Dungeon&Fighter (PC):\n      ‐  Exceeded outlook; up Y/Y\n      ‐  Delivered strong sales from the Labor Day update; The Anniversary update successfully brought\n     back dormant users; June MAUs and PUs reached the highest point this year"
+  },
+  {
+   "code": "B15",
+   "fact": "Dungeon&Fighter Mobile 在 Q2 2025 中国低于 outlook，May Anniversary 在 retaining returning players 上不及预期。",
+   "quote": "•  Dungeon&Fighter Mobile:\n      ‐  Below outlook; the May Anniversary was less effective than expected at retaining returning\n      players"
+  },
+  {
+   "code": "B17",
+   "fact": "The First Berserker: Khazan 在 Q2 2025 北美和欧洲处于 expected range，June 开始 Summer campaign，含 new content and promotion。",
+   "quote": "•  The First Berserker: Khazan: Within expected range. Summer campaign began in\n  June with new content and promotion"
+  },
+  {
+   "code": "B17",
+   "fact": "THE FINALS 在 Q2 2025 北美和欧洲因 June 的 Season 7 update 超预期。",
+   "quote": "•  THE FINALS: Exceeded outlook driven by the well-received Season 7 update in June"
+  },
+  {
+   "code": "B18",
+   "fact": "MapleStory Worlds 在 Q2 2025 Rest of World 于 April 区域扩张后产生 solid revenue，并有 growing and deeply engaged player base。",
+   "quote": "•  MapleStory Worlds:\n      ‐  Following the regional expansion in April, it generated solid revenue with a growing and      deeply engaged player base"
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：《Global MapleStory》Q2西方市场收入同比增36%，20th Anniversary与collaboration带动玩家基数显著增加。",
+   "reason": "该要点把缺失于本批的A5信息、B17的活动驱动增长和玩家基数显著增加拼接成不一致因果，产品名与范围也未被B17逐字支持，属于与引文不一致的因果，应删除。"
+  }
+ ]
+}

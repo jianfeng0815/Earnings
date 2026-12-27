@@ -1,0 +1,29 @@
+{
+ "slug": "bandai",
+ "quarter": "2024Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 65,
+  "batches": 5,
+  "source_chars": 133475,
+  "input_tokens": 96952,
+  "output_tokens": 174028,
+  "calls": 16,
+  "candidates": 10,
+  "facts": 46,
+  "facts_merged": 46,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 1,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 11
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q4_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+  "2024Q4_earnings_Bandai Namco_Financial_Highlights.txt",
+  "2024Q4_presentation_Bandai Namco_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

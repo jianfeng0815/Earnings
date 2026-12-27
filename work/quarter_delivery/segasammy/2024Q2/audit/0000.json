@@ -1,0 +1,47 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Shin Megami Tensei Ⅴ Vengeance》发售后前三天全球销量50万份。",
+   "ok": true,
+   "reason": "A4引文为连续整句，逐字支持已发售、\"Shin Megami Tensei Ⅴ Vengeance\"、500 thousand copies、first three days、worldwide；非问答且无额外答者或因果强度问题。"
+  },
+  {
+   "text": "新品管线：《e Hokuto No Ken 10》为集团首款智能柏青哥机，全国安装自2024年8月5日起。",
+   "ok": false,
+   "reason": "A5引文虽连续覆盖整句，但只支持第二季度计划销售、August 2024安装和first smart pachinko machines；[B20]不在本批原文块，无法核验Nationwide installation/from Aug. 5，且全国范围、精确日期与计划状态不全。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "本季复售产品《Unicorn Overlord》和《Persona 5 Royal (Remaster)》表现良好。",
+   "quote": "As repeat titles, \"Unicorn Overlord\"  released in the prior year and \"Persona 5\nRoyal (Remaster)\", released in the fiscal year ended March 31, 2023, showed the favorable performance."
+  },
+  {
+   "code": "A4",
+   "fact": "集团计划在财年第三季度及以后发行《Metaphor: ReFantazio》《SONIC X SHADOW GENERATIONS》以及面向全球F2P市场的新F2P产品《Sonic Rumble》。",
+   "quote": "In addition, the Group plans to release the new Full Games such as\n\"Metaphor: ReFantazio\", \"SONIC X SHADOW GENERATIONS\", and a new F2P title, \"Sonic Rumble\", for the global\nF2P market in and after the third quarter of this fiscal year."
+  },
+  {
+   "code": "A5",
+   "fact": "本财年第一季度新发售的《Smart Pachislot Psalms of Planets Eureka Seven 4 HI-EVOLUTION》《Smart Pachislot Golden Kamuy》等销售强劲，且上一财年发售的《P Hokuto No Ken Tomo LT》等有追加销售，带动开局好于预期。",
+   "quote": "However, strong sales of new\ntitles released during the first quarter of the current fiscal year, such as \"Smart Pachislot Psalms of Planets Eureka Seven\n4 HI-EVOLUTION, and \"Smart Pachislot Golden Kamuy\", etc., and additional sales of titles released in the prior fiscal\nyear, such as \"P Hokuto No Ken Tomo LT\", etc., resulted in a better-than-expected start."
+  },
+  {
+   "code": "A5",
+   "fact": "第二季度集团计划销售包括《Smart Pachislot Shin Hokuto Muso》等在内的新多款机型以扩大市场份额。",
+   "quote": "In the second quarter, the Group\nplans to sell a featured title, \"e Hokuto No Ken 10\" (installed in August, 2024), as the Group's first smart pachinko\nmachines, and new multiple titles such as \"Smart Pachislot Shin Hokuto Muso\", etc. with expanding the marketing shares."
+  },
+  {
+   "code": "A5",
+   "fact": "本季《Railroad Riches™》录得高运转率；该视频slot machine兼容2024年1月在美国导入的新《Genesis Atmos™》机柜。",
+   "quote": "Gaming\nequipment sales were robust, with \"Railroad Riches™\", a video slot machine compatible with the new \"Genesis Atmos™\"\ncabinet that was introduced in U.S.A. in January 2024, recording high operating rates and receiving high evaluations from\nthe market."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《e Hokuto No Ken 10》为集团首款智能柏青哥机，全国安装自2024年8月5日起。",
+   "reason": "关键\"全国安装自2024年8月5日起\"仅依赖未在本批原文块出现的[B20]；A5只写2024年8月安装及第二季度计划销售，范围和精确日期/状态不一致，不应按此表述进表。"
+  }
+ ]
+}

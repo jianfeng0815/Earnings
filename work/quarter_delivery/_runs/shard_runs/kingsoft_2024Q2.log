@@ -1,0 +1,14 @@
+UNIT kingsoft 2024Q2 files 2 blocks 33 chars 68729 batches 3
+READ kingsoft 2024Q2 (2, 0, 0)
+READ kingsoft 2024Q2 (0, 2, 2)
+READ kingsoft 2024Q2 (1, 7, 7)
+ASSEMBLE kingsoft 2024Q2 candidates 9 items 6
+AUDIT kingsoft 2024Q2 (2, 0, 0)
+AUDIT kingsoft 2024Q2 (0, 0, 1)
+AUDIT kingsoft 2024Q2 (1, 6, 0)
+VERIFY kingsoft 2024Q2 pass False errors 3 stats {'blocks': 33, 'batches': 3, 'source_chars': 69155, 'input_tokens': 46850, 'output_tokens': 92472, 'calls': 7, 'candidates': 9, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 5}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+
+=== STDERR ===

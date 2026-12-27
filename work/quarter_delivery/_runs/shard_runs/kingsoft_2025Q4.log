@@ -1,0 +1,16 @@
+UNIT kingsoft 2025Q4 files 2 blocks 37 chars 83226 batches 3
+READ kingsoft 2025Q4 (0, 0, 0)
+READ kingsoft 2025Q4 (1, 5, 5)
+READ kingsoft 2025Q4 (2, 6, 6)
+ASSEMBLE kingsoft 2025Q4 candidates 11 items 7
+AUDIT kingsoft 2025Q4 (0, 0, 1)
+AUDIT kingsoft 2025Q4 (1, 2, 3)
+AUDIT kingsoft 2025Q4 (2, 5, 4)
+VERIFY kingsoft 2025Q4 pass False errors 5 stats {'blocks': 37, 'batches': 3, 'source_chars': 83697, 'input_tokens': 60110, 'output_tokens': 124067, 'calls': 7, 'candidates': 11, 'facts': 0, 'facts_merged': 0, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 5}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 复核发现未进表的重点: 本季问答中，经典的剑侠系列、包括剑网三，是西山居业务底盘，并将持续加大对该基本盘投入。 (B.3)
+  ERR 复核发现未进表的重点: 本季问答中，剑侠系列/剑网三的用户数、活跃用户仍非常稳定，并把服务现有用户、提供更高品质游戏内容作为基本保障。 (B.3)
+
+=== STDERR ===

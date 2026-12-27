@@ -1,0 +1,30 @@
+{
+ "slug": "cyberagent",
+ "quarter": "2025Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 57,
+  "batches": 5,
+  "source_chars": 139367,
+  "input_tokens": 87363,
+  "output_tokens": 218352,
+  "calls": 15,
+  "candidates": 19,
+  "facts": 43,
+  "facts_merged": 43,
+  "items": 2,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 5,
+  "audit_missing_rejected_by_content_rules": 3,
+  "read_batches_without_candidates": 11
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q1_earnings_CyberAgent_Financial_Results.txt",
+  "2025Q1_presentation_CyberAgent_Presentation.txt",
+  "2025Q1_presentation_CyberAgent_Presentation_2.txt",
+  "2025Q1_transcript_CyberAgent_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

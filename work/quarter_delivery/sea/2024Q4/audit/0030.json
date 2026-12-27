@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问Free Fire增长来源：答称增长跨现有及新市场；尼日利亚设本地服务器后12月用户基数增90%",
+   "ok": true,
+   "reason": "C.4有Forrest Lee回答正文，basis为连续完整摘录，逐字覆盖增长跨现有/新市场、尼日利亚本地服务器改善连接质量、December 90% user base及结果因果；属本季问答具体游戏业务说明。"
+  },
+  {
+   "text": "分析：Free Fire用户增长可由运营更新/IP联动激活新老用户、本地服务器改善连接质量解释",
+   "ok": false,
+   "reason": "这是分析性因果拼接；C.2不在本批原文块，C.4连续引文只支持本地服务器、连接质量和December 90% user base，不逐字支持运营更新/IP联动激活新老用户或“可由…解释”的因果强度。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.4",
+   "fact": "本季问答说明 Garena 当前指引基于现有游戏组合，包括自研 Free Fire 与和第三方游戏开发者合作的发行游戏组合；今年有计划推出新游戏，但当前指引主要聚焦有历史数据可预测的现有游戏。",
+   "quote": "On the Garena guidance, let me start like, OK, the guidance we offer here is pretty much based on our existing portfolio. This is including our self-developed game Free Fire and our publishing game portfolio by working together with third-party game developers. At this moment, we don't count in too much in terms of the new games, although we do have the plan to launch new games this year, but the current guidance is more focused on the existing game, which we have a lot of historical data to project the forecast."
+  },
+  {
+   "code": "C.4",
+   "fact": "本季问答说明 Free Fire 持续把本地趋势和本地热点话题纳入游戏，以提升游戏在全球与本地层面的相关性。",
+   "quote": "And another thing we see have been really helpful is considering the skill of Free Fire and continually, as I mentioned just now, we continually focus on to capture the local trends and capture the local kind of the hot topic and into the game and to make game more relevant both on the global level and on the local level."
+  },
+  {
+   "code": "C.4",
+   "fact": "本季问答中，Free Fire/Garena 增长动能延续到今年Q1：2024年已有非常可观增长，管理层对今年持续增长有信心且称开局良好。",
+   "quote": "I think I've put all those things together. That's give us the confidence into a continued growth of this year, and although we already have a pretty decent, very decent growth in 2024, and so far we have observed the momentum is continuing into Q1 this year, which give us a very good start of the year."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：Free Fire用户增长可由运营更新/IP联动激活新老用户、本地服务器改善连接质量解释",
+   "reason": "分析性因果推断而非本季产品事实；依赖本批看不到的C.2和跨引文拼接，C.4不足以逐字支持“运营更新/IP联动激活新老用户”及“可由…解释”的因果强度，应删除。"
+  }
+ ]
+}

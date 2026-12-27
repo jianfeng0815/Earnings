@@ -1,0 +1,22 @@
+UNIT cdprojekt 2024Q1 files 3 blocks 165 chars 271397 batches 9
+READ cdprojekt 2024Q1 (0, 0, 0)
+READ cdprojekt 2024Q1 (1, 7, 7)
+READ cdprojekt 2024Q1 (4, 0, 0)
+READ cdprojekt 2024Q1 (2, 12, 11)
+READ cdprojekt 2024Q1 (3, 13, 12)
+READ cdprojekt 2024Q1 (5, 0, 0)
+READ cdprojekt 2024Q1 (6, 3, 3)
+READ cdprojekt 2024Q1 (7, 10, 10)
+READ cdprojekt 2024Q1 (8, 12, 12)
+FACTS cdprojekt 2024Q1 (1, 13, 13)
+FACTS cdprojekt 2024Q1 (2, 50, 50)
+FACTS cdprojekt 2024Q1 (3, 1, 1)
+FACTS cdprojekt 2024Q1 (4, 28, 28)
+FACTS_ERR cdprojekt 2024Q1 0 AssertionError {'model': 'hy4-ioa', 'response_id': '7651b1ce1b6d41b5b0ad25e4604e93c3', 'status': 'max_tokens', 'elapsed_s': 377.97, 'usage': {'input_tokens': 10369, 'output_tokens': 64000, 'cache_read_input_tokens':
+FACTS cdprojekt 2024Q1 (5, 41, 41)
+FACTS cdprojekt 2024Q1 (6, 0, 0)
+FACTS cdprojekt 2024Q1 (7, 27, 27)
+FACTS_DEFER cdprojekt 2024Q1 batches [0] elapsed 485
+UNIT_DEFER cdprojekt 2024Q1 facts 1
+
+=== STDERR ===

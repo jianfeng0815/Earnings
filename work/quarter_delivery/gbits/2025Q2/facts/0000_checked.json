@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "1,382,238,076.19",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "营业收入",
+   "col": "2025 年第二季度",
+   "quote": "营业收入            1,382,238,076.19 1,135,663,700.45           21.71 1,032,384,127.82           33.89",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "1,032,384,127.82",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "营业收入",
+   "col": "2024 年第二季度",
+   "quote": "营业收入            1,382,238,076.19 1,135,663,700.45           21.71 1,032,384,127.82           33.89",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "np_attr",
+   "period": "current",
+   "raw": "361,372,272.83",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "归属于上市公司股东的净利润",
+   "col": "2025 年第二季度",
+   "quote": "361,372,272.83  283,308,836.76           27.55  264,464,585.84           36.64",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "np_attr",
+   "period": "prior",
+   "raw": "264,464,585.84",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "归属于上市公司股东的净利润",
+   "col": "2024 年第二季度",
+   "quote": "361,372,272.83  283,308,836.76           27.55  264,464,585.84           36.64",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "np_attr_ex",
+   "period": "current",
+   "raw": "373,127,825.99",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "归属于上市公司股东的扣除非经常性损益的净利润",
+   "col": "2025 年第二季度",
+   "quote": "373,127,825.99  274,610,888.53           35.88  264,624,775.23           41.00",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "np_attr_ex",
+   "period": "prior",
+   "raw": "264,624,775.23",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "归属于上市公司股东的扣除非经常性损益的净利润",
+   "col": "2024 年第二季度",
+   "quote": "373,127,825.99  274,610,888.53           35.88  264,624,775.23           41.00",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "863,960,270.41",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "经营活动产生的现金流量净额",
+   "col": "2025 年第二季度",
+   "quote": "863,960,270.41  212,744,617.25          306.10  363,712,658.76          137.54",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "363,712,658.76",
+   "factor": 1e-06,
+   "src": "A12",
+   "row": "经营活动产生的现金流量净额",
+   "col": "2024 年第二季度",
+   "quote": "863,960,270.41  212,744,617.25          306.10  363,712,658.76          137.54",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 12
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "7,789,925,544.56",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "总资产",
+   "col": "本报告期末",
+   "quote": "总资产                                        7,789,925,544.56     6,923,548,235.25               12.51",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 10
+  },
+  {
+   "m": "equity_attr",
+   "period": "current",
+   "raw": "5,293,484,605.02",
+   "factor": 1e-06,
+   "src": "A10",
+   "row": "归属于上市公司股东的净资产",
+   "col": "本报告期末",
+   "quote": "归属于上市公司股东的净资产               5,293,484,605.02     4,902,079,614.40                7.98",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 10
+  },
+  {
+   "m": "deferred_bal",
+   "period": "current",
+   "raw": "5.67",
+   "factor": 100,
+   "src": "A11",
+   "row": "公司尚未摊销的充值及道具余额",
+   "col": "截至2025 年6 月30 日",
+   "quote": "截至2025 年6 月30 日，公司尚未摊销的充值及道具余额共5.67 亿元",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 11
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "3,493,293,011.62",
+   "factor": 1e-06,
+   "src": "A29",
+   "row": "货币资金",
+   "col": "本期期末数",
+   "quote": "货币资金       3,493,293,011.62      44.84 2,253,009,828.62      32.54        55.05",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 29
+  },
+  {
+   "m": "trading_fa",
+   "period": "current",
+   "raw": "985,333,360.90",
+   "factor": 1e-06,
+   "src": "A29",
+   "row": "交易性金融资产",
+   "col": "本期期末数",
+   "quote": "985,333,360.90      12.65 1,435,396,307.08      20.73        -31.35",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 29
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "226,526,591.31",
+   "factor": 1e-06,
+   "src": "A29",
+   "row": "应收账款",
+   "col": "本期期末数",
+   "quote": "应收账款         226,526,591.31        2.91   170,942,573.07        2.47        32.52",
+   "file": "2025Q2_earnings_吉比特_Semi_Annual_Report.txt",
+   "page": 29
+  }
+ ]
+}

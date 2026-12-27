@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Sonic Racing: CrossWorlds》定档2025年9月25日；《Football Manager 26》定档2025年11月9日",
+   "ok": false,
+   "reason": "C43/B19.3 不在本批块，B19.2 只给散落日期和 OCR 错乱的 (Nov.Manager9, 2025)26；两个产品名、11月9日与定档状态未由连续整句引文逐字覆盖，属拼凑。"
+  },
+  {
+   "text": "新品管线：《Persona5: The Phantom X》2025年6月在日本及全球市场正式上线",
+   "ok": true,
+   "reason": "B19.2 连续写明 In June 2025, we launched official service for Persona5: The Phantom X in Japan and global markets；产品名、日期、范围与已发生状态一致，两条引文合起来覆盖上线整句。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B19.2",
+   "fact": "《RAIDOU Remastered: The Mystery of the Soulless Army》2025年6月19日列入本季主要IP新作发布日程，漏掉",
+   "quote": "RAIDOU Remastered:\n        The(JuneMystery19, 2025)of the Soulless Army"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《Sonic Racing: CrossWorlds》定档2025年9月25日；《Football Manager 26》定档2025年11月9日",
+   "reason": "该条把不可核验的 C43/B19.3 与 B19.2 的散落日期/OCR 碎片拼成两个定档结论；尤其 Football Manager 26 与 11月9日未由本批连续整句逐字支持，不应按现文进表。"
+  }
+ ]
+}

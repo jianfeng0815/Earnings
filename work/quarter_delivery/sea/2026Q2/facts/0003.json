@@ -1,0 +1,454 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7.8",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Total GAAP Revenue",
+   "col": "Q2 2026",
+   "quote": "$7.8 Billion"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5.3",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Total GAAP Revenue",
+   "col": "Q2 2025",
+   "quote": "5.3"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "3.5",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Total Gross Profit",
+   "col": "Q2 2026",
+   "quote": "$3.5 Billion"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "2.4",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Total Gross Profit",
+   "col": "Q2 2025",
+   "quote": "2.4"
+  },
+  {
+   "m": "op_inc",
+   "period": "current",
+   "raw": "650,329",
+   "factor": 0.001,
+   "src": "B21",
+   "row": "Group Operating income / (loss)",
+   "col": "2Q 2026",
+   "quote": "650,329"
+  },
+  {
+   "m": "op_inc",
+   "period": "prior",
+   "raw": "487,719",
+   "factor": 0.001,
+   "src": "B21",
+   "row": "Group Operating income / (loss)",
+   "col": "2Q 2025",
+   "quote": "487,719"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "458.1",
+   "factor": 1,
+   "src": "C1",
+   "row": "Total Net Income",
+   "col": "Q2 2026",
+   "quote": "$458.1 Million"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "414.2",
+   "factor": 1,
+   "src": "C1",
+   "row": "Total Net Income",
+   "col": "Q2 2025",
+   "quote": "414.2"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "917,188",
+   "factor": 0.001,
+   "src": "B21",
+   "row": "Total Adjusted EBITDA",
+   "col": "2Q 2026",
+   "quote": "917,188"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "829,244",
+   "factor": 0.001,
+   "src": "B21",
+   "row": "Total Adjusted EBITDA",
+   "col": "2Q 2025",
+   "quote": "829,244"
+  },
+  {
+   "m": "shopee_rev",
+   "period": "current",
+   "raw": "5.6",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Shopee GAAP Revenue",
+   "col": "Q2 2026",
+   "quote": "$5.6 Billion"
+  },
+  {
+   "m": "shopee_rev",
+   "period": "prior",
+   "raw": "3.8",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Shopee GAAP Revenue",
+   "col": "Q2 2025",
+   "quote": "3.8"
+  },
+  {
+   "m": "monee_rev",
+   "period": "current",
+   "raw": "1.4",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Monee GAAP Revenue",
+   "col": "Q2 2026",
+   "quote": "$1.4 Billion"
+  },
+  {
+   "m": "monee_rev",
+   "period": "prior",
+   "raw": "0.9",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Monee GAAP Revenue",
+   "col": "Q2 2025",
+   "quote": "0.9"
+  },
+  {
+   "m": "garena_rev",
+   "period": "current",
+   "raw": "746.6",
+   "factor": 1,
+   "src": "C1",
+   "row": "Garena GAAP Revenue",
+   "col": "Q2 2026",
+   "quote": "$746.6 Million"
+  },
+  {
+   "m": "garena_rev",
+   "period": "prior",
+   "raw": "559.1",
+   "factor": 1,
+   "src": "C1",
+   "row": "Garena GAAP Revenue",
+   "col": "Q2 2025",
+   "quote": "559.1"
+  },
+  {
+   "m": "shopee_op",
+   "period": "current",
+   "raw": "160,284",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Shopee Operating income / (loss)",
+   "col": "2Q 2026",
+   "quote": "160,284"
+  },
+  {
+   "m": "shopee_op",
+   "period": "prior",
+   "raw": "154,851",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Shopee Operating income / (loss)",
+   "col": "2Q 2025",
+   "quote": "154,851"
+  },
+  {
+   "m": "monee_op",
+   "period": "current",
+   "raw": "279,031",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Monee Operating income / (loss)",
+   "col": "2Q 2026",
+   "quote": "279,031"
+  },
+  {
+   "m": "monee_op",
+   "period": "prior",
+   "raw": "243,115",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Monee Operating income / (loss)",
+   "col": "2Q 2025",
+   "quote": "243,115"
+  },
+  {
+   "m": "garena_op",
+   "period": "current",
+   "raw": "404,156",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Operating income / (loss)",
+   "col": "2Q 2026",
+   "quote": "404,156"
+  },
+  {
+   "m": "garena_op",
+   "period": "prior",
+   "raw": "275,465",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Operating income / (loss)",
+   "col": "2Q 2025",
+   "quote": "275,465"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "current",
+   "raw": "255,419",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Shopee Adjusted EBITDA",
+   "col": "2Q 2026",
+   "quote": "255,419"
+  },
+  {
+   "m": "shopee_ebitda",
+   "period": "prior",
+   "raw": "227,694",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Shopee Adjusted EBITDA",
+   "col": "2Q 2025",
+   "quote": "227,694"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "current",
+   "raw": "287,985",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Monee Adjusted EBITDA",
+   "col": "2Q 2026",
+   "quote": "287,985"
+  },
+  {
+   "m": "monee_ebitda",
+   "period": "prior",
+   "raw": "255,263",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Monee Adjusted EBITDA",
+   "col": "2Q 2025",
+   "quote": "255,263"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "current",
+   "raw": "429,756",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Adjusted EBITDA",
+   "col": "2Q 2026",
+   "quote": "429,756"
+  },
+  {
+   "m": "garena_ebitda",
+   "period": "prior",
+   "raw": "368,190",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Adjusted EBITDA",
+   "col": "2Q 2025",
+   "quote": "368,190"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "current",
+   "raw": "20,269",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Net effect of changes in deferred revenue & its related cost",
+   "col": "2Q 2026",
+   "quote": "20,269"
+  },
+  {
+   "m": "garena_def_net",
+   "period": "prior",
+   "raw": "88,344",
+   "factor": 0.001,
+   "src": "B20",
+   "row": "Garena Net effect of changes in deferred revenue & its related cost",
+   "col": "2Q 2025",
+   "quote": "88,344"
+  },
+  {
+   "m": "shopee_core_mkt",
+   "period": "current",
+   "raw": "4.3",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Core Marketplace Revenue",
+   "col": "Q2 2026",
+   "quote": "4.3"
+  },
+  {
+   "m": "shopee_vas",
+   "period": "current",
+   "raw": "0.7",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Value-added Services Revenue",
+   "col": "Q2 2026",
+   "quote": "0.7"
+  },
+  {
+   "m": "gross_orders",
+   "period": "current",
+   "raw": "4.2",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Gross Orders",
+   "col": "Q2 2026",
+   "quote": "4.2 Billion"
+  },
+  {
+   "m": "gross_orders",
+   "period": "prior",
+   "raw": "3.3",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Gross Orders",
+   "col": "Q2 2025",
+   "quote": "3.3"
+  },
+  {
+   "m": "gmv",
+   "period": "current",
+   "raw": "38.3",
+   "factor": 1000,
+   "src": "C1",
+   "row": "GMV",
+   "col": "Q2 2026",
+   "quote": "$38.3 Billion"
+  },
+  {
+   "m": "gmv",
+   "period": "prior",
+   "raw": "29.8",
+   "factor": 1000,
+   "src": "C1",
+   "row": "GMV",
+   "col": "Q2 2025",
+   "quote": "29.8"
+  },
+  {
+   "m": "bookings",
+   "period": "current",
+   "raw": "763.5",
+   "factor": 1,
+   "src": "C1",
+   "row": "Garena Bookings",
+   "col": "Q2 2026",
+   "quote": "$763.5 Million"
+  },
+  {
+   "m": "bookings",
+   "period": "prior",
+   "raw": "661.3",
+   "factor": 1,
+   "src": "C1",
+   "row": "Garena Bookings",
+   "col": "Q2 2025",
+   "quote": "661.3"
+  },
+  {
+   "m": "qau",
+   "period": "current",
+   "raw": "666.3",
+   "factor": 1,
+   "src": "C1",
+   "row": "Quarterly Active Users",
+   "col": "Q2 2026",
+   "quote": "666.3 Million"
+  },
+  {
+   "m": "qau",
+   "period": "prior",
+   "raw": "664.8",
+   "factor": 1,
+   "src": "C1",
+   "row": "Quarterly Active Users",
+   "col": "Q2 2025",
+   "quote": "664.8"
+  },
+  {
+   "m": "qpu",
+   "period": "current",
+   "raw": "68.1",
+   "factor": 1,
+   "src": "C1",
+   "row": "Quarterly Paying Users",
+   "col": "Q2 2026",
+   "quote": "68.1 Million"
+  },
+  {
+   "m": "qpu",
+   "period": "prior",
+   "raw": "61.8",
+   "factor": 1,
+   "src": "C1",
+   "row": "Quarterly Paying Users",
+   "col": "Q2 2025",
+   "quote": "61.8"
+  },
+  {
+   "m": "loans_os",
+   "period": "current",
+   "raw": "11.1",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Consumer and SME Loans Principal Outstanding",
+   "col": "Q2 2026",
+   "quote": "$11.1 Billion"
+  },
+  {
+   "m": "loans_os",
+   "period": "prior",
+   "raw": "6.9",
+   "factor": 1000,
+   "src": "C1",
+   "row": "Consumer and SME Loans Principal Outstanding",
+   "col": "Q2 2025",
+   "quote": "6.9"
+  },
+  {
+   "m": "npl90",
+   "period": "current",
+   "raw": "1.0%",
+   "factor": 1,
+   "src": "C1",
+   "row": "Non-performing loans past due by more than 90 days as a percentage of consumer and SME loans principal outstanding",
+   "col": "Q2 2026",
+   "quote": "1.0%, stable quarter-on-quarter."
+  }
+ ]
+}

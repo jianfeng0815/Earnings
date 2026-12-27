@@ -1,0 +1,8 @@
+UNIT kaiying 2024Q1 files 1 blocks 10 chars 23700 batches 1
+READ kaiying 2024Q1 (0, 1, 0)
+FACTS kaiying 2024Q1 (0, 59, 57)
+ASSEMBLE kaiying 2024Q1 candidates 0 items 0
+AUDIT kaiying 2024Q1 (0, 0, 1)
+VERIFY kaiying 2024Q1 pass True errors 0 stats {'blocks': 10, 'batches': 1, 'source_chars': 23841, 'input_tokens': 25934, 'output_tokens': 56172, 'calls': 4, 'candidates': 0, 'facts': 57, 'facts_merged': 57, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "2,488",
+   "factor": 1,
+   "src": "E16",
+   "row": "Adjusted EBITDA",
+   "col": "FY23/24 Q4",
+   "quote": "Adjusted EBITDA                               2,488       1,938"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "1,938",
+   "factor": 1,
+   "src": "E16",
+   "row": "Adjusted EBITDA",
+   "col": "FY22/23 Q4",
+   "quote": "Adjusted EBITDA                               2,488       1,938"
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,863",
+   "factor": 1,
+   "src": "E16",
+   "row": "Operating Cash flow",
+   "col": "FY23/24 Q4",
+   "quote": "Operating Cash flow                               1,863       1,529"
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,529",
+   "factor": 1,
+   "src": "E16",
+   "row": "Operating Cash flow",
+   "col": "FY22/23 Q4",
+   "quote": "Operating Cash flow                               1,863       1,529"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "current",
+   "raw": "-1,516",
+   "factor": -1,
+   "src": "E16",
+   "row": "Net investment in intangible assets",
+   "col": "FY23/24 Q4",
+   "quote": "Net investment in intangible assets                        -1,516       -1,807"
+  },
+  {
+   "m": "net_intang_inv",
+   "period": "prior",
+   "raw": "-1,807",
+   "factor": -1,
+   "src": "E16",
+   "row": "Net investment in intangible assets",
+   "col": "FY22/23 Q4",
+   "quote": "Net investment in intangible assets                        -1,516       -1,807"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "488",
+   "factor": 1,
+   "src": "E16",
+   "row": "Free Cash Flow after WC",
+   "col": "FY23/24 Q4",
+   "quote": "Free Cash Flow after WC                       488         -32"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-32",
+   "factor": 1,
+   "src": "E16",
+   "row": "Free Cash Flow after WC",
+   "col": "FY22/23 Q4",
+   "quote": "Free Cash Flow after WC                       488         -32"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "-16,407",
+   "factor": 1,
+   "src": "E16",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "March 31, 2024",
+   "quote": "Net Debt (-) / Net Cash (+)                        -16,407       -15,581"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "-15,581",
+   "factor": 1,
+   "src": "E16",
+   "row": "Net Debt (-) / Net Cash (+)",
+   "col": "March 31, 2023",
+   "quote": "Net Debt (-) / Net Cash (+)                        -16,407       -15,581"
+  }
+ ]
+}

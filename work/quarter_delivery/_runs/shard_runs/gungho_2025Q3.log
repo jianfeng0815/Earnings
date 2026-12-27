@@ -1,0 +1,13 @@
+UNIT gungho 2025Q3 files 2 blocks 36 chars 60162 batches 2
+READ gungho 2025Q3 (0, 6, 6)
+READ gungho 2025Q3 (1, 27, 26)
+FACTS gungho 2025Q3 (0, 35, 35)
+FACTS gungho 2025Q3 (1, 6, 6)
+ASSEMBLE gungho 2025Q3 candidates 32 items 8
+AUDIT gungho 2025Q3 (0, 1, 2)
+AUDIT gungho 2025Q3 (1, 7, 6)
+VERIFY gungho 2025Q3 pass False errors 2 stats {'blocks': 36, 'batches': 2, 'source_chars': 60684, 'input_tokens': 42944, 'output_tokens': 230996, 'calls': 7, 'candidates': 32, 'facts': 11, 'facts_merged': 11, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 要点#5: no game-business anchor
+  ERR 复核发现未进表的重点: 《Ragnarok Abyss》计划登陆Southeast Asia。 (B17)
+
+=== STDERR ===

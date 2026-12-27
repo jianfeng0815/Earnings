@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Chiikawa首款移动应用《Chiikawa Pocket》将上线；预约登记数不到两个月超过0.9 million",
+   "ok": true,
+   "reason": "D28 连续摘录覆盖两句；逐字支持 first mobile app、is to be released 和 pre-registrations surpassed 0.9 million in less than two months。"
+  },
+  {
+   "text": "战略指引：为成长期IP，《Umamusume: Pretty Derby》开展3.5周年、KFC联动、主机游戏发行，列有English Ver.",
+   "ok": false,
+   "reason": "将 To become a long-term IP 写成'成长期IP'，且 3.5-year、English Ver. 只是图示碎片，不是连续整句引文；发布/计划状态也未被完整覆盖。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D27",
+   "fact": "《Umamusume: Pretty Derby –Party Dash》作为 Console Game*3 已在 Aug.30 发行。",
+   "quote": "               Console Game*3                                                    Released on\n                                                  Aug.30                Partnership                                                                                 Event\n                                                                                 Brand collab.    Music streaming\n                                                                                                                                                                Physical event\n\n\n\n*1 Umamusume: Pretty Derby: © Cygames, Inc.\n*3 Umamusume: Pretty Derby –Party Dash : © Cygames, Inc.                                            *2 Trademark and logo of KFC are registered trademarks of Kentucky Fried Chicken International Holdings LLC."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：为成长期IP，《Umamusume: Pretty Derby》开展3.5周年、KFC联动、主机游戏发行，列有English Ver.",
+   "reason": "战略指引式改写，'成长期IP'与 long-term IP 不一致，且以 3.5-year/English Ver. 等图示碎片作 basis，不应作为逐字覆盖的产品要点进表。"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "bookings",
+   "period": "current",
+   "raw": "672.4",
+   "factor": 1,
+   "src": "A23.2",
+   "row": "Bookings (US$ in millions) (1)",
+   "col": "December 31, 2025",
+   "quote": "Bookings (US$ in millions) (1) | 775.4 | 661.3 | 840.7 | 672.4",
+   "file": "2025Q4_earnings_Sea_20F.txt",
+   "page": 23
+  },
+  {
+   "m": "qau",
+   "period": "current",
+   "raw": "633.3",
+   "factor": 1,
+   "src": "A23.2",
+   "row": "Game QAUs (in millions)",
+   "col": "December 31, 2025",
+   "quote": "Game QAUs (in millions) | 661.8 | 664.8 | 670.8 | 633.3",
+   "file": "2025Q4_earnings_Sea_20F.txt",
+   "page": 23
+  },
+  {
+   "m": "qpu",
+   "period": "current",
+   "raw": "58.0",
+   "factor": 1,
+   "src": "A23.2",
+   "row": "Game QPUs (in millions)",
+   "col": "December 31, 2025",
+   "quote": "Game QPUs (in millions) | 64.6 | 61.8 | 65.9 | 58.0",
+   "file": "2025Q4_earnings_Sea_20F.txt",
+   "page": 23
+  }
+ ]
+}

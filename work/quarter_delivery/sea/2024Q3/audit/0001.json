@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Free Fire第三季度日活持续超1亿，同比增长25%",
+   "ok": true,
+   "reason": "B.2 连续整句逐字覆盖 Free Fire、第三季度、over 100 million daily active users 和 25% year-on-year growth；状态一致。"
+  },
+  {
+   "text": "产品数据：第三季度下载并游玩Free Fire的新用户同比增长25%",
+   "ok": true,
+   "reason": "B.2 连续整句逐字支持第三季度、下载并游玩 Free Fire 的新用户及 25% year on year。"
+  },
+  {
+   "text": "新品管线：Garena于10月底在台湾、香港和澳门上线Need for Speed Mobile",
+   "ok": true,
+   "reason": "B.2 连续整句逐字支持 Garena launched、Need for Speed Mobile、台港澳范围及 at the end of October。"
+  },
+  {
+   "text": "新品管线：与Tencent合作加强，拟把Delta Force带给东南亚、MENA、拉美若干市场的PC和mobile用户",
+   "ok": true,
+   "reason": "B.2 连续整句逐字支持 strengthening partnership with Tencent、Delta Force、PC and mobile users 及 Southeast Asia, MENA, Latin America 的若干市场；未称已上线。"
+  },
+  {
+   "text": "战略指引：Free Fire全年bookings预计同比增长超30%",
+   "ok": true,
+   "reason": "B.1 连续整句逐字支持 Free Fire's full-year booking、now expect 与 over 30% year-on-year。"
+  },
+  {
+   "text": "分析：用户中心改进显现回报，解释Free Fire日活、新用户增长与bookings指引",
+   "ok": false,
+   "reason": "B.4 原文块未给；多条引文拼接且把用户中心改进/回报串成解释日活、新用户、bookings 指引的因果，答者与整句覆盖均不可核验。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "10月，Free Fire 与 Zoological Park Organization of Thailand 合作，将 baby pygmy hippo Munding 带入游戏",
+   "quote": "In October, Free Fire was the first online game in the world to collaborate with the Zoological Park Organization of Thailand to bring their hugely popular baby pygmy hippo, Munding, into the game."
+  },
+  {
+   "code": "B.2",
+   "fact": "Free Fire 第三季度周年活动更新期间强道具销售，公司称用户参与保持高位且本季出现增加",
+   "quote": "The number of new users who downloaded and played Free Fire in the third quarter was up 25% year on year. user engagement has also remained high. And while we always try to keep our pool at a healthy level, we saw an increase this quarter thanks to strong item sales during our anniversary campaign update."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：用户中心改进显现回报，解释Free Fire日活、新用户增长与bookings指引",
+   "reason": "分析性拼接而非具名产品加日期/数字/事件；B.4 不在本批原文块，因果解释和答者无法逐字核验。"
+  }
+ ]
+}

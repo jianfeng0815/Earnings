@@ -1,0 +1,12 @@
+UNIT wemade 2024Q1 files 1 blocks 218 chars 448122 batches 14
+VERIFY wemade 2024Q1 pass False errors 8 stats {'blocks': 218, 'batches': 14, 'source_chars': 451502, 'input_tokens': 596613, 'output_tokens': 607565, 'calls': 43, 'candidates': 133, 'facts': 58, 'facts_merged': 58, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 24}
+  ERR 数字口径冲突: ['ni_parent', 'current'] 原文给出 [-55738.0, 55737.7963] (['A39', 'A98', 'A161'])
+  ERR 数字口径冲突: ['fvpl_nc', 'current'] 原文给出 [306481.246, 311730.051] (['A35', 'A56', 'A173'])
+  ERR 数字口径冲突: ['assoc', 'current'] 原文给出 [99011.945, 99011.946] (['A35', 'A58', 'A60'])
+  ERR 数字口径冲突: ['ppe', 'current'] 原文给出 [77954.635, 77954.636] (['A35', 'A62'])
+  ERR 数字口径冲突: ['borrow_nc', 'current'] 原文给出 [9500.0, 117600.0] (['A38', 'A70', 'A173'])
+  ERR 数字口径冲突: ['lease_nc', 'current'] 原文给出 [7497.87356, 7497.874, 12463.792] (['A38', 'A72', 'A173'])
+  ERR 数字口径冲突: ['intang_impair', 'current'] 原文给出 [511.564, 578.948] (['A64', 'A106'])
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

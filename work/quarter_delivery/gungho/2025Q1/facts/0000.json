@@ -1,0 +1,544 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "23,775",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net sales",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Net sales                                                      25,736                     23,775"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "25,736",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net sales",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Net sales                                                      25,736                     23,775"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "12,319",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cost of sales",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Cost of sales                                                   12,435                     12,319"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "12,435",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cost of sales",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Cost of sales                                                   12,435                     12,319"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "11,456",
+   "factor": 1,
+   "src": "A8",
+   "row": "Gross profit",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Gross profit                                                    13,301                      11,456"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "13,301",
+   "factor": 1,
+   "src": "A8",
+   "row": "Gross profit",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Gross profit                                                    13,301                      11,456"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "8,624",
+   "factor": 1,
+   "src": "A8",
+   "row": "Selling, general and administrative expenses",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Selling, general and administrative expenses                         7,035                       8,624"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "7,035",
+   "factor": 1,
+   "src": "A8",
+   "row": "Selling, general and administrative expenses",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Selling, general and administrative expenses                         7,035                       8,624"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "2,831",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating profit",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Operating profit                                                  6,266                       2,831"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "6,266",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating profit",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Operating profit                                                  6,266                       2,831"
+  },
+  {
+   "m": "non_op_income",
+   "period": "current",
+   "raw": "429",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating income",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "     Total non-operating income                                   676                      429"
+  },
+  {
+   "m": "non_op_income",
+   "period": "prior",
+   "raw": "676",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating income",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "     Total non-operating income                                   676                      429"
+  },
+  {
+   "m": "interest_income",
+   "period": "current",
+   "raw": "416",
+   "factor": 1,
+   "src": "A8",
+   "row": "Interest income",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "     Interest income                                            432                      416"
+  },
+  {
+   "m": "interest_income",
+   "period": "prior",
+   "raw": "432",
+   "factor": 1,
+   "src": "A8",
+   "row": "Interest income",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "     Interest income                                            432                      416"
+  },
+  {
+   "m": "non_op_exp",
+   "period": "current",
+   "raw": "36",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating expenses",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "     Total non-operating expenses                                   7                       36"
+  },
+  {
+   "m": "non_op_exp",
+   "period": "prior",
+   "raw": "7",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating expenses",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "     Total non-operating expenses                                   7                       36"
+  },
+  {
+   "m": "fx_loss",
+   "period": "current",
+   "raw": "26",
+   "factor": 1,
+   "src": "A8",
+   "row": "Foreign exchange losses",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "     Foreign exchange losses                     ―                       26"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "3,224",
+   "factor": 1,
+   "src": "A8",
+   "row": "Ordinary profit",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Ordinary profit                                                    6,935                       3,224"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "prior",
+   "raw": "6,935",
+   "factor": 1,
+   "src": "A8",
+   "row": "Ordinary profit",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Ordinary profit                                                    6,935                       3,224"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "3,224",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit before income taxes",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit before income taxes                                         6,935                       3,224"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "6,935",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit before income taxes",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Profit before income taxes                                         6,935                       3,224"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "679",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total income taxes",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Total income taxes                                                 1,711                      679"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "1,711",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total income taxes",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Total income taxes                                                 1,711                      679"
+  },
+  {
+   "m": "profit",
+   "period": "current",
+   "raw": "2,544",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit                                                           5,224                       2,544"
+  },
+  {
+   "m": "profit",
+   "period": "prior",
+   "raw": "5,224",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Profit                                                           5,224                       2,544"
+  },
+  {
+   "m": "np_nci",
+   "period": "current",
+   "raw": "934",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit attributable to non-controlling interests                         1,221                      934"
+  },
+  {
+   "m": "np_nci",
+   "period": "prior",
+   "raw": "1,221",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Profit attributable to non-controlling interests                         1,221                      934"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "1,609",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to owners of parent",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "  Profit attributable to owners of parent                                4,002                       1,609"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "4,002",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to owners of parent",
+   "col": "1st quarter of the Fiscal Year 2024(From January 1, 2024 to March 31, 2024)",
+   "quote": "  Profit attributable to owners of parent                                4,002                       1,609"
+  },
+  {
+   "m": "comprehensive_income",
+   "period": "current",
+   "raw": "(263)",
+   "factor": 1,
+   "src": "A9",
+   "row": "Comprehensive income",
+   "col": "1st quarter of the Fiscal Year 2025 (From January 1, 2025 to March 31, 2025)",
+   "quote": "Comprehensive income                                           6,837                         (263)"
+  },
+  {
+   "m": "comprehensive_income",
+   "period": "prior",
+   "raw": "6,837",
+   "factor": 1,
+   "src": "A9",
+   "row": "Comprehensive income",
+   "col": "1st quarter of the Fiscal Year 2024 (From January 1, 2024 to March 31, 2024)",
+   "quote": "Comprehensive income                                           6,837                         (263)"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "91,851",
+   "factor": 1,
+   "src": "A6",
+   "row": "Cash and deposits",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "     Cash and deposits                                          99,598                     91,851"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "11,398",
+   "factor": 1,
+   "src": "A6",
+   "row": "Accounts receivable-trade and contract assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "      Accounts receivable-trade and contract                                                                13,515                      11,398"
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "4,787",
+   "factor": 1,
+   "src": "A6",
+   "row": "Securities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "       Securities                                                   5,018                       4,787"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "111,729",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total current assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "       Total current assets                                        120,875                     111,729"
+  },
+  {
+   "m": "invest_other",
+   "period": "current",
+   "raw": "52,608",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total investments and other assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "         Total investments and other assets                          52,513                     52,608"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "166,303",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "   Total assets                                                 175,464                    166,303"
+  },
+  {
+   "m": "ap",
+   "period": "current",
+   "raw": "5,797",
+   "factor": 1,
+   "src": "A6",
+   "row": "Accounts payable-trade",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "       Accounts payable-trade                                      5,861                       5,797"
+  },
+  {
+   "m": "tax_payable",
+   "period": "current",
+   "raw": "1,298",
+   "factor": 1,
+   "src": "A6",
+   "row": "Income taxes payable",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "        Income taxes payable                                       2,989                       1,298"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "18,804",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total current liabilities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "         Total current liabilities                                      19,453                     18,804"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "21,337",
+   "factor": 1,
+   "src": "A6",
+   "row": "Total liabilities",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "     Total liabilities                                               21,929                     21,337"
+  },
+  {
+   "m": "nci",
+   "period": "current",
+   "raw": "24,552",
+   "factor": 1,
+   "src": "A6",
+   "row": "Non-controlling interests",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "     Non-controlling interests                                      24,759                     24,552"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "144,966",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total net assets",
+   "col": "1st quarter of this Fiscal Year (As of March 31, 2025)",
+   "quote": "   Total net assets                                            153,535                    144,966"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "71.5",
+   "factor": 1,
+   "src": "A1",
+   "row": "Three months ended March 31, 2025",
+   "col": "Shareholder’s equity ratio",
+   "quote": "                                  166,303             144,966                 71.5"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "231",
+   "factor": 1,
+   "src": "A10",
+   "row": "Depreciation and amortization",
+   "col": "Three months ended March 31, 2025",
+   "quote": "        Depreciation and amortization                  219                          231"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "219",
+   "factor": 1,
+   "src": "A10",
+   "row": "Depreciation and amortization",
+   "col": "Three months ended March 31, 2024",
+   "quote": "        Depreciation and amortization                  219                          231"
+  },
+  {
+   "m": "buyback_amt",
+   "period": "current",
+   "raw": "4,999",
+   "factor": 1,
+   "src": "A10",
+   "row": "Treasury shares increased",
+   "col": "during this period",
+   "quote": "    Treasury shares increased by JPY4,999 million during this period due to the acquisition of treasury shares"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "69,161,416",
+   "factor": 1,
+   "src": "A3",
+   "row": "Number of shares of common stock outstanding at the end of the period (including treasury shares)",
+   "col": "As of March 31, 2025",
+   "quote": "     1)   Number of shares of common stock                                          As of March       69,161,416"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "14,996,423",
+   "factor": 1,
+   "src": "A3",
+   "row": "Number of treasury shares at the end of the period",
+   "col": "As of March 31, 2025",
+   "quote": "     2)   Number of treasury shares at the end of    As of March       14,996,423"
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "55,674,515",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the first quarter",
+   "col": "As of March 31, 2025",
+   "quote": "     3)   Average number of shares during the first  As of March       55,674,515 As of March 31,       59,206,677"
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "59,206,677",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the first quarter",
+   "col": "As of March 31, 2024",
+   "quote": "     3)   Average number of shares during the first  As of March       55,674,515 As of March 31,       59,206,677"
+  },
+  {
+   "m": "overseas_ratio",
+   "period": "current",
+   "raw": "60.1％",
+   "factor": 1,
+   "src": "B7",
+   "row": "Overseas Net Sales Ratio",
+   "col": "FY2025 1Q",
+   "quote": "                 the net sales especially in        Overseas Net Sales Ratio: 60.1％                North America and Europe"
+  },
+  {
+   "m": "overseas_ratio",
+   "period": "prior",
+   "raw": "35.4%",
+   "factor": 1,
+   "src": "B6",
+   "row": "Overseas Net Sales Ratio",
+   "col": "2024 1Q",
+   "quote": "                                    36.2%    39.7%                                                    10,000  40,000                     35.4%"
+  },
+  {
+   "m": "pipeline_titles",
+   "period": "current",
+   "raw": "5",
+   "factor": 1,
+   "src": "B8",
+   "row": "New Pipelines of Global Titles",
+   "col": "Development of New Titles",
+   "quote": "       New Pipelines of    5"
+  }
+ ]
+}

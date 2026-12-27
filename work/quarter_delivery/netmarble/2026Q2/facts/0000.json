@@ -1,0 +1,514 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "749.2",
+   "factor": 1000,
+   "src": "A3",
+   "row": "[Revenue]",
+   "col": "2Q26",
+   "quote": "[Revenue] KRW 749.2bn (QoQ 15.0% ▲/ YoY 4.4% ▲)2Q26"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "718",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Revenue",
+   "col": "2Q25",
+   "quote": "Revenue                         718         696         798         652         749"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "669.1",
+   "factor": 1000,
+   "src": "A7",
+   "row": "[Operating Cost]",
+   "col": "2Q26",
+   "quote": "[Operating Cost] KRW 669.1bn (QoQ 11.8% ▲/ YoY 8.5% ▲)"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "80.1",
+   "factor": 1000,
+   "src": "A4",
+   "row": "Operating Profit",
+   "col": "2Q26",
+   "quote": "2Q26            [Profit] Operating Profit KRW 80.1bn, Net Profit KRW 203.9bn,"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "101",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Operating Income",
+   "col": "2Q25",
+   "quote": "Operating Income                  101          91         111          53          80"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "266",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Pre-tax Profit",
+   "col": "2Q26",
+   "quote": "Pre-tax Profit                     190          56            3         277         266"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "190",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Pre-tax Profit",
+   "col": "2Q25",
+   "quote": "Pre-tax Profit                     190          56            3         277         266"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "62",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Tax",
+   "col": "2Q26",
+   "quote": "Tax                                  30           15           53           66           62"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "30",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Tax",
+   "col": "2Q25",
+   "quote": "Tax                                  30           15           53           66           62"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "203.9",
+   "factor": 1000,
+   "src": "A4",
+   "row": "Net Profit",
+   "col": "2Q26",
+   "quote": "2Q26            [Profit] Operating Profit KRW 80.1bn, Net Profit KRW 203.9bn,"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "160",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Net Profit",
+   "col": "2Q25",
+   "quote": "Net Profit                         160          41           (50)         211         204"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "current",
+   "raw": "197.6",
+   "factor": 1000,
+   "src": "A4",
+   "row": "Net Profit (Controlling)",
+   "col": "2Q26",
+   "quote": "Net Profit (Controlling) KRW 197.6bn"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "prior",
+   "raw": "160",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Net Profit (controlling)",
+   "col": "2Q25",
+   "quote": "Net Profit (controlling)             160          38           (48)         210         198"
+  },
+  {
+   "m": "commission",
+   "period": "current",
+   "raw": "235.6",
+   "factor": 1000,
+   "src": "A7",
+   "row": "Commission",
+   "col": "2Q26",
+   "quote": "•  Commission KRW 235.6bn (QoQ 17.3% ▲/ YoY 2.8% ▼)"
+  },
+  {
+   "m": "commission",
+   "period": "prior",
+   "raw": "242",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Commission",
+   "col": "2Q25",
+   "quote": "Commission                           242          225          252          201          236"
+  },
+  {
+   "m": "labor",
+   "period": "current",
+   "raw": "182.5",
+   "factor": 1000,
+   "src": "A7",
+   "row": "Labor Costs",
+   "col": "2Q26",
+   "quote": "•  Labor Costs KRW 182.5bn (QoQ 8.9% ▲/ YoY 4.3% ▲)"
+  },
+  {
+   "m": "labor",
+   "period": "prior",
+   "raw": "175",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Labor Cost",
+   "col": "2Q25",
+   "quote": "Labor Cost                           175          170          182          168          183"
+  },
+  {
+   "m": "marketing",
+   "period": "current",
+   "raw": "183.5",
+   "factor": 1000,
+   "src": "A7",
+   "row": "Marketing Costs",
+   "col": "2Q26",
+   "quote": "•  Marketing Costs KRW 183.5bn (QoQ 9.1% ▲/ YoY 35.5% ▲)"
+  },
+  {
+   "m": "marketing",
+   "period": "prior",
+   "raw": "135",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Marketing Cost",
+   "col": "2Q25",
+   "quote": "Marketing Cost                        135          145          179          168          184"
+  },
+  {
+   "m": "other_cost",
+   "period": "current",
+   "raw": "35.6",
+   "factor": 1000,
+   "src": "A7",
+   "row": "Other fees",
+   "col": "2Q26",
+   "quote": "※ 2Q26 Other Cost: D&A KRW 31.9bn, Other fees KRW 35.6bn"
+  },
+  {
+   "m": "other_cost",
+   "period": "prior",
+   "raw": "34",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Other Costs (exc. D&A)",
+   "col": "2Q25",
+   "quote": "Other Costs (exc. D&A)                   34           33           36           31           36"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "31.9",
+   "factor": 1000,
+   "src": "A7",
+   "row": "D&A",
+   "col": "2Q26",
+   "quote": "※ 2Q26 Other Cost: D&A KRW 31.9bn, Other fees KRW 35.6bn"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "30",
+   "factor": 1000,
+   "src": "A9",
+   "row": "D&A",
+   "col": "2Q25",
+   "quote": "D&A                                  30           32           38           31           32"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "112.0",
+   "factor": 1000,
+   "src": "A3",
+   "row": "[EBITDA]",
+   "col": "2Q26",
+   "quote": "[EBITDA] KRW 112.0bn (QoQ 33.5% ▲/ YoY 14.6% ▼)"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "131",
+   "factor": 1000,
+   "src": "A9",
+   "row": "EBITDA",
+   "col": "2Q25",
+   "quote": "EBITDA                           131         122         149          84         112"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "14.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA Margin",
+   "col": "2Q26",
+   "quote": "-  EBITDA Margin 14.9% (D&A KRW 31.9bn)"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "18.3%",
+   "factor": 1,
+   "src": "A9",
+   "row": "Margin(%)",
+   "col": "2Q25",
+   "quote": "Margin(%)                      18.3%       17.6%       18.7%       12.9%       14.9%"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "10.7%",
+   "factor": 1,
+   "src": "A9",
+   "row": "Margin(%)",
+   "col": "2Q26",
+   "quote": "Margin(%)                      14.1%       13.1%       13.9%       8.1%       10.7%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "14.1%",
+   "factor": 1,
+   "src": "A9",
+   "row": "Margin(%)",
+   "col": "2Q25",
+   "quote": "Margin(%)                      14.1%       13.1%       13.9%       8.1%       10.7%"
+  },
+  {
+   "m": "cur_assets",
+   "period": "current",
+   "raw": "1,292",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Current Assets",
+   "col": "2Q26",
+   "quote": "Current Assets                            1,110       1,119       1,257       1,342       1,292"
+  },
+  {
+   "m": "cur_assets",
+   "period": "prior",
+   "raw": "1,110",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Current Assets",
+   "col": "2Q25",
+   "quote": "Current Assets                            1,110       1,119       1,257       1,342       1,292"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "810",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Cash and Cash Equivalents",
+   "col": "2Q26",
+   "quote": "Cash and Cash Equivalents                    513         591         689         756         810"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "513",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Cash and Cash Equivalents",
+   "col": "2Q25",
+   "quote": "Cash and Cash Equivalents                    513         591         689         756         810"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "298",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Accounts Receivable",
+   "col": "2Q26",
+   "quote": "Accounts Receivable                         271         258         281         260         298"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "271",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Accounts Receivable",
+   "col": "2Q25",
+   "quote": "Accounts Receivable                         271         258         281         260         298"
+  },
+  {
+   "m": "inv_assets",
+   "period": "current",
+   "raw": "3,172",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Investment Assets",
+   "col": "2Q26",
+   "quote": "Investment Assets                             2,963        3,028        3,052        3,075        3,172"
+  },
+  {
+   "m": "inv_assets",
+   "period": "prior",
+   "raw": "2,963",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Investment Assets",
+   "col": "2Q25",
+   "quote": "Investment Assets                             2,963        3,028        3,052        3,075        3,172"
+  },
+  {
+   "m": "intangibles",
+   "period": "current",
+   "raw": "2,993",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Intangible Assets",
+   "col": "2Q26",
+   "quote": "Intangible Assets                             2,863        2,937        2,858        2,977        2,993"
+  },
+  {
+   "m": "intangibles",
+   "period": "prior",
+   "raw": "2,863",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Intangible Assets",
+   "col": "2Q25",
+   "quote": "Intangible Assets                             2,863        2,937        2,858        2,977        2,993"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "8,177",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Assets",
+   "col": "2Q26",
+   "quote": "Total Assets                              7,825       7,980       8,094       8,322       8,177"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "7,825",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Assets",
+   "col": "2Q25",
+   "quote": "Total Assets                              7,825       7,980       8,094       8,322       8,177"
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "1,518",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Current Liabilities",
+   "col": "2Q26",
+   "quote": "Current Liabilities                         1,617       1,770       1,901       1,955       1,518"
+  },
+  {
+   "m": "cur_liab",
+   "period": "prior",
+   "raw": "1,617",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Current Liabilities",
+   "col": "2Q25",
+   "quote": "Current Liabilities                         1,617       1,770       1,901       1,955       1,518"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "306",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Short-term Debt",
+   "col": "2Q26",
+   "quote": "Short-term Debt                             750         736         761         763         306"
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "750",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Short-term Debt",
+   "col": "2Q25",
+   "quote": "Short-term Debt                             750         736         761         763         306"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "current",
+   "raw": "637",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Non-Current Liabilities",
+   "col": "2Q26",
+   "quote": "Non-Current Liabilities                    748        751        701        555        637"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "prior",
+   "raw": "748",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Non-Current Liabilities",
+   "col": "2Q25",
+   "quote": "Non-Current Liabilities                    748        751        701        555        637"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "2,155",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Liabilities",
+   "col": "2Q26",
+   "quote": "Total Liabilities                           2,365       2,521       2,601       2,510       2,155"
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "2,365",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Liabilities",
+   "col": "2Q25",
+   "quote": "Total Liabilities                           2,365       2,521       2,601       2,510       2,155"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "6,022",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Equity",
+   "col": "2Q26",
+   "quote": "Total Equity                              5,460       5,459       5,492       5,812       6,022"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "5,460",
+   "factor": 1000,
+   "src": "A9",
+   "row": "Total Equity",
+   "col": "2Q25",
+   "quote": "Total Equity                              5,460       5,459       5,492       5,812       6,022"
+  }
+ ]
+}

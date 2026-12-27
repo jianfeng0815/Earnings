@@ -1,0 +1,18 @@
+UNIT segasammy 2024Q2 files 3 blocks 42 chars 117500 batches 4
+READ segasammy 2024Q2 (1, 1, 1)
+READ segasammy 2024Q2 (0, 13, 13)
+READ segasammy 2024Q2 (2, 29, 28)
+READ segasammy 2024Q2 (3, 12, 12)
+FACTS segasammy 2024Q2 (0, 35, 35)
+FACTS segasammy 2024Q2 (2, 36, 36)
+FACTS segasammy 2024Q2 (1, 42, 42)
+FACTS segasammy 2024Q2 (3, 6, 6)
+ASSEMBLE segasammy 2024Q2 candidates 54 items 8
+AUDIT segasammy 2024Q2 (1, 0, 1)
+AUDIT segasammy 2024Q2 (0, 2, 5)
+AUDIT segasammy 2024Q2 (2, 4, 13)
+AUDIT segasammy 2024Q2 (3, 3, 5)
+VERIFY segasammy 2024Q2 pass False errors 1 stats {'blocks': 42, 'batches': 4, 'source_chars': 118142, 'input_tokens': 83937, 'output_tokens': 311092, 'calls': 13, 'candidates': 54, 'facts': 55, 'facts_merged': 55, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 4}
+  ERR 要点#6: non-game / empty-talk wording: 协同
+
+=== STDERR ===

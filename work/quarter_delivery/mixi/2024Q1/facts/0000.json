@@ -1,0 +1,224 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "207,342",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2024",
+   "col": "Total assets",
+   "quote": "As of March 31, 2024                 207,342              175,730                  83.6              2,466.38"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "222,321",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2023",
+   "col": "Total assets",
+   "quote": "As of March 31, 2023                 222,321              183,463                  81.4              2,480.51"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "154,236",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total current assets",
+   "col": "FY2024 (As of March 31, 2024)",
+   "quote": "Total current assets                                            162,907                  154,236"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "162,907",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total current assets",
+   "col": "FY2023 (As of March 31, 2023)",
+   "quote": "Total current assets                                            162,907                  154,236"
+  },
+  {
+   "m": "noncurrent_assets",
+   "period": "current",
+   "raw": "53,105",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total non-current assets",
+   "col": "FY2024 (As of March 31, 2024)",
+   "quote": "Total non-current assets                                          59,413                   53,105"
+  },
+  {
+   "m": "noncurrent_assets",
+   "period": "prior",
+   "raw": "59,413",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total non-current assets",
+   "col": "FY2023 (As of March 31, 2023)",
+   "quote": "Total non-current assets                                          59,413                   53,105"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "22,992",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total current liabilities",
+   "col": "FY2024 (As of March 31, 2024)",
+   "quote": "Total current liabilities                                            29,244                   22,992"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "29,244",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total current liabilities",
+   "col": "FY2023 (As of March 31, 2023)",
+   "quote": "Total current liabilities                                            29,244                   22,992"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "8,619",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-current liabilities",
+   "col": "FY2024 (As of March 31, 2024)",
+   "quote": "Total non-current liabilities                                          9,613                    8,619"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "9,613",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-current liabilities",
+   "col": "FY2023 (As of March 31, 2023)",
+   "quote": "Total non-current liabilities                                          9,613                    8,619"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "175,730",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2024",
+   "col": "Net assets",
+   "quote": "As of March 31, 2024                 207,342              175,730                  83.6              2,466.38"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "183,463",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2023",
+   "col": "Net assets",
+   "quote": "As of March 31, 2023                 222,321              183,463                  81.4              2,480.51"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "173,411",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2024",
+   "col": "Equity",
+   "quote": "(Reference)   Equity: As of March 31, 2024: ¥173,411 million"
+  },
+  {
+   "m": "equity",
+   "period": "prior",
+   "raw": "181,010",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2023",
+   "col": "Equity",
+   "quote": "As of March 31, 2023: ¥181,010 million"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "83.6",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2024",
+   "col": "Equity ratio",
+   "quote": "As of March 31, 2024                 207,342              175,730                  83.6              2,466.38"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "81.4",
+   "factor": 1,
+   "src": "A1",
+   "row": "As of March 31, 2023",
+   "col": "Equity ratio",
+   "quote": "As of March 31, 2023                 222,321              183,463                  81.4              2,480.51"
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "105,688",
+   "factor": 1,
+   "src": "A1",
+   "row": "March 31, 2024",
+   "col": "Cash and cash equivalents at end of period",
+   "quote": "March 31, 2024                        9,181                 (6,852)               (15,730)             105,688"
+  },
+  {
+   "m": "cash_eq",
+   "period": "prior",
+   "raw": "118,703",
+   "factor": 1,
+   "src": "A1",
+   "row": "March 31, 2023",
+   "col": "Cash and cash equivalents at end of period",
+   "quote": "March 31, 2023                       15,751                 (7,350)                (8,326)             118,703"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "73,730,850",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "March 31, 2024",
+   "col": "Total number of issued shares at the end of the period (including treasury shares)",
+   "quote": "March 31, 2024: 73,730,850 shares"
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "78,230,850",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "March 31, 2023",
+   "col": "Total number of issued shares at the end of the period (including treasury shares)",
+   "quote": "March 31, 2023: 78,230,850 shares"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "current",
+   "raw": "3,420,835",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "March 31, 2024",
+   "col": "Total number of treasury shares at the end of the period",
+   "quote": "March 31, 2024: 3,420,835 shares"
+  },
+  {
+   "m": "treasury_shares",
+   "period": "prior",
+   "raw": "5,257,825",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "March 31, 2023",
+   "col": "Total number of treasury shares at the end of the period",
+   "quote": "March 31, 2023: 5,257,825 shares"
+  }
+ ]
+}

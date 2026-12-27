@@ -1,0 +1,22 @@
+UNIT segasammy 2025Q2 files 3 blocks 45 chars 115888 batches 4
+READ segasammy 2025Q2 (1, 0, 0)
+READ segasammy 2025Q2 (0, 5, 5)
+READ segasammy 2025Q2 (2, 30, 28)
+READ segasammy 2025Q2 (3, 14, 14)
+FACTS segasammy 2025Q2 (2, 38, 38)
+FACTS segasammy 2025Q2 (3, 0, 0)
+FACTS segasammy 2025Q2 (0, 47, 47)
+FACTS segasammy 2025Q2 (1, 36, 36)
+ASSEMBLE segasammy 2025Q2 candidates 47 items 8
+AUDIT segasammy 2025Q2 (1, 0, 0)
+AUDIT segasammy 2025Q2 (0, 3, 5)
+AUDIT segasammy 2025Q2 (2, 4, 17)
+AUDIT segasammy 2025Q2 (3, 2, 6)
+VERIFY segasammy 2025Q2 pass False errors 5 stats {'blocks': 45, 'batches': 4, 'source_chars': 116590, 'input_tokens': 82488, 'output_tokens': 286585, 'calls': 13, 'candidates': 47, 'facts': 57, 'facts_merged': 57, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 28, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 6}
+  ERR 数字口径冲突: ['pp_ord_income', 'current'] 原文给出 [-3600.0, 3632.0] (['A7', 'A14', 'B20'])
+  ERR 数字口径冲突: ['pp_adj_ebitda', 'current'] 原文给出 [-2800.0, 2884.0] (['A7', 'B5', 'B20'])
+  ERR 要点#6: 禁用套话 稳健
+  ERR 复核发现未进表的重点: 《e Tokyo Revengers》计划发行，为Lucky Trigger 3.0 Plus compatible m (A5)
+  ERR 复核发现未进表的重点: Q2 中 Tokyo Revengers 的 pachislot 与 pachinko 机型表现超预测；Hokuto N (C.2)
+
+=== STDERR ===

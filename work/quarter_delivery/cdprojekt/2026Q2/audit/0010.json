@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Cyberpunk 2077上线近六年已售超4000万份；7月首周Steam峰值同时在线超10万，为2023年10月以来最高",
+   "ok": false,
+   "reason": "首条引文截在“and continues”，未覆盖整句；三段引文并非一条连续摘录，给定 basis 不合格。"
+  },
+  {
+   "text": "产品数据：Phantom Liberty 7月销量跨越1500万份门槛",
+   "ok": true,
+   "reason": "引文从 Meanwhile 到 threshold 是连续整句；Phantom Liberty、July、15 million copies sold threshold 及已达里程碑均逐字支持。"
+  },
+  {
+   "text": "新品管线：The Witcher 3: Wild Hunt – Remastered定档2026年9月29日，含Nintendo Switch 2专用版",
+   "ok": false,
+   "reason": "产品、日期和 launching 状态大体支持，但 basis 第二段截在“visuals,”，漏掉“performance and gameplay.”，且与后一段不连续；引文未连续覆盖整句。"
+  },
+  {
+   "text": "新品管线：Songs of the Past将于2027推出，为The Witcher 3: Wild Hunt第三部完整扩展；The Witcher 4目标窗口2028",
+   "ok": true,
+   "reason": "前两行连续覆盖完整句，第三行为另一完整句；2027 launching、third full expansion 与 The Witcher 4 target release window in 2028 的计划状态均逐字支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "The Witcher 3: Wild Hunt 现已售出超6500万份，Witcher 系列累计售出超9000万份",
+   "quote": "The Witcher 3: Wild Hunt has now sold over 65 million copies – making it one of the best-\nselling games of all time. Across the whole franchise, we have now sold over 90 million Witcher\ngames."
+  },
+  {
+   "code": "D.1",
+   "fact": "现有持有者将免费获得 Remastered 及两个扩展 Hearts of Stone、Blood and Wine",
+   "quote": "Existing\nowners will receive Remastered along with both expansions, Hearts of Stone and Blood and\nWine, at no additional cost."
+  },
+  {
+   "code": "D.1",
+   "fact": "Songs of the Past 一周内被90万名玩家加入愿望单",
+   "quote": "This momentum translated into measurable results – 900 thousand players added Songs\nof the Past to their wishlists within a week."
+  },
+  {
+   "code": "D.1",
+   "fact": "截至2026年7月底总开发团队增至1045人；The Witcher 4 团队519人，Cyberpunk 2 团队近三个月扩至184人",
+   "quote": "As of the end of July 2026, our total development team grew to\n1 045 people. The Witcher 4 team remains our largest unit, with 519 developers on board.\nOver the last three months we expanded the Cyberpunk 2 team to 184 developers to support\nthe game’s current development phase."
+  },
+  {
+   "code": "D.1",
+   "fact": "Q1，Cyberpunk 2077 基础版和 The Witcher 3: Wild Hunt – Complete Edition 纳入 Xbox Game Pass – Premium and Ultimate subscriptions",
+   "quote": "In Q1,\nwe also recognized revenue from the inclusion of the base edition of Cyberpunk 2077 and The\nWitcher 3: Wild Hunt – Complete Edition in Xbox Game Pass – Premium and Ultimate\nsubscriptions."
+  },
+  {
+   "code": "D.1",
+   "fact": "新一季 Cyberpunk: Edgerunners anime series 将于10月20日在 Netflix 上线",
+   "quote": "The new season of the Cyberpunk: Edgerunners anime series is launching on Netflix on\nOctober 20th."
+  }
+ ],
+ "junk": []
+}

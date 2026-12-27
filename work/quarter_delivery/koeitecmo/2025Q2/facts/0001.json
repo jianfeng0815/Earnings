@@ -1,0 +1,564 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "14,800",
+   "factor": 1,
+   "src": "C3",
+   "row": "Sales",
+   "col": "FY25 Q1",
+   "quote": "17,607       14,800         (2,807)"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "17,607",
+   "factor": 1,
+   "src": "C3",
+   "row": "Sales",
+   "col": "FY24 Q1",
+   "quote": "17,607       14,800         (2,807)"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "6,793",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "Cost of Sales　売上原価 Sum 計",
+   "col": "FY25 1Q",
+   "quote": "6,840       7,763       8,124       8,033       6,793"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "6,840",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "Cost of Sales　売上原価 Sum 計",
+   "col": "FY24 1Q",
+   "quote": "6,840       7,763       8,124       8,033       6,793"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "4,432",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "SG&A　販売管理費     Sum 計",
+   "col": "FY25 1Q",
+   "quote": "5,043       4,898       4,826       5,503       4,432"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "5,043",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "SG&A　販売管理費     Sum 計",
+   "col": "FY24 1Q",
+   "quote": "5,043       4,898       4,826       5,503       4,432"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "3,574",
+   "factor": 1,
+   "src": "C3",
+   "row": "Operating Profit",
+   "col": "FY25 Q1",
+   "quote": "5,723        3,574         (2,149)"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "5,723",
+   "factor": 1,
+   "src": "C3",
+   "row": "Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "5,723        3,574         (2,149)"
+  },
+  {
+   "m": "ord_profit",
+   "period": "current",
+   "raw": "8,769",
+   "factor": 1,
+   "src": "C3",
+   "row": "Ordinary Profit",
+   "col": "FY25 Q1",
+   "quote": "18,703        8,769         (9,934)"
+  },
+  {
+   "m": "ord_profit",
+   "period": "prior",
+   "raw": "18,703",
+   "factor": 1,
+   "src": "C3",
+   "row": "Ordinary Profit",
+   "col": "FY24 Q1",
+   "quote": "18,703        8,769         (9,934)"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "6,072",
+   "factor": 1,
+   "src": "C3",
+   "row": "Net Profit",
+   "col": "FY25 Q1",
+   "quote": "13,638        6,072         (7,566)"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "13,638",
+   "factor": 1,
+   "src": "C3",
+   "row": "Net Profit",
+   "col": "FY24 Q1",
+   "quote": "13,638        6,072         (7,566)"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "current",
+   "raw": "13,583",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment Sales",
+   "col": "FY25 Q1",
+   "quote": "16,581     13,583     (2,998)"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "prior",
+   "raw": "16,581",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment Sales",
+   "col": "FY24 Q1",
+   "quote": "16,581     13,583     (2,998)"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "current",
+   "raw": "3,706",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment Operating Profit",
+   "col": "FY25 Q1",
+   "quote": "5,701      3,706     (1,995)"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "prior",
+   "raw": "5,701",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "5,701      3,706     (1,995)"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "1,054",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement Sales",
+   "col": "FY25 Q1",
+   "quote": "757      1,054       297"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "757",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement Sales",
+   "col": "FY24 Q1",
+   "quote": "757      1,054       297"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "103",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement Operating Profit",
+   "col": "FY25 Q1",
+   "quote": "15       103        88"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "15",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "15       103        88"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "current",
+   "raw": "312",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate Sales",
+   "col": "FY25 Q1",
+   "quote": "280       312        32"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "prior",
+   "raw": "280",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate Sales",
+   "col": "FY24 Q1",
+   "quote": "280       312        32"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "current",
+   "raw": "75",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate Operating Profit",
+   "col": "FY25 Q1",
+   "quote": "65        75        10"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "prior",
+   "raw": "65",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "65        75        10"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "current",
+   "raw": "77",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others Sales",
+   "col": "FY25 Q1",
+   "quote": "78        77          (1)"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "prior",
+   "raw": "78",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others Sales",
+   "col": "FY24 Q1",
+   "quote": "78        77          (1)"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "current",
+   "raw": "(310)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others Operating Profit",
+   "col": "FY25 Q1",
+   "quote": "(58)      (310)       (252)"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "prior",
+   "raw": "(58)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others Operating Profit",
+   "col": "FY24 Q1",
+   "quote": "(58)      (310)       (252)"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "(226)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Corporate & Elimination Sales",
+   "col": "FY25 Q1",
+   "quote": "(90)      (226)       (136)"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "(90)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Corporate & Elimination Sales",
+   "col": "FY24 Q1",
+   "quote": "(90)      (226)       (136)"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "current",
+   "raw": "6,053",
+   "factor": 1,
+   "src": "C8",
+   "row": "Console/PC[1]",
+   "col": "FY25 Q1",
+   "quote": "6,650     6,053      (597)"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "prior",
+   "raw": "6,650",
+   "factor": 1,
+   "src": "C8",
+   "row": "Console/PC[1]",
+   "col": "FY24 Q1",
+   "quote": "6,650     6,053      (597)"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "current",
+   "raw": "2,163",
+   "factor": 1,
+   "src": "C8",
+   "row": "Package etc[2]",
+   "col": "FY25 Q1",
+   "quote": "2,810     2,163      (647)"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "prior",
+   "raw": "2,810",
+   "factor": 1,
+   "src": "C8",
+   "row": "Package etc[2]",
+   "col": "FY24 Q1",
+   "quote": "2,810     2,163      (647)"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "current",
+   "raw": "3,510",
+   "factor": 1,
+   "src": "C8",
+   "row": "DL",
+   "col": "FY25 Q1",
+   "quote": "3,260     3,510      250"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "prior",
+   "raw": "3,260",
+   "factor": 1,
+   "src": "C8",
+   "row": "DL",
+   "col": "FY24 Q1",
+   "quote": "3,260     3,510      250"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "current",
+   "raw": "380",
+   "factor": 1,
+   "src": "C8",
+   "row": "DLC",
+   "col": "FY25 Q1",
+   "quote": "580      380      (200)"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "prior",
+   "raw": "580",
+   "factor": 1,
+   "src": "C8",
+   "row": "DLC",
+   "col": "FY24 Q1",
+   "quote": "580      380      (200)"
+  },
+  {
+   "m": "om_rev",
+   "period": "current",
+   "raw": "7,430",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online/Mobile",
+   "col": "FY25 Q1",
+   "quote": "9,830     7,430    (2,400)"
+  },
+  {
+   "m": "om_rev",
+   "period": "prior",
+   "raw": "9,830",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online/Mobile",
+   "col": "FY24 Q1",
+   "quote": "9,830     7,430    (2,400)"
+  },
+  {
+   "m": "online_rev",
+   "period": "current",
+   "raw": "80",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online",
+   "col": "FY25 Q1",
+   "quote": "110       80       (30)"
+  },
+  {
+   "m": "online_rev",
+   "period": "prior",
+   "raw": "110",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online",
+   "col": "FY24 Q1",
+   "quote": "110       80       (30)"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "current",
+   "raw": "7,350",
+   "factor": 1,
+   "src": "C8",
+   "row": "Mobile",
+   "col": "FY25 Q1",
+   "quote": "9,720     7,350    (2,370)"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "prior",
+   "raw": "9,720",
+   "factor": 1,
+   "src": "C8",
+   "row": "Mobile",
+   "col": "FY24 Q1",
+   "quote": "9,720     7,350    (2,370)"
+  },
+  {
+   "m": "goods_rev",
+   "period": "current",
+   "raw": "100",
+   "factor": 1,
+   "src": "C8",
+   "row": "Events & Goods",
+   "col": "FY25 Q1",
+   "quote": "100      100        0"
+  },
+  {
+   "m": "goods_rev",
+   "period": "prior",
+   "raw": "100",
+   "factor": 1,
+   "src": "C8",
+   "row": "Events & Goods",
+   "col": "FY24 Q1",
+   "quote": "100      100        0"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "2,873",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "Consolidated 連結",
+   "col": "FY25 1Q",
+   "quote": "2,736       2,736       2,713       2,684       2,873"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "2,736",
+   "factor": 1,
+   "src": "B2.1",
+   "row": "Consolidated 連結",
+   "col": "FY24 1Q",
+   "quote": "2,736       2,736       2,713       2,684       2,873"
+  },
+  {
+   "m": "units_total",
+   "period": "current",
+   "raw": "1,560",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Sum 計",
+   "col": "FY25 1Q",
+   "quote": "1,370       1,290       1,680       3,290       1,560"
+  },
+  {
+   "m": "units_total",
+   "period": "prior",
+   "raw": "1,370",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Sum 計",
+   "col": "FY24 1Q",
+   "quote": "1,370       1,290       1,680       3,290       1,560"
+  },
+  {
+   "m": "units_digital",
+   "period": "current",
+   "raw": "1,380",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Sum of sales unit through DL ratio デジタル本数",
+   "col": "FY25 1Q",
+   "quote": "1,030       1,055       1,225       2,650       1,380"
+  },
+  {
+   "m": "units_digital",
+   "period": "prior",
+   "raw": "1,030",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Sum of sales unit through DL ratio デジタル本数",
+   "col": "FY24 1Q",
+   "quote": "1,030       1,055       1,225       2,650       1,380"
+  },
+  {
+   "m": "digital_ratio",
+   "period": "current",
+   "raw": "88.5%",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Digital ratio デジタル比率",
+   "col": "FY25 1Q",
+   "quote": "75.2%     81.8%     72.9%     80.5%     88.5%"
+  },
+  {
+   "m": "digital_ratio",
+   "period": "prior",
+   "raw": "75.2%",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Digital ratio デジタル比率",
+   "col": "FY24 1Q",
+   "quote": "75.2%     81.8%     72.9%     80.5%     88.5%"
+  },
+  {
+   "m": "units_overseas_ratio",
+   "period": "current",
+   "raw": "71.2%",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Oversea ratio 海外比率",
+   "col": "FY25 1Q",
+   "quote": "72.3%     59.7%     70.8%     70.2%     71.2%"
+  },
+  {
+   "m": "units_overseas_ratio",
+   "period": "prior",
+   "raw": "72.3%",
+   "factor": 1,
+   "src": "B2.2",
+   "row": "Oversea ratio 海外比率",
+   "col": "FY24 1Q",
+   "quote": "72.3%     59.7%     70.8%     70.2%     71.2%"
+  }
+ ]
+}

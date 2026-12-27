@@ -1,0 +1,77 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Disney Solitaire 仅15个月大，去年4月全球上线。",
+      "ok": true,
+      "reason": "引文为B.3连续完整句，逐字支持产品名、15 months、April of last year 全球上线及已发生状态。"
+    },
+    {
+      "text": "产品数据：Bingo Blitz 本季收入 $145.1 million，环比降5.6%、同比降9.5%。",
+      "ok": true,
+      "reason": "B.1整句连续摘录，产品名、$145.1 million、this quarter、5.6% sequentially、9.5% year-over-year均一致。"
+    },
+    {
+      "text": "产品数据：Disney Solitaire 本季收入 $142.4 million，环比升15.5%、同比升288.6%。",
+      "ok": true,
+      "reason": "B.1整句连续摘录，产品名、$142.4 million、15.5% sequentially、288.6% year-over-year均一致。"
+    },
+    {
+      "text": "产品数据：June's Journey 本季收入 $74.7 million，环比降1.7%、同比升8.1%。",
+      "ok": true,
+      "reason": "B.2整句连续摘录，产品名、$74.7 million、down 1.7% sequentially、up 8.1% year-over-year均一致。"
+    },
+    {
+      "text": "战略指引：Disney Solitaire 下半年收入预计环比下降、仍同比增长；属支出节奏，非产品健康或长期潜力。",
+      "ok": true,
+      "reason": "B.2连续两句支持likely、second half、even as grows year-over-year，以及spend timing而非title's health或long-term potential的因果范围。"
+    },
+    {
+      "text": "战略指引：Disney Solitaire 产品路线图不变，Q3和Q4将继续推出新玩法模式和内容。",
+      "ok": false,
+      "reason": "引文从「the full potential of Disney Solitaire.」半句起始，未完整覆盖该句；按整句覆盖要求不合格。"
+    },
+    {
+      "text": "业绩会问答：问Slotomania稳定三季后能否加营销及社交博彩趋势；答已稳三季、首款游戏曾艰难，正敲定新营销活动",
+      "ok": true,
+      "reason": "B.3引文含Robert Antokol标题与回答正文，问题、stabilize three quarter in the row、first game/hard year、starting to finalize new campaigns均逐字支持。"
+    },
+    {
+      "text": "业绩会问答：问Disney Solitaire高LTV为何不继续买量；答Q2营销大降收入环比增超15%，下半年SuperPlay整体营销投入将较上半年降约70%",
+      "ok": true,
+      "reason": "B.3引文含Tae Lee标题与回答正文，问题、significant reduction、revenue still grew over 15% sequentially、roughly 70% in the second half versus the first half均一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "Bingo Blitz 本季同比下滑主要集中在过去12个月内获取的用户，渠道从短期激励用户转向长期玩家；超过一年老玩家贡献该游戏大部分收入。",
+      "quote": "The majority of the year-over-year decline is concentrated in players acquired within the last 12 months, as we moved away from acquisition channels that brought in high volumes of short-lived incentive-driven users and toward investing in our existing long-term players, the community that's always been the foundation of this franchise. Our long-tenured players who have been with Bingo Blitz for more than one year generate most of the game's revenue and remain the foundation of this franchise."
+    },
+    {
+      "code": "B.2",
+      "fact": "Disney Solitaire 今年用户获取投入异常前置，上半年集中投放后下半年将显著削减该产品支出，该 step-down 会使 EBITDA margin 随年内推进提升。",
+      "quote": "Our user acquisition investment in Disney Solitaire is unusually front-loaded this year, more so than we would run a new title in the normal course. This reflects the structure of the SuperPlay earn-out, where the studio is incentivized to grow revenue year-over-year while increasing EBITDA margins. Having concentrated that investment in the first half, we are reducing Disney Solitaire spend significantly in the back half. That step-down converts into higher EBITDA margins as the year progresses."
+    },
+    {
+      "code": "B.2",
+      "fact": "June's Journey 本季因事件、分层和活动工具改进推动变现趋势，长 tenure 玩家互动维持高位，并在过去一季度推出成功的 Agatha Christie 新 IP 联动。",
+      "quote": "We continue to see strong trends in monetization driven by improvement in our events, segmentation, and campaign tools. Engagement among our long-tenure players remains at elevated levels. This past quarter, we launched a successful new IP collaboration with Agatha Christie, which was well received by the June's Journey community. June's Journey remains one of our strongest and most durable casual titles and a top revenue contributor to the portfolio."
+    },
+    {
+      "code": "B.2",
+      "fact": "业绩会问答补充：Bingo 本季下滑集中在过去12个月获取用户，并源自去年Q4营销组合变化；该变化下半年年度化使同比比较更难，超过一年老玩家基本持平且贡献当前多数收入。",
+      "quote": "One aspect of it is also within Bingo. The decline that we reported this quarter is concentrated in players we acquired within the last 12 months following some of the mix change in marketing that we made in Q4 of last year. That change annualizes through the back half, so the year-over-year comparisons do get a little bit harder in the second half, not easier. I'd underline the other side of that, which is that our players who've been with the game for over a year were essentially flat, and they do generate the majority of the game's revenue today."
+    },
+    {
+      "code": "B.3",
+      "fact": "业绩会问答补充：下半年营销投入 step-down 集中于 Disney Solitaire，该产品承担最大单次用户获取支出削减，且预计收入下滑幅度远低于营销降幅。",
+      "quote": "To put a little bit more of a finer point on it, we're reducing overall SuperPlay marketing investment by roughly 70% in the second half versus the first half. In terms of the revenue decline that we expect, it's nowhere close to that, right? That step down also is concentrated in Disney Solitaire, which carries the largest single reduction in user acquisition spend."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：Disney Solitaire 产品路线图不变，Q3和Q4将继续推出新玩法模式和内容。",
+      "reason": "引文以半句开头，不覆盖完整句，basis 不满足整句连续摘录要求，不应以当前引文进表。"
+    }
+  ]
+}

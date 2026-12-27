@@ -1,0 +1,29 @@
+{
+ "slug": "square",
+ "quarter": "2023Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 46,
+  "batches": 6,
+  "source_chars": 168081,
+  "input_tokens": 111058,
+  "output_tokens": 271077,
+  "calls": 19,
+  "candidates": 25,
+  "facts": 0,
+  "facts_merged": 0,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 6,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 8
+ },
+ "benchmark": null,
+ "materials": [
+  "2023Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2023-.txt",
+  "2023Q1_presentation_Square Enix_Presentation.txt",
+  "2023Q1_transcript_Square Enix_Briefing.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

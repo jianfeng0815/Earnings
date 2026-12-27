@@ -1,0 +1,30 @@
+UNIT nexon 2026Q2 files 4 blocks 52 chars 183766 batches 6
+READ nexon 2026Q2 (1, 15, 15)
+READ nexon 2026Q2 (2, 35, 26)
+READ nexon 2026Q2 (0, 46, 45)
+READ nexon 2026Q2 (3, 14, 14)
+READ nexon 2026Q2 (4, 21, 21)
+READ nexon 2026Q2 (5, 41, 41)
+FACTS nexon 2026Q2 (1, 12, 12)
+FACTS nexon 2026Q2 (0, 6, 6)
+FACTS nexon 2026Q2 (2, 0, 0)
+FACTS nexon 2026Q2 (3, 35, 32)
+FACTS nexon 2026Q2 (4, 49, 0)
+ASSEMBLE nexon 2026Q2 candidates 162 items 8
+AUDIT nexon 2026Q2 (2, 0, 13)
+AUDIT nexon 2026Q2 (1, 0, 16)
+AUDIT nexon 2026Q2 (0, 4, 16)
+AUDIT nexon 2026Q2 (3, 0, 8)
+AUDIT nexon 2026Q2 (4, 3, 6)
+AUDIT nexon 2026Q2 (5, 5, 19)
+VERIFY nexon 2026Q2 pass False errors 8 stats {'blocks': 52, 'batches': 6, 'source_chars': 184745, 'input_tokens': 129597, 'output_tokens': 531846, 'calls': 18, 'candidates': 162, 'facts': 35, 'facts_merged': 35, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 78, 'audit_missing_rejected_by_content_rules': 14, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 要点#5: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: Arad:IdleRPG1 定于 Q4 上线，为易上手休闲体验，旨在召回 Dungeon&Fighter 流失用户并吸引 (A3)
+  ERR 复核发现未进表的重点: MabinogiEternity 是原 PC Mabinogi 转 Unreal Engine 5，首次 alpha 测 (A4)
+  ERR 复核发现未进表的重点: Dungeon&Fighter (PC) 中国：4 月新赛季更新开局偏软拖累 Q2，6 月周年更新带来核心留存；7 月夏 (B7)
+  ERR 复核发现未进表的重点: FCONLINE7 6 月更新后 Q3 收入预计环比恢复至接近去年；FCMOBILE8 7 月内容上线后 Q3 流量和收 (A3)
+
+=== STDERR ===

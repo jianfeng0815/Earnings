@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：JustPlay收入达KRW 125.6 billion、约去年两倍；MAU同比增长约70%，LTV增长且iOS侧放量",
+   "ok": false,
+   "reason": "本批无B.1原文块，KRW 125.6 billion、约两倍及合并口径无法由本批逐字核验；B.3整句只支持MAU/LTV/iOS，故不确定判false。"
+  },
+  {
+   "text": "新品管线：下半年及明年准备10 full titles，含《Aion 2》global launch、《Horizon Steel Frontiers》、《Cinder City》",
+   "ok": false,
+   "reason": "引文截掉同句末的and we possibly will be able to have pre-sale for Guild Wars 3，未覆盖整句。"
+  },
+  {
+   "text": "新品管线：《Guild Wars 3》明年可做alpha and beta testing",
+   "ok": false,
+   "reason": "basis只截取I believe that...后半句，未覆盖含Although...的整句，且引文本身未直接带Guild Wars 3。"
+  },
+  {
+   "text": "战略指引：《Guild Wars 3》考虑first-party platform、Steam、console发行，也考虑PURPLE与Asian market",
+   "ok": false,
+   "reason": "两条引文均从含Guild Wars 2对照的完整句后半截取，未覆盖整句；considering状态可支持但引文不合格。"
+  },
+  {
+   "text": "业绩会问答：问《Aion 2》中国发行：管理层称尚未签Shengqu Games，或8月披露，含Aion PC与Aion 2 mobile",
+   "ok": false,
+   "reason": "第二条引文省略Just like Aion Classic,，未覆盖整句；或8月披露也弱化了once we sign it, possibly in August的条件与时间。"
+  },
+  {
+   "text": "业绩会问答：问《Aion 2》下半年：管理层称7月chapter one update前降价membership/cosmetics致PE下滑，7/8月PCU、MAU上升，收入较6月增",
+   "ok": true,
+   "reason": "两条引文均为完整句；Aion 2问答语境及回答逐字支持July update、降价for that致PE下滑、July/August PCU/MAU上升及revenue compared to June增加。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "JustPlay本季先聚焦增长；下半年将集成studio SDKs并实施publishing integration，明年将onboard third-party SDKs。",
+   "quote": "To add more context, we wanted to have synergy effects as much as possible for JustPlay, but since JustPlay is growing rapidly, we want to focus on that for this quarter. However, for the second half of this year, we will integrate studio SDKs, and we will also implement publishing integration for JustPlay. Next year, as we will be going to onboard third-party SDKs, we think that greater growth momentum will be witnessed."
+  },
+  {
+   "code": "B.2",
+   "fact": "Lineage Classic维持强MAU达140 days，开发团队称仍处运营早期，PLC预计长于Lineage M。",
+   "quote": "Yeah, for your first question, unlike typical MMORPG games where it reaches its peak in terms of user acquisition and declines, Lineage Classic is maintaining strong MAU even for 140 days. And I talked with the dev team, and the dev team is saying that Lineage Classic is still its early phase of operation, so they believe that the PLC will be longer than Lineage M."
+  },
+  {
+   "code": "B.2",
+   "fact": "Guild Wars 3可能在下半年及明年安排pre-sale。",
+   "quote": "For the new title lineup, we have many titles prepared for our lineup. For the second half of this year and next year, we're preparing for 10 full titles, including Aion 2 global launch, Horizon Steel Frontiers, and Cinder City, and we possibly will be able to have pre-sale for Guild Wars 3."
+  },
+  {
+   "code": "B.2",
+   "fact": "Aion 2全球上线前原本预期韩国和台湾市场会下滑但实际增长；管理层把积极信号归因于开发团队与用户积极沟通，并称Q3/Q4数字不会下滑。",
+   "quote": "Prior to the global launch of Aion 2, our expectation was that for the Korean and Taiwanese market, it will decline, but it rather increased. It's a positive sign for us. I think this is thanks to our active communication from our dev teams with our gaming users. I think the title can long run, and we believe that the numbers will not rather decline in Q3 and Q4."
+  },
+  {
+   "code": "B.3",
+   "fact": "Aion 2中国发行机会原本计划在global release后考虑；今年3/4月多家中国发行商接洽，公司决定提前推进，并以最有利条款和live ops能力最高的公司为条件。",
+   "quote": "For the Chinese market, since there are not many MMORPG titles in the market, our original plan was to consider the Chinese release opportunity after the global release of Aion 2. But even during March or April this year, many Chinese publishers have reached out to us asking for Aion 2 publishing opportunities. So we decided to make this decision earlier using the most favorable terms and with the company that has the highest live ops capabilities."
+  },
+  {
+   "code": "B.3",
+   "fact": "Guild Wars 3团队今年进入mass production stage，并在上线前准备大量内容。",
+   "quote": "The background behind the additional loan after the announcement of Guild Wars 3 is that last year, ArenaNet had been in the core development phase, but this year, the Guild Wars 3 team has moved on to the mass production stage, preparing a lot of content prior to the release, and they need a lot of resources."
+  },
+  {
+   "code": "B.3",
+   "fact": "Guild Wars 3公布后Guild Wars 2 MAU和收入达到近三年峰值；Guild Wars 3发布时Guild Wars 2仍会作为独立IP服务，并会有连接两作的系统。",
+   "quote": "I understand that there is a concern whether there will be a cannibalization impact on Guild Wars 2 when Guild Wars 3 is released. However, what's exciting is that after the announcement of Guild Wars 3 during the Summer Game Fest, we noticed that Guild Wars 2 MAU and revenue reached their peak within the last three years, meaning that the Guild Wars franchise is still showing strong momentum. What users are very welcoming about is that even when Guild Wars 3 is released, Guild Wars 2 will continue to be serviced as a separate IP, and there will be a system that connects Guild Wars 2 and Guild Wars 3."
+  },
+  {
+   "code": "B.3",
+   "fact": "Guild Wars 3基于Unreal Engine 5开发；随团队进入mass production stage，NC HQ正以UE5能力支持ArenaNet。",
+   "quote": "Lastly, as the team moves on to the mass production stage, we're actively collaborating between HQ and ArenaNet in terms of technology. This is because Guild Wars 2 was developed based on the proprietary engine, but for Guild Wars 3, they're developing based on Unreal Engine 5. Since NC HQ has best capabilities and know-how in developing games on Unreal Engine 5, we are supporting the ArenaNet team."
+  },
+  {
+   "code": "B.3",
+   "fact": "2027年拟扩展legacy IP地区，包括Aion Mobile在中国。",
+   "quote": "For 2027, we are also planning on expanding the regions of the legacy IPs, including Aion Mobile in China."
+  }
+ ],
+ "junk": []
+}

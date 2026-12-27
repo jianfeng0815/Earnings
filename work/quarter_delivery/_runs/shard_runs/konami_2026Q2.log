@@ -1,0 +1,20 @@
+UNIT konami 2026Q2 files 2 blocks 38 chars 119023 batches 4
+READ konami 2026Q2 (1, 0, 0)
+READ konami 2026Q2 (3, 12, 12)
+READ konami 2026Q2 (2, 18, 18)
+READ konami 2026Q2 (0, 26, 26)
+FACTS konami 2026Q2 (0, 32, 32)
+FACTS konami 2026Q2 (3, 0, 0)
+FACTS konami 2026Q2 (1, 59, 59)
+FACTS konami 2026Q2 (2, 55, 55)
+ASSEMBLE konami 2026Q2 candidates 56 items 6
+AUDIT konami 2026Q2 (1, 0, 0)
+AUDIT konami 2026Q2 (2, 1, 11)
+AUDIT konami 2026Q2 (3, 2, 3)
+AUDIT konami 2026Q2 (0, 4, 21)
+VERIFY konami 2026Q2 pass False errors 3 stats {'blocks': 38, 'batches': 4, 'source_chars': 119530, 'input_tokens': 78358, 'output_tokens': 301418, 'calls': 13, 'candidates': 56, 'facts': 64, 'facts_merged': 64, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 35, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 6}
+  ERR 数字口径冲突: ['seg_gs_bp', 'prior'] 原文给出 [-200.0, -166.0, 166.0] (['A6', 'A17', 'B6'])
+  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-1000.0, 1028.0] (['A17', 'B6'])
+  ERR 要点#6: 禁用套话 表现强劲
+
+=== STDERR ===

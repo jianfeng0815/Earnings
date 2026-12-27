@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "seg_inv_rev",
+   "period": "current",
+   "raw": "2,055",
+   "factor": 1,
+   "src": "B20",
+   "row": "Net Sales",
+   "col": "FY2026 Q2",
+   "quote": "Net Sales   614     4,338     99      643     582     2,055"
+  },
+  {
+   "m": "seg_inv_rev",
+   "period": "prior",
+   "raw": "4,338",
+   "factor": 1,
+   "src": "B20",
+   "row": "Net Sales",
+   "col": "FY2025 Q2",
+   "quote": "Net Sales   614     4,338     99      643     582     2,055"
+  },
+  {
+   "m": "seg_inv_ebitda",
+   "period": "current",
+   "raw": "1,505",
+   "factor": 1,
+   "src": "B20",
+   "row": "EBITDA",
+   "col": "FY2026 Q2",
+   "quote": "EBITDA   288     2,119     178     (604)     (39)     1,505"
+  },
+  {
+   "m": "seg_inv_ebitda",
+   "period": "prior",
+   "raw": "2,119",
+   "factor": 1,
+   "src": "B20",
+   "row": "EBITDA",
+   "col": "FY2025 Q2",
+   "quote": "EBITDA   288     2,119     178     (604)     (39)     1,505"
+  }
+ ]
+}

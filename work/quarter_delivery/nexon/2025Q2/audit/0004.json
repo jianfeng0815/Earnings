@@ -1,0 +1,91 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问《The First Descendant》Q3近三倍环比原因与可持续性；答8月7日Season 3含新玩家支持、扩展地图、8人突袭，故预计Q3收入环比近三倍。",
+   "ok": true,
+   "reason": "引文从 What are the reasons 到 Therefore 为 C.1 连续摘录并覆盖完整问句/答句；Junghun Lee 回答中 August 7、Season 3 内容、8-player raids、Therefore expect Q3 revenue to almost triple sequentially 均逐字支持发生/预计及因果。"
+  },
+  {
+   "text": "业绩会问答：问《MapleStory Worlds》台湾受欢迎原因；答收入同比超7倍，主要因Artale基于旧内容。",
+   "ok": false,
+   "reason": "引文[C.1]在页末截断为 classic Mapl，未覆盖完整句；C.2 续文还把 original IP 与 fan base 列为台湾成功原因，完整回答的因果范围/强度不支持该简化表述。"
+  },
+  {
+   "text": "战略指引：《Dungeon&Fighter》系列预计Q3收入同比降约45%，再次因2024手游上线。",
+   "ok": false,
+   "reason": "本批可见 D.2 仅逐字支持 Dungeon&Fighter franchise 约45%同比下降；A4 不能作为本批原文块核验，且 D.2 未把该降幅表述为 again due to the 2024 mobile launch，因果与引文覆盖不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "《ARC Raiders》定档 10 月 30 日上线。",
+   "quote": "As for new releases, we are most excited for ARC Raiders, which is scheduled to launch on\n\n        October 30."
+  },
+  {
+   "code": "C.1",
+   "fact": "《MapleStory: Idle RPG》计划今年全球发行。",
+   "quote": "In addition, we plan to release MapleStory: Idle RPG globally this year."
+  },
+  {
+   "code": "C.1",
+   "fact": "中国版《THE FINALS》目前正在进行 closed alpha test。",
+   "quote": "For next year, we are positive about the current progress for the Chinese version of THE\n\n         FINALS, which is currently conducting a closed alpha test."
+  },
+  {
+   "code": "C.1",
+   "fact": "业绩会问答说明《Dungeon&Fighter Mobile》中国 Q3 仅小幅环比增长：Q2 anniversary update 召回沉睡用户未能持续，7 月等级上限及后续更新带动 Q3 小增；与腾讯共研内容年内推出、偏长期增长；KPI 以增加 MAU 最重要。",
+   "quote": "【Q】  Despite the introduction of a level-cap update, why do you expect only a slight quarter-\n        over-quarter revenue growth in Q3 for Dungeon&Fighter Mobile in China? Also, you expect\n\n        to release the co-developed content with Tencent this year, but at what timing and scale\n\n      do you expect sales growth? What KPIs do you pay attention to at that time?\n\n【A】  Junghun Lee (Chief Executive Officer)\n       For Dungeon&Fighter Mobile, the anniversary update in Q2 was effective in attracting\n\n       dormant users, but we were unable to sustain that success. However, with a series of\n\n       updates starting with the level cap release in July, we expect a small increase in revenue\n\n        sequentially in Q3.\n\n        Also, we will be introducing our co-developed content with Tencent within this year.  I\n\n       would like to emphasize that this collaboration is intended to achieve long-term growth,\n\n        rather than just expecting an immediate or dramatic recovery from a single update. We\n\n        believe that our initiatives with Tencent through hyperlocalization and new gameplay\n\n       experiences will lead to more gradual improvements in key metrics and results over time.\n\n     We hope you will keep an eye on how Dungeon&Fighter Mobile improves and what services\n\n      we develop from a long-term perspective over the second half of this year and into next\n\n        year.\n\n【A】  Shiro Uemura (Chief Financial Officer)\n       Regarding KPIs, we view that increasing MAUs is the most important. After we bring users\n\n        back, we will further revitalize the game, which will help recover sales."
+  },
+  {
+   "code": "C.1",
+   "fact": "业绩会问答说明《Dungeon&Fighter》(PC) 上半年大量内容更新带来 Q2 起同比显著增长与中国改善，但也因上半年内容更新激进导致 Q3 可能相对较弱，整体同比仍稳步增长。",
+   "quote": "【Q】  Sales for Dungeon&Fighter (PC) in both Korea and China are currently strong, but are the\n       reasons for these strong performances different in each region? Also, why do you expect\n\n      Q3 revenue to decline quarter over quarter in both Korea and China?\n\n【A】  Junghun Lee (Chief Executive Officer)\n       For Dungeon&Fighter (PC), we significantly expanded the amount of content we provided\n\n         in the first half of this year to revitalize the game. As a result, we saw significant year-over-\n\n        year growth from Q2 onwards, resulting in a successful turnaround. In particular, I believe\n\n       our strategy was effective in making up for last year's sluggish performance in China.\n\n       However, since we aggressively implemented content updates in the first half of this year,\n\n      Q3 may appear relatively weak. Overall, there is steady year-over-year growth, and we are\n\n       capable of maintaining the current strength."
+  },
+  {
+   "code": "D.1",
+   "fact": "《Dungeon&Fighter》PC 内容更新带来 67% 同比增长；韩国季度收入创纪录、MAUs/PUs 近翻倍并带来 132% 同比增长；中国 Labor Day 和 Anniversary 更新召回休眠玩家，6 月 MAUs/PUs 达年内最高。",
+   "quote": "Player enthusiasm for Dungeon&Fighter content updates delivered a solid recovery and 67% year-over-year\nrevenue growth on Dungeon&Fighter PC. In Korea, we set another record for quarterly revenue with MAUs\nand PUs which nearly doubled – helping to deliver 132% year-over-year revenue growth. In China, the\npowerful performance of the Labor Day and Anniversary updates succeeded in returning dormant players,\ndelivering double-digit year-over-year growth, and pushing June MAUs and PUs to their highest levels this\nyear."
+  },
+  {
+   "code": "D.1",
+   "fact": "韩国《MapleStory》6 月夏季更新贡献 91% 同比增长并含 PC cafes 25% 创纪录份额；Q3 计划追加内容发布维持玩家参与；西方《MapleStory》增长 36%。",
+   "quote": "In June, a summer update for MapleStory in Korea contributed 91% year-over-year growth, which included\na record 25% market share in PC cafes. Additional content releases are planned in Q3 to maintain this\nstrong player engagement. And in the West, MapleStory delivered 36% growth."
+  },
+  {
+   "code": "D.1",
+   "fact": "《MABINOGI MOBILE》Q2 超预期，MAUs、PUs 和 ARPPU 表现强劲。",
+   "quote": "In Q2, MABINOGI MOBILE exceeded our outlook, with strong MAUs, PUs, and ARPPU."
+  },
+  {
+   "code": "D.1",
+   "fact": "《FC ONLINE》第七周年更新推动同比和环比收入增长。",
+   "quote": "Turning to our FC franchise, FC ONLINE exceeded our expectations, driven by a successful seventh\nanniversary update, which overcame lower seasonality to deliver both year-over-year and quarter-over-\nquarter revenue growth."
+  },
+  {
+   "code": "D.2",
+   "fact": "《MapleStory》系列预计收入同比增长加速至约70%；韩国 PC 版因追加内容发布预计收入同比翻倍以上。",
+   "quote": "Moving to MapleStory, we expect the franchise to accelerate revenue growth to approximately 70% year\nover year.\n\n\nFor the PC version of MapleStory in Korea, we anticipate revenue to more than double year over year\ndriven by the additional content releases to maintain the strong momentum generated by the summer\nupdate."
+  },
+  {
+   "code": "D.2",
+   "fact": "《Dungeon&Fighter》PC 在韩国和中国预计继续强劲同比增长，但收入环比下降。",
+   "quote": "For PC Dungeon&Fighter, we anticipate continued strong year-over-year growth both in Korea and China\nwhile anticipating a sequential decline in revenue."
+  },
+  {
+   "code": "D.2",
+   "fact": "《MABINOGI MOBILE》Q3 预计环比有所回落但仍贡献显著。",
+   "quote": "Finally, for MABINOGI MOBILE, we expect some sequential moderation, but a significant contribution in\nQ3."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问《MapleStory Worlds》台湾受欢迎原因；答收入同比超7倍，主要因Artale基于旧内容。",
+   "reason": "引文[C.1]在页末截断为 classic Mapl，未覆盖完整句；C.2 续文还把 original IP 与 fan base 列为台湾成功原因（粉丝类），要点因果范围/强度不完整。"
+  },
+  {
+   "text": "战略指引：《Dungeon&Fighter》系列预计Q3收入同比降约45%，再次因2024手游上线。",
+   "reason": "本批可见 D.2 只逐字支持 Dungeon&Fighter franchise 约45%同比下降；A4 不能作为本批原文块核验，且 D.2 未把该降幅表述为 again due to the 2024 mobile launch，因果与引文覆盖不一致。"
+  }
+ ]
+}

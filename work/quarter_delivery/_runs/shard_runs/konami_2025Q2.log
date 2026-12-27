@@ -1,0 +1,20 @@
+UNIT konami 2025Q2 files 2 blocks 35 chars 99212 batches 3
+READ konami 2025Q2 (1, 0, 0)
+READ konami 2025Q2 (2, 23, 23)
+READ konami 2025Q2 (0, 34, 34)
+FACTS konami 2025Q2 (0, 31, 22)
+FACTS konami 2025Q2 (1, 55, 55)
+FACTS konami 2025Q2 (2, 51, 51)
+ASSEMBLE konami 2025Q2 candidates 57 items 6
+AUDIT konami 2025Q2 (1, 0, 0)
+AUDIT konami 2025Q2 (0, 6, 14)
+AUDIT konami 2025Q2 (2, 3, 20)
+VERIFY konami 2025Q2 pass False errors 6 stats {'blocks': 35, 'batches': 3, 'source_chars': 99719, 'input_tokens': 70800, 'output_tokens': 255985, 'calls': 10, 'candidates': 57, 'facts': 61, 'facts_merged': 61, 'items': 6, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 34, 'audit_missing_rejected_by_content_rules': 15, 'read_batches_without_candidates': 5}
+  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-1000.0, 962.0] (['A17', 'B6'])
+  ERR 要点#5: 禁用套话 表现强劲
+  ERR 要点#5: financial restatement
+  ERR 要点#5: no game-business anchor
+  ERR 要点#6: financial restatement
+  ERR 要点#6: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问游戏生命周期及近期新游；答Free Fire更像服务和平台，七年仍增长且新用户增长加速",
+   "ok": true,
+   "reason": "B.4 问句及 Forrest Li 回答正文连续可核；Free Fire、服务/平台、七年仍增长、新用户增长加速均逐字支持，未扩大因果。"
+  },
+  {
+   "text": "业绩会问答：问游戏生命周期及近期新游；答后疫情逆风后，两年用户中心改进使Free Fire增长显现",
+   "ok": true,
+   "reason": "B.4 连续答文支持后疫情逆风、过去两年用户中心改进和开始看到回报/年初起趋势延续全年；答者为 Forrest Li，因果未超出 pay off 表述。"
+  },
+  {
+   "text": "分析：用户中心改进显现回报，解释Free Fire日活、新用户增长与bookings指引",
+   "ok": false,
+   "reason": "该条是分析性归因；B.4 只说用户中心改进后开始看到回报，未逐字支持其解释 Free Fire 日活、新用户增长与 bookings 指引，basis 首句也不是连续原文摘录，因果强度被扩大。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.4",
+   "fact": "业绩会中管理层称从 battery engagement、battery retention 等表述及指标看，Free Fire 仍处非常早期阶段，并有信心通过新用户友好体验、内容新鲜本地化和提升现有玩家参与来继续增长游戏。",
+   "quote": "And from all those, we see the battery engagement, and we see the battery retention. So from all those metrics, and it's a very, very strong sign that Free Fire is still at a very, very early stage. I think it gives us the confidence to continually grow the game and through the engagement, through the better intention, and through making the game a more friendly experience for the new users, at the same time to always keep the content fresh, local, and to have a better engagement existing gamers as well."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：用户中心改进显现回报，解释Free Fire日活、新用户增长与bookings指引",
+   "reason": "不是本季发生或将发生的具名产品事实，而是把问答与 KPI/指引拼成因果分析；原文未逐字支持该解释关系，且 basis 首句非连续原文摘录，属于与引文不一致的因果，应删除。"
+  }
+ ]
+}

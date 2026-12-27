@@ -1,0 +1,27 @@
+{
+ "slug": "giant",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 192,
+  "batches": 12,
+  "source_chars": 392338,
+  "input_tokens": 395270,
+  "output_tokens": 418056,
+  "calls": 37,
+  "candidates": 27,
+  "facts": 27,
+  "facts_merged": 27,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 8,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 30
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_巨人网络_Annual_Report.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

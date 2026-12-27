@@ -1,0 +1,614 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "31,268",
+   "factor": 1,
+   "src": "A5",
+   "row": "Net sales",
+   "col": "June 30, 2024",
+   "quote": "Net sales  31,268  37,327"
+  },
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "37,327",
+   "factor": 1,
+   "src": "A5",
+   "row": "Net sales",
+   "col": "June 30, 2025",
+   "quote": "Net sales  31,268  37,327"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "14,030",
+   "factor": 1,
+   "src": "A5",
+   "row": "Cost of sales",
+   "col": "June 30, 2024",
+   "quote": "Cost of sales  14,030  16,939"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "16,939",
+   "factor": 1,
+   "src": "A5",
+   "row": "Cost of sales",
+   "col": "June 30, 2025",
+   "quote": "Cost of sales  14,030  16,939"
+  },
+  {
+   "m": "gp",
+   "period": "prior",
+   "raw": "17,238",
+   "factor": 1,
+   "src": "A5",
+   "row": "Gross profit",
+   "col": "June 30, 2024",
+   "quote": "Gross profit  17,238  20,388"
+  },
+  {
+   "m": "gp",
+   "period": "current",
+   "raw": "20,388",
+   "factor": 1,
+   "src": "A5",
+   "row": "Gross profit",
+   "col": "June 30, 2025",
+   "quote": "Gross profit  17,238  20,388"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "9,273",
+   "factor": 1,
+   "src": "A5",
+   "row": "Selling, general and administrative expenses",
+   "col": "June 30, 2024",
+   "quote": "Selling, general and administrative expenses  9,273  8,645"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "8,645",
+   "factor": 1,
+   "src": "A5",
+   "row": "Selling, general and administrative expenses",
+   "col": "June 30, 2025",
+   "quote": "Selling, general and administrative expenses  9,273  8,645"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "7,964",
+   "factor": 1,
+   "src": "A5",
+   "row": "Operating profit",
+   "col": "June 30, 2024",
+   "quote": "Operating profit  7,964  11,743"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "11,743",
+   "factor": 1,
+   "src": "A5",
+   "row": "Operating profit",
+   "col": "June 30, 2025",
+   "quote": "Operating profit  7,964  11,743"
+  },
+  {
+   "m": "nonop_inc",
+   "period": "prior",
+   "raw": "10,709",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-operating income",
+   "col": "June 30, 2024",
+   "quote": "Total non-operating income  10,709  18,341"
+  },
+  {
+   "m": "nonop_inc",
+   "period": "current",
+   "raw": "18,341",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-operating income",
+   "col": "June 30, 2025",
+   "quote": "Total non-operating income  10,709  18,341"
+  },
+  {
+   "m": "nonop_exp",
+   "period": "prior",
+   "raw": "877",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-operating expenses",
+   "col": "June 30, 2024",
+   "quote": "Total non-operating expenses  877  4,560"
+  },
+  {
+   "m": "nonop_exp",
+   "period": "current",
+   "raw": "4,560",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total non-operating expenses",
+   "col": "June 30, 2025",
+   "quote": "Total non-operating expenses  877  4,560"
+  },
+  {
+   "m": "ord_profit",
+   "period": "prior",
+   "raw": "17,795",
+   "factor": 1,
+   "src": "A5",
+   "row": "Ordinary profit",
+   "col": "June 30, 2024",
+   "quote": "Ordinary profit  17,795  25,523"
+  },
+  {
+   "m": "ord_profit",
+   "period": "current",
+   "raw": "25,523",
+   "factor": 1,
+   "src": "A5",
+   "row": "Ordinary profit",
+   "col": "June 30, 2025",
+   "quote": "Ordinary profit  17,795  25,523"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "4,330",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total income taxes",
+   "col": "June 30, 2024",
+   "quote": "Total income taxes  4,330  6,926"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "6,926",
+   "factor": 1,
+   "src": "A5",
+   "row": "Total income taxes",
+   "col": "June 30, 2025",
+   "quote": "Total income taxes  4,330  6,926"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "13,465",
+   "factor": 1,
+   "src": "A5",
+   "row": "Profit attributable to owners of parent",
+   "col": "June 30, 2024",
+   "quote": "Profit attributable to owners of parent  13,465  18,596"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "18,596",
+   "factor": 1,
+   "src": "A5",
+   "row": "Profit attributable to owners of parent",
+   "col": "June 30, 2025",
+   "quote": "Profit attributable to owners of parent  13,465  18,596"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "prior",
+   "raw": "28,503",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment  Sales",
+   "col": "FY25 1Q",
+   "quote": "Entertainment  Sales  28,503  34,209  5,706"
+  },
+  {
+   "m": "seg_ent_rev",
+   "period": "current",
+   "raw": "34,209",
+   "factor": 1,
+   "src": "C4",
+   "row": "Entertainment  Sales",
+   "col": "FY26 1Q",
+   "quote": "Entertainment  Sales  28,503  34,209  5,706"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "prior",
+   "raw": "7,747",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY25 1Q",
+   "quote": "Operating Profit  7,747  11,467  3,720"
+  },
+  {
+   "m": "seg_ent_op",
+   "period": "current",
+   "raw": "11,467",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY26 1Q",
+   "quote": "Operating Profit  7,747  11,467  3,720"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "2,294",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement  Sales",
+   "col": "FY25 1Q",
+   "quote": "Amusement  Sales  2,294  2,446  152"
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "2,446",
+   "factor": 1,
+   "src": "C4",
+   "row": "Amusement  Sales",
+   "col": "FY26 1Q",
+   "quote": "Amusement  Sales  2,294  2,446  152"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "384",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY25 1Q",
+   "quote": "Operating Profit  384  386  2"
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "386",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY26 1Q",
+   "quote": "Operating Profit  384  386  2"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "prior",
+   "raw": "635",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate  Sales",
+   "col": "FY25 1Q",
+   "quote": "Real Estate  Sales  635  691  56"
+  },
+  {
+   "m": "seg_re_rev",
+   "period": "current",
+   "raw": "691",
+   "factor": 1,
+   "src": "C4",
+   "row": "Real Estate  Sales",
+   "col": "FY26 1Q",
+   "quote": "Real Estate  Sales  635  691  56"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "prior",
+   "raw": "153",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY25 1Q",
+   "quote": "Operating Profit  153  160  7"
+  },
+  {
+   "m": "seg_re_op",
+   "period": "current",
+   "raw": "160",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY26 1Q",
+   "quote": "Operating Profit  153  160  7"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "prior",
+   "raw": "177",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others  Sales",
+   "col": "FY25 1Q",
+   "quote": "Others  Sales  177  179  2"
+  },
+  {
+   "m": "seg_oth_rev",
+   "period": "current",
+   "raw": "179",
+   "factor": 1,
+   "src": "C4",
+   "row": "Others  Sales",
+   "col": "FY26 1Q",
+   "quote": "Others  Sales  177  179  2"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "prior",
+   "raw": "(320)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY25 1Q",
+   "quote": "Operating Profit  (320)  (270)  50"
+  },
+  {
+   "m": "seg_oth_op",
+   "period": "current",
+   "raw": "(270)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Operating Profit",
+   "col": "FY26 1Q",
+   "quote": "Operating Profit  (320)  (270)  50"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "(341)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Corporate & Elimination  Sales",
+   "col": "FY25 1Q",
+   "quote": "Corporate & Elimination  Sales  (341)  (199)  142"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "(199)",
+   "factor": 1,
+   "src": "C4",
+   "row": "Corporate & Elimination  Sales",
+   "col": "FY26 1Q",
+   "quote": "Corporate & Elimination  Sales  (341)  (199)  142"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "prior",
+   "raw": "12,522",
+   "factor": 1,
+   "src": "C8",
+   "row": "Console/PC  Sum 計",
+   "col": "FY25 1Q",
+   "quote": "12,522  17,039  4,517"
+  },
+  {
+   "m": "cpc_rev",
+   "period": "current",
+   "raw": "17,039",
+   "factor": 1,
+   "src": "C8",
+   "row": "Console/PC  Sum 計",
+   "col": "FY26 1Q",
+   "quote": "12,522  17,039  4,517"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "prior",
+   "raw": "5,109",
+   "factor": 1,
+   "src": "C8",
+   "row": "Package etc[2]",
+   "col": "FY25 1Q",
+   "quote": "Package etc[2]  5,109  6,821  1,712"
+  },
+  {
+   "m": "cpc_pkg_rev",
+   "period": "current",
+   "raw": "6,821",
+   "factor": 1,
+   "src": "C8",
+   "row": "Package etc[2]",
+   "col": "FY26 1Q",
+   "quote": "Package etc[2]  5,109  6,821  1,712"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "prior",
+   "raw": "6,679",
+   "factor": 1,
+   "src": "C8",
+   "row": "DL",
+   "col": "FY25 1Q",
+   "quote": "DL  6,679  8,633  1,954"
+  },
+  {
+   "m": "cpc_dl_rev",
+   "period": "current",
+   "raw": "8,633",
+   "factor": 1,
+   "src": "C8",
+   "row": "DL",
+   "col": "FY26 1Q",
+   "quote": "DL  6,679  8,633  1,954"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "prior",
+   "raw": "734",
+   "factor": 1,
+   "src": "C8",
+   "row": "DLC",
+   "col": "FY25 1Q",
+   "quote": "DLC  734  1,585  851"
+  },
+  {
+   "m": "cpc_dlc_rev",
+   "period": "current",
+   "raw": "1,585",
+   "factor": 1,
+   "src": "C8",
+   "row": "DLC",
+   "col": "FY26 1Q",
+   "quote": "DLC  734  1,585  851"
+  },
+  {
+   "m": "om_rev",
+   "period": "prior",
+   "raw": "15,780",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online/Mobile  Sum 計",
+   "col": "FY25 1Q",
+   "quote": "15,780  16,870  1,090"
+  },
+  {
+   "m": "om_rev",
+   "period": "current",
+   "raw": "16,870",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online/Mobile  Sum 計",
+   "col": "FY26 1Q",
+   "quote": "15,780  16,870  1,090"
+  },
+  {
+   "m": "online_rev",
+   "period": "prior",
+   "raw": "160",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online",
+   "col": "FY25 1Q",
+   "quote": "Online  160  130  (30)"
+  },
+  {
+   "m": "online_rev",
+   "period": "current",
+   "raw": "130",
+   "factor": 1,
+   "src": "C8",
+   "row": "Online",
+   "col": "FY26 1Q",
+   "quote": "Online  160  130  (30)"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "prior",
+   "raw": "15,620",
+   "factor": 1,
+   "src": "C8",
+   "row": "Mobile[3]",
+   "col": "FY25 1Q",
+   "quote": "Mobile[3]  15,620  16,740  1,120"
+  },
+  {
+   "m": "mobile_rev",
+   "period": "current",
+   "raw": "16,740",
+   "factor": 1,
+   "src": "C8",
+   "row": "Mobile[3]",
+   "col": "FY26 1Q",
+   "quote": "Mobile[3]  15,620  16,740  1,120"
+  },
+  {
+   "m": "goods_rev",
+   "period": "prior",
+   "raw": "200",
+   "factor": 1,
+   "src": "C8",
+   "row": "Events & Goods",
+   "col": "FY25 1Q",
+   "quote": "Events & Goods  200  300  100"
+  },
+  {
+   "m": "goods_rev",
+   "period": "current",
+   "raw": "300",
+   "factor": 1,
+   "src": "C8",
+   "row": "Events & Goods",
+   "col": "FY26 1Q",
+   "quote": "Events & Goods  200  300  100"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "46,317",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and deposits",
+   "col": "As of June 30, 2025",
+   "quote": "Cash and deposits  61,275  46,317"
+  },
+  {
+   "m": "securities",
+   "period": "current",
+   "raw": "94,463",
+   "factor": 1,
+   "src": "A3",
+   "row": "Securities",
+   "col": "As of June 30, 2025",
+   "quote": "Securities  53,882  94,463"
+  },
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "127,672",
+   "factor": 1,
+   "src": "A3",
+   "row": "Investment securities",
+   "col": "As of June 30, 2025",
+   "quote": "Investment securities  101,687  127,672"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "360,762",
+   "factor": 1,
+   "src": "A3",
+   "row": "Total assets",
+   "col": "As of June 30, 2025",
+   "quote": "Total assets  313,662  360,762"
+  },
+  {
+   "m": "st_borrowings",
+   "period": "current",
+   "raw": "10,000",
+   "factor": 1,
+   "src": "A4",
+   "row": "Short-term borrowings",
+   "col": "As of June 30, 2025",
+   "quote": "Short-term borrowings  -  10,000"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "70,744",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total liabilities",
+   "col": "As of June 30, 2025",
+   "quote": "Total liabilities  41,125  70,744"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "290,017",
+   "factor": 1,
+   "src": "A4",
+   "row": "Total net assets",
+   "col": "As of June 30, 2025",
+   "quote": "Total net assets  272,536  290,017"
+  }
+ ]
+}

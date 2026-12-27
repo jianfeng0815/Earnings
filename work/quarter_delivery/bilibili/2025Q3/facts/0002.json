@@ -1,0 +1,344 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "7,685",
+   "factor": 1,
+   "src": "B25",
+   "row": "Total net revenues",
+   "col": "25Q3",
+   "quote": "Total net revenues                                                            7,306                 7,338                 7,685             5%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "7,306",
+   "factor": 1,
+   "src": "B25",
+   "row": "Total net revenues",
+   "col": "24Q3",
+   "quote": "Total net revenues                                                            7,306                 7,338                 7,685             5%"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(4,867)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Cost of revenues",
+   "col": "25Q3",
+   "quote": "Cost of revenues                                                                   (4,758)                 (4,662)                 (4,867)             2%"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(4,758)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Cost of revenues",
+   "col": "24Q3",
+   "quote": "Cost of revenues                                                                   (4,758)                 (4,662)                 (4,867)             2%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "2,818",
+   "factor": 1,
+   "src": "B25",
+   "row": "Gross profit",
+   "col": "25Q3",
+   "quote": "Gross profit                                                                  2,547                 2,676                 2,818             11%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "2,547",
+   "factor": 1,
+   "src": "B25",
+   "row": "Gross profit",
+   "col": "24Q3",
+   "quote": "Gross profit                                                                  2,547                 2,676                 2,818             11%"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,464)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Total operating expenses",
+   "col": "25Q3",
+   "quote": "Total operating expenses                                                         (2,614)                 (2,424)                 (2,464)               -6%"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(2,614)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Total operating expenses",
+   "col": "24Q3",
+   "quote": "Total operating expenses                                                         (2,614)                 (2,424)                 (2,464)               -6%"
+  },
+  {
+   "m": "sm_exp",
+   "period": "current",
+   "raw": "(1,051)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Sales and marketing expenses",
+   "col": "25Q3",
+   "quote": "Sales and marketing expenses                               (1,202)                 (1,048)                 (1,051)               -13%"
+  },
+  {
+   "m": "sm_exp",
+   "period": "prior",
+   "raw": "(1,202)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Sales and marketing expenses",
+   "col": "24Q3",
+   "quote": "Sales and marketing expenses                               (1,202)                 (1,048)                 (1,051)               -13%"
+  },
+  {
+   "m": "ga_exp",
+   "period": "current",
+   "raw": "(509)",
+   "factor": -1,
+   "src": "B25",
+   "row": "General and administrative expenses",
+   "col": "25Q3",
+   "quote": "General and administrative expenses                          (505)                  (510)                  (509)             1%"
+  },
+  {
+   "m": "ga_exp",
+   "period": "prior",
+   "raw": "(505)",
+   "factor": -1,
+   "src": "B25",
+   "row": "General and administrative expenses",
+   "col": "24Q3",
+   "quote": "General and administrative expenses                          (505)                  (510)                  (509)             1%"
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "(904)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Research and development expenses",
+   "col": "25Q3",
+   "quote": "Research and development expenses                         (906)                  (866)                  (904)             0%"
+  },
+  {
+   "m": "rd_exp",
+   "period": "prior",
+   "raw": "(906)",
+   "factor": -1,
+   "src": "B25",
+   "row": "Research and development expenses",
+   "col": "24Q3",
+   "quote": "Research and development expenses                         (906)                  (866)                  (904)             0%"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "354",
+   "factor": 1,
+   "src": "B25",
+   "row": "(Loss)/profit from operations",
+   "col": "25Q3",
+   "quote": "(Loss)/profit from operations                                                          (67)                 252                 354             NA"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "(67)",
+   "factor": 1,
+   "src": "B25",
+   "row": "(Loss)/profit from operations",
+   "col": "24Q3",
+   "quote": "(Loss)/profit from operations                                                          (67)                 252                 354             NA"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "current",
+   "raw": "688",
+   "factor": 1,
+   "src": "B25",
+   "row": "Adjusted profit from operations",
+   "col": "25Q3",
+   "quote": "Adjusted profit from operations                                            272                 573                 688             153%"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "prior",
+   "raw": "272",
+   "factor": 1,
+   "src": "B25",
+   "row": "Adjusted profit from operations",
+   "col": "24Q3",
+   "quote": "Adjusted profit from operations                                            272                 573                 688             153%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "455",
+   "factor": 1,
+   "src": "B25",
+   "row": "(Loss)/profit before income tax",
+   "col": "25Q3",
+   "quote": "(Loss)/profit before income tax                                                        (88)                 245                 455             NA"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(88)",
+   "factor": 1,
+   "src": "B25",
+   "row": "(Loss)/profit before income tax",
+   "col": "24Q3",
+   "quote": "(Loss)/profit before income tax                                                        (88)                 245                 455             NA"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "14",
+   "factor": -1,
+   "src": "B25",
+   "row": "Income tax benefit/(expense)",
+   "col": "25Q3",
+   "quote": "Income tax benefit/(expense)                               8                    (27)                  14             75%"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "8",
+   "factor": -1,
+   "src": "B25",
+   "row": "Income tax benefit/(expense)",
+   "col": "24Q3",
+   "quote": "Income tax benefit/(expense)                               8                    (27)                  14             75%"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "469",
+   "factor": 1,
+   "src": "B25",
+   "row": "Net (loss)/profit",
+   "col": "25Q3",
+   "quote": "Net (loss)/profit                                                                        (80)                 218                 469             NA"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "(80)",
+   "factor": 1,
+   "src": "B25",
+   "row": "Net (loss)/profit",
+   "col": "24Q3",
+   "quote": "Net (loss)/profit                                                                        (80)                 218                 469             NA"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "786",
+   "factor": 1,
+   "src": "B25",
+   "row": "Adjusted net profit",
+   "col": "25Q3",
+   "quote": "Adjusted net profit                                                       236                 561                 786             233%"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "prior",
+   "raw": "236",
+   "factor": 1,
+   "src": "B25",
+   "row": "Adjusted net profit",
+   "col": "24Q3",
+   "quote": "Adjusted net profit                                                       236                 561                 786             233%"
+  },
+  {
+   "m": "rev_vas",
+   "period": "current",
+   "raw": "3,023",
+   "factor": 1,
+   "src": "B25",
+   "row": "Value-added services",
+   "col": "25Q3",
+   "quote": "Value-added services                                     2,821                 2,837                 3,023             7%"
+  },
+  {
+   "m": "rev_vas",
+   "period": "prior",
+   "raw": "2,821",
+   "factor": 1,
+   "src": "B25",
+   "row": "Value-added services",
+   "col": "24Q3",
+   "quote": "Value-added services                                     2,821                 2,837                 3,023             7%"
+  },
+  {
+   "m": "rev_ads",
+   "period": "current",
+   "raw": "2,570",
+   "factor": 1,
+   "src": "B25",
+   "row": "Advertising",
+   "col": "25Q3",
+   "quote": "Advertising                                              2,094                 2,449                 2,570             23%"
+  },
+  {
+   "m": "rev_ads",
+   "period": "prior",
+   "raw": "2,094",
+   "factor": 1,
+   "src": "B25",
+   "row": "Advertising",
+   "col": "24Q3",
+   "quote": "Advertising                                              2,094                 2,449                 2,570             23%"
+  },
+  {
+   "m": "rev_games",
+   "period": "current",
+   "raw": "1,511",
+   "factor": 1,
+   "src": "B25",
+   "row": "Mobile games",
+   "col": "25Q3",
+   "quote": "Mobile games                                            1,823                 1,612                 1,511               -17%"
+  },
+  {
+   "m": "rev_games",
+   "period": "prior",
+   "raw": "1,823",
+   "factor": 1,
+   "src": "B25",
+   "row": "Mobile games",
+   "col": "24Q3",
+   "quote": "Mobile games                                            1,823                 1,612                 1,511               -17%"
+  },
+  {
+   "m": "rev_ip",
+   "period": "current",
+   "raw": "581",
+   "factor": 1,
+   "src": "B25",
+   "row": "IP derivatives and others",
+   "col": "25Q3",
+   "quote": "IP derivatives and others                                567                 440                 581             3%"
+  },
+  {
+   "m": "rev_ip",
+   "period": "prior",
+   "raw": "567",
+   "factor": 1,
+   "src": "B25",
+   "row": "IP derivatives and others",
+   "col": "24Q3",
+   "quote": "IP derivatives and others                                567                 440                 581             3%"
+  }
+ ]
+}

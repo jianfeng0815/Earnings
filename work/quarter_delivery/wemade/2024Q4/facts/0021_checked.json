@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "cfo_gen",
+   "period": "current",
+   "raw": "7,392,922",
+   "factor": 0.001,
+   "src": "A223",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "7,392,922",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 223
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "181,624,882",
+   "factor": 0.001,
+   "src": "A223",
+   "row": "당기순이익(손실)",
+   "col": "공시금액",
+   "quote": "181,624,882",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 223
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(25,679,607)",
+   "factor": -0.001,
+   "src": "A223",
+   "row": "법인세비용 조정",
+   "col": "공시금액",
+   "quote": "(25,679,607)",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 223
+  },
+  {
+   "m": "amort",
+   "period": "current",
+   "raw": "9,190,379",
+   "factor": 0.001,
+   "src": "A223",
+   "row": "무형자산상각비에 대한 조정",
+   "col": "공시금액",
+   "quote": "9,190,379",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 223
+  },
+  {
+   "m": "intang_impair",
+   "period": "current",
+   "raw": "31,770,589",
+   "factor": 0.001,
+   "src": "A223",
+   "row": "무형자산손상차손 조정",
+   "col": "공시금액",
+   "quote": "31,770,589",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 223
+  },
+  {
+   "m": "cfo_gen",
+   "period": "prior",
+   "raw": "31,894,721",
+   "factor": 0.001,
+   "src": "A225",
+   "row": "영업에서 창출된 현금흐름",
+   "col": "공시금액",
+   "quote": "31,894,721",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 225
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "(206,682,446)",
+   "factor": 0.001,
+   "src": "A225",
+   "row": "당기순이익(손실)",
+   "col": "공시금액",
+   "quote": "(206,682,446)",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 225
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "46,561,624",
+   "factor": 0.001,
+   "src": "A225",
+   "row": "법인세비용 조정",
+   "col": "공시금액",
+   "quote": "46,561,624",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 225
+  },
+  {
+   "m": "amort",
+   "period": "prior",
+   "raw": "9,557,856",
+   "factor": 0.001,
+   "src": "A225",
+   "row": "무형자산상각비에 대한 조정",
+   "col": "공시금액",
+   "quote": "9,557,856",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 225
+  },
+  {
+   "m": "intang_impair",
+   "period": "prior",
+   "raw": "14,174,130",
+   "factor": 0.001,
+   "src": "A225",
+   "row": "무형자산손상차손 조정",
+   "col": "공시금액",
+   "quote": "14,174,130",
+   "file": "2024Q4_earnings_WeMade_DART_사업보고서_2024.12.txt",
+   "page": 225
+  }
+ ]
+}

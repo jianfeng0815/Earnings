@@ -1,0 +1,37 @@
+UNIT remedy 2026Q1 files 4 blocks 86 chars 240844 batches 8
+READ remedy 2026Q1 (1, 2, 2)
+READ remedy 2026Q1 (3, 0, 0)
+READ remedy 2026Q1 (0, 15, 15)
+READ remedy 2026Q1 (2, 6, 5)
+READ remedy 2026Q1 (4, 7, 7)
+READ remedy 2026Q1 (5, 2, 2)
+READ remedy 2026Q1 (6, 13, 13)
+READ remedy 2026Q1 (7, 7, 7)
+FACTS remedy 2026Q1 (1, 19, 19)
+FACTS remedy 2026Q1 (2, 11, 11)
+FACTS remedy 2026Q1 (4, 9, 9)
+FACTS remedy 2026Q1 (0, 74, 74)
+FACTS remedy 2026Q1 (6, 2, 2)
+FACTS remedy 2026Q1 (5, 17, 17)
+FACTS remedy 2026Q1 (3, 11, 11)
+ASSEMBLE remedy 2026Q1 candidates 51 items 8
+AUDIT remedy 2026Q1 (1, 0, 0)
+AUDIT remedy 2026Q1 (3, 0, 0)
+AUDIT remedy 2026Q1 (2, 0, 5)
+AUDIT remedy 2026Q1 (5, 0, 1)
+AUDIT remedy 2026Q1 (0, 4, 3)
+AUDIT remedy 2026Q1 (4, 3, 2)
+AUDIT remedy 2026Q1 (7, 2, 0)
+AUDIT remedy 2026Q1 (6, 3, 5)
+VERIFY remedy 2026Q1 pass False errors 9 stats {'blocks': 86, 'batches': 8, 'source_chars': 242079, 'input_tokens': 116586, 'output_tokens': 559122, 'calls': 24, 'candidates': 51, 'facts': 74, 'facts_merged': 74, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 14, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 10}
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 7 批数字答案未做引文核对
+  ERR 数字口径冲突: ['personnel_exp', 'prior'] 原文给出 [6.036, 8.1] (['A14', 'C22'])
+  ERR 数字口径冲突: ['capdev_payments', 'current'] 原文给出 [1.7, 3.031] (['A17', 'B22'])
+  ERR 数字口径冲突: ['cash', 'prior'] 原文给出 [10.7, 10.704, 18.8] (['A15', 'B24', 'C24'])
+  ERR 要点#2: no game-business anchor
+  ERR 要点#6: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: Q1 CONTROL 保持销售动能且销量好于比较期，受促销和 CONTROL Resonant 带来的额外可见度推动。 (D.1)
+
+=== STDERR ===

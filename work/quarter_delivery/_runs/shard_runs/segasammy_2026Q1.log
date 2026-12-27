@@ -1,0 +1,31 @@
+UNIT segasammy 2026Q1 files 3 blocks 88 chars 260852 batches 8
+READ segasammy 2026Q1 (1, 0, 0)
+READ segasammy 2026Q1 (2, 0, 0)
+READ segasammy 2026Q1 (3, 0, 0)
+READ segasammy 2026Q1 (0, 11, 11)
+READ segasammy 2026Q1 (5, 9, 9)
+READ segasammy 2026Q1 (4, 40, 40)
+READ segasammy 2026Q1 (6, 29, 29)
+READ segasammy 2026Q1 (7, 11, 11)
+FACTS segasammy 2026Q1 (2, 0, 0)
+FACTS segasammy 2026Q1 (1, 6, 6)
+FACTS segasammy 2026Q1 (0, 8, 8)
+FACTS segasammy 2026Q1 (4, 0, 0)
+FACTS segasammy 2026Q1 (6, 0, 0)
+FACTS segasammy 2026Q1 (5, 0, 0)
+FACTS segasammy 2026Q1 (3, 8, 8)
+FACTS segasammy 2026Q1 (7, 0, 0)
+ASSEMBLE segasammy 2026Q1 candidates 100 items 8
+AUDIT segasammy 2026Q1 (1, 0, 0)
+AUDIT segasammy 2026Q1 (2, 0, 0)
+AUDIT segasammy 2026Q1 (3, 0, 0)
+AUDIT segasammy 2026Q1 (0, 0, 10)
+AUDIT segasammy 2026Q1 (5, 4, 2)
+AUDIT segasammy 2026Q1 (4, 0, 5)
+AUDIT segasammy 2026Q1 (6, 2, 6)
+AUDIT segasammy 2026Q1 (7, 2, 10)
+VERIFY segasammy 2026Q1 pass False errors 2 stats {'blocks': 88, 'batches': 8, 'source_chars': 262214, 'input_tokens': 173222, 'output_tokens': 443276, 'calls': 25, 'candidates': 100, 'facts': 9, 'facts_merged': 9, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 31, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 14}
+  ERR 复核发现未进表的重点: 材料明确写出“Implement continuous updates for Angry Birds 2”这一产品级更 (B15)
+  ERR 复核发现未进表的重点: 本季问答说明 PARADISE CITY 被用于产品开发，包括演示测试及导入正在为赌场开发的“next-generati (C.2)
+
+=== STDERR ===

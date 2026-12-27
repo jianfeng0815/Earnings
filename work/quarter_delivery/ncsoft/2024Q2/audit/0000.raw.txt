@@ -1,0 +1,47 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Lineage M 六月 reboot world 更新前后一个月活跃用户1.5倍、日均销售/付费用户2.5倍",
+      "ok": true,
+      "reason": "引文为 B.1 连续完整句，逐字含 Lineage M、in June、1.5/2.5 times、one month before and after the update 及 has led to 的已发生因果，产品 KPI 非禁止项。"
+    },
+    {
+      "text": "产品数据：Blade & Soul 中国 PC 版 NEO Classic server update 带动版税环比增加",
+      "ok": true,
+      "reason": "引文为 B.1 连续两句完整摘录，NEO Classic server update resulted in increased royalties for the PC version of Blade & Soul in China compared to the previous quarter 与带动版税环比增加一致；非纯财务复述。"
+    },
+    {
+      "text": "新品管线：Throne and Liberty 全球、Blade & Soul 2 中国、Lineage2M 东南亚均计划年内上线",
+      "ok": true,
+      "reason": "引文为 B.1 连续三句完整摘录，We're going to launch ... within the year 逐字支持三款产品、地区范围和计划状态。"
+    },
+    {
+      "text": "新品管线：Project G、AION 2、LLL 分别目标2025上半年、下半年、四季度上线",
+      "ok": true,
+      "reason": "引文为 B.1 连续完整句，respectively 逐字支持 Project G、AION 2、LLL 与 2025 上半年、下半年、四季度目标上线的计划状态。"
+    },
+    {
+      "text": "战略指引：Lineage2M 本月计划进行同等级大规模更新",
+      "ok": true,
+      "reason": "引文为 B.1 连续完整句，comparable large-scale update planned for Lineage2M this month 逐字支持具体产品、本月、计划状态；非无具体对象战略表态。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "Lineage M 第二季度销售额环比录得上升，其他手游销售较上季度下降。",
+      "quote": "Moving on to the sales by platform, second quarter mobile game sales recorded KRW282.2 billion, down by 13% quarter-on-quarter, with the sales of Lineage M recording an uptick while sales of other mobile games dropped compared to the last quarter."
+    },
+    {
+      "code": "B.1",
+      "fact": "PC 端 Lineage 第二季度销售额环比增加，其他 PC 网游销售较上季度下降。",
+      "quote": "Second quarter PC online games posted sales of KRW86.2 billion, down by 6% quarter-on-quarter. The sales of Lineage experienced a quarter-on-quarter increase, while the sales for other PC online games declined from the previous quarter."
+    },
+    {
+      "code": "B.1",
+      "fact": "PURPLE 平台下周将公布四款 AAA 游戏详细接入计划，本月启动首个发行，年内还将有全球 AAA 发行系列。",
+      "quote": "We'll announce a detailed onboarding plan for four AAA games to PURPLE next week and begin the first release starting this month. The onboarding will be followed by a series of global AAA releases within the year, and for mid to long term, we're exploring ways to expand our publishing business for new titles targeting global market with PURPLE ."
+    }
+  ],
+  "junk": []
+}

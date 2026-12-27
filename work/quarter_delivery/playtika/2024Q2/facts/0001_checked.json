@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "20.4",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Total interest and other, net",
+   "col": "2024",
+   "quote": "Total interest and other, net | 20.4 | 23.1",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "23.1",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Total interest and other, net",
+   "col": "2023",
+   "quote": "Total interest and other, net | 20.4 | 23.1",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "120.3",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Income before income taxes",
+   "col": "2024",
+   "quote": "Income before income taxes | 120.3 | 116.1",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "116.1",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Income before income taxes",
+   "col": "2023",
+   "quote": "Income before income taxes | 120.3 | 116.1",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "33.7",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Provision for income taxes",
+   "col": "2024",
+   "quote": "Provision for income taxes | 33.7 | 40.4",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "40.4",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Provision for income taxes",
+   "col": "2023",
+   "quote": "Provision for income taxes | 33.7 | 40.4",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "86.6",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Net income",
+   "col": "2024",
+   "quote": "Net income | 86.6 | 75.7",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "75.7",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Net income",
+   "col": "2023",
+   "quote": "Net income | 86.6 | 75.7",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "371.8",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "2024",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 371.8 | 366.4",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "366.4",
+   "factor": 1,
+   "src": "A12.1",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "2023",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 371.8 | 366.4",
+   "file": "2024Q2_earnings_Playtika_10Q.txt",
+   "page": 12
+  }
+ ]
+}

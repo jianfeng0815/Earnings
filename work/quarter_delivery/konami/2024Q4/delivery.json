@@ -1,0 +1,28 @@
+{
+ "slug": "konami",
+ "quarter": "2024Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 39,
+  "batches": 4,
+  "source_chars": 108779,
+  "input_tokens": 84388,
+  "output_tokens": 272645,
+  "calls": 13,
+  "candidates": 83,
+  "facts": 4,
+  "facts_merged": 4,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 36,
+  "audit_missing_rejected_by_content_rules": 3,
+  "read_batches_without_candidates": 4
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q4_earnings_Konami_Earnings_Release.txt",
+  "2024Q4_earnings_Konami_Financial_Results.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "368,869",
+   "factor": 1,
+   "src": "A9",
+   "row": "Sales",
+   "col": "2Q 24",
+   "quote": "Sales                                  440,246             423,108            437,709              397,911            368,869"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "440,246",
+   "factor": 1,
+   "src": "A9",
+   "row": "Sales",
+   "col": "2Q 23",
+   "quote": "Sales                                  440,246             423,108            437,709              397,911            368,869"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "360,025",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating Expenses",
+   "col": "2Q 24",
+   "quote": "Operating Expenses                       404,971             406,581            433,856             372,188            360,025"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "404,971",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating Expenses",
+   "col": "2Q 23",
+   "quote": "Operating Expenses                       404,971             406,581            433,856             372,188            360,025"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "8,844",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating Income",
+   "col": "2Q 24",
+   "quote": "Operating Income                         35,275               16,527               3,853              25,723              8,844"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "35,275",
+   "factor": 1,
+   "src": "A9",
+   "row": "Operating Income",
+   "col": "2Q 23",
+   "quote": "Operating Income                         35,275               16,527               3,853              25,723              8,844"
+  },
+  {
+   "m": "nonop",
+   "period": "current",
+   "raw": "76,069",
+   "factor": 1,
+   "src": "A9",
+   "row": "Non-operating Income",
+   "col": "2Q 24",
+   "quote": "Non-operating Income                      3,827              29,667              (24,221)            52,642             76,069"
+  },
+  {
+   "m": "nonop",
+   "period": "prior",
+   "raw": "3,827",
+   "factor": 1,
+   "src": "A9",
+   "row": "Non-operating Income",
+   "col": "2Q 23",
+   "quote": "Non-operating Income                      3,827              29,667              (24,221)            52,642             76,069"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "84,912",
+   "factor": 1,
+   "src": "A9",
+   "row": "Pre-tax Income",
+   "col": "2Q 24",
+   "quote": "Pre-tax Income                            39,102              46,194             (20,368)             78,365              84,912"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "39,102",
+   "factor": 1,
+   "src": "A9",
+   "row": "Pre-tax Income",
+   "col": "2Q 23",
+   "quote": "Pre-tax Income                            39,102              46,194             (20,368)             78,365              84,912"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "13,806",
+   "factor": 1,
+   "src": "A9",
+   "row": "Income Tax",
+   "col": "2Q 24",
+   "quote": "Income Tax                                 8,561                2,190              (45,558)             21,244              13,806"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "8,561",
+   "factor": 1,
+   "src": "A9",
+   "row": "Income Tax",
+   "col": "2Q 23",
+   "quote": "Income Tax                                 8,561                2,190              (45,558)             21,244              13,806"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "71,107",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net Income",
+   "col": "2Q 24",
+   "quote": "Net Income                              30,542             44,004              25,190               57,122                 71,107"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "30,542",
+   "factor": 1,
+   "src": "A9",
+   "row": "Net Income",
+   "col": "2Q 23",
+   "quote": "Net Income                              30,542             44,004              25,190               57,122                 71,107"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "70,994",
+   "factor": 1,
+   "src": "A9",
+   "row": "Equity Attribution to the Owners of the Parent Company",
+   "col": "2Q 24",
+   "quote": "Equity Attribution to the                                             29,878               43,611             24,953               57,176             70,994   Owners of the Parent Company"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "29,878",
+   "factor": 1,
+   "src": "A9",
+   "row": "Equity Attribution to the Owners of the Parent Company",
+   "col": "2Q 23",
+   "quote": "Equity Attribution to the                                             29,878               43,611             24,953               57,176             70,994   Owners of the Parent Company"
+  },
+  {
+   "m": "ni_nci",
+   "period": "current",
+   "raw": "112",
+   "factor": 1,
+   "src": "A9",
+   "row": "Non-controlling Interest",
+   "col": "2Q 24",
+   "quote": "Non-controlling Interest                 664              393                237                 (55)                   112"
+  },
+  {
+   "m": "ni_nci",
+   "period": "prior",
+   "raw": "664",
+   "factor": 1,
+   "src": "A9",
+   "row": "Non-controlling Interest",
+   "col": "2Q 23",
+   "quote": "Non-controlling Interest                 664              393                237                 (55)                   112"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "254,991",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cash and cash equivalents",
+   "col": "2Q 24",
+   "quote": "Cash and cash equivalents              365,200         254,991"
+  },
+  {
+   "m": "st_fin",
+   "period": "current",
+   "raw": "935,461",
+   "factor": 1,
+   "src": "A8",
+   "row": "Short-term financial instruments",
+   "col": "2Q 24",
+   "quote": "Short-term financial instruments          1,167,467         935,461"
+  },
+  {
+   "m": "st_inv",
+   "period": "current",
+   "raw": "589,543",
+   "factor": 1,
+   "src": "A8",
+   "row": "Short-term investment assets",
+   "col": "2Q 24",
+   "quote": "Short-term investment assets            585,401         589,543"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "139,805",
+   "factor": 1,
+   "src": "A8",
+   "row": "Account receivables",
+   "col": "2Q 24",
+   "quote": "Account receivables                      132,703          139,805"
+  },
+  {
+   "m": "cur_assets",
+   "period": "current",
+   "raw": "2,001,832",
+   "factor": 1,
+   "src": "A8",
+   "row": "I. Current Assets",
+   "col": "2Q 24",
+   "quote": "I. Current Assets                        2,336,839        2,001,832"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "4,167,147",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total Assets",
+   "col": "2Q 24",
+   "quote": "Total Assets                            4,393,800          4,167,147"
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "447,191",
+   "factor": 1,
+   "src": "A8",
+   "row": "I. Current Liabilities",
+   "col": "2Q 24",
+   "quote": "I. Current Liabilities                        614,287           447,191"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "3,215,765",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total Stockholders Equity",
+   "col": "2Q 24",
+   "quote": "Total Stockholders Equity                3,253,029         3,215,765"
+  }
+ ]
+}

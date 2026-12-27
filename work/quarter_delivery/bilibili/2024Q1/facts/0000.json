@@ -1,0 +1,584 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "5,664,600",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total net revenues",
+   "col": "March 31, 2024",
+   "quote": "Total net revenues | 5,069,611 | 6,349,096 | 5,664,600"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,069,611",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total net revenues",
+   "col": "March 31, 2023",
+   "quote": "Total net revenues | 5,069,611 | 6,349,096 | 5,664,600"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(4,059,240)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Cost of revenues",
+   "col": "March 31, 2024",
+   "quote": "Cost of revenues | (3,965,679 | (4,689,114 | (4,059,240"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(3,965,679)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Cost of revenues",
+   "col": "March 31, 2023",
+   "quote": "Cost of revenues | (3,965,679 | (4,689,114 | (4,059,240"
+  },
+  {
+   "m": "rev_share_cost",
+   "period": "current",
+   "raw": "2.24",
+   "factor": 1000,
+   "src": "A1.1",
+   "row": "Revenue-sharing costs",
+   "col": "First Quarter 2024 Financial Results",
+   "quote": "a key component of cost of revenues, were RMB2.24 billion (US$309.9 million), representing an increase of 13% from the same period of 2023."
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "1,605,360",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Gross profit",
+   "col": "March 31, 2024",
+   "quote": "Gross profit | 1,103,932 | 1,659,982 | 1,605,360"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "1,103,932",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Gross profit",
+   "col": "March 31, 2023",
+   "quote": "Gross profit | 1,103,932 | 1,659,982 | 1,605,360"
+  },
+  {
+   "m": "gpm",
+   "period": "current",
+   "raw": "28.3%",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Gross profit margin",
+   "col": "First Quarter 2024 Highlights:",
+   "quote": "Gross profit margin reached 28.3%, improving from 21.8% in the same period last year."
+  },
+  {
+   "m": "gpm",
+   "period": "prior",
+   "raw": "21.8%",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Gross profit margin",
+   "col": "First Quarter 2024 Highlights:",
+   "quote": "Gross profit margin reached 28.3%, improving from 21.8% in the same period last year."
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "(2,423,956)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Total operating expenses",
+   "col": "March 31, 2024",
+   "quote": "Total operating expenses | (2,478,593 | (2,964,652 | (2,423,956"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "(2,478,593)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Total operating expenses",
+   "col": "March 31, 2023",
+   "quote": "Total operating expenses | (2,478,593 | (2,964,652 | (2,423,956"
+  },
+  {
+   "m": "sm_exp",
+   "period": "current",
+   "raw": "(927,059)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Sales and marketing expenses",
+   "col": "March 31, 2024",
+   "quote": "Sales and marketing expenses | (880,186 | (1,125,464 | (927,059"
+  },
+  {
+   "m": "sm_exp",
+   "period": "prior",
+   "raw": "(880,186)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Sales and marketing expenses",
+   "col": "March 31, 2023",
+   "quote": "Sales and marketing expenses | (880,186 | (1,125,464 | (927,059"
+  },
+  {
+   "m": "ga_exp",
+   "period": "current",
+   "raw": "(531,777)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "General and administrative expenses",
+   "col": "March 31, 2024",
+   "quote": "General and administrative expenses | (571,695 | (511,906 | (531,777"
+  },
+  {
+   "m": "ga_exp",
+   "period": "prior",
+   "raw": "(571,695)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "General and administrative expenses",
+   "col": "March 31, 2023",
+   "quote": "General and administrative expenses | (571,695 | (511,906 | (531,777"
+  },
+  {
+   "m": "rd_exp",
+   "period": "current",
+   "raw": "(965,120)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Research and development expenses",
+   "col": "March 31, 2024",
+   "quote": "Research and development expenses | (1,026,712 | (1,327,282 | (965,120"
+  },
+  {
+   "m": "rd_exp",
+   "period": "prior",
+   "raw": "(1,026,712)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Research and development expenses",
+   "col": "March 31, 2023",
+   "quote": "Research and development expenses | (1,026,712 | (1,327,282 | (965,120"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "(818,596)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Loss from operations",
+   "col": "March 31, 2024",
+   "quote": "Loss from operations | (1,374,661 | (1,304,670 | (818,596"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "(1,374,661)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Loss from operations",
+   "col": "March 31, 2023",
+   "quote": "Loss from operations | (1,374,661 | (1,304,670 | (818,596"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "current",
+   "raw": "(512,234)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted loss from operations",
+   "col": "March 31, 2024",
+   "quote": "Adjusted loss from operations | (1,065,776 | (635,066 | (512,234"
+  },
+  {
+   "m": "adj_op_profit",
+   "period": "prior",
+   "raw": "(1,065,776)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted loss from operations",
+   "col": "March 31, 2023",
+   "quote": "Adjusted loss from operations | (1,065,776 | (635,066 | (512,234"
+  },
+  {
+   "m": "other_inc",
+   "period": "current",
+   "raw": "55,527",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total other income, net",
+   "col": "March 31, 2024",
+   "quote": "Total other income, net | 776,748 | 13,120 | 55,527"
+  },
+  {
+   "m": "other_inc",
+   "period": "prior",
+   "raw": "776,748",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Total other income, net",
+   "col": "March 31, 2023",
+   "quote": "Total other income, net | 776,748 | 13,120 | 55,527"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "(763,069)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Loss before income tax expenses",
+   "col": "March 31, 2024",
+   "quote": "Loss before income tax expenses | (597,913 | (1,291,550 | (763,069"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "(597,913)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Loss before income tax expenses",
+   "col": "March 31, 2023",
+   "quote": "Loss before income tax expenses | (597,913 | (1,291,550 | (763,069"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(1,562)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Income tax",
+   "col": "March 31, 2024",
+   "quote": "Income tax | (31,732 | (5,140 | (1,562"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(31,732)",
+   "factor": -0.001,
+   "src": "A2.1",
+   "row": "Income tax",
+   "col": "March 31, 2023",
+   "quote": "Income tax | (31,732 | (5,140 | (1,562"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "(764,631)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net loss",
+   "col": "March 31, 2024",
+   "quote": "Net loss | (629,645 | (1,296,690 | (764,631"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "(629,645)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net loss",
+   "col": "March 31, 2023",
+   "quote": "Net loss | (629,645 | (1,296,690 | (764,631"
+  },
+  {
+   "m": "np_attr",
+   "period": "current",
+   "raw": "(748,545)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net loss attributable to the Bilibili Inc.’s shareholders",
+   "col": "March 31, 2024",
+   "quote": "Net loss attributable to the Bilibili Inc.’s shareholders | (627,686 | (1,296,484 | (748,545"
+  },
+  {
+   "m": "np_attr",
+   "period": "prior",
+   "raw": "(627,686)",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Net loss attributable to the Bilibili Inc.’s shareholders",
+   "col": "March 31, 2023",
+   "quote": "Net loss attributable to the Bilibili Inc.’s shareholders | (627,686 | (1,296,484 | (748,545"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "(455,882)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted net loss",
+   "col": "March 31, 2024",
+   "quote": "Adjusted net loss | (1,030,790 | (555,810 | (455,882"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "prior",
+   "raw": "(1,030,790)",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Adjusted net loss",
+   "col": "March 31, 2023",
+   "quote": "Adjusted net loss | (1,030,790 | (555,810 | (455,882"
+  },
+  {
+   "m": "rev_vas",
+   "period": "current",
+   "raw": "2,528,909",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Value-added services (VAS)",
+   "col": "March 31, 2024",
+   "quote": "Value-added services (VAS) | 2,156,224 | 2,857,079 | 2,528,909"
+  },
+  {
+   "m": "rev_vas",
+   "period": "prior",
+   "raw": "2,156,224",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Value-added services (VAS)",
+   "col": "March 31, 2023",
+   "quote": "Value-added services (VAS) | 2,156,224 | 2,857,079 | 2,528,909"
+  },
+  {
+   "m": "rev_ads",
+   "period": "current",
+   "raw": "1,668,584",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Advertising",
+   "col": "March 31, 2024",
+   "quote": "Advertising | 1,271,804 | 1,929,164 | 1,668,584"
+  },
+  {
+   "m": "rev_ads",
+   "period": "prior",
+   "raw": "1,271,804",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Advertising",
+   "col": "March 31, 2023",
+   "quote": "Advertising | 1,271,804 | 1,929,164 | 1,668,584"
+  },
+  {
+   "m": "rev_games",
+   "period": "current",
+   "raw": "982,810",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Mobile games",
+   "col": "March 31, 2024",
+   "quote": "Mobile games | 1,131,619 | 1,006,858 | 982,810"
+  },
+  {
+   "m": "rev_games",
+   "period": "prior",
+   "raw": "1,131,619",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Mobile games",
+   "col": "March 31, 2023",
+   "quote": "Mobile games | 1,131,619 | 1,006,858 | 982,810"
+  },
+  {
+   "m": "rev_ip",
+   "period": "current",
+   "raw": "484,297",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "IP derivatives and others",
+   "col": "March 31, 2024",
+   "quote": "IP derivatives and others | 509,964 | 555,995 | 484,297"
+  },
+  {
+   "m": "rev_ip",
+   "period": "prior",
+   "raw": "509,964",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "IP derivatives and others",
+   "col": "March 31, 2023",
+   "quote": "IP derivatives and others | 509,964 | 555,995 | 484,297"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "102.4",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "Average daily active users (DAUs)",
+   "col": "First Quarter 2024 Highlights:",
+   "quote": "Average daily active users (DAUs) were 102.4 million, representing an increase of 9% year over year."
+  },
+  {
+   "m": "daily_time",
+   "period": "current",
+   "raw": "105",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "average daily time spent",
+   "col": "First Quarter 2024 Highlights:",
+   "quote": "Users engagement continued to be strong with average daily time spent hitting 105 minutes, another new high in our operating history."
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "341.5",
+   "factor": 1,
+   "src": "A1.1",
+   "row": "MAUs",
+   "col": "First Quarter 2024 Highlights:",
+   "quote": "quarter also reached a new high of 341.5 million, up 8% year over year."
+  },
+  {
+   "m": "cash_td_sti",
+   "period": "current",
+   "raw": "12.92",
+   "factor": 1000,
+   "src": "A1.1",
+   "row": "Cash and cash equivalents, time deposits and short-term investments",
+   "col": "First Quarter 2024 Financial Results",
+   "quote": "As of March 31, 2024, the Company had cash and cash equivalents, time deposits and short-term investments of RMB12.92 billion (US$1.79 billion)."
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "6,037,409",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Cash and cash equivalents",
+   "col": "March 31, 2024",
+   "quote": "Cash and cash equivalents | 7,191,821 | 6,037,409"
+  },
+  {
+   "m": "time_deposits",
+   "period": "current",
+   "raw": "5,050,823",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Time deposits",
+   "col": "March 31, 2024",
+   "quote": "Time deposits | 5,194,891 | 5,050,823"
+  },
+  {
+   "m": "st_invest",
+   "period": "current",
+   "raw": "1,833,458",
+   "factor": 0.001,
+   "src": "A2.1",
+   "row": "Short-term investments",
+   "col": "March 31, 2024",
+   "quote": "Short-term investments | 2,653,065 | 1,833,458"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "30,249,258",
+   "factor": 0.001,
+   "src": "A2.2",
+   "row": "Total assets",
+   "col": "March 31, 2024",
+   "quote": "Total assets | 33,159,067 | 30,249,258"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "16,342,539",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total liabilities",
+   "col": "March 31, 2024",
+   "quote": "Total liabilities | 18,754,800 | 16,342,539"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "2,987,606",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Deferred revenue",
+   "col": "March 31, 2024",
+   "quote": "Deferred revenue | 2,954,088 | 2,987,606"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "4,941,485",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Short-term loan and current portion of long-term debt",
+   "col": "March 31, 2024",
+   "quote": "Short-term loan and current portion of long-term debt | 7,455,753 | 4,941,485"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "732",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Long-term debt",
+   "col": "March 31, 2024",
+   "quote": "Long-term debt | 646 | 732"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "13,906,719",
+   "factor": 0.001,
+   "src": "A3",
+   "row": "Total shareholders’ equity",
+   "col": "March 31, 2024",
+   "quote": "Total shareholders’ equity | 14,404,267 | 13,906,719"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "current",
+   "raw": "415,274,340",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "March 31, 2024",
+   "quote": "Weighted average number of ordinary shares, basic | 410,564,084 | 414,793,013 | 415,274,340"
+  },
+  {
+   "m": "wavg_shares_basic",
+   "period": "prior",
+   "raw": "410,564,084",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, basic",
+   "col": "March 31, 2023",
+   "quote": "Weighted average number of ordinary shares, basic | 410,564,084 | 414,793,013 | 415,274,340"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "415,274,340",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "March 31, 2024",
+   "quote": "Weighted average number of ordinary shares, diluted | 410,564,084 | 414,793,013 | 415,274,340"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "410,564,084",
+   "factor": 1e-06,
+   "src": "A2.1",
+   "row": "Weighted average number of ordinary shares, diluted",
+   "col": "March 31, 2023",
+   "quote": "Weighted average number of ordinary shares, diluted | 410,564,084 | 414,793,013 | 415,274,340"
+  }
+ ]
+}

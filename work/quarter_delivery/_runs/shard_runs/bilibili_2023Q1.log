@@ -1,0 +1,31 @@
+UNIT bilibili 2023Q1 files 2 blocks 18 chars 141037 batches 5
+READ bilibili 2023Q1 (0, 0, 0)
+READ bilibili 2023Q1 (3, 6, 6)
+READ bilibili 2023Q1 (1, 4, 4)
+READ bilibili 2023Q1 (2, 8, 8)
+READ bilibili 2023Q1 (4, 8, 8)
+FACTS bilibili 2023Q1 (0, 56, 56)
+ASSEMBLE bilibili 2023Q1 candidates 26 items 8
+AUDIT bilibili 2023Q1 (0, 0, 0)
+AUDIT bilibili 2023Q1 (2, 4, 1)
+AUDIT bilibili 2023Q1 (1, 0, 3)
+AUDIT bilibili 2023Q1 (3, 2, 2)
+AUDIT bilibili 2023Q1 (4, 3, 3)
+VERIFY bilibili 2023Q1 pass False errors 31 stats {'blocks': 18, 'batches': 5, 'source_chars': 141079, 'input_tokens': 78283, 'output_tokens': 232123, 'calls': 12, 'candidates': 26, 'facts': 56, 'facts_merged': 56, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 7}
+  ERR 覆盖: 第 1 批缺 facts 答案
+  ERR 覆盖: 第 1 批数字答案未做引文核对
+  ERR 覆盖: 第 2 批缺 facts 答案
+  ERR 覆盖: 第 2 批数字答案未做引文核对
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR raw 不在引文里: cogs (3,965,679)
+  ERR raw 不在引文里: cogs (4,246,858)
+  ERR raw 不在引文里: opex (2,478,593)
+  ERR raw 不在引文里: opex (2,798,053)
+  ERR raw 不在引文里: sm_exp (880,186)
+  ERR raw 不在引文里: sm_exp (1,253,914)
+  ERR raw 不在引文里: ga_exp (571,695)
+
+=== STDERR ===

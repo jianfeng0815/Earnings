@@ -1,0 +1,29 @@
+{
+ "slug": "bandai",
+ "quarter": "2025Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 40,
+  "batches": 4,
+  "source_chars": 110568,
+  "input_tokens": 84217,
+  "output_tokens": 208804,
+  "calls": 13,
+  "candidates": 8,
+  "facts": 55,
+  "facts_merged": 55,
+  "items": 4,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 2,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 8
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q2_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+  "2025Q2_earnings_Bandai Namco_Financial_Highlights.txt",
+  "2025Q2_presentation_Bandai Namco_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

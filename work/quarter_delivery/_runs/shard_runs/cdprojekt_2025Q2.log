@@ -1,0 +1,25 @@
+UNIT cdprojekt 2025Q2 files 4 blocks 57 chars 157789 batches 5
+READ cdprojekt 2025Q2 (2, 2, 2)
+READ cdprojekt 2025Q2 (1, 12, 12)
+READ cdprojekt 2025Q2 (0, 28, 28)
+READ cdprojekt 2025Q2 (3, 9, 9)
+READ cdprojekt 2025Q2 (4, 12, 12)
+FACTS cdprojekt 2025Q2 (2, 1, 1)
+FACTS cdprojekt 2025Q2 (0, 2, 2)
+FACTS cdprojekt 2025Q2 (3, 6, 6)
+FACTS cdprojekt 2025Q2 (4, 3, 3)
+FACTS cdprojekt 2025Q2 (1, 6, 6)
+ASSEMBLE cdprojekt 2025Q2 candidates 63 items 6
+AUDIT cdprojekt 2025Q2 (2, 0, 1)
+AUDIT cdprojekt 2025Q2 (1, 0, 4)
+AUDIT cdprojekt 2025Q2 (3, 0, 3)
+AUDIT cdprojekt 2025Q2 (0, 3, 5)
+AUDIT cdprojekt 2025Q2 (4, 3, 7)
+VERIFY cdprojekt 2025Q2 pass False errors 5 stats {'blocks': 57, 'batches': 5, 'source_chars': 158683, 'input_tokens': 166237, 'output_tokens': 363577, 'calls': 16, 'candidates': 63, 'facts': 8, 'facts_merged': 8, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 20, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 5}
+  ERR raw 不在引文里: total_assets 3194199
+  ERR raw 不在引文里: equity 2877876
+  ERR raw 不在引文里: share_capital 99911
+  ERR raw 不在引文里: noncurrent_liab 26207
+  ERR raw 不在引文里: current_liab 290116
+
+=== STDERR ===

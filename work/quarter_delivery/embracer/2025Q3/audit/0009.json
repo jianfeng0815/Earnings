@@ -1,0 +1,46 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问Gothic 1 Remake与Re-Animal今年发售条件及10亿调整后EBIT指引重要性；答两款关键、on track",
+   "ok": false,
+   "reason": "basis 中 Phil Rogers 回答只截到“they're on track”，后半仍以 um re-animal... 延续，未覆盖完整回答整句；且未包含对 1 billion target 重要性的完整回答。"
+  },
+  {
+   "text": "业绩会问答：问ReAnimal与Gothic 1 Remake在Q4或Q1发售概率；答不谈百分比，demo显然为成品代码、处最后阶段",
+   "ok": false,
+   "reason": "问题引文从“the probability...”句中截断，未覆盖整句；引文未逐字出现 ReAnimal 或 Gothic 1 Remake，仅写 these two games，产品名不能按该 basis 逐字核验。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "ReAnimal 与 Gothic 1 Remake 等中型 PC/主机发行偏向 Q4，且部分 phasing 到明年 Q1。",
+   "quote": "Our mid-sized PC console releases, including ReAnimal and Gothic 1 Remake, are weighted towards Q4, This is anticipated to drive a solid free cash flow in the last quarter with some phasing into Q1 next year."
+  },
+  {
+   "code": "C.3",
+   "fact": "移动业务问答中，Phil Rogers 称较新的 Flophouse 已见 positives，并正准备围绕 Glow scale，预期实现增长。",
+   "quote": "Again, we've seen positives with relatively new title in Flophouse and now we're getting ready to scale really around Glow. So, you know, it's a very dynamic market, but we've got a very talented team there. And we expect to deliver on that growth."
+  },
+  {
+   "code": "C.3",
+   "fact": "Lord of the Rings MMO 与 Amazon Games 合作：本季问答称 Amazon Games 仍是 publishing partner，Amazon 数周前重组消息后内部继续 same track、no change。",
+   "quote": "Can you update on the collaboration with Amazon Games and whatever the recent reorganization at Amazon is affecting your collaboration on some games or Lord of the Rings MMO? And are there any contingency plans if Amazon decides to scale down ? Thank you.\n\n**Phil Rogers** (CEO):\nSo I'll take those. Thank you. Thank you, Nicholas. Good and big, deep questions there. So I'll do my best to cover them. I'll perhaps start with the quicker one about Amazon Games. I mean, Amazon Games remains our publishing partner. Absolutely. We saw, as everyone saw their news a couple of weeks ago about the changes. We read the same notes that perhaps we've all read. But internally, we continue absolutely in the same track. It's a very important game for us. Our teams are absolutely dedicated, deliberate at these games. And we work hand in hand with Amazon through that. So there's really no change there. And that's important to emphasize."
+  },
+  {
+   "code": "C.5",
+   "fact": "本季问答中，Phil Rogers 以 gut feel/probably 判断 Re-Anim 更偏 console，Gothic 相对更偏 PC。",
+   "quote": "My gut feel is that Re-Anim will probably trend more towards console, and Gothic, given its lineage, will probably trend, compared to Re-Anim, more towards PC."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Gothic 1 Remake与Re-Animal今年发售条件及10亿调整后EBIT指引重要性；答两款关键、on track",
+   "reason": "basis 回答摘录截断在半句，未覆盖完整回答；对 1 billion 指引重要性的答语也未被引文覆盖，不能逐字核验。"
+  },
+  {
+   "text": "业绩会问答：问ReAnimal与Gothic 1 Remake在Q4或Q1发售概率；答不谈百分比，demo显然为成品代码、处最后阶段",
+   "reason": "问题引文从句中截断且只称 these two games，未逐字出现 ReAnimal 或 Gothic 1 Remake，产品名和整句证据不满足。"
+  }
+ ]
+}

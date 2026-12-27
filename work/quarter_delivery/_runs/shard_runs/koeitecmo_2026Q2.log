@@ -1,0 +1,21 @@
+UNIT koeitecmo 2026Q2 files 4 blocks 46 chars 149394 batches 5
+READ koeitecmo 2026Q2 (2, 14, 14)
+READ koeitecmo 2026Q2 (1, 53, 53)
+READ koeitecmo 2026Q2 (0, 14, 0)
+READ koeitecmo 2026Q2 (3, 23, 14)
+READ koeitecmo 2026Q2 (4, 19, 11)
+FACTS koeitecmo 2026Q2 (0, 44, 44)
+FACTS koeitecmo 2026Q2 (2, 18, 18)
+FACTS koeitecmo 2026Q2 (1, 56, 56)
+FACTS koeitecmo 2026Q2 (4, 0, 0)
+FACTS koeitecmo 2026Q2 (3, 42, 42)
+ASSEMBLE koeitecmo 2026Q2 candidates 92 items 6
+AUDIT koeitecmo 2026Q2 (0, 0, 0)
+AUDIT koeitecmo 2026Q2 (2, 1, 6)
+AUDIT koeitecmo 2026Q2 (1, 5, 16)
+AUDIT koeitecmo 2026Q2 (3, 0, 12)
+AUDIT koeitecmo 2026Q2 (4, 0, 9)
+VERIFY koeitecmo 2026Q2 pass False errors 1 stats {'blocks': 46, 'batches': 5, 'source_chars': 150158, 'input_tokens': 104967, 'output_tokens': 422793, 'calls': 16, 'candidates': 92, 'facts': 60, 'facts_merged': 60, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 40, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 6}
+  ERR 复核发现未进表的重点: 本季管线列明《NOBUNAGA'S AMBITION: Hishou》为 This Winter，平台 PlayStat (D.4)
+
+=== STDERR ===

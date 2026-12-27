@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "31,380",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total current liabilities",
+   "col": "FY2025",
+   "quote": "Total current liabilities                                            22,992                   31,380"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "22,992",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total current liabilities",
+   "col": "FY2024",
+   "quote": "Total current liabilities                                            22,992                   31,380"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "current",
+   "raw": "12,829",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total non-current liabilities",
+   "col": "FY2025",
+   "quote": "Total non-current liabilities                                          8,619                   12,829"
+  },
+  {
+   "m": "noncurrent_liab",
+   "period": "prior",
+   "raw": "8,619",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total non-current liabilities",
+   "col": "FY2024",
+   "quote": "Total non-current liabilities                                          8,619                   12,829"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "181,333",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total net assets",
+   "col": "FY2025",
+   "quote": "Total net assets                                                   175,730                  181,333"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "175,730",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total net assets",
+   "col": "FY2024",
+   "quote": "Total net assets                                                   175,730                  181,333"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "225,544",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total liabilities and net assets",
+   "col": "FY2025",
+   "quote": "Total liabilities and net assets                                           207,342                  225,544"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "207,342",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total liabilities and net assets",
+   "col": "FY2024",
+   "quote": "Total liabilities and net assets                                           207,342                  225,544"
+  },
+  {
+   "m": "cash_eq",
+   "period": "current",
+   "raw": "108,174",
+   "factor": 1,
+   "src": "A17",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "FY2025",
+   "quote": "Cash and cash equivalents at end of period                                       * 105,688                      * 108,174"
+  },
+  {
+   "m": "cash_eq",
+   "period": "prior",
+   "raw": "105,688",
+   "factor": 1,
+   "src": "A17",
+   "row": "Cash and cash equivalents at end of period",
+   "col": "FY2024",
+   "quote": "Cash and cash equivalents at end of period                                       * 105,688                      * 108,174"
+  }
+ ]
+}

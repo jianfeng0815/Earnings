@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：HSBC问Free Fire 2026展望；答势头强劲、仍乐观，用户基础会继续增长，Garena具体2026展望下季度分享",
+   "ok": true,
+   "reason": "D.5 的 HSBC 问句、Forrest Lee 回答正文和 next quarter 句均为连续完整句；Free Fire/2026、Garena in 2026, next quarter 与 momentum/optimistic/We believe 的管理层表述有逐字依据，未采用答段转写错的 2005/2006 数字。"
+  },
+  {
+   "text": "业绩会问答：HSBC问IP联动及新游发布；答IP联动成功、后续合作保持选择性，数款新游在管线或试验，早期影响不显著",
+   "ok": false,
+   "reason": "部分 basis 引文从小写 and 的句中片段起，未满足连续整句覆盖；且把 premature to project / I don't think 合并为早期影响不显著，状态与判断强度不够稳。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.5",
+   "fact": "本季问答中的产品 KPI/具体游戏业务说明：Garena 平台或游戏内单日放入的内容可让全球玩家体验，原文规模表述为 more than $100 million. gamers（单日、今年 IP 联动语境）。",
+   "quote": "And I think like specifically this year, through the very, very successful IP collaborations, and I think Garena as an organization, we unlocked a very important capability. So how to continually work with the global IPs and deliver the best content, very unique experience to our large user base, right? Whatever we put on the platform, put into the game, like on a single day, more than $100 million. gamers from all over the world will be able to experience that."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：HSBC问IP联动及新游发布；答IP联动成功、后续合作保持选择性，数款新游在管线或试验，早期影响不显著",
+   "reason": "当前要点不该按此 basis 进表：有句中片段式引文，且将 premature 与 I don't think 的谨慎判断写成确定性的早期影响不显著。"
+  }
+ ]
+}

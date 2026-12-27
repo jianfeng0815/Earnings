@@ -1,0 +1,264 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "8,875",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net sales",
+   "col": "Jan-Mar 2024",
+   "quote": "Net sales 3 ,4 8,875 9,356 42,206 37,665"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "9,356",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net sales",
+   "col": "Jan-Mar 2023",
+   "quote": "Net sales 3 ,4 8,875 9,356 42,206 37,665"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "211",
+   "factor": 1,
+   "src": "A34",
+   "row": "Other operating income",
+   "col": "Jan-Mar 2024",
+   "quote": "Other operating income 211 117 575 409"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "117",
+   "factor": 1,
+   "src": "A34",
+   "row": "Other operating income",
+   "col": "Jan-Mar 2023",
+   "quote": "Other operating income 211 117 575 409"
+  },
+  {
+   "m": "goods_resale",
+   "period": "current",
+   "raw": "-3,675",
+   "factor": -1,
+   "src": "A34",
+   "row": "Goods for resale",
+   "col": "Jan-Mar 2024",
+   "quote": "Goods for resale -3,675 -3,905 -16,773 -14,768"
+  },
+  {
+   "m": "goods_resale",
+   "period": "prior",
+   "raw": "-3,905",
+   "factor": -1,
+   "src": "A34",
+   "row": "Goods for resale",
+   "col": "Jan-Mar 2023",
+   "quote": "Goods for resale -3,675 -3,905 -16,773 -14,768"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "current",
+   "raw": "-1,881",
+   "factor": -1,
+   "src": "A34",
+   "row": "Other external expenses",
+   "col": "Jan-Mar 2024",
+   "quote": "Other external expenses 9 -1,881 -2,250 -8,998 -8,704"
+  },
+  {
+   "m": "other_ext_exp",
+   "period": "prior",
+   "raw": "-2,250",
+   "factor": -1,
+   "src": "A34",
+   "row": "Other external expenses",
+   "col": "Jan-Mar 2023",
+   "quote": "Other external expenses 9 -1,881 -2,250 -8,998 -8,704"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "-3,743",
+   "factor": -1,
+   "src": "A34",
+   "row": "Personnel expenses",
+   "col": "Jan-Mar 2024",
+   "quote": "Personnel expenses 10 -3,743 -2,676 -14,237 -12,449"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-2,676",
+   "factor": -1,
+   "src": "A34",
+   "row": "Personnel expenses",
+   "col": "Jan-Mar 2023",
+   "quote": "Personnel expenses 10 -3,743 -2,676 -14,237 -12,449"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-14,578",
+   "factor": -1,
+   "src": "A34",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2024",
+   "quote": "Depreciation, amortization and impairment 5 -14,578 -2,122 -21,738 -6,523"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-2,122",
+   "factor": -1,
+   "src": "A34",
+   "row": "Depreciation, amortization and impairment",
+   "col": "Jan-Mar 2023",
+   "quote": "Depreciation, amortization and impairment 5 -14,578 -2,122 -21,738 -6,523"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-20,378",
+   "factor": 1,
+   "src": "A34",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Jan-Mar 2024",
+   "quote": "Operating profit/loss (EBIT) -20,378 -95 -20,519 194"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-95",
+   "factor": 1,
+   "src": "A34",
+   "row": "Operating profit/loss (EBIT)",
+   "col": "Jan-Mar 2023",
+   "quote": "Operating profit/loss (EBIT) -20,378 -95 -20,519 194"
+  },
+  {
+   "m": "net_fin",
+   "period": "current",
+   "raw": "1,509",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net financial items",
+   "col": "Jan-Mar 2024",
+   "quote": "Net financial items 12 1,509 753 1,784 4,822"
+  },
+  {
+   "m": "net_fin",
+   "period": "prior",
+   "raw": "753",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net financial items",
+   "col": "Jan-Mar 2023",
+   "quote": "Net financial items 12 1,509 753 1,784 4,822"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "-18,869",
+   "factor": 1,
+   "src": "A34",
+   "row": "Profit/loss before tax",
+   "col": "Jan-Mar 2024",
+   "quote": "Profit/loss before tax -18,869 658 -18,735 5,015"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "658",
+   "factor": 1,
+   "src": "A34",
+   "row": "Profit/loss before tax",
+   "col": "Jan-Mar 2023",
+   "quote": "Profit/loss before tax -18,869 658 -18,735 5,015"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "744",
+   "factor": -1,
+   "src": "A34",
+   "row": "Income tax",
+   "col": "Jan-Mar 2024",
+   "quote": "Income tax 744 112 558 -553"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "112",
+   "factor": -1,
+   "src": "A34",
+   "row": "Income tax",
+   "col": "Jan-Mar 2023",
+   "quote": "Income tax 744 112 558 -553"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "-18,125",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net profit/loss for the period",
+   "col": "Jan-Mar 2024",
+   "quote": "Net profit/loss for the period -18,125 770 -18,177 4,462"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "770",
+   "factor": 1,
+   "src": "A34",
+   "row": "Net profit/loss for the period",
+   "col": "Jan-Mar 2023",
+   "quote": "Net profit/loss for the period -18,125 770 -18,177 4,462"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "3,341",
+   "factor": 1,
+   "src": "A35",
+   "row": "Cash and cash equivalents",
+   "col": "Mar 31, 2024",
+   "quote": "Cash and cash equivalents 3,341 4,662"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "4,662",
+   "factor": 1,
+   "src": "A35",
+   "row": "Cash and cash equivalents",
+   "col": "Mar 31, 2023",
+   "quote": "Cash and cash equivalents 3,341 4,662"
+  },
+  {
+   "m": "ocf",
+   "period": "current",
+   "raw": "1,801",
+   "factor": 1,
+   "src": "A38",
+   "row": "Cash flow from operating activities",
+   "col": "Jan-Mar 2024",
+   "quote": "Cash flow from operating activities 1,801 1,643 7,888 5,383"
+  },
+  {
+   "m": "ocf",
+   "period": "prior",
+   "raw": "1,643",
+   "factor": 1,
+   "src": "A38",
+   "row": "Cash flow from operating activities",
+   "col": "Jan-Mar 2023",
+   "quote": "Cash flow from operating activities 1,801 1,643 7,888 5,383"
+  }
+ ]
+}

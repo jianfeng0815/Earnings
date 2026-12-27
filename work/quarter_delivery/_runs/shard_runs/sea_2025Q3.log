@@ -1,0 +1,29 @@
+UNIT sea 2025Q3 files 4 blocks 34 chars 135726 batches 5
+READ sea 2025Q3 (1, 0, 0)
+READ sea 2025Q3 (0, 1, 1)
+READ sea 2025Q3 (2, 5, 5)
+READ sea 2025Q3 (3, 10, 10)
+READ sea 2025Q3 (4, 6, 6)
+FACTS sea 2025Q3 (0, 39, 38)
+FACTS sea 2025Q3 (1, 36, 36)
+FACTS sea 2025Q3 (2, 47, 47)
+ASSEMBLE sea 2025Q3 candidates 22 items 7
+AUDIT sea 2025Q3 (1, 0, 0)
+AUDIT sea 2025Q3 (0, 1, 0)
+AUDIT sea 2025Q3 (2, 3, 1)
+AUDIT sea 2025Q3 (3, 2, 5)
+AUDIT sea 2025Q3 (4, 2, 1)
+VERIFY sea 2025Q3 pass False errors 11 stats {'blocks': 34, 'batches': 5, 'source_chars': 136102, 'input_tokens': 84311, 'output_tokens': 288745, 'calls': 14, 'candidates': 22, 'facts': 62, 'facts_merged': 62, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}
+  ERR 覆盖: 第 3 批缺 facts 答案
+  ERR 覆盖: 第 3 批数字答案未做引文核对
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR raw 不在引文里: sm (1,150,299)
+  ERR raw 不在引文里: ga (340,027)
+  ERR raw 不在引文里: pcl (373,825)
+  ERR raw 不在引文里: rd (286,275)
+  ERR raw 不在引文里: opex (2,123,408)
+  ERR raw 不在引文里: tax (161,096)
+  ERR 要点#3: no game-business anchor
+
+=== STDERR ===

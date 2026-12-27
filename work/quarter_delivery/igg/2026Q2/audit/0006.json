@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "战略指引：Doomsday下半年持续健康增长，年底目标月流水约$19 million- $20 million；September重大更新计划调新手体验。",
+   "ok": false,
+   "reason": "C.4 仅支持下半年增长及年底目标；[C.2] 不属本批原文块，September 重大更新/新手体验调整无本批连续摘录核验，整体不成立。"
+  },
+  {
+   "text": "业绩会问答：问Doomsday MAU趋势；答MAU下降系组合优化非自然流失，高ARPU市场至少下半年为主目标。",
+   "ok": true,
+   "reason": "C.5 引文为该块连续摘录且含 Xu Yuan 回答正文；MAU 下降解释、组合优化非自然流失及至少下半年主目标市场与原文一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.4",
+   "fact": "Doomsday: Last Survivors 的 6 月重大更新后回收期接近减半，是本季已发生的产品级更新/产品 KPI。",
+   "quote": "Among these titles, Doomsday: Last Survivors has demonstrated particularly outstanding performance following its major June update, effectively cutting its payback period nearly in half."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：Doomsday下半年持续健康增长，年底目标月流水约$19 million- $20 million；September重大更新计划调新手体验。",
+   "reason": "混合了本批看不到的 [C.2] 引文，September 重大更新和新手体验调整无法由本批块连续原文核验，不应作为本批要点进表。"
+  }
+ ]
+}

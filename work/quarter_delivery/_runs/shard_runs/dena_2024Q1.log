@@ -1,0 +1,21 @@
+UNIT dena 2024Q1 files 3 blocks 38 chars 153518 batches 5
+READ dena 2024Q1 (0, 0, 0)
+READ dena 2024Q1 (1, 0, 0)
+READ dena 2024Q1 (2, 0, 0)
+READ dena 2024Q1 (3, 0, 0)
+READ dena 2024Q1 (4, 4, 4)
+FACTS dena 2024Q1 (1, 0, 0)
+FACTS dena 2024Q1 (0, 7, 6)
+FACTS dena 2024Q1 (2, 8, 8)
+FACTS dena 2024Q1 (4, 0, 0)
+FACTS dena 2024Q1 (3, 4, 4)
+ASSEMBLE dena 2024Q1 candidates 4 items 2
+AUDIT dena 2024Q1 (2, 0, 0)
+AUDIT dena 2024Q1 (0, 0, 0)
+AUDIT dena 2024Q1 (3, 0, 0)
+AUDIT dena 2024Q1 (1, 0, 0)
+AUDIT dena 2024Q1 (4, 2, 0)
+VERIFY dena 2024Q1 pass False errors 1 stats {'blocks': 38, 'batches': 5, 'source_chars': 154047, 'input_tokens': 105101, 'output_tokens': 106820, 'calls': 16, 'candidates': 4, 'facts': 8, 'facts_merged': 8, 'items': 2, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+  ERR 数字口径冲突: ['total_liab', 'current'] 原文给出 [115638.0, 115683.0] (['A8', 'A23'])
+
+=== STDERR ===

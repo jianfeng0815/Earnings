@@ -1,0 +1,87 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Yu-Gi-Oh! MASTER DUEL》总下载量超过7000万。",
+   "ok": true,
+   "reason": "A5 连续整句逐字给出 Yu-Gi-Oh! MASTER DUEL 与 surpassing 70 million total downloads，状态为已超过。"
+  },
+  {
+   "text": "产品数据：《eFootball™》实施重大更新，可在主机、PC和移动平台游玩。",
+   "ok": false,
+   "reason": "A4 原文事实可支持，但 basis 从 we implemented 开始，漏掉句首 Amidst these circumstances, as a new initiative...，不是该句完整连续覆盖。"
+  },
+  {
+   "text": "新品管线：《SILENT HILL 2》重制版定于2024年10月发行。",
+   "ok": false,
+   "reason": "A9 basis 漏掉 As for new initiatives going forward, in the console game titles 等句首范围/状态状语，未覆盖整句；不能按严格引文核验通过。"
+  },
+  {
+   "text": "战略指引：与FIFA签署合作协议，2024将办“FIFAe World Cup™”，《eFootball™》为比赛项目。",
+   "ok": true,
+   "reason": "A9 两条完整连续句逐字支持 have signed、will host、in 2024、with eFootball™ as the competition title，状态与范围一致。"
+  },
+  {
+   "text": "战略指引：eFootball™ series 2024年10月将启动县代表选拔赛。",
+   "ok": true,
+   "reason": "A9 连续整句逐字支持 In October 2024、will start holding matches、prefectural representatives 及 eFootball™ series。"
+  },
+  {
+   "text": "分析：《eFootball™》强劲表现由重大更新和新功能驱动。",
+   "ok": false,
+   "reason": "A4 可见引文只覆盖重大更新与平台，不含 driven by、new features 或 sustained strong performance 的因果整句；因果强度与可见引文不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A4",
+   "fact": "eBaseball™: MLB PRO SPIRIT 宣布秋季上线。",
+   "quote": "We also announced the fall launch of the mobile game eBaseball™: MLB PRO SPIRIT, featuring player Shohei Ohtani—Konami’s baseball game ambassador—as the game’s cover athlete and the face of the app icon, among other visual elements."
+  },
+  {
+   "code": "A5",
+   "fact": "PAWAFURU PUROYAKYU 2024-2025 已发行，纪念该主机游戏系列30周年。",
+   "quote": "In the console game PAWAFURU PUROYAKYU series, we released PAWAFURU PUROYAKYU 2024-2025 to commemorate the 30th anniversary."
+  },
+  {
+   "code": "A5",
+   "fact": "PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES! 已发布；Momotaro Dentetsu -Medal game mo teiban!- 销量增加。",
+   "quote": "Amidst these circumstances, in our medal game business, on the heels of the Momotaro Dentetsu - Medal game mo teiban!- game, which has been increasing in sales volume, we released the PAWAFURU PUROYAKYU KAIMAKU MEDAL SERIES!, featuring the popular KONAMI IP as its motif."
+  },
+  {
+   "code": "A5",
+   "fact": "pop'n music Jam&Fizz 已上线，并重做制作元素、新增大量功能。",
+   "quote": "For video games targeted at amusement facilities in this business, we launched pop'n music Jam&Fizz, the latest title of the pop'n music series. For the title, we redesigned the production elements to feature a theme of food, music, and an atmosphere that are American diner-inspired, and added numerous features in response to player requests."
+  },
+  {
+   "code": "A5",
+   "fact": "“eFootball™ Championship 2024 World Finals”已举办，分别决出主机版和移动版世界第一。",
+   "quote": "In the esports space, we held the “eFootball™ Championship 2024 World Finals” at the esports GINZA studio in Konami Creative Center Ginza to decide the top player in the world for the console and mobile versions, respectively."
+  },
+  {
+   "code": "A5",
+   "fact": "TOKYO GAME SHOW 2024 已举办“WBSC ePremier12 2024”，WBSC eBASEBALL™: POWER PROS 为比赛项目。",
+   "quote": "Furthermore, at the TOKYO GAME SHOW 2024, we held the “WBSC ePremier12 2024” esports world championship to determine who would represent Japan, hosted by the World Baseball Softball Confederation (WBSC), with the official WBSC baseball game, WBSC eBASEBALL™: POWER PROS, as the competition title."
+  },
+  {
+   "code": "A9",
+   "fact": "Professional Baseball Spirits 2024-2025 将发行，纪念系列20周年。",
+   "quote": "In the Professional Baseball Spirits series, we will release Professional Baseball Spirits 2024-2025 to commemorate the 20th anniversary of the series."
+  },
+  {
+   "code": "A9",
+   "fact": "2024 season 的“eBASEBALL Prospi A Pro League”和“eBASEBALL Prospi A Championship”将使用 PROFESSIONAL BASEBALL SPIRITS A (ACE) 作为比赛项目。",
+   "quote": "Furthermore, we will host the 2024 season of two competitions, “eBASEBALL Prospi A Pro League” and “eBASEBALL Prospi A Championship,” using the mobile game PROFESSIONAL BASEBALL SPIRITS A (ACE) as the competition title."
+  },
+  {
+   "code": "A9",
+   "fact": "“WBSC ePremier12 2024”决赛将于2024年11月在东京巨蛋举行，WBSC eBASEBALL™: POWER PROS 为比赛项目。",
+   "quote": "Additionally, the final of the “WBSC ePremier12 2024” esports world championship hosted by the World Baseball Softball Confederation (WBSC) will be held at the Tokyo Dome in November 2024, with the official WBSC baseball game, WBSC eBASEBALL™: POWER PROS, as the competition title."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：《eFootball™》强劲表现由重大更新和新功能驱动。",
+   "reason": "A4 可见引文只覆盖重大更新与平台，不覆盖 driven by、new features、sustained strong performance 的连续整句；属与引文不一致的因果分析，应删除。"
+  }
+ ]
+}

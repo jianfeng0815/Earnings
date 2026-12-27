@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "206,067,488",
+   "factor": 0.001,
+   "src": "A97",
+   "row": "예금잔액",
+   "col": "공시금액",
+   "quote": "예금잔액                                                                  206,067,488",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 97
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "98,025,023",
+   "factor": 0.001,
+   "src": "A99",
+   "row": "매출채권",
+   "col": "장부금액 합계",
+   "quote": "매출채권                        98,025,023                   0           98,025,023",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 99
+  },
+  {
+   "m": "fvpl_cur",
+   "period": "current",
+   "raw": "264,870,958",
+   "factor": 0.001,
+   "src": "A98",
+   "row": "유동 당기손익인식금융자산",
+   "col": "합계",
+   "quote": "212,272,398       52,598,560               0      264,870,958",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 98
+  },
+  {
+   "m": "fvpl_nc",
+   "period": "current",
+   "raw": "64,936,499",
+   "factor": 0.001,
+   "src": "A98",
+   "row": "비유동 당기손익인식금융자산",
+   "col": "합계",
+   "quote": "27,837,103       37,099,396        　       64,936,499",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 98
+  },
+  {
+   "m": "lease_nc",
+   "period": "current",
+   "raw": "55,894,107",
+   "factor": 0.001,
+   "src": "A103",
+   "row": "비유동 리스부채",
+   "col": "공시금액",
+   "quote": "비유동 리스부채                                55,894,107",
+   "file": "2026Q2_earnings_Shift_Up_DART_반기보고서_2026.06.txt",
+   "page": 103
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：真・三國無双累计出货2,400万本以上，主要标题为『真・三國無双 ORIGINS』、『真・三國無双7 with 猛将伝』",
+   "ok": true,
+   "reason": "B4表头为累計出荷本数/主なタイトル，同一行逐字给出真・三國無双、2,400万本以上及两个主要标题；basis为表中连续字段摘录，累计口径由表头和注释限定。"
+  },
+  {
+   "text": "产品数据：《Wo Long: Fallen Dynasty》累计用户500万ユーザー以上",
+   "ok": true,
+   "reason": "B4同一行逐字给出Wo Long: Fallen Dynasty和500万ユーザー以上；累计表口径由累計出荷本数表头及注释支持。"
+  },
+  {
+   "text": "产品数据：アトリエ累计出货800万本以上，主要标题『ライザのアトリエ 〜常闇の女王と秘密の隠れ家〜』；うち「秘密」シリーズ(ライザのアトリエ)250万本以上",
+   "ok": true,
+   "reason": "B4两行逐字给出アトリエ、800万本以上、主标题及「秘密」シリーズ(ライザのアトリエ)、250万本以上；表头支持累计出货和主なタイトル。"
+  },
+  {
+   "text": "新品管线：《Wo Long 2: Wings of Ember》定档early 2027；《Attack on Titan 3》定档This Winter",
+   "ok": true,
+   "reason": "B7的公表済みタイトルラインナップ和Launch date列中，对应两行逐字给出Wo Long 2: Wings of Ember/early 2027与進撃の巨人３ / Attack on Titan 3/This Winter，计划状态与日期吻合。"
+  },
+  {
+   "text": "新品管线：《Pokémon Pokopia Expansion Pass》Part1 Aug.2026、Part2 Late 2026、Part3 2027",
+   "ok": true,
+   "reason": "B7同一Expansion Pass条目逐字给出产品名、Part1 Aug.2026、- Part2 Late 2026和Part3 2027，产品名与各Part日期吻合。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：信長の野望累计出货1,100万本以上，主なタイトル为『信長の野望・新生 with パワーアップキット』。",
+   "quote": "信長の野望                            1,100万本以上    シブサワ・コウ    『信長の野望・新生 with パワーアップキット』"
+  },
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：三國志累计出货950万本以上，主なタイトル为『三國志14 with パワーアップキット』。",
+   "quote": "三國志                              950万本以上    シブサワ・コウ    『三國志14 with パワーアップキット』"
+  },
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：戦国無双累计出货850万本以上，主なタイトル为『戦国無双５』。",
+   "quote": "戦国無双                             850万本以上     ω-Force     『戦国無双５』"
+  },
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：DEAD OR ALIVE累计出货1,100万本以上，主なタイトル为『DEAD OR ALIVE 6』。",
+   "quote": "DEAD OR ALIVE                        1,100万本以上  Team NINJA    『DEAD OR ALIVE 6』"
+  },
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：NINJA GAIDEN累计出货750万本以上，主なタイトル为『NINJA GAIDEN 4』。",
+   "quote": "NINJA GAIDEN                        750万本以上  Team NINJA     『NINJA GAIDEN 4』"
+  },
+  {
+   "code": "B4",
+   "fact": "本季披露的主要系列产品KPI：仁王累计出货1,000万本以上，主なタイトル为『仁王３』。",
+   "quote": "仁王                                 1,000万本以上  Team NINJA    『仁王３』"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：DEAD OR ALIVE 6 Last Round 的Launch date为Q1   Jun.2026，Region为Global。",
+   "quote": "Other その他   DEAD OR ALIVE 6 Last Round                                                                             Q1   Jun.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：ユミアのアトリエ ～追憶の錬金術士と幻創の地～ / Atelier Yumia: The Alchemist of Memories & the Envisioned Land 的Launch date为Q1   Jun.2026，Region为Global。",
+   "quote": "ユミアのアトリエ ～追憶の錬金術士と幻創の地～ / Atelier Yumia: The Alchemist of Memories & the Envisioned Land\n                                                                                                                                Q1   Jun.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：BLUE REFLECTION Quartet: 少女たちのキセキ / BLUE REFLECTION Quartet 的Launch date为Q2   Jul.2026，Region为Global。",
+   "quote": "BLUE REFLECTION Quartet: 少女たちのキセキ / BLUE REFLECTION Quartet\n                                                                                                                                Q2   Jul.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：Wo Long: Fallen Dynasty Complete Edition 的Launch date为Q2   Sep.2026，Region为Global。",
+   "quote": "Wo Long: Fallen Dynasty Complete Edition\n                                                                                                                               Q2   Sep.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：三國志14 with パワーアップキット Complete Edition / ROMANCE OF THE THREE KINGDOMS 14 Complete Edition 的Launch date为Q2   Sep.2026，Region为Global。",
+   "quote": "三國志14 with パワーアップキット Complete Edition  / ROMANCE OF THE THREE KINGDOMS 14 Complete Edition\n                                                                                                                               Q2   Sep.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：信長の野望･飛翔 / NOBUNAGA'S AMBITION: Hishou 的Launch date为This Winter，Region为Japan, Asia。",
+   "quote": "信長の野望･飛翔  / NOBUNAGA'S AMBITION: Hishou\n                                         PlayStationⓇ5/Nintendo Switch™ 2/Nintendo Switch™/Windows(Steam)\n                                                                                                                                                                                     This Winter      Japan, Asia        KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：真・三國無双２ with 猛将伝 Remastered / DYNASTY WARRIORS 3 Complete Edition Remastered 的Launch date为Q3   Oct.2026，Region为Global。",
+   "quote": "真・三國無双２ with 猛将伝 Remastered / DYNASTY WARRIORS 3 Complete Edition Remastered\n                                        PlayStationⓇ5/Nintendo Switch™ 2/XBOX Series X|S/Windows(Steam)\n                                                                                                                               Q3   Oct.2026          Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "公表済みタイトルラインナップ：カリアのアトリエ ～夜の王国と追憶の道標～ / Atelier Karia: The Night Kingdom & the Guide of Memories 的Launch date为early 2027，Region为Global。",
+   "quote": "カリアのアトリエ ～夜の王国と追憶の道標～ / Atelier Karia: The Night Kingdom & the Guide of Memories\n                                                                                                                                                                                                early 2027         Global           KOEI TECMO GAMES          KOEI TECMO GAMES"
+  },
+  {
+   "code": "B7",
+   "fact": "Online/Moblie的IP Licensed产品：大航海時代 Origin (簡体字版) / Unchrted Waters Origin (Simplified Chinese version) 的Launch date为Q1   Apr.2026，Region为China。",
+   "quote": "IP Licensed  大航海時代 Origin (簡体字版) / Unchrted Waters Origin (Simplified Chinese version)                                 Q1   Apr.2026         China                      Motif                  Shengqu Games"
+  },
+  {
+   "code": "B7",
+   "fact": "Online/Moblie的IP Licensed产品：真・三國無双 天下 / DYNASTY WARRIORS TENKA 的Launch date为Q1   Jun.2026，Region为China。",
+   "quote": "真・三國無双 天下 / DYNASTY WARRIORS TENKA                                                              Q1   Jun.2026         China              Century Network              Century Network"
+  }
+ ],
+ "junk": []
+}

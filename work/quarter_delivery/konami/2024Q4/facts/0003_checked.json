@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "649.7",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Total assets",
+   "col": "Dec 31, 2024",
+   "quote": "Total assets                       605.9     649.7      43.9",
+   "file": "2024Q4_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "475.3",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Total equity",
+   "col": "Dec 31, 2024",
+   "quote": "Total equity                     427.4     475.3      47.9",
+   "file": "2024Q4_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "73.1%",
+   "factor": 1,
+   "src": "B18",
+   "row": "Total equity attributable to owners of the parent",
+   "col": "Dec 31, 2024",
+   "quote": "owners of the parent              (70.5%)    (73.1%)",
+   "file": "2024Q4_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  }
+ ]
+}

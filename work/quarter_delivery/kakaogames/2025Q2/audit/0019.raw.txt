@@ -1,0 +1,80 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《Goddess Order》近期软启动，发行定档9月",
+      "ok": false,
+      "reason": "B.1 引文只截到 September，未覆盖完整句，且“定档”强于原文 upcoming in September。"
+    },
+    {
+      "text": "产品数据：Odin区域扩张收入环比增长5%，增至KRW 101 billion",
+      "ok": false,
+      "reason": "引文虽为完整句，但属纯财务复述（收入环比和 KRW 101 billion），按规则一律 false。"
+    },
+    {
+      "text": "战略指引：《Path of Exile 2》4月首季更新后多数用户正向反馈，开发方分阶段微调平衡并增强深度",
+      "ok": true,
+      "reason": "B.1 连续完整句支持 April、majority positive feedback、in stages fine-tuning balance 和 enhancing depth，产品名与进行状态一致。"
+    },
+    {
+      "text": "战略指引：《ArcheAge WAR》下半年计划以大规模战斗更新促进新用户及回归用户流入",
+      "ok": true,
+      "reason": "B.1 同段完整句支持 second half update、ArcheAge WAR，并支持 Through this update, we plan ... facilitating inflow of new and returning users。"
+    },
+    {
+      "text": "业绩会问答：Sunhwa Lee问新作延期/管线/进度：《Chrono Odyssey》CBT后追加开发时间提升完成度，改技术深度/内容布局至官方发行",
+      "ok": true,
+      "reason": "B.2 有 Sunhwa Lee 提问正文和 Michael Han 回答正文；连续整句支持为完成度接受额外开发时间、technical depth/content layout 及 make changes until the official release date。"
+    },
+    {
+      "text": "业绩会问答：Hoyun Jung问《Chrono Odyssey》CBT反馈/全球展望：约200万报名、Steam愿望单超100万、65,000峰值同时在线",
+      "ok": false,
+      "reason": "B.2 两条 basis 均截断完整句，未覆盖整句；第一条完整句还含 ranking 20th on the Steam platform，核验不合格。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.1",
+      "fact": "Odin 于 4 月在北美、欧洲、东南亚完成 IP 扩张/全球区域上线。",
+      "quote": "Especially last April, we successfully carried out Odin's IP expansion in North America, Europe, and Southeast Asia, minimizing the impact of absence of new releases."
+    },
+    {
+      "code": "B.1",
+      "fact": "ArcheAge WAR 国内服务新增服务器和新职业，全球服务经过一周年更新并使指标保持稳定。",
+      "quote": "ArcheAge WAR had new server and launch of new classes for domestic game serving, and global service going through its first-year anniversary update helped keep the metrics quite stable."
+    },
+    {
+      "code": "B.1",
+      "fact": "Odin domestic 在 6 月底进行了四周年更新。",
+      "quote": "For Odin domestic, based on user-friendly servicing know-how, we focused meticulously on life cycle management, sustaining traffic and enhancing user activity. After the four-year anniversary update end of June"
+    },
+    {
+      "code": "B.2",
+      "fact": "Project Q 当前由 Lionheart 开发；公司决定调整发行日程，扩大内容量并以 Unreal Engine 5 优化视觉品质、继续打磨玩法。",
+      "quote": "The second game I would like to mention is Project Q. It is being developed by Lionheart. Project Q offers distinct gameplay, and based upon the know-how that we were able to accumulate through live servicing, actually the fourth year of live servicing that's been proven through Odin. There is diversity of combat using various different types of gimmicks, and all of these development capabilities, as you know, were already proven by Odin. It is based on Northern European mythology, and it's actually rendered at art quality. Gameplay is very competitive, and it is already developed to a larger extent. Under the leadership of the newly hired CAO, Chief Art Officer, who most recently joined, we are focusing on refining and further polishing up the game and enhancing the gameplay to really drive it up to art quality. Like Odin, we want to be able to rewrite a record inside the MMO genre. We decided to change the release schedule to make its distinctiveness much more prominent by expanding the content volume and achieving epic visual quality optimized under Unreal Engine 5."
+    },
+    {
+      "code": "B.2",
+      "fact": "ArcheAge Chronicles 开发中、按当前时间表将在年底前进行 user test，并已将 CBT 学到的技术与优化要素纳入 ArcheAge Chronicles CBT build。",
+      "quote": "Now lastly, if I could just talk about ArcheAge Chronicles. ArcheAge Chronicles is currently under development. It is in line with the current timeline that we have set. We will need to go through the user test before the end of the year, and the schedule that we have currently in place was set based upon the feedback process in mind, incorporating the need to really reflect on the feedback on the content and the combat balance. We can basically leverage our business and marketing know-how, which we gained from Chrono Odyssey CBT, and minimize unnecessary trial and error. We thus expect to deploy effective global servicing going forward. We're already incorporating various different technical elements and optimization leads, which we learned from the CBT to ArcheAge Chronicles CBT build."
+    },
+    {
+      "code": "B.2",
+      "fact": "Chrono Odyssey 后续追加 CBT 可能带来轻微时间表调整，公司相信可在明年内启动服务。",
+      "quote": "With regards to your question on whether there is likelihood of additional changes in the timeline for Chrono Odyssey, as we go through some additional CBTs, there may be slight adjustments. However, from the original CBT that we ran, we already were able to reflect in our development plan certain key elements regarding the quest path as well as technical elements that is already incorporated in the plan that we have. We believe that we will be able to initiate with the servicing within next year."
+    }
+  ],
+  "junk": [
+    {
+      "text": "新品管线：《Goddess Order》近期软启动，发行定档9月",
+      "reason": "basis 为半句且未覆盖完整句，“定档”也强于 upcoming in September，不应按现表述进表。"
+    },
+    {
+      "text": "产品数据：Odin区域扩张收入环比增长5%，增至KRW 101 billion",
+      "reason": "纯财务复述（收入环比和 KRW 101 billion），不属产品上线/定档/测试/更新/产品 KPI，按规则删除。"
+    },
+    {
+      "text": "业绩会问答：Hoyun Jung问《Chrono Odyssey》CBT反馈/全球展望：约200万报名、Steam愿望单超100万、65,000峰值同时在线",
+      "reason": "两条 basis 均为截断句，未覆盖完整句；完整引文还涉及 Steam 排名，核验不合格，不应按现引文进表。"
+    }
+  ]
+}

@@ -1,2 +1,27 @@
 SHARD shard_08 units 22 workers 3 inner 3
 SHARD_ROUND shard_08 1 todo 22
+DONE bilibili 2026Q2 pass False errors 8 rc 0 s 623.6
+DONE century 2026Q2 pass False errors 1 rc 0 s 881.3
+DONE cyberagent 2025Q2 pass False errors 1 rc 0 s 699.6
+DONE cyberagent 2026Q2 pass True errors 0 rc 0 s 720.0
+DONE bilibili 2025Q4 pass False errors 17 rc 0 s 1743.7
+DONE gbits 2025Q1 pass False errors 4 rc 0 s 497.4
+DONE embracer 2024Q3 pass False errors 5 rc 0 s 1471.4
+DONE embracer 2026Q2 pass False errors 9 rc 0 s 1436.8
+DONE gbits 2025Q4 pass False errors 8 rc 0 s 929.8
+DONE kaiying 2025Q3 pass True errors 0 rc 0 s 202.7
+DONE gungho 2024Q2 pass True errors 0 rc 0 s 810.9
+DONE kingsoft 2025Q2 pass False errors 3 rc 0 s 506.8
+DONE igg 2025Q2 pass False errors 7 rc 0 s 895.0
+DONE ncsoft 2023Q1 pass True errors 0 rc 0 s 22.3
+DONE konami 2025Q3 pass False errors 1 rc 0 s 705.5
+DONE netmarble 2025Q2 pass False errors 4 rc 0 s 655.3
+DONE konami 2026Q2 pass False errors 3 rc 0 s 812.8
+DONE netmarble 2026Q2 pass True errors 0 rc 0 s 747.8
+DONE sea 2026Q1 pass False errors 7 rc 0 s 993.5
+DONE segasammy 2026Q2 pass False errors 10 rc 0 s 932.4
+DONE remedy 2024Q4 pass False errors 10 rc 0 s 1730.3
+DONE wemade 2026Q1 pass False errors 10 rc 0 s 1708.1
+SHARD_ROUND shard_08 2 todo 1
+DONE wemade 2026Q1 pass False errors 10 rc 0 s 0.4
+SHARD_SUMMARY shard_08 {'pass': 21, 'fail': 1}

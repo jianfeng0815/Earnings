@@ -1,0 +1,28 @@
+{
+ "slug": "kingsoft",
+ "quarter": "2024Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 33,
+  "batches": 3,
+  "source_chars": 69155,
+  "input_tokens": 46850,
+  "output_tokens": 92472,
+  "calls": 7,
+  "candidates": 9,
+  "facts": 0,
+  "facts_merged": 0,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 1,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 5
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q2_earnings_金山软件_中期业绩公告.txt",
+  "2024Q2_transcript_金山软件_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

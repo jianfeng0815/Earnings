@@ -1,0 +1,29 @@
+UNIT sea 2026Q1 files 5 blocks 53 chars 182758 batches 6
+READ sea 2026Q1 (2, 0, 0)
+READ sea 2026Q1 (0, 6, 6)
+READ sea 2026Q1 (1, 5, 5)
+READ sea 2026Q1 (3, 3, 3)
+READ sea 2026Q1 (5, 1, 1)
+READ sea 2026Q1 (4, 8, 8)
+FACTS sea 2026Q1 (2, 61, 61)
+FACTS sea 2026Q1 (1, 66, 66)
+FACTS sea 2026Q1 (0, 67, 67)
+FACTS sea 2026Q1 (4, 35, 35)
+FACTS sea 2026Q1 (3, 26, 26)
+ASSEMBLE sea 2026Q1 candidates 23 items 7
+AUDIT sea 2026Q1 (2, 0, 0)
+AUDIT sea 2026Q1 (1, 1, 0)
+AUDIT sea 2026Q1 (0, 0, 2)
+AUDIT sea 2026Q1 (3, 0, 2)
+AUDIT sea 2026Q1 (5, 0, 2)
+AUDIT sea 2026Q1 (4, 6, 4)
+VERIFY sea 2026Q1 pass False errors 7 stats {'blocks': 53, 'batches': 6, 'source_chars': 183410, 'input_tokens': 120859, 'output_tokens': 386939, 'calls': 18, 'candidates': 23, 'facts': 75, 'facts_merged': 75, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 8}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 数字口径冲突: ['garena_rev', 'current'] 原文给出 [672.0, 696.564, 696.6] (['A5', 'A18', 'B4', 'C18', 'D1'])
+  ERR 数字口径冲突: ['other_rev', 'current'] 原文给出 [43.677, 45.494] (['A5', 'A18', 'B4'])
+  ERR 数字口径冲突: ['other_rev', 'prior'] 原文给出 [32.9, 34.208] (['A5', 'A19', 'B4'])
+  ERR 数字口径冲突: ['bookings', 'prior'] 原文给出 [672.4, 775.0, 775.4] (['C4', 'C18', 'D1'])
+  ERR 要点#2: no game-business anchor
+
+=== STDERR ===

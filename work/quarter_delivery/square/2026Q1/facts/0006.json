@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "438.0",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Assets",
+   "col": "03/2026",
+   "quote": "Total Assets                  416.1         438.0            21.9"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "416.1",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Assets",
+   "col": "03/2025",
+   "quote": "Total Assets                  416.1         438.0            21.9"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "368.3",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Current Assets",
+   "col": "03/2026",
+   "quote": "Total Current Assets          344.5         368.3           23.8"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "344.5",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Current Assets",
+   "col": "03/2025",
+   "quote": "Total Current Assets          344.5         368.3           23.8"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "74.7",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Current Liabilities",
+   "col": "03/2026",
+   "quote": "Total CurrentOthers                          10.9            9.1              (1.8)                                  67.3          74.7             7.4                                                                                 Liabilities"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "67.3",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Current Liabilities",
+   "col": "03/2025",
+   "quote": "Total CurrentOthers                          10.9            9.1              (1.8)                                  67.3          74.7             7.4                                                                                 Liabilities"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "88.7",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Liabilities",
+   "col": "03/2026",
+   "quote": "Total Liabilities                 79.7          88.7            9.0"
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "79.7",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Liabilities",
+   "col": "03/2025",
+   "quote": "Total Liabilities                 79.7          88.7            9.0"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "349.2",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Net Assets",
+   "col": "03/2026",
+   "quote": "Total Net Assets              336.3         349.2            12.9"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "336.3",
+   "factor": 1000,
+   "src": "C6",
+   "row": "Total Net Assets",
+   "col": "03/2025",
+   "quote": "Total Net Assets              336.3         349.2            12.9"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "pearlabyss",
+ "quarter": "2024Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 23,
+  "batches": 2,
+  "source_chars": 54065,
+  "input_tokens": 44659,
+  "output_tokens": 215147,
+  "calls": 7,
+  "candidates": 51,
+  "facts": 26,
+  "facts_merged": 26,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 23,
+  "audit_missing_rejected_by_content_rules": 12,
+  "read_batches_without_candidates": 2
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q1_earnings_Pearl Abyss_Earnings_Release.txt",
+  "2024Q1_earnings_Pearl Abyss_Pearl_Abyss_pearlabryss_Pearl_Abyss_2024.txt",
+  "2024Q1_transcript_Pearl Abyss_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

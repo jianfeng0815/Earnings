@@ -1,0 +1,26 @@
+UNIT nexon 2025Q3 files 4 blocks 52 chars 166022 batches 6
+READ nexon 2025Q3 (1, 27, 21)
+READ nexon 2025Q3 (0, 29, 29)
+READ nexon 2025Q3 (2, 22, 15)
+READ nexon 2025Q3 (5, 12, 12)
+READ nexon 2025Q3 (3, 4, 4)
+READ nexon 2025Q3 (4, 45, 44)
+FACTS nexon 2025Q3 (0, 12, 12)
+FACTS nexon 2025Q3 (1, 6, 6)
+FACTS nexon 2025Q3 (4, 0, 0)
+FACTS nexon 2025Q3 (2, 6, 6)
+FACTS nexon 2025Q3 (3, 34, 34)
+ASSEMBLE nexon 2025Q3 candidates 125 items 8
+AUDIT nexon 2025Q3 (2, 0, 4)
+AUDIT nexon 2025Q3 (1, 0, 14)
+AUDIT nexon 2025Q3 (3, 0, 0)
+AUDIT nexon 2025Q3 (0, 4, 10)
+AUDIT nexon 2025Q3 (5, 1, 7)
+AUDIT nexon 2025Q3 (4, 4, 14)
+VERIFY nexon 2025Q3 pass False errors 4 stats {'blocks': 52, 'batches': 6, 'source_chars': 166965, 'input_tokens': 117096, 'output_tokens': 505054, 'calls': 18, 'candidates': 125, 'facts': 36, 'facts_merged': 36, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 13, 'read_batches_without_candidates': 6}
+  ERR 覆盖: 第 5 批缺 facts 答案
+  ERR 覆盖: 第 5 批数字答案未做引文核对
+  ERR 数字口径冲突: ['op', 'prior'] 原文给出 [45200.0, 51535.0] (['B10', 'B20', 'B30'])
+  ERR 数字口径冲突: ['ni_parent', 'prior'] 原文给出 [27023.0, 39900.0] (['B10', 'B20', 'B30'])
+
+=== STDERR ===

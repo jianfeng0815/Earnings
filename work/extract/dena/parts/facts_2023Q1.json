@@ -1,46 +1,50 @@
 [
-  {
-    "m": "cash",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "97,732",
-    "factor": 1.0,
-    "value": 97732.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 23,
-    "quote": "  (Millions of yen)\n  As of  As of\n  March 31, 2022  March 31, 2023\n  Assets\n\n  Current assets\n\n  Cash and cash equivalents  78,296  97,732"
-  },
-  {
-    "m": "total_assets",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "348,942",
-    "factor": 1.0,
-    "value": 348942.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 8,
-    "quote": "  Total assets at the end of the fiscal year ended March 31, 2023 were ¥348,942\n  million"
-  },
-  {
-    "m": "total_liab",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "114,949",
-    "factor": 1.0,
-    "value": 114949.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 8,
-    "quote": "  Total liabilities at the end of the fiscal year ended March 31, 2023 amounted to ¥114,949 million"
-  },
-  {
-    "m": "total_equity",
-    "q": "2023Q1",
-    "kind": "Q",
-    "raw": "233,993",
-    "factor": 1.0,
-    "value": 233993.0,
-    "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
-    "page": 8,
-    "quote": "  Total equity at the end of the fiscal year ended March 31, 2023 was ¥233,993 million"
-  }
+ {
+  "m": "total_assets",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "348,942",
+  "factor": 1,
+  "value": 348942.0,
+  "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+  "page": 2,
+  "quote": "                           348,942         233,993         221,626            63.5          1,983.78",
+  "restated_in": null
+ },
+ {
+  "m": "total_equity",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "233,993",
+  "factor": 1,
+  "value": 233993.0,
+  "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+  "page": 2,
+  "quote": "                           348,942         233,993         221,626            63.5          1,983.78",
+  "restated_in": null
+ },
+ {
+  "m": "cash",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "97,732",
+  "factor": 1,
+  "value": 97732.0,
+  "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+  "page": 2,
+  "quote": "                                 10,808              12,451                (4,930)             97,732",
+  "restated_in": null
+ },
+ {
+  "m": "total_liab",
+  "q": "2023Q1",
+  "kind": "Q",
+  "raw": "114,949",
+  "factor": 1,
+  "value": 114949.0,
+  "file": "2023Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+  "page": 8,
+  "quote": "           Total liabilities at the end of the fiscal year ended March 31, 2023 amounted to ¥114,949 million, an",
+  "restated_in": null
+ }
 ]

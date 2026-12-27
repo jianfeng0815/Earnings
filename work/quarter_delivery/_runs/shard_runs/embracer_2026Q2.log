@@ -1,0 +1,40 @@
+UNIT embracer 2026Q2 files 3 blocks 71 chars 271017 batches 9
+READ embracer 2026Q2 (2, 0, 0)
+READ embracer 2026Q2 (3, 0, 0)
+READ embracer 2026Q2 (4, 0, 0)
+READ embracer 2026Q2 (1, 10, 10)
+READ embracer 2026Q2 (5, 2, 1)
+READ embracer 2026Q2 (6, 23, 20)
+READ embracer 2026Q2 (0, 16, 16)
+READ embracer 2026Q2 (7, 17, 17)
+READ embracer 2026Q2 (8, 8, 8)
+FACTS embracer 2026Q2 (2, 28, 28)
+FACTS embracer 2026Q2 (0, 49, 49)
+FACTS embracer 2026Q2 (1, 36, 36)
+FACTS embracer 2026Q2 (4, 0, 0)
+FACTS embracer 2026Q2 (3, 75, 0)
+FACTS embracer 2026Q2 (5, 21, 21)
+FACTS embracer 2026Q2 (7, 0, 0)
+FACTS embracer 2026Q2 (6, 26, 26)
+ASSEMBLE embracer 2026Q2 candidates 72 items 8
+AUDIT embracer 2026Q2 (2, 0, 0)
+AUDIT embracer 2026Q2 (3, 0, 0)
+AUDIT embracer 2026Q2 (4, 0, 0)
+AUDIT embracer 2026Q2 (1, 1, 8)
+AUDIT embracer 2026Q2 (5, 0, 2)
+AUDIT embracer 2026Q2 (0, 2, 5)
+AUDIT embracer 2026Q2 (6, 1, 10)
+AUDIT embracer 2026Q2 (7, 2, 7)
+AUDIT embracer 2026Q2 (8, 2, 5)
+VERIFY embracer 2026Q2 pass False errors 9 stats {'blocks': 71, 'batches': 9, 'source_chars': 271990, 'input_tokens': 163277, 'output_tokens': 538548, 'calls': 27, 'candidates': 72, 'facts': 80, 'facts_merged': 80, 'items': 8, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 35, 'audit_missing_rejected_by_content_rules': 7, 'read_batches_without_candidates': 15}
+  ERR 覆盖: 第 8 批缺 facts 答案
+  ERR 覆盖: 第 8 批数字答案未做引文核对
+  ERR 数字口径冲突: ['np', 'prior'] 原文给出 [-418.0, -410.0] (['A10', 'A20'])
+  ERR 要点#2: 榜单/第三方口径
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: 榜单/第三方口径
+  ERR 要点#5: no game-business anchor
+  ERR 要点#7: no game-business anchor
+  ERR 复核发现未进表的重点: Legacy of Atlantis/Tomb Raider：管理层称该作 right at the end of th (C.5)
+
+=== STDERR ===

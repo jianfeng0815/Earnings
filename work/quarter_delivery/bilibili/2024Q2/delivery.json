@@ -1,0 +1,28 @@
+{
+ "slug": "bilibili",
+ "quarter": "2024Q2",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 11,
+  "batches": 3,
+  "source_chars": 78301,
+  "input_tokens": 48280,
+  "output_tokens": 161889,
+  "calls": 8,
+  "candidates": 13,
+  "facts": 59,
+  "facts_merged": 59,
+  "items": 6,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 0,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 3
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q2_earnings_哔哩哔哩_Financial_Results.txt",
+  "2024Q2_transcript_哔哩哔哩_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

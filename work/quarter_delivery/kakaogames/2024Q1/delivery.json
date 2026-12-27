@@ -1,0 +1,28 @@
+{
+ "slug": "kakaogames",
+ "quarter": "2024Q1",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 220,
+  "batches": 13,
+  "source_chars": 401778,
+  "input_tokens": 519529,
+  "output_tokens": 641393,
+  "calls": 39,
+  "candidates": 82,
+  "facts": 51,
+  "facts_merged": 51,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 8,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 25
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q1_earnings_Kakao_Games_DART_분기보고서_2024.03.txt",
+  "2024Q1_transcript_Kakao_Games_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

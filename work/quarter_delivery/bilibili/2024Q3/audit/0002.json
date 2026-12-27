@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：三谋前三赛季用户参与度和留存率处于该品类行业最高之列",
+   "ok": true,
+   "reason": "引文为B.5连续完整句，前三赛季、user engagement level and retention rates、among the highest in this genre in the industry均逐字支持；三谋为同段问答产品。"
+  },
+  {
+   "text": "新品管线：《Jujutsu Kaisen, the international version》11月7日除日本中国外全球上线，标志ACG gains首次全球发行",
+   "ok": true,
+   "reason": "两条引文均为连续完整句，支持产品名、November 7th、globally except Japan and China及our very first global distribution of ACG gains；未把第三方下载榜作为要点。"
+  },
+  {
+   "text": "业绩会问答：Yang Liu问三谋表现及运营规划，管理层答已第三赛季、今年中国市场表现最好游戏之一；11月16日将上线第四赛季，加入新地图、角色和新剧情玩法",
+   "ok": false,
+   "reason": "引文1从被说话人标题打断的句子中段'game season three'开始，未覆盖完整句；'已第三赛季'的逐字依据不完整，尽管后文日期与内容另有支持。"
+  },
+  {
+   "text": "业绩会问答：Yang Liu问三谋运营及用户获取，管理层答长期运营目标至少五年、五到十年，明年下半年准备海外发行并增加用户、推向全球",
+   "ok": true,
+   "reason": "Yang Liu问句及Ray Chen/Juliette Yang回答正文在B.5可见；关键完整句逐字支持at least five years, five to ten years、second half of next year、increase the number of users和send it to other countries around the world，计划状态一致。"
+  },
+  {
+   "text": "分析：因从封测到第三赛季收集用户反馈，三谋已在第四赛季据反馈调整，后续赛季将继续优化",
+   "ok": true,
+   "reason": "两段引文均为连续完整句；The reason behind that和based on those user feedback支持因果强度，closed beta testing to latest Season 3、new season four及following seasons optimize/improve均逐字覆盖。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.5",
+   "fact": "Sunmo 明年首要目标是继续优化用户体验和用户参与度，并将聚焦这一款策略游戏",
+   "quote": "So when I say the longevity of this game, that is my next year goal is the top priority will be continue to optimize Sunmo's user experience and user engagement. And for this particular strategy game genre, we'll be very focused on this one single title."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：Yang Liu问三谋表现及运营规划，管理层答已第三赛季、今年中国市场表现最好游戏之一；11月16日将上线第四赛季，加入新地图、角色和新剧情玩法",
+   "reason": "不该进表：核心'已第三赛季'依赖从被标题打断的句子中段开始的截断引文，不满足连续摘录覆盖整句要求。"
+  }
+ ]
+}

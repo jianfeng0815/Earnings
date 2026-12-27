@@ -1,0 +1,9 @@
+UNIT ncsoft 2026Q1 files 2 blocks 13 chars 30918 batches 1
+READ ncsoft 2026Q1 (0, 29, 28)
+FACTS ncsoft 2026Q1 (0, 8, 8)
+ASSEMBLE ncsoft 2026Q1 candidates 28 items 0
+AUDIT ncsoft 2026Q1 (0, 0, 14)
+VERIFY ncsoft 2026Q1 pass False errors 1 stats {'blocks': 13, 'batches': 1, 'source_chars': 31075, 'input_tokens': 22612, 'output_tokens': 106215, 'calls': 4, 'candidates': 28, 'facts': 8, 'facts_merged': 8, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 14, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+  ERR 复核发现未进表的重点: 本季问答给出 AION 2 收入构成：约 25% membership、25% skins，剩余与 Quna 相关，其中 (B.2)
+
+=== STDERR ===

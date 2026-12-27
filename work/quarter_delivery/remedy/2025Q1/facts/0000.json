@@ -1,0 +1,744 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "13.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "1–3/2025",
+   "quote": "Revenue                              13.4         10.8         50.7"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "10.8",
+   "factor": 1,
+   "src": "A3",
+   "row": "Revenue",
+   "col": "1–3/2024",
+   "quote": "Revenue                              13.4         10.8         50.7"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "24.1%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2025",
+   "quote": "Growth in revenue, %              24.1%      56.2%      49.3%"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "prior",
+   "raw": "56.2%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Growth in revenue, %",
+   "col": "1–3/2024",
+   "quote": "Growth in revenue, %              24.1%      56.2%      49.3%"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "10,749",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Development fees",
+   "col": "1–3/2025",
+   "quote": "Development fees              10,749         10,184       17,028        9,436         8,961"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "8,961",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Development fees",
+   "col": "1–3/2024",
+   "quote": "Development fees              10,749         10,184       17,028        9,436         8,961"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "2,648",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Royalties",
+   "col": "1–3/2025",
+   "quote": "Royalties                       2,648          1,467         839         912         1,834"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "1,834",
+   "factor": 0.001,
+   "src": "A15",
+   "row": "Royalties",
+   "col": "1–3/2024",
+   "quote": "Royalties                       2,648          1,467         839         912         1,834"
+  },
+  {
+   "m": "other_op_income",
+   "period": "current",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Other operating income",
+   "col": "1–3/2025",
+   "quote": "Other operating income                           0              0                  2"
+  },
+  {
+   "m": "other_op_income",
+   "period": "prior",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "Other operating income",
+   "col": "1–3/2024",
+   "quote": "Other operating income                           0              0                  2"
+  },
+  {
+   "m": "materials_services",
+   "period": "current",
+   "raw": "-2,585",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Materials and services",
+   "col": "1–3/2025",
+   "quote": "Materials and services                           -2,585             -3,830              -16,557"
+  },
+  {
+   "m": "materials_services",
+   "period": "prior",
+   "raw": "-3,830",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Materials and services",
+   "col": "1–3/2024",
+   "quote": "Materials and services                           -2,585             -3,830              -16,557"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "current",
+   "raw": "-6,036",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Personnel expenses",
+   "col": "1–3/2025",
+   "quote": "Personnel expenses                             -6,036             -6,423              -24,672"
+  },
+  {
+   "m": "personnel_exp",
+   "period": "prior",
+   "raw": "-6,423",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Personnel expenses",
+   "col": "1–3/2024",
+   "quote": "Personnel expenses                             -6,036             -6,423              -24,672"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "-1,288",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Depreciation and impairment",
+   "col": "1–3/2025",
+   "quote": "Depreciation and impairment                     -1,288              -905               -6,791"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "-905",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Depreciation and impairment",
+   "col": "1–3/2024",
+   "quote": "Depreciation and impairment                     -1,288              -905               -6,791"
+  },
+  {
+   "m": "other_opex",
+   "period": "current",
+   "raw": "-2,195",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Other operating expenses",
+   "col": "1–3/2025",
+   "quote": "Other operating expenses                        -2,195             -1,719               -6,922"
+  },
+  {
+   "m": "other_opex",
+   "period": "prior",
+   "raw": "-1,719",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Other operating expenses",
+   "col": "1–3/2024",
+   "quote": "Other operating expenses                        -2,195             -1,719               -6,922"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "2.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "1–3/2025",
+   "quote": "EBITDA                                 2.6           -1.2           2.5"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "-1.2",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA",
+   "col": "1–3/2024",
+   "quote": "EBITDA                                 2.6           -1.2           2.5"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "19.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "1–3/2025",
+   "quote": "EBITDA, % of revenue             19.3%      -10.9%       5.0%"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "-10.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "EBITDA, % of revenue",
+   "col": "1–3/2024",
+   "quote": "EBITDA, % of revenue             19.3%      -10.9%       5.0%"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "1.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "1–3/2025",
+   "quote": "Operating profit (EBIT)                    1.3           -2.1           -4.3"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-2.1",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit (EBIT)",
+   "col": "1–3/2024",
+   "quote": "Operating profit (EBIT)                    1.3           -2.1           -4.3"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "current",
+   "raw": "9.7%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2025",
+   "quote": "Operating profit, % of revenue         9.7%      -19.3%       -8.4%"
+  },
+  {
+   "m": "ebit_margin",
+   "period": "prior",
+   "raw": "-19.3%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Operating profit, % of revenue",
+   "col": "1–3/2024",
+   "quote": "Operating profit, % of revenue         9.7%      -19.3%       -8.4%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "1,099",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "1–3/2025",
+   "quote": "INCOME TAXES                               1,099             -1,965               -3,820"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "-1,965",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "PROFIT (LOSS) BEFORE INCOME TAXES",
+   "col": "1–3/2024",
+   "quote": "INCOME TAXES                               1,099             -1,965               -3,820"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "-509",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Income tax",
+   "col": "1–3/2025",
+   "quote": "Income tax                                      -509                -27               224"
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "-27",
+   "factor": -0.001,
+   "src": "A12",
+   "row": "Income tax",
+   "col": "1–3/2024",
+   "quote": "Income tax                                      -509                -27               224"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "0.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2025",
+   "quote": "Result for review period                   0.6           -2.0           -3.6"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "-2.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Result for review period",
+   "col": "1–3/2024",
+   "quote": "Result for review period                   0.6           -2.0           -3.6"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "-6.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "1–3/2025",
+   "quote": "Cash flow from operations                 -6.6           3.3         11.0"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "3.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash flow from operations",
+   "col": "1–3/2024",
+   "quote": "Cash flow from operations                 -6.6           3.3         11.0"
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "-3,396",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Cash flow from investments",
+   "col": "1–3/2025",
+   "quote": "Cash flow from investments                        -3,396             -6,263              -22,939"
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-6,263",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Cash flow from investments",
+   "col": "1–3/2024",
+   "quote": "Cash flow from investments                        -3,396             -6,263              -22,939"
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-272",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Cash flow from financing",
+   "col": "1–3/2025",
+   "quote": "Cash flow from financing                           -272              -104              12,868"
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-104",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Cash flow from financing",
+   "col": "1–3/2024",
+   "quote": "Cash flow from financing                           -272              -104              12,868"
+  },
+  {
+   "m": "net_cash_flow",
+   "period": "current",
+   "raw": "-10,292",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Change in liquid assets",
+   "col": "1–3/2025",
+   "quote": "Change in liquid assets                          -10,292             -3,074               930"
+  },
+  {
+   "m": "net_cash_flow",
+   "period": "prior",
+   "raw": "-3,074",
+   "factor": 0.001,
+   "src": "A14",
+   "row": "Change in liquid assets",
+   "col": "1–3/2024",
+   "quote": "Change in liquid assets                          -10,292             -3,074               930"
+  },
+  {
+   "m": "capex",
+   "period": "current",
+   "raw": "3.8",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2025",
+   "quote": "Capital expenditures                      3.8         19.6*         26.6*"
+  },
+  {
+   "m": "capex",
+   "period": "prior",
+   "raw": "19.6",
+   "factor": 1,
+   "src": "A3",
+   "row": "Capital expenditures",
+   "col": "1–3/2024",
+   "quote": "Capital expenditures                      3.8         19.6*         26.6*"
+  },
+  {
+   "m": "capdev_payments",
+   "period": "current",
+   "raw": "3,049",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Additions",
+   "col": "Capitalized development costs, 2025",
+   "quote": "Additions                           3,049     1,996     391     16,947     3,440     18,943"
+  },
+  {
+   "m": "capdev_payments",
+   "period": "prior",
+   "raw": "1,996",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Additions",
+   "col": "Capitalized development costs, 2024",
+   "quote": "Additions                           3,049     1,996     391     16,947     3,440     18,943"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "97.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2025",
+   "quote": "Balance sheet total                     97.4         90.4         99.3"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "90.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Balance sheet total",
+   "col": "1–3/2024",
+   "quote": "Balance sheet total                     97.4         90.4         99.3"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "10,704",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Cash and cash equivalents",
+   "col": "March 31, 2025",
+   "quote": "Cash and cash equivalents                      10,704            16,992               20,996"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "16,992",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Cash and cash equivalents",
+   "col": "March 31, 2024",
+   "quote": "Cash and cash equivalents                      10,704            16,992               20,996"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "current",
+   "raw": "28.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "1–3/2025",
+   "quote": "Cash and liquid investments            28.0         24.4         41.1"
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "24.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "Cash and liquid investments",
+   "col": "1–3/2024",
+   "quote": "Cash and liquid investments            28.0         24.4         41.1"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "12.3",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2025",
+   "quote": "Net cash                              12.3         21.0         25.3"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "21.0",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net cash",
+   "col": "1–3/2024",
+   "quote": "Net cash                              12.3         21.0         25.3"
+  },
+  {
+   "m": "receivables",
+   "period": "current",
+   "raw": "15,492",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Trade and other receivables",
+   "col": "March 31, 2025",
+   "quote": "Trade and other receivables                     15,492            12,352                 6,237"
+  },
+  {
+   "m": "receivables",
+   "period": "prior",
+   "raw": "12,352",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Trade and other receivables",
+   "col": "March 31, 2024",
+   "quote": "Trade and other receivables                     15,492            12,352                 6,237"
+  },
+  {
+   "m": "payables",
+   "period": "current",
+   "raw": "11,467",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Trade and other payables",
+   "col": "March 31, 2025",
+   "quote": "Trade and other payables                       11,467            20,205               14,844"
+  },
+  {
+   "m": "payables",
+   "period": "prior",
+   "raw": "20,205",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Trade and other payables",
+   "col": "March 31, 2024",
+   "quote": "Trade and other payables                       11,467            20,205               14,844"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "13,402",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Convertible bonds",
+   "col": "March 31, 2025",
+   "quote": "Convertible bonds                              13,402               0                13,331"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "prior",
+   "raw": "0",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "Convertible bonds",
+   "col": "March 31, 2024",
+   "quote": "Convertible bonds                              13,402               0                13,331"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "27.6",
+   "factor": 1,
+   "src": "A8",
+   "row": "The company’s liabilities",
+   "col": "March 31, 2025",
+   "quote": "The company’s liabilities on March 31, 2025, amounted to EUR 27.6 (23.8) million. The"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "(23.8)",
+   "factor": -1,
+   "src": "A8",
+   "row": "The company’s liabilities",
+   "col": "parentheses (comparison period)",
+   "quote": "The company’s liabilities on March 31, 2025, amounted to EUR 27.6 (23.8) million. The"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "69.8",
+   "factor": 1,
+   "src": "A8",
+   "row": "equity",
+   "col": "March 31, 2025",
+   "quote": "sheet total on March 31, 2025, was EUR 97.4 (90.4) million and equity EUR 69.8 (66.6)"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "(66.6)",
+   "factor": -1,
+   "src": "A8",
+   "row": "equity",
+   "col": "parentheses (comparison period)",
+   "quote": "sheet total on March 31, 2025, was EUR 97.4 (90.4) million and equity EUR 69.8 (66.6)"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "73.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2025",
+   "quote": "Equity ratio, %                    73.9%      74.9%      70.9%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "74.9%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Equity ratio, %",
+   "col": "1–3/2024",
+   "quote": "Equity ratio, %                    73.9%      74.9%      70.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "current",
+   "raw": "-17.6%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2025",
+   "quote": "Net gearing, %                    -17.6%      -31.5%      -36.9%"
+  },
+  {
+   "m": "net_gearing",
+   "period": "prior",
+   "raw": "-31.5%",
+   "factor": 1,
+   "src": "A3",
+   "row": "Net gearing, %",
+   "col": "1–3/2024",
+   "quote": "Net gearing, %                    -17.6%      -31.5%      -36.9%"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "current",
+   "raw": "29,305",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Carrying amount on March 31",
+   "col": "Capitalized development costs, 2025",
+   "quote": "Carrying amount on March 31      29,305    21,128    13,377    16,947    42,682    38,075"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "prior",
+   "raw": "21,128",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Carrying amount on March 31",
+   "col": "Capitalized development costs, 2024",
+   "quote": "Carrying amount on March 31      29,305    21,128    13,377    16,947    42,682    38,075"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "373",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2025",
+   "quote": "Headcount at the end of period         373         360         367"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "360",
+   "factor": 1,
+   "src": "A3",
+   "row": "Headcount at the end of period",
+   "col": "1–3/2024",
+   "quote": "Headcount at the end of period         373         360         367"
+  },
+  {
+   "m": "fte_avg",
+   "period": "current",
+   "raw": "363",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "1–3/2025",
+   "quote": "363         345         351"
+  },
+  {
+   "m": "fte_avg",
+   "period": "prior",
+   "raw": "345",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of personnel during review period (FTE)",
+   "col": "1–3/2024",
+   "quote": "363         345         351"
+  },
+  {
+   "m": "shares_end",
+   "period": "current",
+   "raw": "13,585,151",
+   "factor": 1e-06,
+   "src": "A8",
+   "row": "Number of shares at the end of period",
+   "col": "March 31, 2025",
+   "quote": "Number of shares at the end of period            13,585,151      13,516,401      13,574,151"
+  },
+  {
+   "m": "shares_end",
+   "period": "prior",
+   "raw": "13,516,401",
+   "factor": 1e-06,
+   "src": "A8",
+   "row": "Number of shares at the end of period",
+   "col": "March 31, 2024",
+   "quote": "Number of shares at the end of period            13,585,151      13,516,401      13,574,151"
+  }
+ ]
+}

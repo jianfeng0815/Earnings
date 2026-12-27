@@ -1,0 +1,22 @@
+UNIT dena 2023Q1 files 2 blocks 36 chars 149762 batches 5
+READ dena 2023Q1 (1, 0, 0)
+READ dena 2023Q1 (2, 0, 0)
+READ dena 2023Q1 (0, 0, 0)
+READ dena 2023Q1 (3, 0, 0)
+READ dena 2023Q1 (4, 8, 8)
+FACTS dena 2023Q1 (1, 0, 0)
+FACTS dena 2023Q1 (0, 7, 7)
+FACTS dena 2023Q1 (2, 8, 8)
+FACTS dena 2023Q1 (3, 4, 4)
+ASSEMBLE dena 2023Q1 candidates 8 items 3
+AUDIT dena 2023Q1 (2, 0, 0)
+AUDIT dena 2023Q1 (1, 0, 0)
+AUDIT dena 2023Q1 (0, 0, 0)
+AUDIT dena 2023Q1 (3, 0, 0)
+AUDIT dena 2023Q1 (4, 3, 0)
+VERIFY dena 2023Q1 pass False errors 3 stats {'blocks': 36, 'batches': 5, 'source_chars': 150263, 'input_tokens': 102252, 'output_tokens': 109957, 'calls': 15, 'candidates': 8, 'facts': 8, 'facts_merged': 8, 'items': 3, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+  ERR 覆盖: 第 4 批缺 facts 答案
+  ERR 覆盖: 第 4 批数字答案未做引文核对
+  ERR 要点#3: no game-business anchor
+
+=== STDERR ===

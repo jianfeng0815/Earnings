@@ -1,0 +1,57 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Ninjala达800万次下载，下载版2020年6月25日上线；LET IT DIE达1100万次下载",
+      "ok": false,
+      "reason": "『LET IT DIE』与11 million DLs被拆成不连续引文，Release date片段也未连续覆盖产品归属/整句；basis不完整。"
+    },
+    {
+      "text": "新品管线：《PUZZLE & DRAGONS 0》计划5月下旬登iOS / Android，在150个或更多国家发行并支持11种语言",
+      "ok": false,
+      "reason": "basis只覆盖标题、平台和Late May，未连续摘录150 countries or more / support for 11 languages的整句，范围和语言数缺引文覆盖。"
+    },
+    {
+      "text": "新品管线：《Ragnarok M : Classic》2月14日在东南亚上线；《Project Abyss (tentative name)》获中国发行许可",
+      "ok": true,
+      "reason": "B13连续字段分别逐字给出产品名、2月14日东南亚上线、Project Abyss中国发行许可，发生状态一致。"
+    },
+    {
+      "text": "战略指引：《Ragnarok Online》计划5月28日在拉丁美洲上线，将由Gravity子公司自发行，并有拉丁美洲定制BGM/内容和多语言支持",
+      "ok": false,
+      "reason": "To be self-published by a subsidiary of为截断句，Gravity.../customized.../multilingual support与版面另一栏交错，basis不构成覆盖整句的连续摘录。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B11",
+      "fact": "《DEATHVERSE: LET IT DIE》相关的《LET IT DIE》系列标题目前处于开发中，以便更多用户游玩",
+      "quote": "“LET IT DIE” series  Under Development\n\n              After the service of\n “DEATHVERSE: LET IT DIE” was suspended,\n  the game is currently under development\n      so that more users can enjoy it !"
+    },
+    {
+      "code": "B13",
+      "fact": "《Ragnarok V : Returns》3月27日在泰国、菲律宾和印度尼西亚上线",
+      "quote": "Ragnarok V : Returns\n                                                                    Launched in Thailand,\n                                                                                  Philippines and Indonesia\n                                                                 on March 27"
+    },
+    {
+      "code": "B13",
+      "fact": "《Ragnarok Idle Adventure Plus》2月20日启动全球发行，排除日本、韩国、台湾、香港、澳门和中国",
+      "quote": "                                       Ragnarok Idle Adventure Plus   Project Abyss (tentative name)\n                                                     Global distribution started on February 20 (excluding   Got a distribution license in China\n                                                              Japan, Korea, Taiwan, Hong Kong, Macau, and China)"
+    },
+    {
+      "code": "B14",
+      "fact": "《Ragnarok : Back to Glory》4月17日在东南亚上线",
+      "quote": "   Ragnarok : Back to Glory               Ragnarok Online\n   Launched in Southeast Asia on April 17   To be launched in Latin America on May 28"
+    },
+    {
+      "code": "B14",
+      "fact": "《Ragnarok Online》引入 Global Integrated Exchange，韩国、东南亚、台湾、香港和澳门用户现可互相自由交易",
+      "quote": "With the introduction of the “Global Integrated\n     Exchange,” users in Korea, Southeast Asia, Taiwan,\n       Hong Kong and Macau can now trade freely\n                     with one another"
+    },
+    {
+      "code": "B18",
+      "fact": "《Ragnarok X》日本 PC 服务于1月23日开启，页内同时称用户活跃因更新和举办活动保持稳健",
+      "quote": "Ragnarok X\n User activity continued to be firm by implementing updates         Service for\n                                                             PC stared on and holding events                                                                      January 23 !"
+    }
+  ],
+  "junk": []
+}

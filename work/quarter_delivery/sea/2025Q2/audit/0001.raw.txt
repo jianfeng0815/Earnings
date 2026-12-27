@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Free Fire维持超过1亿平均日活跃用户的全球用户基础",
+      "ok": true,
+      "reason": "B.2 连续整句支持 Free Fire、more than 100 million average daily active users、global user base 与持续状态。"
+    },
+    {
+      "text": "产品数据：Q2多款重点游戏两位数增长，含Free Fire、Arena of Valor、EA Sports FC Online、Call of Duty Mobile",
+      "ok": true,
+      "reason": "B.2 连续整句逐字列明 second quarter、double-digit growth 及四个具名产品，发生状态一致。"
+    },
+    {
+      "text": "产品数据：7月周年庆推出Netflix's Squid Game、Naruto Shippuden Chapter 2两项IP联动",
+      "ok": true,
+      "reason": "B.2 连续两句支持 July、two IP collaborations 及两个具名 IP，周年庆延续为已发生状态。"
+    },
+    {
+      "text": "分析：Free Fire用户动能、Q2新地图与7月IP联动支撑Garena修订指引信心",
+      "ok": false,
+      "reason": "该要点所列 A1.1/B.4 非本批可见连续引文，且未给出 Q2 新地图对应引文；Garena 指引、main driver、confidence 的答者与因果强度无法逐字核验，属未经支持的指引分析。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.2",
+      "fact": "Free Fire 在 Q2 八周年庆期间高规格上线新地图 Solora；该地图 5月16日在 Free Fire World Series 上线后已成为表现最佳的新地图。",
+      "quote": "A great example is the high-profile launch of our new map, Solora in celebration of Free Fire's eighth anniversary during the second quarter. Solora blends enjoyable nostalgia with exciting innovation. Our veteran gamers were thrilled by the return of an iconic train from Free Fire's earliest maps that used to be a central part of their game experience. And gamers both old and new were very excited by the new Full Map Slide Reel feature, allowing them to more rapidly across entire terrain, completely changing their gameplay strategy and pushing them to come up with new techniques to win. Since its launch on May 16 at the Free Fire World Series, response from players has been exceptional. It has already become our best performing new map."
+    },
+    {
+      "code": "B.2",
+      "fact": "Free Fire 在 Q2 八周年庆的 Solora 新地图中带回早期地图标志性火车，并加入 Full Map Slide Reel feature，允许玩家更快速穿越整张地形、改变玩法策略。",
+      "quote": "A great example is the high-profile launch of our new map, Solora in celebration of Free Fire's eighth anniversary during the second quarter. Solora blends enjoyable nostalgia with exciting innovation. Our veteran gamers were thrilled by the return of an iconic train from Free Fire's earliest maps that used to be a central part of their game experience. And gamers both old and new were very excited by the new Full Map Slide Reel feature, allowing them to more rapidly across entire terrain, completely changing their gameplay strategy and pushing them to come up with new techniques to win."
+    }
+  ],
+  "junk": [
+    {
+      "text": "分析：Free Fire用户动能、Q2新地图与7月IP联动支撑Garena修订指引信心",
+      "reason": "分析类且依赖 Garena 全年指引/问答信心的因果归因；A1.1、B.4 及 Q2 新地图未被该要点所列的本批连续引文完整覆盖，答者与因果强度不支持，纯指引/分析不该进表。"
+    }
+  ]
+}

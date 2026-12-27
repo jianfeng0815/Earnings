@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "业绩会问答：问MapleStory: Idle RPG玩家去留：多数为新获取，与main MapleStory title重叠仅个位数百分比。",
+   "ok": true,
+   "reason": "D.1 引文为连续完整句，逐字支持 majority of Idle RPG users are newly acquired players 与 overlap ... single-digit percentage；属于 Junghun Lee 回答正文，无超出数字或因果。"
+  },
+  {
+   "text": "业绩会问答：问Dungeon&Fighter Mobile中国Q1季节性：上次level‑cap后变现降，更关乎内容节奏/质量。",
+   "ok": false,
+   "reason": "D.2 引文从 since 截起，遗漏 However 且未覆盖完整首句；产品名/中国/Q1/答者不在该引文中，并把 We believe 弱判断写成较确定结论。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "MapleStory: Idle RPG 事故后提供全额退款或补偿选项；收入趋稳、DAU 较事故前大体一致。",
+   "quote": "First of all, I would like to extend my sincere apologies to our shareholders and to the players of MapleStory: Idle RPG for the concern caused by this incident. Building and maintaining the trust of our players is a fundamental principle of how we operate, and this principle guided our decision to provide full refunds or compensation options to players. Following the incident, player engagement has remained resilient as revenue has stabilized, and daily active users remain largely consistent compared to pre-incident levels."
+  },
+  {
+   "code": "D.1",
+   "fact": "ARC Raiders 不到两个月售出 1000 万份以上；1 月即上线两个月后峰值同时在线 96 万，周活跃约 600 万。",
+   "quote": "ARC Raiders is a completely new IP with no pre‑existing brand awareness, yet it managed to sell more than ten million units in less than two months, which we believe is truly remarkable. Recent indicators remain very strong. In January – two months after launch – the title reached a peak concurrent user count of 960,000 players. Retention remains robust as weekly active users have been around six million, demonstrating that millions of players around the world have incorporated ARC Raiders into their regular gaming routine."
+  },
+  {
+   "code": "D.1",
+   "fact": "ARC Raiders 正通过 Tencent 合作开发面向中国玩家的 hyperlocalized version。",
+   "quote": "From a broader perspective, ARC Raiders as an IP is still in its early stages. We are exploring multiple possibilities to expand its reach. At this moment, the development of a hyperlocalized version for Chinese players, through our partnership with Tencent, is one example of this effort."
+  },
+  {
+   "code": "D.2",
+   "fact": "Dungeon&Fighter Mobile 的共同开发流程预计 2026 年全面运转，并优先应用到 mobile version，以产出内容、维持参与和获取新用户。",
+   "quote": "As previously stated, we are taking a long‑term approach to strengthen the fundamentals of Dungeon&Fighter Mobile. We expect the co‑development process become fully operational in 2026, enabling us to produce more compelling content, sustain engagement, and support new user acquisition. Regarding prioritization, we are focusing on applying to the mobile version first."
+  },
+  {
+   "code": "D.2",
+   "fact": "Dungeon&Fighter PC 版本已同比稳定反弹且维持良好更新节奏和质量；Dungeon&Fighter Mobile 2026 年恢复为最高优先级之一，将投入更多资源到 mobile content development。",
+   "quote": "The PC version has already demonstrated a stable rebound on a year‑over‑year basis and is currently maintaining good update velocity and quality. In contrast, achieving a recovery for Dungeon&Fighter Mobile remains one of Nexon’s highest priorities for 2026, and we plan to allocate more resources to mobile content development."
+  },
+  {
+   "code": "D.2",
+   "fact": "ARC Raiders 上线约四个月，Embark Studios 计划按月内容更新以维持玩家活跃。",
+   "quote": "Approximately four months have passed since the launch of ARC Raiders, and the title continues to trend very well. Embark Studios is planning monthly content updates, which help keep players energized and engaged."
+  },
+  {
+   "code": "D.2",
+   "fact": "ARC Raiders 当前用户以 Western regions 为主；年度内容路线图已公布且更新密集；主机端用户份额持续提升。",
+   "quote": "For ARC Raiders, the current user base is mostly in the Western regions. The development team has already announced the annual content roadmap, which features a dense schedule of updates designed to deepen engagement among existing players. Recent data also shows that the share of users playing on consoles is steadily increasing, which is an encouraging trend."
+  },
+  {
+   "code": "D.2",
+   "fact": "MapleStory franchise Q1 预计收入同比增长约 30%，PC 版本 Korea 与 global 全年维持稳健 momentum。",
+   "quote": "First, for the MapleStory franchise, we expect around 30% year‑over‑year revenue growth in Q1. Regarding the PC version, we anticipate both Korea and global will maintain solid momentum throughout the year."
+  },
+  {
+   "code": "D.2",
+   "fact": "Dungeon&Fighter PC version Q1 预计继续同比增长；2026 年目标恢复 Dungeon&Fighter Mobile 年度增长并希望年内见成果。",
+   "quote": "For Dungeon&Fighter PC version, we expect continued year‑over‑year growth in Q1, supported by sustained momentum from 2025. A key priority for us in 2026 is to restore annual growth in Dungeon&Fighter Mobile, and we hope to see tangible results from these efforts within the year."
+  },
+  {
+   "code": "D.2",
+   "fact": "FC franchise 预计 6 月开始的 World Cup season 成为增长催化剂。",
+   "quote": "For the FC franchise, we expect the World Cup season beginning in June to generate additional excitement and serve as a catalyst for growth."
+  },
+  {
+   "code": "D.2",
+   "fact": "MABINOGI MOBILE 在韩国持续表现强劲，且已排定扩展至日本。",
+   "quote": "The fourth point is MABINOGI MOBILE, which continues to show strong performance in Korea, and its expansion into Japan is scheduled."
+  },
+  {
+   "code": "D.2",
+   "fact": "ARC Raiders 预计 2026 全年维持强劲 momentum，由月度内容更新和 large-scale live events 支撑。",
+   "quote": "Finally, ARC Raiders is expected to maintain its strong momentum throughout 2026, supported by monthly content updates and large‑scale live events."
+  }
+ ],
+ "junk": [
+  {
+   "text": "业绩会问答：问Dungeon&Fighter Mobile中国Q1季节性：上次level‑cap后变现降，更关乎内容节奏/质量。",
+   "reason": "按现有 basis 引文不合格：截断完整句、未覆盖产品名/中国/Q1/答者且因果强度被改写，不应以该要点入表。"
+  }
+ ]
+}

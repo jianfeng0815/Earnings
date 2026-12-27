@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Aion 2于11月19日上线，将默认自有支付，用户仍可用Google/Apple支付。",
+   "ok": true,
+   "reason": "引文相邻连续并覆盖两句完整原文；November 19th、proprietary system as a default 与 Google/Apple 可选支付均逐字支持，计划状态一致。"
+  },
+  {
+   "text": "业绩会问答：问移动游戏平台费；答小游戏自有支付测试完成，Lineage M、Lineage 2M明天将迁移，Lineage W 11月底将应用。",
+   "ok": false,
+   "reason": "basis 跳过 But for 和 Analyst – NH，第三、五条与前后不连续；the big titles... 与 Starting from tomorrow. 未覆盖完整句及说话人衔接，不满足连续摘录和整句覆盖要求。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B.2",
+   "fact": "业绩会问答称 Aion 2 已决定采用 less aggressive and more user-friendly 的 monetization scheme；管理层认为 sales 是 user base acquired 与 paying ratio 的组合，并相信 lighter business model 能获得更大 user base。",
+   "quote": "Analyst – NH And for monetization scheme regarding Aion 2, we have decided to apply monetization scheme that is less aggressive and more user-friendly. And I believe that for sales, when it comes to sales, I think it's a combination of the user base acquired plus paying ratio. And we believe that for the lighter business model, we will be able to secure more user base."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答称 Aion 2 的 FGT 显示可吸引 younger audiences；短时游玩偏好已纳入开发，Ion2 提供大量 PBE experience，且发布后 within a week 可见结果。",
+   "quote": "Analyst – NH And for the Aion 2 target audiences, and what we have discovered through our FGT is that we are able to appeal this game to our younger audiences. And I think you will be able to see whether this is true when we actually release our game. And as you mentioned, we are fully aware that our younger audiences prefer short play time, and this has been considered in our development. So unlike lineage games that focused on PvP experience, Ion2 is also providing a vast amount of PBE experience, which means that if players want to play a PBE game instead of putting a lot of time to increase their sets, they can do so. So I think without explanation, I believe that you will be able to see this result within a week once we release our title."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答说明 Aion mobile 将由 Shang-Chi Games 共同开发、把 PC Aion IP 移植到移动平台；中国发行由 Shang-Chi Games 担任且公司收 royalty；若决定全球发行则由公司发行并向 Shang-Chi Games 支付 royalty。",
+   "quote": "Analyst – NH Regarding your question about the Aion mobile that will be co-developed by Shang-Chi Games, we hope you understand that this is a mobile game that is porting the PC Aion IP into a mobile platform. And for a China release, Shang-Chi Games will be our publisher and we will get royalty from them. And if we decide to do the global release for Aion mobile, then we will be the publisher. In that case... We'll have to pay royalty to Shang-Chi Games."
+  },
+  {
+   "code": "B.2",
+   "fact": "业绩会问答称 Aion 2 继承并扩展 Aion IP，open world map 为 36 times larger，并有 new dungeons 和 new boss mechanics；管理层认为 Aion Mobile 与 Aion 2 是完全不同作品。",
+   "quote": "Analyst – NH And for Aion 2, as I've mentioned before, Aion 2 is a title that inherits and builds upon the Aion IP, but at the same time, it has 36 times larger open world map with new dungeons and new boss mechanics. And so I believe that Aion Mobile and Aion 2 are completely different titles."
+  }
+ ],
+ "junk": []
+}

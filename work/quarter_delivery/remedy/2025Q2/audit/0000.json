@@ -1,0 +1,61 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：FBC: Firebreak 6月17日上线，前10天超100万玩家，多数来自PlayStation和Xbox服务",
+   "ok": false,
+   "reason": "A4 只逐字支持6月17日、首10天超100万玩家及多数为 Xbox Series X|S / PlayStation 5 用户；C.1 非本批块，不能核验为连续摘录，且“来自服务”与 A4 主机用户范围不一致。"
+  },
+  {
+   "text": "产品数据：FBC: Firebreak首发阶段消费销售不佳，迄今商业表现很大程度上由Xbox和PlayStation订阅服务协议驱动",
+   "ok": true,
+   "reason": "A4 引文为连续两句完整摘录，逐字支持 launch-phase consumer sales、Thus far、largely driven by 与 Xbox/PlayStation subscription service agreements，因果强度一致。"
+  },
+  {
+   "text": "产品数据：Control第二季度累计销量突破500万份；Alan Wake 2 2024年底销量超200万份，Q2销售稳定",
+   "ok": false,
+   "reason": "A5 只支持 Control 第二季度累计销量超500万；B19 非本批块，A4/A5 不支持 Alan Wake 2 2024年底超200万份，B19 引文也不能核验覆盖整句。"
+  },
+  {
+   "text": "新品管线：FBC: Firebreak已推出补丁；9月下旬较大Major Update为下一关键步骤",
+   "ok": true,
+   "reason": "A4 连续摘录覆盖两句完整原文，already rolled out patches 与 late September will be the next key step 逐字支持已发生补丁和将发生更新。"
+  },
+  {
+   "text": "新品管线：Control 2按计划推进下一里程碑，聚焦玩法、环境和任务；Max Payne 1 & 2 remake仍全面制作",
+   "ok": true,
+   "reason": "A4 两段引文均为连续完整句，支持 Control 2 on track/focus 与 Max Payne 1 & 2 remake remains in full production，状态一致。"
+  },
+  {
+   "text": "分析：FBC: Firebreak的Steam首发不及预期，因初期引导和任务结构导致高早期流失及负面评价涌入",
+   "ok": true,
+   "reason": "A4 连续两句完整摘录支持 Steam 为 PC 计划主要消费销售渠道、launch underperformed、resulted in 的原因及负面评价涌入；产品名由同块 FBC: Firebreak 上下文支持。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "FBC: Firebreak 于 2025 年 6 月全球上线，为三人合作 FPS 和 Remedy 首款自发行游戏。",
+   "quote": "In June 2025, Remedy launched FBC: Firebreak worldwide, a three-player co-op FPS and the company's first self-published game."
+  },
+  {
+   "code": "A4",
+   "fact": "FBC: Firebreak 上线首10天玩家构成：多数玩家为 Xbox Series X|S 和 PlayStation 5 用户。",
+   "quote": "Remedy’s first multiplayer game FBC: Firebreak launched on the 17th of June. The launch succeeded technically, reaching over 1 million players in its first 10 days. Majority of the players were Xbox Series X|S and PlayStation 5 users."
+  },
+  {
+   "code": "A4",
+   "fact": "FBC: Firebreak 中游玩超过 1 小时的玩家评价多为正面，显示核心体验具娱乐性。",
+   "quote": "FBC: Firebreak was designed as a game that evolves over time. Despite the rocky launch, we believe we have a solid game to build on. Players who spent over an hour with the game reviewed the game mostly positive – showing us that the core experience of the game is entertaining."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：FBC: Firebreak 6月17日上线，前10天超100万玩家，多数来自PlayStation和Xbox服务",
+   "reason": "不应按“来自PlayStation和Xbox服务”进表：本批 A4 说多数为 Xbox Series X|S 和 PlayStation 5 用户，C.1 非本批原文块且与本批范围不一致。"
+  },
+  {
+   "text": "产品数据：Control第二季度累计销量突破500万份；Alan Wake 2 2024年底销量超200万份，Q2销售稳定",
+   "reason": "不应按该整句进表：2024年底超200万份及 B19 引文在本批看不到，A4/A5 只支持稳定销售/版税，不支持混入的往期数字与日期。"
+  }
+ ]
+}

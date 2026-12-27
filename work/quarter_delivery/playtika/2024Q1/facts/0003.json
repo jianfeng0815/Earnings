@@ -1,0 +1,384 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "651.2",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Revenues",
+   "col": "2024",
+   "quote": "Revenues | 651.2 | 656.2"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "656.2",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Revenues",
+   "col": "2023",
+   "quote": "Revenues | 651.2 | 656.2"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "current",
+   "raw": "177.0",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Cost of revenue",
+   "col": "2024",
+   "quote": "Cost of revenue | 177.0 | 185.7"
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "prior",
+   "raw": "185.7",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Cost of revenue",
+   "col": "2023",
+   "quote": "Cost of revenue | 177.0 | 185.7"
+  },
+  {
+   "m": "rnd",
+   "period": "current",
+   "raw": "106.9",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Research and development",
+   "col": "2024",
+   "quote": "Research and development | 106.9 | 102.4"
+  },
+  {
+   "m": "rnd",
+   "period": "prior",
+   "raw": "102.4",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Research and development",
+   "col": "2023",
+   "quote": "Research and development | 106.9 | 102.4"
+  },
+  {
+   "m": "snm",
+   "period": "current",
+   "raw": "190.4",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Sales and marketing",
+   "col": "2024",
+   "quote": "Sales and marketing | 190.4 | 143.7"
+  },
+  {
+   "m": "snm",
+   "period": "prior",
+   "raw": "143.7",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Sales and marketing",
+   "col": "2023",
+   "quote": "Sales and marketing | 190.4 | 143.7"
+  },
+  {
+   "m": "gna",
+   "period": "current",
+   "raw": "71.8",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "General and administrative",
+   "col": "2024",
+   "quote": "General and administrative | 71.8 | 72.0"
+  },
+  {
+   "m": "gna",
+   "period": "prior",
+   "raw": "72.0",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "General and administrative",
+   "col": "2023",
+   "quote": "General and administrative | 71.8 | 72.0"
+  },
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "7.0",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Impairment charges",
+   "col": "2024",
+   "quote": "Impairment charges | 7.0 | —"
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "553.1",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Total costs and expenses",
+   "col": "2024",
+   "quote": "Total costs and expenses | 553.1 | 503.8"
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "503.8",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Total costs and expenses",
+   "col": "2023",
+   "quote": "Total costs and expenses | 553.1 | 503.8"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "98.1",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Operating income",
+   "col": "2024",
+   "quote": "Operating income | 98.1 | 152.4"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "152.4",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Operating income",
+   "col": "2023",
+   "quote": "Operating income | 98.1 | 152.4"
+  },
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "23.2",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Interest expense and other, net",
+   "col": "2024",
+   "quote": "Interest expense and other, net | 23.2 | 28.6"
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "28.6",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Interest expense and other, net",
+   "col": "2023",
+   "quote": "Interest expense and other, net | 23.2 | 28.6"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "21.9",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Provision for income taxes",
+   "col": "2024",
+   "quote": "Provision for income taxes | 21.9 | 39.7"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "39.7",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Provision for income taxes",
+   "col": "2023",
+   "quote": "Provision for income taxes | 21.9 | 39.7"
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "53.0",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Net income",
+   "col": "2024",
+   "quote": "Net income | 53.0 | 84.1"
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "84.1",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Net income",
+   "col": "2023",
+   "quote": "Net income | 53.0 | 84.1"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "185.6",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Credit Adjusted EBITDA",
+   "col": "2024",
+   "quote": "Credit Adjusted EBITDA | 185.6 | 222.7"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "222.7",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Credit Adjusted EBITDA",
+   "col": "2023",
+   "quote": "Credit Adjusted EBITDA | 185.6 | 222.7"
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "current",
+   "raw": "28.5",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Credit Adjusted EBITDA margin",
+   "col": "2024",
+   "quote": "Credit Adjusted EBITDA margin | 28.5 | 33.9"
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "prior",
+   "raw": "33.9",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "Credit Adjusted EBITDA margin",
+   "col": "2023",
+   "quote": "Credit Adjusted EBITDA margin | 28.5 | 33.9"
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.8",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average DAUs",
+   "col": "2024",
+   "quote": "Average DAUs | 8.8 | 9.1"
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "9.1",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average DAUs",
+   "col": "2023",
+   "quote": "Average DAUs | 8.8 | 9.1"
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "309",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average DPUs (in thousands)",
+   "col": "2024",
+   "quote": "Average DPUs (in thousands) | 309 | 326"
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "326",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average DPUs (in thousands)",
+   "col": "2023",
+   "quote": "Average DPUs (in thousands) | 309 | 326"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "3.5",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average Daily Payer Conversion",
+   "col": "2024",
+   "quote": "Average Daily Payer Conversion | 3.5 | 3.6"
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "3.6",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average Daily Payer Conversion",
+   "col": "2023",
+   "quote": "Average Daily Payer Conversion | 3.5 | 3.6"
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "0.81",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "ARPDAU",
+   "col": "2024",
+   "quote": "ARPDAU | 0.81 | 0.80"
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.80",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "ARPDAU",
+   "col": "2023",
+   "quote": "ARPDAU | 0.81 | 0.80"
+  },
+  {
+   "m": "mau",
+   "period": "current",
+   "raw": "32.8",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average MAUs",
+   "col": "2024",
+   "quote": "Average MAUs | 32.8 | 30.2"
+  },
+  {
+   "m": "mau",
+   "period": "prior",
+   "raw": "30.2",
+   "factor": 1,
+   "src": "A10.2",
+   "row": "Average MAUs",
+   "col": "2023",
+   "quote": "Average MAUs | 32.8 | 30.2"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,015.5",
+   "factor": 1,
+   "src": "A10.3",
+   "row": "cash and cash equivalents",
+   "col": "March 31, 2024",
+   "quote": "Our cash and cash equivalents totaled $1,015.5 million and $1,029.7 million at March 31, 2024 and December 31, 2023, respectively."
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "370.8",
+   "factor": 1,
+   "src": "A9.2",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "2024",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 370.8 | 365.1"
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "365.1",
+   "factor": 1,
+   "src": "A9.2",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "2023",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 370.8 | 365.1"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+UNIT cdprojekt 2025Q1 files 3 blocks 160 chars 239478 batches 8
+READ cdprojekt 2025Q1 (1, 1, 1)
+READ cdprojekt 2025Q1 (3, 0, 0)
+READ cdprojekt 2025Q1 (4, 0, 0)
+READ cdprojekt 2025Q1 (5, 0, 0)
+READ cdprojekt 2025Q1 (0, 10, 10)
+READ cdprojekt 2025Q1 (2, 23, 23)
+READ cdprojekt 2025Q1 (6, 10, 9)
+READ cdprojekt 2025Q1 (7, 14, 14)
+FACTS cdprojekt 2025Q1 (0, 36, 36)
+FACTS cdprojekt 2025Q1 (2, 37, 37)
+FACTS cdprojekt 2025Q1 (1, 26, 26)
+FACTS cdprojekt 2025Q1 (4, 8, 8)
+FACTS cdprojekt 2025Q1 (3, 23, 23)
+FACTS cdprojekt 2025Q1 (5, 10, 10)
+FACTS cdprojekt 2025Q1 (6, 27, 27)
+ASSEMBLE cdprojekt 2025Q1 candidates 57 items 7
+AUDIT cdprojekt 2025Q1 (1, 0, 0)
+AUDIT cdprojekt 2025Q1 (3, 0, 0)
+AUDIT cdprojekt 2025Q1 (4, 0, 0)
+AUDIT cdprojekt 2025Q1 (5, 0, 0)
+AUDIT cdprojekt 2025Q1 (0, 0, 2)
+AUDIT cdprojekt 2025Q1 (2, 3, 3)
+AUDIT cdprojekt 2025Q1 (6, 0, 3)
+AUDIT cdprojekt 2025Q1 (7, 4, 4)
+VERIFY cdprojekt 2025Q1 pass False errors 9 stats {'blocks': 160, 'batches': 8, 'source_chars': 241962, 'input_tokens': 280010, 'output_tokens': 449286, 'calls': 24, 'candidates': 57, 'facts': 51, 'facts_merged': 51, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 12, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 14}
+  ERR 覆盖: 第 7 批缺 facts 答案
+  ERR 覆盖: 第 7 批数字答案未做引文核对
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [22.553, 27.308] (['A8', 'A21', 'A37', 'A76', 'B10'])
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [-2.872, 2.872, 5.348] (['A8', 'A21', 'A39', 'A76', 'B10'])
+  ERR 数字口径冲突: ['total_assets', 'current'] 原文给出 [3045.156, 3119.131] (['A13', 'A15', 'A40', 'A119', 'B11'])
+  ERR 数字口径冲突: ['total_assets', 'prior'] 原文给出 [2635.357, 2723.219] (['A13', 'A15', 'A47', 'A119'])
+  ERR 数字口径冲突: ['current_liab', 'current'] 原文给出 [164.582, 204.205] (['A15', 'A42', 'A120'])
+  ERR 数字口径冲突: ['current_liab', 'prior'] 原文给出 [128.784, 180.32] (['A15', 'A48', 'A120'])
+  ERR 数字口径冲突: ['equity', 'prior'] 原文给出 [2470.78, 2507.085] (['A14', 'A119'])
+
+=== STDERR ===

@@ -1,0 +1,56 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：过去12个月非核心项目中，Lamplighters League约SEK 70 million收入，或影响最大。",
+      "ok": true,
+      "reason": "三句均为B.4连续完整句；last 12 months/not core、Lamplighters League、some SEK 70 million in revenues 与 I think the largest impact 均逐字对应，未加重因果。"
+    },
+    {
+      "text": "战略指引：管线指资本化游戏；Mechabellum 1.0版或9月发布且不计入管线。",
+      "ok": false,
+      "reason": "第二引文以where开头，仅为长句后半的从句，不覆盖整句；同段还说pipeline is actually two things，要点把管线概括为资本化游戏不稳。"
+    },
+    {
+      "text": "业绩会问答：问除Prison Architect 2和Bloodlines 2外是否有旧管线，答主管线目前无核心外项目。",
+      "ok": true,
+      "reason": "B.3问题句、Fredrik Wester答者标题和回答正文两句均为连续摘录且覆盖整句；产品名、CEO答者、main pipeline/as for now/outside core范围一致。"
+    },
+    {
+      "text": "业绩会问答：问CK3定价是否作核心续作基准，答此前常低于竞品，过去18-24个月已上调基础美元价和区域折扣。",
+      "ok": false,
+      "reason": "18-24个月原文修饰pricing strategy effort/spending time，significant uplift为Now且带I think；要点把时间范围绑到已上调并去掉不确定，且未直接回答CK3是否作基准。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B.2",
+      "fact": "Life by You本季不发布，且因此决定关闭Paradox Tectonic；关闭决定在Q2尚未执行。",
+      "quote": "As I'm sure you're aware of, with us not releasing Life by You, we also took the decision to close down the Paradox Tectonic studio in Berkeley. That has not been executed in Q2."
+    },
+    {
+      "code": "B.2",
+      "fact": "本季Cities和Age of Wonders 4销售较上一季度较低。",
+      "quote": "The reason why it's extra low this quarter is, of course, the sales on Cities has been lower and the sales on Age of Wonders 4 has been lower compared to the quarter before."
+    },
+    {
+      "code": "B.4",
+      "fact": "本季问答中答者称自有DLC订阅目前在HOI、CK2、EU4和Stellaris上提供，可订阅全部DLC。",
+      "quote": "We have also had, as the question refers to, our own subscription models where you can subscribe for all the DLCs for, I think we have it on HOI, CK2, EU4, and Stellaris now."
+    },
+    {
+      "code": "B.5",
+      "fact": "本季问答补充Crusader Kings III部分内容定价已更高，且答者称不能因价值交付对所有产品随意提价。",
+      "quote": "I mean, even if some of the Crusader Kings III content has been higher in pricing, it's not like we can just raise the price on everything that we do because we also feel that we need to deliver the value that people are expecting because if we don't, over time, we won't sell anything."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：管线指资本化游戏；Mechabellum 1.0版或9月发布且不计入管线。",
+      "reason": "第二引文是从长句where从句起的半句，不覆盖整句；且把会计口径概括成战略定义，不能按现表述进表。"
+    },
+    {
+      "text": "业绩会问答：问CK3定价是否作核心续作基准，答此前常低于竞品，过去18-24个月已上调基础美元价和区域折扣。",
+      "reason": "把18-24个月的定价精力投入写成该期间已上调，且未直接回答CK3基准；时间/范围和发生状态与引文不一致，属不该进表的策略化改写。"
+    }
+  ]
+}

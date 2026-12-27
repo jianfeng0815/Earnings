@@ -1,0 +1,11 @@
+UNIT cmge 2025Q2 files 1 blocks 50 chars 56014 batches 2
+READ cmge 2025Q2 (1, 0, 0)
+READ cmge 2025Q2 (0, 48, 48)
+ASSEMBLE cmge 2025Q2 candidates 48 items 8
+AUDIT cmge 2025Q2 (1, 0, 0)
+AUDIT cmge 2025Q2 (0, 8, 17)
+VERIFY cmge 2025Q2 pass False errors 2 stats {'blocks': 50, 'batches': 2, 'source_chars': 56755, 'input_tokens': 67404, 'output_tokens': 122857, 'calls': 5, 'candidates': 48, 'facts': 0, 'facts_merged': 0, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+  ERR 覆盖: 第 0 批缺 facts 答案
+  ERR 覆盖: 第 1 批缺 facts 答案
+
+=== STDERR ===

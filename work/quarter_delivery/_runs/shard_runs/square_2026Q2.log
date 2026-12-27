@@ -1,0 +1,14 @@
+UNIT square 2026Q2 files 3 blocks 35 chars 97372 batches 3
+READ square 2026Q2 (0, 6, 6)
+READ square 2026Q2 (1, 3, 3)
+READ square 2026Q2 (2, 13, 11)
+FACTS square 2026Q2 (2, 15, 15)
+FACTS square 2026Q2 (0, 42, 42)
+FACTS square 2026Q2 (1, 51, 51)
+ASSEMBLE square 2026Q2 candidates 20 items 8
+AUDIT square 2026Q2 (0, 0, 3)
+AUDIT square 2026Q2 (1, 2, 0)
+AUDIT square 2026Q2 (2, 7, 4)
+VERIFY square 2026Q2 pass True errors 0 stats {'blocks': 35, 'batches': 3, 'source_chars': 97954, 'input_tokens': 65638, 'output_tokens': 236933, 'calls': 10, 'candidates': 20, 'facts': 62, 'facts_merged': 62, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

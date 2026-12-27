@@ -1,0 +1,27 @@
+{
+ "slug": "giant",
+ "quarter": "2024Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 199,
+  "batches": 13,
+  "source_chars": 410318,
+  "input_tokens": 406633,
+  "output_tokens": 495326,
+  "calls": 40,
+  "candidates": 28,
+  "facts": 54,
+  "facts_merged": 54,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 7,
+  "audit_missing_rejected_by_content_rules": 1,
+  "read_batches_without_candidates": 33
+ },
+ "benchmark": null,
+ "materials": [
+  "2024Q4_earnings_巨人网络_Annual_Report.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

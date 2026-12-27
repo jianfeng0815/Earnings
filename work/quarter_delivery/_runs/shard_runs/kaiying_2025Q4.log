@@ -1,0 +1,47 @@
+UNIT kaiying 2025Q4 files 1 blocks 227 chars 399369 batches 13
+READ kaiying 2025Q4 (2, 5, 5)
+READ kaiying 2025Q4 (3, 0, 0)
+READ kaiying 2025Q4 (1, 32, 28)
+READ kaiying 2025Q4 (4, 0, 0)
+READ kaiying 2025Q4 (6, 0, 0)
+READ kaiying 2025Q4 (5, 0, 0)
+READ kaiying 2025Q4 (7, 0, 0)
+READ kaiying 2025Q4 (8, 0, 0)
+READ kaiying 2025Q4 (9, 0, 0)
+READ kaiying 2025Q4 (10, 0, 0)
+READ kaiying 2025Q4 (12, 0, 0)
+READ kaiying 2025Q4 (11, 0, 0)
+READ kaiying 2025Q4 (0, 23, 23)
+FACTS kaiying 2025Q4 (2, 0, 0)
+FACTS kaiying 2025Q4 (3, 0, 0)
+FACTS kaiying 2025Q4 (0, 18, 18)
+FACTS kaiying 2025Q4 (1, 37, 37)
+FACTS kaiying 2025Q4 (4, 13, 13)
+FACTS kaiying 2025Q4 (6, 0, 0)
+FACTS kaiying 2025Q4 (7, 3, 3)
+FACTS kaiying 2025Q4 (5, 42, 42)
+FACTS kaiying 2025Q4 (8, 3, 3)
+FACTS kaiying 2025Q4 (9, 6, 6)
+FACTS kaiying 2025Q4 (11, 5, 5)
+FACTS kaiying 2025Q4 (10, 9, 9)
+FACTS kaiying 2025Q4 (12, 2, 2)
+ASSEMBLE kaiying 2025Q4 candidates 56 items 7
+AUDIT kaiying 2025Q4 (1, 2, 3)
+AUDIT kaiying 2025Q4 (2, 2, 2)
+AUDIT kaiying 2025Q4 (3, 0, 0)
+AUDIT kaiying 2025Q4 (5, 0, 0)
+AUDIT kaiying 2025Q4 (4, 0, 0)
+AUDIT kaiying 2025Q4 (7, 0, 0)
+AUDIT kaiying 2025Q4 (6, 0, 0)
+AUDIT kaiying 2025Q4 (8, 0, 0)
+AUDIT kaiying 2025Q4 (9, 0, 0)
+AUDIT kaiying 2025Q4 (0, 5, 1)
+AUDIT kaiying 2025Q4 (12, 0, 0)
+AUDIT kaiying 2025Q4 (10, 0, 0)
+AUDIT kaiying 2025Q4 (11, 0, 0)
+VERIFY kaiying 2025Q4 pass False errors 3 stats {'blocks': 227, 'batches': 13, 'source_chars': 402893, 'input_tokens': 492992, 'output_tokens': 445930, 'calls': 40, 'candidates': 56, 'facts': 69, 'facts_merged': 69, 'items': 7, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 33}
+  ERR 要点#5: 禁用套话 亮眼
+  ERR 要点#6: category label prefix: 战略指引：
+  ERR 要点#7: category label prefix: 战略指引：
+
+=== STDERR ===

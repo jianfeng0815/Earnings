@@ -1,0 +1,30 @@
+{
+ "slug": "igg",
+ "quarter": "2025Q4",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 284,
+  "batches": 13,
+  "source_chars": 396380,
+  "input_tokens": 310642,
+  "output_tokens": 452793,
+  "calls": 27,
+  "candidates": 103,
+  "facts": 0,
+  "facts_merged": 0,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 37,
+  "audit_missing_rejected_by_content_rules": 10,
+  "read_batches_without_candidates": 23
+ },
+ "benchmark": null,
+ "materials": [
+  "2025Q4_earnings_IGG_2025-H2.txt",
+  "2025Q4_earnings_IGG_Annual_Results.txt",
+  "2025Q4_earnings_IGG_FY2025年度業績公告.txt",
+  "2025Q4_transcript_IGG_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

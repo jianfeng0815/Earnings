@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：ResidentEvilRequiem计划2026年2月27日发行，为系列最新作",
+   "ok": false,
+   "reason": "B7虽可见planned for release on February 27, 2026和newest title in the series，但三段basis是版面碎片，不连续且未覆盖完整句。"
+  },
+  {
+   "text": "产品数据：StreetFighter 6于6月5日登陆Nintendo Switch 2，累计全球销量超five million units",
+   "ok": true,
+   "reason": "B7整句连续支持StreetFighter 6、June 5、Nintendo Switch 2、已发布状态及cumulative global sales surpassed five million units。"
+  },
+  {
+   "text": "产品数据：DevilMayCry5累计全球销量达10 million units，受新发行动画系列协同驱动",
+   "ok": true,
+   "reason": "B7整句连续支持cumulative worldwide sales of 10 million units，且driven by synergies with the newly released anime series与因果强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B7",
+   "fact": "本季Q1 Results明确：ResidentEvilfranchise目录销售在ResidentEvilRequiem公布后继续稳步增长。",
+   "quote": "  •   Catalog sales in the ResidentEvilfranchise continued to grow steadily following the announcement of ResidentEvilRequiem,\n     the latest title in the series"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Devil May Cry 5 *2的25/6销量为1,782、Lifetime为10,512。",
+   "quote": "      Devil May Cry 5 *2                       1,782       10,512"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Resident Evil Village的25/6销量为923、Lifetime为12,229。",
+   "quote": "     Resident Evil Village                    923       12,229"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Resident Evil 4的25/6销量为706、Lifetime为10,621。",
+   "quote": "     Resident Evil 4                         706       10,621"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Resident Evil 7 biohazard的25/6销量为635、Lifetime为15,425。",
+   "quote": "     Resident Evil 7 biohazard                635       15,425"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Devil May Cry HD Collection的25/6销量为594、Lifetime为2,765。",
+   "quote": "      Devil May Cry HD Collection             594        2,765"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Street Fighter 6的25/6销量为538、Lifetime为5,212。",
+   "quote": "     Street Fighter 6                        538        5,212"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Devil May Cry 4 Special Edition的25/6销量为495、Lifetime为3,507。",
+   "quote": "      Devil May Cry 4 Special Edition          495        3,507"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Resident Evil 2的25/6销量为482、Lifetime为15,892。",
+   "quote": "     Resident Evil 2                         482       15,892"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Monster Hunter Wilds的25/6销量为477、Lifetime为10,585。",
+   "quote": "     Monster Hunter Wilds                   477       10,585"
+  },
+  {
+   "code": "B7",
+   "fact": "FY26/3 Unit Sales ranking中，Monster Hunter Rise的25/6销量为389、Lifetime为17,564。",
+   "quote": "     Monster Hunter Rise                    389       17,564"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：ResidentEvilRequiem计划2026年2月27日发行，为系列最新作",
+   "reason": "该条以三段不连续版面碎片作basis，未连续摘录并覆盖完整句，不能作为合格进表要点。"
+  }
+ ]
+}

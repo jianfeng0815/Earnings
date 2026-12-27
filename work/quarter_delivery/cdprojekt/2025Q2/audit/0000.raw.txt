@@ -1,0 +1,47 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：The Witcher 3: Wild Hunt自发售累计售出超60 million copies。",
+      "ok": false,
+      "reason": "事实片段在A11可见，但basis止于since its release，未覆盖含generating...revenues的完整句，不满足整句覆盖要求。"
+    },
+    {
+      "text": "产品数据：Cyberpunk 2077累计销量超30 million copies；Phantom Liberty扩展已售超10 million copies。",
+      "ok": false,
+      "reason": "A3把产品名和销量谓语拆成不连续片段，且sold more than 30 million copies不是整句；A11部分完整但整条basis不合格。"
+    },
+    {
+      "text": "新品管线：Cyberpunk 2077: Ultimate Edition于7月17日在Apple处理器且至少16GB统一内存Mac发布。",
+      "ok": true,
+      "reason": "A11首句连续完整，逐字支持On 17 July、产品名、Mac设备范围与released发生状态。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A3",
+      "fact": "本季报告披露The Witcher video game series累计销量超过75 million copies。",
+      "quote": "The Witcher video game series, set in a dark fantasy world, follows the adventures of Geralt of Rivia – a pro\n-\nfessional monster hunter\n. Games from this series have so far sold over 75 million copies"
+    },
+    {
+      "code": "A10",
+      "fact": "2025年6月State of Unreal 2025以The Witcher 4技术演示开场，并展示用于开发该作的Unreal Engine 5技术和工具。",
+      "quote": "In June 2025 we took part in the State of Unreal 2025 conference, during which we presented to-date outcomes\nof strategic collaboration with Epic Games. The event opened with a tech demo of The\nWitcher 4\n, where we\nshowcased Unreal Engine 5 technologies and tools used in the creation of the game"
+    },
+    {
+      "code": "A10",
+      "fact": "2025上半年公告Cyberpunk 2团队开始preproduction。",
+      "quote": "In 2025 we announced that the\nCyberpunk 2 team commenced preproduction."
+    },
+    {
+      "code": "A10",
+      "fact": "Cyberpunk 2077: Ultimate Edition于6月5日随Nintendo Switch 2全球发售当天推出。",
+      "quote": "An important highlight of the first half of 2025 was the release of\nCyberpunk 2077: Ultimate Edition\nfor Nintendo\nSwitch 2, which took place on June 5, coinciding with the console’\ns global launch."
+    },
+    {
+      "code": "A11",
+      "fact": "7月9日Cyberpunk 2077加入PlayStation Plus game catalogue，PlayStation Plus Extra/Premium订阅用户可在PlayStation 4或PlayStation 5无需额外费用游玩base edition。",
+      "quote": "On 9 July\nCyberpunk 2077\njoined the PlayStation Plus game catalogue. As a result, PlayS\ntation Plus Extra and\nPremium subscribers may now enjoy the base edition of\nCyberpunk 2077\non PlayStation 4 or PlayS\ntation 5\nfree of any additional charges."
+    }
+  ],
+  "junk": []
+}

@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "10.8",
+   "factor": 1,
+   "src": "B12",
+   "row": "HISTORICAL BREAKDOWN OF REVENUE",
+   "col": "Q1 2024",
+   "quote": "10.8",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 12
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "6.9",
+   "factor": 1,
+   "src": "B12",
+   "row": "HISTORICAL BREAKDOWN OF REVENUE",
+   "col": "Q1 2023",
+   "quote": "6.9",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 12
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "+57%",
+   "factor": 1,
+   "src": "B12",
+   "row": "HISTORICAL BREAKDOWN OF REVENUE",
+   "col": "Q1 2024",
+   "quote": "+57%",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 12
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "-2.1",
+   "factor": 1,
+   "src": "B13",
+   "row": "Operating Profit (EURm)",
+   "col": "Q1 2024",
+   "quote": "-2.1",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 13
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-5.6",
+   "factor": 1,
+   "src": "B13",
+   "row": "Operating Profit (EURm)",
+   "col": "Q1 2023",
+   "quote": "-5.6",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 13
+  },
+  {
+   "m": "ebit_margin",
+   "period": "current",
+   "raw": "-19.3%",
+   "factor": 1,
+   "src": "B13",
+   "row": "Operating Profit Margin (%)",
+   "col": "Q1 2024",
+   "quote": "-19.3%",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 13
+  },
+  {
+   "m": "ebit_margin",
+   "period": "prior",
+   "raw": "-81.0%",
+   "factor": 1,
+   "src": "B13",
+   "row": "Operating Profit Margin (%)",
+   "col": "Q1 2023",
+   "quote": "-81.0%",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 13
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "3.3",
+   "factor": 1,
+   "src": "B15",
+   "row": "Operating Cash Flow (EURm)",
+   "col": "Q1 2024",
+   "quote": "3.3",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 15
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "39.8",
+   "factor": 1,
+   "src": "B16",
+   "row": "Cash and Cash Equivalents (EURm)",
+   "col": "Q1 2023",
+   "quote": "39.8",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 16
+  },
+  {
+   "m": "cash_liquid_inv",
+   "period": "prior",
+   "raw": "49.7",
+   "factor": 1,
+   "src": "B16",
+   "row": "CASH POSITION DECREASE IMPACTED BY CONTROL",
+   "col": "Q1 2023",
+   "quote": "49.7",
+   "file": "2024Q1_earnings_Remedy_Business_Review_2.txt",
+   "page": 16
+  }
+ ]
+}

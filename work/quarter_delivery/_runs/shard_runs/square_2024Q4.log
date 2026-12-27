@@ -1,0 +1,16 @@
+UNIT square 2024Q4 files 3 blocks 21 chars 69745 batches 3
+READ square 2024Q4 (2, 2, 2)
+READ square 2024Q4 (0, 6, 5)
+READ square 2024Q4 (1, 7, 7)
+FACTS square 2024Q4 (2, 0, 0)
+FACTS square 2024Q4 (0, 6, 6)
+FACTS square 2024Q4 (1, 53, 0)
+ASSEMBLE square 2024Q4 candidates 14 items 6
+AUDIT square 2024Q4 (2, 0, 2)
+AUDIT square 2024Q4 (0, 1, 2)
+AUDIT square 2024Q4 (1, 6, 0)
+VERIFY square 2024Q4 pass False errors 2 stats {'blocks': 21, 'batches': 3, 'source_chars': 70076, 'input_tokens': 51582, 'output_tokens': 173308, 'calls': 10, 'candidates': 14, 'facts': 6, 'facts_merged': 6, 'items': 6, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 3}
+  ERR 要点#1: non-game / financial / vanity topic: 营业利润
+  ERR 要点#1: non-game / empty-talk wording: 营业利润
+
+=== STDERR ===

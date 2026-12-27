@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Browndust2》2.5周年及1000日活动影响移动游戏收入 KRW 51.4bn（13.3% YoY、7.7% QoQ）",
+   "ok": true,
+   "reason": "B6 引文为连续整句，逐字支持产品、活动、KRW 51.4bn 与 13.3%/7.7%，Effect of 与影响强度一致。"
+  },
+  {
+   "text": "产品数据：《Lies of P: Overture》、《Shape of dreams》收入趋稳；PC/Console收入 KRW 39.5bn（8.6% YoY、-13.8% QoQ）",
+   "ok": true,
+   "reason": "B6 连续整句逐字支持两款产品、收入趋稳及 KRW 39.5bn、8.6% YoY、-13.8% QoQ，未改成因果。"
+  },
+  {
+   "text": "新品管线：《Cats & Soup: Magic Recipe》定档 April 28th, FY2026，为 Mobile/Global Simulation，In-house",
+   "ok": true,
+   "reason": "B14 Phase 1 表格行逐字支持产品、Simulation、Mobile、Global、In-house 与 April 28th, FY2026；引文为连续表格单元摘录，定档状态由 Timeline 栏支持，无因果夸大。"
+  },
+  {
+   "text": "新品管线：《Kingdom 2》《Goodbye Seoul: Itaewon》定档 2nd Half, FY2026，平台分别 Mobile/PC(Steam)",
+   "ok": true,
+   "reason": "B14 Phase 1 两行及合并 Timeline 栏逐字支持两款产品、2nd Half, FY2026 与 Mobile/PC(Steam) 平台对应；引文均为连续表格单元摘录，无额外因果。"
+  },
+  {
+   "text": "战略指引：《Browndust2》Q2 2026 计划开展 Extensive 3rd Anniversary Campaign，并安排夏季新内容更新",
+   "ok": true,
+   "reason": "B10 的 Browndust2 页面及 Q2 2026 Plans/计划栏逐字支持 Q2 2026、Extensive 3rd Anniversary Campaign 与 New content updates for the summer season；各引文为连续整行或栏目标题摘录，计划状态明确。"
+  },
+  {
+   "text": "战略指引：《Cats & Soup》2nd half FY2026 计划 5th anniversary major update and introduction of new BM",
+   "ok": true,
+   "reason": "B11 的 Cats & Soup 栏目下两行连续摘录完整覆盖 5th anniversary major update and introduction of new BM 及 scheduled for the 2nd half FY2026，产品名、计划状态和范围一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B14",
+   "fact": "B14 Phase 2 表列明六款具名在研项目的开发阶段：Wolfeye Studios New Project、Zakazane Studio New Project、Project CF 为 Production；Project Rubicon、Lies of P Sequel 为 Vertical-slice；Project Windi 为 Prototype。",
+   "quote": "    ▪Phase 2: Preparation for full-scale global IP expansion\n\n            Game                    Genre              Platform        Market       In-house/Publishing   Development Phase\n\n       Wolfeye Studios New Project   Retro SF First-person RPG    PC/Console         Global             Publishing             Production\n\n      Zakazane Studio New Project        Noir West CRPG        PC/Console         Global             Publishing             Production\n\n                 Project CF                    Life Simulation        PC/Console         Global             In-house              Production\n\n              Project Rubicon            Narrative-based RPG      PC/Console         Global             In-house               Vertical-slice\n\n              Lies of P Sequel                Souls-like RPG        PC/Console         Global             In-house               Vertical-slice\n\n                Project Windi                 Souls-like RPG        PC/Console         Global             In-house               Prototype"
+  },
+  {
+   "code": "B10",
+   "fact": "《Browndust2》Main events & Plans 表列出 2026 年 1-6 月具体 BM/Storyline 排期：Character Pack、Event Pack、Special Skin，以及 Story Pack 20、Story Pack 21。",
+   "quote": "         Main events & Plans                    Q1 2026 Main Events                                      Q2 2026 Plans\n\n           Contents          January          February         March                April           May            June\n\n           Anniversary Events                                        1000days Anniv.                                                             3rd Anniv.\n\n         BM           Character Pack         Event Pack          Special Skin        Character Pack         Event Pack          Special Skin\n\n             Storyline                                                    Story Pack 20                              Story Pack 21"
+  },
+  {
+   "code": "B11",
+   "fact": "《Shape of Dreams》计划继续内容更新，加入 new endings and characters，并通过 expansion to additional platforms 扩大用户群。",
+   "quote": "      DJMAX RESPECT V                                  Shape of Dreams\n             - Maintain live operational momentum through sequential                                 - Continue content updates including the addition of\n             large-scale IP collaborations                                         new endings and characters\n             - Push to expand overseas revenue proportion centered on                                - Expand user base through expansion to additional\n           China and Japan                                                                platforms"
+  }
+ ],
+ "junk": []
+}

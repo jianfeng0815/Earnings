@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：404 GAME RE:SET -Error Game Reset-发行Apr. 25, 2023；HYENAS计划2023。",
+   "ok": true,
+   "reason": "B30 两条项目符号均为连续完整行，逐字给出 404 的 Release: Apr. 25, 2023 与 HYENAS 的 Release: 2023 (plan)；名称、日期、计划状态一致，无答者/因果问题。"
+  },
+  {
+   "text": "产品数据：已发行：Sonic Frontiers全球售出超过3.2 million units。",
+   "ok": true,
+   "reason": "B33 的 Released “Sonic Frontiers” 与 Sold over 3.2 million units worldwide 均为连续摘录并覆盖对应整行标注，逐字支持已发行、产品名、over 3.2 million units 和 worldwide 范围；无数字/因果失真。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B31",
+   "fact": "FY2024/3 Plan 的 Global simultaneous launch × Multi-platform support (new titles) 列出 “Sonic Origins Plus”、“Like a Dragon Gaiden: The Man Who Erased His Name”、“ENDLESS™Dungeon” 等具名新作。",
+   "quote": "FY2024/3 Plan\nGlobal simultaneous launch × Multi-platform support (new titles)\n\n                                                                                                 titles                titles                                                         titles               12      7                          10\n  (Approx.                                                                                      unit sales）                                                    unit sales）   （Approx. 12M     6M                 unit sales)    （Approx. 8.8M\n\n  “HUMANKIND™”                        “Sonic Frontiers”                         “Sonic Origins Plus”\n  “Sonic Colors: Ultimate”                   “Sonic Origins”                           “Like a Dragon Gaiden: The Man Who\n  “Lost Judgment”, etc.                      “Like a Dragon: Ishin!”, etc.                   Erased His Name”\n                                                                      “ENDLESS™Dungeon” etc."
+  },
+  {
+   "code": "B32",
+   "fact": "FY2024/3 Plan 的 Remake/Remaster, Spin-Off / Change of theme (new titles) 列出 “Sonic Origins Plus”、“Samba de Amigo: Party Central”、“Etrian Odyssey Origins Collection” 等具名新作。",
+   "quote": "FY2024/3 Plan\nRemake/Remaster, Spin-Off / Change of theme (new titles)\n                                                                                     unit sales  Approx.                                                    unit sales        Approx. 5M                 unit sales        Approx. 3.5M     4M\n “Sonic Colors: Ultimate”                   “Persona 5 Royal (Remaster)”               “Sonic Origins Plus”\n “Super Monkey Ball Banana Mania”          “Like a Dragon: Ishin!”                  “Samba de Amigo: Party Central”\n “Lost Judgment”, etc.                     “Sonic Origins”  etc.                         “Etrian Odyssey Origins Collection”  etc."
+  },
+  {
+   "code": "B33",
+   "fact": "B33 明确给出 “Sonic Origins Plus” 的 Schedule to release new title 计划。",
+   "quote": "Schedule to release new title                                                                                                                                              -33-                                                                                                                                    “Sonic Origins Plus”"
+  },
+  {
+   "code": "B40",
+   "fact": "截至 April 28，“Smart Pachislot Hokuto No Ken” Installed Units 为 Approx. 40,000 units；原文称其 Record high utilization start out of past “Hokuto” series 并 Maintains top class utilization in market。",
+   "quote": "“Smart Pachislot Hokuto No Ken”\n\n\n\n                                                                                                                        (as of April 28)                   Installed Units: Approx. 40,000 units\n                                                  *Of the above, approx. 5,000 units were delivered in advance in FY2023/3\n\n                                              •  Record high utilization start out of past “Hokuto” series\n                                  Maintains top class utilization in market"
+  },
+  {
+   "code": "B41",
+   "fact": "2023 年，原文以 due to installation of “Smart Pachislot Hokuto No Ken” 说明 Our total utilization share has increased significantly，并给出 8.8%(4th) 与 14.2%(2nd Place)。",
+   "quote": "“Smart Pachislot Hokuto No Ken”\n\nOur total utilization share has increased significantly due to installation of\n  “Smart Pachislot Hokuto No Ken”\n  【Transition of total utilization Share (2023)】\n\n\n\n                                                                           14.2%\n                                                                                                         (2nd Place)\n\n\n                                                                           Beginning of          8.8%\n              (4th)                                                  “Smart Pachislot Hokuto No Ken”\n                                                                                              Installation"
+  }
+ ],
+ "junk": []
+}

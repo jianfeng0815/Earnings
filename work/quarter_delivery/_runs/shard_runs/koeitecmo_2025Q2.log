@@ -1,0 +1,25 @@
+UNIT koeitecmo 2025Q2 files 4 blocks 66 chars 166396 batches 6
+READ koeitecmo 2025Q2 (1, 20, 20)
+READ koeitecmo 2025Q2 (3, 0, 0)
+READ koeitecmo 2025Q2 (0, 7, 0)
+READ koeitecmo 2025Q2 (2, 24, 24)
+READ koeitecmo 2025Q2 (4, 2, 2)
+READ koeitecmo 2025Q2 (5, 11, 9)
+FACTS koeitecmo 2025Q2 (2, 0, 0)
+FACTS koeitecmo 2025Q2 (3, 0, 0)
+FACTS koeitecmo 2025Q2 (0, 40, 40)
+FACTS koeitecmo 2025Q2 (5, 0, 0)
+FACTS koeitecmo 2025Q2 (1, 56, 56)
+FACTS koeitecmo 2025Q2 (4, 42, 42)
+ASSEMBLE koeitecmo 2025Q2 candidates 55 items 5
+AUDIT koeitecmo 2025Q2 (0, 0, 0)
+AUDIT koeitecmo 2025Q2 (3, 0, 0)
+AUDIT koeitecmo 2025Q2 (4, 0, 1)
+AUDIT koeitecmo 2025Q2 (1, 3, 0)
+AUDIT koeitecmo 2025Q2 (2, 2, 6)
+AUDIT koeitecmo 2025Q2 (5, 0, 9)
+VERIFY koeitecmo 2025Q2 pass False errors 2 stats {'blocks': 66, 'batches': 6, 'source_chars': 167539, 'input_tokens': 114796, 'output_tokens': 334060, 'calls': 19, 'candidates': 55, 'facts': 60, 'facts_merged': 60, 'items': 5, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 9}
+  ERR 要点#3: no game-business anchor
+  ERR 要点#4: no game-business anchor
+
+=== STDERR ===

@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：MONSTER STRIKE Q1 MAU同比下降、ARPU略升，符合内部预期。",
+   "ok": true,
+   "reason": "B15 两句为连续完整句；MONSTER STRIKE、Q1、MAU declined YoY、ARPU increased slightly、in line with internal projections 均逐字支持，无额外因果或数字。"
+  },
+  {
+   "text": "产品数据：MONSTER STRIKE 7月宣布与Mobile Suit Gundam GQuuuuuuX联动。",
+   "ok": false,
+   "reason": "第三引文截断于 has been well，未覆盖 received 整句；7月宣布需由 In July 活动与 announced during the event 跨句推断，非逐字直接支持，且 basis 含活动成功/声量内容。"
+  },
+  {
+   "text": "分析：MONSTER STRIKE MAU下降导致数字娱乐净销售额下降，ARPU略升符合内部预期。",
+   "ok": false,
+   "reason": "所列 A4 引文不在本批，依据引文非原文连续摘录；B15 只覆盖 MAU/ARPU KPI，所列净销售额下降因果无法按该引文核验，且属财务分析/复述。"
+  }
+ ],
+ "missing": [],
+ "junk": [
+  {
+   "text": "产品数据：MONSTER STRIKE 7月宣布与Mobile Suit Gundam GQuuuuuuX联动。",
+   "reason": "引文不完整且日期/宣布状态靠活动语境推断；basis 落在 DREAMDAZE III 活动成功、streaming viewers、well received 等演唱会/营销声量，不是合格产品数据。"
+  },
+  {
+   "text": "分析：MONSTER STRIKE MAU下降导致数字娱乐净销售额下降，ARPU略升符合内部预期。",
+   "reason": "A4 引文不在本批，依据引文不是连续原文；核心是数字娱乐净销售额下降的财务复述/分析，不是本季产品事实。"
+  }
+ ]
+}

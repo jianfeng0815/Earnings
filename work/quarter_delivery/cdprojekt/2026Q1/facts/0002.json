@@ -1,0 +1,294 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "191107",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Total",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total\n191\n107\n180\n091"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "180091",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Total",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total\n191\n107\n180\n091"
+  },
+  {
+   "m": "rev_box",
+   "period": "current",
+   "raw": "13141",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Games - box issues",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Games\n-\nbox issues\n13\n141\n6\n794"
+  },
+  {
+   "m": "rev_box",
+   "period": "prior",
+   "raw": "6794",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Games - box issues",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Games\n-\nbox issues\n13\n141\n6\n794"
+  },
+  {
+   "m": "rev_digital",
+   "period": "current",
+   "raw": "167866",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Games - digital issues",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Games\n-\ndigital issues\n167\n8\n66\n168\n506"
+  },
+  {
+   "m": "rev_digital",
+   "period": "prior",
+   "raw": "168506",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Games - digital issues",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Games\n-\ndigital issues\n167\n8\n66\n168\n506"
+  },
+  {
+   "m": "rev_channel_other",
+   "period": "current",
+   "raw": "10100",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Other revenue",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Other revenue\n10\n100\n4\n791"
+  },
+  {
+   "m": "rev_channel_other",
+   "period": "prior",
+   "raw": "4791",
+   "factor": 0.001,
+   "src": "A44",
+   "row": "Other revenue",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Other revenue\n10\n100\n4\n791"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "13854",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Costs of sales",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Costs of sale\ns\n13\n854\n13\n989"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "13989",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Costs of sales",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Costs of sale\ns\n13\n854\n13\n989"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "94807",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Total",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total\n94\n807\n85\n970"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "85970",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Total",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total\n94\n807\n85\n970"
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "23989",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Selling expenses, including:",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Selling expenses, including:\n23\n989\n22\n051"
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "22051",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Selling expenses, including:",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Selling expenses, including:\n23\n989\n22\n051"
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "56964",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Total administrative expenses, including:",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total administrative expenses, including:\n56\n964\n49\n930"
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "49930",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "Total administrative expenses, including:",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total administrative expenses, including:\n56\n964\n49\n930"
+  },
+  {
+   "m": "research_cost",
+   "period": "current",
+   "raw": "8945",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "costs of research projects",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "costs of research projects\n8\n945\n8\n186"
+  },
+  {
+   "m": "research_cost",
+   "period": "prior",
+   "raw": "8186",
+   "factor": 0.001,
+   "src": "A45",
+   "row": "costs of research projects",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "costs of research projects\n8\n945\n8\n186"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "current",
+   "raw": "3602",
+   "factor": 0.001,
+   "src": "A46",
+   "row": "Total other operating income",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total ot\nher op\neratin\ng income\n3\n602\n3\n133"
+  },
+  {
+   "m": "other_op_inc",
+   "period": "prior",
+   "raw": "3133",
+   "factor": 0.001,
+   "src": "A46",
+   "row": "Total other operating income",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total ot\nher op\neratin\ng income\n3\n602\n3\n133"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "current",
+   "raw": "2832",
+   "factor": 0.001,
+   "src": "A46",
+   "row": "Total other operating expenses",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total other operating expenses\n2\n832\n3\n248"
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "3248",
+   "factor": 0.001,
+   "src": "A46",
+   "row": "Total other operating expenses",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total other operating expenses\n2\n832\n3\n248"
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "26107",
+   "factor": 0.001,
+   "src": "A47",
+   "row": "Total finance income",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total fi\nnance incom\ne\n26\n107\n39\n104"
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "39104",
+   "factor": 0.001,
+   "src": "A47",
+   "row": "Total finance income",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total fi\nnance incom\ne\n26\n107\n39\n104"
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "10292",
+   "factor": 0.001,
+   "src": "A47",
+   "row": "Total finance costs",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Total fi\nnance cos\nts\n10\n292\n20\n578"
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "20578",
+   "factor": 0.001,
+   "src": "A47",
+   "row": "Total finance costs",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Total fi\nnance cos\nts\n10\n292\n20\n578"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "6682",
+   "factor": 0.001,
+   "src": "A48",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.01.2026 – 31.03.2026",
+   "quote": "Income tax expense shown in the\nin\ncome statement\n6\n682\n1\n324"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "1324",
+   "factor": 0.001,
+   "src": "A48",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.01.2025 – 31.03.2025*",
+   "quote": "Income tax expense shown in the\nin\ncome statement\n6\n682\n1\n324"
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "580",
+   "factor": 0.001,
+   "src": "A52",
+   "row": "Net profit on discontinued operations",
+   "col": "01.01.2025 – 31.03.2025",
+   "quote": "Net p\nrofit on\ndiscont\ninued\noperat\nions\n580"
+  }
+ ]
+}

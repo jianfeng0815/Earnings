@@ -1,0 +1,90 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：《AGE OF WONDERS 4: GIANT KINGS》于2025年4月1日登陆PC、Xbox Series X|S、PlayStation 5",
+      "ok": true,
+      "reason": "A5的RELEASES IN THE PERIOD下逐字列明产品名、1 April 2025及PC、Xbox Series X|S、PlayStation 5，发生状态明确，引文为连续完整字段。"
+    },
+    {
+      "text": "产品数据：《CRUSADER KINGS III: KHANS OF THE STEPPE》、《STELLARIS: BIOGENESIS》：2025年4月28日、2025年5月5日发布",
+      "ok": true,
+      "reason": "A5同一发布清单分别给出两款产品和28 April 2025、5 May 2025，发布状态与日期逐字对应，引文为连续完整字段。"
+    },
+    {
+      "text": "产品数据：《VICTORIA 3: CHARTERS OF COMMERCE》于2025年6月17日在PC发布，为new Mechanics Pack",
+      "ok": false,
+      "reason": "名称、17 June 2025和PC可由A6支持，但「a new Mechanics Pack for」只是截断短语，未覆盖完整描述句或完整字段，不满足整句覆盖。"
+    },
+    {
+      "text": "新品管线：《Vampire: The Masquerade - Bloodlines 2》自2016年开发，计划于2025年10月发布",
+      "ok": false,
+      "reason": "A10按栏还原虽有该计划，但basis为双栏错位拼接和半句摘录，如「Bloodlines 2activities...」混入另一栏，不覆盖完整句，不能逐字支撑整条要点。"
+    },
+    {
+      "text": "战略指引：报告认为《Victoria 3》有长期稳定收入与利润潜力，扩展开启首个standalone expansion pass",
+      "ok": false,
+      "reason": "A3的basis从「our belief...」句中截起，未覆盖完整句；且「报告认为」弱化了原句由高评分reinforces our belief的因果强度，属战略指引而非可核验产品事实。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A2",
+      "fact": "本季公布新游戏《Europa Universalis V》，由Paradox Tinto开发。",
+      "quote": "• The new game Europa Universalis V, developed by\n   Paradox Tinto, was announced."
+    },
+    {
+      "code": "A6",
+      "fact": "《CRUSADER KINGS III CONSOLE EDITION: LEGACY OF PERSIA》于2025年6月3日在Xbox Series X|S、PlayStation 5发布，价格USD 12.99。",
+      "quote": "CRUSADER KINGS III CONSOLE EDITION: LEGACY OF PERSIA\n                           Release date: 3 June 2025\n                            Platforms: Xbox Series X|S, PlayStation 5\n                               Price: USD 12.99"
+    },
+    {
+      "code": "A6",
+      "fact": "《ESCAPE THE MAD EMPIRE》于2025年4月22日以Early Access登陆PC，价格USD 17.99。",
+      "quote": "ESCAPE THE MAD EMPIRE\n                           Release date: 22 April 2025 (Early Access)\n                            Platforms: PC\n                               Price: USD 17.99"
+    },
+    {
+      "code": "A7",
+      "fact": "《DARFALL》于2025年5月8日在PC发布，价格USD 24.99。",
+      "quote": "DARFALL\n                          Release date: 8 May 2025\n                           Platforms: PC\n                              Price: USD 24.99"
+    },
+    {
+      "code": "A7",
+      "fact": "《ACROSS THE OBELISK: TULAH, THE SPIDER QUEEN》于2025年6月11日在PC、Xbox Series X|S、PlayStation 5、Nintendo Switch发布，价格USD 4.99。",
+      "quote": "ACROSS THE OBELISK: TULAH, THE SPIDER QUEEN\n                          Release date: 11 June 2025\n                           Platforms: PC, Xbox Series X|S, PlayStation 5, Nintendo Switch\n                              Price: USD 4.99"
+    },
+    {
+      "code": "A7",
+      "fact": "《ACROSS THE OBELISK: THE SUNKEN TEMPLE》于2025年6月11日在PC、Xbox Series X|S、PlayStation 5、Nintendo Switch发布，价格USD 4.99。",
+      "quote": "ACROSS THE OBELISK: THE SUNKEN TEMPLE\n                          Release date: 11 June 2025\n                           Platforms: PC, Xbox Series X|S, PlayStation 5, Nintendo Switch\n                              Price: USD 4.99"
+    },
+    {
+      "code": "A8",
+      "fact": "《EMPIRE OF SIN: HUNT FOR AURORA》于2025年6月18日在PC、Xbox One、PlayStation 4、Nintendo Switch发布，价格USD 14.99。",
+      "quote": "EMPIRE OF SIN: HUNT FOR AURORA\n                          Release date: 18 June 2025\n                           Platforms: PC, Xbox One, PlayStation 4, Nintendo Switch\n                              Price: USD 14.99"
+    },
+    {
+      "code": "A3",
+      "fact": "《Age of Wonders 4》本季获得新内容，且扩展价格提高到25 USD。",
+      "quote": "Age of Wonders 4 is also continuing to develop in the\nright direction. The game received new content\nduring the quarter that met with positive response,\ndespite a price increase to 25 USD for the expansion,\nan important test for future pricing models."
+    },
+    {
+      "code": "A3",
+      "fact": "《Stellaris》本季获得新扩展以及基础游戏的comprehensive update。",
+      "quote": "Stellaris,\none of the veterans in the portfolio, has been further\nstrengthened with both a new expansion and a\ncomprehensive update of the base game. The update\nimproves the gaming experience and creates good\nconditions for future content additions."
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：《VICTORIA 3: CHARTERS OF COMMERCE》于2025年6月17日在PC发布，为new Mechanics Pack",
+      "reason": "basis中「a new Mechanics Pack for」为半截短语，不覆盖完整描述句，当前要点引文不合格，不应以此形式进表。"
+    },
+    {
+      "text": "新品管线：《Vampire: The Masquerade - Bloodlines 2》自2016年开发，计划于2025年10月发布",
+      "reason": "basis为双栏错位拼接和半句摘录，混入无关销售活动文本，不能逐字支撑整条要点，应删除或重取完整连续引文。"
+    },
+    {
+      "text": "战略指引：报告认为《Victoria 3》有长期稳定收入与利润潜力，扩展开启首个standalone expansion pass",
+      "reason": "主要是长期收入利润潜力和管理层信念的战略表态，不是带日期、数字或明确事件的产品级事实；basis也从句中截取，因果强度不完整。"
+    }
+  ]
+}
