@@ -1,4 +1,4 @@
-PASS_UNITS 376 COMPANIES 36 QUARTERS {'2023Q1': 14, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 30, '2024Q2': 35, '2024Q3': 32, '2024Q4': 35, '2025Q1': 32, '2025Q2': 35, '2025Q3': 31, '2025Q4': 33, '2026Q1': 32, '2026Q2': 34, '2026Q3': 33}
+PASS_UNITS 380 COMPANIES 36 QUARTERS {'2023Q1': 14, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 31, '2024Q2': 35, '2024Q3': 32, '2024Q4': 35, '2025Q1': 32, '2025Q2': 35, '2025Q3': 32, '2025Q4': 35, '2026Q1': 32, '2026Q2': 34, '2026Q3': 33}
 APPLY bandai 2023Q1 facts 11 info 5
 APPLY bandai 2024Q1 facts 11 info 6
 APPLY bandai 2024Q2 facts 34 info 6
@@ -47,6 +47,7 @@ PAGE_FIX capcom 2025Q4 0 2
 PAGE_FIX capcom 2026Q1 0 1
 PAGE_FIX capcom 2026Q3 0 2
 APPLY cdprojekt 2023Q1 facts 19 info 8
+APPLY cdprojekt 2024Q1 facts 28 info 7
 APPLY cdprojekt 2024Q2 facts 6 info 7
 APPLY cdprojekt 2024Q3 facts 30 info 8
 APPLY cdprojekt 2024Q4 facts 6 info 8
@@ -58,6 +59,7 @@ APPLY cdprojekt 2026Q1 facts 30 info 8
 APPLY cdprojekt 2026Q2 facts 6 info 8
 APPLY cdprojekt 2026Q3 facts 37 info 8
 PAGE_FIX cdprojekt 2023Q1 0 2
+PAGE_FIX cdprojekt 2024Q1 0 2
 PAGE_FIX cdprojekt 2024Q2 0 2
 PAGE_FIX cdprojekt 2024Q3 0 1
 PAGE_FIX cdprojekt 2024Q4 0 1
@@ -91,6 +93,7 @@ APPLY cyberagent 2024Q3 facts 14 info 4
 APPLY cyberagent 2024Q4 facts 29 info 2
 APPLY cyberagent 2025Q1 facts 25 info 2
 APPLY cyberagent 2025Q2 facts 24 info 7
+APPLY cyberagent 2025Q3 facts 13 info 1
 APPLY cyberagent 2025Q4 facts 29 info 3
 APPLY cyberagent 2026Q1 facts 25 info 4
 APPLY cyberagent 2026Q2 facts 24 info 2
@@ -148,6 +151,7 @@ APPLY gungho 2024Q4 facts 20 info 6
 APPLY gungho 2025Q1 facts 12 info 7
 APPLY gungho 2025Q2 facts 10 info 6
 APPLY gungho 2025Q3 facts 8 info 8
+APPLY gungho 2025Q4 facts 37 info 8
 APPLY gungho 2026Q1 facts 8 info 7
 APPLY gungho 2026Q2 facts 19 info 7
 APPLY gungho 2026Q3 facts 6 info 5
@@ -337,6 +341,7 @@ APPLY remedy 2024Q4 facts 14 info 8
 APPLY remedy 2025Q1 facts 37 info 2
 APPLY remedy 2025Q2 facts 35 info 8
 APPLY remedy 2025Q3 facts 35 info 7
+APPLY remedy 2025Q4 facts 35 info 8
 APPLY remedy 2026Q1 facts 37 info 8
 APPLY remedy 2026Q3 facts 39 info 5
 APPLY sea 2023Q1 facts 36 info 8
@@ -458,21 +463,21 @@ ubisoft: facts=658 info=86 ok=174 chk=9 err=0
 ncsoft: facts=186 info=75 ok=0 chk=0 err=0
 netmarble: facts=322 info=88 ok=0 chk=0 err=0
 sea: facts=468 info=85 ok=0 chk=0 err=0
-cdprojekt: facts=238 info=90 ok=13 chk=0 err=0
+cdprojekt: facts=220 info=91 ok=0 chk=0 err=0
 giant: facts=258 info=30 ok=0 chk=0 err=0
 kaiying: facts=332 info=36 ok=0 chk=0 err=0
 shenzhou: facts=288 info=29 ok=0 chk=0 err=0
-cyberagent: facts=237 info=36 ok=0 chk=0 err=0
+cyberagent: facts=250 info=37 ok=0 chk=0 err=0
 konami: facts=132 info=72 ok=0 chk=0 err=0
 koeitecmo: facts=270 info=70 ok=0 chk=0 err=0
 embracer: facts=301 info=85 ok=0 chk=0 err=0
 pearlabyss: facts=187 info=71 ok=0 chk=0 err=0
 wemade: facts=378 info=71 ok=0 chk=0 err=0
 neowiz: facts=167 info=53 ok=0 chk=0 err=0
-gungho: facts=133 info=65 ok=0 chk=0 err=0
+gungho: facts=170 info=73 ok=0 chk=0 err=0
 mixi: facts=264 info=56 ok=0 chk=0 err=0
 paradox: facts=380 info=84 ok=0 chk=0 err=0
-remedy: facts=270 info=62 ok=0 chk=0 err=0
+remedy: facts=305 info=70 ok=0 chk=0 err=0
 playtika: facts=316 info=81 ok=0 chk=0 err=0
 shiftup: facts=285 info=70 ok=0 chk=0 err=0
 kakaogames: facts=351 info=87 ok=0 chk=0 err=0
@@ -480,4 +485,4 @@ dena: facts=125 info=48 ok=0 chk=0 err=0
 kingsoft: facts=0 info=70 ok=0 chk=0 err=0
 saved exports\游戏行业财报Model_全公司_23Q1-26Q3_逐季验收.xlsx
 
-CHECK_ALL {'sheets': 43, 'items_checked': 10651, 'errors': 0, 'per_quarter': {'2023Q1': 341, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 855, '2024Q2': 941, '2024Q3': 781, '2024Q4': 864, '2025Q1': 925, '2025Q2': 995, '2025Q3': 899, '2025Q4': 804, '2026Q1': 945, '2026Q2': 949, '2026Q3': 1352}}
+CHECK_ALL {'sheets': 43, 'items_checked': 10759, 'errors': 0, 'per_quarter': {'2023Q1': 341, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 861, '2024Q2': 941, '2024Q3': 781, '2024Q4': 864, '2025Q1': 925, '2025Q2': 995, '2025Q3': 913, '2025Q4': 892, '2026Q1': 945, '2026Q2': 949, '2026Q3': 1352}}

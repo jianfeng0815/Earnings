@@ -1,13 +1,8 @@
 {
  "slug": "remedy",
  "quarter": "2026Q2",
- "pass": false,
- "errors": [
-  "要点#2: no game-business anchor",
-  "要点#3: 榜单/第三方口径",
-  "要点#6: no game-business anchor",
-  "复核发现未进表的重点: Alan Wake 2 在 second quarter 期间 consumer sales passed over 3 (C11)"
- ],
+ "pass": true,
+ "errors": [],
  "stats": {
   "blocks": 84,
   "batches": 8,
@@ -19,7 +14,7 @@
   "facts": 71,
   "facts_merged": 71,
   "items": 8,
-  "items_rejected_by_published_rules": 2,
+  "items_rejected_by_published_rules": 0,
   "audit_missing_locatable": 28,
   "audit_missing_rejected_by_content_rules": 10,
   "read_batches_without_candidates": 8

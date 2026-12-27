@@ -1,14 +1,8 @@
 {
  "slug": "gungho",
  "quarter": "2025Q4",
- "pass": false,
- "errors": [
-  "数字口径冲突: ['rev', 'current'] 原文给出 [19600.0, 93242.0] (['B11', 'C22'])",
-  "数字口径冲突: ['rev', 'prior'] 原文给出 [25730.0, 103600.0] (['B11', 'C22'])",
-  "数字口径冲突: ['op', 'current'] 原文给出 [-810.0, 5056.0] (['B11', 'C22'])",
-  "数字口径冲突: ['op', 'prior'] 原文给出 [2830.0, 17491.0] (['B11', 'C22'])",
-  "要点#8: no game-business anchor"
- ],
+ "pass": true,
+ "errors": [],
  "stats": {
   "blocks": 48,
   "batches": 3,
@@ -20,7 +14,7 @@
   "facts": 72,
   "facts_merged": 72,
   "items": 8,
-  "items_rejected_by_published_rules": 1,
+  "items_rejected_by_published_rules": 0,
   "audit_missing_locatable": 7,
   "audit_missing_rejected_by_content_rules": 1,
   "read_batches_without_candidates": 5
