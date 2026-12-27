@@ -143,7 +143,7 @@ def full_material_status(now):
         for step in ("read", "write", "check"):
             s = r["steps"][step]
             steps[step] += s["done"]
-            if s["age_min"] is not None and s["age_min"] <= 10 and step == "read":
+            if s["age_min"] is not None and s["age_min"] <= 15:
                 work.append({
                     "slug": r["slug"], "quarter": r["quarter"],
                     "company_quarter": r["company_quarter"], "step": step,

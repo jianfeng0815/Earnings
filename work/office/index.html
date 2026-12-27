@@ -293,7 +293,7 @@ function overallHud(d){
  card(x,y,w,h);
  text('现在正在干的活',x+14,y+22,12,C.yellow,'left',600);
  const idle=f&&f.idle_min!==null&&f.idle_min!==undefined?f.idle_min:d.idle_min;
- const running=idle!==null&&idle!==undefined&&idle<=10;
+ const running=idle!==null&&idle!==undefined&&idle<=15;
  text(running?'正在跑':'停着',x+w-14,y+22,12,running?C.mint:C.coral,'right',600);
  if(f){
   const labels=[['读原文',f.steps.read||0,f.batches],['挑要点',f.steps.write||0,f.pairs],['复核',f.steps.check||0,f.batches]];
@@ -365,9 +365,9 @@ function scene(){
  cv._cards=layout;
  if(DATA)overallHud(DATA);
  const busyN=DATA?deskStates(DATA).filter(s=>s.work==='busy').length:0,f=DATA&&DATA.full_material;
- if(DATA)text(busyN===0?`现在没人干活（${f&&f.idle_min!=null?Math.round(f.idle_min)+' 分钟':Math.round((DATA.idle_min||0)/60)+' 小时'}没动静）`:`正在跑：${(f&&f.work||[]).slice(0,2).map(w=>w.step_name+' '+w.company_quarter).join('、')||busyN+' 张桌子在干活'}`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
+ if(DATA)text(busyN===0?`现在还没新的文件落盘（${f&&f.idle_min!=null?Math.round(f.idle_min)+' 分钟':Math.round((DATA.idle_min||0)/60)+' 小时'}没动静）`:`正在跑：${(f&&f.work||[]).slice(0,2).map(w=>w.step_name+' '+w.company_quarter).join('、')||busyN+' 张桌子在干活'}`,W/2,H-14,12,busyN?C.mint:C.coral,'center',600);
 }
-function nobodyWorking(){return DATA&&(!DATA.active||!DATA.active.length)&&(!DATA.full_material||!(DATA.full_material.work||[]).length)}
+function nobodyWorking(){return DATA&&(!DATA.full_material||!(DATA.full_material.work||[]).length)}
 function deskStates(d){
  const states=DESKS.map(()=>({work:'idle',task:'',age:null,active:0,step:'',done:0,total:0}));
  const f=d.full_material;
@@ -376,7 +376,7 @@ function deskStates(d){
   const pairState={};
   (f.recent||[]).forEach(r=>{
    for(const step of ['check','write','read']){
-    const s=r.steps[step];if(!s||s.age_min===null||s.age_min>90||!s.done)continue;
+    const s=r.steps[step];if(!s||s.age_min===null||s.age_min>15||!s.done)continue;
     const k=STEP_DESK[step],st=states[k];
     st.work='busy';st.step=STEP_LABEL[step];st.task=r.company_quarter;
     st.age=Math.round(s.age_min);st.done=s.done;st.total=s.total;
@@ -452,7 +452,7 @@ function selectDesk(i){
 }
 function renderKpis(d){
  const parts=d.stages['5']||0;
- const k=[['一共',d.total],['整理好',parts],['核对过',d.stages['4']||0],['正在办',(d.active||[]).length],['卡住的',Object.values(d.blockers).reduce((a,b)=>a+b,0)]];
+ const k=[['一共',d.total],['整理好',parts],['核对过',d.stages['4']||0],['正在办',(d.full_material&&d.full_material.work||[]).length],['卡住的',Object.values(d.blockers).reduce((a,b)=>a+b,0)]];
  $('#kpis').innerHTML=k.map(([l,v])=>`<div class="kpi"><div class="lab">${l}</div><div class="val">${v}</div></div>`).join('');
  $('#total-note').textContent=`${d.total} 家公司季度`;
  $('#legend').innerHTML=STAGES.map(s=>`<span><i class="sw" style="background:${s.color}"></i>${s.name}</span>`).join('');
