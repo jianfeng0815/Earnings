@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：截至 2025 年 5 月 28 日，THE WITCHER 3: WILD HUNT 累计销量 60MILLION，口径为 copies of the game sold separately & in GOTY/Complete edition bundles。",
+      "ok": true,
+      "reason": "B3 连续摘录含 COPIES SOLD* 60MILLION、OF THE WITCHER 3: WILD HUNT、*as of 28 May 2025 与脚注口径；为已售状态，无额外因果。"
+    },
+    {
+      "text": "新品管线：团队配置显示，October 31, 2025，The Witcher 4、Cyberpunk 2、Sirius、Hadar 分别为 447、135、56、29 人，合计 851 人；February 28, 2026，分别为 499、149、71、26 人，合计 933 人。",
+      "ok": false,
+      "reason": "产品名、日期和数字可在 B11 表格对应，但所给引文未含 Development teams engaged in ongoing projects / No. of developers，也未明确 total，不能逐字支撑“团队配置/人/合计”范围，且未覆盖完整上下文；按不确定判 false。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B3",
+      "fact": "THE WITCHER TRILOGY 的 COPIES SOLD* 为 85 MILLION，材料用 OF THE WITCHER TRILOGY, INCLUDING: 引出后续产品销量。",
+      "quote": "MILLION\n                                COPIES SOLD*        85                                                  OF THE WITCHER TRILOGY, INCLUDING:"
+    },
+    {
+      "code": "B6",
+      "fact": "Cyberpunk 2077 与 Cyberpunk 2077: Phantom Liberty 分别标有 26 November 2025 和 28 May 2025，并列出 copies of the expansion sold separately & in the Ultimate Edition bundle、copies of the game sold separately & in the Ultimate Edition bundle 两个口径。",
+      "quote": "*as of 26 November 2025 - Cyberpunk 2077                                                                   *as of 28 May 2025 - Cyberpunk 2077: Phantom Liberty\n                                                                                                                              (copies of the expansion sold separately & in the Ultimate Edition bundle)6            (copies of the game sold separately & in the Ultimate Edition bundle)"
+    },
+    {
+      "code": "B10",
+      "fact": "HADAR 的 Development update 写明 IP foundations set - shifting focus to the game。",
+      "quote": "Development update\nIP foundations set - shifting focus to the game\n\n\n      HADAR"
+    },
+    {
+      "code": "B14",
+      "fact": "Cyberpunk 2077 的销售口径覆盖 2020-2022；2023-2025 汇总 standalone base game、standalone Phantom Liberty expansion 和 Ultimate Edition bundle；2025 还包含 base edition 入选 PlayStation Plus Extra and Premium catalogues 的相关付款。",
+      "quote": " *For the years 2020-2022 only the sales of Cyberpunk 2077 are presented; for the years 2023-2025 the ﬁgures aggregate sales of the standalone base game, of the standalone Phantom Liberty expansion, and of both of those products\n included in the Ultimate Edition bundle; for the year 2025 the ﬁgures include payments associated with inclusion of the base edition of the game in the PlayStation Plus Extra and Premium catalogues"
+    },
+    {
+      "code": "B15",
+      "fact": "The Witcher 3: Wild Hunt 的平台数据覆盖 2015-2025 的 PC、PlayStation、Xbox、Nintendo Switch，口径为 base version of the game sold separately and in GOTY, Complete edition bundles。",
+      "quote": "    2015           2016           2017           2018           2019         2020          2021         2022         2023         2024         2025\n\n\n                                   PC                        PlayStation            Xbox                   Nintendo Switch\n\n\n *Figures present the sales of The Witcher 3: Wild Hunt, including base version of the game sold separately and in GOTY, Complete edition bundles"
+    }
+  ],
+  "junk": []
+}

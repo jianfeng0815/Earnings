@@ -26,9 +26,18 @@ RANK = re.compile(r"畅销榜|免费榜|下载榜|下载榜首|榜第|榜单|榜
 QMAIN = None
 
 
-def norm(s):
+def norm(s, glyphs=False):
     s = str(s).replace("\u2212", "-").replace("（", "(").replace("）", ")").replace("，", ",").replace("％", "%")
-    return re.sub(r"\s+", "", s)
+    # PDF ligatures are one printed glyph for two letters; the published
+    # checker already maps them on the page body. Apply the same map to quotes.
+    s = s.translate(str.maketrans({"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl",
+                                   "\ufb03": "ffi", "\ufb04": "ffl", "\ufb05": "st",
+                                   "\ufb06": "st", "\u2019": "'", "\u2013": "-"}))
+    s = re.sub(r"\s+", "", s)
+    # Zero-width characters are PDF/HTML layout artifacts, not text; the
+    # published checker ignores them on the page body, so compare both sides
+    # the same way. Evidence quotes themselves stay verbatim.
+    return re.sub(r"[\u200b-\u200d\ufeff]", "", s) if glyphs else s
 
 
 def transcript_page(slug, fname, quote):
@@ -36,19 +45,35 @@ def transcript_page(slug, fname, quote):
 
     The 9000-character transcript block can span several printed pages, so the
     block's own page (its first line) is not necessarily the quote's page.
-    Locate the quote in the page-marker-free transcript and map that offset
-    back through the page markers.
+    Find the page whose own text contains the start of the quote. Transcripts
+    without printed page markers are one physical page; the published checker
+    treats their whole text as page 0.
     """
     p = TEXT / slug / fname
     raw = p.read_text(encoding="utf-8", errors="replace")
+    if not re.search(r"^=== PAGE \d+ ===", raw, flags=re.M):
+        return 0
     lines = raw.splitlines(keepends=True)
+    d = page_body(slug, fname, 0)[1]
+    nq = norm(quote, True)
+    # Successful candidates always quote one continuous 30-600 character
+    # excerpt. Use the longest printable prefix that is actually present on a
+    # single page, so hyphen wraps and doubled spaces cannot hide its page.
+    for cut in (120, 90, 60, 40):
+        prefix = nq[:cut]
+        if len(prefix) < 20:
+            break
+        hit = next((pg for pg in sorted(k for k in d if k)
+                    if prefix in norm(d[pg], True)), None)
+        if hit is not None:
+            return hit
     kept = [(i, l) for i, l in enumerate(lines) if not l.startswith("=== PAGE ")]
     merged = "".join(l for _, l in kept)
     chars, idxs = [], []
     for i, ch in enumerate(merged):
-        if not ch.isspace():
+        if not ch.isspace() and ch not in "\u200b\u200c\u200d\ufeff":
             chars.append(ch.lower()); idxs.append(i)
-    nq = norm(quote).lower()
+    nq = re.sub(r"[\u200b\u200c\u200d\ufeff\s]+", "", norm(quote)).lower()
     pos = "".join(chars).find(nq[:60])
     if pos < 0:
         return None
@@ -68,6 +93,8 @@ def page_body(slug, fname, pg):
     p = TEXT / slug / fname
     raw = p.read_text(encoding="utf-8", errors="replace")
     parts = re.split(r"^=== PAGE (\d+) ===.*$", raw, flags=re.M)
+    if len(parts) == 1:
+        return raw, {0: raw, 1: raw}
     d = {0: parts[0]}
     for i in range(1, len(parts) - 1, 2): d[int(parts[i])] = parts[i + 1]
     return d.get(pg, ""), d
@@ -97,13 +124,17 @@ def select(slug, q, items):
         pg = it.get("page", 0)
         if "transcript" in file:
             found = transcript_page(slug, file, quote)
-            if found: pg = found
-        body, _ = page_body(slug, file, pg)
-        if norm(quote) not in norm(body):
+            if found is not None:
+                pg = found
+        body, d = page_body(slug, file, pg)
+        nq, nb = norm(quote, True), norm(body, True)
+        # A transcript without printed page markers is one physical page (0);
+        # there is no next page to span into.
+        nxt = norm(page_body(slug, file, int(pg) + 1)[0], True) if pg else ""
+        if nq not in nb:
             # A quote may begin on one page and continue onto the next; the
             # published rule accepts that, but never a quote wholly elsewhere.
-            nxt, _ = page_body(slug, file, int(pg) + 1)
-            if norm(quote) not in norm(body + nxt) or norm(quote) in norm(nxt):
+            if nq not in nb + nxt or nq in nxt:
                 stat["drop_quote_not_on_page"] += 1; continue
         x = {"q": q, "type": t, "text": qtext, "speaker": str(it.get("speaker", "") or ""),
              "file": file, "page": pg, "quote": quote}

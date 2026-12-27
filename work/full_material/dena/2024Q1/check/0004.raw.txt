@@ -1,0 +1,31 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：2024 财年约三款以全球市场主要 IP 为中心的计划作品中，Pokémon Trading Card Game Pocket 是其中之一。",
+      "ok": true,
+      "reason": "引文为 C.1 连续摘录并覆盖两句整句，逐字含 approximately three titles planned for fiscal year 2024、One such title is Pokémon Trading Card Game Pocket；数字、财年、计划状态和范围一致，未加因果。"
+    },
+    {
+      "text": "新品管线：Pokémon Trading Card Game Pocket 是智能手机 Pokémon 卡牌游戏，计划于 2024 年发布。",
+      "ok": true,
+      "reason": "引文为 C.1 连续摘录并覆盖两句整句，逐字含 a Pokémon card game for smartphones、This game is scheduled for release in 2024；产品属性、日期和计划状态一致。"
+    },
+    {
+      "text": "产品数据：Pokémon Trading Card Game Pocket 预计支持共 9 种语言。",
+      "ok": true,
+      "reason": "引文为 C.1 连续摘录并覆盖三句整句，前文明确游戏名，后句逐字含 Nine total languages are expected to be supported；数字、共/预计状态和范围一致。"
+    },
+    {
+      "text": "业绩会问答：业绩会问答中提到，Pokémon Trading Card Game Pocket 由 The Pokémon Company 联合投资的子公司专注开发。",
+      "ok": false,
+      "reason": "引文为 C.1 连续摘录且覆盖整句，但来自管理层演示陈述，不是业绩会问答；要点称“业绩会问答中提到”不被逐字支持，也不是回答具体问题。"
+    }
+  ],
+  "missing": [],
+  "junk": [
+    {
+      "text": "业绩会问答：业绩会问答中提到，Pokémon Trading Card Game Pocket 由 The Pokémon Company 联合投资的子公司专注开发。",
+      "reason": "归类为业绩会问答且无具体问题或回答，原文实为管理层演示陈述；不属于管理层在业绩会上就游戏业务回答的具体问题。"
+    }
+  ]
+}
