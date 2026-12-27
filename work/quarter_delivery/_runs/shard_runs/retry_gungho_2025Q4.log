@@ -1,1 +1,12 @@
 UNIT gungho 2025Q4 files 3 blocks 48 chars 101569 batches 3
+FACTS gungho 2025Q4 (2, 13, 13)
+ASSEMBLE gungho 2025Q4 candidates 30 items 8
+AUDIT gungho 2025Q4 (1, 0, 0)
+AUDIT gungho 2025Q4 (0, 2, 0)
+AUDIT gungho 2025Q4 (2, 7, 7)
+VERIFY gungho 2025Q4 pass False errors 5 stats {'blocks': 48, 'batches': 3, 'source_chars': 102267, 'input_tokens': 70138, 'output_tokens': 263568, 'calls': 10, 'candidates': 30, 'facts': 72, 'facts_merged': 72, 'items': 8, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 5}
+  ERR 数字口径冲突: ['rev', 'current'] 原文给出 [19600.0, 93242.0] (['B11', 'C22'])
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [25730.0, 103600.0] (['B11', 'C22'])
+  ERR 数字口径冲突: ['op', 'current'] 原文给出 [-810.0, 5056.0] (['B11', 'C22'])
+  ERR 数字口径冲突: ['op', 'prior'] 原文给出 [2830.0, 17491.0] (['B11', 'C22'])
+  ERR 要点#8: no game-business anchor

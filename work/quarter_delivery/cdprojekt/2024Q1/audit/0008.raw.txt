@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：问the next Witcher game进展；MN答今年接近前期制作尾声，计划今年晚些时候进入制作。",
+      "ok": true,
+      "reason": "C.4连续引文覆盖Q6与MN回答第一整句；产品名、答者MN、this year/later this year及planning状态逐字支持，无数字/范围/额外因果，不属禁列类别。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.3",
+      "fact": "本季问答具体说明 Witcher REDkit（答述称 modkit）无直接变现策略、对PC免费提供，且主机不能modding。",
+      "quote": "With regard to the Witcher REDkit market. Is there a\nmonetization strategy here? Could you give us a view of how that will cost you, or how you think about\ncost structure? Is that a precursor of a longer-term strategy about modkits for CP or future games? And\na fairly longer-term question in terms of phasing your game releases – where do you think CD PROJEKT\nis trying to get in terms of how future releases will be phased? Just one large title, stop, one large title\n– or how do you think about that? Thank you.\n\nMN:  I’ll start with the first one – there is no direct monetization strategy behind the modkit; it’s\navailable free of charge for the PC and modding is not something you can do on consoles."
+    },
+    {
+      "code": "C.3",
+      "fact": "本季问答明确当前并行项目：CP2在Boston开发、Polaris主要在Europe开发、Sirius在Boston与TMF、The Witcher 1 remake与Canis Majoris [edit: there should be Fool’s Theory]合作；并计划提高发售cadence、期待release more titles，但不评论项目间隔。",
+      "quote": "MN: So here we can definitely comment – we already worked on two projects at the same time when\nworking on Phantom Liberty, because it was a game-size project, with almost 300 people working on\nit, as disclosed. At the same time, we had already been working on Polaris. So we have experience\nworking on more than one project; we are working on more an one project at this point in time as well;\nthere’s CP2 being developed in Boston; there’s Polaris being developed predominantly here in Europe,\nand obviously we have other projects with other teams – like Sirius, in Boston, with TMF; The Witcher\n1 remake done in cooperation with Canis Majoris [edit: there should be Fool’s Theory] – so you can\ndefinitely expect us to release more titles, and the cadence of launches is something we definitely plan\nto increase, although I will obviously not comment on the spacing between the projects timewise –\nand if there’s anything more that I missed in the question, feel free to guide me here – but that will be\nmy answer."
+    },
+    {
+      "code": "C.4",
+      "fact": "本季问答明确 Polaris / the next Witcher game 仍是role-playing game，但相对TW3会有变化、新方向和新内容。",
+      "quote": "Q9: Is the Polaris concept still a pure RPG or may there be some changes vs. The Witcher 3?\n\nMN: Polaris – the next Witcher game – is definitely still a role-playing game; however, obviously, there\nwill be some changes vs. TW3 – we don’t want to be stuck in the same spot; we always wanted to push\nthe boundaries and try to discover new ways of telling the story – so we want to move in new directions\nas well; you can expect new things in the next Witcher game as well."
+    }
+  ],
+  "junk": []
+}

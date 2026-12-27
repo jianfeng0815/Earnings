@@ -1,1 +1,16 @@
 UNIT remedy 2026Q2 files 4 blocks 84 chars 245411 batches 8
+FACTS remedy 2026Q2 (3, 11, 11)
+ASSEMBLE remedy 2026Q2 candidates 69 items 8
+AUDIT remedy 2026Q2 (1, 0, 2)
+AUDIT remedy 2026Q2 (0, 4, 2)
+AUDIT remedy 2026Q2 (3, 0, 0)
+AUDIT remedy 2026Q2 (2, 0, 6)
+AUDIT remedy 2026Q2 (4, 0, 5)
+AUDIT remedy 2026Q2 (5, 0, 3)
+AUDIT remedy 2026Q2 (6, 3, 5)
+AUDIT remedy 2026Q2 (7, 2, 6)
+VERIFY remedy 2026Q2 pass False errors 4 stats {'blocks': 84, 'batches': 8, 'source_chars': 246616, 'input_tokens': 128179, 'output_tokens': 666416, 'calls': 24, 'candidates': 69, 'facts': 71, 'facts_merged': 71, 'items': 8, 'items_rejected_by_published_rules': 2, 'audit_missing_locatable': 28, 'audit_missing_rejected_by_content_rules': 10, 'read_batches_without_candidates': 8}
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: 榜单/第三方口径
+  ERR 要点#6: no game-business anchor
+  ERR 复核发现未进表的重点: Alan Wake 2 在 second quarter 期间 consumer sales passed over 3 (C11)

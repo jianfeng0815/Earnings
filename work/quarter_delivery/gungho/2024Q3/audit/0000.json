@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《The Ragnarok》2024年9月9日韩国上线；《Ragnarok X》2024年9月13日中国上线，并准备11月20日国内上线，计划In 2024发布。",
+   "ok": false,
+   "reason": "A5仅逐字支持《The Ragnarok》September 9, 2024韩国、《Ragnarok X》September 13, 2024中国已发布；A5引文是从句片段不覆盖整句。本批原文块无B21，November 20、domestic launch、In 2024及计划状态无法核验，按不确定判false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A5",
+   "fact": "《Puzzle & Dragons》添加新地下城并举办包含知名角色联动的活动。",
+   "quote": " Regarding “Puzzle & Dragons”, we have been making efforts for ensuring players continue to enjoy the game over\nthe long term such as adding the new dungeons and holding events including collaborations with famous characters\nfrom other companies."
+  },
+  {
+   "code": "A5",
+   "fact": "日本Ragnarok相关在营标题《Ragnarok Online》等持续举办活动和更新；《Ragnarok X》宣布在日本发行并已开启预注册。",
+   "quote": " As for Ragnarok-related titles in Japan, events and updates continued to be held for “Ragnarok Online” and other\ntitles in service, and “Ragnarok X” was announced for release in Japan, and pre-registration has begun."
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《The Ragnarok》2024年9月9日韩国上线；《Ragnarok X》2024年9月13日中国上线，并准备11月20日国内上线，计划In 2024发布。",
+   "reason": "整条把A5已发生上线与本批原文块不可核验的B21/November 20/domestic launch/In 2024计划信息拼在一起，且basis非整句，不满足入表要求，应删除或重做。"
+  }
+ ]
+}

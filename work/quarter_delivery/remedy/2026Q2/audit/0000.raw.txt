@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：Remedy于2026年6月宣布CONTROL Resonant将在2026年9月24日全球发行",
+      "ok": true,
+      "reason": "A2引文为连续整句，逐字含In June 2026、CONTROL Resonant、will launch worldwide、on September 24, 2026；宣布与计划发行状态一致。"
+    },
+    {
+      "text": "新品管线：管线：CONTROL Resonant、Max Payne 1&2 remake全面制作；New project制作就绪",
+      "ok": true,
+      "reason": "A5连续摘录覆盖表头及三行，逐字列明CONTROL Resonant、New project、Max Payne 1&2 remake及Full production/Production readiness；产品名与状态一致。"
+    },
+    {
+      "text": "产品数据：CONTROL Resonant截至2026年8月11日跨平台愿望单超150万，预购已开启",
+      "ok": true,
+      "reason": "A4小节为CONTROL Resonant，引文连续覆盖完整相关句；As of August 11th, 2026、over 1.5 million wishlists across platforms、Pre-orders opened均逐字支持日期、数量、范围和已开启状态。"
+    },
+    {
+      "text": "战略指引：CONTROL Resonant首日登陆所有主要平台，为Remedy首次；标准版59.99美元，为史上最本地化产品",
+      "ok": false,
+      "reason": "本批A4仅支持CONTROL Resonant will be available across all major platforms from day one与有吸引力定价；D.1引文不在本批原文块，Remedy首次、$59.99标准版、most localized product ever无法由本批连续原文核验，且价格与最本地化产品的拼接范围不一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A5",
+      "fact": "Control在Q2保持销售动能并较比较期增长",
+      "quote": "Control continued its sales momentum in Q2 and delivered growth to the comparison\nperiod."
+    },
+    {
+      "code": "A5",
+      "fact": "Alan Wake 2在Q2生命周期销量超过300万份",
+      "quote": "Alan Wake 2's lifetime sales\nexceeded 3 million copies during Q2."
+    }
+  ],
+  "junk": [
+    {
+      "text": "战略指引：CONTROL Resonant首日登陆所有主要平台，为Remedy首次；标准版59.99美元，为史上最本地化产品",
+      "reason": "整条作为本批可核验要点不该进表：A4只能核验首日全主要平台及有吸引力定价，D.1引文不在本批原文块，Remedy首次、59.99美元和most localized product ever均不能按本批原文块核验。"
+    }
+  ]
+}

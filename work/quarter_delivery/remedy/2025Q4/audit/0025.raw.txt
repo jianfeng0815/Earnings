@@ -1,0 +1,42 @@
+{
+  "verdicts": [
+    {
+      "text": "业绩会问答：问2026指引假设，答开发费取决于游戏里程碑，Control Resonant发行对达标影响大",
+      "ok": true,
+      "reason": "引文为H.3连续摘录，问题、Santtu Kallionpää答者标题及正文完整；2026 guidance、development fees depend fully on game milestones、launch of Control Resonant has a big impact on reaching the guidance均逐字支持，且有具名产品发行事实，非纯财务复述。"
+    },
+    {
+      "text": "业绩会问答：问《CONTROL Resonant》回本前分成，答按Remedy与Annapurna投资比例回本，含营销更多投入影响回本期份额",
+      "ok": false,
+      "reason": "basis虽为连续片段，但以 about... 问句中段开始，未覆盖该问句整句，且在答者正文后续 This is the level... 整句前截断；产品名《CONTROL Resonant》也非原文 Control Resonant，逐字核对不确定。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "H.3",
+      "fact": "Control Resonant已表示2026年推出，游戏进度pretty far；管理层不披露具体launch windows或更多细节。",
+      "quote": "Super. Then can you tell us more about Control Resonant's current production phase? Is the game being polished for release at the moment, or where does the production stand?\n\n### Markus Mäki (Interim CEO, Remedy Entertainment)\n\nWell, obviously, we've said that the game is coming out in 2026, and we are also aware of what else is coming out in 2026. So I think people can fairly closely guesstimate kind of the launch windows. We're not going to tell anything about those. But if we are confident that we will get the game out in 2026 with high quality, with spectacular quality, as I said, the game is pretty far. I won't go into more specifics than that."
+    },
+    {
+      "code": "H.3",
+      "fact": "Resonant作为not safe sequel，管理层称距Control 1推出已6+年，不能做完全相同内容，团队有自身愿景。",
+      "quote": "Very good. And then the actual game itself, can you comment on some of the factors that influenced the changes in the genre, the character, and the gameplay? Resonant was announced well and was received well, but it's definitely not a safe sequel.\n\n### Markus Mäki (Interim CEO, Remedy Entertainment)\n\nYeah, I think while you kind of stole my words about the not safe sequel there, I think you have to kind of also look at kind of the timing. It's been now 6+ years since Control 1 was launched. I don't think you can do the exact same thing and expect good results. We have a really, the team has always had a really exciting vision of what they want to build out of it."
+    },
+    {
+      "code": "H.3",
+      "fact": "original Control去年销量超过100万份；管理层不披露平均售价，但称其为six-year-old game，折扣很深、平均售价不高。",
+      "quote": "Great. Then Santtu, the original Control sold over a million copies last year, but what was the average price for those sales?\n\n### Santtu Kallionpää (CFO, Remedy Entertainment)\n\nWell, we haven't been sharing kind of average prices on this level, but I guess it's clear we are talking about a six-year-old game now. The discounts that have been implemented for the game to kind of boost the sales, they have been pretty deep. So we are not at this point talking about high average prices."
+    },
+    {
+      "code": "H.4",
+      "fact": "本季问答明确说明Control Resonant完全不使用生成式AI内容；Remedy内部对不同工艺调查AI工具。",
+      "quote": "There is varied interest in different crafts at Remedy into investigating these AI tools. I do know and I can say that, for example, Control Resonant does not use generative AI content at all. But making far-reaching promises about the future, I think, is pretty hard at this point."
+    }
+  ],
+  "junk": [
+    {
+      "text": "业绩会问答：问《CONTROL Resonant》回本前分成，答按Remedy与Annapurna投资比例回本，含营销更多投入影响回本期份额",
+      "reason": "引文从问句中段起并在回答正文后续整句前截断，产品名大小写/书名号与原文不一致，按该要点和basis不满足逐字及完整句覆盖要求，不应入表。"
+    }
+  ]
+}

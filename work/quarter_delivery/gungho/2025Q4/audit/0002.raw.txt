@@ -1,0 +1,77 @@
+{
+  "verdicts": [
+    {
+      "text": "新品管线：《LET IT DIE: INFERNO》：财报列2025年12月4日发布；演示列2025年12月3日上线，多语言全球服务",
+      "ok": false,
+      "reason": "B6 不在本批原文，12/4 无法核验；C11 只支持 Dec 3 上线与多语言全球服务，basis 未覆盖财报整句。"
+    },
+    {
+      "text": "新品管线：《Ragnarok: Twilight》10/23东南亚；《Ragnarok: Back to Glory》12/25；RAGNAROK ONLINE 3 10/21中国ISBN",
+      "ok": true,
+      "reason": "C13 basis 各段为连续摘录并覆盖完整事实句/字段，逐字支持三个产品名、October 23rd in Southeast Asia、December 25th in China、October 21st Received an ISBN in China；无因果/答者扩张。"
+    },
+    {
+      "text": "产品数据：《LET IT DIE》9 million DLs；《Ninjala》11million DLs",
+      "ok": true,
+      "reason": "C10 basis 各段为连续摘录并覆盖完整事实句/字段，支持『LET IT DIE』/9 million/DLs 与『Ninjala』/11million/DLs；为产品 KPI，无因果/答者扩张。"
+    },
+    {
+      "text": "产品数据：《LET IT DIE: INFERNO》登陆PlayStation®5/Steam®，发售3个版本，Standard Edition $24.99，支持多语言",
+      "ok": true,
+      "reason": "C11 basis 各段为连续摘录并覆盖完整事实句/字段，支持 Platform: PlayStation®5 / Steam®、Selling 3 editions、Standard Edition $24.99 与 Supported language 列表；无因果/答者扩张。"
+    },
+    {
+      "text": "产品数据：《Puzzle & Dragons》4Q后三段联动：10/24-11/10、11/21-12/8、12/19-2026/1/5；11-12月5,000days庆典",
+      "ok": true,
+      "reason": "C16/C17 basis 各段为连续摘录并覆盖完整事实句/字段，支持 Main Events after 4Q、Collaboration 及三段日期，也支持 5,000days Anniversary 与 from November to December；held 状态一致。"
+    },
+    {
+      "text": "战略指引：2026.1Q后：《Ragnarok X：Next Generation》1/14欧洲中东和北非上线；《Ragnarok: The New World》1/15台港澳上线",
+      "ok": true,
+      "reason": "C14 basis 各段为连续摘录并覆盖完整事实句/字段，支持 After 2026.1Q、两个产品名、January 14 launched Europe, Middle East and North Africa 与 January 15 launched Taiwan, Hong Kong, Macau；上线/范围一致。"
+    },
+    {
+      "text": "战略指引：2026.1Q后：《Ragnarok Abyss》计划China、台港澳上线；《RAGNAROK ONLINE 3》计划China上线",
+      "ok": true,
+      "reason": "C14 basis 各段为连续摘录并覆盖完整事实句/字段，支持 Planned to be launched、in China、Taiwan, Hong Kong, Macau 与两个产品名；计划状态和范围一致。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C11",
+      "fact": "《LET IT DIE: INFERNO》发售版本还包括 Deluxe Edition $44.99、Ultimate Edition $59.99。",
+      "quote": "■Deluxe Edition $44.99 ■Ultimate Edition $59.99"
+    },
+    {
+      "code": "C12",
+      "fact": "《LET IT DIE: INFERNO》售后举办 Team Battle Mode “KIL Match”。",
+      "quote": "■Team Battle Mode “KIL Match” was held"
+    },
+    {
+      "code": "C12",
+      "fact": "《LET IT DIE: INFERNO》售后开启 Season 1 Kickoff。",
+      "quote": "■Season 1 Kickoff"
+    },
+    {
+      "code": "C12",
+      "fact": "《LET IT DIE: INFERNO》当前服务根据用户反馈进行更新。",
+      "quote": "Currently in Service with Update from User’s Feedbacks"
+    },
+    {
+      "code": "C16",
+      "fact": "《Puzzle & Dragons》4Q后 Main Events 还列有 2025/10/13-31（Original）、2025/11/1-12/31、2025/12/8-25 档期。",
+      "quote": "2025/10/13-31                                                                        2025/12/8-25\n\n\n        Original\n                                                   2025/11/1-12/31"
+    },
+    {
+      "code": "C18",
+      "fact": "《Ragnarok X》1st Anniversary、《RAGNAROK ONLINE》23rd Anniversary，并通过 Updates/holding events 维持活跃用户、通过 Anniversary events and Campaigns 提升用户活跃。",
+      "quote": "“Ragnarok X” 1st Anniversary        “RAGNAROK ONLINE” 23rd Anniversary\n\n\n\n                                                Maintain the Active Users through theIncrease the User Activities through the\n                                             Updates and holding events!!Anniversary events and Campaigns!!"
+    },
+    {
+      "code": "C19",
+      "fact": "『RAGNAOK ONLINE 3』正在准备日本服务。",
+      "quote": "『RAGNAOK ONLINE 3』\n                  Preparations are\n                currently underway for\n                  Service in Japan!!"
+    }
+  ],
+  "junk": []
+}

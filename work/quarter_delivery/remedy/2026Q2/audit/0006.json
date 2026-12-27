@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Alan Wake 2 Q2期间累计销量突破300万份，Q2版税全来自消费者销售且无平台交易应计",
+   "ok": true,
+   "reason": "D.1 引文为同一段连续完整句；Alan Wake 2、three million lifetime copies sold during the second quarter、Q2 royalties entirely from consumer sales、No platform deal accruals 逐字对应，发生状态和强度一致，未引入答者或额外因果。"
+  },
+  {
+   "text": "产品数据：Control上市第七年Q2同比增长，销量超600万份、生命周期玩家超2000万",
+   "ok": true,
+   "reason": "D.1 引文连续完整；seventh year on the market、grew year-on-year in Q2、Over six million copies sold、more than 20 million lifetime players 与要点数字、范围、状态逐字一致，无不当答者或因果。"
+  },
+  {
+   "text": "战略指引：CONTROL Resonant首日登陆所有主要平台，为Remedy首次；标准版59.99美元，为史上最本地化产品",
+   "ok": false,
+   "reason": "A4 不在本批原文块；D.1 首条 basis 在 'This is our most localized product ever' 处截断原文整句，且 CONTROL Resonant 未由合格的 D.1 引文逐字给出；虽无额外答者或因果，但产品名、计划状态与整句覆盖不足。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "D.1",
+   "fact": "CONTROL Resonant 定档 9月24日全球上线，Remedy 开发并自发行 Control 续作；发售日于 6月 State of Play 预告片公布。",
+   "quote": "So let's talk about this quarter was all about CONTROL Resonant, launches worldwide on September 24th. We can now finally speak about the date. This is Remedy developing and self-publishing the sequel to Control, our own IP, our own voice, and our most ambitious release to date. We revealed the launch date with a trailer shown at State of Play in June."
+  },
+  {
+   "code": "D.1",
+   "fact": "CONTROL Resonant 本季明确的产品级玩法变化是转向更快近战动作、不同类型玩法，并通过试玩 demo 得到验证。",
+   "quote": "One thing I want to highlight here, the move to faster kind of melee action, different type of gameplay was the most debated aspect at announcement for good reason. It was something new for Remedy, but something we learned with this demo is that this has become one of the most positive feedback we got on the game, which is excellent to see."
+  },
+  {
+   "code": "D.1",
+   "fact": "截至业绩会日 CONTROL Resonant 跨平台愿望单超 150万；6月活动窗口中，中文市场为其 Steam 单位预购第二大市场。",
+   "quote": "Interest has matched the sentiment. As of today, we have over 1.5 million wish lists across platforms. Wish list growth, as you know, typically tracks campaign activity, which will keep intensifying further in Q3, so only bigger numbers to come. During the campaign window in June, our analytics showed that CONTROL Resonant was among the top three most pre-ordered games on PlayStation in the U.S., Germany, and Brazil. Chinese-speaking markets are our second-largest market in Steam unit pre-orders."
+  },
+  {
+   "code": "D.1",
+   "fact": "本季 FBC: Firebreak 大部分销售为订阅服务协议收入应计，并继续在 Xbox Game Pass 和 PlayStation Plus 提供。",
+   "quote": "On FBC: Firebreak, unfortunately, this is the main driver of the year-on-year decline in game sales and royalties because, as mentioned previously, the comparison quarter contained its launch and the initial accruals that came with it. This quarter, most of Firebreak's sales were revenue accruals from our subscription service agreements, and the game continues to be available on Xbox Game Pass and PlayStation Plus."
+  },
+  {
+   "code": "D.1",
+   "fact": "Max Payne 1 & 2 Remake 与 Rockstar Games 合作仍处于全面制作阶段。",
+   "quote": "Naturally, all eyes are on CONTROL Resonant, but it's important to remember that we are a multi-project studio. Max Payne 1 & 2 Remake remains in full production with Rockstar Games, and our new project moved to production readiness, the next stage gate on our development framework."
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：CONTROL Resonant首日登陆所有主要平台，为Remedy首次；标准版59.99美元，为史上最本地化产品",
+   "reason": "当前形式含本批不可核验的 A4 引文和截断的 D.1 引文，以战略指引包装且产品名、计划状态未由合格引文逐字支持，不能作为可核验产品事实进表。"
+  }
+ ]
+}

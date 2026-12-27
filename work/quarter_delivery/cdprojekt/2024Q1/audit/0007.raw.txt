@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：Q1 2024《CP 2077 + expansion》销售额146235，较Q1 2023增94%。",
+      "ok": true,
+      "reason": "B9表头与CP行连续摘录逐字给出Q1 2024 146 235、Q1 2023 75 396、变化70 839/94%，产品名和同比范围一致。"
+    },
+    {
+      "text": "产品数据：Q1 2024《The Witcher 1, 2, 3 + expansions》销售额减少19840、降41%。",
+      "ok": true,
+      "reason": "B9表头与连续产品行逐字给出Q1 2023 48 065、Q1 2024 28 226、变化-19 840/-41%，产品名和同比范围一致。"
+    },
+    {
+      "text": "业绩会问答：问CP是否开发结束及再出扩展；管理层答不再规划expansions，转向sequel。",
+      "ok": true,
+      "reason": "C.2连续摘录含MN回答正文；'we’re not planning any more expansions'与'moving on to what Cyberpunk future is, in terms of a sequel'逐字支持计划状态，问句覆盖CP/second expansion。"
+    },
+    {
+      "text": "分析：Phantom Liberty发行与《Cyberpunk 2077》免费试用，有助于解释CP 2077 + expansion销售额增长。",
+      "ok": false,
+      "reason": "A10/A16引文不在本批块；B9只列CP行销售额，C.1只说免费试玩显著提升overall sales，未支持Phantom Liberty发行与免费试用共同解释146235/94%增长的因果强度，且A16指向Q4 2023往期强销。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "C.1",
+      "fact": "3月最后周末，Xbox/PlayStation合作让现世代主机玩家可免费游玩《Cyberpunk 2077》；这是本季报告披露的产品级免费试玩活动。",
+      "quote": "In March we ran a short but intensive campaign to support continued sales of Cyberpunk 2077. In cooperation with Xbox and PlayStation, the game was made available to all owners of current-generation consoles to play for free during the final weekend of March."
+    },
+    {
+      "code": "C.1",
+      "fact": "5月21日上线《The Witcher 3: Wild Hunt》的 REDkit 模组工具。",
+      "quote": "Just a week ago, on May 21, we launched REDkit – a modding tool for The Witcher 3: Wild Hunt."
+    },
+    {
+      "code": "C.1",
+      "fact": "本季明确产品级变化：《Cyberpunk 2077》与《Phantom Liberty》修复/更新已完成，维护团队类别从图表消失、开发者转派其他项目。",
+      "quote": "The most visible difference versus the previous update concerns the team responsible for maintaining Cyberpunk 2077 and Phantom Liberty. As we finished fixing and updating the game, the corresponding category has disappeared from the chart and developers have been reassigned to other projects."
+    },
+    {
+      "code": "C.2",
+      "fact": "业绩会问答中MN说明Polaris用UE/Unreal开发状态良好，仍需开发游戏专用工具，与Epic合作符合预期，UE5使团队可聚焦内容与叙事。",
+      "quote": "MN: Hi; Michał Nowakowski. I’ll try to go through the first two questions, and let me refocus the third one. So, first – and please correct me if I’m framing the question wrong – but the way I took it is, you’re asking how we feel about developing Polaris with UE and whether there are any challenges perceived, and so on. So, assuming this was the question – we feel good with Unreal. There’s obviously still a lot of development, including development of some tools specific to the game, which, by the way, is something we would be doing even using our own technology; the collaboration with Epic is quite unique – at this point in time it’s giving us exactly what we had been hoping for; there are moments when we collaborate on things with them; there are many moments when we do things on our own, but most importantly, the core foundation of technology is not something that is our core burden – which was the case when we were developing our own proprietary tech. It gives us space to focus on creating content and figuring out how to tell stories in our games. So we feel good – we feel we’re in a fine spot with UE5."
+    }
+  ],
+  "junk": [
+    {
+      "text": "分析：Phantom Liberty发行与《Cyberpunk 2077》免费试用，有助于解释CP 2077 + expansion销售额增长。",
+      "reason": "这是因果分析而非具体产品事实；A10/A16不在本批块，C.1只称免费试用显著提升overall sales，B9只给CP销售行，未把往期Phantom Liberty发行/免费试用与146235/94%增长逐字连接，属与引文不一致的因果和范围。"
+    }
+  ]
+}

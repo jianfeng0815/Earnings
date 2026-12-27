@@ -1,0 +1,160 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "196",
+   "factor": 100,
+   "src": "C22",
+   "row": "Net Sales",
+   "col": "2025.4Q",
+   "quote": "196",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 22
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "257.3",
+   "factor": 100,
+   "src": "C22",
+   "row": "Net Sales",
+   "col": "2024.4Q",
+   "quote": "257.3",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 22
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "-8.1",
+   "factor": 100,
+   "src": "C22",
+   "row": "Operating Profit",
+   "col": "2025.4Q",
+   "quote": "-8.1",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 22
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "28.3",
+   "factor": 100,
+   "src": "C22",
+   "row": "Operating Profit",
+   "col": "2024.4Q",
+   "quote": "28.3",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 22
+  },
+  {
+   "m": "rev_gravity",
+   "period": "current",
+   "raw": "11,893",
+   "factor": 1,
+   "src": "C23",
+   "row": "Gravity",
+   "col": "4Q",
+   "quote": "11,893",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 23
+  },
+  {
+   "m": "rev_gravity",
+   "period": "prior",
+   "raw": "12,827",
+   "factor": 1,
+   "src": "C23",
+   "row": "Gravity",
+   "col": "4Q",
+   "quote": "12,827",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 23
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "current",
+   "raw": "7,752",
+   "factor": 1,
+   "src": "C23",
+   "row": "Excluding Gravity",
+   "col": "4Q",
+   "quote": "7,752",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 23
+  },
+  {
+   "m": "rev_ex_gravity",
+   "period": "prior",
+   "raw": "12,909",
+   "factor": 1,
+   "src": "C23",
+   "row": "Excluding Gravity",
+   "col": "4Q",
+   "quote": "12,909",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 23
+  },
+  {
+   "m": "pipeline_titles",
+   "period": "current",
+   "raw": "9",
+   "factor": 1,
+   "src": "C8",
+   "row": "9 New Pipelines",
+   "col": "Development Status of Global Title",
+   "quote": "9 New Pipelines",
+   "file": "2025Q4_presentation_GungHo_Presentation.txt",
+   "page": 8
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "151,333",
+   "factor": 1,
+   "src": "B19",
+   "row": "Total Net Assets (Million yen)",
+   "col": "Fiscal Year 2025",
+   "quote": "151,333",
+   "file": "2025Q4_earnings_GungHo_Financial_Results_2.txt",
+   "page": 19
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "153,535",
+   "factor": 1,
+   "src": "B19",
+   "row": "Total Net Assets (Million yen)",
+   "col": "Fiscal Year 2024",
+   "quote": "153,535",
+   "file": "2025Q4_earnings_GungHo_Financial_Results_2.txt",
+   "page": 19
+  },
+  {
+   "m": "nci",
+   "period": "current",
+   "raw": "(28,315)",
+   "factor": -1,
+   "src": "B19",
+   "row": "(Amount from minority interests (Million yen))",
+   "col": "Fiscal Year 2025",
+   "quote": "(28,315)",
+   "file": "2025Q4_earnings_GungHo_Financial_Results_2.txt",
+   "page": 19
+  },
+  {
+   "m": "nci",
+   "period": "prior",
+   "raw": "(24,759)",
+   "factor": -1,
+   "src": "B19",
+   "row": "(Amount from minority interests (Million yen))",
+   "col": "Fiscal Year 2024",
+   "quote": "(24,759)",
+   "file": "2025Q4_earnings_GungHo_Financial_Results_2.txt",
+   "page": 19
+  }
+ ]
+}

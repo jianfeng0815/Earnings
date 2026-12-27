@@ -1,0 +1,34 @@
+{
+ "facts": [
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "3.9",
+   "factor": 1,
+   "src": "G29",
+   "row": "EBIT(EURm)",
+   "col": "Q4 2025",
+   "quote": "3.9    EURm  6"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "-1.4",
+   "factor": 1,
+   "src": "G29",
+   "row": "EBIT(EURm)",
+   "col": "Q4 2024",
+   "quote": "-12.8         -1.4              0"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "6",
+   "factor": 1,
+   "src": "G29",
+   "row": "EBITDA (EURm)",
+   "col": "Q4 2025",
+   "quote": "3.9    EURm  6"
+  }
+ ]
+}
