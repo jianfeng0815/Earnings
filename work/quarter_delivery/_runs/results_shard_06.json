@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "century",
+  "quarter": "2023Q1",
+  "returncode": 0,
+  "elapsed_s": 119.0,
+  "log": "work\\quarter_delivery\\_runs\\shard_runs\\century_2023Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 10,
+   "batches": 1,
+   "source_chars": 26795,
+   "input_tokens": 26735,
+   "output_tokens": 23141,
+   "calls": 4,
+   "candidates": 0,
+   "facts": 62,
+   "facts_merged": 62,
+   "items": 0,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 0,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 3
+  },
+  "tail": " century 2023Q1 (0, 0, 0)\nVERIFY century 2023Q1 pass True errors 0 stats {'blocks': 10, 'batches': 1, 'source_chars': 26795, 'input_tokens': 26735, 'output_tokens': 23141, 'calls': 4, 'candidates': 0, 'facts': 62, 'facts_merged': 62, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}\n"
+ }
+]

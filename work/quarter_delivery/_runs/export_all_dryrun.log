@@ -1,0 +1,131 @@
+PASS_UNITS 37 COMPANIES 33 QUARTERS {'2023Q1': 1, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 1, '2024Q2': 0, '2024Q3': 0, '2024Q4': 0, '2025Q1': 1, '2025Q2': 0, '2025Q3': 0, '2025Q4': 0, '2026Q1': 1, '2026Q2': 0, '2026Q3': 33}
+APPLY bandai 2026Q3 facts 11 info 8
+PAGE_FIX bandai 2026Q3 0 2
+APPLY bilibili 2026Q3 facts 39 info 5
+PAGE_FIX bilibili 2026Q3 1 4
+APPLY capcom 2026Q3 facts 9 info 7
+PAGE_FIX capcom 2026Q3 0 2
+APPLY cdprojekt 2026Q3 facts 37 info 8
+PAGE_FIX cdprojekt 2026Q3 0 3
+APPLY century 2023Q1 facts 37 info 0
+APPLY century 2024Q1 facts 37 info 0
+APPLY century 2025Q1 facts 37 info 0
+APPLY century 2026Q1 facts 37 info 0
+APPLY century 2026Q3 facts 17 info 0
+APPLY cyberagent 2026Q3 facts 19 info 1
+APPLY dena 2026Q3 facts 40 info 5
+APPLY embracer 2026Q3 facts 40 info 6
+APPLY gbits 2026Q3 facts 19 info 5
+APPLY giant 2026Q3 facts 18 info 0
+APPLY gungho 2026Q3 facts 6 info 5
+APPLY kaiying 2026Q3 facts 21 info 1
+APPLY kakaogames 2026Q3 facts 34 info 8
+APPLY kingsoft 2026Q3 facts 0 info 3
+APPLY koeitecmo 2026Q3 facts 36 info 5
+APPLY konami 2026Q3 facts 5 info 7
+APPLY mixi 2026Q3 facts 30 info 6
+APPLY ncsoft 2026Q3 facts 28 info 8
+APPLY neowiz 2026Q3 facts 17 info 5
+APPLY netmarble 2026Q3 facts 36 info 8
+APPLY nexon 2026Q3 facts 37 info 8
+PAGE_FIX nexon 2026Q3 0 2
+APPLY paradox 2026Q3 facts 38 info 6
+APPLY pearlabyss 2026Q3 facts 31 info 8
+APPLY perfect 2026Q3 facts 13 info 5
+APPLY playtika 2026Q3 facts 37 info 3
+APPLY remedy 2026Q3 facts 39 info 5
+APPLY sea 2026Q3 facts 40 info 4
+APPLY segasammy 2026Q3 facts 27 info 7
+PAGE_FIX segasammy 2026Q3 0 2
+APPLY shenzhou 2026Q3 facts 19 info 0
+APPLY shiftup 2026Q3 facts 34 info 8
+APPLY square 2026Q3 facts 6 info 8
+PAGE_FIX square 2026Q3 0 6
+APPLY wemade 2026Q3 facts 37 info 4
+BUILD_COMPANIES 43
+tencent: facts=539 info=77 ok=132 chk=0 err=0
+netease: facts=428 info=86 ok=126 chk=0 err=0
+sony: facts=496 info=82 ok=158 chk=8 err=0
+nintendo: facts=619 info=75 ok=142 chk=0 err=0
+microsoft: facts=178 info=54 ok=45 chk=4 err=0
+ea: facts=365 info=67 ok=100 chk=0 err=0
+taketwo: facts=826 info=87 ok=350 chk=7 err=0
+roblox: facts=1094 info=85 ok=436 chk=4 err=0
+krafton: facts=575 info=88 ok=269 chk=2 err=0
+nexon: facts=37 info=8 ok=0 chk=0 err=0
+capcom: facts=9 info=15 ok=0 chk=0 err=0
+37: facts=406 info=42 ok=142 chk=1 err=0
+century: facts=463 info=18 ok=64 chk=0 err=0
+gbits: facts=391 info=54 ok=71 chk=4 err=0
+perfect: facts=550 info=34 ok=122 chk=0 err=0
+bilibili: facts=683 info=62 ok=118 chk=37 err=0
+bandai: facts=528 info=39 ok=82 chk=0 err=0
+square: facts=380 info=70 ok=42 chk=0 err=0
+segasammy: facts=449 info=67 ok=88 chk=1 err=0
+ubisoft: facts=658 info=86 ok=174 chk=9 err=0
+ncsoft: facts=273 info=69 ok=49 chk=0 err=0
+netmarble: facts=502 info=75 ok=109 chk=6 err=0
+sea: facts=752 info=63 ok=167 chk=43 err=0
+cdprojekt: facts=398 info=71 ok=45 chk=46 err=0
+giant: facts=83 info=4 ok=0 chk=0 err=0
+kaiying: facts=80 info=8 ok=0 chk=0 err=0
+shenzhou: facts=19 info=0 ok=0 chk=0 err=0
+cyberagent: facts=59 info=9 ok=0 chk=0 err=0
+konami: facts=5 info=7 ok=0 chk=0 err=0
+koeitecmo: facts=36 info=5 ok=0 chk=0 err=0
+embracer: facts=82 info=14 ok=0 chk=0 err=0
+pearlabyss: facts=31 info=8 ok=0 chk=0 err=0
+wemade: facts=37 info=4 ok=0 chk=0 err=0
+neowiz: facts=17 info=5 ok=0 chk=0 err=0
+gungho: facts=6 info=5 ok=0 chk=0 err=0
+mixi: facts=30 info=6 ok=0 chk=0 err=0
+paradox: facts=38 info=6 ok=0 chk=0 err=0
+remedy: facts=39 info=5 ok=0 chk=0 err=0
+playtika: facts=37 info=3 ok=0 chk=0 err=0
+shiftup: facts=366 info=60 ok=41 chk=12 err=0
+kakaogames: facts=502 info=63 ok=84 chk=28 err=0
+dena: facts=393 info=39 ok=77 chk=4 err=0
+kingsoft: facts=0 info=3 ok=0 chk=0 err=0
+saved work\quarter_delivery\_all_dryrun.xlsx
+
+CHECK_ALL {'sheets': 43, 'items_checked': 5950, 'errors': 180, 'per_quarter': {'2023Q1': 290, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 551, '2024Q2': 403, '2024Q3': 449, '2024Q4': 364, '2025Q1': 415, '2025Q2': 446, '2025Q3': 446, '2025Q4': 380, '2026Q1': 413, '2026Q2': 441, '2026Q3': 1352}}
+  ERR gbits 2024Q4 rev=877.40092094 未在 吉比特!2024Q4 列找到或批注缺来源
+  ERR gbits 2024Q4 np_attr=287.41857147 未在 吉比特!2024Q4 列找到或批注缺来源
+  ERR gbits 2024Q4 np_attr_ex=263.76565043 未在 吉比特!2024Q4 列找到或批注缺来源
+  ERR gbits 2024Q4 ocf=421.6168516 未在 吉比特!2024Q4 列找到或批注缺来源
+  ERR bilibili 2024Q1 cogs=4059.24 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 opex=2423.956 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 sm_exp=927.059 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 ga_exp=531.777 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 rd_exp=965.12 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 op_profit=818.596 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 adj_op_profit=512.234 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 pbt=763.069 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 tax=1.562 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 net_profit=764.631 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 np_attr=748.545 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q1 adj_net_profit=455.882 未在 哔哩哔哩!2024Q1 列找到或批注缺来源
+  ERR bilibili 2024Q2 other_inc=-29.168 未在 哔哩哔哩!2024Q2 列找到或批注缺来源
+  ERR bilibili 2024Q2 np_attr=-608.7 未在 哔哩哔哩!2024Q2 列找到或批注缺来源
+  ERR bilibili 2024Q3 cogs=4758.434 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 opex=2613.865 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 sm_exp=1202.407 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 ga_exp=505.386 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 rd_exp=906.072 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 op_profit=66.679 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 pbt=88.224 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q3 net_profit=79.805 未在 哔哩哔哩!2024Q3 列找到或批注缺来源
+  ERR bilibili 2024Q4 cogs=4945.945 未在 哔哩哔哩!2024Q4 列找到或批注缺来源
+  ERR bilibili 2024Q4 opex=2661.775 未在 哔哩哔哩!2024Q4 列找到或批注缺来源
+  ERR bilibili 2024Q4 sm_exp=1236.593 未在 哔哩哔哩!2024Q4 列找到或批注缺来源
+  ERR bilibili 2024Q4 ga_exp=505.861 未在 哔哩哔哩!2024Q4 列找到或批注缺来源
+  ERR bilibili 2024Q4 rd_exp=919.321 未在 哔哩哔哩!2024Q4 列找到或批注缺来源
+  ERR bilibili 2025Q1 cogs=-4464.15 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 opex=-2524.09 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 sm_exp=-1166.975 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 ga_exp=-515.638 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 rd_exp=-841.477 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 other_inc=-14.097 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 tax=-11.588 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 net_profit=-10.677 未在 哔哩哔哩!2025Q1 列找到或批注缺来源
+  ERR bilibili 2025Q1 np_attr=-9.102 未在 哔哩哔哩!2025Q1 列找到或批注缺来源

@@ -2,10 +2,13 @@
 
 用法：
   python -I tools/quarter_delivery_export.py [--quarter 2026Q3] [--out <xlsx>]
+  python -I tools/quarter_delivery_export.py --all [--out <xlsx>]
   python -I tools/quarter_delivery_export.py --check <xlsx> [--quarter 2026Q3]
+  python -I tools/quarter_delivery_export.py --check-all <xlsx>
 
 流程：备份 parts 与汇总文件 → 把通过验收的单元写入 parts → 合并汇总 →
 调用 build_model.py 生成工作簿 → 逐条核对本季数字、要点和批注。
+--all 会把所有季度通过的单元一次性写入并逐季核对。
 已交付 11 家的 parts 不覆盖；没有汇总文件的公司不进工作簿。
 """
 import sys, json, pathlib, re, subprocess, collections
@@ -58,7 +61,7 @@ def fix_pages(slug, q, folder):
     return n
 
 
-def backup(slug):
+def backup(slug, qs):
     b = BACK / slug
     b.mkdir(parents=True, exist_ok=True)
     e = EX / slug
@@ -69,9 +72,12 @@ def backup(slug):
     pp = e / "parts"
     if pp.exists():
         (b / "parts").mkdir(parents=True, exist_ok=True)
-        for f in pp.glob(f"*_{ARG_Q}.json"):
-            t = b / "parts" / f.name
-            if not t.exists(): t.write_bytes(f.read_bytes())
+        for q in qs:
+            for prefix in ("facts", "info"):
+                f = pp / f"{prefix}_{q}.json"
+                if f.exists():
+                    t = b / "parts" / f.name
+                    if not t.exists(): t.write_bytes(f.read_bytes())
 
 
 def merge(slug):
@@ -91,25 +97,76 @@ def merge(slug):
     return True
 
 
-def export(q, out):
-    reports = sorted(Q.OUT.glob(f"*/{q}/delivery.json"))
-    passed = {Q.load(p)["slug"]: Q.load(p) for p in reports if Q.load(p)["pass"]}
-    print("PASS_UNITS", len(passed), sorted(passed), flush=True)
-    applied = []
-    for s in sorted(passed):
+def export(qs, out):
+    """一次写齐所有通过验收的季度，合并一次、构建一次、逐季核对。"""
+    passed = collections.defaultdict(dict)
+    passmap = {}
+    for p in sorted(Q.OUT.glob("*/*/delivery.json")):
+        d = Q.load(p)
+        if d["pass"] and d["quarter"] in qs: passed[d["slug"]][d["quarter"]] = d
+        passmap[(d["slug"], d["quarter"])] = d["pass"]
+    print("PASS_UNITS", sum(len(v) for v in passed.values()), "COMPANIES", len(passed),
+          "QUARTERS", {q: sum(q in v for v in passed.values()) for q in qs}, flush=True)
+    applied = collections.defaultdict(list)
+    for s, byq in sorted(passed.items()):
         if s in Q.DELIVERED: continue   # 已交付 11 家不覆盖 parts
-        backup(s)
-        if Q.apply(s, q) == 0: applied.append(s)
-    for s in applied:
-        n1, n2 = fix_pages(s, q, "facts"), fix_pages(s, q, "info")
-        if n1 or n2: print("PAGE_FIX", s, n1, n2, flush=True)
+        backup(s, list(byq))
+        for q in sorted(byq):
+            if Q.apply(s, q) == 0: applied[s].append(q)
+        for q in applied[s]:
+            n1, n2 = fix_pages(s, q, "facts"), fix_pages(s, q, "info")
+            if n1 or n2: print("PAGE_FIX", s, q, n1, n2, flush=True)
     slugs = [s for s in CFG.companies if (EX / s / "facts.json").exists() and merge(s)]
     print("BUILD_COMPANIES", len(slugs), flush=True)
     cmd = [PY, "-I", "-X", "utf8", str(ROOT / "tools/build_model.py"), str(out)] + slugs
     r = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True, encoding="utf-8", errors="replace")
     print((r.stdout or "")[-3000:])
     if r.returncode: print("BUILD_STDERR", (r.stderr or "")[-2000:]); return 1
-    return check(q, out)
+    return check_all(qs, out, passmap, applied)
+
+
+def check_all(qs, out, passmap=None, applied_by_slug=None):
+    from openpyxl import load_workbook
+    wb = load_workbook(out)
+    name = {CFG.reg(s)[0]: s for s in CFG.companies}
+    if passmap is None:
+        passmap = {}
+        for p in sorted(Q.OUT.glob("*/*/delivery.json")):
+            d = Q.load(p); passmap[(d["slug"], d["quarter"])] = d["pass"]
+    if applied_by_slug is None: applied_by_slug = {}
+    total, errs, sheets, perq = 0, [], 0, collections.Counter()
+    for ws in wb.worksheets[1:]:
+        s = name.get(ws.title)
+        if not s: errs.append(f"未知工作表 {ws.title}"); continue
+        sheets += 1
+        for q in qs:
+            col = CFG.COL0 + CFG.QS.index(q)
+            # 历史 parts 的 Q 列只放当期值，同比基数落在隐藏的 2023 列；
+            # 每季验收产生的 parts 一条指标只有一个当期值。
+            if passmap.get((s, q)) and q not in applied_by_slug.get(s, []):
+                continue
+            if s in Q.DELIVERED and q != CFG.QS[-1]:
+                continue
+            cs = [c for row in ws.iter_rows(min_col=col, max_col=col) for c in row]
+            f = EX / s / "parts" / f"facts_{q}.json"
+            i = EX / s / "parts" / f"info_{q}.json"
+            facts = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+            items = json.loads(i.read_text(encoding="utf-8")) if i.exists() else []
+            for x in facts:
+                if x.get("restated_in"): continue
+                total += 1; perq[q] += 1
+                hit = any(isinstance(c.value, (int, float)) and abs(c.value - x["value"]) <= 1e-6 * max(1, abs(x["value"]))
+                          and c.comment and x["file"] in c.comment.text for c in cs)
+                if not hit: errs.append(f"{s} {q} {x['m']}={x['value']} 未在 {ws.title}!{q} 列找到或批注缺来源")
+            for x in items:
+                total += 1; perq[q] += 1
+                hit = any(isinstance(c.value, str) and x["text"] in c.value and c.comment
+                          and ("原文" in c.comment.text or "依据" in c.comment.text) for c in cs)
+                if not hit: errs.append(f"{s} {q} 要点未进表或缺批注: {x['text'][:40]}")
+    print("CHECK_ALL", {"sheets": sheets, "items_checked": total, "errors": len(errs),
+                        "per_quarter": {q: perq[q] for q in qs}}, flush=True)
+    for e in errs[:40]: print("  ERR", e, flush=True)
+    return 1 if errs else 0
 
 
 def check(q, out):
@@ -150,5 +207,8 @@ ARG_Q = arg("--quarter", "2026Q3")
 if __name__ == "__main__":
     if "--check" in sys.argv:
         sys.exit(check(ARG_Q, pathlib.Path(sys.argv[sys.argv.index("--check") + 1])))
+    if "--check-all" in sys.argv:
+        sys.exit(check_all(CFG.QS, pathlib.Path(sys.argv[sys.argv.index("--check-all") + 1])))
+    allq = CFG.QS if "--all" in sys.argv else [ARG_Q]
     out = pathlib.Path(arg("--out", str(ROOT / "exports" / "游戏行业财报Model_全公司_逐季验收结果.xlsx")))
-    sys.exit(export(ARG_Q, out))
+    sys.exit(export(allq, out))

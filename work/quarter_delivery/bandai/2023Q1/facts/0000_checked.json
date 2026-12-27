@@ -1,0 +1,112 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "926,358",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2023",
+   "col": "Total assets",
+   "quote": "As of March 31, 2023                    926,358           652,133               70.4            987.58",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "862,650",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2022",
+   "col": "Total assets",
+   "quote": "As of March 31, 2022                        862,650             584,233                 67.7              884.94",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "274,224",
+   "factor": 1,
+   "src": "A8",
+   "row": "At the end of the fiscal year ended March 31, 2023",
+   "col": "Total liabilities",
+   "quote": "Total liabilities amounted to 274,224 million yen, a decrease of 4,192 million yen from the end of the previous fiscal",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 8
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "652,133",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2023",
+   "col": "Net assets",
+   "quote": "As of March 31, 2023                    926,358           652,133               70.4            987.58",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "584,233",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2022",
+   "col": "Net assets",
+   "quote": "As of March 31, 2022                        862,650             584,233                 67.7              884.94",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "70.4",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2023",
+   "col": "Equity ratio",
+   "quote": "As of March 31, 2023                    926,358           652,133               70.4            987.58",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "67.7",
+   "factor": 1,
+   "src": "A3",
+   "row": "As of March 31, 2022",
+   "col": "Equity ratio",
+   "quote": "As of March 31, 2022                        862,650             584,233                 67.7              884.94",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "666,000,000",
+   "factor": 1e-06,
+   "src": "A4",
+   "row": "As of March 31, 2023",
+   "col": "a) Total number of issued shares at the end of the period (including treasury stock)",
+   "quote": "As of March 31, 2023                                               666,000,000 shares",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 4
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "prior",
+   "raw": "666,000,000",
+   "factor": 1e-06,
+   "src": "A4",
+   "row": "As of March 31, 2022",
+   "col": "a) Total number of issued shares at the end of the period (including treasury stock)",
+   "quote": "As of March 31, 2022                                               666,000,000 shares",
+   "file": "2023Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 4
+  }
+ ]
+}

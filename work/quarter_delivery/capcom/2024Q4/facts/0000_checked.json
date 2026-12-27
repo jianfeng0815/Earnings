@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "52",
+   "factor": 1,
+   "src": "A5",
+   "row": "total number of stores",
+   "col": "",
+   "quote": "Company’s popular characters, bringing the total number of stores to 52.",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 5
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "124,574",
+   "factor": 1,
+   "src": "A7",
+   "row": "Cash on hand and in banks",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Cash on hand and in banks                                               125,191                   124,574",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "54,558",
+   "factor": 1,
+   "src": "A7",
+   "row": "Work in progress for game software",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Work in progress for game software                                        39,035                    54,558",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "758",
+   "factor": 1,
+   "src": "A8",
+   "row": "Deferred income",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Deferred income                                                        683                     758",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "251,443",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total assets",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Total assets                                                               243,476                   251,443",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "48,372",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total liabilities",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Total liabilities                                                              48,394                    48,372",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "203,071",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total net assets",
+   "col": "Current fiscal year (December 31, 2024)",
+   "quote": "Total net assets                                                            195,081                   203,071",
+   "file": "2024Q4_earnings_Capcom_Financial_Results.txt",
+   "page": 8
+  }
+ ]
+}

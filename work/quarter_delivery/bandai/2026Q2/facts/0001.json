@@ -1,0 +1,334 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "3,284",
+   "factor": 100,
+   "src": "C2",
+   "row": "売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高               3,004           3,284        +280"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "3,004",
+   "factor": 100,
+   "src": "C2",
+   "row": "売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高               3,004           3,284        +280"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "692",
+   "factor": 100,
+   "src": "C2",
+   "row": "営業利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "営業利益              519           692        +173"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "519",
+   "factor": 100,
+   "src": "C2",
+   "row": "営業利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "営業利益              519           692        +173"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "744",
+   "factor": 100,
+   "src": "C2",
+   "row": "経常利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "経常利益              546           744        +198"
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "prior",
+   "raw": "546",
+   "factor": 100,
+   "src": "C2",
+   "row": "経常利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "経常利益              546           744        +198"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "511",
+   "factor": 100,
+   "src": "C2",
+   "row": "親会社株主に帰属する四半期純利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "383           511        +128  四半期純利益"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "383",
+   "factor": 100,
+   "src": "C2",
+   "row": "親会社株主に帰属する四半期純利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "383           511        +128  四半期純利益"
+  },
+  {
+   "m": "seg_toy_rev",
+   "period": "current",
+   "raw": "1,927",
+   "factor": 100,
+   "src": "C3",
+   "row": "トイホビー 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高                 1,468             1,927          +459"
+  },
+  {
+   "m": "seg_toy_rev",
+   "period": "prior",
+   "raw": "1,468",
+   "factor": 100,
+   "src": "C3",
+   "row": "トイホビー 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高                 1,468             1,927          +459"
+  },
+  {
+   "m": "seg_toy_op",
+   "period": "current",
+   "raw": "539",
+   "factor": 100,
+   "src": "C3",
+   "row": "トイホビー セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益               285            539          +254"
+  },
+  {
+   "m": "seg_toy_op",
+   "period": "prior",
+   "raw": "285",
+   "factor": 100,
+   "src": "C3",
+   "row": "トイホビー セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益               285            539          +254"
+  },
+  {
+   "m": "seg_digital_rev",
+   "period": "current",
+   "raw": "909",
+   "factor": 100,
+   "src": "C3",
+   "row": "デジタル 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高                 1,077             909        ▲168"
+  },
+  {
+   "m": "seg_digital_rev",
+   "period": "prior",
+   "raw": "1,077",
+   "factor": 100,
+   "src": "C3",
+   "row": "デジタル 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高                 1,077             909        ▲168"
+  },
+  {
+   "m": "seg_digital_op",
+   "period": "current",
+   "raw": "150",
+   "factor": 100,
+   "src": "C3",
+   "row": "デジタル セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益               217            150         ▲67"
+  },
+  {
+   "m": "seg_digital_op",
+   "period": "prior",
+   "raw": "217",
+   "factor": 100,
+   "src": "C3",
+   "row": "デジタル セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益               217            150         ▲67"
+  },
+  {
+   "m": "seg_vm_rev",
+   "period": "current",
+   "raw": "192",
+   "factor": 100,
+   "src": "C3",
+   "row": "映像音楽 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高                212            192         ▲20"
+  },
+  {
+   "m": "seg_vm_rev",
+   "period": "prior",
+   "raw": "212",
+   "factor": 100,
+   "src": "C3",
+   "row": "映像音楽 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高                212            192         ▲20"
+  },
+  {
+   "m": "seg_vm_op",
+   "period": "current",
+   "raw": "13",
+   "factor": 100,
+   "src": "C3",
+   "row": "映像音楽 セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                42             13         ▲29"
+  },
+  {
+   "m": "seg_vm_op",
+   "period": "prior",
+   "raw": "42",
+   "factor": 100,
+   "src": "C3",
+   "row": "映像音楽 セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                42             13         ▲29"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "period": "current",
+   "raw": "380",
+   "factor": 100,
+   "src": "C3",
+   "row": "アミューズメント 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高                338            380           +42"
+  },
+  {
+   "m": "seg_amuse_rev",
+   "period": "prior",
+   "raw": "338",
+   "factor": 100,
+   "src": "C3",
+   "row": "アミューズメント 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高                338            380           +42"
+  },
+  {
+   "m": "seg_amuse_op",
+   "period": "current",
+   "raw": "19",
+   "factor": 100,
+   "src": "C3",
+   "row": "アミューズメント セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                20             19         ▲1"
+  },
+  {
+   "m": "seg_amuse_op",
+   "period": "prior",
+   "raw": "20",
+   "factor": 100,
+   "src": "C3",
+   "row": "アミューズメント セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                20             19         ▲1"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "103",
+   "factor": 100,
+   "src": "C3",
+   "row": "その他 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高                  90            103           +13"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "prior",
+   "raw": "90",
+   "factor": 100,
+   "src": "C3",
+   "row": "その他 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高                  90            103           +13"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "6",
+   "factor": 100,
+   "src": "C3",
+   "row": "その他 セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                 4              6            +2"
+  },
+  {
+   "m": "seg_other_op",
+   "period": "prior",
+   "raw": "4",
+   "factor": 100,
+   "src": "C3",
+   "row": "その他 セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益                 4              6            +2"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "current",
+   "raw": "▲229",
+   "factor": 100,
+   "src": "C3",
+   "row": "全社消去 売上高",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "売上高             ▲183         ▲229         ▲46    全社消去"
+  },
+  {
+   "m": "seg_elim_rev",
+   "period": "prior",
+   "raw": "▲183",
+   "factor": 100,
+   "src": "C3",
+   "row": "全社消去 売上高",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "売上高             ▲183         ▲229         ▲46    全社消去"
+  },
+  {
+   "m": "seg_elim_op",
+   "period": "current",
+   "raw": "▲37",
+   "factor": 100,
+   "src": "C3",
+   "row": "全社消去 セグメント利益",
+   "col": "2027 年3月期 １Ｑ実績",
+   "quote": "セグメント利益            ▲51          ▲37           +14"
+  },
+  {
+   "m": "seg_elim_op",
+   "period": "prior",
+   "raw": "▲51",
+   "factor": 100,
+   "src": "C3",
+   "row": "全社消去 セグメント利益",
+   "col": "2026 年3月期 １Ｑ実績",
+   "quote": "セグメント利益            ▲51          ▲37           +14"
+  },
+  {
+   "m": "amuse_sss_yoy",
+   "period": "current",
+   "raw": "107.6%",
+   "factor": 1,
+   "src": "C4",
+   "row": "国内既存店前年同期比売上高",
+   "col": "アミューズメントユニット",
+   "quote": "・国内既存店前年同期比売上高  107.6%"
+  }
+ ]
+}

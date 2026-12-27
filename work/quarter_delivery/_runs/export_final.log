@@ -25,7 +25,7 @@ APPLY pearlabyss 2026Q3 facts 31 info 8
 APPLY perfect 2026Q3 facts 13 info 5
 APPLY playtika 2026Q3 facts 37 info 3
 APPLY remedy 2026Q3 facts 39 info 5
-APPLY sea 2026Q3 facts 40 info 1
+APPLY sea 2026Q3 facts 40 info 4
 APPLY segasammy 2026Q3 facts 27 info 7
 APPLY shenzhou 2026Q3 facts 19 info 0
 APPLY shiftup 2026Q3 facts 34 info 8
@@ -61,7 +61,7 @@ segasammy: facts=449 info=67 ok=88 chk=1 err=0
 ubisoft: facts=658 info=86 ok=174 chk=9 err=0
 ncsoft: facts=273 info=69 ok=49 chk=0 err=0
 netmarble: facts=502 info=75 ok=109 chk=6 err=0
-sea: facts=752 info=60 ok=167 chk=43 err=0
+sea: facts=752 info=63 ok=167 chk=43 err=0
 cdprojekt: facts=398 info=71 ok=45 chk=46 err=0
 giant: facts=83 info=4 ok=0 chk=0 err=0
 kaiying: facts=80 info=8 ok=0 chk=0 err=0
@@ -106,7 +106,7 @@ SHEET segasammy R数字 27 R文本 9 本季数字 27 要点 7
 SHEET ubisoft R数字 48 R文本 10 本季数字 73 要点 8
 SHEET ncsoft R数字 28 R文本 10 本季数字 28 要点 8
 SHEET netmarble R数字 36 R文本 10 本季数字 36 要点 8
-SHEET sea R数字 42 R文本 3 本季数字 40 要点 1
+SHEET sea R数字 42 R文本 6 本季数字 40 要点 4
 SHEET cdprojekt R数字 37 R文本 10 本季数字 37 要点 8
 SHEET giant R数字 18 R文本 2 本季数字 18 要点 0
 SHEET kaiying R数字 21 R文本 3 本季数字 21 要点 1
@@ -127,4 +127,4 @@ SHEET shiftup R数字 34 R文本 10 本季数字 34 要点 8
 SHEET kakaogames R数字 34 R文本 10 本季数字 34 要点 8
 SHEET dena R数字 40 R文本 7 本季数字 40 要点 5
 SHEET kingsoft R数字 2 R文本 5 本季数字 0 要点 3
-CHECK {'sheets': 43, 'items_checked': 1377, 'errors': 0}
+CHECK {'sheets': 43, 'items_checked': 1380, 'errors': 0}

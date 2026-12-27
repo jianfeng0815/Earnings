@@ -327,7 +327,8 @@
    "value": 3022.63734983,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 营业收入（元）  3,022,637,349.83  3,520,299,773.65  -14.14%"
+   "quote": "营业收入（元）                     3,022,637,349.83           3,520,299,773.65                    -14.14%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_q",
@@ -335,10 +336,11 @@
    "kind": "Q",
    "raw": "433,422,948.21",
    "factor": 1e-06,
-   "value": 433.42294821,
+   "value": 433.42294820999996,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 归属于上市公司股东的净利\n  433,422,948.21  208,848,805.13  107.53%\n 润（元）"
+   "quote": "433,422,948.21             208,848,805.13                    107.53%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_adj_q",
@@ -349,18 +351,20 @@
    "value": 337.80744265,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 归属于上市公司股东的扣除\n 非经常性损益的净利润  337,807,442.65  205,616,242.63  64.29%\n （元）"
+   "quote": "非经常性损益的净利润                 337,807,442.65             205,616,242.63                     64.29%",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
    "q": "2023Q1",
    "kind": "Q",
    "raw": "1.79%",
-   "factor": 1.0,
+   "factor": 1,
    "value": 1.79,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 加权平均净资产收益率  1.79%  0.67%  1.12%"
+   "quote": "加权平均净资产收益率                          1.79%                      0.67%                      1.12%",
+   "restated_in": null
   },
   {
    "m": "nonrec_total",
@@ -371,7 +375,8 @@
    "value": 95.61550556,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "  合计  95,615,505.56"
+   "quote": "合计                                                    95,615,505.56",
+   "restated_in": null
   },
   {
    "m": "rev_ytd",
@@ -382,7 +387,8 @@
    "value": 3022.63734983,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  其中：营业收入  3,022,637,349.83  3,520,299,773.65"
+   "quote": "其中：营业收入                                     3,022,637,349.83                    3,520,299,773.65",
+   "restated_in": null
   },
   {
    "m": "total_cost_ytd",
@@ -393,7 +399,8 @@
    "value": 2595.02625855,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": " 二、营业总成本  2,595,026,258.55  3,289,457,320.85"
+   "quote": "二、营业总成本                                       2,595,026,258.55                    3,289,457,320.85",
+   "restated_in": null
   },
   {
    "m": "cogs_ytd",
@@ -404,7 +411,8 @@
    "value": 1296.48813668,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  其中：营业成本  1,296,488,136.68  1,719,159,364.90"
+   "quote": "其中：营业成本                                     1,296,488,136.68                    1,719,159,364.90",
+   "restated_in": null
   },
   {
    "m": "selling_ytd",
@@ -415,7 +423,8 @@
    "value": 595.72909071,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  销售费用  595,729,090.71  811,182,584.49"
+   "quote": "销售费用                                       595,729,090.71                      811,182,584.49",
+   "restated_in": null
   },
   {
    "m": "admin_ytd",
@@ -423,10 +432,11 @@
    "kind": "Q",
    "raw": "251,784,751.07",
    "factor": 1e-06,
-   "value": 251.78475107,
+   "value": 251.78475106999997,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  管理费用  251,784,751.07  260,333,640.82"
+   "quote": "管理费用                                       251,784,751.07                      260,333,640.82",
+   "restated_in": null
   },
   {
    "m": "rnd_ytd",
@@ -437,7 +447,8 @@
    "value": 370.64439805,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  研发费用  370,644,398.05  413,613,783.12"
+   "quote": "研发费用                                       370,644,398.05                      413,613,783.12",
+   "restated_in": null
   },
   {
    "m": "fin_exp_ytd",
@@ -445,10 +456,11 @@
    "kind": "Q",
    "raw": "71,429,939.71",
    "factor": 1e-06,
-   "value": 71.42993971,
+   "value": 71.42993970999999,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  财务费用  71,429,939.71  72,778,922.86"
+   "quote": "财务费用                                        71,429,939.71                       72,778,922.86",
+   "restated_in": null
   },
   {
    "m": "other_income_ytd",
@@ -459,7 +471,8 @@
    "value": 51.6977815,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  加：其他收益  51,697,781.50  18,113,928.89"
+   "quote": "加：其他收益                                          51,697,781.50                       18,113,928.89",
+   "restated_in": null
   },
   {
    "m": "invest_income_ytd",
@@ -470,7 +483,8 @@
    "value": 65.63543092,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  投资收益（损失以“－”号填\n  65,635,430.92  10,163,051.10\n 列）"
+   "quote": "65,635,430.92                       10,163,051.10",
+   "restated_in": null
   },
   {
    "m": "fv_change_ytd",
@@ -481,7 +495,8 @@
    "value": 1.47737447,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  公允价值变动收益（损失以\n  1,477,374.47  -1,438,805.85\n “－”号填列）"
+   "quote": "1,477,374.47                       -1,438,805.85",
+   "restated_in": null
   },
   {
    "m": "op_profit_ytd",
@@ -489,10 +504,11 @@
    "kind": "Q",
    "raw": "531,574,593.57",
    "factor": 1e-06,
-   "value": 531.57459357,
+   "value": 531.5745935699999,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": " 三、营业利润（亏损以“－”填列）  531,574,593.57  260,637,965.49"
+   "quote": "三、营业利润（亏损以“－”填列）                       531,574,593.57                      260,637,965.49",
+   "restated_in": null
   },
   {
    "m": "pretax_ytd",
@@ -503,7 +519,8 @@
    "value": 530.7382014,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": " 四、利润总额（亏损总额以“－”填\n  530,738,201.40  253,682,851.65\n 列）"
+   "quote": "530,738,201.40                      253,682,851.65",
+   "restated_in": null
   },
   {
    "m": "tax_ytd",
@@ -511,10 +528,11 @@
    "kind": "Q",
    "raw": "88,631,094.63",
    "factor": 1e-06,
-   "value": 88.63109463,
+   "value": 88.63109462999999,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  减：所得税费用  88,631,094.63  27,641,144.29"
+   "quote": "减：所得税费用                                        88,631,094.63                       27,641,144.29",
+   "restated_in": null
   },
   {
    "m": "ni_ytd",
@@ -525,7 +543,8 @@
    "value": 442.10710677,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": " 五、净利润（净亏损以“－”号填\n  442,107,106.77  226,041,707.36\n 列）"
+   "quote": "442,107,106.77                      226,041,707.36",
+   "restated_in": null
   },
   {
    "m": "ni_attr_ytd",
@@ -533,10 +552,11 @@
    "kind": "Q",
    "raw": "433,422,948.21",
    "factor": 1e-06,
-   "value": 433.42294821,
+   "value": 433.42294820999996,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  1.归属于母公司所有者的净利润  433,422,948.21  208,848,805.13"
+   "quote": "1.归属于母公司所有者的净利润                       433,422,948.21                      208,848,805.13",
+   "restated_in": null
   },
   {
    "m": "minority_pl_ytd",
@@ -547,7 +567,8 @@
    "value": 8.68415856,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  2.少数股东损益  8,684,158.56  17,192,902.23"
+   "quote": "2.少数股东损益                                       8,684,158.56                       17,192,902.23",
+   "restated_in": null
   },
   {
    "m": "cash",
@@ -558,7 +579,8 @@
    "value": 2478.29844561,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  货币资金  2,478,298,445.61  2,200,606,605.26"
+   "quote": "货币资金                                           2,478,298,445.61                    2,200,606,605.26",
+   "restated_in": null
   },
   {
    "m": "trading_fa",
@@ -566,10 +588,11 @@
    "kind": "Q",
    "raw": "23,030,276.43",
    "factor": 1e-06,
-   "value": 23.03027643,
+   "value": 23.030276429999997,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  交易性金融资产  23,030,276.43  185,658,536.02"
+   "quote": "交易性金融资产                                        23,030,276.43                      185,658,536.02",
+   "restated_in": null
   },
   {
    "m": "ar",
@@ -577,10 +600,11 @@
    "kind": "Q",
    "raw": "2,440,517,874.22",
    "factor": 1e-06,
-   "value": 2440.51787422,
+   "value": 2440.5178742199996,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  应收账款  2,440,517,874.22  2,372,855,968.69"
+   "quote": "应收账款                                           2,440,517,874.22                    2,372,855,968.69",
+   "restated_in": null
   },
   {
    "m": "other_ncfa",
@@ -591,7 +615,8 @@
    "value": 5645.827753,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  其他非流动金融资产  5,645,827,753.00  5,703,681,358.42"
+   "quote": "其他非流动金融资产                                 5,645,827,753.00                    5,703,681,358.42",
+   "restated_in": null
   },
   {
    "m": "goodwill",
@@ -602,7 +627,8 @@
    "value": 11989.33655742,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  商誉  11,989,336,557.42  12,076,646,070.93"
+   "quote": "商誉                                              11,989,336,557.42                   12,076,646,070.93",
+   "restated_in": null
   },
   {
    "m": "total_assets",
@@ -613,7 +639,8 @@
    "value": 34129.97854364,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": " 资产总计  34,129,978,543.64  33,311,727,588.17"
+   "quote": "资产总计                                            34,129,978,543.64                   33,311,727,588.17",
+   "restated_in": null
   },
   {
    "m": "st_debt",
@@ -621,10 +648,11 @@
    "kind": "Q",
    "raw": "769,602,002.25",
    "factor": 1e-06,
-   "value": 769.60200225,
+   "value": 769.6020022499999,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": " 短期借款  769,602,002.25  590,136,430.67"
+   "quote": "短期借款                                             769,602,002.25                      590,136,430.67",
+   "restated_in": null
   },
   {
    "m": "contract_liab",
@@ -635,7 +663,8 @@
    "value": 817.9470683,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": " 合同负债  817,947,068.30  817,911,279.49"
+   "quote": "合同负债                                             817,947,068.30                      817,911,279.49",
+   "restated_in": null
   },
   {
    "m": "lt_debt",
@@ -646,7 +675,8 @@
    "value": 2881.53662898,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": " 长期借款  2,881,536,628.98  9,867,600.00"
+   "quote": "长期借款                                           2,881,536,628.98                        9,867,600.00",
+   "restated_in": null
   },
   {
    "m": "total_liab",
@@ -657,7 +687,8 @@
    "value": 8451.98316138,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "负债合计  8,451,983,161.38  7,963,090,750.02"
+   "quote": "负债合计                                             8,451,983,161.38                    7,963,090,750.02",
+   "restated_in": null
   },
   {
    "m": "equity_parent",
@@ -668,7 +699,8 @@
    "value": 24425.72655569,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "归属于母公司所有者权益合计  24,425,726,555.69  24,125,231,831.00"
+   "quote": "归属于母公司所有者权益合计                          24,425,726,555.69                   24,125,231,831.00",
+   "restated_in": null
   },
   {
    "m": "ocf_ytd",
@@ -679,7 +711,8 @@
    "value": 570.23059314,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "经营活动产生的现金流量净额  570,230,593.14  220,947,709.35"
+   "quote": "经营活动产生的现金流量净额                             570,230,593.14                      220,947,709.35",
+   "restated_in": null
   },
   {
    "m": "capex_ytd",
@@ -687,21 +720,23 @@
    "kind": "Q",
    "raw": "260,551,058.02",
    "factor": 1e-06,
-   "value": 260.55105802,
+   "value": 260.55105801999997,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": " 购建固定资产、无形资产和其他长\n  260,551,058.02  29,568,697.20\n期资产所支付的现金"
+   "quote": "260,551,058.02                       29,568,697.20",
+   "restated_in": null
   },
   {
    "m": "icf_ytd",
    "q": "2023Q1",
    "kind": "Q",
-   "raw": "(215,017,442.77)",
+   "raw": "-215,017,442.77",
    "factor": 1e-06,
    "value": -215.01744277,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "投资活动产生的现金流量净额  -215,017,442.77  -573,273,826.00"
+   "quote": "投资活动产生的现金流量净额                            -215,017,442.77                     -573,273,826.00",
+   "restated_in": null
   },
   {
    "m": "fcf_fin_ytd",
@@ -712,7 +747,8 @@
    "value": 65.53279067,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "  筹资活动产生的现金流量净额  65,532,790.67  -232,001,927.24"
+   "quote": "筹资活动产生的现金流量净额                              65,532,790.67                     -232,001,927.24",
+   "restated_in": null
   },
   {
    "m": "cash_eq_end",
@@ -720,10 +756,11 @@
    "kind": "Q",
    "raw": "1,961,775,490.98",
    "factor": 1e-06,
-   "value": 1961.77549098,
+   "value": 1961.7754909799999,
    "file": "2023Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "  六、期末现金及现金等价物余额  1,961,775,490.98  2,033,099,549.88"
+   "quote": "六、期末现金及现金等价物余额                         1,961,775,490.98                    2,033,099,549.88",
+   "restated_in": null
   },
   {
    "m": "rev_q",
@@ -734,19 +771,8 @@
    "value": 4261.60957514,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 营业收入（元）  4,261,609,575.14  3,022,637,349.83  40.99%"
-  },
-  {
-   "m": "rev_q",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "3,022,637,349.83",
-   "factor": 1e-06,
-   "value": 3022.63734983,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": " 营业收入（元）  4,261,609,575.14  3,022,637,349.83  40.99%",
-   "restated_in": "2024Q1"
+   "quote": "营业收入（元）                     4,261,609,575.14           3,022,637,349.83                     40.99%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_q",
@@ -757,19 +783,8 @@
    "value": 651.51169539,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 归属于上市公司股东的净利\n  651,511,695.39  433,422,948.21  50.32%\n 润（元）"
-  },
-  {
-   "m": "ni_attr_q",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "433,422,948.21",
-   "factor": 1e-06,
-   "value": 433.42294821,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": " 归属于上市公司股东的净利\n  651,511,695.39  433,422,948.21  50.32%\n 润（元）",
-   "restated_in": "2024Q1"
+   "quote": "651,511,695.39             433,422,948.21                     50.32%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_adj_q",
@@ -780,42 +795,20 @@
    "value": 647.45730348,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 归属于上市公司股东的扣除\n 非经常性损益的净利润  647,457,303.48  337,807,442.65  91.66%\n （元）"
-  },
-  {
-   "m": "ni_attr_adj_q",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "337,807,442.65",
-   "factor": 1e-06,
-   "value": 337.80744265,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": " 归属于上市公司股东的扣除\n 非经常性损益的净利润  647,457,303.48  337,807,442.65  91.66%\n （元）",
-   "restated_in": "2024Q1"
+   "quote": "非经常性损益的净利润                 647,457,303.48             337,807,442.65                     91.66%",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
    "q": "2024Q1",
    "kind": "Q",
    "raw": "2.56%",
-   "factor": 1.0,
+   "factor": 1,
    "value": 2.56,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 加权平均净资产收益率  2.56%  1.79%  0.77%"
-  },
-  {
-   "m": "roe_wavg",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "1.79%",
-   "factor": 1.0,
-   "value": 1.79,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": " 加权平均净资产收益率  2.56%  1.79%  0.77%",
-   "restated_in": "2024Q1"
+   "quote": "加权平均净资产收益率                          2.56%                      1.79%                      0.77%",
+   "restated_in": null
   },
   {
    "m": "nonrec_total",
@@ -826,7 +819,8 @@
    "value": 4.05439191,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": " 合计  4,054,391.91  --"
+   "quote": "合计                                                     4,054,391.91                  --",
+   "restated_in": null
   },
   {
    "m": "rev_ytd",
@@ -837,19 +831,8 @@
    "value": 4261.60957514,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  其中：营业收入  4,261,609,575.14  3,022,637,349.83"
-  },
-  {
-   "m": "rev_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "3,022,637,349.83",
-   "factor": 1e-06,
-   "value": 3022.63734983,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "  其中：营业收入  4,261,609,575.14  3,022,637,349.83",
-   "restated_in": "2024Q1"
+   "quote": "其中：营业收入                                     4,261,609,575.14                    3,022,637,349.83",
+   "restated_in": null
   },
   {
    "m": "total_cost_ytd",
@@ -860,19 +843,8 @@
    "value": 3436.26888471,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": " 二、营业总成本  3,436,268,884.71  2,595,026,258.55"
-  },
-  {
-   "m": "total_cost_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "2,595,026,258.55",
-   "factor": 1e-06,
-   "value": 2595.02625855,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": " 二、营业总成本  3,436,268,884.71  2,595,026,258.55",
-   "restated_in": "2024Q1"
+   "quote": "二、营业总成本                                       3,436,268,884.71                    2,595,026,258.55",
+   "restated_in": null
   },
   {
    "m": "cogs_ytd",
@@ -883,19 +855,8 @@
    "value": 1574.09819094,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  其中：营业成本  1,574,098,190.94  1,296,488,136.68"
-  },
-  {
-   "m": "cogs_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "1,296,488,136.68",
-   "factor": 1e-06,
-   "value": 1296.48813668,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "  其中：营业成本  1,574,098,190.94  1,296,488,136.68",
-   "restated_in": "2024Q1"
+   "quote": "其中：营业成本                                     1,574,098,190.94                    1,296,488,136.68",
+   "restated_in": null
   },
   {
    "m": "selling_ytd",
@@ -906,19 +867,8 @@
    "value": 1168.56602641,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  销售费用  1,168,566,026.41  595,729,090.71"
-  },
-  {
-   "m": "selling_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "595,729,090.71",
-   "factor": 1e-06,
-   "value": 595.72909071,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  销售费用  1,168,566,026.41  595,729,090.71",
-   "restated_in": "2024Q1"
+   "quote": "销售费用                                     1,168,566,026.41                      595,729,090.71",
+   "restated_in": null
   },
   {
    "m": "admin_ytd",
@@ -929,19 +879,8 @@
    "value": 240.59735415,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  管理费用  240,597,354.15  251,784,751.07"
-  },
-  {
-   "m": "admin_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "251,784,751.07",
-   "factor": 1e-06,
-   "value": 251.78475107,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  管理费用  240,597,354.15  251,784,751.07",
-   "restated_in": "2024Q1"
+   "quote": "管理费用                                       240,597,354.15                      251,784,751.07",
+   "restated_in": null
   },
   {
    "m": "rnd_ytd",
@@ -952,19 +891,8 @@
    "value": 434.15561161,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  研发费用  434,155,611.61  370,644,398.05"
-  },
-  {
-   "m": "rnd_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "370,644,398.05",
-   "factor": 1e-06,
-   "value": 370.64439805,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  研发费用  434,155,611.61  370,644,398.05",
-   "restated_in": "2024Q1"
+   "quote": "研发费用                                       434,155,611.61                      370,644,398.05",
+   "restated_in": null
   },
   {
    "m": "fin_exp_ytd",
@@ -975,19 +903,8 @@
    "value": 8.50512023,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  财务费用  8,505,120.23  71,429,939.71"
-  },
-  {
-   "m": "fin_exp_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "71,429,939.71",
-   "factor": 1e-06,
-   "value": 71.42993971,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  财务费用  8,505,120.23  71,429,939.71",
-   "restated_in": "2024Q1"
+   "quote": "财务费用                                         8,505,120.23                       71,429,939.71",
+   "restated_in": null
   },
   {
    "m": "other_income_ytd",
@@ -995,45 +912,23 @@
    "kind": "Q",
    "raw": "5,128,152.14",
    "factor": 1e-06,
-   "value": 5.12815214,
+   "value": 5.128152139999999,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": " 加：其他收益  5,128,152.14  51,697,781.50"
-  },
-  {
-   "m": "other_income_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "51,697,781.50",
-   "factor": 1e-06,
-   "value": 51.6977815,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": " 加：其他收益  5,128,152.14  51,697,781.50",
-   "restated_in": "2024Q1"
+   "quote": "加：其他收益                                           5,128,152.14                       51,697,781.50",
+   "restated_in": null
   },
   {
    "m": "invest_income_ytd",
    "q": "2024Q1",
    "kind": "Q",
-   "raw": "(5,088,808.69)",
+   "raw": "-5,088,808.69",
    "factor": 1e-06,
-   "value": -5.08880869,
+   "value": -5.0888086900000005,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  投资收益（损失以“－”号填\n  -5,088,808.69  65,635,430.92\n列）"
-  },
-  {
-   "m": "invest_income_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "65,635,430.92",
-   "factor": 1e-06,
-   "value": 65.63543092,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  投资收益（损失以“－”号填\n  -5,088,808.69  65,635,430.92\n列）",
-   "restated_in": "2024Q1"
+   "quote": "-5,088,808.69                       65,635,430.92",
+   "restated_in": null
   },
   {
    "m": "fv_change_ytd",
@@ -1044,19 +939,8 @@
    "value": 0.12385296,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  公允价值变动收益（损失以\n  123,852.96  1,477,374.47\n“－”号填列）"
-  },
-  {
-   "m": "fv_change_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "1,477,374.47",
-   "factor": 1e-06,
-   "value": 1.47737447,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  公允价值变动收益（损失以\n  123,852.96  1,477,374.47\n“－”号填列）",
-   "restated_in": "2024Q1"
+   "quote": "123,852.96                        1,477,374.47",
+   "restated_in": null
   },
   {
    "m": "op_profit_ytd",
@@ -1067,19 +951,8 @@
    "value": 824.30499983,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "三、营业利润（亏损以“－”号填\n  824,304,999.83  531,574,593.57\n列）"
-  },
-  {
-   "m": "op_profit_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "531,574,593.57",
-   "factor": 1e-06,
-   "value": 531.57459357,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "三、营业利润（亏损以“－”号填\n  824,304,999.83  531,574,593.57\n列）",
-   "restated_in": "2024Q1"
+   "quote": "824,304,999.83                      531,574,593.57",
+   "restated_in": null
   },
   {
    "m": "pretax_ytd",
@@ -1090,19 +963,8 @@
    "value": 824.33995084,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "四、利润总额（亏损总额以“－”号\n  824,339,950.84  530,738,201.40\n填列）"
-  },
-  {
-   "m": "pretax_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "530,738,201.40",
-   "factor": 1e-06,
-   "value": 530.7382014,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "四、利润总额（亏损总额以“－”号\n  824,339,950.84  530,738,201.40\n填列）",
-   "restated_in": "2024Q1"
+   "quote": "824,339,950.84                      530,738,201.40",
+   "restated_in": null
   },
   {
    "m": "tax_ytd",
@@ -1113,19 +975,8 @@
    "value": 117.03086293,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": " 减：所得税费用  117,030,862.93  88,631,094.63"
-  },
-  {
-   "m": "tax_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "88,631,094.63",
-   "factor": 1e-06,
-   "value": 88.63109463,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": " 减：所得税费用  117,030,862.93  88,631,094.63",
-   "restated_in": "2024Q1"
+   "quote": "减：所得税费用                                       117,030,862.93                       88,631,094.63",
+   "restated_in": null
   },
   {
    "m": "ni_ytd",
@@ -1133,22 +984,11 @@
    "kind": "Q",
    "raw": "707,309,087.91",
    "factor": 1e-06,
-   "value": 707.30908791,
+   "value": 707.3090879099999,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "五、净利润（净亏损以“－”号填\n  707,309,087.91  442,107,106.77\n列）"
-  },
-  {
-   "m": "ni_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "442,107,106.77",
-   "factor": 1e-06,
-   "value": 442.10710677,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "五、净利润（净亏损以“－”号填\n  707,309,087.91  442,107,106.77\n列）",
-   "restated_in": "2024Q1"
+   "quote": "707,309,087.91                      442,107,106.77",
+   "restated_in": null
   },
   {
    "m": "ni_attr_ytd",
@@ -1159,19 +999,8 @@
    "value": 651.51169539,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  1.归属于母公司所有者的净利润  651,511,695.39  433,422,948.21"
-  },
-  {
-   "m": "ni_attr_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "433,422,948.21",
-   "factor": 1e-06,
-   "value": 433.42294821,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  1.归属于母公司所有者的净利润  651,511,695.39  433,422,948.21",
-   "restated_in": "2024Q1"
+   "quote": "1.归属于母公司所有者的净利润                       651,511,695.39                      433,422,948.21",
+   "restated_in": null
   },
   {
    "m": "minority_pl_ytd",
@@ -1182,19 +1011,8 @@
    "value": 55.79739252,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "  2.少数股东损益  55,797,392.52  8,684,158.56"
-  },
-  {
-   "m": "minority_pl_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "8,684,158.56",
-   "factor": 1e-06,
-   "value": 8.68415856,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "  2.少数股东损益  55,797,392.52  8,684,158.56",
-   "restated_in": "2024Q1"
+   "quote": "2.少数股东损益                                      55,797,392.52                        8,684,158.56",
+   "restated_in": null
   },
   {
    "m": "cash",
@@ -1205,7 +1023,8 @@
    "value": 3738.24014784,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  货币资金  3,738,240,147.84  3,520,135,332.40"
+   "quote": "货币资金                                           3,738,240,147.84                    3,520,135,332.40",
+   "restated_in": null
   },
   {
    "m": "trading_fa",
@@ -1216,7 +1035,8 @@
    "value": 0.3519279,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  交易性金融资产  351,927.90  269,661.56"
+   "quote": "交易性金融资产                                           351,927.90                          269,661.56",
+   "restated_in": null
   },
   {
    "m": "ar",
@@ -1227,7 +1047,8 @@
    "value": 2787.65162965,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "  应收账款  2,787,651,629.65  2,605,429,289.59"
+   "quote": "应收账款                                           2,787,651,629.65                    2,605,429,289.59",
+   "restated_in": null
   },
   {
    "m": "other_ncfa",
@@ -1235,10 +1056,11 @@
    "kind": "Q",
    "raw": "5,862,055,420.36",
    "factor": 1e-06,
-   "value": 5862.05542036,
+   "value": 5862.0554203599995,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "  其他非流动金融资产  5,862,055,420.36  5,678,096,799.03"
+   "quote": "其他非流动金融资产                                 5,862,055,420.36                    5,678,096,799.03",
+   "restated_in": null
   },
   {
    "m": "goodwill",
@@ -1249,7 +1071,8 @@
    "value": 12129.02017776,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "  商誉  12,129,020,177.76  12,095,903,116.46"
+   "quote": "商誉                                              12,129,020,177.76                   12,095,903,116.46",
+   "restated_in": null
   },
   {
    "m": "total_assets",
@@ -1260,7 +1083,8 @@
    "value": 37805.6831903,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "资产总计  37,805,683,190.30  37,347,274,896.66"
+   "quote": "资产总计                                            37,805,683,190.30                   37,347,274,896.66",
+   "restated_in": null
   },
   {
    "m": "st_debt",
@@ -1268,10 +1092,11 @@
    "kind": "Q",
    "raw": "483,931,854.39",
    "factor": 1e-06,
-   "value": 483.93185439,
+   "value": 483.93185438999996,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": " 短期借款  483,931,854.39  465,215,833.87"
+   "quote": "短期借款                                             483,931,854.39                      465,215,833.87",
+   "restated_in": null
   },
   {
    "m": "contract_liab",
@@ -1282,7 +1107,8 @@
    "value": 1158.90780244,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": " 合同负债  1,158,907,802.44  1,058,014,627.11"
+   "quote": "合同负债                                           1,158,907,802.44                    1,058,014,627.11",
+   "restated_in": null
   },
   {
    "m": "lt_debt",
@@ -1293,7 +1119,8 @@
    "value": 549.40341137,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "  长期借款  549,403,411.37  2,875,189,894.38"
+   "quote": "长期借款                                             549,403,411.37                    2,875,189,894.38",
+   "restated_in": null
   },
   {
    "m": "total_liab",
@@ -1304,7 +1131,8 @@
    "value": 11466.21459781,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": " 负债合计  11,466,214,597.81  11,358,300,403.94"
+   "quote": "负债合计                                            11,466,214,597.81                   11,358,300,403.94",
+   "restated_in": null
   },
   {
    "m": "equity_parent",
@@ -1312,10 +1140,11 @@
    "kind": "Q",
    "raw": "25,282,785,358.24",
    "factor": 1e-06,
-   "value": 25282.78535824,
+   "value": 25282.785358240002,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": " 归属于母公司所有者权益合计  25,282,785,358.24  24,898,557,302.41"
+   "quote": "归属于母公司所有者权益合计                          25,282,785,358.24                   24,898,557,302.41",
+   "restated_in": null
   },
   {
    "m": "ocf_ytd",
@@ -1326,19 +1155,8 @@
    "value": 872.40573391,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": " 经营活动产生的现金流量净额  872,405,733.91  570,230,593.14"
-  },
-  {
-   "m": "ocf_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "570,230,593.14",
-   "factor": 1e-06,
-   "value": 570.23059314,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": " 经营活动产生的现金流量净额  872,405,733.91  570,230,593.14",
-   "restated_in": "2024Q1"
+   "quote": "经营活动产生的现金流量净额                             872,405,733.91                      570,230,593.14",
+   "restated_in": null
   },
   {
    "m": "capex_ytd",
@@ -1349,65 +1167,32 @@
    "value": 103.60140948,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "  购建固定资产、无形资产和其他长\n  103,601,409.48  260,551,058.02\n 期资产支付的现金"
-  },
-  {
-   "m": "capex_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "260,551,058.02",
-   "factor": 1e-06,
-   "value": 260.55105802,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "  购建固定资产、无形资产和其他长\n  103,601,409.48  260,551,058.02\n 期资产支付的现金",
-   "restated_in": "2024Q1"
+   "quote": "103,601,409.48                      260,551,058.02",
+   "restated_in": null
   },
   {
    "m": "icf_ytd",
    "q": "2024Q1",
    "kind": "Q",
-   "raw": "(565,242,809.47)",
+   "raw": "-565,242,809.47",
    "factor": 1e-06,
    "value": -565.24280947,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": " 投资活动产生的现金流量净额  -565,242,809.47  -215,017,442.77"
-  },
-  {
-   "m": "icf_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "(215,017,442.77)",
-   "factor": 1e-06,
-   "value": -215.01744277,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": " 投资活动产生的现金流量净额  -565,242,809.47  -215,017,442.77",
-   "restated_in": "2024Q1"
+   "quote": "投资活动产生的现金流量净额                            -565,242,809.47                     -215,017,442.77",
+   "restated_in": null
   },
   {
    "m": "fcf_fin_ytd",
    "q": "2024Q1",
    "kind": "Q",
-   "raw": "(156,328,134.51)",
+   "raw": "-156,328,134.51",
    "factor": 1e-06,
-   "value": -156.32813451,
+   "value": -156.32813450999998,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": " 筹资活动产生的现金流量净额  -156,328,134.51  65,532,790.67"
-  },
-  {
-   "m": "fcf_fin_ytd",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "65,532,790.67",
-   "factor": 1e-06,
-   "value": 65.53279067,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": " 筹资活动产生的现金流量净额  -156,328,134.51  65,532,790.67",
-   "restated_in": "2024Q1"
+   "quote": "筹资活动产生的现金流量净额                            -156,328,134.51                       65,532,790.67",
+   "restated_in": null
   },
   {
    "m": "cash_eq_end",
@@ -1418,19 +1203,8 @@
    "value": 3460.19535752,
    "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": " 六、期末现金及现金等价物余额  3,460,195,357.52  1,961,775,490.98"
-  },
-  {
-   "m": "cash_eq_end",
-   "q": "2023Q1",
-   "kind": "Q",
-   "raw": "1,961,775,490.98",
-   "factor": 1e-06,
-   "value": 1961.77549098,
-   "file": "2024Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": " 六、期末现金及现金等价物余额  3,460,195,357.52  1,961,775,490.98",
-   "restated_in": "2024Q1"
+   "quote": "六、期末现金及现金等价物余额                         3,460,195,357.52                    1,961,775,490.98",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
@@ -2974,22 +2748,11 @@
    "kind": "Q",
    "raw": "8,144,700,960.78",
    "factor": 1e-06,
-   "value": 8144.70096078,
+   "value": 8144.700960779999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "营业收入（元）  8,144,700,960.78  4,261,609,575.14  4,261,609,575.14  91.12%"
-  },
-  {
-   "m": "rev_q",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "4,261,609,575.14",
-   "factor": 1e-06,
-   "value": 4261.60957514,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "营业收入（元）  8,144,700,960.78  4,261,609,575.14  4,261,609,575.14  91.12%",
-   "restated_in": "2025Q1"
+   "quote": "营业收入（元）          8,144,700,960.78     4,261,609,575.14     4,261,609,575.14               91.12%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_q",
@@ -3000,19 +2763,8 @@
    "value": 1349.91866501,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "归属于上市公司股东\n  1,349,918,665.01  651,511,695.39  651,511,695.39  107.20%\n 的净利润（元）"
-  },
-  {
-   "m": "ni_attr_q",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "651,511,695.39",
-   "factor": 1e-06,
-   "value": 651.51169539,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "归属于上市公司股东\n  1,349,918,665.01  651,511,695.39  651,511,695.39  107.20%\n 的净利润（元）",
-   "restated_in": "2025Q1"
+   "quote": "1,349,918,665.01       651,511,695.39       651,511,695.39              107.20%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_adj_q",
@@ -3023,42 +2775,20 @@
    "value": 1346.41751193,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "归属于上市公司股东\n 的扣除非经常性损益  1,346,417,511.93  647,457,303.48  647,457,303.48  107.95%\n 的净利润（元）"
-  },
-  {
-   "m": "ni_attr_adj_q",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "647,457,303.48",
-   "factor": 1e-06,
-   "value": 647.45730348,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "归属于上市公司股东\n 的扣除非经常性损益  1,346,417,511.93  647,457,303.48  647,457,303.48  107.95%\n 的净利润（元）",
-   "restated_in": "2025Q1"
+   "quote": "的扣除非经常性损益      1,346,417,511.93       647,457,303.48       647,457,303.48              107.95%",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
    "q": "2025Q1",
    "kind": "Q",
    "raw": "5.31%",
-   "factor": 1.0,
+   "factor": 1,
    "value": 5.31,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "加权平均净资产收益\n  5.31%  2.56%  2.66%  2.65%\n 率（%）"
-  },
-  {
-   "m": "roe_wavg",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "2.66%",
-   "factor": 1.0,
-   "value": 2.66,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "加权平均净资产收益\n  5.31%  2.56%  2.66%  2.65%\n 率（%）",
-   "restated_in": "2025Q1"
+   "quote": "5.31%                2.56%                2.66%                2.65%",
+   "restated_in": null
   },
   {
    "m": "nonrec_total",
@@ -3069,7 +2799,8 @@
    "value": 3.50115308,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 3,
-   "quote": "合计  3,501,153.08  --"
+   "quote": "合计                                                     3,501,153.08                  --",
+   "restated_in": null
   },
   {
    "m": "rev_ytd",
@@ -3077,22 +2808,11 @@
    "kind": "Q",
    "raw": "8,144,700,960.78",
    "factor": 1e-06,
-   "value": 8144.70096078,
+   "value": 8144.700960779999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "其中：营业收入  8,144,700,960.78  4,261,609,575.14"
-  },
-  {
-   "m": "rev_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "4,261,609,575.14",
-   "factor": 1e-06,
-   "value": 4261.60957514,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "其中：营业收入  8,144,700,960.78  4,261,609,575.14",
-   "restated_in": "2025Q1"
+   "quote": "其中：营业收入                                     8,144,700,960.78                    4,261,609,575.14",
+   "restated_in": null
   },
   {
    "m": "total_cost_ytd",
@@ -3100,22 +2820,11 @@
    "kind": "Q",
    "raw": "6,506,670,918.07",
    "factor": 1e-06,
-   "value": 6506.67091807,
+   "value": 6506.670918069999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "二、营业总成本  6,506,670,918.07  3,436,268,884.71"
-  },
-  {
-   "m": "total_cost_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "3,436,268,884.71",
-   "factor": 1e-06,
-   "value": 3436.26888471,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "二、营业总成本  6,506,670,918.07  3,436,268,884.71",
-   "restated_in": "2025Q1"
+   "quote": "二、营业总成本                                       6,506,670,918.07                    3,436,268,884.71",
+   "restated_in": null
   },
   {
    "m": "cogs_ytd",
@@ -3126,19 +2835,8 @@
    "value": 2495.36422282,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "其中：营业成本  2,495,364,222.82  1,574,098,190.94"
-  },
-  {
-   "m": "cogs_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "1,574,098,190.94",
-   "factor": 1e-06,
-   "value": 1574.09819094,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "其中：营业成本  2,495,364,222.82  1,574,098,190.94",
-   "restated_in": "2025Q1"
+   "quote": "其中：营业成本                                     2,495,364,222.82                    1,574,098,190.94",
+   "restated_in": null
   },
   {
    "m": "selling_ytd",
@@ -3149,19 +2847,8 @@
    "value": 2923.1708908,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "销售费用  2,923,170,890.80  1,168,566,026.41"
-  },
-  {
-   "m": "selling_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "1,168,566,026.41",
-   "factor": 1e-06,
-   "value": 1168.56602641,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "销售费用  2,923,170,890.80  1,168,566,026.41",
-   "restated_in": "2025Q1"
+   "quote": "销售费用                                     2,923,170,890.80                    1,168,566,026.41",
+   "restated_in": null
   },
   {
    "m": "admin_ytd",
@@ -3169,22 +2856,11 @@
    "kind": "Q",
    "raw": "479,382,299.68",
    "factor": 1e-06,
-   "value": 479.38229968,
+   "value": 479.38229967999996,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "管理费用  479,382,299.68  240,597,354.15"
-  },
-  {
-   "m": "admin_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "240,597,354.15",
-   "factor": 1e-06,
-   "value": 240.59735415,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "管理费用  479,382,299.68  240,597,354.15",
-   "restated_in": "2025Q1"
+   "quote": "管理费用                                       479,382,299.68                      240,597,354.15",
+   "restated_in": null
   },
   {
    "m": "rnd_ytd",
@@ -3195,19 +2871,8 @@
    "value": 523.97317233,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "研发费用  523,973,172.33  434,155,611.61"
-  },
-  {
-   "m": "rnd_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "434,155,611.61",
-   "factor": 1e-06,
-   "value": 434.15561161,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "研发费用  523,973,172.33  434,155,611.61",
-   "restated_in": "2025Q1"
+   "quote": "研发费用                                       523,973,172.33                      434,155,611.61",
+   "restated_in": null
   },
   {
    "m": "fin_exp_ytd",
@@ -3215,22 +2880,11 @@
    "kind": "Q",
    "raw": "67,846,189.64",
    "factor": 1e-06,
-   "value": 67.84618964,
+   "value": 67.84618963999999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "财务费用  67,846,189.64  8,505,120.23"
-  },
-  {
-   "m": "fin_exp_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "8,505,120.23",
-   "factor": 1e-06,
-   "value": 8.50512023,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "财务费用  67,846,189.64  8,505,120.23",
-   "restated_in": "2025Q1"
+   "quote": "财务费用                                        67,846,189.64                        8,505,120.23",
+   "restated_in": null
   },
   {
    "m": "other_income_ytd",
@@ -3238,22 +2892,11 @@
    "kind": "Q",
    "raw": "10,792,113.99",
    "factor": 1e-06,
-   "value": 10.79211399,
+   "value": 10.792113989999999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "加：其他收益  10,792,113.99  5,128,152.14"
-  },
-  {
-   "m": "other_income_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "5,128,152.14",
-   "factor": 1e-06,
-   "value": 5.12815214,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "加：其他收益  10,792,113.99  5,128,152.14",
-   "restated_in": "2025Q1"
+   "quote": "加：其他收益                                          10,792,113.99                        5,128,152.14",
+   "restated_in": null
   },
   {
    "m": "invest_income_ytd",
@@ -3264,42 +2907,20 @@
    "value": 30.73181666,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "投资收益（损失以“－”号填\n  30,731,816.66  -5,088,808.69\n列）"
-  },
-  {
-   "m": "invest_income_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "(5,088,808.69)",
-   "factor": 1e-06,
-   "value": -5.08880869,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "投资收益（损失以“－”号填\n  30,731,816.66  -5,088,808.69\n列）",
-   "restated_in": "2025Q1"
+   "quote": "30,731,816.66                       -5,088,808.69",
+   "restated_in": null
   },
   {
    "m": "fv_change_ytd",
    "q": "2025Q1",
    "kind": "Q",
-   "raw": "(5,060,180.74)",
+   "raw": "-5,060,180.74",
    "factor": 1e-06,
    "value": -5.06018074,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "公允价值变动收益（损失以\n  -5,060,180.74  123,852.96\n“－”号填列）"
-  },
-  {
-   "m": "fv_change_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "123,852.96",
-   "factor": 1e-06,
-   "value": 0.12385296,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "公允价值变动收益（损失以\n  -5,060,180.74  123,852.96\n“－”号填列）",
-   "restated_in": "2025Q1"
+   "quote": "-5,060,180.74                          123,852.96",
+   "restated_in": null
   },
   {
    "m": "op_profit_ytd",
@@ -3310,19 +2931,8 @@
    "value": 1675.94943253,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "三、营业利润（亏损以“－”号填\n  1,675,949,432.53  824,304,999.83\n列）"
-  },
-  {
-   "m": "op_profit_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "824,304,999.83",
-   "factor": 1e-06,
-   "value": 824.30499983,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "三、营业利润（亏损以“－”号填\n  1,675,949,432.53  824,304,999.83\n列）",
-   "restated_in": "2025Q1"
+   "quote": "1,675,949,432.53                      824,304,999.83",
+   "restated_in": null
   },
   {
    "m": "pretax_ytd",
@@ -3333,19 +2943,8 @@
    "value": 1667.70352716,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "四、利润总额（亏损总额以“－”号\n  1,667,703,527.16  824,339,950.84\n填列）"
-  },
-  {
-   "m": "pretax_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "824,339,950.84",
-   "factor": 1e-06,
-   "value": 824.33995084,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "四、利润总额（亏损总额以“－”号\n  1,667,703,527.16  824,339,950.84\n填列）",
-   "restated_in": "2025Q1"
+   "quote": "1,667,703,527.16                      824,339,950.84",
+   "restated_in": null
   },
   {
    "m": "tax_ytd",
@@ -3356,19 +2955,8 @@
    "value": 281.57653313,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "减：所得税费用  281,576,533.13  117,030,862.93"
-  },
-  {
-   "m": "tax_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "117,030,862.93",
-   "factor": 1e-06,
-   "value": 117.03086293,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "减：所得税费用  281,576,533.13  117,030,862.93",
-   "restated_in": "2025Q1"
+   "quote": "减：所得税费用                                       281,576,533.13                      117,030,862.93",
+   "restated_in": null
   },
   {
    "m": "ni_ytd",
@@ -3376,22 +2964,11 @@
    "kind": "Q",
    "raw": "1,386,126,994.03",
    "factor": 1e-06,
-   "value": 1386.12699403,
+   "value": 1386.1269940299999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "五、净利润（净亏损以“－”号填\n  1,386,126,994.03  707,309,087.91\n列）"
-  },
-  {
-   "m": "ni_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "707,309,087.91",
-   "factor": 1e-06,
-   "value": 707.30908791,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "五、净利润（净亏损以“－”号填\n  1,386,126,994.03  707,309,087.91\n列）",
-   "restated_in": "2025Q1"
+   "quote": "1,386,126,994.03                      707,309,087.91",
+   "restated_in": null
   },
   {
    "m": "ni_attr_ytd",
@@ -3402,19 +2979,8 @@
    "value": 1349.91866501,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "1.归属于母公司所有者的净利润  1,349,918,665.01  651,511,695.39"
-  },
-  {
-   "m": "ni_attr_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "651,511,695.39",
-   "factor": 1e-06,
-   "value": 651.51169539,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "1.归属于母公司所有者的净利润  1,349,918,665.01  651,511,695.39",
-   "restated_in": "2025Q1"
+   "quote": "1.归属于母公司所有者的净利润                     1,349,918,665.01                      651,511,695.39",
+   "restated_in": null
   },
   {
    "m": "minority_pl_ytd",
@@ -3425,19 +2991,8 @@
    "value": 36.20832902,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "2.少数股东损益  36,208,329.02  55,797,392.52"
-  },
-  {
-   "m": "minority_pl_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "55,797,392.52",
-   "factor": 1e-06,
-   "value": 55.79739252,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "2.少数股东损益  36,208,329.02  55,797,392.52",
-   "restated_in": "2025Q1"
+   "quote": "2.少数股东损益                                      36,208,329.02                       55,797,392.52",
+   "restated_in": null
   },
   {
    "m": "cash",
@@ -3448,7 +3003,8 @@
    "value": 6795.28522952,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "货币资金  6,795,285,229.52  6,527,717,310.58"
+   "quote": "货币资金                                           6,795,285,229.52                    6,527,717,310.58",
+   "restated_in": null
   },
   {
    "m": "trading_fa",
@@ -3456,10 +3012,11 @@
    "kind": "Q",
    "raw": "946,261.67",
    "factor": 1e-06,
-   "value": 0.94626167,
+   "value": 0.9462616699999999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "交易性金融资产  946,261.67  139,621.41"
+   "quote": "交易性金融资产                                           946,261.67                          139,621.41",
+   "restated_in": null
   },
   {
    "m": "ar",
@@ -3467,10 +3024,11 @@
    "kind": "Q",
    "raw": "3,664,619,907.45",
    "factor": 1e-06,
-   "value": 3664.61990745,
+   "value": 3664.6199074499996,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "应收账款  3,664,619,907.45  3,395,150,530.43"
+   "quote": "应收账款                                           3,664,619,907.45                    3,395,150,530.43",
+   "restated_in": null
   },
   {
    "m": "other_ncfa",
@@ -3481,7 +3039,8 @@
    "value": 6066.03488281,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "其他非流动金融资产  6,066,034,882.81  6,018,156,784.03"
+   "quote": "其他非流动金融资产                                 6,066,034,882.81                    6,018,156,784.03",
+   "restated_in": null
   },
   {
    "m": "goodwill",
@@ -3492,7 +3051,8 @@
    "value": 12015.95801545,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "商誉  12,015,958,015.45  12,021,940,913.89"
+   "quote": "商誉                                              12,015,958,015.45                   12,021,940,913.89",
+   "restated_in": null
   },
   {
    "m": "total_assets",
@@ -3503,7 +3063,8 @@
    "value": 39324.21087158,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "资产总计  39,324,210,871.58  38,924,497,999.89"
+   "quote": "资产总计                                            39,324,210,871.58                   38,924,497,999.89",
+   "restated_in": null
   },
   {
    "m": "st_debt",
@@ -3511,10 +3072,11 @@
    "kind": "Q",
    "raw": "978,014,279.78",
    "factor": 1e-06,
-   "value": 978.01427978,
+   "value": 978.0142797799999,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "短期借款  978,014,279.78  846,505,137.61"
+   "quote": "短期借款                                             978,014,279.78                      846,505,137.61",
+   "restated_in": null
   },
   {
    "m": "contract_liab",
@@ -3522,10 +3084,11 @@
    "kind": "Q",
    "raw": "1,471,778,830.83",
    "factor": 1e-06,
-   "value": 1471.77883083,
+   "value": 1471.7788308299998,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "合同负债  1,471,778,830.83  1,337,694,051.44"
+   "quote": "合同负债                                           1,471,778,830.83                    1,337,694,051.44",
+   "restated_in": null
   },
   {
    "m": "lt_debt",
@@ -3536,7 +3099,8 @@
    "value": 600.0,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "长期借款  600,000,000.00"
+   "quote": "长期借款                                             600,000,000.00",
+   "restated_in": null
   },
   {
    "m": "total_liab",
@@ -3547,7 +3111,8 @@
    "value": 12705.42664165,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "负债合计  12,705,426,641.65  13,474,077,625.00"
+   "quote": "负债合计                                            12,705,426,641.65                   13,474,077,625.00",
+   "restated_in": null
   },
   {
    "m": "equity_parent",
@@ -3558,7 +3123,8 @@
    "value": 25993.75701001,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "归属于母公司所有者权益合计  25,993,757,010.01  24,808,752,432.66"
+   "quote": "归属于母公司所有者权益合计                          25,993,757,010.01                   24,808,752,432.66",
+   "restated_in": null
   },
   {
    "m": "ocf_ytd",
@@ -3569,19 +3135,8 @@
    "value": 1291.13786511,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 11,
-   "quote": "经营活动产生的现金流量净额  1,291,137,865.11  872,405,733.91"
-  },
-  {
-   "m": "ocf_ytd",
-   "q": "2024Q1",
-   "kind": "Q",
-   "raw": "872,405,733.91",
-   "factor": 1e-06,
-   "value": 872.40573391,
-   "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 11,
-   "quote": "经营活动产生的现金流量净额  1,291,137,865.11  872,405,733.91",
-   "restated_in": "2025Q1"
+   "quote": "经营活动产生的现金流量净额                           1,291,137,865.11                      872,405,733.91",
+   "restated_in": null
   },
   {
    "m": "capex_ytd",
@@ -3592,29 +3147,32 @@
    "value": 315.52749379,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 11,
-   "quote": "购建固定资产、无形资产和其他长\n  315,527,493.79  103,601,409.48\n期资产支付的现金"
+   "quote": "315,527,493.79                      103,601,409.48",
+   "restated_in": null
   },
   {
    "m": "icf_ytd",
    "q": "2025Q1",
    "kind": "Q",
-   "raw": "(763,119,603.28)",
+   "raw": "-763,119,603.28",
    "factor": 1e-06,
    "value": -763.11960328,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 11,
-   "quote": "投资活动产生的现金流量净额  -763,119,603.28  -565,242,809.47"
+   "quote": "投资活动产生的现金流量净额                            -763,119,603.28                     -565,242,809.47",
+   "restated_in": null
   },
   {
    "m": "fcf_fin_ytd",
    "q": "2025Q1",
    "kind": "Q",
-   "raw": "(595,403,251.37)",
+   "raw": "-595,403,251.37",
    "factor": 1e-06,
    "value": -595.40325137,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 12,
-   "quote": "筹资活动产生的现金流量净额  -595,403,251.37  -156,328,134.51"
+   "quote": "筹资活动产生的现金流量净额                            -595,403,251.37                     -156,328,134.51",
+   "restated_in": null
   },
   {
    "m": "cash_eq_end",
@@ -3622,10 +3180,11 @@
    "kind": "Q",
    "raw": "5,984,447,172.14",
    "factor": 1e-06,
-   "value": 5984.44717214,
+   "value": 5984.4471721400005,
    "file": "2025Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 12,
-   "quote": "六、期末现金及现金等价物余额  5,984,447,172.14  3,460,195,357.52"
+   "quote": "六、期末现金及现金等价物余额                         5,984,447,172.14                    3,460,195,357.52",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
@@ -5115,19 +4674,8 @@
    "value": 11010.45815015,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "营业收入（元）  11,010,458,150.15  8,144,700,960.78  35.19%"
-  },
-  {
-   "m": "rev_q",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "8,144,700,960.78",
-   "factor": 1e-06,
-   "value": 8144.70096078,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "营业收入（元）  11,010,458,150.15  8,144,700,960.78  35.19%",
-   "restated_in": "2026Q1"
+   "quote": " 营业收入（元）                    11,010,458,150.15           8,144,700,960.78                     35.19%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_q",
@@ -5138,19 +4686,8 @@
    "value": 2027.30412318,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "归属于上市公司股东的净利\n  2,027,304,123.18  1,349,918,665.01  50.18%\n 润（元）"
-  },
-  {
-   "m": "ni_attr_q",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,349,918,665.01",
-   "factor": 1e-06,
-   "value": 1349.91866501,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "归属于上市公司股东的净利\n  2,027,304,123.18  1,349,918,665.01  50.18%\n 润（元）",
-   "restated_in": "2026Q1"
+   "quote": "                                      2,027,304,123.18           1,349,918,665.01                     50.18%",
+   "restated_in": null
   },
   {
    "m": "ni_attr_adj_q",
@@ -5161,42 +4698,20 @@
    "value": 1978.38074758,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "归属于上市公司股东的扣除\n 非经常性损益的净利润  1,978,380,747.58  1,346,417,511.93  46.94%\n （元）"
-  },
-  {
-   "m": "ni_attr_adj_q",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,346,417,511.93",
-   "factor": 1e-06,
-   "value": 1346.41751193,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "归属于上市公司股东的扣除\n 非经常性损益的净利润  1,978,380,747.58  1,346,417,511.93  46.94%\n （元）",
-   "restated_in": "2026Q1"
+   "quote": "                                      1,978,380,747.58           1,346,417,511.93                     46.94%",
+   "restated_in": null
   },
   {
    "m": "roe_wavg",
    "q": "2026Q1",
    "kind": "Q",
    "raw": "6.46%",
-   "factor": 1.0,
+   "factor": 1,
    "value": 6.46,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "加权平均净资产收益率  6.46%  5.31%  1.15%"
-  },
-  {
-   "m": "roe_wavg",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "5.31%",
-   "factor": 1.0,
-   "value": 5.31,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 2,
-   "quote": "加权平均净资产收益率  6.46%  5.31%  1.15%",
-   "restated_in": "2026Q1"
+   "quote": " 加权平均净资产收益率                          6.46%                      5.31%                      1.15%",
+   "restated_in": null
   },
   {
    "m": "nonrec_total",
@@ -5207,7 +4722,8 @@
    "value": 48.9233756,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 2,
-   "quote": "合计  48,923,375.60  --"
+   "quote": " 合计                                                    48,923,375.60                  --",
+   "restated_in": null
   },
   {
    "m": "rev_ytd",
@@ -5218,19 +4734,8 @@
    "value": 11010.45815015,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "其中：营业收入  11,010,458,150.15  8,144,700,960.78"
-  },
-  {
-   "m": "rev_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "8,144,700,960.78",
-   "factor": 1e-06,
-   "value": 8144.70096078,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "其中：营业收入  11,010,458,150.15  8,144,700,960.78",
-   "restated_in": "2026Q1"
+   "quote": "  其中：营业收入                                    11,010,458,150.15                    8,144,700,960.78",
+   "restated_in": null
   },
   {
    "m": "total_cost_ytd",
@@ -5241,19 +4746,8 @@
    "value": 8622.7374631,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "二、营业总成本  8,622,737,463.10  6,506,670,918.07"
-  },
-  {
-   "m": "total_cost_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "6,506,670,918.07",
-   "factor": 1e-06,
-   "value": 6506.67091807,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "二、营业总成本  8,622,737,463.10  6,506,670,918.07",
-   "restated_in": "2026Q1"
+   "quote": " 二、营业总成本                                       8,622,737,463.10                    6,506,670,918.07",
+   "restated_in": null
   },
   {
    "m": "cogs_ytd",
@@ -5264,19 +4758,8 @@
    "value": 3077.6561479,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "其中：营业成本  3,077,656,147.90  2,495,364,222.82"
-  },
-  {
-   "m": "cogs_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "2,495,364,222.82",
-   "factor": 1e-06,
-   "value": 2495.36422282,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "其中：营业成本  3,077,656,147.90  2,495,364,222.82",
-   "restated_in": "2026Q1"
+   "quote": "  其中：营业成本                                     3,077,656,147.90                    2,495,364,222.82",
+   "restated_in": null
   },
   {
    "m": "selling_ytd",
@@ -5287,19 +4770,8 @@
    "value": 4832.44643909,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "销售费用  4,832,446,439.09  2,923,170,890.80"
-  },
-  {
-   "m": "selling_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "2,923,170,890.80",
-   "factor": 1e-06,
-   "value": 2923.1708908,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "销售费用  4,832,446,439.09  2,923,170,890.80",
-   "restated_in": "2026Q1"
+   "quote": "     销售费用                                     4,832,446,439.09                    2,923,170,890.80",
+   "restated_in": null
   },
   {
    "m": "admin_ytd",
@@ -5307,22 +4779,11 @@
    "kind": "Q",
    "raw": "262,326,454.57",
    "factor": 1e-06,
-   "value": 262.32645457,
+   "value": 262.32645456999995,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "管理费用  262,326,454.57  479,382,299.68"
-  },
-  {
-   "m": "admin_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "479,382,299.68",
-   "factor": 1e-06,
-   "value": 479.38229968,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "管理费用  262,326,454.57  479,382,299.68",
-   "restated_in": "2026Q1"
+   "quote": "     管理费用                                       262,326,454.57                      479,382,299.68",
+   "restated_in": null
   },
   {
    "m": "rnd_ytd",
@@ -5333,42 +4794,20 @@
    "value": 499.99875674,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "研发费用  499,998,756.74  523,973,172.33"
-  },
-  {
-   "m": "rnd_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "523,973,172.33",
-   "factor": 1e-06,
-   "value": 523.97317233,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "研发费用  499,998,756.74  523,973,172.33",
-   "restated_in": "2026Q1"
+   "quote": "     研发费用                                       499,998,756.74                      523,973,172.33",
+   "restated_in": null
   },
   {
    "m": "fin_exp_ytd",
    "q": "2026Q1",
    "kind": "Q",
-   "raw": "(67,362,940.32)",
-   "factor": 1e-06,
-   "value": -67.36294032,
+   "raw": "-67,362,940.32",
+   "factor": -1e-06,
+   "value": 67.36294031999999,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "财务费用  -67,362,940.32  67,846,189.64"
-  },
-  {
-   "m": "fin_exp_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "67,846,189.64",
-   "factor": 1e-06,
-   "value": 67.84618964,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 7,
-   "quote": "财务费用  -67,362,940.32  67,846,189.64",
-   "restated_in": "2026Q1"
+   "quote": "     财务费用                                       -67,362,940.32                       67,846,189.64",
+   "restated_in": null
   },
   {
    "m": "other_income_ytd",
@@ -5376,22 +4815,11 @@
    "kind": "Q",
    "raw": "53,272,355.15",
    "factor": 1e-06,
-   "value": 53.27235515,
+   "value": 53.272355149999996,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "加：其他收益  53,272,355.15  10,792,113.99"
-  },
-  {
-   "m": "other_income_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "10,792,113.99",
-   "factor": 1e-06,
-   "value": 10.79211399,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "加：其他收益  53,272,355.15  10,792,113.99",
-   "restated_in": "2026Q1"
+   "quote": " 加：其他收益                                          53,272,355.15                       10,792,113.99",
+   "restated_in": null
   },
   {
    "m": "invest_income_ytd",
@@ -5402,42 +4830,20 @@
    "value": 16.18885769,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "投资收益（损失以“－”号填\n  16,188,857.69  30,731,816.66\n列）"
-  },
-  {
-   "m": "invest_income_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "30,731,816.66",
-   "factor": 1e-06,
-   "value": 30.73181666,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "投资收益（损失以“－”号填\n  16,188,857.69  30,731,816.66\n列）",
-   "restated_in": "2026Q1"
+   "quote": "                                                        16,188,857.69                       30,731,816.66",
+   "restated_in": null
   },
   {
    "m": "fv_change_ytd",
    "q": "2026Q1",
    "kind": "Q",
-   "raw": "(8,887,745.25)",
+   "raw": "-8,887,745.25",
    "factor": 1e-06,
    "value": -8.88774525,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "公允价值变动收益（损失以\n  -8,887,745.25  -5,060,180.74\n“－”号填列）"
-  },
-  {
-   "m": "fv_change_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "(5,060,180.74)",
-   "factor": 1e-06,
-   "value": -5.06018074,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "公允价值变动收益（损失以\n  -8,887,745.25  -5,060,180.74\n“－”号填列）",
-   "restated_in": "2026Q1"
+   "quote": "                                                        -8,887,745.25                       -5,060,180.74",
+   "restated_in": null
   },
   {
    "m": "op_profit_ytd",
@@ -5445,22 +4851,11 @@
    "kind": "Q",
    "raw": "2,460,545,381.40",
    "factor": 1e-06,
-   "value": 2460.5453814,
+   "value": 2460.5453813999998,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "三、营业利润（亏损以“－”号填\n  2,460,545,381.40  1,675,949,432.53\n列）"
-  },
-  {
-   "m": "op_profit_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,675,949,432.53",
-   "factor": 1e-06,
-   "value": 1675.94943253,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "三、营业利润（亏损以“－”号填\n  2,460,545,381.40  1,675,949,432.53\n列）",
-   "restated_in": "2026Q1"
+   "quote": "                                                     2,460,545,381.40                    1,675,949,432.53",
+   "restated_in": null
   },
   {
    "m": "pretax_ytd",
@@ -5471,19 +4866,8 @@
    "value": 2446.41681705,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "四、利润总额（亏损总额以“－”号\n  2,446,416,817.05  1,667,703,527.16\n填列）"
-  },
-  {
-   "m": "pretax_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,667,703,527.16",
-   "factor": 1e-06,
-   "value": 1667.70352716,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "四、利润总额（亏损总额以“－”号\n  2,446,416,817.05  1,667,703,527.16\n填列）",
-   "restated_in": "2026Q1"
+   "quote": "                                                     2,446,416,817.05                    1,667,703,527.16",
+   "restated_in": null
   },
   {
    "m": "tax_ytd",
@@ -5494,19 +4878,8 @@
    "value": 397.55945861,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "减：所得税费用  397,559,458.61  281,576,533.13"
-  },
-  {
-   "m": "tax_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "281,576,533.13",
-   "factor": 1e-06,
-   "value": 281.57653313,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "减：所得税费用  397,559,458.61  281,576,533.13",
-   "restated_in": "2026Q1"
+   "quote": " 减：所得税费用                                       397,559,458.61                      281,576,533.13",
+   "restated_in": null
   },
   {
    "m": "ni_ytd",
@@ -5517,19 +4890,8 @@
    "value": 2048.85735844,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "五、净利润（净亏损以“－”号填\n  2,048,857,358.44  1,386,126,994.03\n列）"
-  },
-  {
-   "m": "ni_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,386,126,994.03",
-   "factor": 1e-06,
-   "value": 1386.12699403,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "五、净利润（净亏损以“－”号填\n  2,048,857,358.44  1,386,126,994.03\n列）",
-   "restated_in": "2026Q1"
+   "quote": "                                                     2,048,857,358.44                    1,386,126,994.03",
+   "restated_in": null
   },
   {
    "m": "ni_attr_ytd",
@@ -5540,19 +4902,8 @@
    "value": 2027.30412318,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "1.归属于母公司所有者的净利润  2,027,304,123.18  1,349,918,665.01"
-  },
-  {
-   "m": "ni_attr_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,349,918,665.01",
-   "factor": 1e-06,
-   "value": 1349.91866501,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "1.归属于母公司所有者的净利润  2,027,304,123.18  1,349,918,665.01",
-   "restated_in": "2026Q1"
+   "quote": "  1.归属于母公司所有者的净利润                     2,027,304,123.18                    1,349,918,665.01",
+   "restated_in": null
   },
   {
    "m": "minority_pl_ytd",
@@ -5563,19 +4914,8 @@
    "value": 21.55323526,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 8,
-   "quote": "2.少数股东损益  21,553,235.26  36,208,329.02"
-  },
-  {
-   "m": "minority_pl_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "36,208,329.02",
-   "factor": 1e-06,
-   "value": 36.20832902,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 8,
-   "quote": "2.少数股东损益  21,553,235.26  36,208,329.02",
-   "restated_in": "2026Q1"
+   "quote": "  2.少数股东损益                                      21,553,235.26                       36,208,329.02",
+   "restated_in": null
   },
   {
    "m": "cash",
@@ -5586,7 +4926,8 @@
    "value": 12685.0631681,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "货币资金  12,685,063,168.10  11,807,695,171.46"
+   "quote": "  货币资金                                          12,685,063,168.10                   11,807,695,171.46",
+   "restated_in": null
   },
   {
    "m": "trading_fa",
@@ -5597,7 +4938,8 @@
    "value": 0.07589197,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "交易性金融资产  75,891.97  97,786.08"
+   "quote": "  交易性金融资产                                            75,891.97                           97,786.08",
+   "restated_in": null
   },
   {
    "m": "ar",
@@ -5605,10 +4947,11 @@
    "kind": "Q",
    "raw": "4,072,880,247.29",
    "factor": 1e-06,
-   "value": 4072.88024729,
+   "value": 4072.8802472899997,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 5,
-   "quote": "应收账款  4,072,880,247.29  3,963,090,283.54"
+   "quote": "  应收账款                                           4,072,880,247.29                    3,963,090,283.54",
+   "restated_in": null
   },
   {
    "m": "other_ncfa",
@@ -5619,7 +4962,8 @@
    "value": 6425.46369605,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "其他非流动金融资产  6,425,463,696.05  6,434,321,910.11"
+   "quote": " 其他非流动金融资产                                 6,425,463,696.05                    6,434,321,910.11",
+   "restated_in": null
   },
   {
    "m": "goodwill",
@@ -5627,10 +4971,11 @@
    "kind": "Q",
    "raw": "11,769,187,060.80",
    "factor": 1e-06,
-   "value": 11769.1870608,
+   "value": 11769.187060799999,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "商誉  11,769,187,060.80  11,837,416,847.04"
+   "quote": " 商誉                                              11,769,187,060.80                   11,837,416,847.04",
+   "restated_in": null
   },
   {
    "m": "total_assets",
@@ -5638,10 +4983,11 @@
    "kind": "Q",
    "raw": "45,636,582,527.74",
    "factor": 1e-06,
-   "value": 45636.58252774,
+   "value": 45636.58252773999,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "资产总计  45,636,582,527.74  44,428,668,050.23"
+   "quote": "资产总计                                            45,636,582,527.74                   44,428,668,050.23",
+   "restated_in": null
   },
   {
    "m": "st_debt",
@@ -5652,7 +4998,8 @@
    "value": 1000.91751494,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "短期借款  1,000,917,514.94  887,661,029.95"
+   "quote": " 短期借款                                           1,000,917,514.94                      887,661,029.95",
+   "restated_in": null
   },
   {
    "m": "contract_liab",
@@ -5660,10 +5007,11 @@
    "kind": "Q",
    "raw": "1,386,432,736.57",
    "factor": 1e-06,
-   "value": 1386.43273657,
+   "value": 1386.4327365699999,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "合同负债  1,386,432,736.57  1,295,838,606.52"
+   "quote": " 合同负债                                           1,386,432,736.57                    1,295,838,606.52",
+   "restated_in": null
   },
   {
    "m": "lt_debt",
@@ -5674,7 +5022,8 @@
    "value": 809.9,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 6,
-   "quote": "长期借款  809,900,000.00  809,900,000.00"
+   "quote": " 长期借款                                             809,900,000.00                      809,900,000.00",
+   "restated_in": null
   },
   {
    "m": "total_liab",
@@ -5682,10 +5031,11 @@
    "kind": "Q",
    "raw": "12,794,824,845.21",
    "factor": 1e-06,
-   "value": 12794.82484521,
+   "value": 12794.824845209998,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "负债合计  12,794,824,845.21  13,208,915,558.28"
+   "quote": " 负债合计                                            12,794,824,845.21                   13,208,915,558.28",
+   "restated_in": null
   },
   {
    "m": "equity_parent",
@@ -5693,10 +5043,11 @@
    "kind": "Q",
    "raw": "32,296,245,091.64",
    "factor": 1e-06,
-   "value": 32296.24509164,
+   "value": 32296.245091639998,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 7,
-   "quote": "归属于母公司所有者权益合计  32,296,245,091.64  30,665,554,609.96"
+   "quote": "归属于母公司所有者权益合计                          32,296,245,091.64                   30,665,554,609.96",
+   "restated_in": null
   },
   {
    "m": "ocf_ytd",
@@ -5707,19 +5058,8 @@
    "value": 1940.7808012,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 9,
-   "quote": "经营活动产生的现金流量净额  1,940,780,801.20  1,291,137,865.11"
-  },
-  {
-   "m": "ocf_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "1,291,137,865.11",
-   "factor": 1e-06,
-   "value": 1291.13786511,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 9,
-   "quote": "经营活动产生的现金流量净额  1,940,780,801.20  1,291,137,865.11",
-   "restated_in": "2026Q1"
+   "quote": " 经营活动产生的现金流量净额                           1,940,780,801.20                    1,291,137,865.11",
+   "restated_in": null
   },
   {
    "m": "capex_ytd",
@@ -5730,42 +5070,20 @@
    "value": 452.64151555,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "购建固定资产、无形资产和其他长\n  452,641,515.55  315,527,493.79\n 期资产支付的现金"
-  },
-  {
-   "m": "capex_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "315,527,493.79",
-   "factor": 1e-06,
-   "value": 315.52749379,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "购建固定资产、无形资产和其他长\n  452,641,515.55  315,527,493.79\n 期资产支付的现金",
-   "restated_in": "2026Q1"
+   "quote": "                                                         452,641,515.55                      315,527,493.79",
+   "restated_in": null
   },
   {
    "m": "icf_ytd",
    "q": "2026Q1",
    "kind": "Q",
-   "raw": "(896,820,125.61)",
+   "raw": "-896,820,125.61",
    "factor": 1e-06,
    "value": -896.82012561,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "投资活动产生的现金流量净额  -896,820,125.61  -763,119,603.28"
-  },
-  {
-   "m": "icf_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "(763,119,603.28)",
-   "factor": 1e-06,
-   "value": -763.11960328,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "投资活动产生的现金流量净额  -896,820,125.61  -763,119,603.28",
-   "restated_in": "2026Q1"
+   "quote": " 投资活动产生的现金流量净额                            -896,820,125.61                     -763,119,603.28",
+   "restated_in": null
   },
   {
    "m": "fcf_fin_ytd",
@@ -5773,22 +5091,11 @@
    "kind": "Q",
    "raw": "84,207,187.05",
    "factor": 1e-06,
-   "value": 84.20718705,
+   "value": 84.20718704999999,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "筹资活动产生的现金流量净额  84,207,187.05  -595,403,251.37"
-  },
-  {
-   "m": "fcf_fin_ytd",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "(595,403,251.37)",
-   "factor": 1e-06,
-   "value": -595.40325137,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "筹资活动产生的现金流量净额  84,207,187.05  -595,403,251.37",
-   "restated_in": "2026Q1"
+   "quote": " 筹资活动产生的现金流量净额                              84,207,187.05                     -595,403,251.37",
+   "restated_in": null
   },
   {
    "m": "cash_eq_end",
@@ -5799,19 +5106,8 @@
    "value": 11255.67365619,
    "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
    "page": 10,
-   "quote": "六、期末现金及现金等价物余额  11,255,673,656.19  5,984,447,172.14"
-  },
-  {
-   "m": "cash_eq_end",
-   "q": "2025Q1",
-   "kind": "Q",
-   "raw": "5,984,447,172.14",
-   "factor": 1e-06,
-   "value": 5984.44717214,
-   "file": "2026Q1_earnings_世纪华通_Quarterly_Report.txt",
-   "page": 10,
-   "quote": "六、期末现金及现金等价物余额  11,255,673,656.19  5,984,447,172.14",
-   "restated_in": "2026Q1"
+   "quote": " 六、期末现金及现金等价物余额                        11,255,673,656.19                    5,984,447,172.14",
+   "restated_in": null
   },
   {
    "m": "rev_ytd",

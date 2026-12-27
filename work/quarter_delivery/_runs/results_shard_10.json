@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "century",
+  "quarter": "2024Q1",
+  "returncode": 0,
+  "elapsed_s": 130.6,
+  "log": "work\\quarter_delivery\\_runs\\shard_runs\\century_2024Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 11,
+   "batches": 1,
+   "source_chars": 26168,
+   "input_tokens": 30054,
+   "output_tokens": 25014,
+   "calls": 4,
+   "candidates": 0,
+   "facts": 62,
+   "facts_merged": 62,
+   "items": 0,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 0,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 3
+  },
+  "tail": " century 2024Q1 (0, 0, 0)\nVERIFY century 2024Q1 pass True errors 0 stats {'blocks': 11, 'batches': 1, 'source_chars': 26168, 'input_tokens': 30054, 'output_tokens': 25014, 'calls': 4, 'candidates': 0, 'facts': 62, 'facts_merged': 62, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}\n"
+ },
+ {
+  "slug": "century",
+  "quarter": "2025Q3",
+  "returncode": 0,
+  "elapsed_s": 298.0,
+  "log": "work\\quarter_delivery\\_runs\\shard_runs\\century_2025Q3.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 12,
+   "batches": 1,
+   "source_chars": 30781,
+   "input_tokens": 35651,
+   "output_tokens": 54227,
+   "calls": 4,
+   "candidates": 1,
+   "facts": 71,
+   "facts_merged": 71,
+   "items": 0,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 0,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 1
+  },
+  "tail": " century 2025Q3 (0, 0, 0)\nVERIFY century 2025Q3 pass True errors 0 stats {'blocks': 12, 'batches': 1, 'source_chars': 30781, 'input_tokens': 35651, 'output_tokens': 54227, 'calls': 4, 'candidates': 1, 'facts': 71, 'facts_merged': 71, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}\n"
+ }
+]

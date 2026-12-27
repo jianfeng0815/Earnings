@@ -1,0 +1,44 @@
+{
+ "facts": [
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "52",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "24/12",
+   "quote": "Consolidated            41              -        42              -        45              -        48              -        52              -         56"
+  },
+  {
+   "m": "store_count",
+   "period": "prior",
+   "raw": "48",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "23/12",
+   "quote": "Consolidated            41              -        42              -        45              -        48              -        52              -         56"
+  },
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "3,775",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "24/12",
+   "quote": "Consolidated         3,188      6.3%     3,253      2.0%     3,336      2.6%     3,534      5.9%     3,775      6.8%       3,792"
+  },
+  {
+   "m": "employees",
+   "period": "prior",
+   "raw": "3,534",
+   "factor": 1,
+   "src": "B14",
+   "row": "Consolidated",
+   "col": "23/12",
+   "quote": "Consolidated         3,188      6.3%     3,253      2.0%     3,336      2.6%     3,534      5.9%     3,775      6.8%       3,792"
+  }
+ ]
+}

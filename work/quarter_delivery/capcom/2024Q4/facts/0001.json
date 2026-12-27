@@ -1,0 +1,84 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,245",
+   "factor": 100,
+   "src": "B6",
+   "row": "Cash on hand and in banks",
+   "col": "24/12",
+   "quote": "Cash on hand and in banks                                         712   9%    1,072   51%    1,021    -5%    1,251   23%    1,245    -1%        -6"
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "545",
+   "factor": 100,
+   "src": "B6",
+   "row": "Work in progress for game software",
+   "col": "24/12",
+   "quote": "Work in progress for game software                                 244   15%     311   28%     385   23%     390   1%     545   40%      155"
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "7",
+   "factor": 100,
+   "src": "B6",
+   "row": "Deferred income",
+   "col": "24/12",
+   "quote": "Deferred income                                                   66   -13%      89   34%      54   -39%       6   -87%       7   11%        0"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "2,514",
+   "factor": 100,
+   "src": "B6",
+   "row": "Total assets",
+   "col": "24/12",
+   "quote": "Total assets                                                             1,637   14%    1,873   14%    2,173   16%    2,434   12%    2,514   3%       79"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "483",
+   "factor": 100,
+   "src": "B6",
+   "row": "Total liabilities",
+   "col": "24/12",
+   "quote": "Total liabilities                                                      429    -2%     408    -5%     562   38%     483   -14%     483   0%        -0"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "2,030",
+   "factor": 100,
+   "src": "B6",
+   "row": "Total net assets",
+   "col": "24/12",
+   "quote": "Total net assets                                                         1,207   21%    1,464   21%    1,611   10%    1,950   21%    2,030   4%       79"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "107,303",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of quarter",
+   "col": "Current 9 months",
+   "quote": "Cash and cash equivalents at end of quarter                                      92,898                   107,303"
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "92,898",
+   "factor": 1,
+   "src": "A11",
+   "row": "Cash and cash equivalents at end of quarter",
+   "col": "Previous 9 months",
+   "quote": "Cash and cash equivalents at end of quarter                                      92,898                   107,303"
+  }
+ ]
+}

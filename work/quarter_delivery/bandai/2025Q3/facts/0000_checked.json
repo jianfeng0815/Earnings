@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "1,160,358",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2025",
+   "col": "Total assets",
+   "quote": "1,160,358",
+   "file": "2025Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "318,728",
+   "factor": 1,
+   "src": "A7",
+   "row": "As of September 30, 2025",
+   "col": "Total liabilities",
+   "quote": "Total liabilities amounted to 318,728 million yen",
+   "file": "2025Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 7
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "841,629",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2025",
+   "col": "Net assets",
+   "quote": "841,629",
+   "file": "2025Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "72.5",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2025",
+   "col": "Equity ratio",
+   "quote": "72.5",
+   "file": "2025Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "650,000,000",
+   "factor": 1e-06,
+   "src": "A4",
+   "row": "As of September 30, 2025",
+   "col": "Total number of issued shares at the end of the period (including treasury shares)",
+   "quote": "650,000,000 shares",
+   "file": "2025Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "1,059,191",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2024",
+   "col": "Total assets",
+   "quote": "As of September 30, 2024               1,059,191           753,968               71.1",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "753,968",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2024",
+   "col": "Net assets",
+   "quote": "As of September 30, 2024               1,059,191           753,968               71.1",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "71.1",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of September 30, 2024",
+   "col": "Equity ratio",
+   "quote": "As of September 30, 2024               1,059,191           753,968               71.1",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "660,000,000",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "As of September 30, 2024",
+   "col": "a) Total number of issued shares at the end of the period (including treasury shares)",
+   "quote": "As of September 30, 2024                                                         660,000,000 shares",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 3
+  },
+  {
+   "m": "amuse_sss_yoy",
+   "period": "current",
+   "raw": "108.8",
+   "factor": 1,
+   "src": "A6",
+   "row": "As for the Amusement Business",
+   "col": "net sales for existing amusement facilities in Japan",
+   "quote": "As for the Amusement Business, net sales for existing amusement facilities in Japan increased to 108.8% year on year.",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 6
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "305,222",
+   "factor": 1,
+   "src": "A6",
+   "row": "At the end of the second quarter of the fiscal year ending March 31, 2025",
+   "col": "Total liabilities",
+   "quote": "Total liabilities amounted to 305,222 million yen",
+   "file": "2024Q3_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 6
+  }
+ ]
+}

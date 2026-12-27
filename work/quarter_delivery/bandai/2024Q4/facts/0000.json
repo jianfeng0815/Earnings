@@ -1,0 +1,104 @@
+{
+ "facts": [
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "395,363",
+   "factor": 1,
+   "src": "A9",
+   "row": "Cash and deposits",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "      Cash and deposits                                                          321,868                          395,363"
+  },
+  {
+   "m": "receivables",
+   "period": "current",
+   "raw": "157,732",
+   "factor": 1,
+   "src": "A9",
+   "row": "Notes and accounts receivable - trade, and contract assets",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "      Notes and accounts receivable - trade, and contract assets                         118,190                          157,732"
+  },
+  {
+   "m": "inventory_goods",
+   "period": "current",
+   "raw": "47,105",
+   "factor": 1,
+   "src": "A9",
+   "row": "Merchandise and finished goods",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "      Merchandise and finished goods                                               40,170                           47,105"
+  },
+  {
+   "m": "inv_securities",
+   "period": "current",
+   "raw": "163,000",
+   "factor": 1,
+   "src": "A9",
+   "row": "Investment securities",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "        Investment securities                                                      116,127                          163,000"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "1,127,592",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total assets",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "     Total assets                                                                  971,838                         1,127,592"
+  },
+  {
+   "m": "payables",
+   "period": "current",
+   "raw": "107,442",
+   "factor": 1,
+   "src": "A10",
+   "row": "Notes and accounts payable - trade",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "   Notes and accounts payable - trade                                             99,254                          107,442"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "302,201",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total liabilities",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "  Total liabilities                                                               272,014                          302,201"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "825,391",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total net assets",
+   "col": "Current 3rd Quarter (As of December 31, 2024)",
+   "quote": "  Total net assets                                                               699,823                          825,391"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "73.2",
+   "factor": 1,
+   "src": "A2",
+   "row": "As of December 31, 2024",
+   "col": "Equity ratio",
+   "quote": "          As of December 31, 2024                1,127,592           825,391               73.2"
+  },
+  {
+   "m": "shares_outstanding",
+   "period": "current",
+   "raw": "660,000,000",
+   "factor": 1e-06,
+   "src": "A3",
+   "row": "As of December 31, 2024",
+   "col": "a) Total number of issued shares at end of the period (including treasury shares)",
+   "quote": "         As of December 31, 2024                                                          660,000,000 shares"
+  }
+ ]
+}
