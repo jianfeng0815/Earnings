@@ -35,3 +35,9 @@ DONE netmarble 2026Q3 pass False errors 4 rc 0 s 2024.0
 DONE square 2026Q3 pass True errors 0 rc 0 s 900.6
 DONE shiftup 2026Q3 pass False errors 7 rc 0 s 1294.2
 DONE segasammy 2026Q3 pass False errors 12 rc 0 s 1558.3
+DONE wemade 2026Q3 pass False errors 2 rc 0 s 1624.8
+ROUND 2 todo 1 recheck True
+DONE wemade 2026Q3 pass False errors 2 rc 0 s 0.5
+ROUND 3 todo 1 recheck True
+DONE wemade 2026Q3 pass False errors 2 rc 0 s 0.3
+SUMMARY {'fail': 23, 'pass': 5}

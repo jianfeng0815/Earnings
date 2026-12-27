@@ -1,4 +1,4 @@
-PASS_UNITS 32 ['bandai', 'bilibili', 'capcom', 'cdprojekt', 'century', 'cyberagent', 'dena', 'embracer', 'gbits', 'giant', 'gungho', 'kaiying', 'kakaogames', 'kingsoft', 'koeitecmo', 'konami', 'mixi', 'ncsoft', 'neowiz', 'netease', 'netmarble', 'nexon', 'paradox', 'pearlabyss', 'perfect', 'playtika', 'remedy', 'sea', 'segasammy', 'shenzhou', 'shiftup', 'square']
+PASS_UNITS 33 ['bandai', 'bilibili', 'capcom', 'cdprojekt', 'century', 'cyberagent', 'dena', 'embracer', 'gbits', 'giant', 'gungho', 'kaiying', 'kakaogames', 'kingsoft', 'koeitecmo', 'konami', 'mixi', 'ncsoft', 'neowiz', 'netease', 'netmarble', 'nexon', 'paradox', 'pearlabyss', 'perfect', 'playtika', 'remedy', 'sea', 'segasammy', 'shenzhou', 'shiftup', 'square', 'wemade']
 APPLY bandai 2026Q3 facts 11 info 8
 APPLY bilibili 2026Q3 facts 39 info 5
 APPLY capcom 2026Q3 facts 9 info 7
@@ -30,6 +30,7 @@ APPLY segasammy 2026Q3 facts 27 info 7
 APPLY shenzhou 2026Q3 facts 19 info 0
 APPLY shiftup 2026Q3 facts 34 info 8
 APPLY square 2026Q3 facts 6 info 8
+APPLY wemade 2026Q3 facts 37 info 4
 PAGE_FIX bandai 0 2
 PAGE_FIX bilibili 1 4
 PAGE_FIX capcom 0 2
@@ -70,7 +71,7 @@ konami: facts=5 info=7 ok=0 chk=0 err=0
 koeitecmo: facts=36 info=5 ok=0 chk=0 err=0
 embracer: facts=82 info=14 ok=0 chk=0 err=0
 pearlabyss: facts=31 info=8 ok=0 chk=0 err=0
-wemade: facts=0 info=0 ok=0 chk=0 err=0
+wemade: facts=37 info=4 ok=0 chk=0 err=0
 neowiz: facts=17 info=5 ok=0 chk=0 err=0
 gungho: facts=6 info=5 ok=0 chk=0 err=0
 mixi: facts=30 info=6 ok=0 chk=0 err=0
@@ -115,7 +116,7 @@ SHEET konami R数字 5 R文本 9 本季数字 5 要点 7
 SHEET koeitecmo R数字 36 R文本 7 本季数字 36 要点 5
 SHEET embracer R数字 40 R文本 8 本季数字 40 要点 6
 SHEET pearlabyss R数字 31 R文本 10 本季数字 31 要点 8
-SHEET wemade R数字 0 R文本 2 本季数字 0 要点 0
+SHEET wemade R数字 37 R文本 6 本季数字 37 要点 4
 SHEET neowiz R数字 17 R文本 7 本季数字 17 要点 5
 SHEET gungho R数字 6 R文本 7 本季数字 6 要点 5
 SHEET mixi R数字 30 R文本 8 本季数字 30 要点 6
@@ -126,4 +127,4 @@ SHEET shiftup R数字 34 R文本 10 本季数字 34 要点 8
 SHEET kakaogames R数字 34 R文本 10 本季数字 34 要点 8
 SHEET dena R数字 40 R文本 7 本季数字 40 要点 5
 SHEET kingsoft R数字 2 R文本 5 本季数字 0 要点 3
-CHECK {'sheets': 43, 'items_checked': 1336, 'errors': 0}
+CHECK {'sheets': 43, 'items_checked': 1377, 'errors': 0}

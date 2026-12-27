@@ -1,0 +1,6 @@
+UNIT wemade 2026Q3 files 1 blocks 230 chars 709150 batches 22
+VERIFY wemade 2026Q3 pass False errors 2 stats {'blocks': 230, 'batches': 22, 'source_chars': 712626, 'input_tokens': 708333, 'output_tokens': 745390, 'calls': 67, 'candidates': 69, 'facts': 61, 'facts_merged': 61, 'items': 4, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 1, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 48}
+  ERR 数字口径冲突: ['ni_parent', 'current'] 原文给出 [15208.61542, 47397.39074] (['A24', 'A102'])
+  ERR 数字口径冲突: ['ni_parent', 'prior'] 原文给出 [11255.174981, 62059.627115] (['A24', 'A102'])
+
+=== STDERR ===
