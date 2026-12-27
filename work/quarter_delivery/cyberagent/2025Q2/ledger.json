@@ -1,0 +1,869 @@
+{
+ "slug": "cyberagent",
+ "quarter": "2025Q2",
+ "files": [
+  {
+   "code": "A",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "category": "earnings",
+   "chars": 36285,
+   "transcript": false
+  },
+  {
+   "code": "B",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "category": "presentation",
+   "chars": 100573,
+   "transcript": false
+  },
+  {
+   "code": "C",
+   "file": "2025Q2_presentation_CyberAgent_Presentation_2.txt",
+   "category": "presentation",
+   "chars": 5065,
+   "transcript": false
+  },
+  {
+   "code": "D",
+   "file": "2025Q2_transcript_CyberAgent_Transcript.txt",
+   "category": "transcript",
+   "chars": 7379,
+   "transcript": true
+  }
+ ],
+ "n_files": 4,
+ "n_blocks": 58,
+ "n_chars": 148496,
+ "source_chars": 149302,
+ "codes": {
+  "A": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "document"
+  },
+  "A1": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 1
+  },
+  "A2": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 2
+  },
+  "A3": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 3
+  },
+  "A4": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 4
+  },
+  "A5": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 5
+  },
+  "A6": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 6
+  },
+  "A7": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 7
+  },
+  "A8": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 8
+  },
+  "A9": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 9
+  },
+  "A10": {
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "page": 10
+  },
+  "B": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "document"
+  },
+  "B1": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 1
+  },
+  "B2": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 2
+  },
+  "B3": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 3
+  },
+  "B4": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 4
+  },
+  "B5": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 5
+  },
+  "B6": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 6
+  },
+  "B7": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 7
+  },
+  "B8.1": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 8
+  },
+  "B8.2": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 8
+  },
+  "B9.1": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 9
+  },
+  "B9.2": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 9
+  },
+  "B10": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 10
+  },
+  "B11": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 11
+  },
+  "B12": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 12
+  },
+  "B13": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 13
+  },
+  "B14": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 14
+  },
+  "B15": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 15
+  },
+  "B16": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 16
+  },
+  "B17": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 17
+  },
+  "B18": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 18
+  },
+  "B19": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 19
+  },
+  "B20": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 20
+  },
+  "B21": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 21
+  },
+  "B22": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 22
+  },
+  "B23": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 23
+  },
+  "B24": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 24
+  },
+  "B25": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 25
+  },
+  "B26": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 26
+  },
+  "B27": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 27
+  },
+  "B28": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 28
+  },
+  "B29": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 29
+  },
+  "B30": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 30
+  },
+  "B31": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 31
+  },
+  "B32": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 32
+  },
+  "B33": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 33
+  },
+  "B34": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 34
+  },
+  "B35": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 35
+  },
+  "B36": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 36
+  },
+  "B37": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 37
+  },
+  "B38": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 38
+  },
+  "B39": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 39
+  },
+  "B40": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 40
+  },
+  "B41": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 41
+  },
+  "B42": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 42
+  },
+  "B43": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 43
+  },
+  "B44": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "page": 44
+  },
+  "C": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation_2.txt",
+   "kind": "document"
+  },
+  "C1": {
+   "file": "2025Q2_presentation_CyberAgent_Presentation_2.txt",
+   "kind": "page",
+   "page": 1
+  },
+  "D": {
+   "file": "2025Q2_transcript_CyberAgent_Transcript.txt",
+   "kind": "lines",
+   "page": 1
+  }
+ },
+ "blocks": [
+  {
+   "code": "A1",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n       FY2025 Third Quarter Consolidated Financial Results [Japanese GAAP]\n\n                                                                                       August 8, 2025\nListed company name:  CyberAgent, Inc.                               Listed stock exchange: TSE Prime Market\nCode No.:            4751                         URL https://www.cyberagent.co.jp/en/\nRepresentative:    Representative Director CEO, President  Susumu Fujita\nInquiries:          Senior Managing Executive Officer      Go Nakayama                  Tel +81-3-5459-0202\nDividend payment start date    －\nPreparation of Supplementary Materials for Financial Results: Yes\nHolding the briefing of financial results: Yes (streaming only)\n                                                            (Amounts less than ¥1 million rounded down)\n1. Consolidated Financial Results for the Third Quarter of the Fiscal Year Ending September 2025\n(1) Consolidated results of operations (cumulative)                            (% = Year-on-Year Change.)\n                                                                          Net income\n                                                                                            attributable to   Comprehensive                           Net sales     Operating income Ordinary income                                                                       owners of the       income\n                                                                                    parent\n                       ¥ million   %  ¥ million   %  ¥ million   %  ¥ million   %  ¥ million   %\n 3Q FY2025              631,993     5.8   48,798   40.1   48,631   35.6   24,103   63.7   30,775  55.2\n 3Q FY2024              597,485   11.8   34,833  100.4   35,858  100.6   14,726  539.1   19,830  111.0\n\n\n                            Basic earnings       Diluted earnings\n                               per share            per share\n                                      ¥                 ¥\n 3Q FY2025                           47.59               44.88\n 3Q FY2024                           29.09               26.75\n\n(2) Consolidated financial position\n                                                                        Shareholders'        Shareholders'                                  Total assets             Equity                                                                                equity              equity ratio\n                                ¥ million           ¥ million           ¥ million          %\n As of 3Q FY2025                   530,931            273,654            172,338                32.5\n As of FY2024                      516,686            250,504            155,634                30.1\n\n2. Dividends\n                                                Annual dividends\n                      1Q        2Q        3Q        Year end         Total\n                                ¥           ¥           ¥           ¥           ¥\n  FY2024             －          0.00      －        16.00        16.00\n  FY2025             －          0.00      －\n  FY2025 (Forecast)                                                     17.00        17.00\n(Note) Revisions to most recent dividend forecast: None\n\n3. Forecast of the Consolidated Results for the Fiscal Year Ending September 2025\n(October 1, 2024 - September 30, 2025)\n                                                                   (% = Year-on-Year Change.)\n                                                                         Net income           Basic\n                  Net sales        Operating income    Ordinary income        attributable to         earnings\n                                                                   owners of the parent     per share\n             ¥ million    %   ¥ million    %   ¥ million    %   ¥ million     %             ¥\n   Full year    850,000       6.1     66,000     64.7    66,000     66.2     31,000      94.0          61.20\n(Note) Revisions to most recent forecast: Yes\n",
+   "char_start": 0,
+   "char_end": 4170,
+   "page": 1
+  },
+  {
+   "code": "A2",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n*Notes\n(1) Significant changes in the scope of consolidation during the period: None\n   New :  －(Company name:     －)\n    Excluded :  －(Company name:     －)\n\n\n(2) Application of simplified accounting methods and/or special accounting methods: None\n\n\n(3) Changes in accounting policies, changes in accounting estimates, restatements\n        i) Changes associated with revisions of accounting standards: Yes\n        ii) Changes other than those included in i)  : None\n         iii) Changes in accounting estimates: None\n      iv) Restatements: None\n\n\n(4) Number of shares issued\n\n(1) Number of shares issued and outstanding at end of period (including treasury stock)\n\n   3Q FY2025: 506,522,000 shares                       FY2024: 506,344,400 shares\n\n(2) Number of shares of treasury stock issued and outstanding at end of period\n\n   3Q FY2025: 1,098 shares                            FY2024: 1,098 shares\n\n(3) Average number of shares during the period (cumulative for the first half)\n\n   3Q FY2025: 506,446,861 shares                  3Q FY2024: 506,244,255 shares\n\n\n*Audit of quarterly consolidated financial statements attached: Yes (obligation)\n*Appropriate Use of Earnings Forecast and Other Matters\n  The forecast of performance is based on our expectations and assumptions as of the date the forecast was made. Our\nactual results could differ materially from those listed in this forecast because of various risks and uncertainties. For\ninformation related to the forecast indicated above, please refer to \"1. Results of Operations (3) Explanation of Forecast of\nConsolidated Financial Results and Other Forward-Looking Information\" on page 2.\n",
+   "char_start": 0,
+   "char_end": 1818,
+   "page": 2
+  },
+  {
+   "code": "A3",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\nTable of Contents\n  1. Results of Operations .....................................................................................................................................................2\n    (1) Overview of Results of Operations during the Period .................................................................................................2\n    (2) Overview of Financial Position during the Period .......................................................................................................2\n    (3) Explanation of Forecast of Consolidated Financial Results and Other Forward-Looking Information ........................2\n  2. Quarterly Consolidated Financial Statements and Key Notes    ....................................................................................3\n    (1) Quarterly Consolidated Balance Sheets     .................................................................................................................3\n    (2) Quarterly Consolidated Statements of Income and Quarterly Consolidated Statements of\n      Comprehensive Income    ...........................................................................................................................................4\n    (3) Notes to Quarterly Consolidated Financial Statements ..............................................................................................6\n     (Notes Regarding Changes in Accounting Policies) ......................................................................................................6\n     (Notes Regarding Segment Information)      .................................................................................................................6\n     (Notes Regarding Significant Changes in Shareholders' Equity)     .............................................................................8\n     (Notes Regarding the Going Concern Assumption)     .................................................................................................8\n     (Notes Regarding Statements of Cash Flows)     .........................................................................................................8\n     (Notes Regarding Significant Subsequent Events)   ....................................................................................................8\n\n\n\n      [Interim Review Report] (omitted)\n\n\n\n\n\n                                                1\n",
+   "char_start": 0,
+   "char_end": 2592,
+   "page": 3
+  },
+  {
+   "code": "A4",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n1. Results of Operations\n(1) Overview of Results of Operations during the Period\n         The CyberAgent Group is expanding its business around \"ABEMA\", a new TV of the future, which was\n      launched in 2016. Recently, the IP business with a multimedia franchise strategy has been growing rapidly in Japan\n     and worldwide. For this reason, the group is also working to strengthen its IP business which has a high affinity with\n     \"ABEMA\", while building revenue of media & IP business in multiple layers, and capturing the growth of the internet\n       advertising as well as the gaming markets.\n        As a result, during the third quarter of the current fiscal year, Net sales grew 5.8% year on year to ¥631,993\n        million, and operating income amounted to ¥48,798 million (40.1% increase). Ordinary income amounted to\n      ¥48,631 million (35.6% increase), and net income attributable to owners of the parent increased 63.7% to ¥24,103\n        million.\n\n          Earnings by business segments are discussed below.\n        The classification of reportable segments has been changed from the first quarter of the current fiscal year.\n        The following year-on-year comparisons are based on figures for the same period of the previous fiscal year,\n         which have been reclassified into the new segment classification.\n\n    (a) Media & IP Business\n       The Media & IP Business includes \"ABEMA\" and \"WINTICKET”, etc.\n         Building revenue in multiple layers, net sales amounted to ¥168,913 million for the period, a 14.1% year-on-year\n       increase. Operating income amounted to ¥7,008 million, an increase of ¥6,999 million from the same period in the\n       prior fiscal year.\n\n    (b) Internet Advertisement Business\n       The Group's Internet Advertisement Business includes Internet Advertisement Division and AI Division, etc.\n        Despite losing some major clients during the third quarter, this segment reported ¥346,748 million in net sales, up\n     7.1% year on year, thanks to maintaining a high revenue growth rate until last quarter. Due to increases in\n      personnel expenses, etc., operating income was ¥15,697 million, a 4.6% year-on-year decrease.\n\n      (c) Game Business\n       The Game Business includes Cygames, Inc., Applibot, Inc., Colorful Palette Inc., Sumzap, Inc., and others.\n       Two new titles became smash hits. Although the successful console game, released on February 1, 2024,\n      dragged down the year-on-year performance. Net sales were ¥140,364 million, a 7.1% year-on-year decrease. The\n       transition to an external payment method has had a positive effect, resulting in operating income of ¥35,162 million,\n     a 31.0% year-on-year increase.\n\n    (d) Investment Development Business\n       The Investment Development Business consists of the CyberAgent corporate venture capital business and the\n      fund operations of CyberAgent Capital, Inc. The Investment Development Business recorded net sales of ¥1,435\n       million (31.0% year-on-year increase) and operating loss of ¥860 million, compared to operating loss of ¥1,326\n       million for the same period in the prior fiscal year.\n\n(2) Overview of Financial Position during the Period\n   (Financial position)\n        Total assets at the end of this consolidated for the third quarter have increased by ¥14,244 million compared to the\n    end of the previous fiscal year and amounted to ¥530,931 million. It is mainly due to the increase in trade notes and\n     accounts receivable and contract assets with sales increase.\n        Total liabilities have decreased by ¥8,905 million compared to the end of previous fiscal year and amounted to\n     ¥257,276 million. This decrease is mainly due to the decrease in current portion of convertible bonds due within a\n      year.\n       Equity has increased by ¥23,150 million compared to the end of the previous fiscal year and amounted to\n     ¥273,654 million. It is mainly due to increase in retained earnings owing to the recording of Net income attributable to\n     owners of the parent.\n\n(3) Explanation of Forecast of Consolidated Financial Results and Other Forward-Looking Information\n  The forecast for FY2025 has been revised from its original publication on October 30, 2024. For details, please refer to\n   the \"Notice on Revisions to FY2025 Earnings Forecast\" released today (August 8, 2025).\n\n\n\n\n\n                                                2\n",
+   "char_start": 0,
+   "char_end": 4616,
+   "page": 4
+  },
+  {
+   "code": "A5",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n2. Quarterly Consolidated Financial Statements and Key Notes\n(1) Quarterly Consolidated Balance Sheets\n                                                                                                            (Unit: ¥ million)\n                                               FY2024              3Q FY2025\n                                               (As of September 30, 2024)      (As of June 30, 2025)\n  Assets\n     Current assets\n      Cash and deposits                                       210,041                    209,030\n       Trade notes and accounts receivable and                                                                 81,152                     85,986        contract assets\n        Inventories                                                 11,594                       8,546\n       Sales investment securities                                 18,206                      19,113\n       Other                                                    38,001                     45,095\n       Allowance for doubtful accounts                                  (363)                           (95)\n         Total current assets                                       358,632                    367,676\n     Non-current assets\n        Property and equipment                                    27,278                     30,780\n         Intangible assets\n           Goodwill                                               14,778                     14,243\n          Other                                                 34,519                     43,834\n            Total intangible assets                                   49,297                     58,078\n        Investments and other assets\n          Other                                                 82,120                     75,226\n          Allowance for doubtful accounts                               (691)                         (870)\n            Total investments and other assets                        81,428                     74,355\n         Total non-current assets                                   158,005                    163,214\n     Deferred assets                                              48                       40\n     Total assets                                                516,686                    530,931\n  Liabilities\n     Current liabilities\n       Trade accounts payable                                    74,235                     77,515\n        Short-term bank loans                                     600                       5,600\n       Income tax payable                                          9,709                     10,020\n        Current portion of convertible bonds                          20,016             －\n       Other                                                    63,664                     60,375\n         Total current liabilities                                     168,226                    153,511\n     Non-current liabilities\n        Convertible bonds                                         40,439                     40,375\n       Long-term bank loans                                      45,722                     50,864\n        Provision for long service rewards for                                                                   3,452                       3,647       employees\n       Asset retirement obligations                                   2,626                       2,633\n       Other                                                      5,714                       6,243\n         Total non-current liabilities                                   97,955                    103,765\n     Total liabilities                                              266,181                    257,276\n  Equity\n     Shareholders' equity\n      Common stock                                              7,440                       7,560\n        Capital surplus                                            12,296                     12,141\n       Retained earnings                                        122,704                    138,698\n        Treasury stock                                                            (1)                               (1)\n         Total shareholders' equity                                  142,439                    158,398\n     Other comprehensive income\n        Unrealized gain on available-for-sale                                                                 12,917                     13,792         securities\n        Foreign currency translation adjustments                      277                      147\n         Total other comprehensive income                           13,194                     13,939\n     Stock acquisition rights                                          2,644                       3,848\n     Non-controlling interests                                       92,226                     97,468\n     Total Equity                                                250,504                    273,654\n  Total liabilities and equity                                        516,686                    530,931\n                                                3\n",
+   "char_start": 0,
+   "char_end": 5332,
+   "page": 5
+  },
+  {
+   "code": "A6",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n(2) Quarterly Consolidated Statements of Income and Quarterly Consolidated Statements of Comprehensive\nIncome\n      Quarterly Consolidated Statements of Income\n    (Cumulative consolidated third quarter)\n                                                                                                                 (Unit: ¥ million)\n                                            3Q FY2024             3Q FY2025\n                                                         (October 1, 2023 -            (October 1, 2024 -\n                                                     June 30, 2024)              June 30, 2025)\n  Net sales                                                          597,485                  631,993\n  Cost of sales                                                       433,973                  448,687\n  Gross profit                                                        163,512                  183,306\n  Selling, general and administrative expenses                           128,678                  134,507\n  Operating income                                                    34,833                    48,798\n  Non-operating income\n     Interest income                                                  228                    287\n     Dividends received                                               377                    471\n     Other                                                              1,164                    422\n     Total non-operating income                                           1,770                     1,181\n  Non-operating expenses\n     Interest expenses                                                171                    312\n     Equity in losses of associated companies                             137                    146\n     Other                                                         436                    889\n     Total non-operating expenses                                      745                     1,348\n  Ordinary income                                                     35,858                    48,631\n  Extraordinary income\n     Gain on sale of non-current assets                                    3                     1,703\n     Other                                                         306                    557\n     Total extraordinary gain                                           310                     2,260\n  Extraordinary loss\n     Impairment loss                                                     3,354                     3,892\n     Other                                                              2,261                    243\n     Total extraordinary loss                                               5,615                     4,135\n  Income before income taxes                                           30,553                    46,756\n  Income taxes-current                                                 12,126                    15,569\n  Income taxes-deferred                                                      (864)                     1,172\n  Total income tax                                                       11,262                    16,741\n  Net income                                                          19,291                    30,015\n  Net income attributable to non-controlling interests                          4,564                     5,912\n  Net income attributable to owners of the parent                           14,726                    24,103\n\n\n\n\n\n                                                4\n",
+   "char_start": 0,
+   "char_end": 3701,
+   "page": 6
+  },
+  {
+   "code": "A7",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\nEnglish Translation\n This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n    Quarterly Consolidated Statements of Comprehensive Income\n  (Cumulative consolidated third quarter)\n                                                                                                            (Unit: ¥ million)\n                                       3Q FY2024              3Q FY2025\n                                                  (October 1, 2023 -             (October 1, 2024 -\n                                              June 30, 2024)              June 30, 2025)\nNet income                                                    19,291                        30,015\nOther comprehensive income\n   Unrealized gain on available-for-sale                                                           341                        846   securities\n   Foreign currency translation adjustment                         176                           (121)\n   Share of other comprehensive income of\n   associates accounted for by the equity                           20                         34\n   method\n   Total other comprehensive income                             538                        759\nComprehensive income                                          19,830                        30,775\n(Comprehensive income attributable to)\n   Shareholders of the parent                                    15,513                        24,848\n   Non-controlling interests                                        4,316                         5,926\n\n\n\n\n\n                                               5\n",
+   "char_start": 0,
+   "char_end": 1669,
+   "page": 7
+  },
+  {
+   "code": "A8",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n(3) Notes to Quarterly Consolidated Financial Statements\n  (Notes Regarding Change in Accounting Policies)\n     (Application of Accounting Standard for Current Income Taxes)\n      The Company has applied the \"Accounting Standard for Current Income Taxes\" (ASBJ Statement No. 27, October\n     28, 2022; hereinafter, \"Revised Accounting Standard 2022\") and other standards from the beginning of the first\n     quarter of the current fiscal year.\n       Revisions to categories for recording current income taxes (taxes on other comprehensive income) are subject to\n     the transitional treatment in the proviso of paragraph 20-3 of the Revised Accounting Standard 2022 and the\n      transitional treatment in the proviso of paragraph 65-2 (2) of the \"Guidance on Accounting Standard for Tax Effect\n     Accounting\" (ASBJ Guidance No. 28, October 28, 2022; hereinafter, \"Revised Guidance 2022\"). There is no impact\n    on the consolidated interim financial statements.\n        In addition, regarding the revision related to the review of the treatment in consolidated financial statements when\n      profits or losses arising from the sale of subsidiary shares, etc., between consolidated companies are deferred for tax\n     purposes, the Revised Guidance 2022 has been applied from the beginning of the first quarter of the current fiscal\n     year. The change in accounting policy has been applied retrospectively to the previous quarter and the previous fiscal\n     year. The change in accounting policy has no effect on the consolidated financial statements for the previous quarter\n    and for the previous fiscal year.\n\n (Note Regarding Segment Information)\nI. Cumulative Third Quarter of the Fiscal Year Ended September 2024 (October 1, 2023 to June 30, 2024)\n  1. Sales and Income (Loss) by Reportable Segment\n                                                                                                                (Unit: ¥ million)\n                                           Reportable Segment                                                                                                 Consolidated\n                                          Internet                                              Reconsili      Interim                      Media                              Investment                                      Advertise    Game                                   ations*    Statements                   & IP                           Development     Total                                 ment      Business                                                of Income                       Business                            Business                                   Business\nNet sales\n  Revenue from\n   contracts with          138,082     307,543     150,763       1,095     597,485     －     597,485\n  customers**\n  Sales to external                        138,082     307,543     150,763       1,095     597,485     －     597,485  customers\n   Inter-segment sales                           9,914      16,196        306     －      26,417     (26,417)     －   or transfers\n          Total            147,996     323,740     151,070       1,095     623,903     (26,417)     597,485\nSegment income                            8      16,454      26,844      (1,326)      41,981      (7,147)      34,833(loss)\n    *Reconciliations of ¥ -7,147 million represent corporate general and administrative expenses not allocable to a\n      reportable segment.\n    **The amount of revenue other than \"Revenue from contracts with customers\" is insignificant. The Company dose not\n      report it separately from \"Revenue from contracts with customers\".\n\n  2. Matters related to changes in Reportable Segment\n       No applicable items\n\n  3. Matters related to impairment loss of non-current assets, goodwill, and other information in the Reportable Segment\n    (Significant impairment loss of non-current assets)\n          In the \"Media & IP”, \"Internet Advertisement, \" \"Game, \" and \"Company-wide functions\" segments, the Company\n    posted an extraordinary loss as an impairment loss due to the lack of expected revenues and cost reduction resulting\n    from the withdrawal and decline in profitability of some services.\n      The amount of the impairment loss for the third quarter of the consolidated cumulative period is stated below.\n\n                                                                                  (Unit: ¥ million)\n              Media & IP                                           123\n                  Internet Advertisement                                  262\n           Game                                                  2,968\n              Company-wide functions                                  0\n                                              Total                            3,354\n        (Significant change in the amount of goodwill)\n        No applicable items\n\n        (Significant gain from negative goodwill)\n        No applicable items\n                                                6\n",
+   "char_start": 0,
+   "char_end": 5210,
+   "page": 8
+  },
+  {
+   "code": "A9",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\nII. Cumulative Third Quarter of the Fiscal Year Ending September 2025 (October 1, 2024 to June 30, 2025)\n  1. Sales and Income (Loss) by Reportable Segment\n                                                                                                                (Unit: ¥ million)\n                                           Reportable Segment                                                                                                 Consolidated\n                                          Internet                                              Reconcili      Interim                      Media                              Investment                                      Advertise    Game                                   ations*    Statements                   & IP                           Development     Total                                 ment      Business                                                of Income                       Business                            Business                                   Business\nNet sales\n  Revenue from\n   contracts with          158,807     331,672     140,078       1,435     631,993     －     631,993\n  customers**\n  Sales to external                        158,807     331,672     140,078       1,435     631,993     －     631,993  customers\n   Inter-segment sales                          10,106      15,075        285          0      25,467     (25,467)     －   or transfers\n          Total            168,913     346,748     140,364       1,435     657,461     (25,467)     631,993\nSegment income                           7,008      15,697      35,162        (860)      57,007      (8,209)      48,798(loss)\n    *Reconciliations of ¥ -8,209 million represent corporate general and administrative expenses not allocable to a\n      reportable segment.\n    **The amount of revenue other than \"Revenue from contracts with customers\" is insignificant. The Company does not\n      report it separately from \"Revenue from contracts with customers\".\n\n     2. Matters related to changes in Reportable Segment\n      (Changes in Reportable Segment)\n           Effective from the first quarter of the current fiscal year, the Company integrated the \"Other Businesses\"\n     segment into the \"Media Business\" segment in accordance with a new structure to strengthen group synergies\n     around \"ABEMA\", a new TV of the future. Accordingly, \"Media Business\" has been renamed \"Media & IP Business\"\n      with the aim of expanding animation and other IP businesses.\n           In addition, the segment information for the third quarter of the previous fiscal year is disclosed based on the\n    new segment classification.\n\n\n\n\n\n  3. Matters related to impairment loss of non-current assets, goodwill and other information in Reportable Segment\n    (Significant impairment loss of non-current assets)\n          In the \"Media & IP, \" \"Internet Advertisement, \" and \"Game, \" segments, the Company posted an extraordinary\n    loss as an impairment loss due to the lack of expected revenue and cost reduction resulting from the decline in\n     profitability of some services.\n      The amount of the impairment loss for the third quarter of the consolidated cumulative period is stated below.\n\n                                                                                  (Unit: ¥ million)\n              Media & IP                                             4\n                  Internet Advertisement                                  373\n           Game                                                  3,514\n                                              Total                            3,892\n                                                7\n",
+   "char_start": 0,
+   "char_end": 3865,
+   "page": 9
+  },
+  {
+   "code": "A10",
+   "file": "2025Q2_earnings_CyberAgent_Financial_Results.txt",
+   "kind": "page",
+   "text": "\n  English Translation\n   This is a translation of the original release in Japanese. In the event of any discrepancy, the original release in Japanese shall prevail.\n\n        (Significant change in the amount of goodwill)\n        No applicable items\n\n        (Significant gain from negative goodwill)\n        No applicable items\n\n    (Notes Regarding Significant Changes in Shareholders' Equity)\n      No applicable items.\n\n    (Notes Regarding the Going Concern Assumption)\n      No applicable items.\n\n    (Note Regarding Statements of Cash Flows)\n       Consolidated statement of cash flow during the cumulative consolidated third quarter has not been recorded.\n       Depreciation (including amortization of intangible assets excluding goodwill) and amortization of goodwill during\n     the cumulative consolidated third quarter is stated below.\n\n                                                                                                                 (Unit: ¥ million)\n                                            3Q FY2024             3Q FY2025\n                                                          (October 1, 2023 -            (October 1, 2024 -\n                                                     June 30, 2024)              June 30, 2025)\n          Depreciation                                                   8,379                     6,209\n          Amortization of goodwill                                       334                    641\n\n    (Notes Regarding Significant Subsequent Events)\n(Establishment of a venture capital investment limited partnership)\nCyberAgent, Inc., today announced that its Board of Directors has resolved to establish CA Startups Internet Fund No. 4 Venture\nCapital Investment Limited Partnership (the “Fund\"), which primarily focuses on the domestic and international digital and digital\ntransformation (DX) sectors. CyberAgent Capital, Inc., a consolidated subsidiary of the Company, will operate the Fund as a\ngeneral partner. The Company will invest in the Fund, and once the associated transaction is complete, the total investment will\nexceed 10% of the Company's capital stock. Thus, the Fund will be considered a specified subsidiary of the Company\n.\n(1) The name, address, general partner, total investment, and business of the specified subsidiary concerned\n1.   Name: CA Startups Internet Fund No.4 Venture Capital Investment Limited Partnership\n2.   Address: 40-1 Udagawacho Shibuya-ku, Tokyo\n3.   General partner: CyberAgent Capital, Inc.\n4.    Total investment: 5,000 million yen (maximum)\n5.   Business: Investment in seed and early-stage startups, mainly in the digital and DX fields, in and outside Japan\n\n(2)  Percentage of total investment of the specified subsidiary owned by the Company before and after the change\nPercentage of voting rights of shareholders\nBefore change: -\nAfter change: 100% with 0.2% owned by CyberAgent Capital, Inc.\n\n(3) Reason for the change and schedule\n1.   Reason for the change: Once the investment is complete, the total amount will exceed 10% of the Company's capital\n    stock.\n2.   Schedule for the change: TBD\n\n\n                                                8",
+   "char_start": 0,
+   "char_end": 3171,
+   "page": 10
+  },
+  {
+   "code": "B1",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nAugust 8, 2025\n",
+   "char_start": 0,
+   "char_end": 16,
+   "page": 1
+  },
+  {
+   "code": "B2",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n[Forward-looking statement]\n\nThe future information, such as earnings forecast, written in this document is based on our expectations and\nassumptions as of the date the forecast was made. Our actual results could differ materially from those\ndescribed in this forecast because of various risks and uncertainties.\n\n\n\n\n\n                                                                                                                  1\n",
+   "char_start": 0,
+   "char_end": 435,
+   "page": 2
+  },
+  {
+   "code": "B3",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n0. Contents\n\n\n\n          1. Financial Summary (April - June 2025)\n          2. Forecast\n          3. Media & IP Business\n          4. Internet Advertisement Business\n          5. Game Business\n          6. Medium to Long-Term Strategy\n          7. References\n\n\n\n\n\n                                                                                                                             2\n",
+   "char_start": 0,
+   "char_end": 392,
+   "page": 3
+  },
+  {
+   "code": "B4",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nFY25 Q3 Financial Summary\n                April - June 2025\n\n\n\n\n\n                                                                                                                3\n",
+   "char_start": 0,
+   "char_end": 180,
+   "page": 4
+  },
+  {
+   "code": "B5",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n\n                Media & IP and Game business were                                                                                                 Increase Sales 210.7 billion yen up 10.9% YoY FY2025\n                    strong. New successful games increased\n                                                                                                 Increase OP 19.6 billion yen 2.4x YoY                      profits and led to an upward revision.   Q3\n\n             ABEMA and its related businesses built Increase                                                                                           Sales 56.1 billion yen up 17.7% YoY\n                    multi-layered sales.Media&IP                                                                                                 Increase OP 2.2 billion yen 7.8x YoY                  Cumulative OP reached 7 billion in Q3.\n\n\n                                                                                              Decrease Sales 111.3billion yen down 0.4% YoY\n   Ad      Revenue decreased due to losing               some large clients.                                 Decrease OP 3.6 billion yen down 35.6% YoY\n\n\n                                                                                                 Increase Sales 50.6 billion yen up 30.4% YoY                    Sales and OP grew significantly, driven\n  Game    by 2 new hit games released in Q3.                                                                                                 Increase OP 16.4 billion yen 3.2x YoY\n\n\n\n                                                                                                                              4* YoY change: Calculated based on figures reported as corrected on May 15, 2025.\n",
+   "char_start": 0,
+   "char_end": 1794,
+   "page": 5
+  },
+  {
+   "code": "B6",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n\n\n                                                                                                                                                                     217.3[Consolidated Sales]                                                                                                    214.7\n                                                                                               210.7\n                                                                                                                                                           203.7 203.8           YoY\n                                                                                                                                 195.4                          +10.9％\n                                                                                                 192.1         190.9                          192.6    190.0\n                                                                                                                                          185.0Media & IP business and                                             179.5\n                                                                                                                        176.0\n                                                                                                                                      171.5                                                                                                          170.9    171.9\n                                                                                                                             167.4Game business were strong                             163.4\n\n\nQ3             billion yen (up          YoY)  210.7        10.9%                                                                                        130.9                                                                           129.1\n                                                                                    120.8\n                                                                      115.7\n                                                                               112.7\n\n\n\n\n\n                                                                                                     Billion Yen\n\n                                                           1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n                                                                            FY2020            FY2021            FY2022            FY2023            FY2024          FY2025            5* FY2020 to FY2024: figures reported as corrected on May 15, 2025.\n",
+   "char_start": 0,
+   "char_end": 2729,
+   "page": 6
+  },
+  {
+   "code": "B7",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n\n                                                                                                       44.4\n[Consolidated OP]\n\n\n\n                                                                                                        26.7\n                                                                                               25.8\n                                                                                                                  25.3OP grew significantly, driven by\ntwo new hit games released in Q3\n\n                                                                                                                                                                           20.8                                                                                                                                                        20.7\n                                                                                                             19.6                                  19.6    YoY\n                                                                                                                                     18.2                                   2.4xQ3           billion yen        YoY)  19.6        (2.4x\n\n\n\n\n                                                                                                                           12.7                                                                            12.5\n\n\n                                                                                                                              9.8\n\n                                                                                      8.1                                                                              8.2       8.3                                                                            7.8\n                                                                                                7.0\n\n                                                                                                                                                            5.8\n                                                                                           5.3                                                                              5.2                                                                                                                                                        4.9\n\n\n\n\n                                                                                                                                                   0.9\n                                                                                                  Billion Yen\n\n\n\n                                                                                                                                                     -1.7\n                                                         1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n                                                                                                                              6* FY2020 to FY2024: figures reported as corrected on May 15, 2025.                       FY2020            FY2021            FY2022            FY2023            FY2024          FY2025\n",
+   "char_start": 0,
+   "char_end": 3347,
+   "page": 7
+  },
+  {
+   "code": "B8.1",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 1. Financial Summary\n\n\n                                                                                                                                                                                                50.0[SG&A Expenses]\n                                                                                                                                                                                                            2.5\n\n                                                                                                                                                                                                     45.6  44.9\n                                                                                                                                                                          44.8                                                                                                                                                                                     44.4                                                                                                        43.8                                                                                                                                                                                43.7                                                                                                                                                                43.5\n\n                                                                                                                                                    40.7 40.7                            40.4                                                                                                                                                                     40.1\n\n                                                                                                                                               38.1                                                  12.5       12.6\n                                                                                                                               37.1       37.3                            10.7 11.2 11.2       11.6       12.2Q3               billion yen                                                                                                                10.2  10.2                  11.1  43.8                                                                                                                                       1.4                                                                                                                                                              9.3   9.6\n                                                                                                                                     34.6                                                           1.4\n\n                                                                                                                                                                                                            2.6                                                                                                                                                         8.5 (up             YoY, down                   QoQ )                                                                                                                                                                                                 1.2                                                                                                                                                                          2.2        2.8                                                                                                                                                                                                                  1.1   0.8  8.4%            2.4%                                                                                                                    30.6 30.8              7.7                                                                                                                                                                                           1.7\n                                                                                                                                       9.4                                                                                                          29.7\n                                                                                                               28.9                                                                                                                                             8.1              2.0   2.2   2.5        2.5        2.5              2.7   2.7   0.9                                                                                                                                                                                           2.5                                                                                                                1.4                                                                                                                                                   1.7   1.8                    2.6                    1.2                    2.7\n                                                                                               26.9                                                      2.4   2.4                                                                                         26.3\n                                                                                                                                  8.4              2.3   2.4                                           2.6                                                                                                                                                                               2.5\n                                                                                                                            8.0        1.6   1.6                                                                                                    23.7        7.7                                                                                                                7.8\n                                                                                                                                       2.2   2.2                                                                                                                                                                                                13.6                                                                                                                                                                                     13.0                                                                                                                                                                          13.1                                                                                                                                                                                                          13.8                                                                                               7.7   7.9                                                                                                                                                                12.5                                                                                                                            1.3                                                                                                                                                                                                      11.8                                                                                                                                  1.5                                                                                                                                                                                                                12.2                                                                                                                                                                     11.1                                                                                                                                                                                           11.6                                                                                                                                                                                11.0                                                                                                                                                     11.5                               ",
+   "char_start": 0,
+   "char_end": 9000,
+   "page": 8
+  },
+  {
+   "code": "B9.1",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n                                                                                                         Investment Development                                        8,340\n                                                                                                    Headquarters[No. of Employees]                                                                                                                                       11                                                                                                                                                                                  541                                                                            Game                                                                                 7,8787,8507,9227,958                                                                                                                                                                              12                                                                                                                                                                          12                                                                                                                                                                11                                                                                                                                                                     11                                                                                                                      Internet Ad                                                                                                                                                                             514                                                                                                                                                                         499                                                                                                                                                                     489                                                                                                                                                                482                                                                                                                                                                      7,3747,3367,390\n                                                                                               Media&IP                                                        7,241\n                                                                                                                                                    12  10   10                                                                                                                                               13\n                                                                                                                                                   432 445 457                                                                                                                                               416\n                                                                                                                                                            6,682\n                                                                                                                                           13                                                                                                                                           6,4066,4726,56314\n\n                                                                                                                                  365Total headcount was           as of the end of June                                   35214  13  368 380          8,340                                                                                                                                            3,036\n                                                                                                                                  5,7335,8155,91113                                         2,9692,9552,9722,964                                                                                                                         5,595      12                                         2,818\n                                                                                                                 12      394\n                                                                                                             12                                                                                                                     393                              2,738 2,759                                                                                                                395                                                                                                                                                                2,717(increased by 462 YoY, 382 QoQ)                                           5,199 384                                                                                                        5,1135,1445,196                                                                                                    12  12\n                                                                                               13                                                                                           14                                                                                            4,888                                                                                                 4,842                                                                                                   370 374                                                                                                                                                   2,4292,4662,525                                                                                           370                                                                                               374                                                                                                                                             2,389                                                                                  11                                                                                       12      new graduates joined in April.                  366 362397                                                                                                                                        2,221\n                                                                                                                               2,1502,183\n                                                                                                                         2,105\n                                                                                                       1,7861,8261,9241,942\n                                                                                             1,6431,670\n                                                                                                                                                                                                        2,680\n                                                                                                                                                                                      2,5132,4982,4872,511\n                                                                                                                                                                 2,3772,3812,3482,353\n                                                                                                                           1,6041,6231,6551,6901,9031,9622,0552,133\n                                                                                             1,4921,4661,5491,5221,4811,462\n\n                                                                            Investment Development\n                                                                         Headquarters                                                                                                    1,9031,8971,9521,9572,072                                                       Game                                                                                           1,8111,7741,752\n                                                                                      Internet Ad                                                                                                       1,3941,4091,4091,4091,4901,5531,5721,5931,7481,7031,6601,6311,718\n            ",
+   "char_start": 0,
+   "char_end": 9000,
+   "page": 9
+  },
+  {
+   "code": "B10",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n[PL]\n\n\n                　　million yen                            FY2025 Q3       FY2024 Q3*2         YoY          FY2025 Q2        QoQ\n\n        　Net Sales                                   210,778           190,040            10.9%           217,372             -3.0%\n\n                             　Gross profit            63,499            48,693            30.4%            65,827             -3.5%\n\n                     　SG&A expenses            43,869            40,455             8.4%            44,959             -2.4%\n\n         　Operating income                             19,629             8,238           138.3%            20,868             -5.9%\n\n                          　Operating margin            9.3%             4.3%               5.0pt             9.6%               -0.3pt\n\n         　Ordinary income                              19,452             8,830           120.3%            20,371             -4.5%\n\n                          　Extraordinary income              41               8           390.4%             508            -91.9%\n\n                             　Extraordinary loss             2,442             155          1473.7%             380           542.6%\n\n                    Income before income taxes\n                                                        17,050             8,683            96.4%            20,499            -16.8%\n                   and non-controlling interests\n        　Net income attributable to\n                                                           8,239             5,621            46.6%            10,792            -23.7%\n        　 owners of the parent *1\n\n\n\n\n*1   Net      income                attributable                           to owners                                      of the parent                                                                   is                                                    affected                                                  by the fact that AbemaTV, Inc. is exempted from the group tax sharing system, and non-controlling equity interest (minority interest) of Cygames, Inc.                     9*2   FY2024         Q3:                figures reported                              as corrected                                   on May                                                   15,                                                  2025.\n",
+   "char_start": 0,
+   "char_end": 2393,
+   "page": 10
+  },
+  {
+   "code": "B11",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n1. Financial Summary\n[BS]\n\n\n                                          End of           End of                           End of\n                                                                            YoY                                                                                    QoQ\n                　　　　　　Unit: million yen                      Jun. 2025          Jun. 2024 *2                                                                                                         Mar. 2024\n\n         　　　　　Current assets                       367,676           354,799             3.6%           358,758             2.5%\n\n         　　　　　　　 (Cash deposits)                      209,030           206,055             1.4%           199,171             5.0%\n\n        　　　　　Fixed assets                         163,214           137,343            18.8%           161,488             1.1%\n\n         　　　　　Total assets                         530,931           492,195             7.9%           520,288             2.0%\n\n         　　　　　Current liabilities                     153,511           156,265             -1.8%           158,346             -3.1%\n\n           　　　　　　　(Income tax payable)                    10,020             6,844            46.4%            10,773             -7.0%\n\n          　　　　　　　Fixed liabilities                       103,765            95,441             8.7%            99,513             4.3%\n\n         　　 　　　Shareholders' equity                158,398           140,837            12.5%           150,116             5.5%\n\n       　　　　　Net Assets                          273,654           240,488            13.8%           262,428             4.3%\n\n        　　　　　　 (Reference) Net Cash*1              111,089            95,684            16.1%           104,782             6.0%\n\n\n*1 Net Cash: Long-term bank loans, convertible bonds, short-term bank loans, and others are excluded from current cash deposits.                                                           10*2 FY2024 Q3 : figures reported as corrected on May 15, 2025.\n",
+   "char_start": 0,
+   "char_end": 2072,
+   "page": 11
+  },
+  {
+   "code": "B12",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n    FY2025\n     Forecast\nOctober 2024 - September 2025\n\n\n\n\n\n                                                                                                11\n",
+   "char_start": 0,
+   "char_end": 160,
+   "page": 12
+  },
+  {
+   "code": "B13",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 2. Forecast\n [Progress to Forecast] Two new big hits and major released games achieved\n higher than expected performance, leading to the upward revision\n\n                                                                       Original Forecast                  Revised\n                                                                                                       (Released on Oct. 30, 2024)                  Forecast\n\n                                                     Q3 FYTD\n           Sales                                820B             850                              631.9B                                                                               billion yen\n                                                                                        YoY +6.1%\n\n\n\n\n                                                                                                 Q3 FYTD\nOperating profit                                            66                                         42B                                                 billion yen                                                          48.7B                                                                                        YoY +64.7%\n\n\n\n\n                                                                                                 Q3 FYTD\n Ordinary profit                                            66                                         42B                                                 billion yen                                                          48.6B                                                                                        YoY +66.2%\n\n\n\n\n                                                                                                 Q3 FYTD                                                    31 billion yen    Net income                                         21B                                                          24.1B                                                                                        YoY +94.0%\n\n                                                                                                                              1212\n",
+   "char_start": 0,
+   "char_end": 2182,
+   "page": 13
+  },
+  {
+   "code": "B14",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n2. Forecast\n                                                                                                                                                                           Sales\n                                                                                              ¥850B\n                                                                                                                                                                                       Sales\n                                                                                                                   ¥801.2B\n 7,880                                                                                                                                                                       1380Committed to revenue and profit growth\nOP bottomed out in FY 2023 and expects a significant increase in FY 2025\n\n 6,880\n                                                                                                                                                                            1180\n            FY2024             FY2025E\n\n\n\n 5,880Sales                   billion yen                                           billion yen   up 6.1% YoY   801.2            →850\n                                                                                                                                                                            980\n\n\n\n\n 4,880                                                      YoYOP                   billion yen →                                           billion yen  up 64.7%     40              66\n                                                                                               OP    780\n\n\n 3,880                                                       ¥66B\n\n\n                                                                                                                                                                            580\n\n 2,880                                                                                               OP\n                                                               ¥40B\n                                                                                                                                                                            380\n\n 1,880\n\n\n\n\n\n                                                                                                                                                                            180\n   880\n\n売上高Sales\n営業利益OP                                                                                                   Growth phase         ABEMA investment phase     Major hit title    Growth phase\n  -120                                                                                                                                                                                     -20                                                                                           FY2013                    FY2017                     FY2021       FY2023 FY2024 FY2025E       13\n",
+   "char_start": 0,
+   "char_end": 3086,
+   "page": 14
+  },
+  {
+   "code": "B15",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n2. Forecast\n[Upward Revision] Net income* was 31 billion yen and increased 94% year-on-year\n\n\n\n\n                                        FY2025                      FY2025            Difference\n             Unit: billion yen               Original Forecast                 Revised Forecast                     Difference (%)   FY2024      YoY\n                                      (Released on Oct.30, 2024)        (Released on Aug.8, 2025)      (Amount)\n\n          Net Sales              820             850          30      3.7%      801.2    6.1%\n\n         　Operating income          42              66           24      57.1%      40.0    64.7%\n\n         　Ordinary income          42              66           24      57.1%      39.7    66.2%\n\n\n          　Net income\n             　attributable to             21              31           10      47.6%      15.9    94.0%\n          　owners of the parent\n\n\n           Dividend              17yen            17yen         0yen      0.0%      16yen    6.3%\n\n\n\n\n\n                                                                                                                             14* Net income attributable to owners of the parent is affected by the fact that AbemaTV, Inc. is exempted from the group tax sharing system, and non-controlling equity interest (minority interest) of Cygames, Inc.\n",
+   "char_start": 0,
+   "char_end": 1352,
+   "page": 15
+  },
+  {
+   "code": "B16",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nMedia & IP\n\n\n\n\n\n                                                                                          15\n",
+   "char_start": 0,
+   "char_end": 110,
+   "page": 16
+  },
+  {
+   "code": "B17",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n3. Media & IP Business\n                                                                                                                                57.056.1                                                                                                                                                                         55.6          YoY[Quarterly Sales]                                                                                                           +17.7%\n                                                                                                                                                                     52.1\n                                                                                                                                                       50.3                                                                                                                                                            49.9\n                                                                                                                                                  47.9          47.7\n\n\n\n                                                                                                                                          41.6ABEMA and its related businesses built\n                                                                                                                                     39.1\nmulti-layered sales                                                                                                  39.7                                                                                                                                36.2\n                                                                                                                            35.4\n                billion yen                                     YoY)                                          33.6Q3 56.1              (up17.7%\n                                                                                                                   31.0\n\n                                                                                                              28.3\n\n                                                                                                 25.3 25.1\n                                                                                                          24.3\n                                                                                            22.5\n\n\n                                                                                   18.5                                                                                        17.8\n                                                                               16.6\n\n\n\n\n\n                                                                                                            Billion Yen\n\n                                                               1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n*1 Media business and Other business have been merged and renamed Media & IP business since FY 2025.\n   Above         mentioned                  change                           has                           been                                          retroactively                                                      reflected                                                     from                                                     FY 2020.                               FY2020            FY2021            FY2022            FY2023           FY2024          FY2025          16*2   FY2020            to FY2024:                       figures                            reported                                     as                                        corrected                                         on May 15,                                                         2025.\n",
+   "char_start": 0,
+   "char_end": 3960,
+   "page": 17
+  },
+  {
+   "code": "B18",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n3. Media & IP Business\n[Business Overview] Services and subsidiaries in Media and IP business\n\n                           Main services and subsidiaries\n\n                                                               IP\n\n\n\n\n      Entertainment Event with PPV                                                       Others\n\n\n     Entertainment\n      business div.\n\n\n\n\n    Merchandise/Commerce           Subscription                 Ads                       Betting\n\n\n\n\n\n                                                                                                                             17\n",
+   "char_start": 0,
+   "char_end": 597,
+   "page": 18
+  },
+  {
+   "code": "B19",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n3. Media & IP Business\n[Quarterly OP]\n\n\n\n\n\n                                                                                                                                                                                         3.3\nOP increased following the sales growth                                                                                                          2.2                                                                                                                                 YoY\n                                                                                                                                    7.8xdespite investment in sports content\n                                                                                                                                                                                    1.4\n\n\n                                                                                                                                                                      0.5\n                                                                                                                                                                           0.2             billion yen (7.8x YoY)Q3 2.2\n\n\n                                                                                                               Billion Yen\n                                                                                                                                                                            -0.4                                                                                                                                                                  -0.5\n                                                                                                                                                                                 -0.7           -0.7\n\n\n\n                                                                                                                                                                       -1.7\n                                                                                                                                             -1.9\n\n\n\n                                                                                                                         -3.1                                                                                                                                                       -3.2\n                                                                                                         -3.4                                                                                                                                   -3.5                                                                                                                    -3.6                -3.6                                                                                                    -3.7                                                                                                                              -3.8\n\n                                                                                                                                                  -4.3\n                                                                                                               -4.5\n                                                                                               -4.7\n\n\n                                                                                                                                        -9.7\n                                                                                                                                          Quarterly                                                                                                                          OP:                                                                                                                                                         Special                                                                                                                                                                      incentives                                                                                                                                                                                                 in FY2020                                                                                                                                                  and FY2021and                                                                                                                                                                FY2024*1   Media business               and                    Other                            business                                 have                                   been merged                                              and                                                 renamed                                                          Media & IP business since FY 2025.                              *2                                                                                                                                                                                                     are excluded.            18                                                                                                                             *3                                                                                                                 FY2020 to                                                                                                                                   FY2024:                                                                                                                                                                       figures                                                                                                                                                          reported                                                                                                                                                                        as corrected                                                                                                                                                    on May 15,                                                                                                                                                                                     2025.   Above         mentioned                  change                          has                          been                                          retroactively                                                     reflected                                                    from                                                    FY 2020.\n",
+   "char_start": 0,
+   "char_end": 7018,
+   "page": 19
+  },
+  {
+   "code": "B20",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 3. Media & IP Business\n [ABEMA] Viewership of original programs is strong besides anime and sports\n\n\n     WAU Growth\n                                                                                                                                            FIFA World Cup\n\n            303,000million\n                                                                                                                27.71 million\n                                                                                                 WAU *\n           252,500million\n\n\n\n\n             2,000           20 million\n\n\n\n             1,500            15 million\n\n\n\n           101,000million\n\n\n\n\n              500            5 million\n\n\n\n               0\n\n\n* The number of weekly active users (WAU) from Monday July 21, 2025, to Sunday, July 27, 2025.                                                                                                    ©AbemaTV, Inc. 19\n",
+   "char_start": 0,
+   "char_end": 951,
+   "page": 20
+  },
+  {
+   "code": "B21",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 3. Media & IP Business\n [ABEMA] Dating reality and variety shows are enjoying popularity\n          Original programs' WAU doubles year-on-year*1 to reach an all-time high\n                                            Episode 1                                   Episode 2\n                                          4.56 million views                             3.21 million views\n\n\n\n\n\n                                           Episode 1                                   Episode 1\n                                         2.30 million views                             3.12 million views\n\n\n\n\n\n*1 Original programs’ WAU: Year-on-year comparison for the week of July 7 to July 13, 2025                                                                                                                                                                          ©AbemaTV, Inc. 20\n*2 Views of each program: Total linear and on-demand viewership of each episode as of August 4, 2025.\n",
+   "char_start": 0,
+   "char_end": 973,
+   "page": 21
+  },
+  {
+   "code": "B22",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 3. Media & IP Business\n [IP Business] Five TV anime series, including original IP, began broadcasting\n\n                                                                          Creation of original IP                                     Lead Manager\n     Investment\n                            2020                                                            2025\n\n                                                                                                                                                                                                 Co-lead Manager           July                                                                                                                                                  Lead Manager                                                      Lead Manager      2026\nCo-lead Manager  Original IP    Investment                  Lead Manager  Original IP    Lead Manager                 Lead Manager\n\n Zombie Land Saga         RobiHachi\n\n\n Investment                  Investment\n  Ms. Koizumi loves                                                                                                                                                                                            Lead Manager                          Animal Trail   ramen noodles                                                          Lead Manager  Original IP    Co-lead Manager  Original IP    Investment                   Lead Manager             April    Investment              July                        Schedule TBD\n\n Investment                  Investment\n                         Sing \"Yesterday\"\n  Hinomaru Sumo                                   for Me\n\n Investment                  Investment\n                                                         Investment                 Investment                 Lead Manager Original IP\n  As Miss Beelzebub\n                          Darwin's Game         Likes                                                   主幹事Lead Manager Original IP  April    Lead Manager        October\n\n  Investment                  Investment                                                                                                                                                                                                                                       confidential\n    The Promised         Somali and the\n     Neverland             Forest Spirit\n                                                               Co-lead Manager  Original IP    Investment Investment\n\n       Cautious Hero:\n    The Hero Is Overpowered but\n           Overly Cautious                                                                                                                             Lead Manager             April   Co-lead Manager Original IP October\n Investment\n\n    Girly Air Force\n\n  * Copyrights are stated on the last page.                                                                                                        21\n",
+   "char_start": 0,
+   "char_end": 3003,
+   "page": 22
+  },
+  {
+   "code": "B23",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 3. Media & IP Business\n [IP Business] The Summer Hikaru Died*1, jointly produced by CyberAgent, began\n broadcasting in July and ranked high in the top viewing on ABEMA and Netflix\n\n                                                                                   Ranked second\n             Streaming                                                               on Netflix＊3 Ranked first on\n  ABEMA*2\n\n\n\n\n\n      Anime Production Committee\n\n       Co-lead\n      Manager\n\n\n\n\n        Animation Production\n\n\n\n\n\n*1 ©Mokumokuren/KADOKAWA/The Summer Hikaru Died Partners\n*2 Weekly anime ranking in the week of July 7, 2025, on ABEMA                                                                                                                                                                          ©AbemaTV, Inc. 22*3 Ranked #2 in Top 10 Series at NETFLIX in Japan in the week of July 7, 2025\n",
+   "char_start": 0,
+   "char_end": 893,
+   "page": 23
+  },
+  {
+   "code": "B24",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n3. Media & IP Business\n[IP Business] We are building a system that can handle an entire process from\noriginal work to monetization and actively leverage group synergies, such as\nopening hotels that utilize IP in collaboration with REALGATE, Inc.\n\n      Originals/Comics              Anime               Distribution/marketing        Event/Merchandise                Global\n\n                                                                                                            Entertainment\n                                                                                                              Business Unit\n\n\n                                Animation\n                                    AI Lab\n\n\n\n                                                                   Announced in\n                                                                        June 2025\n\n\n\n\n         Developing IP ecosystem aimed at global success\n                                                                                                                                                                        ©AbemaTV, Inc. 23\n",
+   "char_start": 0,
+   "char_end": 1120,
+   "page": 24
+  },
+  {
+   "code": "B25",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nInternet Advertisement\n\n\n\n\n\n                                                                                                          24\n",
+   "char_start": 0,
+   "char_end": 138,
+   "page": 25
+  },
+  {
+   "code": "B26",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n4. Internet Advertisement Business\n[Quarterly Sales]                                                                                                                          117.7 117.5                                                                                                 111.3                                                                                                                                                       111.8110.8\n                                                                                                                                                     106.9                    YoY\n                                                                                                                                      105.2 103.8104.9                                                                                                                            -0.4%\n                                                                                                                                        99.9                                                                                                                          99.3Sales decreased due to losing some large                                                                                                                     96.8                                                                                                                                   95.4\n                                                                                                                              92.1clients\n                                                                                                                 87.6\n\n                                                                                                       81.7 82.0                                                                                                  80.6\n                                                                                              76.5\nQ3             billion yen (down        YoY) 72.8  111.3          0.4%\n\n                                                                           67.3\n                                                                                         64.9                                                                                     64.1\n\n\n\n\n\n                                                                                                  Billion Yen\n\n            indicates the sales of MicroAd, Inc., which became a non-consolidated company.\n                                                             1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n                                                                                                                             25 * FY2020 to FY2024: figures reported as corrected on May 15, 2025.                          FY2020            FY2021            FY2022            FY2023            FY2024          FY2025\n",
+   "char_start": 0,
+   "char_end": 3051,
+   "page": 26
+  },
+  {
+   "code": "B27",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n4. Internet Advertisement Business\n\n\n                                                                                                                                  7.27                                                                                                              7.20[Quarterly OP]\n\n                                                                                          6.74\nOP decreased due to the sales                                                                                                                                       6.00                                              6.01 6.05\n                                                                                     5.73                5.68                                                                                                                                                                               5.64decline and rising HR costs                                                                                                                             5.58                                         5.56\n\n                                                                                                                                                                     5.24\n                                                                                                                   5.08                                                             5.09\n                                                                                                                        4.85                4.84 4.82\n                                                                                                                                                      4.70                                                                                               4.63Q3        billion yen (down          YoY)                 4.49  3.6         35.6%\n                                                                                                                                                                4.29\n\n\n\n                                                                                                                                                           3.63                                                                                                             3.63    YoY\n                                                                                                                       -35.6%\n\n\n\n\n\n                                                                              9.3%\n                                                                         8.5%                  8.9%\n                                                                                  7.2%     7.4%                  7.5%                                                                                      6.9%\n                                                                                                            6.4%                                                                                                   6.2%                                                                                                                     6.0%                                                                                                        5.9%\n                                                                                                                         5.3% 5.1%             5.0% 5.2% 5.0%     5.1% 5.1%                                                                                                                                  4.7%                      4.6%\n                                                                                                                                          4.1%\n                                                       OP                                                                  3.5%                 3.3%\n                                                   OPM                                                                               YoY\n                                                                                                                                                   -1.7pt                                                                                                      Billion Yen\n\n                                                                     0\n                                                                    1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n\n *1    Quarterly         OP              and OPM:                         Year-end                               bonuses                                                   in FY2020,                                                  FY2021,                                                    and FY2024 are excluded.            FY2020             FY2021             FY2022             FY2023             FY2024           FY2025           26 *2   FY2020 to             FY2024:                        figures                            reported                                      as corrected                                         on May                                                           15, 2025.\n",
+   "char_start": 0,
+   "char_end": 5333,
+   "page": 27
+  },
+  {
+   "code": "B28",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n4. Internet Advertisement Business\n[Competitive Advantage] We aim to increase our share by bringing high\n                          advertising effectiveness\n\n                                 Operation Capability\n\n         ×\n                                  Technological Capability\n\n      AI                                       CyberAgentLM       Creative\n\n                                                          NEW  VLM\n\n\n              Maximize Advertising Effectiveness\n                                                                                                                             27\n",
+   "char_start": 0,
+   "char_end": 607,
+   "page": 28
+  },
+  {
+   "code": "B29",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nGame\n\n\n\n\n\n                                                                              28\n",
+   "char_start": 0,
+   "char_end": 92,
+   "page": 29
+  },
+  {
+   "code": "B30",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 5. Game Business\n [Quarterly Sales]                                                                      92.3 76.4\n\n\n                                                                                                                69.0\nTwo new games released in Q3*1 have been         63.9                                              67.1\n successful and increased sales significantly                                             62.1                           YoY                                                                                                            58.3                                  +30.4%\n\n                                                                                                                        54.8The games released after 2024*2 are also\n                                                                                                                                     51.450.6\nperforming well\n                                                                                                                    46.2\n                                                                               44.8                                                           45.0         44.9\n                                                                                                                                         42.3\n                                                                                                                             40.9\n                                                                                       39.0                                                           38.8    38.2                billion yen                                     YoY)                                                                                   36.7Q3 50.6               (up30.4%\n                                                                          35.2\n                                                                                                                                     33.7\n\n                                                                                           29.9\n\n\n\n\n\n                                    ■Games released before FY2024 and others\n                                    ■Games released after FY2024\n\n                                                                                                                  Billion Yen\n\n                                                                   1Q  2Q  3Q  4Q １Q 2Q  3Q  4Q １Q 2Q  3Q  4Q １Q 2Q  3Q  4Q １Q 2Q  3Q  4Q １Q 2Q  3Q*1 Released in Q3 FY2025: SD Gundam G Generation ETERNAL, Shadowverse: Worlds Beyond\n*2 Released after FY2024: Jujutsu Kaisen Phantom Parade, Gakuen iDOLM@STER, Chiikawa Pocket,\nSAKAMOTO DAYS Dangerous Puzzle, SD Gundam G Generation ETERNAL, Shadowverse: Worlds Beyond                 FY2020            FY2021            FY2022            FY2023            FY2024          FY2025       29\n",
+   "char_start": 0,
+   "char_end": 2967,
+   "page": 30
+  },
+  {
+   "code": "B31",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n5. Game Business\n\n                                                                                                                       44.2\n                                                                                                                                                                                                 99.0%[Quarterly OP]                                                                                       28.1\n\n\n\n\n\n                                                                                                                  23.2                                                                                  79.0%\n\n                billion yen                               YoY)                                                              21.3Q3 16.4                (3.2x\n                                                                                                                               YoY\n                                                                                                                          3.2x\n                                                                                                                                                                              18.2\n                                                                                                                                 17.1                                    16.4 59.0%The OP margin rose to 32.5% (up 2.6 points QoQ)\n                                                                                                                                                          15.2                                    15.3Led by the transfer to the external payment                  47.9%\nmethod and others\n                                                                                                                                                12.1\n\n                                                                                                                                                                                                 39.0%\n                                                                                              10.4                                                                                                                                                    9.8                              32.5%                                                                                                              36.3%     36.8%     31.0%\n                                                                                                                                                                                           29.8%\n                                                                                                                                                                        27.1%\n                                                                                                          7.5  7.4                    29.4%                   24.5%                                                                                           23.3%\n                                                                                                                                           22.1%\n                                                                                                    19.2%\n                                                                                               5.1                                            21.4%      5.2                             5.1                      19.0%                                                                                               20.7%\n                                                                                                                                                                                                   4.2\n                                                                                                                                                                                    3.4                  3.3\n                                                                                      14.5%\n                                                                                                                                               12.7%            2.4           13.2%\n                                                                                                                                                               5.8%\n                                                                                                                 1.1                                                                        9.4% 8.8%                                                                                                                                                                    7.8%\n                                                                                                                  Billion Yen\n                                                                                                          3.8%                                                  -0.1\n                                                                                 (0)                                                                                                                          -1.0%                                                                        1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n                                                                                                                                                                          -0.5%\n                                                                                            FY2020             FY2021             FY2022             FY2023             FY2024           FY2025     30* Quarterly OP : Year-end bonuses in FY2020 and FY2021 and FY2024 are excluded.\n",
+   "char_start": 0,
+   "char_end": 6051,
+   "page": 31
+  },
+  {
+   "code": "B32",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 5. Game Business\n[New Game] SD Gundam G Generation ETERNAL* released on April 16,\n          became a hit and topped the sales ranking\n                                                 Publisher: Bandai Namco Entertainment Inc.           6 million\n                              Co-developed by Bandai Namco Entertainment Inc. and Applibot, Inc.    downloads worldwide\n\n\n\n\n\n                                                                                                                             31 * ©SOTSU・SUNRISE ©SOTSU・SUNRISE・MBS\n",
+   "char_start": 0,
+   "char_end": 537,
+   "page": 32
+  },
+  {
+   "code": "B33",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 5. Game Business\n[New Game] Shadowverse: Worlds Beyond* was released on June 17, 2025\n            Evolving from its original version into a brand-new digital card\n          game, it got off to a strong start\n                                                                    2 million downloads\n                                                                                                 worldwide in 2 weeks\n                                                                                                                               after the release\n\n\n\n\n\n * Shadowverse: Worlds Beyond：© Cygames, Inc.                                                                                                    32\n",
+   "char_start": 0,
+   "char_end": 714,
+   "page": 33
+  },
+  {
+   "code": "B34",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n   5. Game Business\n  [Main Game] New games had high success rates, and multiple games were\n             ranked high on the chart\n\n            App Store Top Grossing - Game *1                     Top 30 (as of July 1, 2025)\n\n      4/1      4/11     4/21      5/1      5/11     5/21     5/31     6/10     6/20     6/30                                                     SD Gundam G Generation ETERNAL                                                1 1st                                                                                                                                                                        Distributor: Bandai Namco Entertainment Inc. / Co-developer: Appbot Co., Ltd.\n10th\n 30th                                              2      Gakuen iDOLM@STER\n                                                                                                                                                                             Distributor: Bandai Namco Entertainment Inc. / Co-developer: QualiArts Co., Ltd.\n                                                                      ・                     ・\n                                                                      ・                     ・\n                                                                      ・                     ・\n                                                                 Shadowverse: Worlds Beyond                                                7\n                                                                                                   Cygames Co., Ltd.\n\n100th                                                       Umamusume: Pretty Derby                                                8\n                                                                                                   Cygames Co., Ltd.\n\n                                                                      ・                     ・\n                                                                      ・                     ・\n                                                            Gakuen iDOLM@STER                   ・                     ・\n                                                      SD Gundam G Generation ETERNAL\n                                                       Umamusume: Pretty Derby              19       Jujutsu Kaisen Phantom Parade                                                                  Shadowverse: Worlds Beyond\n                                                                                                                                             Planning and production: Toho Co., Ltd. / Planning, production,                                                                            Jujutsu Kaisen Phantom Parade\n                                                                      ・             development, and operation: Samzap Co., Ltd.                                                                             Project SEKAI Colorful Stage! Feat. Hatsune Miku                                                                      ・                     ・\n                                                                      ・                     ・\n                                                                                            ・\n200th                                                                                  Project SEKAI Colorful Stage! Feat. Hatsune Miku                                                             30\n                                                                                                                          Development/Operation：SEGA Corporation, Colorful Palette Co., Ltd.\n\n      *1        Top              grossing                        of                  App Store:                                   Source,                                        Sensor Tower, data from April 1, 2025, to July 7, 2025                                                                              33      *2         Copyrights                    are                         stated                         on the                                              last page.\n",
+   "char_start": 0,
+   "char_end": 4157,
+   "page": 34
+  },
+  {
+   "code": "B35",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n  5. Game Business\n [Umamusume: Pretty Derby*1]\n  Umamusume: Pretty Derby on Steam topped the grossing rankings*2 in the US and Europe\n  The anime Umamusume: Cinderella Gray*3 was well-received, and the second season was announced\n                               Released on Steam on June 26                       English version released on June 26 and off to a good start\n\n\n\n\n\n                                         AniLab Global Weekly Anime Ranking #1*4     The second season will start in October\n\n\n\n\n\n*1  Umamusume:                  Pretty Derby:                 ©                          Cygames,                                                 Inc.                                                                                                       *2                                                                                               Ranked                                                                                                          No. 1 in                                                                                                            Steam                                                                                                                                                sales rankings                                                                                                                                                                           in                                                                                                                        more                                                                                                                                                     than                                                                                                                                     10                                                                                                                                                                                countries,                                                                                                                                                                                including the US, Italy, France, Canada, Singapore, and Thailand.   34*3  Umamusume Cinderella                       Gray                                                 :                               Taiyo Kuzumi,                                        Masafumi Sugiura＆Pita, Junnosuke Ito / Shueisha, Cygames, Inc.                                                                                                       *4                                                                                                     AniLab Global                                                                                                             Weekly                                                                                                            Anime                                                                                                                                 Ranking                                                                                                                                     from                                                                                                                                     June                                                                                                                                    22                                                                                                                                                                         to                                                                                                                                                                       29, 2025.\n",
+   "char_start": 0,
+   "char_end": 3853,
+   "page": 35
+  },
+  {
+   "code": "B36",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n 5. Game Business\n [Upcoming games] Six new games have been released in FY 2025 at this point\n  Hello Kitty Merch Match will launch in 144 countries and regions worldwide in Summer 2025\n\n            FY2024                           FY2025                     FY2026 onward\n\n                   1. Console-Dec.2023           5. Console – Aug.2024                                                                                    11. Mobile/PC - English ver.              15. Release date TBD                                                                                                              10. Mobile/PC June.2025\n                                                                                                                                                       June.2025\n\n\n\n\n\n Owned\n    IP\n                   2. Console -Feb.2024                                                                                                                               12.PC Steam June.2025              16. Release date TBD\n                                                                                                                12．PC/Steam 2025年6月\n\n\n\n\n\n                   3. Mobile -Nov.2023            6. Mobile Grobal ver Nov.2024      7. Mobile - March.2025           9. Mobile – April.2025                       NEW                  NEW\n                                                                                                                                   13. Mobile - Summer 2025       14. Mobile - Winter 2025\n\n\n\n\nThird Party\n     IP\n                   4. Mobile – May.2024\n                                                                                             8. Mobile – April.2025\n\n\n\n\n  *1 PC Steam version of Umamusume: Pretty Derby is not included in the new games.                                                                                   35  *2 Copyrights are stated on the last page.\n",
+   "char_start": 0,
+   "char_end": 1935,
+   "page": 36
+  },
+  {
+   "code": "B37",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nMedium to Long-Term Strategy\n\n\n\n\n\n                                                                                                                    36\n",
+   "char_start": 0,
+   "char_end": 154,
+   "page": 37
+  },
+  {
+   "code": "B38",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n6. Medium to Long-Term Strategy\n            Media & IP business to drive profitability in FY2025\n       Build a high-profit business model by strengthening the IP business\n\n                         Before FY2024                          FY2025 onward\n\n\n                                1. Media                                          1. Media & IP\n\n\n                           Upfront Investment                  Aim to produce globally successful IPs\n\n                     2. Internet                                                                            2. Internet                                           3. Game                                                                                                 3. Game                Advertisement                                                             Advertisement\n\n\n\n                        [Medium to long-term profit growth plan]                                             [Medium to long-term profit growth plan]\n                          Accumulate profit through the Ad Business and                                            Accumulate profits from Media & IP business along with Ad business\n                     Game Business, invest in the Media Business                                           and strive to create new hit games from Game business.\n                              to grow as a pillar for the medium to long-term.                                                                         Game\n                                                                                                                                                                      Business\n\n\n\n                                                                                          Mega hit\n                                                                                                                                                                           title\n\n                                                                                                                     Media & IP Business\n\n\n\n                                                                                                                                                             Internet Advertisement Business\n                                                                                                                            37\n",
+   "char_start": 0,
+   "char_end": 2396,
+   "page": 38
+  },
+  {
+   "code": "B39",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n  Aiming to be a company with\nmedium to long-term supporters\n",
+   "char_start": 0,
+   "char_end": 62,
+   "page": 39
+  },
+  {
+   "code": "B40",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nReference\n\n\n\n\n\n                                                                                        39\n",
+   "char_start": 0,
+   "char_end": 107,
+   "page": 40
+  },
+  {
+   "code": "B41",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\n7. Reference_ Purpose\n\n\n\n\n\n* Purpose is established in October 2021.                                                                                                        40\n",
+   "char_start": 0,
+   "char_end": 176,
+   "page": 41
+  },
+  {
+   "code": "B42",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nIntegrated Report CyberAgent Way 2024\n\n\n\n\n\n This year's report features an interview with two Outside Directors regarding the                                                                       Integrated Report succession plan, which began in 2022. In addition, Koichi Watanabe, Representative\n Director of Cygames, Inc., talks about future prospects. The growth strategies of the    CyberAgent Way 2024\n three main businesses and our initiatives to support sustainable growth, including\n                                                                                    https://report.cyberagent.co.jp/en/ talent development and ESG information are also covered in the report.\n\n         FY2025 Q4 earnings release is scheduled to be released at 3:30 pm or later on Friday, November 14, 2025.           41\n",
+   "char_start": 0,
+   "char_end": 811,
+   "page": 42
+  },
+  {
+   "code": "B43",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nCopyrights of Media & IP Business on page 21\n1   Puraore! –Pride of Orange- : ©2020 Praore! Media Mix Partners\n2  IDOLY PRIDE：© 2019 Project IDOLY PRIDE/ Hoshimi Production\n3  The Promised Neverland Season 2：© Kaiu Shirai, Posuka Demizu/ Shueisha, The Promised Neverland Production Committee\n4  Zombieland Saga Revenge : © Zombieland Saga Revenge Production Committee\n5   Teppen!!!!!!!!!!!!!!! : © Teppen Grand Prix Executive Committee\n6  Technoroid Overmind : ©Shibaura Android Laboratory / TECHNO-OM Project\n7   Liar, Liar : ©2023 Haruki Kuou / KADOKAWA / Liar, Liar production committee\n8 【OSHI NO KO 】: © Aka Akasaka x Yokoyari Mengo/Shueisha・OSHI NO KO Production Committee\n9   Exploratory heroic tales begin with mobs  : ©Kaito, Hobby Japan / Begin with mobs Production Committee\n10 【OSHI NO KO 】2nd term: © Aka Akasaka x Yokoyari Mengo/Shueisha・OSHI NO KO Production Committee\n11 Umamusume: Pretty Derby the Movie: The Door to a New Era”:©2024 Theater version “Umamusume: Pretty Derby: The Door to a New Era” Production Committee\n12  Project SEKAI the Movie: ©The broken world and Miku unable to sing: Project SEKAI the Movie: The broken world and Miku unable to sing” production committee\n13 The catcher in the ballpark!: © Tatsuro Suga, Kodansha / \"The Catcher in the Ballpark!\" Production Committee\n14 APOCALYPSE HOTEL: ©APOCALYPSE HOTEL production committee\n15 Umamusume Cinderella Gray : Taiyo Kuzumi, Masafumi Sugiura＆Pita, Junnosuke Ito / Shueisha, Cygames, Inc.\n16 The Summer Hikaru Died: © Mokumokuren/KADOKAWA・The Summer Hikaru Died Production Committee\n17  Nyaight of the Living Cat : © Hawkman, Mecha-Roots/ Mag Garden/ Nyailivi Production Committee\n18 The Banished Court Magician Aims to Become the Strongest : © Alto, Kodansha/ Auxiliary Magic Project\n19 Zombie Land Saga: Yumeginga Paradise: © Zombie Land Saga the Movie Production Committee\n20 No More Love with the Girls: © Shinya Misu, Kodansha/ No More Love with the Girls Production Committee\n21  Project M : ©Project M\n\n\n\n\n\n                                                                                                                            42\n",
+   "char_start": 0,
+   "char_end": 2130,
+   "page": 43
+  },
+  {
+   "code": "B44",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "\nCopyrights of Game Business on Page 33\n\n 1 SD Gundam G Generation ETERNAL：©SOTSU・SUNRISE ©SOTSU・SUNRISE・MBS  Publisher: Bandai Namco Entertainment Inc. Co-developed by Bandai Namco Entertainment Inc. and Applibot, Inc.\n 2 Gakuen iDOLM@STER : THE IDOLM@STER & ©Bandai Namco Entertainment Inc.      Publisher: Bandai Namco Entertainment Inc./ Development and Operation: Consolidated subsidiary Qualiarts, Inc.\n 3 Shadowverse: Worlds Beyond: © Cygames, Inc.\n 4 Umamusume: Pretty Derby: © Cygames, Inc.\n 5 Jujutsu Kaisen Phantom Parade:© Gege Akutami/Shueisha, JUJUTSU KAISEN Project ©Sumzap, Inc./TOHO CO., LTD.   All Rights Reserved. Published by BILIBILI HK LIMITED\n 6 Project SEKAI : © SEGA / © Colorful Palette Inc. / © Crypton Future Media, INC. www.piapro.net           All rights reserved.\n\nCopyrights of Game Business on page 35\n\n 1  Granblue Fantasy Versus: Rising : © Cygames, Inc. Developed by ARC SYSTEM WORKS\n 2  Granblue Fantasy: Relink: © Cygames, Inc.\n 3   Jujutsu Kaisen Phantom Parade:© Gege Akutami/ Shueisha, Jujutsu Kaisen Production Committee © Sumzap, Inc./TOHO CO., LTD.\n 4  Gakuen iDOLM@STER : THE IDOLM@STER & ©Bandai Namco Entertainment Inc.\n      Publisher: Bandai Namco Entertainment Inc./ Development and Operation: Consolidated subsidiary Qualiarts, Inc.\n 5  Umamusume: Pretty Derby –Party Dash : © Cygames, Inc. Developed by ARC SYSTEM WORKS\n 6   Jujutsu Kaisen Phantom Parade:© Gege Akutami/Shueisha, JUJUTSU KAISEN Project ©Sumzap, Inc./TOHO CO., LTD.   All Rights Reserved. Published by BILIBILI HK LIMITED\n 7  Chiikawa Pocket: ©nagano / chiikawa committee\n 8  SAKAMOTO DAYS Dangerous Puzzle: ©Yuto Suzuki /Shueisha・SAKAMOTO DAYS Production Committee© GOODROID,Inc. ALL Rights Reserved. CyberAgent Group.\n 9  SD Gundam G Generation ETERNAL：©SOTSU・SUNRISE ©SOTSU・SUNRISE・MBS  Publisher: Bandai Namco Entertainment Inc. Co-developed by Bandai Namco Entertainment Inc. and Applibot, Inc.\n 10 Shadowverse: Worlds Beyond: © Cygames, Inc.\n 11 Umamusume: Pretty Derby: © Cygames, Inc.\n 12 Umamusume: Pretty Derby: © Cygames, Inc.\n 13  Hello Kitty Merch Match: © '25 SANRIO CO., LTD. APPR. NO. G660055\n 14 FAIRY TAIL Wizard Chronicle: © Hiro Mashima, Kodansha/ FAIRY TAIL Production Committee, TV Tokyo © GOODROID, Inc. ALL Rights Reserved. CyberAgent Group.\n 15 GARNET ARENA: Mages of Magicary : © Cygames, Inc.\n 16  Project Awakening : © Cygames, Inc.\n\n\n\n\n\n                                                                                                                            43",
+   "char_start": 0,
+   "char_end": 2510,
+   "page": 44
+  },
+  {
+   "code": "B8.2",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "                                                                                                           11.5                                                                                                                                                          10.5                                                                                                                      1.4                                                                                                           6.7                                                                                                                            2.2                                                                                                                                               10.5                                                                                                                 1.3                                                                                                                                  2.2  10.7\n                                                                                                     0.8        2.1   2.2                    9.0                                                                                               1.3\n                                                                                                     2.1\n                                                                                               2.2        1.1                                                                                                                            9.4\n                                                                                                           2.1   8.7              8.6\n                                                                                                                      7.3                                                                Special incentives\n                                                                                               7.1   8.4   7.2\n                                                       Other *1\n                                                                                                                                                                                                18.0 17.3                                                                                                                                                                                17.1                                                        Research and development expenses                                                                                                                                                                                     16.3                                                                                                                                                                                                          15.2 15.2                                                                                                                                               14.7 15.1 15.8 16.0       15.4                                                                                                                                     13.4 13.8                       13.6                  13.8                                                                 Office costs                                                                                                                               11.5\n                                                                                                               10.1  9.5  10.0\n                                                          Personnel                          7.8   7.3        8.2                                                                                                           6.4\n                                                         Advertisement costs *2            Billion Yen\n\n                                                                1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n\n                                                                                   FY2020             FY2021             FY2022             FY2023             FY2024          FY2025\n*1 Other: Outsourcing expenses, system-related expenses, payment fees, entertainment expenses, and others.                                                                       7*2 FY2020 to FY2024: figures reported as corrected on May 15, 2025.\n",
+   "char_start": 9000,
+   "char_end": 13606,
+   "page": 8
+  },
+  {
+   "code": "B9.2",
+   "file": "2025Q2_presentation_CyberAgent_Presentation.txt",
+   "kind": "page",
+   "text": "                                                         Media&IP *            1,3761,332\n                                                                                       headcount\n\n                                                                     1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q  4Q  1Q  2Q  3Q\n\n                                                                                        FY2020            FY2021            FY2022            FY2023            FY2024         FY2025\n                                                                                                                              8* Media & IP: According to the change in the segment, headcount has been recalculated retroactively from FY 2020.\n",
+   "char_start": 9000,
+   "char_end": 9772,
+   "page": 9
+  },
+  {
+   "code": "C1",
+   "file": "2025Q2_presentation_CyberAgent_Presentation_2.txt",
+   "kind": "page",
+   "text": "\n（TSE:4751）\n\n\n\n[Supporting Document] Quarterly transition by business segment/[補足資料]セグメント別の四半期推移\n\n\n                                                                                                                                                                                                      （Unit：million yen/単位：百万円）\n\n                                                                               FY2024                                                     FY2025\n\nSales                売上高                      1Q         2Q         3Q         4Q           Total        1Q         2Q         3Q         4Q           Total\n\nMedia & IP Business             メディア&IP事業                            50,351          49,914          47,730          52,182        200,178         55,638          57,083          56,192             0        168,913\nInternet Advertisement Business   インターネット広告事業                      104,900        106,997        111,842        110,872        434,612        117,792        117,564        111,391             0        346,748\nGame Business              ゲーム事業                                45,043          67,170          38,856          44,915        195,985         38,247          51,465          50,651             0        140,364\nInvestment Development Business  投資育成事業                             619           261           215           5,246           6,342           465           163           806             0           1,435\nSubtotal              計                                     200,914        224,344        198,644        213,216        837,119        212,143        226,276        219,041             0        657,461\nAdjustment Amount         調整額                                    -8,259          -9,554          -8,603          -9,465         -35,882          -8,300          -8,903          -8,262             0         -25,467\nTotal                合計                                   192,655        214,789        190,040        203,751        801,236        203,842        217,372        210,778             0        631,993\n\n\n\nOP                 営業利益                     1Q         2Q         3Q         4Q           Total        1Q         2Q         3Q         4Q           Total\n\nMedia & IP Business             メディア&IP事業                             -796           512           292           -763           -755          1,416           3,313           2,278             0           7,008\nInternet Advertisement Business   インターネット広告事業                        5,246           5,566           5,641           5,091          21,546          6,012           6,052           3,632             0          15,697\nGame Business              ゲーム事業                                  3,495          18,218           5,130           4,211          31,055          3,352          15,355          16,454             0          35,162\nInvestment Development Business  投資育成事業                             102          -1,063           -365           1,756           430            85           -835           -111             0           -860\nSubtotal              計                                        8,048          23,234          10,698          10,296          52,277         10,867          23,885          22,254             0          57,007\nSpecial incentives             特別インセンティブ                                      -                  -                  -          -2,591          -2,591                  -                  -                  -             0             0\nAdjustment Amount         調整額                                    -2,183          -2,503          -2,460          -2,454          -9,602          -2,566          -3,017          -2,625             0          -8,209\nTotal                合計                                      5,864          20,730           8,238           5,250          40,083          8,301          20,868          19,629             0          48,798\n\n\n\nOPM（Excluding special incentives）      営業利益率（特別インセンティブ含まず）       1Q         2Q         3Q         4Q           Total        1Q         2Q         3Q         4Q           Total\n\nMedia & IP Business             メディア&IP事業                            -1.6%           1.0%           0.6%          -1.5%          -0.4%           2.5%           5.8%           4.1%             0           4.1%\nInternet Advertisement Business   インターネット広告事業                       5.0%           5.2%           5.0%           4.6%           5.0%           5.1%           5.1%           3.3%             0           4.5%\nGame Business              ゲーム事業                                 7.8%          27.1%          13.2%           9.4%          15.8%           8.8%          29.8%          32.5%             0          25.1%\nInvestment Development Business  投資育成事業                            16.5%        -406.5%        -169.9%          33.5%           6.8%          18.5%        -512.4%         -13.8%             0         -60.0%\n\n\n*FY2024: figures reported as corrected on May 15, 2025. / ※FY2024：2025年5月15日付で訂正報告した数値を記載",
+   "char_start": 0,
+   "char_end": 5051,
+   "page": 1
+  },
+  {
+   "code": "D",
+   "file": "2025Q2_transcript_CyberAgent_Transcript.txt",
+   "kind": "lines",
+   "text": "# CyberAgent 2025Q2 (Earnings Call: Q3 2025) — 完整逐字稿原文\n\n> 来源(一手): https://stockanalysis.com/quote/tyo/4751/transcripts/311481-q3-2025/\n> 会议日期: Aug 2025\n> 抓取方式: 直接抓取页面原文，未做任何摘要/改写\n> 对应公历季度: 2025Q2\n\n---\n\n### Operator\n\nWe would like to now begin CyberAgent's FY 2025 third quarter results briefing. This session is being streamed. With respect to the information that will be shared today, please refer to the disclaimer included in the presentation material. CEO Fujita will take us through the results.\n\n### Susumu Fujita (CEO, CyberAgent)\n\nI'm Fujita, the CEO. I would like to take you through the results of our third quarter. We have seen very many, many hits, game hits, so we've seen great results for this quarter. Overall, the OP was 2.4x year-on-year. The original plan, the budget that we had initially planned, our results have significantly overachieved them. If we can cover by sector, media, and IP business, in the third quarter, we thought that it might be a tough quarter. However, it did over-exceed our expectations. It's just the advertising business. It's usually a very stable, healthy business, but we've seen decreasing sales and OP. We've seen some large clients leave our service. Other than that, the operations are in progress as usual. We would like to get this back on track by doing what we do best. The game business has increased by 3.2x year-on-year in terms of OP. This is due to the two titles that we released during this time, which became great hits. I would like to talk about that later in my presentation. These are the trends in the consolidated sales. It's expanding very stably, very well. Moving on to the consolidated OP, sales and OP both, in the third quarter for us, it tends to be lower every year, but this quarter, we've seen very positive trends in both sales and OP. Here are the SG&A expenses. In terms of the number of employees, we did welcome new graduates in April this quarter, but these are the trends that we have seen. Here's the PL. This is the balance sheet as well. Today, we announced an upward revision to our forecast. We finished the third quarter, and we were planning to do JPY 42 billion in operating profit, JPY 820 billion in sales, but we've overachieved these targets already significantly. The gain, we've seen hit gains, and we're seeing very strong progress. We have made significant upward revisions to our targets. Uma Musume has been a historical huge hit. We've seen profits increase, and after that cycle was over, we've seen a little drop. In FY 2023, we announced that we will be increasing sales and operating profit, and we were quite confident because we were planting the seeds to achieve that. We believe that we've shown a very cool performance over the last three years. The net income for this quarter was JPY 31 billion. We would like to go into each of the businesses, first starting with media and IP. This is growing by 17.7% year-on-year, so it's growing quite steadily. These are the services and subsidiaries included in the media and IP business. This is the OP I mentioned before that we expected this quarter to be a little bit tough. From the third quarter, we actually acquired broadcasting rights for MLB. It was quite costly. Even given that, we've grown by 7.8x year-on-year, so it's doing quite well. Here are the trends in WAU. MLB is also doing great. On the other hand, our original programs, we've produced great hits, one after the other. That's had significant impact. The ABEMA variety and drama programs that we create have become hits. We have romance programs that have become very popular among the teams, especially the one that you see in the upper left corner. I Fell in Love Today. That's a great hit. We're also releasing great animation hits as well. We have five anime series that we've started to broadcast. Some of them are on our own original IP. The Summer Hikaru Died is also aired on Netflix. It's number one on ABEMA, number two on Netflix. This has become a smash hit. ABEMA is at the center. We're strengthening the group synergy, and we're working together with the REALGATE Company to open hotels that utilize IP. We're developing a holistic IP ecosystem. Moving on to the internet advertising business. I mentioned at the beginning of the presentation, we lost one client that did a lot of business with us, and that's to be expected in this business. Aside from that, our business is still doing quite well, quite stable. We hope to make up for the loss from other aspects, from other elements. We don't want to panic. In terms of OP, we usually see an uptick in HR because we welcome a lot of individuals at this time, new staff at this time. The OP margin decreased to 3.3%, but this was to be expected. What we will do remains the same. We aim to increase our share by bringing high advertising effectiveness. We will continue to focus in this area and continue to hone our competitive edge. Moving on to the game business, we released two new titles in the third quarter, and they became huge hits. They have contributed to the significant increase in sales and OP. Of course, our existing titles are doing well, but the new titles are contributing significantly. We have started to shift towards external payment. The more external payment we have, the higher the margin or impact we will see. We hope that this trend will continue in the future. This has increased or improved our OP. On April 16th, we released a new Gundam game. This truly has become a sticky game, and it's an IP that's loved all around the world. It's become a great hit, and it's been quite stable since launch. On June 17th, we released Shadowverse, and this has also become a huge hit. It was only released two weeks. It's only been two weeks since the release of this game. It was released towards the end of the third quarter, but it is contributing significantly. Our proportion of games that have become a hit that we've released is quite high. This is because we have great know-how and development power within the group so that we can be very proud, and we boast this very high success rates. With respect to Uma Musume , on June 26th, we released an English version. This is the third huge hit next to Gundam and Shadowverse. We've seen great strong trends in the recent period because the English version is doing well as well. Shadowverse and Uma Musume , these are our own IP. They will contribute to a better OP margin as well, a profitability. The English version is all generated, the sales are generated abroad. Up until the third quarter, we've released six games in FY 2025, and we plan to release Hello Kitty game in 144 countries around the world. That's a new update, new information that I would like to share at this time. We will continue to grow the media and IP business around ABEMA, and we want to expand globally as well. The Uma Musume game that we have been working on and all of the other game titles are starting to generate significant revenue globally as well. We are nearing this global vision that we have painted in the past. We are getting closer and closer to achieving this. That concludes my part of the presentation. Thank you.\n\n### Operator\n\nWe would like to conclude CyberAgent's FY 2025 third quarter results briefing. Should you have any questions, please reach out to the IR team. Thank you for watching today.\n",
+   "char_start": 0,
+   "char_end": 7379,
+   "line_start": 1,
+   "line_end": 21,
+   "page": 1
+  }
+ ],
+ "ledger_sha256": "d9af0109073d2179"
+}
