@@ -1,2 +1,9 @@
 START workers 8 shard 0 n 8 tasks 502
 READS 250
+READ_ERR ('read', 'cdprojekt', '2025Q1', 0) e(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid \escape: line 1 column 1752 (char 1751)
+

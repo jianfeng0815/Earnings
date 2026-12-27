@@ -100,6 +100,28 @@ def main():
     else:
         print("WRITES skipped (shard 0 only)", flush=True)
     # Phase C: checks, each after its quarter's write exists.
+    # Every caller must first repair any read JSON that was saved but not
+    # converted into its verified candidate file (e.g. a worker died between
+    # the two writes). This is deterministic and never re-calls the model.
+    for s, q in pairs():
+        for i, p in enumerate(H.expected_read_files(s, q)):
+            ck = p.with_name(p.stem + "_checked.json")
+            if p.exists() and not ck.exists():
+                try:
+                    a = json.loads(p.read_text(encoding="utf-8"))
+                    _, bs = H.batches(s, q)
+                    lookup = {b["code"]: b for b in bs[i]}
+                    ok = []
+                    for c in a.get("candidates", []):
+                        b = lookup.get(str(c.get("code", "")))
+                        qt, ft = str(c.get("quote", "")), str(c.get("fact", ""))
+                        if not b or not ft or not (30 <= len(qt) <= 600): continue
+                        if not H.quote_in(qt, b): continue
+                        c["file"] = b["file"]; c["page"] = b.get("page", 0)
+                        c["key"] = H.key_of(b); ok.append(c)
+                    ck.write_text(json.dumps({"candidates": ok}, ensure_ascii=False), encoding="utf-8")
+                except Exception as e:
+                    print("REPAIR_ERR", s, q, i, e, flush=True)
     checks = [t for t in alltasks if t[0] == "check" and ready(t, shard, n)]
     print("CHECKS", len(checks), flush=True)
     with ThreadPoolExecutor(max_workers=workers) as ex:
