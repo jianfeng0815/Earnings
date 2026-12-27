@@ -1,0 +1,26 @@
+UNIT bandai 2026Q3 files 4 blocks 48 chars 69640 batches 3
+READ bandai 2026Q3 (0, 1, 1)
+READ bandai 2026Q3 (2, 2, 2)
+READ bandai 2026Q3 (1, 4, 4)
+FACTS bandai 2026Q3 (0, 10, 10)
+FACTS bandai 2026Q3 (1, 1, 1)
+FACTS bandai 2026Q3 (2, 0, 0)
+ASSEMBLE bandai 2026Q3 candidates 7 items 5
+AUDIT bandai 2026Q3 (0, 1, 2)
+AUDIT bandai 2026Q3 (1, 2, 7)
+AUDIT bandai 2026Q3 (2, 2, 2)
+VERIFY bandai 2026Q3 pass False errors 12 stats {'blocks': 48, 'batches': 3, 'source_chars': 70363, 'input_tokens': 101273, 'output_tokens': 179839, 'calls': 10, 'candidates': 7, 'facts': 11, 'facts_merged': 11, 'items': 5, 'audit_missing_locatable': 11}
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: 问答未写答者
+  ERR 要点#4: 问答未写答者
+  ERR 复核发现未进表的重点: 2026年11月10日開催の取締役会で、家庭用ゲームなどのエンターテインメントコンテンツの企画・開発を事業内容とする連結 (A16)
+  ERR 复核发现未进表的重点: Reflector Entertainment Ltd.の解散及び清算に伴う損失として、2027年３月期第３四半期以降の (A16)
+  ERR 复核发现未进表的重点: 新类别迷你游戏「GUNDAM ASSEMBLE」于10月31日发售，初动良好并将培育为今后支柱。 (C8)
+  ERR 复核发现未进表的重点: 「NARUTO –ナルト-」/「PROJECT RASENGAN」相关集换式卡牌游戏于来年6月在全球发售，并与新作动画、 (C9)
+  ERR 复核发现未进表的重点: 「アイカツ！」的数据カードダス与アンコール放送联动开始再稼働。 (C9)
+  ERR 复核发现未进表的重点: 指轮型新设备「Tamagotchi Ring」定于2027年2月发售。 (C10)
+  ERR 复核发现未进表的重点: 本日宣布不继续加拿大开发工作室 Reflector Entertainment Ltd. 的业务。 (C12)
+  ERR 复核发现未进表的重点: 「THE ★JOJO WORLD OSAKA」于26年12月开业。 (C14)
+  ERR 复核发现未进表的重点: カプセルトイ専門店现在在バンダイナムコグループ全体661店舗展开（日本471、日本を除くアジア109、北米56、欧州25 (D)
+
+=== STDERR ===

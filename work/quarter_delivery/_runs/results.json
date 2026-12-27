@@ -1,0 +1,122 @@
+[
+ {
+  "slug": "bandai",
+  "quarter": "2026Q3",
+  "returncode": 0,
+  "elapsed_s": 629.6,
+  "log": "work\\quarter_delivery\\_runs\\bandai_2026Q3.log",
+  "pass": false,
+  "errors": 12,
+  "stats": {
+   "blocks": 48,
+   "batches": 3,
+   "source_chars": 70363,
+   "input_tokens": 101273,
+   "output_tokens": 179839,
+   "calls": 10,
+   "candidates": 7,
+   "facts": 11,
+   "facts_merged": 11,
+   "items": 5,
+   "audit_missing_locatable": 11
+  },
+  "bench": null,
+  "tail": "重点: 「NARUTO –ナルト-」/「PROJECT RASENGAN」相关集换式卡牌游戏于来年6月在全球发售，并与新作动画、 (C9)\n  ERR 复核发现未进表的重点: 「アイカツ！」的数据カードダス与アンコール放送联动开始再稼働。 (C9)\n  ERR 复核发现未进表的重点: 指轮型新设备「Tamagotchi Ring」定于2027年2月发售。 (C10)\n  ERR 复核发现未进表的重点: 本日宣布不继续加拿大开发工作室 Reflector Entertainment Ltd. 的业务。 (C12)\n  ERR 复核发现未进表的重点: 「THE ★JOJO WORLD OSAKA」于26年12月开业。 (C14)\n  ERR 复核发现未进表的重点: カプセルトイ専門店现在在バンダイナムコグループ全体661店舗展开（日本471、日本を除くアジア109、北米56、欧州25 (D)\n"
+ },
+ {
+  "slug": "bilibili",
+  "quarter": "2026Q3",
+  "returncode": 0,
+  "elapsed_s": 646.2,
+  "log": "work\\quarter_delivery\\_runs\\bilibili_2026Q3.log",
+  "pass": false,
+  "errors": 10,
+  "stats": {
+   "blocks": 38,
+   "batches": 3,
+   "source_chars": 90441,
+   "input_tokens": 69491,
+   "output_tokens": 173503,
+   "calls": 10,
+   "candidates": 13,
+   "facts": 65,
+   "facts_merged": 65,
+   "items": 5,
+   "audit_missing_locatable": 3
+  },
+  "bench": null,
+  "tail": "5, 22.0] (['A2', 'B24'])\n  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [-14.0, 14.8] (['A2', 'B24'])\n  ERR 数字口径冲突: ['net_profit', 'current'] 原文给出 [504.0, 504.1] (['A2', 'B24'])\n  ERR 数字口径冲突: ['adj_net_profit', 'current'] 原文给出 [828.0, 828.2] (['A3', 'B5', 'B24'])\n  ERR 数字口径冲突: ['rev_ip', 'current'] 原文给出 [670.0, 670.1] (['A2', 'B24'])\n  ERR 数字口径冲突: ['dau', 'current'] 原文给出 [123.5, 124.0] (['A1', 'B4', 'C.1'])\n"
+ },
+ {
+  "slug": "capcom",
+  "quarter": "2026Q3",
+  "returncode": 0,
+  "elapsed_s": 827.8,
+  "log": "work\\quarter_delivery\\_runs\\capcom_2026Q3.log",
+  "pass": false,
+  "errors": 3,
+  "stats": {
+   "blocks": 31,
+   "batches": 2,
+   "source_chars": 65478,
+   "input_tokens": 89081,
+   "output_tokens": 218295,
+   "calls": 7,
+   "candidates": 54,
+   "facts": 28,
+   "facts_merged": 28,
+   "items": 8,
+   "audit_missing_locatable": 13
+  },
+  "bench": null,
+  "tail": "ors 3 stats {'blocks': 31, 'batches': 2, 'source_chars': 65478, 'input_tokens': 89081, 'output_tokens': 218295, 'calls': 7, 'candidates': 54, 'facts': 28, 'facts_merged': 28, 'items': 8, 'audit_missing_locatable': 13}\n  ERR 数字口径冲突: ['deferred_rev', 'current'] 原文给出 [1100.0, 1123.0] (['A7', 'B12'])\n  ERR 要点#6: 字数 84 > 80\n  ERR 复核发现未进表的重点: 同シリーズの過去作『バイオハザードRE:4』、『バイオハザードRE:2』などの販売も続伸し、業績拡大をけん引。 (A4)\n"
+ },
+ {
+  "slug": "century",
+  "quarter": "2026Q3",
+  "returncode": 0,
+  "elapsed_s": 159.9,
+  "log": "work\\quarter_delivery\\_runs\\century_2026Q3.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 10,
+   "batches": 1,
+   "source_chars": 25832,
+   "input_tokens": 29936,
+   "output_tokens": 29987,
+   "calls": 4,
+   "candidates": 0,
+   "facts": 38,
+   "facts_merged": 38,
+   "items": 0,
+   "audit_missing_locatable": 0
+  },
+  "bench": null,
+  "tail": " batches 1\nREAD century 2026Q3 (0, 0, 0)\nFACTS century 2026Q3 (0, 38, 38)\nASSEMBLE century 2026Q3 candidates 0 items 0\nAUDIT century 2026Q3 (0, 0, 0)\nVERIFY century 2026Q3 pass True errors 0 stats {'blocks': 10, 'batches': 1, 'source_chars': 25832, 'input_tokens': 29936, 'output_tokens': 29987, 'calls': 4, 'candidates': 0, 'facts': 38, 'facts_merged': 38, 'items': 0, 'audit_missing_locatable': 0}\n"
+ },
+ {
+  "slug": "gbits",
+  "quarter": "2026Q3",
+  "returncode": 0,
+  "elapsed_s": 554.2,
+  "log": "work\\quarter_delivery\\_runs\\gbits_2026Q3.log",
+  "pass": false,
+  "errors": 4,
+  "stats": {
+   "blocks": 22,
+   "batches": 2,
+   "source_chars": 39083,
+   "input_tokens": 52842,
+   "output_tokens": 119189,
+   "calls": 7,
+   "candidates": 20,
+   "facts": 24,
+   "facts_merged": 24,
+   "items": 5,
+   "audit_missing_locatable": 12
+  },
+  "bench": null,
+  "tail": " 22, 'batches': 2, 'source_chars': 39083, 'input_tokens': 52842, 'output_tokens': 119189, 'calls': 7, 'candidates': 20, 'facts': 24, 'facts_merged': 24, 'items': 5, 'audit_missing_locatable': 12}\n  ERR 要点#4: non-game / financial / vanity topic: 营业收入\n  ERR 要点#4: non-game / empty-talk wording: 营业收入\n  ERR 要点#5: non-game / financial / vanity topic: 营业收入\n  ERR 要点#5: non-game / empty-talk wording: 营业收入\n"
+ }
+]

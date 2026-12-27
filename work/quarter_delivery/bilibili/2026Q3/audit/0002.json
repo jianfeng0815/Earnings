@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《闪耀吧！ 噜咪》9月17日全球上线，为自研休闲游戏",
+   "ok": true,
+   "reason": "C.2 连续整句逐字给出 September 17、globally、self-developed casual game 及中英文名；launched 为已发生，未涉及答者或额外因果。"
+  },
+  {
+   "text": "新品管线：下一款授权策略游戏《三国志：王道天下》定于12月24日上线；2027年管线含授权《仙境传说3》《激战：大牌英雄》与自研《三国：火凤燎原》，均启动早期小规模测试",
+   "ok": true,
+   "reason": "两段引文均为 C.2 连续整句：第一段支持 scheduled to launch/December 24/授权策略游戏及产品名，第二段支持 2027 pipeline、三款产品授权/自研属性与已 started early small-scale testing；计划/已启动状态一致。"
+  },
+  {
+   "text": "产品数据：截至10月底，海外市场占《闪耀吧！ 噜咪》总流水约45%",
+   "ok": true,
+   "reason": "第一引文给出 title 所指的《闪耀吧！ 噜咪》，第二引文连续整句支持 By the end of October、overseas markets、around 45% 和 total gross revenue；无答者或因果强化。"
+  },
+  {
+   "text": "产品数据：《三国：谋定天下》通过常规赛季更新和持续内容增强维持健康玩家参与度",
+   "ok": true,
+   "reason": "引文从 Through 到 engagement. 为 C.2 连续整句，逐字支持 San Mou 三国：谋定天下、regular season updates、ongoing content enhancements 与 maintained healthy player engagement；手段/状态强度一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.2",
+   "fact": "包括 FGO 和 Azur Lane 的长线产品持续稳定运营",
+   "quote": "Our long-running titles, including FGO and Azur Lane,\nalso continued to operate steadily."
+  }
+ ],
+ "junk": []
+}

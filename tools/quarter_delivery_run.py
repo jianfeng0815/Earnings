@@ -7,6 +7,7 @@
 用法：
   python -I tools/quarter_delivery_run.py --units <workers> --inner <N> [--limit K]
          [--slug a,b] [--quarter 2026Q3] [--bench <xlsx>] [--apply]
+         [--recheck] [--rounds N]
   python -I tools/quarter_delivery_run.py --report
 """
 import sys, json, pathlib, subprocess, collections, time
@@ -40,16 +41,17 @@ def units(slugs=None, quarter=None):
     return out
 
 
-def run_unit(t, inner, bench=None, do_apply=False):
+def run_unit(t, inner, bench=None, do_apply=False, recheck=False, rnd=1, rounds=2):
     s, q = t[0], t[1]
     LOG.mkdir(parents=True, exist_ok=True)
     cmd = [PY, "-I", "-X", "utf8", str(DRIVER), s, q, "--concurrency", str(inner)]
     if bench: cmd += ["--bench", str(bench)]
     if do_apply: cmd += ["--apply"]
+    if recheck: cmd += ["--recheck", "--rounds", str(rounds)]
     t0 = time.time()
     r = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
-    log = LOG / f"{s}_{q}.log"
+    log = LOG / (f"{s}_{q}.log" if rnd == 1 else f"{s}_{q}.round{rnd}.log")
     log.write_text((r.stdout or "") + "\n=== STDERR ===\n" + (r.stderr or ""), encoding="utf-8")
     p = Q.d_of(s, q) / "delivery.json"
     out = {"slug": s, "quarter": q, "returncode": r.returncode,
@@ -82,6 +84,7 @@ def main():
     inner = int(arg("--inner", 2))
     bench = arg("--bench")
     do_apply = "--apply" in sys.argv
+    recheck = "--recheck" in sys.argv
     slugs = set(arg("--slug", "").split(",")) - {""} if "--slug" in sys.argv else None
     q = arg("--quarter")
     limit = int(arg("--limit", 0))
@@ -92,12 +95,14 @@ def main():
     rounds = int(arg("--rounds", 3))
     allr = []
     for rd in range(1, rounds + 1):
-        todo = [u for u in us if not (Q.d_of(u[0], u[1]) / "delivery.json").exists()]
+        todo = [u for u in us if not (Q.d_of(u[0], u[1]) / "delivery.json").exists()] if rd == 1 else \
+              [u for u in us if rd > 1 and not (Q.load(Q.d_of(u[0], u[1]) / "delivery.json")["pass"]
+               if (Q.d_of(u[0], u[1]) / "delivery.json").exists() else True)] if recheck else []
         if not todo: break
-        print("ROUND", rd, "todo", len(todo), flush=True)
+        print("ROUND", rd, "todo", len(todo), "recheck", recheck and rd > 1, flush=True)
         results = []
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = {ex.submit(run_unit, u, inner, bench, do_apply): u for u in todo}
+            futs = {ex.submit(run_unit, u, inner, bench, do_apply, recheck and rd > 1, rd, rounds): u for u in todo}
             for f in as_completed(futs):
                 u = futs[f]
                 try:
@@ -109,7 +114,7 @@ def main():
                       "errors", r.get("errors"), "rc", r.get("returncode"), "s", r.get("elapsed_s"), flush=True)
                 Q.save(OUT / "_runs" / "results.json", sorted(allr + results, key=lambda x: (x["slug"], x["quarter"])))
         allr += results
-        if all(not r.get("returncode") == 2 for r in results): break
+        if not recheck and all(not r.get("returncode") == 2 for r in results): break
     c = collections.Counter("pass" if x.get("pass") else "fail" for x in allr)
     print("SUMMARY", dict(c), flush=True)
     return 0

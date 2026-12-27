@@ -1,0 +1,15 @@
+UNIT gbits 2026Q3 files 1 blocks 22 chars 38745 batches 2
+READ gbits 2026Q3 (1, 0, 0)
+READ gbits 2026Q3 (0, 20, 20)
+FACTS gbits 2026Q3 (1, 0, 0)
+FACTS gbits 2026Q3 (0, 24, 24)
+ASSEMBLE gbits 2026Q3 candidates 20 items 5
+AUDIT gbits 2026Q3 (1, 0, 0)
+AUDIT gbits 2026Q3 (0, 5, 12)
+VERIFY gbits 2026Q3 pass False errors 4 stats {'blocks': 22, 'batches': 2, 'source_chars': 39083, 'input_tokens': 52842, 'output_tokens': 119189, 'calls': 7, 'candidates': 20, 'facts': 24, 'facts_merged': 24, 'items': 5, 'audit_missing_locatable': 12}
+  ERR 要点#4: non-game / financial / vanity topic: 营业收入
+  ERR 要点#4: non-game / empty-talk wording: 营业收入
+  ERR 要点#5: non-game / financial / vanity topic: 营业收入
+  ERR 要点#5: non-game / empty-talk wording: 营业收入
+
+=== STDERR ===

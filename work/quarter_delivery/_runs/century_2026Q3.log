@@ -1,0 +1,8 @@
+UNIT century 2026Q3 files 1 blocks 10 chars 25691 batches 1
+READ century 2026Q3 (0, 0, 0)
+FACTS century 2026Q3 (0, 38, 38)
+ASSEMBLE century 2026Q3 candidates 0 items 0
+AUDIT century 2026Q3 (0, 0, 0)
+VERIFY century 2026Q3 pass True errors 0 stats {'blocks': 10, 'batches': 1, 'source_chars': 25832, 'input_tokens': 29936, 'output_tokens': 29987, 'calls': 4, 'candidates': 0, 'facts': 38, 'facts_merged': 38, 'items': 0, 'audit_missing_locatable': 0}
+
+=== STDERR ===

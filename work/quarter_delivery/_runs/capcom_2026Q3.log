@@ -1,0 +1,14 @@
+UNIT capcom 2026Q3 files 3 blocks 31 chars 64969 batches 2
+READ capcom 2026Q3 (0, 11, 11)
+READ capcom 2026Q3 (1, 43, 43)
+FACTS capcom 2026Q3 (0, 8, 8)
+FACTS capcom 2026Q3 (1, 28, 28)
+ASSEMBLE capcom 2026Q3 candidates 54 items 8
+AUDIT capcom 2026Q3 (0, 3, 4)
+AUDIT capcom 2026Q3 (1, 8, 9)
+VERIFY capcom 2026Q3 pass False errors 3 stats {'blocks': 31, 'batches': 2, 'source_chars': 65478, 'input_tokens': 89081, 'output_tokens': 218295, 'calls': 7, 'candidates': 54, 'facts': 28, 'facts_merged': 28, 'items': 8, 'audit_missing_locatable': 13}
+  ERR 数字口径冲突: ['deferred_rev', 'current'] 原文给出 [1100.0, 1123.0] (['A7', 'B12'])
+  ERR 要点#6: 字数 84 > 80
+  ERR 复核发现未进表的重点: 同シリーズの過去作『バイオハザードRE:4』、『バイオハザードRE:2』などの販売も続伸し、業績拡大をけん引。 (A4)
+
+=== STDERR ===

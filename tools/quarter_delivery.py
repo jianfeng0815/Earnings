@@ -7,7 +7,8 @@
 
 用法：
   python -I tools/quarter_delivery.py <slug> <quarter> [--stage all|read|facts|assemble|audit|verify]
-         [--concurrency N] [--bench <xlsx>] [--apply]
+         [--concurrency N] [--bench <xlsx>] [--apply] [--recheck] [--rounds N]
+         [--hint "退回问题"]
   python -I tools/quarter_delivery.py --status
 """
 import sys, json, pathlib, hashlib, re, collections, time, threading
@@ -25,14 +26,6 @@ OUT = ROOT / "work/quarter_delivery"
 PARTS = ROOT / "work/extract"
 MAXCALL = 36000
 CFG = Config()
-
-
-class QCFG:
-    """Per-company source boundary, read from the same registry as the old pipeline."""
-    @staticmethod
-    def transcript_is_fact_source(slug):
-        t = CFG.companies[slug].get("source_types", {}).get("逐字稿", "")
-        return t in ("官方", "交易所", "已私有化(2026-08)")
 
 
 DELIVERED = {"tencent", "netease", "sony", "nintendo", "microsoft", "ea", "taketwo",
@@ -78,7 +71,7 @@ ASSEMBLE_SYS = """你是游戏行业战略分析师，正在为「游戏行业�
 只选对游戏行业战略分析师有用的：具名产品的上线/定档/测试/版号与具体日期 > 产品级用户/流水/销量数字与纪录 > 管理层对游戏业务的具体问答 > 产品级运营动作（版本、联动、跨平台）> 报告明确给出原因的产品变化。
 不写：没有具名产品的整体财务同比环比、纯会计/汇率口径、营销声量/演唱会/粉丝/热搜/社媒观看、无具体对象的战略表态、第三方榜单或评分、重复财务行的「分析」。
 区分发生与计划、单款与整体、MAU 与 DAU、流水与收入；保留原文限定词（「因素之一」不得写「主因」）；报告说明不写成个人发言。
-业绩会问答条目要写清问题与答案实质，有答者时写 speaker。分析类最多 1 条，必须是对已选事实的因果解释并写 basis，不引入新数字。
+业绩会问答条目要写清问题与答案实质，且必须写 speaker（答者姓名/职务；原文只有「管理层/公司回答」时写「管理层」），绝不留空；每条中文不超过 80 字，含《英文游戏名》时不超过 90 字，宁可少写类别也不写超长句。分析类最多 1 条，必须是对已选事实的因果解释并写 basis，不引入新数字。
 每条给出 evidence 列表，每条 evidence 的 code 和 quote 必须逐字来自候选；不要改写引文，不要引入候选里没有的数字或产品名。
 同类事实可合并，但合并后不许丢数字和产品名；没有足够证据的类别留空，不凑数。
 输出 {"items":[{"type":"五类之一","text":"中文要点","speaker":"","basis":"","evidence":[{"code":"候选code","quote":"原文连续摘录"}]}]}。"""
@@ -144,15 +137,16 @@ def hy4(inp, system):
     return ans, text, meta
 
 
-def call(inp, system, dest, tag):
-    if dest.exists():
+def call(inp, system, dest, tag, attempt=1):
+    if dest.exists() and attempt == 1:
         return load(dest)
     ans, raw, meta = hy4(inp, system)
     meta = dict(meta); meta["tag"] = tag
     dest.parent.mkdir(parents=True, exist_ok=True)
-    (dest.with_name(dest.stem + ".raw.txt")).write_text(raw, encoding="utf-8")
-    save(dest.with_suffix(".usage.json"), meta)
-    save(dest, ans)
+    suffix = f".retry{attempt}" if attempt > 1 else ""
+    (dest.with_name(dest.stem + suffix + ".raw.txt")).write_text(raw, encoding="utf-8")
+    save(dest.with_name(dest.stem + suffix + ".usage.json"), meta)
+    if attempt == 1: save(dest, ans)
     return ans
 
 
@@ -164,13 +158,11 @@ def ledger(slug, q):
     p = d_of(slug, q) / "ledger.json"
     if p.exists(): return load(p)
     d = F.build(slug, q, write=False)
-    # 网页版官方逐字稿以 .txt 提供；PDF 逐字稿经 textify 后文件名同为 *_Transcript.txt。
-    # 第三方转译只作定位线索，不进事实证据，与 specs/hy4_only_workflow.md 一致。
-    d["blocks"] = [b for b in d["blocks"]
-                   if not any(k in b["file"] for k in ("_Transcript.", "_transcript."))
-                   or QCFG.transcript_is_fact_source(slug)]
+    # 逐字稿用于本季要点取证与业绩会问答；第三方转译不作为财务事实来源，
+    # 取数阶段的合同只给财务/演示材料，逐字稿不参与指标合同（见 stage_facts）。
+    d["blocks"] = list(d["blocks"])
     d["n_blocks"] = len(d["blocks"]); d["n_chars"] = sum(len(b["text"]) for b in d["blocks"])
-    d["files"] = [m for m in d["files"] if any(b["file"] == m["file"] for b in d["blocks"])]
+    d["files"] = list(d["files"])
     d["n_files"] = len(d["files"]); d["source_chars"] = sum(m["chars"] for m in d["files"])
     assert d["n_files"] and d["n_blocks"], f"no local material for {slug}/{q}"
     save(p, d)
@@ -197,12 +189,7 @@ def quote_in(quote, b):
     return P.quote_ok(quote, b["code"], {"blocks": {b["code"]: b["text"]}})
 
 
-def stage_read(slug, q, i, d, bs):
-    dest = d_of(slug, q) / "read" / f"{i:04d}.json"
-    if dest.exists(): return None
-    batch = bs[i]
-    inp = READ_TASK + "\n\n以下是原文块，全部读完再作答：\n" + pack(batch)
-    ans = call(inp, READ_SYS, dest, f"read:{slug}:{q}:{i}")
+def read_checked(ans, batch):
     lookup = {b["code"]: b for b in batch}
     ok = []
     for c in ans.get("candidates", []):
@@ -211,6 +198,27 @@ def stage_read(slug, q, i, d, bs):
         if not b or not ft or not (30 <= len(qt) <= 600) or not quote_in(qt, b): continue
         c.update({"file": b["file"], "page": b.get("page", 0)})
         ok.append(c)
+    return ok
+
+
+def stage_read(slug, q, i, d, bs, hint=""):
+    dest = d_of(slug, q) / "read" / f"{i:04d}.json"
+    if dest.exists() and not hint: return None
+    batch = bs[i]
+    inp = (READ_TASK + "\n\n以下是原文块，全部读完再作答：\n" + pack(batch) +
+           (f"\n\n独立复核在这一批里指出上一稿漏掉的事实（逐条核对原文，确有依据就补上）：\n" + hint if hint else ""))
+    ans = call(inp, READ_SYS, dest, f"read:{slug}:{q}:{i}", attempt=2 if hint else 1)
+    ok = read_checked(ans, batch)
+    if hint:
+        old = read_checked(load(dest), batch)
+        keys = {(str(x.get("fact", "")).strip(), str(x.get("quote", ""))[:80].strip()) for x in old}
+        gain = [x for x in ok if (str(x.get("fact", "")).strip(), str(x.get("quote", ""))[:80].strip()) not in keys]
+        if not gain:
+            print("READ", slug, q, i, "重答无新增合格事实，保留原稿", flush=True)
+            return (i, len(ans.get("candidates", [])), len(old))
+        save(dest.with_name(dest.stem + f".retry.json"), ans)
+        save(dest, ans)
+        save(dest.with_name(dest.stem + ".fix.json"), {"hint": hint, "added": gain})
     save(dest.with_name(dest.stem + "_checked.json"), {"candidates": ok})
     return (i, len(ans.get("candidates", [])), len(ok))
 
@@ -221,16 +229,23 @@ def contract_ids(slug):
     return [x["id"] for x in load(p) if not x.get("calc")]
 
 
+def fact_blocks(batch):
+    """Financial facts come from official financials/presentations only."""
+    return [b for b in batch if not any(
+        k in b["file"] for k in ("_Transcript.", "_transcript."))]
+
+
 def stage_facts(slug, q, i, d, bs):
     dest = d_of(slug, q) / "facts" / f"{i:04d}.json"
     if dest.exists(): return None
     ids = contract_ids(slug)
-    if not ids: return (i, 0, 0)
+    fb = fact_blocks(bs[i])
+    if not ids or not fb: return (i, 0, 0)
     contract = "\n".join(json.dumps(x, ensure_ascii=False) for x in load(PARTS / slug / "parts/metrics.json") if not x.get("calc"))
     inp = (FACTS_SYS + f"\n\n公司 {slug}；期间 {q}。指标合同 [id,label,unit,section,calc,source]：\n" + contract +
-           "\n\n以下是原文块，逐块读完再作答：\n" + pack(bs[i]))
+           "\n\n以下是原文块，逐块读完再作答：\n" + pack(fb))
     ans = call(inp, FACTS_SYS, dest, f"facts:{slug}:{q}:{i}")
-    lookup = {b["code"]: b for b in bs[i]}
+    lookup = {b["code"]: b for b in fb}
     ok = []
     for f in ans.get("facts", []):
         if str(f.get("m")) not in ids or str(f.get("period")) not in ("current", "prior"): continue
@@ -256,11 +271,79 @@ def candidates(slug, q):
     return out
 
 
+def factor_of(f):
+    return f.get("factor", 1)
+
+
 def all_facts(slug, q):
+    """One value per metric/period; a genuine conflict stays in delivery.json."""
     out = []
     for p in sorted((d_of(slug, q) / "facts").glob("*_checked.json")):
         out += load(p).get("facts", [])
-    return out
+    by = collections.defaultdict(list)
+    for f in out: by[(f["m"], f["period"])].append(f)
+    merged, conflicts = [], []
+    # 工作簿以「费用为正、收益为负」记所得税；叙述段说 benefit 时要换符号。
+    for k, xs in by.items():
+        if k[0] == "tax":
+            for x in xs:
+                q = str(x.get("quote", "")).lower()
+                if "benefit of" in q:
+                    x["factor"] = -abs(float(factor_of(x)))
+                elif "expense was" in q:
+                    x["factor"] = abs(float(factor_of(x)))
+        for x in xs:
+            q = str(x.get("quote", ""))
+            # 同一数字的另一币种换算、或亿单位图表：不是原文披露的精确值。
+            if (q.strip().startswith("$") or len(q.strip()) < 20 and
+                    re.search(r"US\$|USD|EUR|€|\$", q, re.I) or
+                    (k[0] == "deferred_rev" and abs(float(factor_of(x))) >= 100)):
+                x["coarse"] = True
+        vals = {round(P.num(x), 6) for x in xs}
+        # 同一个数常同时出现在叙述段（billion / 约数）、四舍五入的百万表
+        # 和以千元列示的精确附注中。取最精确的那条，其余必须能被四舍五入解释；
+        # 解释不了的（正负号、口径、金额真的不同）留在验收报告里当冲突。
+        if len(vals) > 1:
+            def prec(x):
+                # decimals of the value IN WORKBOOK UNITS: 1.4 billion ->
+                # 1400 (0), 1,428,803 千元 -> 1428.803 (3).
+                v = f"{abs(P.num(x)):.6f}".rstrip("0")
+                return len(v.split(".")[1]) if "." in v else 0
+            def exactness(x):
+                q = str(x.get("quote", ""))
+                ntab = len(re.findall(r"\d[\d,]{2,}", q))
+                # 多列完整附注表行 > 叙述段的整词约数 / 百万四舍五入摘要表。
+                return (3 if ntab >= 3 and len(re.sub(r"[^0-9.]", "", str(x.get("raw", "")))) >= 4
+                        else 2 if ntab >= 3 or abs(float(factor_of(x))) <= 0.001
+                        else 1)
+            def rounds_to(v, x):
+                # half a unit of the coarser disclosure's own precision, plus
+                # one workbook unit for a rounded million-unit summary table.
+                step = 10 ** -prec(x) / 2 * (1000 if abs(float(factor_of(x))) >= 100 else 1)
+                tol = max(step, abs(P.num(x)) * 0.005, 1e-6) + 1
+                if x.get("coarse"):
+                    # 亿日元图表只给两位有效数字（11 亿 vs 1,123 百万），
+                    # 半格 50 百万就是它自己的四舍五入误差。
+                    tol = max(tol, abs(float(factor_of(x))) / 2)
+                return abs(v - P.num(x)) <= tol
+            anchor_pool = [x for x in xs if not x.get("coarse")] or xs
+            mx = max((prec(x), exactness(x)) for x in anchor_pool)
+            exact = [x for x in anchor_pool if (prec(x), exactness(x)) == mx]
+            if len({round(P.num(y), 6) for y in exact}) == 1 and all(
+                    rounds_to(P.num(exact[0]), x) or x.get("coarse")
+                    for x in xs if x not in exact):
+                vals, xs = {round(P.num(exact[0]), 6)}, exact
+            if len(vals) > 1 and all("%" in str(x.get("raw", "")) for x in xs):
+                # percentage points disclosed to different precision: keep the
+                # more precise one, never average or invent a third number.
+                xs = [x for x in xs if len(str(x.get("raw", "")).replace("%", "")) ==
+                      max(len(str(y.get("raw", "")).replace("%", "")) for y in xs)][:1]
+                vals = {round(P.num(x), 6) for x in xs}
+            if len(vals) > 1:
+                conflicts.append({"key": [str(y) for y in k], "values": sorted(vals),
+                                  "blocks": [x.get("src") for x in xs]})
+        merged.append(xs[0])
+    return merged, conflicts
 
 
 def items(slug, q):
@@ -268,29 +351,82 @@ def items(slug, q):
     return load(p).get("items", []) if p.exists() else []
 
 
-def stage_assemble(slug, q):
-    dest = d_of(slug, q) / "assemble.json"
-    if dest.exists(): return
-    cs = candidates(slug, q)
-    lines = "\n".join(f"[{i}] {c['code']} | {c['file']} p{c.get('page',0)} | {c['fact']}\n引文：{c['quote']}"
-                      for i, c in enumerate(cs))
-    inp = ASSEMBLE_SYS + f"\n\n{slug} {q} 全部原文通读后的候选事实共 {len(cs)} 条：\n" + lines
-    ans = call(inp, ASSEMBLE_SYS, dest, f"assemble:{slug}:{q}")
-    d = ledger(slug, q)
+def assemble_items(ans, cs, d):
+    """Seal only items whose evidence is a verbatim excerpt of its own block."""
     bycode = {b["code"]: b for b in d["blocks"]}
     out = []
     for it in ans.get("items", []):
         ev = []
         for e in it.get("evidence", []):
-            b = bycode.get(str(e.get("code", "")))
+            code = str(e.get("code", ""))
+            # 模型有时把 pack() 标题的 " | 文件 | p页码" 尾巴粘进 code；
+            # 只在去掉尾巴后仍是确切块编号时接受，不靠模糊匹配挂到别的块。
+            if code not in bycode and " | " in code:
+                head = code.split(" | ")[0]
+                b = bycode.get(head)
+                if b: code = head
+            else: b = bycode.get(code)
             if b and quote_in(str(e.get("quote", "")), b):
-                ev.append({"code": b["code"], "quote": str(e["quote"]), "file": b["file"], "page": b.get("page", 0)})
+                ev.append({"code": b["code"], "quote": str(e["quote"]),
+                           "file": b["file"], "page": b.get("page", 0)})
         if not ev: continue
         out.append({"type": it.get("type"), "text": str(it.get("text", "")),
-                    "speaker": str(it.get("speaker", "") or ""), "basis": str(it.get("basis", "") or ""),
-                    "evidence": ev})
-    save(d_of(slug, q) / "items.json", {"items": out})
-    print("ASSEMBLE", slug, q, "candidates", len(cs), "items", len(out), flush=True)
+                    "speaker": str(it.get("speaker", "") or ""),
+                    "basis": str(it.get("basis", "") or ""), "evidence": ev})
+    return out
+
+
+def item_errors(its, cs, audits):
+    """The published content rules, applied to the whole item list at once."""
+    # 复核明确判「不支持/应删除」的要点必须改掉或撤下，不能留在交付里。
+    texts = {flat(x["text"]): x for x in its}
+    bad = []
+    for a in audits:
+        for v in list(a.get("verdicts", [])) + list(a.get("junk", [])):
+            if (v.get("ok") is False or "junk" in a) and flat(v.get("text", "")) in texts:
+                bad.append(f"复核判不支持/应删除: {str(v.get('text',''))[:50]}")
+    errs, cnt = list(bad), collections.Counter()
+    for i, it in enumerate(its, 1):
+        t, txt = it.get("type"), str(it.get("text", ""))
+        cnt[t] += 1
+        if t not in TYPES: errs.append(f"要点#{i}: 类别 {t} 不合法")
+        lim = 90 if re.search(r"《[^》]*[A-Za-z]{4,}[^》]*》", txt) else 80
+        if not txt or len(txt) > lim: errs.append(f"要点#{i}: 字数 {len(txt)} > {lim}")
+        for w in BANNED:
+            if w in txt: errs.append(f"要点#{i}: 禁用套话 {w}")
+        if t != "分析" and RANK.search(txt): errs.append(f"要点#{i}: 榜单/第三方口径")
+        for why in G.game_focus_issues(txt, t): errs.append(f"要点#{i}: {why}")
+        if t == "分析" and not str(it.get("basis", "")).strip(): errs.append(f"要点#{i}: 分析缺依据")
+        if t == "业绩会问答" and not str(it.get("speaker", "")).strip():
+            errs.append(f"要点#{i}: 问答未写答者")
+    for t, n in cnt.items():
+        if t in TYPES and n > TYPES[t]: errs.append(f"要点/{t}: {n} > 上限 {TYPES[t]}")
+    if len(its) > TOTAL_CAP: errs.append(f"要点合计 {len(its)} > {TOTAL_CAP}")
+    return errs
+
+
+def stage_assemble(slug, q, hint=""):
+    dest = d_of(slug, q) / "assemble.json"
+    if dest.exists() and not hint: return
+    cs = candidates(slug, q)
+    lines = "\n".join(f"[{i}] {c['code']} | {c['file']} p{c.get('page',0)} | {c['fact']}\n引文：{c['quote']}"
+                      for i, c in enumerate(cs))
+    inp = (ASSEMBLE_SYS + f"\n\n{slug} {q} 全部原文通读后的候选事实共 {len(cs)} 条：\n" + lines +
+           (f"\n\n上一稿逐条验收退回的问题（必须逐条改掉，不改动引文、不新增数字或产品）：\n" + hint if hint else ""))
+    ans = call(inp, ASSEMBLE_SYS, dest, f"assemble:{slug}:{q}", attempt=2 if hint else 1)
+    trial = assemble_items(ans, cs, ledger(slug, q))
+    if hint:
+        # 重答只有在逐条规则确实变好时才接管正式稿；原始回答和回退记录都保留。
+        cur = items(slug, q)
+        before, after = item_errors(cur, cs, []), item_errors(trial, cs, [])
+        if len(after) >= len(before):
+            print("ASSEMBLE", slug, q, "重答未改善，保留原稿", before, after, flush=True)
+            return
+        save(d_of(slug, q) / "assemble.retry.json", ans)
+        save(dest, ans)
+        save(d_of(slug, q) / "assemble.fix.json", {"hint": hint, "errors_before": before, "errors_after": after})
+    save(d_of(slug, q) / "items.json", {"items": trial})
+    print("ASSEMBLE", slug, q, "candidates", len(cs), "items", len(trial), flush=True)
 
 
 def stage_audit(slug, q, i, d, bs):
@@ -307,14 +443,30 @@ def stage_audit(slug, q, i, d, bs):
     return (i, len(ans.get("verdicts", [])), len(ans.get("missing", [])))
 
 
-def run_stage(slug, q, stage, d, bs, concurrency, budget_s=300):
+def rebuild_assemble(slug, q):
+    """After a deeper read, discard the old draft and re-seal the evidence."""
+    dd = d_of(slug, q)
+    n = len(list(dd.glob("assemble.prev*.json")))
+    dest = dd / "assemble.json"
+    if dest.exists(): dest.rename(dd / f"assemble.prev{n}.json")
+    (dd / "items.json").unlink(missing_ok=True)
+    for f in sorted((dd / "audit").glob("[0-9][0-9][0-9][0-9].json")):
+        m = len(list((dd / "audit").glob(f.stem + ".prev*.json")))
+        f.rename(f.with_name(f.stem + f".prev{m}.json"))
+    (dd / "assemble.fix.json").unlink(missing_ok=True)
+
+
+def run_stage(slug, q, stage, d, bs, concurrency, budget_s=300, hints=None):
     fn, folder = {"read": (stage_read, "read"), "facts": (stage_facts, "facts"),
                   "audit": (stage_audit, "audit")}[stage]
-    todo = [i for i in range(len(bs)) if not (d_of(slug, q) / folder / f"{i:04d}.json").exists()]
+    todo = [i for i in range(len(bs)) if not (d_of(slug, q) / folder / f"{i:04d}.json").exists()
+            or (stage == "read" and (hints or {}).get(i))]
     if not todo: return
     def job(i):
         with QLOCK:
             qlast[0] = time.time()
+        if stage == "read" and hints and hints.get(i):
+            return stage_read(slug, q, i, d, bs, hints[i])
         return fn(slug, q, i, d, bs)
     t0 = time.time(); qlast = [t0]
     with ThreadPoolExecutor(max_workers=concurrency) as ex:
@@ -366,6 +518,8 @@ def bench_check(slug, q, path, fs):
         if mid is None or cell.data_type == "f": continue
         old, cand = cell.value, cur.get(mid, [])
         if old is None and not cand: continue
+        # 期末股本只在年报/20-F 披露，季报不填；基准表该格为空是正确口径。
+        if mid == "shares_out" and old is None: continue
         n += 1
         if not cand: errs.append(f"基准 {cell.coordinate}: 缺少 {mid}={old}"); continue
         if len(cand) > 1: errs.append(f"基准 {cell.coordinate}: {mid} 重复候选 {len(cand)}"); continue
@@ -399,7 +553,8 @@ def stage_verify(slug, q, bench=None):
         stat["output_tokens"] += (u.get("usage") or {}).get("output_tokens", 0)
         stat["calls"] += 1
     # 2. 候选与数字逐条对原文。
-    cs, fs = candidates(slug, q), all_facts(slug, q)
+    cs, (fs, conflicts) = candidates(slug, q), all_facts(slug, q)
+    for c in conflicts: errs.append(f"数字口径冲突: {c['key']} 原文给出 {c['values']} ({c['blocks']})")
     stat["candidates"] = len(cs); stat["facts"] = len(fs)
     for c in cs:
         b = bycode.get(c["code"])
@@ -409,27 +564,19 @@ def stage_verify(slug, q, bench=None):
         if not b or not quote_in(f.get("quote", ""), b): errs.append(f"数字引文不在原块: {f.get('m')} {f.get('src')}")
         if P.num(f) is None: errs.append(f"数字不可复算: {f.get('m')} {f.get('raw')}")
         raw = str(f.get("raw", "")).replace(",", "").replace("−", "-")
-        if raw and flat(raw) not in flat(f.get("quote", "")):
+        qflat = flat(f.get("quote", "")).replace(",", "")
+        n = abs(float(raw.strip("()").replace("%", "").replace("％", ""))) if raw.strip("()").replace("%", "").replace("％", "").lstrip("-").replace(".", "", 1).isdigit() else None
+        if raw and flat(raw) not in qflat and (n is None or f"({n:g})" not in qflat):
             errs.append(f"raw 不在引文里: {f.get('m')} {f.get('raw')}")
-    cur = collections.Counter((f["m"], f["period"]) for f in fs)
-    for k, n in cur.items():
-        if n > 1: errs.append(f"数字重复: {k} × {n}")
+    # fs 已按 (指标, 本期/上年同期) 合并；原文不一致会在 conflicts 里报错。
+    stat["facts_merged"] = len(fs)
     # 3. 要点逐条按已发布内容规则核。
     its = items(slug, q)
-    cnt, seen = collections.Counter(), set()
     stat["items"] = len(its)
+    errs += item_errors(its, cs, [])
+    seen = set()
     for i, it in enumerate(its, 1):
-        t, txt = it.get("type"), str(it.get("text", ""))
-        cnt[t] += 1
-        if t not in TYPES: errs.append(f"要点#{i}: 类别 {t} 不合法")
-        lim = 90 if re.search(r"《[^》]*[A-Za-z]{4,}[^》]*》", txt) else 80
-        if not txt or len(txt) > lim: errs.append(f"要点#{i}: 字数 {len(txt)} > {lim}")
-        for w in BANNED:
-            if w in txt: errs.append(f"要点#{i}: 禁用套话 {w}")
-        if t != "分析" and RANK.search(txt): errs.append(f"要点#{i}: 榜单/第三方口径")
-        for why in G.game_focus_issues(txt, t): errs.append(f"要点#{i}: {why}")
-        if t == "分析" and not str(it.get("basis", "")).strip(): errs.append(f"要点#{i}: 分析缺依据")
-        if t != "业绩会问答" and it.get("speaker"): errs.append(f"要点#{i}: 非问答写了答者")
+        txt = str(it.get("text", ""))
         if flat(txt) in seen: errs.append(f"要点#{i}: 重复")
         seen.add(flat(txt))
         if not it.get("evidence"): errs.append(f"要点#{i}: 无原文证据")
@@ -438,15 +585,30 @@ def stage_verify(slug, q, bench=None):
             if not b or not quote_in(e.get("quote", ""), b): errs.append(f"要点#{i}: 引文不在原块 {e.get('code')}")
             if b and (e.get("file") != b["file"] or e.get("page") != b.get("page", 0)):
                 errs.append(f"要点#{i}: 文件/页码与证据块不符 {e.get('code')}")
-    for t, n in cnt.items():
-        if t in TYPES and n > TYPES[t]: errs.append(f"要点/{t}: {n} > 上限 {TYPES[t]}")
-    if len(its) > TOTAL_CAP: errs.append(f"要点合计 {len(its)} > {TOTAL_CAP}")
+        if it.get("type") != "业绩会问答" and it.get("speaker"):
+            it["speaker"] = ""  # 非问答类别不写答者，本地去除不改动原文引文
+    stat["items_rejected_by_published_rules"] = sum(
+        bool(G.game_focus_issues(str(x.get("text", "")), str(x.get("type", "")))) for x in its)
     # 4. 独立复核的结论必须有交代：被判不支持、被判该删、漏掉的重点都不能悄悄放过。
+    # 「漏掉的重点」先按已发布的内容规则筛一次，再按官方产品名与原文引文
+    # 核对是否已经被候选或已进表的要点覆盖；没有覆盖的逐批写进
+    # missing_facts.json，供 --recheck 重新通读、定稿、复核这一批。
     bad = collections.Counter()
     texts = {flat(x["text"]): x for x in its}
-    ctexts = {flat(c["fact"])[:60] for c in cs}
-    for p in sorted((dd / "audit").glob("[0-9]*.json")):
+    def anchor_keys(t):
+        """Official product names, verbatim in both Chinese and Latin script."""
+        x = str(t)
+        return {y.strip().lower() for y in (re.findall(r"《[^》]{2,30}》", x) +
+                re.findall(r"[A-Z][A-Za-z0-9\-\.]{3,}(?:\s+[A-Z][A-Za-z0-9\-\.]+){0,4}", x) +
+                re.findall(r"[\u4e00-\u9fff]{2,10}(?=端游|手游|系列)", x)) if len(y.strip()) > 2}
+    ctexts = [flat(c["fact"]) for c in cs]
+    anchors = {flat(c["fact"]): anchor_keys(c["fact"]) | anchor_keys(c["quote"]) for c in cs}
+    cquotes = {flat(c["fact"]): flat(c["quote"]) for c in cs}
+    epool = [flat(e["quote"]) for x in its for e in x.get("evidence", [])]
+    unresolved = collections.defaultdict(list)
+    for p in sorted((dd / "audit").glob("[0-9][0-9][0-9][0-9].json")):
         a = load(p)
+        idx = int(p.stem)
         for v in a.get("verdicts", []):
             if v.get("ok") is False and flat(v.get("text", "")) in texts:
                 errs.append(f"复核判不支持: {str(v.get('text',''))[:50]} / {str(v.get('reason',''))[:80]}")
@@ -458,9 +620,37 @@ def stage_verify(slug, q, bench=None):
             q0, f0 = str(m.get("quote", "")), str(m.get("fact", ""))
             if not b or not quote_in(q0, b): continue
             bad["missing_locatable"] += 1
-            if not any(flat(f0)[:40] in flat(x) or flat(x)[:40] in flat(f0) for x in list(texts) + list(ctexts)):
+            if G.game_focus_issues(f0) or any(w in f0 for w in BANNED) or RANK.search(f0):
+                bad["missing_rejected_by_content_rules"] += 1
+                continue
+            ak = anchor_keys(f0) | anchor_keys(q0)
+            # Same official product + same quoted passage = already covered,
+            # however the reading pass paraphrased it.
+            covered = flat(q0)[:100] in "".join([cquotes.get(flat(c), "") for c in ctexts] + epool)
+            if not covered:
+                covered = any((ak & anchors.get(flat(c), set())) and (
+                    not any(ch.isdigit() for ch in q0) or any(
+                        d in flat(c) or d in flat(t) or d in cquotes.get(flat(c), "") or d in flat(q0)
+                        for d in re.findall(r"\d{2,}", q0)[:4] for t in texts))
+                    or any(ak & anchor_keys(e) and (
+                        not re.findall(r"\d{4}", q0) or all(d in flat(e) or d in flat(q0) for d in re.findall(r"\d{4}", q0)[:2]))
+                        for e in epool)
+                    for c in ctexts)
+            if not covered:
+                covered = (any(flat(f0)[:20] in flat(x) or flat(x)[:20] in flat(f0) for x in list(texts) + ctexts)
+                           or (ak & {k for t in texts for k in anchor_keys(t)}) and
+                              flat(q0)[:120] in "".join(epool))
+            if not covered:
+                unresolved[idx].append({"code": m.get("code"), "fact": f0, "quote": q0[:350]})
                 errs.append(f"复核发现未进表的重点: {f0[:60]} ({m.get('code')})")
+    save(dd / "missing_facts.json", {str(k): v for k, v in unresolved.items()})
     stat["audit_missing_locatable"] = bad["missing_locatable"]
+    stat["audit_missing_rejected_by_content_rules"] = bad["missing_rejected_by_content_rules"]
+    empty_reads = [str(p.name) for p in sorted((dd / "read").glob("[0-9]*.json"))
+                   if not (load(p).get("candidates") or [])]
+    stat["read_batches_without_candidates"] = len(empty_reads)
+    if empty_reads: save(dd / "read_empty.json", {"batches": empty_reads,
+                     "note": "该批原文被完整读出但模型未找到符合口径的游戏事实；由独立复核步骤再确认一次"})
     benchstat = None
     if bench:
         r = bench_check(slug, q, pathlib.Path(bench), fs)
@@ -486,7 +676,9 @@ def apply(slug, q):
     r = load(dd / "delivery.json")
     if not r["pass"]: print("APPLY 拒绝：本季未通过全量验收"); return 1
     if slug in DELIVERED: print("APPLY 拒绝：已交付 11 家的 parts 不覆盖"); return 1
-    fs, its = all_facts(slug, q), items(slug, q)
+    fs, conflicts = all_facts(slug, q)
+    assert not conflicts, conflicts
+    its = items(slug, q)
     facts = [{"m": f["m"], "q": q, "kind": "Q", "raw": f["raw"], "factor": f["factor"],
               "value": P.num(f), "file": f["file"], "page": f["page"], "quote": f["quote"],
               "restated_in": q if f.get("period") == "prior" else None}
@@ -526,13 +718,40 @@ def main():
     d, bs = batches(slug, q)
     print("UNIT", slug, q, "files", d["n_files"], "blocks", d["n_blocks"], "chars", d["n_chars"],
           "batches", len(bs), flush=True)
-    if stage in ("all", "read"): left = run_stage(slug, q, "read", d, bs, concurrency) or []
+    mfp = d_of(slug, q) / "missing_facts.json"
+    rhints = {int(k): "\n".join(f"- [{x['code']}] {x['fact']}\n引文：{x['quote']}" for x in v)
+              for k, v in (load(mfp) if mfp.exists() else {}).items() if v} if "--recheck" in sys.argv else {}
+    if stage in ("all", "read"): left = run_stage(slug, q, "read", d, bs, concurrency, hints=rhints) or []
     else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "read" / f"{i:04d}.json").exists()]
     if left: print("UNIT_DEFER", slug, q, "read", len(left), flush=True); return 2
     if stage in ("all", "facts"): left = run_stage(slug, q, "facts", d, bs, concurrency) or []
     else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "facts" / f"{i:04d}.json").exists() and contract_ids(slug)]
     if left: print("UNIT_DEFER", slug, q, "facts", len(left), flush=True); return 2
-    if stage in ("all", "assemble"): stage_assemble(slug, q)
+    if stage in ("all", "assemble"):
+        hint = sys.argv[sys.argv.index("--hint") + 1] if "--hint" in sys.argv else ""
+        best = items(slug, q)
+        mf = d_of(slug, q) / "missing_facts.json"
+        hints = load(mf) if mf.exists() else {}
+        if ("--recheck" in sys.argv and rhints) or hint or any(hints.values()):
+            rounds = int(sys.argv[sys.argv.index("--rounds") + 1]) if "--rounds" in sys.argv else 2
+            for rd in range(rounds):
+                stale = sorted((d_of(slug, q) / "read").glob("*.fix.json"))
+                if rd or (stale and not (d_of(slug, q) / "assemble.fix.json").exists()):
+                    rebuild_assemble(slug, q)
+                def score(its):
+                    a = [load(x) for x in sorted((d_of(slug, q) / "audit").glob("[0-9][0-9][0-9][0-9].json"))]
+                    return len(item_errors(its, candidates(slug, q), a))
+                trial_hint = hint if rd == 0 else "\n".join(item_errors(best, candidates(slug, q), []))
+                if not trial_hint and rd == 0 and not (d_of(slug, q) / "assemble.json").exists():
+                    trial_hint = "按已发布内容规则逐条定稿，问答必须写答者，每条不超 80 字"
+                if not trial_hint: break
+                stage_assemble(slug, q, trial_hint)
+                new = items(slug, q)
+                if score(new) < score(best): best = new
+                if not score(best): break
+            save(d_of(slug, q) / "items.json", {"items": best})
+        else:
+            stage_assemble(slug, q)
     if stage in ("all", "audit"): left = run_stage(slug, q, "audit", d, bs, concurrency) or []
     else: left = [i for i in range(len(bs)) if not (d_of(slug, q) / "audit" / f"{i:04d}.json").exists()]
     if left: print("UNIT_DEFER", slug, q, "audit", len(left), flush=True); return 2

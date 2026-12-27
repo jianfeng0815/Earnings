@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：定档：『プラグマタ』26/4/17；『デビル メイ クライ 5 デビルハンターエディション』26/6/23；《鬼武者 Way of the Sword》26/9/4。",
+   "ok": true,
+   "reason": "B16表头及三行连续，発売年月日（予定日）逐字给出26/4/17、26/6/23、26/9/4及硬件。"
+  },
+  {
+   "text": "新品管线：『モンスターハンターワイルズ』NSW2版定档26/12/4；『モンスターハンターワイルズ：アセンダンス』2027年发售预定，PS5、XSX、NSW2、PC。",
+   "ok": true,
+   "reason": "B16连续行支持MHW 26/12/4 NSW2与Ascendance 2027年/PS5、XSX、NSW2、PC，発売予定栏覆盖计划状态。"
+  },
+  {
+   "text": "产品数据：『プラグマタ』4月发售，全球销量270万本；B7列26/4发售、26/9销量273万、累计273万。",
+   "ok": true,
+   "reason": "A4/B7连续摘录分别支持4月、全世界270万本与B7的26/4 273 273，数字分源明确。"
+  },
+  {
+   "text": "产品数据：《鬼武者 Way of the Sword》销量170万本，系列累计1,100万本；B7列26/9发售、26/9销量178万、累计178万。",
+   "ok": true,
+   "reason": "A4/B15/B7连续摘录支持170万本、系列1,100万本及B7 26/9 178/178；未把gamescom评价写成因果。"
+  },
+  {
+   "text": "产品数据：2019年『デビルメイクライ5』6月向Switch 2展开，累计突破1,400万本；B7列19/3发售、26/9销量183万、累计1,478万。",
+   "ok": true,
+   "reason": "A4/B7连续摘录支持2019年、6月Nintendo Switch 2展开、累计1,400万本突破及19/3 183/1,478。"
+  },
+  {
+   "text": "业绩会问答：问MonsterHunterWilds销量及扩销；管理层答上期约80万本，Switch 2版与Ascendance公布后定价改善节奏、增同时玩家，续推宣传扩中长期销量。",
+   "ok": true,
+   "reason": "C完整Q&A连续，A正文给出approximately 800 thousand units、pricing measures helped improve/increase及后续promotional initiatives目标。"
+  },
+  {
+   "text": "业绩会问答：问《MonsterHunterOutlanders》对MonsterHunter知名度影响；答截至2026/10/26预约超1300万（含中国大陆版），下财年起计划大陆上线扩知名度",
+   "ok": true,
+   "reason": "C Q&A与脚注连续，13 million、As of October 26, 2026、includes the mainland China version、planned release与expect expand awareness均覆盖。"
+  },
+  {
+   "text": "分析：定价措施在Switch 2版与Ascendance公布后，改善MonsterHunterWilds销售节奏并增同时玩家。",
+   "ok": true,
+   "reason": "C单句连续摘录支持announcements后pricing measures helped improve the pace of sales and increase concurrent players，因果未拔高。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B16",
+   "fact": "B16还列『ドラゴンズドグマ 2：ダークアリズン』26/10/9，硬件NSW2、PS5、XSX、PC，右栏同时列同名『ドラゴンズドグマ2：ダークアリズン』。",
+   "quote": "『ドラゴンズドグマ 2：ダークアリズン』                      26/10/9      NSW2、PS5、XSX、PC             『ドラゴンズドグマ2：ダークアリズン』"
+  },
+  {
+   "code": "B16",
+   "fact": "B16还列三款Nintendo Switch 2向け『バイオハザード』版本均26/10/16 NSW2：『バイオハザード RE:2 Z Version デラックスエディション』、『バイオハザード RE:3 Z Version』、『バイオハザード RE:4 Gold Edition』。",
+   "quote": "『バイオハザード RE:2 Z Version デラックスエディション』\n                                               26/10/16          NSW2\n(Nintendo Switch 2 向け)\n\n\n『バイオハザード RE:3 Z Version』\n                                               26/10/16          NSW2\n(Nintendo Switch 2 向け)\n\n\n『バイオハザード RE:4 Gold Edition』\n                                               26/10/16          NSW2\n(Nintendo Switch 2 向け)"
+  },
+  {
+   "code": "B16",
+   "fact": "B16発売日未定タイトル栏还列『バイオハザード RE:ベロニカ』2027年 PS5、XSX、NSW2、PC；『ロックマン: デュアル オーバーライド』2027年春 NSW2、NSW、PS5、PS4、XSX、XBOX One、PC。",
+   "quote": "        発売日未定タイトル（五十音順）           発売予定          ハード\n\n\n『バイオハザード RE:ベロニカ』                      2027年       PS5、XSX、NSW2、PC\n\n\n\n『モンスターハンターワイルズ：アセンダンス』               2027年       PS5、XSX、NSW2、PC\n\n\n                                                     NSW2、NSW、PS5、PS4、\n『ロックマン: デュアル オーバーライド』                 2027年春\n                                                    XSX、XBOX One、PC"
+  },
+  {
+   "code": "B7",
+   "fact": "B7销售本数上位タイトル表还列『バイオハザード RE:4』23/3、26/9销量354万本、累计1,715万本；『バイオハザード RE:2』19/1、206、2,038；『バイオハザード レクイエム』26/2、159、851；『バイオハザード RE:3』20/4、156、1,493；『バイオハザード 7 レジデント イービル』17/1、147、1,887；『バイオハザード ヴィレッジ』21/5、133、1,627；『モンスターハンター：ワールド』18/1、117、3,083。",
+   "quote": "  販売本数上位タイトル                              （万本）\n\n              タイトル            発売年月    26/9    累計\n\n  バイオハザード RE:4                    23/3       354     1,715\n\n  プラグマタ                          26/4       273     273\n\n  バイオハザード RE:2                      19/1       206     2,038\n\n  デビル メイ クライ 5                     19/3       183     1,478\n\n  鬼武者 Way of the Sword              26/9       178      178\n\n  バイオハザード レクイエム                 26/2       159     851\n\n  バイオハザード RE:3                    20/4       156     1,493\n\n  バイオハザード 7 レジデント イービル          17/1        147     1,887\n                                                     『鬼武者Way of the Sword』を9月4日に発売\n  バイオハザード ヴィレッジ                 21/5       133     1,627\n\n   モンスターハンター：ワールド                18/1        117     3,083"
+  },
+  {
+   "code": "B15",
+   "fact": "B15列明『バイオハザードレクイエム』２０２6年2月発売、系列累计2億1,800万本；『モンスターハンターワイルズ』２０２5年2月発売、系列累计1億3,200万本；『ストリートファイター6』２０２3年6月発売、系列累计6,000万本。",
+   "quote": "      最新作                      最新作                       最新作\n\n    『バイオハザードレクイエム』        『モンスターハンターワイルズ』        『ストリートファイター6』\n\n     ２０２6年2月発売                 ２０２5年2月発売                 ２０２3年6月発売\n\n    シリーズ累計販売本数            シリーズ累計販売本数             シリーズ累計販売本数\n\n     2億1,800万本         1億3,200万本         6,000万本"
+  },
+  {
+   "code": "B9",
+   "fact": "B9アミューズメント机器上期実績列累计销售41.0千台；『バイオハザード RE:3』17.0千台5月稼働，『ストリートファイター6』9.8千台8月稼働，『モンスターハンターライズ：サンブレイク』14.1千台10月稼働。",
+   "quote": "             上期実績\n\n                              • 累計販売台数41.0千台を販売\n              うち、『バイオハザード RE:3』は17.0千台(5月稼働)、\n\n               『ストリートファイター6』は９.8千台（８月稼働）、\n\n              『モンスターハンターライズ：サンブレイク』は14.1千台を販売（10月稼働）"
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答明确PRAGMATA与Onimusha:WayoftheSword相对初期预期均为超计划推进。",
+   "quote": "Q  How do you evaluate sales of PRAGMATAand Onimusha:WayoftheSwordcompared with\n   your initial expectations?\nA  PRAGMATA sold 2.7 million units cumulatively during the first half of the fiscal year, while\n   Onimusha:WayoftheSword, the first new title in the series in 20 years, sold 1.7 million\n    units. Both titles are progressing ahead of plan."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称2026年10月公开的Hollywood live-action film Street Fighter对StreetFighter6目录销量有一定正面影响。",
+   "quote": "Q  What impact has the Hollywood live-action film Street Fighter, released in October 2026,\n   had on title sales?\nA  The film has had a certain level of positive impact on catalog sales of StreetFighter6. Further,\n   because media content can be utilized over the long term, we will link  it with pricing\n   measures and other initiatives for our games to drive further sales growth."
+  },
+  {
+   "code": "C",
+   "fact": "业绩会问答称公司计划第三季度也计入smart pachislo machine MonsterHunterRise:Sunbreak的销量。",
+   "quote": "Q  In the Amusement Equipments business, do you expect to record unit sales of the smart\n    pachislo machine MonsterHunterRise:Sunbreak, which began operations in October, in the\n\n                                    2\n    third quarter as well?\nA  We plan to record unit sales of MonsterHunterRise:Sunbreakin the third quarter as well."
+  }
+ ],
+ "junk": []
+}

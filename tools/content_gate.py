@@ -58,6 +58,7 @@ GAME_ANCHOR = re.compile(
     r"DRAGON BALL|ONE PIECE|Sonic|Cyberpunk|Witcher|Lineage|Solo Leveling|"
     r"FGO|Azure Lane|内容更新|パチスロ|スマスロ|MMO|资料片|发售|销量|"
     r"份|套|台|扩张包|家用机|应用|OBT|销售占比|扩张|工作室|开发资源|"
+    r"筐体|アミューズメント|遊技機|データカードダス|"
     # Official product/project names used by the pinned source tables and Q&A;
     # they are game-specific facts even when no Chinese game word appears.
     r"Shin Megami Tensei|Unicorn Overlord|Persona|AION|Odin|ArcheAge|"
@@ -101,6 +102,8 @@ def game_focus_issues(text, typ=""):
         r"演唱会|粉丝|热搜|社媒观看|social media views|城市改造|品牌曝光|台北巨蛋|"
         r"内容观看|视频观看|视频理解|创作者|主播|广告主|电商|物流|配送|"
         r"GMV|Shopee|Monee|算力|机柜|回购|增持|行政处罚|保留意见|诉讼|"
+        r"映像音楽|影像配信|ライセンス|ガシャポン|カプセルトイ|店舗|"
+    r"映像音楽|影像配信|ライセンス|ガシャポン|カプセルトイ|店舗|"
         r"预计负债|汇率|折算|每股收益|经营现金流|现金流净额|每股收益|"
         r"归母净利|扣非净利|营业收入|营业利润|毛利率|营业成本|销售费用|"
         r"管理费用|财务费用|研发费用|广告收入|AI投入|AI能力|日均时长|"
@@ -113,6 +116,11 @@ def game_focus_issues(text, typ=""):
         r"日本系列赛|Yokohama Stadium|总入场|入场约|Stadium", t, re.I)
     if hard:
         e.append(f"non-game / financial / vanity topic: {hard.group()}")
+    # 授权业务/影像配信整体叙述不是游戏产品事实；「授权策略游戏」等具名
+    # 产品的上线与管线仍算游戏事实，由产品+日期/事件锚点判定。
+    if re.search(r"(商品|服务|映像|影像|剧场|アニメ).{0,20}(授权|ライセンス|配信|全球展开)", t) or \
+       re.search(r"ガシャポン|カプセルトイ", t):
+        e.append("non-game / financial / vanity topic: 授权/零售业务")
     if NON_GAME.search(t):
         e.append(f"non-game / empty-talk wording: {NON_GAME.search(t).group()}")
     # A pure financial/accounting readout is rejected; a game-product item

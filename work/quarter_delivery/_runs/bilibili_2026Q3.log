@@ -1,0 +1,24 @@
+UNIT bilibili 2026Q3 files 3 blocks 38 chars 89799 batches 3
+READ bilibili 2026Q3 (0, 1, 1)
+READ bilibili 2026Q3 (2, 7, 7)
+READ bilibili 2026Q3 (1, 5, 5)
+FACTS bilibili 2026Q3 (0, 47, 47)
+FACTS bilibili 2026Q3 (1, 23, 20)
+FACTS bilibili 2026Q3 (2, 51, 51)
+ASSEMBLE bilibili 2026Q3 candidates 13 items 5
+AUDIT bilibili 2026Q3 (0, 1, 0)
+AUDIT bilibili 2026Q3 (1, 0, 2)
+AUDIT bilibili 2026Q3 (2, 4, 1)
+VERIFY bilibili 2026Q3 pass False errors 10 stats {'blocks': 38, 'batches': 3, 'source_chars': 90441, 'input_tokens': 69491, 'output_tokens': 173503, 'calls': 10, 'candidates': 13, 'facts': 65, 'facts_merged': 65, 'items': 5, 'audit_missing_locatable': 3}
+  ERR 数字口径冲突: ['rev', 'current'] 原文给出 [8317.0, 8320.0, 8321.0] (['A1', 'B20', 'B24'])
+  ERR 数字口径冲突: ['ga_exp', 'current'] 原文给出 [510.0, 510.9] (['A2', 'B24'])
+  ERR 数字口径冲突: ['op_profit', 'current'] 原文给出 [468.7, 469.0] (['A2', 'B24'])
+  ERR 数字口径冲突: ['adj_op_profit', 'current'] 原文给出 [807.0, 807.4] (['A2', 'B22', 'B24'])
+  ERR 数字口径冲突: ['tax', 'current'] 原文给出 [21.5, 22.0] (['A2', 'B24'])
+  ERR 数字口径冲突: ['tax', 'prior'] 原文给出 [-14.0, 14.8] (['A2', 'B24'])
+  ERR 数字口径冲突: ['net_profit', 'current'] 原文给出 [504.0, 504.1] (['A2', 'B24'])
+  ERR 数字口径冲突: ['adj_net_profit', 'current'] 原文给出 [828.0, 828.2] (['A3', 'B5', 'B24'])
+  ERR 数字口径冲突: ['rev_ip', 'current'] 原文给出 [670.0, 670.1] (['A2', 'B24'])
+  ERR 数字口径冲突: ['dau', 'current'] 原文给出 [123.5, 124.0] (['A1', 'B4', 'C.1'])
+
+=== STDERR ===
