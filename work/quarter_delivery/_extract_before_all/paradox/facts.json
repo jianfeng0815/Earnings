@@ -1,0 +1,309 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "营业收入",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Revenues  1  456  395"
+  },
+  {
+   "id": "cogs",
+   "label": "销售成本",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Cost of goods sold  2  -269  -203"
+  },
+  {
+   "id": "gross_profit",
+   "label": "毛利",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Gross profit  187  192"
+  },
+  {
+   "id": "selling_exp",
+   "label": "销售费用",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Selling expenses  2  -59  -50"
+  },
+  {
+   "id": "admin_exp",
+   "label": "管理费用",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Administrative expenses  2  -29  -29"
+  },
+  {
+   "id": "other_income",
+   "label": "其他营业收入",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Other income  4  43  2"
+  },
+  {
+   "id": "other_expense",
+   "label": "其他营业费用",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Other expenses  -0  -3"
+  },
+  {
+   "id": "divest_gain",
+   "label": "出售子公司Playrion收益",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A19: The disposal resulted in a gain of MSEK 40, which is recognised in other operating income."
+  },
+  {
+   "id": "op_profit",
+   "label": "营业利润",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Operating profit  142  112"
+  },
+  {
+   "id": "op_margin",
+   "label": "营业利润率",
+   "unit": "%",
+   "section": "损益",
+   "calc": null,
+   "source": "A4: Operating margin  31%  28%"
+  },
+  {
+   "id": "fin_income",
+   "label": "财务收入",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Financial income  4  5"
+  },
+  {
+   "id": "pbt",
+   "label": "财务项目后利润（税前利润）",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Profit after financial items  146  116"
+  },
+  {
+   "id": "tax",
+   "label": "所得税",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Tax  -19  -23"
+  },
+  {
+   "id": "net_profit",
+   "label": "本期净利润",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A12: Profit for the period  127  93"
+  },
+  {
+   "id": "da",
+   "label": "折旧、摊销及减值合计",
+   "unit": "百万SEK",
+   "section": "损益",
+   "calc": null,
+   "source": "A15: Adjustment of depreciation, amortisation and write-downs  112  90"
+  },
+  {
+   "id": "rev_pc",
+   "label": "PC收入",
+   "unit": "百万SEK",
+   "section": "产品",
+   "calc": null,
+   "source": "A18: PC  383  349"
+  },
+  {
+   "id": "rev_console",
+   "label": "主机收入",
+   "unit": "百万SEK",
+   "section": "产品",
+   "calc": null,
+   "source": "A18: Console  57  32"
+  },
+  {
+   "id": "rev_mobile",
+   "label": "移动端收入",
+   "unit": "百万SEK",
+   "section": "产品",
+   "calc": null,
+   "source": "A18: Mobile  10  11"
+  },
+  {
+   "id": "rev_other_cat",
+   "label": "其他品类收入",
+   "unit": "百万SEK",
+   "section": "产品",
+   "calc": null,
+   "source": "A18: Other  6  3"
+  },
+  {
+   "id": "rev_steam",
+   "label": "Steam平台收入",
+   "unit": "百万SEK",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A18: MSEK 375 (MSEK 341)"
+  },
+  {
+   "id": "coming_releases",
+   "label": "待发布作品数",
+   "unit": "款",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A4: Coming releases  7  8"
+  },
+  {
+   "id": "avg_employees",
+   "label": "平均员工人数",
+   "unit": "人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A4: Average number of employees  707  654"
+  },
+  {
+   "id": "cap_dev",
+   "label": "资本化开发支出（期末余额）",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Capitalised development  1,153  1,738"
+  },
+  {
+   "id": "licenses",
+   "label": "许可、商标及类似权利",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Licenses, brands and similar rights  85  115"
+  },
+  {
+   "id": "ar",
+   "label": "应收账款",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Accounts receivable  218  185"
+  },
+  {
+   "id": "prepaid",
+   "label": "预付费用及应计收入",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Prepaid expenses and accrued revenue  206  80"
+  },
+  {
+   "id": "cash",
+   "label": "现金及现金等价物",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Cash and cash equivalents  814  1,020"
+  },
+  {
+   "id": "total_assets",
+   "label": "总资产",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: TOTAL ASSETS  2,825  3,468"
+  },
+  {
+   "id": "total_equity",
+   "label": "股东权益合计",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Total equity  2,165  2,703"
+  },
+  {
+   "id": "accrued_exp",
+   "label": "应计费用及预收收入",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A13: Accrued expenses and prepaid revenues  271  304"
+  },
+  {
+   "id": "equity_ratio",
+   "label": "权益资产比率",
+   "unit": "%",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A4: Equity/assets ratio  77%  78%"
+  },
+  {
+   "id": "cfo",
+   "label": "经营活动现金流",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A15: Cash flow from current operations  197  195"
+  },
+  {
+   "id": "capex_dev",
+   "label": "资本化开发投资",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A15: Investments in capitalised development  -166  -182"
+  },
+  {
+   "id": "cfi",
+   "label": "投资活动现金流",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A15: Cash flow from investing activities  -160  -182"
+  },
+  {
+   "id": "cff",
+   "label": "筹资活动现金流",
+   "unit": "百万SEK",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A15: Cash flow from financing activities  -184  -10"
+  },
+  {
+   "id": "avg_shares",
+   "label": "稀释前平均股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A4: Average number of shares before dilution, millions  105  106"
+  },
+  {
+   "id": "buyback_shares",
+   "label": "本季回购股数",
+   "unit": "百万股",
+   "section": "股本",
+   "calc": null,
+   "source": "A9: total of 1,221,425 shares were repurchased for an"
+  },
+  {
+   "id": "buyback_amt",
+   "label": "回购金额",
+   "unit": "百万SEK",
+   "section": "股本",
+   "calc": null,
+   "source": "A15: Repurchase of own shares  -178  -"
+  }
+ ],
+ "facts": []
+}

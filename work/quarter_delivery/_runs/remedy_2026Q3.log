@@ -1,0 +1,26 @@
+UNIT remedy 2026Q3 files 2 blocks 53 chars 134930 batches 5
+READ remedy 2026Q3 (1, 6, 6)
+READ remedy 2026Q3 (2, 16, 15)
+READ remedy 2026Q3 (4, 0, 0)
+READ remedy 2026Q3 (3, 3, 3)
+READ remedy 2026Q3 (0, 18, 18)
+FACTS remedy 2026Q3 (2, 8, 8)
+FACTS remedy 2026Q3 (1, 30, 30)
+FACTS remedy 2026Q3 (4, 0, 0)
+FACTS remedy 2026Q3 (0, 71, 70)
+FACTS remedy 2026Q3 (3, 18, 18)
+ASSEMBLE remedy 2026Q3 candidates 42 items 5
+AUDIT remedy 2026Q3 (1, 0, 3)
+AUDIT remedy 2026Q3 (0, 4, 4)
+AUDIT remedy 2026Q3 (4, 0, 0)
+AUDIT remedy 2026Q3 (3, 0, 2)
+AUDIT remedy 2026Q3 (2, 2, 8)
+VERIFY remedy 2026Q3 pass False errors 6 stats {'blocks': 53, 'batches': 5, 'source_chars': 135707, 'input_tokens': 81901, 'output_tokens': 330225, 'calls': 16, 'candidates': 42, 'facts': 75, 'facts_merged': 75, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 7}
+  ERR 数字口径冲突: ['rev_dev_fees', 'current'] 原文给出 [4.3, 4.339, 43.0] (['A8', 'A20', 'B21', 'B22'])
+  ERR 数字口径冲突: ['rev_game_sales_royalties', 'current'] 原文给出 [35.295, 35.3, 353.0] (['A8', 'A20', 'B21', 'B22'])
+  ERR 数字口径冲突: ['ebitda', 'current'] 原文给出 [6.8, 68.0] (['A3', 'B5', 'B23'])
+  ERR 数字口径冲突: ['ebit', 'current'] 原文给出 [0.6, 6.0] (['A3', 'B5', 'B23'])
+  ERR 数字口径冲突: ['capdev_payments', 'current'] 原文给出 [4.8, 48.0] (['A9', 'B24'])
+  ERR 数字口径冲突: ['cash', 'current'] 原文给出 [9.285, 9.3, 93.0] (['A10', 'A16', 'B26'])
+
+=== STDERR ===

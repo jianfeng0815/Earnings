@@ -1,0 +1,30 @@
+{
+ "slug": "netmarble",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 293,
+  "batches": 26,
+  "source_chars": 854565,
+  "input_tokens": 802282,
+  "output_tokens": 905690,
+  "calls": 79,
+  "candidates": 85,
+  "facts": 71,
+  "facts_merged": 71,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 35,
+  "audit_missing_rejected_by_content_rules": 9,
+  "read_batches_without_candidates": 67
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Netmarble_DART_분기보고서_2026.09.txt",
+  "2026Q3_earnings_Netmarble_DART_연결영업잠정실적_공정공시.txt",
+  "2026Q3_earnings_Netmarble_Earnings_Release_ENG.txt",
+  "2026Q3_presentation_Netmarble_3Q26_실적발표_KOR.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

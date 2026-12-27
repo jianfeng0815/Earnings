@@ -1,0 +1,434 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "売上高（营业收入）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 売上高  81,152  120,887"
+  },
+  {
+   "id": "cogs",
+   "label": "売上原価（营业成本）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 売上原価  28,283  43,663"
+  },
+  {
+   "id": "gross_profit",
+   "label": "売上総利益（毛利）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 売上総利益  52,868  77,223"
+  },
+  {
+   "id": "sga",
+   "label": "販売費及び一般管理費（销售及管理费用）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 販売費及び一般管理費  13,535  16,454"
+  },
+  {
+   "id": "op",
+   "label": "営業利益（营业利润）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 営業利益  39,333  60,769"
+  },
+  {
+   "id": "ordinary_income",
+   "label": "経常利益（经常利润）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 経常利益  36,543  61,212"
+  },
+  {
+   "id": "ni_parent",
+   "label": "親会社株主に帰属する中間純利益（归母净利润）",
+   "unit": "百万日元",
+   "section": "损益",
+   "calc": null,
+   "source": "A9: 親会社株主に帰属する中間純利益  27,514  43,083"
+  },
+  {
+   "id": "seg_dc_rev",
+   "label": "数字内容事业 营业收入",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: 売上高は851億41百万円（前年同期比70.8％増）"
+  },
+  {
+   "id": "seg_dc_op",
+   "label": "数字内容事业 营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A4: 営業利益は523億8百万円（前年同期比66.7％増）"
+  },
+  {
+   "id": "seg_amfac_rev",
+   "label": "娱乐设施事业 营业收入",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 売上高は157億9百万円（前年同期比26.2％増）"
+  },
+  {
+   "id": "seg_amfac_op",
+   "label": "娱乐设施事业 营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 営業利益は26億81百万円（前年同期比32.8％増）"
+  },
+  {
+   "id": "seg_ammach_rev",
+   "label": "娱乐机器事业 营业收入",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 売上高は165億49百万円（前年同期比8.9％増）"
+  },
+  {
+   "id": "seg_ammach_op",
+   "label": "娱乐机器事业 营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 営業利益は92億75百万円（前年同期比2.2％増）"
+  },
+  {
+   "id": "seg_other_rev",
+   "label": "其他事业 营业收入",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 売上高は34億86百万円（前年同期比4.7％減）"
+  },
+  {
+   "id": "seg_other_op",
+   "label": "其他事业 营业利润",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A5: 営業利益は19億75百万円（前年同期比5.1％減）"
+  },
+  {
+   "id": "seg_adj",
+   "label": "分部损益调整额（全社费用）",
+   "unit": "百万日元",
+   "section": "分部",
+   "calc": null,
+   "source": "A13: セグメント損益の調整額△5,471百万円"
+  },
+  {
+   "id": "dc_package_rev",
+   "label": "数字内容-主机 实体包装销售收入",
+   "unit": "百万日元",
+   "section": "产品",
+   "calc": null,
+   "source": "B5: パッケージ  43  -82%  120  179%  38  -68%  52  37%  123  137%  123"
+  },
+  {
+   "id": "dc_digital_rev",
+   "label": "数字内容-主机 数字销售收入（含数字授权）",
+   "unit": "百万日元",
+   "section": "产品",
+   "calc": null,
+   "source": "B5: デジタル販売（デジタルライセンス含む）  306  -11%  476  56%  338  -29%  435  29%  715  64%  1,367"
+  },
+  {
+   "id": "dc_consumer_rev",
+   "label": "数字内容-主机（コンシューマ）合计收入",
+   "unit": "百万日元",
+   "section": "产品",
+   "calc": null,
+   "source": "B5: コンシューマ計  349  -40%  597  71%  377  -37%  487  29%  838  72%  1,490"
+  },
+  {
+   "id": "dc_rev_deferral",
+   "label": "数字内容-收入递延额",
+   "unit": "百万日元",
+   "section": "产品",
+   "calc": null,
+   "source": "B5: 内 収益繰延額 ※２  -54  -  44  -  1  -98%  141  14000%  75  -47%"
+  },
+  {
+   "id": "dc_mobile_rev",
+   "label": "数字内容-移动内容收入",
+   "unit": "百万日元",
+   "section": "产品",
+   "calc": null,
+   "source": "B5: ■ モバイルコンテンツ  11  -42%  15  36%  20  33%  10  -50%  12  20%  32"
+  },
+  {
+   "id": "units_total",
+   "label": "数字内容 游戏销售总量",
+   "unit": "万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A4: 販売本数は3,686万本と前年同期2,385万本を上回り"
+  },
+  {
+   "id": "units_new",
+   "label": "新作销售量",
+   "unit": "万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B6: 新作本数  525  24.6%  -20.5%  500  22.1%  -4.8%  107  5.4%  -78.5%  99  4.2%  -7.2%  468  12.7% 372.7%"
+  },
+  {
+   "id": "units_repeat",
+   "label": "旧作（リピート）销售量",
+   "unit": "万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A4: リピートタイトルの販売本数は3,218万本と前年同期2,285万本"
+  },
+  {
+   "id": "units_digital",
+   "label": "数字版销售量",
+   "unit": "万本",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B6: デジタル販売本数  1,950  91.5%  40.3%  2,000  88.5%  2.6%  1,876  93.7%  -6.2%  2,241  94.0%  19.4%  3,405  92.4%  51.9%"
+  },
+  {
+   "id": "store_count",
+   "label": "娱乐设施 总店铺数",
+   "unit": "店",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B8: 総店舗数は63店舗に増加"
+  },
+  {
+   "id": "sss_yoy",
+   "label": "既有店销售额同比",
+   "unit": "%",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B8: 既存店売上は前年同期比120％に推移"
+  },
+  {
+   "id": "pachislot_units",
+   "label": "柏青嫂（パチスロ）机台销售台数",
+   "unit": "千台",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B9: 累計販売台数41.0千台を販売"
+  },
+  {
+   "id": "dev_invest",
+   "label": "开发投资额",
+   "unit": "百万日元",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B14: 開発投資額  (億円）"
+  },
+  {
+   "id": "employees",
+   "label": "员工人数（合并）",
+   "unit": "人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "B14: 従業員数  (人）"
+  },
+  {
+   "id": "cash",
+   "label": "现金及存款",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A7: 現金及び預金  148,002  151,634"
+  },
+  {
+   "id": "game_wip",
+   "label": "游戏软件在制品",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A7: ゲームソフト仕掛品  54,628  60,740"
+  },
+  {
+   "id": "deferred_rev",
+   "label": "递延收益",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A7: 繰延収益  9,065  1,123"
+  },
+  {
+   "id": "total_assets",
+   "label": "资产合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A7: 資産合計  339,307  365,399"
+  },
+  {
+   "id": "total_liabilities",
+   "label": "负债合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A7: 負債合計  71,591  65,942"
+  },
+  {
+   "id": "net_assets",
+   "label": "净资产合计",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A8: 純資産合計  267,716  299,456"
+  },
+  {
+   "id": "cfo",
+   "label": "经营活动现金流",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 営業活動によるキャッシュ・フロー  4,525  36,769"
+  },
+  {
+   "id": "cfi",
+   "label": "投资活动现金流",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 投資活動によるキャッシュ・フロー  △35,061  8,484"
+  },
+  {
+   "id": "cff",
+   "label": "筹资活动现金流",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 財務活動によるキャッシュ・フロー  △16,700  △11,450"
+  },
+  {
+   "id": "cash_eq_end",
+   "label": "期末现金及现金等价物",
+   "unit": "百万日元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A11: 現金及び現金同等物の中間期末残高  103,726  135,723"
+  }
+ ],
+ "facts": [
+  {
+   "m": "cash",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,516",
+   "factor": 100,
+   "value": 151600.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    現金・預金                                     1,021    -5%      1,251   23%     1,667   33%     1,480   -11%      1,516    2%        36",
+   "restated_in": null
+  },
+  {
+   "m": "game_wip",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "607",
+   "factor": 100,
+   "value": 60700.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    ゲームソフト仕掛品                         385   23%      390    1%      492   26%      546    11%      607    11%        61",
+   "restated_in": null
+  },
+  {
+   "m": "deferred_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,123",
+   "factor": 1,
+   "value": 1123.0,
+   "file": "2026Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7,
+   "quote": "    繰延収益                                                        9,065                       1,123",
+   "restated_in": null
+  },
+  {
+   "m": "total_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "3,653",
+   "factor": 100,
+   "value": 365300.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    資産合計                                    2,173   16%     2,434   12%     3,129   29%     3,393    8%     3,653    8%       260",
+   "restated_in": null
+  },
+  {
+   "m": "total_liabilities",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "659",
+   "factor": 100,
+   "value": 65900.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    負債合計                                562   38%      483   -14%      866   79%      715   -17%      659    -8%        -56",
+   "restated_in": null
+  },
+  {
+   "m": "net_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "2,994",
+   "factor": 100,
+   "value": 299400.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    純資産合計                                     1,611   10%     1,950   21%     2,263   16%     2,677   18%     2,994   12%       317",
+   "restated_in": null
+  },
+  {
+   "m": "cash_eq_end",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,357",
+   "factor": 100,
+   "value": 135700.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319",
+   "restated_in": null
+  },
+  {
+   "m": "store_count",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "63",
+   "factor": 1,
+   "value": 63.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8,
+   "quote": "  総店舗数             45    7%     49    9%     53    8%      61    15%      63    3%      70",
+   "restated_in": null
+  },
+  {
+   "m": "employees",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "4,156",
+   "factor": 1,
+   "value": 4156.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14,
+   "quote": "      連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230",
+   "restated_in": null
+  }
+ ]
+}

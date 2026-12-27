@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "101,502,978,574",
+   "factor": 1e-06,
+   "src": "B41",
+   "row": "영업수익",
+   "col": "제 18 기 3분기 3개월",
+   "quote": "영업수익                                         101,502,978,574   622,612,082,387   85,972,946,233   204,582,802,435",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 41
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "85,972,946,233",
+   "factor": 1e-06,
+   "src": "B41",
+   "row": "영업수익",
+   "col": "제 17 기 3분기 3개월",
+   "quote": "영업수익                                         101,502,978,574   622,612,082,387   85,972,946,233   204,582,802,435",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 41
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "238,585,790,353",
+   "factor": 1e-06,
+   "src": "B38",
+   "row": "현금및현금성자산",
+   "col": "2026년 9월말",
+   "quote": "현금및현금성자산                           238,585,790,353        133,874,628,885        142,826,606,745",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 38
+  },
+  {
+   "m": "st_fin",
+   "period": "current",
+   "raw": "333,908,193,622",
+   "factor": 1e-06,
+   "src": "B38",
+   "row": "단기금융상품",
+   "col": "2026년 9월말",
+   "quote": "단기금융상품                              333,908,193,622        218,564,073,218        221,016,200,000",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 38
+  },
+  {
+   "m": "fvoci",
+   "period": "current",
+   "raw": "13,591,254,787",
+   "factor": 1e-06,
+   "src": "B38",
+   "row": "기타포괄손익-공정가치측정금융자산",
+   "col": "2026년 9월말",
+   "quote": "기타포괄손익-공정가치측정금융자산           13,591,254,787          15,697,835,683           1,943,913,760",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 38
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "64,487,217,103",
+   "factor": 1e-06,
+   "src": "B38",
+   "row": "매출채권및기타채권",
+   "col": "2026년 9월말",
+   "quote": "매출채권및기타채권                          64,487,217,103          58,376,515,505          71,584,405,376",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 38
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "15,000,000,000",
+   "factor": 1e-06,
+   "src": "B41",
+   "row": "단기차입부채",
+   "col": "제 18 기 3분기말",
+   "quote": "　　단기차입부채                                   15,000,000,000                  0",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 41
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "71,200,000,000",
+   "factor": 1e-06,
+   "src": "B41",
+   "row": "장기차입부채",
+   "col": "제 18 기 3분기말",
+   "quote": "　　장기차입부채                                   71,200,000,000       56,200,000,000",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 41
+  },
+  {
+   "m": "lease_liab",
+   "period": "current",
+   "raw": "6,426,496",
+   "factor": 0.001,
+   "src": "B28",
+   "row": "리스부채",
+   "col": "장부금액",
+   "quote": "리스부채                    6,426,496        6,882,362      573,519    1,796,880     4,511,963",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 28
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "965,493,402,596",
+   "factor": 1e-06,
+   "src": "B38",
+   "row": "자본총계",
+   "col": "2026년 9월말",
+   "quote": "자본총계                                  965,493,402,596        799,102,814,399        805,974,577,846",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 38
+  }
+ ]
+}

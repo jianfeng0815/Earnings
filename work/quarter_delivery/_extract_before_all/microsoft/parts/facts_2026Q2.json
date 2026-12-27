@@ -1,0 +1,101 @@
+[
+ {
+  "m": "grp_rev",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "90,007",
+  "factor": 1,
+  "value": 90007.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 2,
+  "quote": "Total revenue | 90,007 | 76,441 | 331,839 | 281,724"
+ },
+ {
+  "m": "grp_oi",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "40,603",
+  "factor": 1,
+  "value": 40603.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 2,
+  "quote": "Operating income | 40,603 | 34,323 | 155,237 | 128,528"
+ },
+ {
+  "m": "grp_ni",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "35,766",
+  "factor": 1,
+  "value": 35766.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 2,
+  "quote": "Net income | $35,766 | $27,233 | $133,749 | $101,832"
+ },
+ {
+  "m": "mpc_rev",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "12,854",
+  "factor": 1,
+  "value": 12854.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 1,
+  "quote": "More Personal Computing | $12,854 | $13,451 | (4)% | $67 | (5)%"
+ },
+ {
+  "m": "mpc_oi",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "2,748",
+  "factor": 1,
+  "value": 2748.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 3,
+  "quote": "Operating income | $2,748 | $3,190 | $14,386 | $14,166"
+ },
+ {
+  "m": "gaming_rev",
+  "q": "2026Q2",
+  "kind": "YTD12",
+  "raw": "21,790",
+  "factor": 1,
+  "value": 21790.0,
+  "file": "2026Q2_earnings_Microsoft_10K.txt",
+  "page": 28,
+  "quote": "XBOX | 21,790 | 23,455 | 21,503"
+ },
+ {
+  "m": "xcs_g",
+  "q": "2026Q2",
+  "kind": "Q",
+  "raw": "(10)",
+  "factor": 1,
+  "value": -10.0,
+  "file": "2026Q2_earnings_Microsoft_Earnings_Release.txt",
+  "page": 1,
+  "quote": "XBOX content and services revenue | (10)% | 0% | (10)%"
+ },
+ {
+  "m": "xhw_g",
+  "q": "2026Q2",
+  "kind": "YTD12",
+  "raw": "29%",
+  "factor": -1,
+  "value": -29.0,
+  "file": "2026Q2_earnings_Microsoft_10K.txt",
+  "page": 17,
+  "quote": "XBOX hardware revenue decreased 29%"
+ },
+ {
+  "m": "shares_out",
+  "q": "2026Q2",
+  "kind": "PIT",
+  "raw": "7,425,545,491",
+  "factor": 1e-06,
+  "value": 7425.545491,
+  "file": "2026Q2_earnings_Microsoft_10K.txt",
+  "page": 13,
+  "quote": "7,425,545,491"
+ }
+]

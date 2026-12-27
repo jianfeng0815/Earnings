@@ -1,0 +1,29 @@
+UNIT konami 2026Q3 files 4 blocks 75 chars 173280 batches 6
+READ konami 2026Q3 (1, 0, 0)
+READ konami 2026Q3 (2, 37, 37)
+READ konami 2026Q3 (0, 30, 30)
+READ konami 2026Q3 (3, 29, 26)
+READ konami 2026Q3 (4, 18, 18)
+READ konami 2026Q3 (5, 15, 13)
+FACTS konami 2026Q3 (0, 6, 5)
+FACTS konami 2026Q3 (3, 0, 0)
+FACTS konami 2026Q3 (1, 4, 4)
+FACTS konami 2026Q3 (2, 7, 5)
+FACTS konami 2026Q3 (5, 3, 3)
+FACTS konami 2026Q3 (4, 3, 3)
+ASSEMBLE konami 2026Q3 candidates 124 items 7
+AUDIT konami 2026Q3 (1, 0, 0)
+AUDIT konami 2026Q3 (0, 3, 20)
+AUDIT konami 2026Q3 (2, 3, 19)
+AUDIT konami 2026Q3 (3, 3, 14)
+AUDIT konami 2026Q3 (4, 0, 18)
+AUDIT konami 2026Q3 (5, 1, 14)
+VERIFY konami 2026Q3 pass False errors 6 stats {'blocks': 75, 'batches': 6, 'source_chars': 174369, 'input_tokens': 175102, 'output_tokens': 438084, 'calls': 19, 'candidates': 124, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 1, 'audit_missing_locatable': 83, 'audit_missing_rejected_by_content_rules': 14, 'read_batches_without_candidates': 8}
+  ERR 数字口径冲突: ['total_assets', 'current'] 原文给出 [813100.0, 813107.0] (['A1', 'A12', 'B10', 'C18', 'D18'])
+  ERR 数字口径冲突: ['total_equity', 'current'] 原文给出 [623100.0, 623136.0] (['A1', 'A12', 'B10', 'C18', 'D18'])
+  ERR 数字口径冲突: ['equity_ratio', 'current'] 原文给出 [-76.6, 76.6] (['A1', 'B1', 'B7', 'C18', 'D18'])
+  ERR 要点#7: non-game / financial / vanity topic: 机柜
+  ERR 要点#7: non-game / empty-talk wording: 机柜
+  ERR 复核发现未进表的重点: 第2四半期のポイント称，实施足球盛典纪念活动及大型更新的「eFootball 」好调推移。 (D11)
+
+=== STDERR ===

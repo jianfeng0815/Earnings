@@ -1,0 +1,52 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：CONTROL Resonant于2026年9月24日全球上线，数字版覆盖所有平台，是Remedy首个此规模、基于自有CONTROL IP的自发行游戏。",
+      "ok": true,
+      "reason": "A2和A4均为连续整句，逐字支持日期、worldwide、digital version across all platforms及first self-published game of this scale/built on our own CONTROL IP。"
+    },
+    {
+      "text": "产品数据：CONTROL Resonant于2026年10月15日实体版发行；上线三周后全球销量超100万份，成Remedy史上最快销售游戏。",
+      "ok": true,
+      "reason": "A4引文是连续完整句，覆盖10月15日实体发行日、three weeks after launch、one million copies sold worldwide及fastest-selling game in Remedy’s history。"
+    },
+    {
+      "text": "产品数据：CONTROL Resonant近半销售来自美国，平台约PC 55%、主机约45%；近50%玩家为CONTROL新玩家，未转化愿望单240万。",
+      "ok": false,
+      "reason": "前半段依据[B12]不在本批原文块，且“PC ~55% CONSOLES ~45%”非连续整句；A5引文只覆盖新玩家和愿望单，不能逐字覆盖整条。"
+    },
+    {
+      "text": "新品管线：Max Payne 1&2 remake由Rockstar Games发行，处于Full production。",
+      "ok": true,
+      "reason": "A6表格行连续给出产品、Publisher Rockstar Games和Stage-gate status Full production，未加入额外因果或日期。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "A4",
+      "fact": "CONTROL Resonant 的预购与上线后前 7 天游戏销售计入 2026Q3，并推动季度收入增长。",
+      "quote": "Revenue for this quarter was EUR 39.6 (12.2) million, and more than tripled from the\ncomparison period. The increase was driven by the game sales of CONTROL\nResonant, including preorders and first 7 days of game sales which fell within the\nquarter."
+    },
+    {
+      "code": "A5",
+      "fact": "CONTROL Resonant 于 2025 年 12 月公布。",
+      "quote": "Interest in the CONTROL franchise has been strong and consistent\nsince CONTROL Resonant was announced in December 2025."
+    },
+    {
+      "code": "A5",
+      "fact": "FBC: Firebreak 仍可用，销售主要来自订阅服务协议；处于上市第二年。",
+      "quote": "FBC: Firebreak remains available, sales mainly originating from subscription service\nagreements. In its second year on the market, the total revenue level is lower than\nearlier in the game’s life cycle."
+    },
+    {
+      "code": "A6",
+      "fact": "CONTROL Resonant 由 Remedy Entertainment 作为 Publisher，处于 Post-launch development。",
+      "quote": " Game                      Publisher                   Stage-gate status\n\n CONTROL Resonant          Remedy Entertainment           Post-launch development"
+    }
+  ],
+  "junk": [
+    {
+      "text": "产品数据：CONTROL Resonant近半销售来自美国，平台约PC 55%、主机约45%；近50%玩家为CONTROL新玩家，未转化愿望单240万。",
+      "reason": "整条不满足本批引文核验：[B12]不在原文块，平台占比引文不是连续整句；A5引文只覆盖后半段，不能作为已核验要点进表。"
+    }
+  ]
+}

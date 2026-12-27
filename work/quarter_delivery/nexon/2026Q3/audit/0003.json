@@ -1,0 +1,77 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：Arad: Idle RPG为改善体验与品质移至1H 2027；MapleStory Worlds 2.0将在韩国开放测试",
+   "ok": true,
+   "reason": "C3引文连续且覆盖整句；C5连续bullet给出MapleStory Worlds 2.0在韩国planned open beta，产品、范围、计划状态与1H 2027原因均一致。"
+  },
+  {
+   "text": "战略指引：Q4 MapleStory系列收入预计同比约增70%；Dungeon&Fighter系列预计同比下降，优先稳定参与而非变现",
+   "ok": false,
+   "reason": "C6引文连续完整且数字/状态可对应，但要点核心为Q4收入同比展望，属纯财务复述，按规则一律false。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C3",
+   "fact": "ARC Raiders 的 Frozen Trail 更新于 October 8 上线，召回既有玩家并带动额外单位销量。",
+   "quote": "•     ARC Raiders: Frozen Trail update launched on October 8, re-engaging existing players and driving additional unit\n      sales"
+  },
+  {
+   "code": "C3",
+   "fact": "MABINOGI MOBILE 日本版已于 October 上线；TEMPPAL: OVERGEARED 与 Azur Promilia 计划于 November 26 发行。",
+   "quote": "•     Launched MABINOGI MOBILE Japan in October; TEMPPAL: OVERGEARED and Azur Promilia on track for release on\n     November 26"
+  },
+  {
+   "code": "C5",
+   "fact": "Korea MapleStory Q3受夏季和秋季更新带动同比+19%，Q4预计受秋季更新、Blue Archive联动和December冬季更新延续动能。",
+   "quote": "Korea MapleStory\n •  Q3: Above outlook, up 19% Y/Y, driven by the summer and autumn updates\n •  Q4: Expect strong double-digit Y/Y growth, with continued momentum from\n   the autumn update, Blue Archive collaboration, and the December winter\n   update"
+  },
+  {
+   "code": "C5",
+   "fact": "Global MapleStory Q4预计约2X Y/Y增长；MapleStory Classic World in the West在October取得强劲开局。",
+   "quote": "Global MapleStory\n •  Q3: Significantly above outlook, 2X Y/Y, led by MapleStory Classic; China\n   nearly 4X, Taiwan 2X. The Western service grew 33% Y/Y\n •  Q4: Expect approximately 2X Y/Y growth, supported by continued Classic\n  momentum, including MapleStory Classic World in the West, which got a\n   strong start in October"
+  },
+  {
+   "code": "C13",
+   "fact": "MapleStory: Idle RPG 在Q3 Korea highlights中由基于玩家反馈的更新和Chuseok update带动higher results。",
+   "quote": "‐  MapleStory: Idle RPG: Higher results driven by updates based on player feedback and the Chuseok\n       update"
+  },
+  {
+   "code": "C6",
+   "fact": "Dungeon&Fighter(PC) 中国Q3的National Day update和new raid对重新参与影响有限；MAUs与付费用户Y/Y、Q/Q下降而ARPPU上升。",
+   "quote": "Dungeon&Fighter(PC)\n • China\n          •  Q3: Below outlook, flat Y/Y as reported and down in local currency\n          •  National Day update and new raid had limited impact on\n        re-engagement; MAUs and paying users down Y/Y and Q/Q, while\n        ARPPU rose"
+  },
+  {
+   "code": "C6",
+   "fact": "Dungeon&Fighter(PC) 韩国Q4 planned through year-end多项内容更新和活动；Q3在March season update后持续疲软。",
+   "quote": " •  Korea\n          •  Q3: Within outlook, down Y/Y against a high prior-year comparison\n       and continued softness after the March season update\n          •  Q4: Multiple content updates and events planned through year-end,\n         while expecting Y/Y decline"
+  },
+  {
+   "code": "C6",
+   "fact": "Dungeon&FighterMobile Q3的National Day update未达用户预期；Q4计划多项hyperlocalized content releases。",
+   "quote": "Dungeon&FighterMobile\n •  Q3: Below outlook, down Y/Y and Q/Q, with National Day update falling\n   short of user expectations                                                                                         Q4\n •  Q4: Multiple hyperlocalized content releases are planned to address\n   expected Q/Q and Y/Y revenue decline"
+  },
+  {
+   "code": "C7",
+   "fact": "FCONLINE1 Q3由gameplay和progression improvements带动average playtime创纪录，并含Chuseok event；Q4有新player class与year-end promotions支持。",
+   "quote": "FCONLINE1\n  •  Q3: Significantly exceeded outlook, with revenue up double digits Y/Y, marking the\n   game’s highest quarterly revenue. Gameplay and progression improvements drove\n   average playtime to a record high, generating strong reception for promotions,\n    including the Chuseok event\n  •  Q4: Expect double-digit Y/Y growth, supported by a new player class and year-end\n   promotions"
+  },
+  {
+   "code": "C8",
+   "fact": "ARC Raiders截至目前已售出超过1700万份；10月Frozen Trail更新召回流失玩家并带来新增销量。",
+   "quote": "ARC Raiders Sold More than 17 Million Units to Date; the October\n Frozen Trail Update Returned Lapsed Players and Attracted New\n Sales, Affirming Embark’s Strategy for Long-Term Engagement"
+  },
+  {
+   "code": "C8",
+   "fact": "THEFINALS Q4预计由10月Season 12发布支持，Season 12包含new game mode、new play style和full UI overhaul。",
+   "quote": "THEFINALS\n •  Q3: Modestly down Y/Y\n •  Q4: Expect revenue to be stable Y/Y supported by the\n   October release of Season 12, which includes a new game\n  mode, a new play style, and a full UI overhaul"
+  }
+ ],
+ "junk": [
+  {
+   "text": "战略指引：Q4 MapleStory系列收入预计同比约增70%；Dungeon&Fighter系列预计同比下降，优先稳定参与而非变现",
+   "reason": "主要是Q4收入同比展望/财务指引，数字为财务口径；按纯财务复述应删除。"
+  }
+ ]
+}

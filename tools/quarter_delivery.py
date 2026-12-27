@@ -81,6 +81,9 @@ AUDIT_SYS = """你是独立的复核编辑，正在核对「游戏行业财报 M
 对每条要点回答：原文是否逐字支持它的产品名、数字、日期、范围、发生/计划状态、答者与因果强度？引文是否是该块的连续摘录且真的覆盖整句？
 以下一律判 false：纯财务复述、营销声量/演唱会/粉丝/热搜/社媒观看、无具体对象的战略表态、第三方榜单或评分、与引文不一致的因果或数字、只有说话人标题没有回答正文的所谓问答。
 最后再通读一遍本批原文，列出**应该进表却没进表**的重要游戏事实（具名产品 + 日期/数字/事件）。
+missing 只写本季发生或本季将发生的产品事实：本季上线/定档/测试/更新/产品 KPI、本季问答中的具体游戏业务说明、本季明确的产品级变化。
+不要写往期会计与股权交易（股权出售/增资/可转债/股份买卖/合并范围/业务出售）、往期服务沿革与往期发行合同、代币/钱包/虚拟资产/公司融资条款、
+没有具名游戏产品的行业趋势或第三方作品描述、纯会计/法律/税务/公司治理披露；这些不进表，也不要列进 missing。
 只评价本批原文块里能找到其引文的要点；本批看不到的要点不要判 false，也不要在 missing 里重复已进表的事实。
 输出 {"verdicts":[{"text":"对应要点原文","ok":true或false,"reason":"简短理由"}],
       "missing":[{"code":"块编号","fact":"漏掉的重要事实","quote":"原文连续摘录"}],
@@ -251,7 +254,13 @@ def stage_facts(slug, q, i, d, bs):
     if dest.exists(): return None
     ids = contract_ids(slug)
     fb = fact_blocks(bs[i])
-    if not ids or not fb: return (i, 0, 0)
+    if not ids or not fb:
+        # 逐字稿只作要点取证；没有指标合同的公司也不取财务数字。
+        # 留下空的答案与核对文件，验收时才不会把「本来就不取数」
+        # 误判成「这一批没做数字核对」。
+        save(dest, {"facts": []})
+        save(dest.with_name(dest.stem + "_checked.json"), {"facts": []})
+        return (i, 0, 0)
     contract = "\n".join(json.dumps(x, ensure_ascii=False) for x in load(PARTS / slug / "parts/metrics.json") if not x.get("calc"))
     inp = (FACTS_SYS + f"\n\n公司 {slug}；期间 {q}。指标合同 [id,label,unit,section,calc,source]：\n" + contract +
            "\n\n以下是原文块，逐块读完再作答：\n" + pack(fb))
@@ -286,6 +295,24 @@ def factor_of(f):
     return f.get("factor", 1)
 
 
+def as_of_blocks(d):
+    """A later fiscal-period disclosure can also print the quarter shift table.
+
+    CyberAgent's FY2026 Q4 slides give the Jul-Sep quarter twice: once as
+    this quarter's actual (Q4), once in the quarterly transition reference
+    (Q3 of that fiscal year). The metric contract is the disclosed current
+    quarter, so the reference table's earlier column must not become a
+    conflicting 'current' value.
+    """
+    out = set()
+    for b in d["blocks"]:
+        t = b["text"][:400]
+        if re.search(r"Quarterly\s+(?:Results|transition)|四半期推移|Quarterly\s+Consolidated|"
+                     r"FY\d{2,4}/3 Q2\)|決算補足データ集", t, re.I):
+            out.add(b["code"])
+    return out
+
+
 def all_facts(slug, q):
     """One value per metric/period; a genuine conflict stays in delivery.json."""
     def prec(x):
@@ -296,10 +323,40 @@ def all_facts(slug, q):
     out = []
     d = ledger(slug, q)
     byblock = {b["code"]: b for b in d["blocks"]}
+    asof = as_of_blocks(d)
+    mp = PARTS / slug / "parts/metrics.json"
+    contract_sources = {m["id"]: str(m.get("source", "")) for m in load(mp)} if mp.exists() else {}
+    # DART 季报前半是合并报表/附注（"2-1. 연결 …"/"(...연결)"），后半从
+    # "4-1. 재무상태표"/"4-2. 포괄손익계산서" 起重列母公司单体报表与附注。
+    # 指标合同是合并口径，后半的相同行名不能和前半混进同一指标。
+    # 只在合同主表本身位于前半时才成立（许多公司 4-x 节才是合并主表）。
+    sep_code = None
+    for b in d["blocks"]:
+        if re.search(r"4-[12]\.\s*(재무상태표|포괄손익계산서)\s*\n", b["text"]) and \
+                re.fullmatch(r"[A-Z]\d+", b["code"]) and int(b["code"][1:]) > 50:
+            sep_code = b["code"]; break
+    if sep_code:
+        m = re.fullmatch(r"([A-Z])(\d+)", sep_code)
+        # 合并主表在前半、母公司单体报表在后半时，合同主表全在前半；
+        # Neowiz/KakaoGames 的合同主表本身就在后半，不能切分。
+        far = bool(m and not any(
+            re.match(rf"{m.group(1)}\d+\s*:", str(v)) and
+            re.fullmatch(rf"{m.group(1)}\d+", str(v).split(":")[0].strip()) and
+            int(str(v).split(":")[0].strip()[1:]) >= int(m.group(2))
+            for v in contract_sources.values()))
+        if not far: sep_code = None
+    def separate_note(x):
+        a, c = x.get("src"), sep_code
+        return bool(a and c and a[0] == c[0] and
+                    re.fullmatch(r"[A-Z]\d+", a or "") and re.fullmatch(r"[A-Z]\d+", c or "") and
+                    int(a[1:]) >= int(c[1:]))
     for p in sorted((d_of(slug, q) / "facts").glob("*_checked.json")):
         for f in load(p).get("facts", []):
             b = byblock.get(f.get("src"))
-            if b and separate_statement(b["file"], b["code"], b["text"]): continue
+            if b and (separate_statement(b["file"], b["code"], b["text"]) or separate_note(f)
+                      or b["code"] in asof and not (str(f.get("src", "")).startswith("C") and
+                          re.search(r"FY\d{2,4}/3 Q2", str(f.get("col", "")), re.I))):
+                continue
             out.append(f)
     by = collections.defaultdict(list)
     for f in out: by[(f["m"], f["period"])].append(f)
@@ -313,12 +370,34 @@ def all_facts(slug, q):
                     x["factor"] = -abs(float(factor_of(x)))
                 elif "expense was" in q:
                     x["factor"] = abs(float(factor_of(x)))
+        # 欧洲演示页图表用逗号作小数点（"4,3" = 4.3 百万欧元），
+        # 通用数字解析把逗号当千分位，会读成 43。只改这类单逗号+一位小数
+        # 的短标签；"110,512" 等千分位写法保持原样。
+        for x in xs:
+            raw = str(x.get("raw", "")).strip()
+            if (re.fullmatch(r"\(?-?\d{1,3},\d\)?", raw) and
+                    float(factor_of(x)) == 1):
+                x["factor"] = 0.1
+        # 括号数字是工作表里的负值（原文 "(66)" 记 -66），不是正数。
+        # 取数阶段若误把 factor 给成正值，按原文补回负号；已经给负 factor
+        # 的（费用按正金额入表等）保持不动，避免把符号翻过来。
+        for x in xs:
+            raw = str(x.get("raw", "")).strip()
+            if raw.startswith("(") and raw.endswith(")") and float(factor_of(x)) > 0:
+                # 括号是工作表里负值的记法：当取数阶段给的 factor 为正时，
+                # 补回负号（P.num 也会按括号算一次，结果仍是负）。
+                x["factor"] = -abs(float(factor_of(x)))
         for x in xs:
             q = str(x.get("quote", ""))
             # 同一数字的另一币种换算、或亿单位图表：不是原文披露的精确值。
             if (q.strip().startswith("$") or len(q.strip()) < 20 and
                     re.search(r"US\$|USD|EUR|€|\$", q, re.I) or
                     (k[0] == "deferred_rev" and abs(float(factor_of(x))) >= 100) or
+                    # 叙述段把主表的 12,422 百万日元写成 "¥12.4 billion"：
+                    # factor 1000 换回百万单位后只有一位小数，是约数页。
+                    (abs(float(factor_of(x))) >= 100 and prec(x) == 0 and
+                     len(q.strip()) < 200 and
+                     re.search(r"billion|十亿|亿|bn\b", q, re.I)) or
                     (len(q.strip()) < 25 and prec(x) == 0 and
                      abs(float(factor_of(x))) == 1 and
                      re.search(r"million|billion|zloty|亿|约|nearly|over", q, re.I))):
@@ -343,8 +422,28 @@ def all_facts(slug, q):
                     tol = max(tol, abs(float(factor_of(x))) / 2)
                 return abs(v - P.num(x)) <= tol
             anchor_pool = [x for x in xs if not x.get("coarse")] or xs
-            mx = max((prec(x), exactness(x)) for x in anchor_pool)
-            exact = [x for x in anchor_pool if (prec(x), exactness(x)) == mx]
+            # 同一份报告里多个附注/演示页会用不同精度或口径重列上年同期值
+            # （现金 vs 期末现金等价物）。指标合同的 source 指向该指标的
+            # 官方主表；只在那个原文块里成对取本期/上年同期，其余口径留在
+            # 验收报告里，不混进同一指标。
+            # 世嘉飒美 FY27/3 Q2 的数据附录按季给出 FY25/3→FY27/3 各季，
+            # 本期/上年同期取 FY27/3 Q2 与 FY26/3 Q2 两列；同一份官方
+            # 决算短信给的「半年累计」是另一口径，留在验收报告里不混用。
+            src0 = re.match(r"([A-Z]\d+(?:\.\d+)?)\s*:", str(contract_sources.get(k[0], "")))
+            segasammy_q = bool(re.search(r"FY\d{2,4}/3\s*Q2", " ".join(str(x.get("col", "")) for x in xs)))
+            if segasammy_q:
+                anchor_pool = [x for x in xs if re.search(r"FY\d{2,4}/3\s*Q2", str(x.get("col", "")), re.I)]
+                xs = anchor_pool
+            if src0 and not segasammy_q:
+                same = [x for x in xs if x.get("src") == src0.group(1)]
+                if same: anchor_pool, xs = same, same
+            # 原文同一数字的多种披露精度：百万日元主表给 813,107，演示页用
+            # 亿日元给 8,131（合 813,100）。先按原文单位粒度取最细的主表，
+            # 再比小数位与附注表完整度；约数页只用于四舍五入容差核对。
+            def rank(x):
+                return (-abs(float(factor_of(x))), prec(x), exactness(x))
+            mx = max(rank(x) for x in anchor_pool)
+            exact = [x for x in anchor_pool if rank(x) == mx]
             if len({round(P.num(y), 6) for y in exact}) == 1 and all(
                     rounds_to(P.num(exact[0]), x) or x.get("coarse")
                     for x in xs if x not in exact):
@@ -477,6 +576,7 @@ def run_stage(slug, q, stage, d, bs, concurrency, budget_s=300, hints=None):
                   "audit": (stage_audit, "audit")}[stage]
     todo = [i for i in range(len(bs)) if not (d_of(slug, q) / folder / f"{i:04d}.json").exists()
             or (stage == "read" and (hints or {}).get(i))]
+    if stage == "facts": todo = [i for i in todo if contract_ids(slug) and fact_blocks(bs[i])]
     if not todo: return
     def job(i):
         with QLOCK:
@@ -643,6 +743,12 @@ def stage_verify(slug, q, bench=None):
             # Same official product + same quoted passage = already covered,
             # however the reading pass paraphrased it.
             covered = flat(q0)[:100] in "".join([cquotes.get(flat(c), "") for c in ctexts] + epool)
+            # 复核编辑从同一页另取了一段连续摘录，或把候选/要点中的引文
+            # 扩写成更长的一段：同一原文、同一产品，不能算漏掉。
+            pool = [cquotes.get(flat(c), "") for c in ctexts] + epool
+            if not covered:
+                covered = any(q0[:100] in e or e[:100] in q0 or
+                              (len(e) > 30 and e in q0) for e in pool)
             if not covered:
                 covered = any((ak & anchors.get(flat(c), set())) and (
                     not any(ch.isdigit() for ch in q0) or any(

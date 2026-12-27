@@ -1,0 +1,304 @@
+{
+ "facts": [
+  {
+   "m": "receivables",
+   "period": "current",
+   "raw": "27,654",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Trade and other receivables",
+   "col": "September 30, 2026",
+   "quote": "Trade and other receivables                   27,654               8,360              15,402"
+  },
+  {
+   "m": "receivables",
+   "period": "prior",
+   "raw": "8,360",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Trade and other receivables",
+   "col": "September 30, 2025",
+   "quote": "Trade and other receivables                   27,654               8,360              15,402"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "9,285",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Cash and cash equivalents",
+   "col": "September 30, 2026",
+   "quote": "Cash and cash equivalents                      9,285             18,811               9,641"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "18,811",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "Cash and cash equivalents",
+   "col": "September 30, 2025",
+   "quote": "Cash and cash equivalents                      9,285             18,811               9,641"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "97,137",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL ASSETS",
+   "col": "September 30, 2026",
+   "quote": "TOTAL ASSETS                               97,137             87,975              87,548"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "87,975",
+   "factor": 0.001,
+   "src": "A16",
+   "row": "TOTAL ASSETS",
+   "col": "September 30, 2025",
+   "quote": "TOTAL ASSETS                               97,137             87,975              87,548"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "current",
+   "raw": "15,086",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Convertible bonds",
+   "col": "September 30, 2026",
+   "quote": "Convertible bonds                            15,086              13,544              14,838"
+  },
+  {
+   "m": "convertible_bonds",
+   "period": "prior",
+   "raw": "13,544",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Convertible bonds",
+   "col": "September 30, 2025",
+   "quote": "Convertible bonds                            15,086              13,544              14,838"
+  },
+  {
+   "m": "payables",
+   "period": "current",
+   "raw": "23,336",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Trade and other payables",
+   "col": "September 30, 2026",
+   "quote": "Trade and other payables                     23,336              13,016              12,491"
+  },
+  {
+   "m": "payables",
+   "period": "prior",
+   "raw": "13,016",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "Trade and other payables",
+   "col": "September 30, 2025",
+   "quote": "Trade and other payables                     23,336              13,016              12,491"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "41,989",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "TOTAL LIABILITIES",
+   "col": "September 30, 2026",
+   "quote": "TOTAL LIABILITIES                           41,989              31,419              30,954"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "prior",
+   "raw": "31,419",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "TOTAL LIABILITIES",
+   "col": "September 30, 2025",
+   "quote": "TOTAL LIABILITIES                           41,989              31,419              30,954"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "55,148",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "TOTAL EQUITY",
+   "col": "September 30, 2026",
+   "quote": "TOTAL EQUITY                               55,148              56,556              56,594"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "56,556",
+   "factor": 0.001,
+   "src": "A17",
+   "row": "TOTAL EQUITY",
+   "col": "September 30, 2025",
+   "quote": "TOTAL EQUITY                               55,148              56,556              56,594"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "4,339",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Development fees",
+   "col": "7–9/2026",
+   "quote": "Development fees             4,339          6,353         8,189          8,687         6,115"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "6,115",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Development fees",
+   "col": "7–9/2025",
+   "quote": "Development fees             4,339          6,353         8,189          8,687         6,115"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "35,295",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Game sales and royalties",
+   "col": "7–9/2026",
+   "quote": "royalties                     35,295          3,804         4,952          8,354         6,041"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "6,041",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Game sales and royalties",
+   "col": "7–9/2025",
+   "quote": "royalties                     35,295          3,804         4,952          8,354         6,041"
+  },
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "39,634",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Total",
+   "col": "7–9/2026",
+   "quote": "Total                       39,634         10,157        13,141         17,041        12,156"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "12,156",
+   "factor": 0.001,
+   "src": "A20",
+   "row": "Total",
+   "col": "7–9/2025",
+   "quote": "Total                       39,634         10,157        13,141         17,041        12,156"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "current",
+   "raw": "25,507",
+   "factor": 0.001,
+   "src": "A21",
+   "row": "Carrying amount on September 30",
+   "col": "Capitalized development costs 2026",
+   "quote": "Carrying amount on September 30    25,507    19,726    6,273     7,905     31,780    27,631"
+  },
+  {
+   "m": "capdev_balance",
+   "period": "prior",
+   "raw": "19,726",
+   "factor": 0.001,
+   "src": "A21",
+   "row": "Carrying amount on September 30",
+   "col": "Capitalized development costs 2025",
+   "quote": "Carrying amount on September 30    25,507    19,726    6,273     7,905     31,780    27,631"
+  },
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "39.6",
+   "factor": 1,
+   "src": "B5",
+   "row": "Revenue",
+   "col": "Q3 2026 HIGHLIGHTS",
+   "quote": "€39.6M     €6.8M"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "6.8",
+   "factor": 1,
+   "src": "B5",
+   "row": "EBITDA",
+   "col": "Q3 2026 HIGHLIGHTS",
+   "quote": "€39.6M     €6.8M"
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "0.6",
+   "factor": 1,
+   "src": "B5",
+   "row": "EBIT",
+   "col": "Q3 2026 HIGHLIGHTS",
+   "quote": "€0.6M       -€0.1M"
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "-0.1",
+   "factor": 1,
+   "src": "B5",
+   "row": "Operating cash flow",
+   "col": "Q3 2026 HIGHLIGHTS",
+   "quote": "€0.6M       -€0.1M"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "(12.2)",
+   "factor": -1,
+   "src": "B5",
+   "row": "Revenue",
+   "col": "comparison period",
+   "quote": "(€12.2M)                                (€0.7M)"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "(0.7)",
+   "factor": -1,
+   "src": "B5",
+   "row": "EBITDA",
+   "col": "comparison period",
+   "quote": "(€12.2M)                                (€0.7M)"
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "(-16.4)",
+   "factor": -1,
+   "src": "B5",
+   "row": "EBIT",
+   "col": "comparison period",
+   "quote": "(-€16.4M)                                  (€11.3M)"
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "(11.3)",
+   "factor": -1,
+   "src": "B5",
+   "row": "Operating cash flow",
+   "col": "comparison period",
+   "quote": "(-€16.4M)                                  (€11.3M)"
+  }
+ ]
+}

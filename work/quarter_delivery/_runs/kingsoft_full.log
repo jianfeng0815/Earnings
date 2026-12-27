@@ -1,0 +1,4 @@
+UNIT kingsoft 2026Q3 files 1 blocks 18 chars 21411 batches 1
+ASSEMBLE kingsoft 2026Q3 candidates 4 items 3
+AUDIT kingsoft 2026Q3 (0, 3, 0)
+VERIFY kingsoft 2026Q3 pass True errors 0 stats {'blocks': 18, 'batches': 1, 'source_chars': 21672, 'input_tokens': 21934, 'output_tokens': 30360, 'calls': 3, 'candidates': 4, 'facts': 0, 'facts_merged': 0, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}

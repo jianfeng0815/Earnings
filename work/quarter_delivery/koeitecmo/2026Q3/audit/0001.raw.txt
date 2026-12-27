@@ -1,0 +1,187 @@
+{
+  "verdicts": [
+    {
+      "text": "产品数据：真・三國無双累计出货2,400万本以上，主要标题为『真・三國無双 ORIGINS』、『真・三國無双7 with 猛将伝』。",
+      "ok": true,
+      "reason": "B4表头为累計出荷本数(※)，该连续表行逐字含真・三國無双、2,400万本以上及两个主なタイトル，数字和产品名一致。"
+    },
+    {
+      "text": "产品数据：Wo Long: Fallen Dynasty累计用户800万以上，主要标题为『Wo Long: Fallen Dynasty』。",
+      "ok": true,
+      "reason": "B4连续表行逐字含Wo Long: Fallen Dynasty、800万ユーザー以上及主なタイトル；B3同一累计系列表也以Life-time sales / over 8 million users支持累计口径。"
+    },
+    {
+      "text": "产品数据：「秘密」シリーズ(ライザのアトリエ)累计出货250万本以上。",
+      "ok": true,
+      "reason": "B4表头为累計出荷本数(※)，连续表行含-うち 「秘密」シリーズ(ライザのアトリエ)及250万本以上，范围与数字一致。"
+    },
+    {
+      "text": "新品管线：定档：大航海時代 Origin (簡体字版)Q1 Apr.2026、真・三國無双 天下Q1 Jun.2026、RyzaChat:AI Q2 Aug.2026。",
+      "ok": true,
+      "reason": "B7为Title Line-up 公表済みタイトルラインナップ/Launch date，三段连续表行分别含三个题名及Q1 Apr.2026、Q1 Jun.2026、Q2 Aug.2026，支持已公布上线窗口而非已发生发售。"
+    }
+  ],
+  "missing": [
+    {
+      "code": "B4",
+      "fact": "信長の野望累计出货1,100万本以上，主要标题为『信長の野望・新生 with パワーアップキット』。",
+      "quote": " 信長の野望                            1,100万本以上   シブサワ・コウ    『信長の野望・新生 with パワーアップキット』"
+    },
+    {
+      "code": "B4",
+      "fact": "三國志累计出货950万本以上，主要标题为『三國志14 with パワーアップキット』。",
+      "quote": " 三國志                              950万本以上   シブサワ・コウ    『三國志14 with パワーアップキット』"
+    },
+    {
+      "code": "B4",
+      "fact": "戦国無双累计出货850万本以上，主要标题为『戦国無双５』。",
+      "quote": " 戦国無双                             850万本以上     ω-Force     『戦国無双５』"
+    },
+    {
+      "code": "B4",
+      "fact": "DEAD OR ALIVE累计出货1,100万本以上，主要标题为『DEAD OR ALIVE 6』。",
+      "quote": " DEAD OR ALIVE                        1,100万本以上  Team NINJA    『DEAD OR ALIVE 6』"
+    },
+    {
+      "code": "B4",
+      "fact": "NINJA GAIDEN累计出货750万本以上，主要标题为『NINJA GAIDEN 4』。",
+      "quote": "  NINJA GAIDEN                        750万本以上  Team NINJA     『NINJA GAIDEN 4』"
+    },
+    {
+      "code": "B4",
+      "fact": "仁王累计出货1,000万本以上，主要标题为『仁王３』。",
+      "quote": " 仁王                                 1,000万本以上  Team NINJA    『仁王３』"
+    },
+    {
+      "code": "B4",
+      "fact": "アトリエ累计出货800万本以上，主要标题为『ライザのアトリエ 〜常闇の女王と秘密の隠れ家〜』。",
+      "quote": " アトリエ                               800万本以上     ガスト                                                                     『ライザのアトリエ 〜常闇の女王と秘密の隠れ家〜』"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题DEAD OR ALIVE Xtreme Venus Vacation的服务期间为8年10ヶ月，品牌Team NINJA。",
+      "quote": "自社      DEAD OR ALIVE Xtreme Venus Vacation               8年10ヶ月      Team NINJA"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题三國志 覇道的服务期间为6年0ヶ月，品牌シブサワ・コウ。",
+      "quote": "      三國志 覇道                                  6年0ヶ月      シブサワ・コウ"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题信長の野望 覇道的服务期间为3年9ヶ月，品牌シブサワ・コウ。",
+      "quote": "       信長の野望 覇道                               3年9ヶ月      シブサワ・コウ"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题信長の野望 出陣的服务期间为3年1ヶ月，品牌midas。",
+      "quote": "       信長の野望 出陣                          3年1ヶ月         midas"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题レスレリアーナのアトリエ的服务期间为3年0ヶ月，品牌Team NINJA、ガスト。",
+      "quote": "         レスレリアーナのアトリエ                             3年0ヶ月    Team NINJA、ガスト"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题キングダム 覇道的服务期间为0年11ヶ月，品牌シブサワ・コウ。",
+      "quote": "        キングダム 覇道                                 0年11ヶ月      シブサワ・コウ"
+    },
+    {
+      "code": "B6",
+      "fact": "主要运营标题遙かなる時空の中で 龍宮の神子的服务期间为0年10ヶ月，品牌ルビーパーティー。",
+      "quote": "       遙かなる時空の中で 龍宮の神子                        0年10ヶ月       ルビーパーティー"
+    },
+    {
+      "code": "B6",
+      "fact": "许诺运营标题三国志2017的服务期间为9年1ヶ月。",
+      "quote": "許諾      三国志2017                                  9年1ヶ月               -"
+    },
+    {
+      "code": "B6",
+      "fact": "许诺运营标题三国志・戦略版的服务期间为7年0ヶ月。",
+      "quote": "       三国志・戦略版                                7年0ヶ月               -"
+    },
+    {
+      "code": "B6",
+      "fact": "许诺运营标题新信長の野望的服务期间为4年7ヶ月。",
+      "quote": "       新信長の野望                                 4年7ヶ月               -"
+    },
+    {
+      "code": "B6",
+      "fact": "许诺运营标题大航海時代：伝説的服务期间为1年8ヶ月。",
+      "quote": "      大航海時代：伝説                              1年8ヶ月               -"
+    },
+    {
+      "code": "B6",
+      "fact": "许诺运营标题信長の野望 真戦的服务期间为0年9ヶ月。",
+      "quote": "       信長の野望 真戦                               0年9ヶ月               -"
+    },
+    {
+      "code": "B7",
+      "fact": "進撃の巨人３ / Attack on Titan 3定档Q3 Dec.2026，Global，KOEI TECMO GAMES开发/发行，属Major大型。",
+      "quote": "  Console/PC               Major 大型  進撃の巨人３ / Attack on Titan 3                                                                           Q3    Dec.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "Wo Long 2: Wings of Ember定档Q4 Mar.2027，Global，KOEI TECMO GAMES开发/发行，属Major大型。",
+      "quote": "                  Wo Long 2: Wings of Ember                                                                              Q4    Mar.2027         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "DEAD OR ALIVE 6 Last Round定档Q1 Jun.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "               Other その他  DEAD OR ALIVE 6 Last Round                                                                             Q1    Jun.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "ユミアのアトリエ ～追憶の錬金術士と幻創の地～ / Atelier Yumia: The Alchemist of Memories & the Envisioned Land定档Q1 Jun.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "                    ユミアのアトリエ ～追憶の錬金術士と幻創の地～ / Atelier Yumia: The Alchemist of Memories & the Envisioned Land\n                                                                                                                               Q1    Jun.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "BLUE REFLECTION Quartet: 少女たちのキセキ / BLUE REFLECTION Quartet定档Q2 Jul.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "                      BLUE REFLECTION Quartet: 少女たちのキセキ / BLUE REFLECTION Quartet\n                                                                                                                               Q2     Jul.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "ぽこ あ ポケモン エキスパンションパス / Pokémon Pokopia Expansion Pass分Part1 Aug.2026、Part2 2026 Winter、Part3 2027，Region为Global。",
+      "quote": "                  ぽこ あ ポケモン エキスパンションパス / Pokémon Pokopia Expansion Pass                                                                                    Part1 Aug.2026                      GAME FREAK          Japan:The Pokémon Company\n                                                                                                             ー  Part2 2026 Winter       Global\n                                                                                                                                                                                                        KOEI TECMO GAMES            Overseas:Nintendo\n                                       Nintendo Switch™ 2                                                                                                                                                              Part3 2027                         (Co-Plan&Development)"
+    },
+    {
+      "code": "B7",
+      "fact": "Wo Long: Fallen Dynasty Complete Edition定档Q2 Sep.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "                  Wo Long: Fallen Dynasty Complete Edition\n                                                                                                                               Q2    Sep.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "三國志14 with パワーアップキット Complete Edition / ROMANCE OF THE THREE KINGDOMS 14 Complete Edition定档Q2 Sep.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "                 三國志14 with パワーアップキット Complete Edition  / ROMANCE OF THE THREE KINGDOMS 14 Complete Edition\n                                                                                                                               Q2    Sep.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "真・三國無双２ with 猛将伝 Remastered / DYNASTY WARRIORS 3 Complete Edition Remastered定档Q3 Oct.2026，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "               真・三國無双２ with 猛将伝 Remastered / DYNASTY WARRIORS 3 Complete Edition Remastered\n                                                                                                                               Q3    Oct.2026         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "カリアのアトリエ ～夜の王国と追憶の道標～ / Atelier Karia: The Night Kingdom & the Guide of Memories定档Q4 Feb.2027，Global，KOEI TECMO GAMES开发/发行。",
+      "quote": "                    カリアのアトリエ ～夜の王国と追憶の道標～ / Atelier Karia: The Night Kingdom & the Guide of Memories\n                                                                                                                               Q4    Feb.2027         Global         KOEI TECMO GAMES          KOEI TECMO GAMES"
+    },
+    {
+      "code": "B7",
+      "fact": "ゼルダ無双 厄災の黙示録 DX / Hyrule Warriors: Age of Calamity – Definitive Edition定档Q4 Feb.2027，Global，Japan发行KOEI TECMO GAMES、Overseas发行Nintendo。",
+      "quote": "                ゼルダ無双 厄災の黙示録 DX / Hyrule Warriors: Age of Calamity – Definitive Edition                                                                                                                  Japan:KOEI TECMO GAMES\n                                                                                                                               Q4    Feb.2027         Global         KOEI TECMO GAMES\n                                       Nintendo Switch™ 2                                                                                                                                                                                                           Overseas:Nintendo"
+    },
+    {
+      "code": "B7",
+      "fact": "薬屋のひとりごと ～偽りの皇弟～ / The Apothecary Diaries: The False Imperial Brother定档Q4 Mar.2027，Global，KOEI TECMO GAMES参与开发/发行，TOHO Games参与企划制作。",
+      "quote": "                  薬屋のひとりごと ～偽りの皇弟～ / The Apothecary Diaries: The False Imperial Brother                                                                                  KOEI TECMO GAMES\n                                                                                                                               Q4    Mar.2027         Global          (planned and produced by        KOEI TECMO GAMES\n                                       Nintendo Switch™2／Nintendo Switch™／PlayStation®5／Windows(Steam)                                                                                                             TOHO Games)"
+    },
+    {
+      "code": "B7",
+      "fact": "信長の野望･飛翔 / NOBUNAGA'S AMBITION: Hishou计划This Winter，Japan, Asia，KOEI TECMO GAMES开发/发行。",
+      "quote": "                信長の野望･飛翔  / NOBUNAGA'S AMBITION: Hishou\n                                                                                                                                                                                     This Winter     Japan, Asia       KOEI TECMO GAMES          KOEI TECMO GAMES"
+    }
+  ],
+  "junk": []
+}

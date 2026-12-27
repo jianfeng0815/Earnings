@@ -1,0 +1,8 @@
+UNIT perfect 2026Q3 files 1 blocks 11 chars 25265 batches 1
+READ perfect 2026Q3 (0, 6, 6)
+FACTS perfect 2026Q3 (0, 30, 30)
+ASSEMBLE perfect 2026Q3 candidates 6 items 5
+AUDIT perfect 2026Q3 (0, 5, 4)
+VERIFY perfect 2026Q3 pass True errors 0 stats {'blocks': 11, 'batches': 1, 'source_chars': 25421, 'input_tokens': 30666, 'output_tokens': 75057, 'calls': 4, 'candidates': 6, 'facts': 30, 'facts_merged': 30, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

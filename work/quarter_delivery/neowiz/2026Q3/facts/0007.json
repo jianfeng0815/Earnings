@@ -1,0 +1,54 @@
+{
+ "facts": [
+  {
+   "m": "rev_q3",
+   "period": "current",
+   "raw": "110.5",
+   "factor": 1000,
+   "src": "B4",
+   "row": "Q3 Revenue",
+   "col": "3Q26",
+   "quote": "Q3 Revenue KRW 110.5bn, Operating Profit KRW 9.6bn, Net Loss KRW 10.3bn"
+  },
+  {
+   "m": "opex_q3",
+   "period": "current",
+   "raw": "100,911",
+   "factor": 1,
+   "src": "B6",
+   "row": "Operating Expenses",
+   "col": "3Q26",
+   "quote": "       Operating Expenses      100,947        101,572         94,464         94,131        100,911         0.0%        +7.2%"
+  },
+  {
+   "m": "opex_q3",
+   "period": "prior",
+   "raw": "100,947",
+   "factor": 1,
+   "src": "B6",
+   "row": "Operating Expenses",
+   "col": "3Q25",
+   "quote": "       Operating Expenses      100,947        101,572         94,464         94,131        100,911         0.0%        +7.2%"
+  },
+  {
+   "m": "op_q3",
+   "period": "current",
+   "raw": "9.6",
+   "factor": 1000,
+   "src": "B4",
+   "row": "Operating Profit",
+   "col": "3Q26",
+   "quote": "Q3 Revenue KRW 110.5bn, Operating Profit KRW 9.6bn, Net Loss KRW 10.3bn"
+  },
+  {
+   "m": "net_q3",
+   "period": "current",
+   "raw": "10.3",
+   "factor": -1000,
+   "src": "B4",
+   "row": "Net Loss",
+   "col": "3Q26",
+   "quote": "Q3 Revenue KRW 110.5bn, Operating Profit KRW 9.6bn, Net Loss KRW 10.3bn"
+  }
+ ]
+}

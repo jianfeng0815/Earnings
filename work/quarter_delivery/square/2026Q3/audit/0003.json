@@ -1,0 +1,72 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《FINAL FANTASY XIV》在《FINAL FANTASY XIV: Evercold》公布后用户活跃度改善，并已推出Nintendo Switch 2版本。",
+   "ok": false,
+   "reason": "引文连续但止于「version,」，未覆盖整句；后半还接Fan Festival粉丝/营销描述，Switch 2版本对象需靠上下文。"
+  },
+  {
+   "text": "新品管线：《FINAL FANTASY XIV: Evercold》定档2027年2月23日；《FINAL FANTASY VII REVELATION》计划2027年4月发行。",
+   "ok": true,
+   "reason": "F.2定档句与F.4计划句逐字支持两个产品名、日期/月份和scheduled/plan状态；两段连续摘录覆盖整句，无额外因果或答者。"
+  },
+  {
+   "text": "分析：《FINAL FANTASY XIV: Evercold》定档2027年2月23日，故是后续观察点；活跃改善发生在公布后。",
+   "ok": false,
+   "reason": "原文仅给出定档和following的时间关系；「故是后续观察点」及因果判断不是逐字支持，且该条只是重复已选事实的分析。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "F.1",
+   "fact": "《KINGDOM HEARTS IV》开发进展推进，并定档FY2028/3发行（与《FINAL FANTASY VII REVELATION》同列）。",
+   "quote": "an increase associated with the progress of development on FINAL FANTASY VII REVELATION and KINGDOM HEARTS IV, both scheduled for release in FY2028/3"
+  },
+  {
+   "code": "F.2",
+   "fact": "《The Adventure of Elliot: The Millennium Tales》6月上线。",
+   "quote": "Among our new titles, following The Adventure of Elliot: The Millennium Tales, which launched in June, DRAGON QUEST HEROES: Torneko’s Mystery Dungeon -Classic HD-, released in September, sold better than we had expected."
+  },
+  {
+   "code": "F.2",
+   "fact": "《DRAGON QUEST HEROES: Torneko’s Mystery Dungeon -Classic HD-》9月发行，且销售好于预期。",
+   "quote": "Among our new titles, following The Adventure of Elliot: The Millennium Tales, which launched in June, DRAGON QUEST HEROES: Torneko’s Mystery Dungeon -Classic HD-, released in September, sold better than we had expected."
+  },
+  {
+   "code": "F.2",
+   "fact": "《FINAL FANTASY RESONANCE》10月22日上线。",
+   "quote": "In the second half, in addition to FINAL FANTASY RESONANCE, which launched on October 22, we plan to release DRAGON QUEST MONSTERS: The Withered World in December and Romancing SaGa 3: Destinies United in February 2027."
+  },
+  {
+   "code": "F.2",
+   "fact": "《DRAGON QUEST MONSTERS: The Withered World》计划12月发行。",
+   "quote": "In the second half, in addition to FINAL FANTASY RESONANCE, which launched on October 22, we plan to release DRAGON QUEST MONSTERS: The Withered World in December and Romancing SaGa 3: Destinies United in February 2027."
+  },
+  {
+   "code": "F.2",
+   "fact": "《Romancing SaGa 3: Destinies United》计划2027年2月发行。",
+   "quote": "In the second half, in addition to FINAL FANTASY RESONANCE, which launched on October 22, we plan to release DRAGON QUEST MONSTERS: The Withered World in December and Romancing SaGa 3: Destinies United in February 2027."
+  },
+  {
+   "code": "F.2",
+   "fact": "《DISSIDIA DUELLUM FINAL FANTASY》3月上线，当前多用户在玩。",
+   "quote": "Many customers are playing DISSIDIA DUELLUM FINAL FANTASY, which launched in March, and DRAGON QUEST Smash/Grow, which launched in April."
+  },
+  {
+   "code": "F.2",
+   "fact": "《DRAGON QUEST Smash/Grow》4月上线，当前多用户在玩。",
+   "quote": "Many customers are playing DISSIDIA DUELLUM FINAL FANTASY, which launched in March, and DRAGON QUEST Smash/Grow, which launched in April."
+  },
+  {
+   "code": "F.2",
+   "fact": "上述两款新作纳入了既有标题在app外支付等支付方式上积累的经验，并贡献盈利能力提升。",
+   "quote": "Many customers are playing DISSIDIA DUELLUM FINAL FANTASY, which launched in March, and DRAGON QUEST Smash/Grow, which launched in April. We have also incorporated into the new titles the expertise in out-of-app payments and other payment methods that we gained on existing titles, which has contributed to higher profitability."
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：《FINAL FANTASY XIV: Evercold》定档2027年2月23日，故是后续观察点；活跃改善发生在公布后。",
+   "reason": "分析性结论/后续观察点与「故」的因果强度原文无逐字依据，只是重复已选定档和活跃改善事实，不属于本季产品事实。"
+  }
+ ]
+}

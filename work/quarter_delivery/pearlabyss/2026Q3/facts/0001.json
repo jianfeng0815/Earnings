@@ -1,0 +1,404 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "101,503",
+   "factor": 1,
+   "src": "A7",
+   "row": "Revenue",
+   "col": "3Q26",
+   "quote": "Revenue  85,973  68,132  328,498  192,610  101,503"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "85,973",
+   "factor": 1,
+   "src": "A7",
+   "row": "Revenue",
+   "col": "3Q25",
+   "quote": "Revenue  85,973  68,132  328,498  192,610  101,503"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "80,838",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating Expenses",
+   "col": "3Q26",
+   "quote": "Operating Expenses  63,260  67,387  116,402  124,985  80,838"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "63,260",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating Expenses",
+   "col": "3Q25",
+   "quote": "Operating Expenses  63,260  67,387  116,402  124,985  80,838"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "20,665",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating Profit(Loss)",
+   "col": "3Q26",
+   "quote": "Operating Profit(Loss)  22,713  745  212,096  67,625  20,665"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "22,713",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating Profit(Loss)",
+   "col": "3Q25",
+   "quote": "Operating Profit(Loss)  22,713  745  212,096  67,625  20,665"
+  },
+  {
+   "m": "opm",
+   "period": "current",
+   "raw": "20.4",
+   "factor": 1,
+   "src": "A5",
+   "row": "(OPM%)",
+   "col": "3Q26",
+   "quote": "(OPM%)  44.4~46.4  64.6  35.1  20.4  17.3~37.0"
+  },
+  {
+   "m": "fin_net",
+   "period": "current",
+   "raw": "(45,297)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Financial Income(Loss)",
+   "col": "3Q26",
+   "quote": "Financial Income(Loss)  11,577  6,728  16,114  12,165  (45,297)"
+  },
+  {
+   "m": "fin_net",
+   "period": "prior",
+   "raw": "11,577",
+   "factor": 1,
+   "src": "A7",
+   "row": "Financial Income(Loss)",
+   "col": "3Q25",
+   "quote": "Financial Income(Loss)  11,577  6,728  16,114  12,165  (45,297)"
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "(3,660,532,818)",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "금융수익",
+   "col": "3개월",
+   "quote": "금융수익  (3,660,532,818)  35,205,558,728"
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "41,636,749,318",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "금융비용",
+   "col": "3개월",
+   "quote": "금융비용  41,636,749,318  52,224,427,200"
+  },
+  {
+   "m": "oth_inc",
+   "period": "current",
+   "raw": "(322)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other Income(Loss)",
+   "col": "3Q26",
+   "quote": "Other Income(Loss)  (108)  (481)  (48)  (40)  (322)"
+  },
+  {
+   "m": "oth_inc",
+   "period": "prior",
+   "raw": "(108)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Other Income(Loss)",
+   "col": "3Q25",
+   "quote": "Other Income(Loss)  (108)  (481)  (48)  (40)  (322)"
+  },
+  {
+   "m": "eq_method",
+   "period": "current",
+   "raw": "(143)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) from Equity Method",
+   "col": "3Q26",
+   "quote": "Income(Loss) from Equity Method  (158)  (396)  (165)  (135)  (143)"
+  },
+  {
+   "m": "eq_method",
+   "period": "prior",
+   "raw": "(158)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) from Equity Method",
+   "col": "3Q25",
+   "quote": "Income(Loss) from Equity Method  (158)  (396)  (165)  (135)  (143)"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "(25,097)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) before Income Tax",
+   "col": "3Q26",
+   "quote": "Income(Loss) before Income Tax  34,024  6,596  227,997  79,615  (25,097)"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "34,024",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) before Income Tax",
+   "col": "3Q25",
+   "quote": "Income(Loss) before Income Tax  34,024  6,596  227,997  79,615  (25,097)"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(35,904)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) Tax Expenses",
+   "col": "3Q26",
+   "quote": "Income(Loss) Tax Expenses  (3,274)  10,773  57,949  8,732  (35,904)"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "(3,274)",
+   "factor": 1,
+   "src": "A7",
+   "row": "Income(Loss) Tax Expenses",
+   "col": "3Q25",
+   "quote": "Income(Loss) Tax Expenses  (3,274)  10,773  57,949  8,732  (35,904)"
+  },
+  {
+   "m": "np_cont",
+   "period": "current",
+   "raw": "10,807,119,099",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "계속영업이익(손실)",
+   "col": "3개월",
+   "quote": "계속영업이익(손실)  10,807,119,099  251,738,857,514"
+  },
+  {
+   "m": "np_disc",
+   "period": "current",
+   "raw": "0",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "중단영업이익(손실)",
+   "col": "3개월",
+   "quote": "중단영업이익(손실)  0  16,579,577,159"
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "10,807",
+   "factor": 1,
+   "src": "A7",
+   "row": "Net Profit(Loss)",
+   "col": "3Q26",
+   "quote": "Net Profit(Loss)  28,995  (15,209)  157,969  99,542  10,807"
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "28,995",
+   "factor": 1,
+   "src": "A7",
+   "row": "Net Profit(Loss)",
+   "col": "3Q25",
+   "quote": "Net Profit(Loss)  28,995  (15,209)  157,969  99,542  10,807"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "10,807,119,099",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "지배기업의 소유주에게 귀속되는 당기순이익(손실)",
+   "col": "3개월",
+   "quote": "지배기업의 소유주에게 귀속되는 당기순이익(손실)  10,807,119,099"
+  },
+  {
+   "m": "tci",
+   "period": "current",
+   "raw": "(3,599,634,818)",
+   "factor": 1e-06,
+   "src": "B42",
+   "row": "총포괄손익",
+   "col": "3개월",
+   "quote": "총포괄손익  (3,599,634,818)  257,509,578,985"
+  },
+  {
+   "m": "seg_game",
+   "period": "current",
+   "raw": "101,607,779",
+   "factor": 0.001,
+   "src": "B52",
+   "row": "게임매출",
+   "col": "3개월",
+   "quote": "게임매출  101,607,779  652,477,623"
+  },
+  {
+   "m": "seg_other",
+   "period": "current",
+   "raw": "(104,800)",
+   "factor": 0.001,
+   "src": "B52",
+   "row": "기타매출",
+   "col": "3개월",
+   "quote": "기타매출  (104,800)  1,730,568"
+  },
+  {
+   "m": "rev_bd",
+   "period": "current",
+   "raw": "61.0",
+   "factor": 1000,
+   "src": "A5",
+   "row": "Black Desert",
+   "col": "3Q26",
+   "quote": "Black Desert  239.0~244.6  61.6  55.0  61.0  61.4~67.0"
+  },
+  {
+   "m": "rev_cd",
+   "period": "current",
+   "raw": "40.6",
+   "factor": 1000,
+   "src": "A5",
+   "row": "Crimson Desert",
+   "col": "3Q26",
+   "quote": "Crimson Desert  468.9~497.3  266.5  136.1  40.6  25.7~54.1"
+  },
+  {
+   "m": "overseas_pct",
+   "period": "current",
+   "raw": "86%",
+   "factor": 1,
+   "src": "A5",
+   "row": "high proportion of overseas revenue",
+   "col": "as of 3Q26",
+   "quote": "high proportion of overseas revenue (86% as of 3Q26)"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "996",
+   "factor": 1,
+   "src": "A9",
+   "row": "Total headcount",
+   "col": "3Q26",
+   "quote": "Total headcount stood at 996"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "238,585,790",
+   "factor": 0.001,
+   "src": "B63",
+   "row": "현금및현금성자산",
+   "col": "당기말",
+   "quote": "현금및현금성자산  238,585,790"
+  },
+  {
+   "m": "st_fin",
+   "period": "current",
+   "raw": "333,908,194",
+   "factor": 0.001,
+   "src": "B54",
+   "row": "단기금융상품",
+   "col": "당기말",
+   "quote": "단기금융상품  333,908,194"
+  },
+  {
+   "m": "fvpl",
+   "period": "current",
+   "raw": "113,779,500",
+   "factor": 0.001,
+   "src": "B54",
+   "row": "당기손익-공정가치측정금융자산",
+   "col": "당기말",
+   "quote": "당기손익-공정가치측정금융자산  113,779,500"
+  },
+  {
+   "m": "fvoci",
+   "period": "current",
+   "raw": "13,590,255",
+   "factor": 0.001,
+   "src": "B54",
+   "row": "기타포괄손익-공정가치측정금융자산",
+   "col": "당기말",
+   "quote": "기타포괄손익-공정가치측정금융자산  13,590,255"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "66,309,432",
+   "factor": 0.001,
+   "src": "B54",
+   "row": "매출채권 및 기타채권",
+   "col": "당기말",
+   "quote": "매출채권 및 기타채권  66,309,432"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "15,000,000",
+   "factor": 0.001,
+   "src": "B95",
+   "row": "단기차입부채",
+   "col": "기말",
+   "quote": "단기차입부채  0  15,000,000  0  0  0  15,000,000"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "71,200,000",
+   "factor": 0.001,
+   "src": "B95",
+   "row": "장기차입부채",
+   "col": "기말",
+   "quote": "장기차입부채  56,200,000  15,000,000  0  0  0  71,200,000"
+  },
+  {
+   "m": "lease_liab",
+   "period": "current",
+   "raw": "6,426,496",
+   "factor": 0.001,
+   "src": "B95",
+   "row": "리스부채",
+   "col": "기말",
+   "quote": "리스부채  18,528,609  (2,830,629)  2,107,620  181,561  (11,560,665)  6,426,496"
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "965,493,402,596",
+   "factor": 1e-06,
+   "src": "B43",
+   "row": "2026.09.30 (기말자본)",
+   "col": "합계",
+   "quote": "2026.09.30 (기말자본)  6,623,450,000  801,211,828,216  (99,346,098,871)  36,003,603,407  965,493,402,596"
+  }
+ ]
+}

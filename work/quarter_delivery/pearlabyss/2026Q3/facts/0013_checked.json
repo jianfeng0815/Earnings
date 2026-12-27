@@ -1,0 +1,88 @@
+{
+ "facts": [
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "76,541,596",
+   "factor": 0.001,
+   "src": "B134",
+   "row": "영업비용",
+   "col": "3개월",
+   "quote": "영업비용                                              76,541,596          307,787,370",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 134
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "61,510,143",
+   "factor": 0.001,
+   "src": "B134",
+   "row": "영업비용",
+   "col": "3개월",
+   "quote": "영업비용                                              61,510,143          168,797,349",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 134
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "(5,186,800)",
+   "factor": 0.001,
+   "src": "B136",
+   "row": "금융수익",
+   "col": "3개월",
+   "quote": "금융수익                                                      (5,186,800)       34,522,829",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 136
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "5,541,495",
+   "factor": 0.001,
+   "src": "B137",
+   "row": "금융수익",
+   "col": "3개월",
+   "quote": "금융수익                                                    5,541,495       14,334,446",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 137
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "40,987,843",
+   "factor": 0.001,
+   "src": "B137",
+   "row": "금융원가",
+   "col": "3개월",
+   "quote": "금융원가                                                   40,987,843       50,695,999",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 137
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "(6,203,316)",
+   "factor": -0.001,
+   "src": "B137",
+   "row": "금융원가",
+   "col": "3개월",
+   "quote": "금융원가                                                     (6,203,316)       19,470,476",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 137
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "71,200,000",
+   "factor": 0.001,
+   "src": "B128",
+   "row": "순장기차입부채(유동성장기차입부채 제외 )",
+   "col": "거래상대방 합계",
+   "quote": "11,200,000        45,000,000        15,000,000       71,200,000",
+   "file": "2026Q3_earnings_Pearl Abyss_DART_분기보고서_2026.09.txt",
+   "page": 128
+  }
+ ]
+}

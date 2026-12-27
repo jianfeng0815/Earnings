@@ -1,0 +1,98 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：Black Desert、Crimson Desert经营收入分别KRW 61.0 billion、KRW 40.6 billion。",
+   "ok": false,
+   "reason": "引文逐字支持，但这是IP经营收入的纯财务复述，按规则一律false。"
+  },
+  {
+   "text": "产品数据：《Crimson Desert》3Q26售约0.68 million copies；ASP约KRW 59 thousand，2Q26 KRW 63 thousand。",
+   "ok": false,
+   "reason": "引文连续但截断于declining QoQ，未覆盖完整句，漏掉后续due to factors including...的原因表述。"
+  },
+  {
+   "text": "新品管线：《Crimson Desert》首个DLC 'Charting the Unknown' 于October 30上线。",
+   "ok": false,
+   "reason": "引文截断于October 30，不覆盖完整句；完整句后半还有Steam排名和positive reviews，且原文在Live Service段落而非New Pipelines。"
+  },
+  {
+   "text": "新品管线：DokeV目标2028年下半年上线，计划今年内分享开发进展，明年下半年启动含hands-on demos的营销。",
+   "ok": true,
+   "reason": "A6与A13引文均为连续完整句，逐字支持DokeV、second half of 2028、within this year、second half of next year、hands-on demos及targeting/plan/expect状态。"
+  },
+  {
+   "text": "战略指引：《Black Desert》《Crimson Desert》4Q26(F)经营收入指引分别KRW 61.4~67.0 billion、KRW 25.7~54.1 billion。",
+   "ok": false,
+   "reason": "表格行逐字支持4Q26(F)和数值，但属经营收入指引的纯财务复述，按规则一律false。"
+  },
+  {
+   "text": "业绩会问答：问《Crimson Desert》Switch 2版计划；答：目标first half of 2027上线，具体日程经官方渠道公布。",
+   "ok": true,
+   "reason": "A11引文包含Q标题和完整回答正文，支持Crimson Desert、Nintendo Switch 2 version、first half of 2027、official channels及will be announced状态。"
+  },
+  {
+   "text": "业绩会问答：问DLC销售现状；答：《Crimson Desert》DLC销售稳健，发布后本体销量回升并带动该作整体销量增长。",
+   "ok": true,
+   "reason": "A11中Crimson Desert分段、Q标题和回答正文连续完整，支持steady sales momentum、following its release、base game sales picked up及driving overall sales growth的因果强度。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "A2",
+   "fact": "《Black Desert》在Heidel Ball公布second-half update roadmap并随后推出large-scale content。",
+   "quote": "For Black Desert, we unveiled our second-half update roadmap at the Heidel Ball and subsequently\nrolled out the large-scale content we had been preparing. This led to a rebound in player\nengagement metrics and a corresponding increase in revenue."
+  },
+  {
+   "code": "A2",
+   "fact": "《Crimson Desert》新增five new voiceover languages与text subtitles，启动首次促销折扣，并推出含refined storyline、new cutscenes、additional dialogue的Enhanced Edition。",
+   "quote": "For Crimson Desert, to sustain sales momentum and expand regional reach, we added five new\nvoiceover languages alongside text subtitles, enhancing accessibility and immersion for a broader\nglobal audience. We also lowered the price barrier by initiating our first promotional discount.\nFurthermore, we launched the Enhanced Edition, which features a refined storyline, new cutscenes,\nand additional dialogue to deepen player engagement."
+  },
+  {
+   "code": "A3",
+   "fact": "《Black Desert》PC/Console 3Q内容包含新职业'Agent'、'Edania'剧情内容、'Black Shrine'，以及new boss subjugations和class balance adjustments。"
+  },
+  {
+   "code": "A6",
+   "fact": "《Black Desert》PC已举办\"2026 Master Class Tournament\"，计划December举行\"Calpheon Ball\"分享2027新内容与live service roadmap；《Black Desert Mobile》引入\"Fortress Siege\"并有Halloween promotions等季节活动。",
+   "quote": "For Black Desert PC, we hosted the \"2026 Master Class Tournament,\" and we plan to hold the\n\"Calpheon Ball\" in December to share our 2027 new content and live service roadmap with players.\nFor Black Desert Mobile, we introduced \"Fortress Siege\" and continue to maintain stable live\noperations through seasonal events such as Halloween promotions."
+  },
+  {
+   "code": "A6",
+   "fact": "《Crimson Desert》'Charting the Unknown'更新加入sea navigation、underwater exploration、romance、marriage、housing等life-oriented content，将体验从combat-focused扩展到life-simulation open world。",
+   "quote": "In particular,\nthe update has earned strong praise for expanding the game from a combat-focused experience\ninto a life-simulation open world, supported by the extensive addition of life-oriented content such\nas sea navigation, underwater exploration, romance, marriage, and housing."
+  },
+  {
+   "code": "A11",
+   "fact": "《Black Desert》3Q主要更新包括新地区\"Edania Part 2\"、新职业\"Agent\"及持续系统改进。",
+   "quote": "In the third quarter, Black Desert demonstrated strong QoQ performance, driven by major content\nupdates—including the new region \"Edania Part 2\" and the new class \"Agent\"—as well as\ncontinuous system improvements."
+  },
+  {
+   "code": "A12",
+   "fact": "《Crimson Desert》目前无开发mobile version的计划。",
+   "quote": "Q. Mobile Expansion Plans\nWe currently have no plans to develop a mobile version of Crimson Desert."
+  },
+  {
+   "code": "A13",
+   "fact": "《Crimson Desert》Switch 2版处于optimization phase；较previous quarter有更大比例开发人员转向DokeV。",
+   "quote": "However, with the recent release of the Crimson Desert DLC and the\nSwitch 2 version currently in its optimization phase, a larger portion of our development personnel\nhas transitioned to DokeV compared to the previous quarter."
+  }
+ ],
+ "junk": [
+  {
+   "text": "产品数据：Black Desert、Crimson Desert经营收入分别KRW 61.0 billion、KRW 40.6 billion。",
+   "reason": "纯财务复述，只是IP经营收入数字。"
+  },
+  {
+   "text": "产品数据：《Crimson Desert》3Q26售约0.68 million copies；ASP约KRW 59 thousand，2Q26 KRW 63 thousand。",
+   "reason": "basis引文不是完整连续整句，不能按该引文核验进表。"
+  },
+  {
+   "text": "新品管线：《Crimson Desert》首个DLC 'Charting the Unknown' 于October 30上线。",
+   "reason": "basis引文截断不覆盖整句，且归为新品管线与Live Service段落不符。"
+  },
+  {
+   "text": "战略指引：《Black Desert》《Crimson Desert》4Q26(F)经营收入指引分别KRW 61.4~67.0 billion、KRW 25.7~54.1 billion。",
+   "reason": "纯财务复述，只是经营收入指引表格数值。"
+  }
+ ]
+}

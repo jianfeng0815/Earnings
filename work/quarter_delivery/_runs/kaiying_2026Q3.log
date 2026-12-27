@@ -1,0 +1,11 @@
+UNIT kaiying 2026Q3 files 1 blocks 11 chars 27682 batches 1
+READ kaiying 2026Q3 (0, 1, 1)
+FACTS kaiying 2026Q3 (0, 39, 39)
+ASSEMBLE kaiying 2026Q3 candidates 1 items 1
+AUDIT kaiying 2026Q3 (0, 1, 6)
+VERIFY kaiying 2026Q3 pass False errors 3 stats {'blocks': 11, 'batches': 1, 'source_chars': 27838, 'input_tokens': 32985, 'output_tokens': 79287, 'calls': 4, 'candidates': 1, 'facts': 39, 'facts_merged': 39, 'items': 1, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 1}
+  ERR 复核发现未进表的重点: 2026年2月10日，上海恺英与株式会社传奇IP签订《和解协议》，就传奇IP诉上海恺英及浙江欢游损害公司债权人利益责任纠 (A2)
+  ERR 复核发现未进表的重点: 《和解协议》约定传奇IP全额收到和解金后，上海恺英与传奇IP在ICC 27315裁决项下的裁决债务视为全部履行完毕，本期 (A4)
+  ERR 复核发现未进表的重点: 浙江欢游收到ICC《最终裁决书》（仲裁案号28022/XZG），全部仲裁申请被驳回，并承担传奇IP仲裁费、律师费等费用补 (A4)
+
+=== STDERR ===

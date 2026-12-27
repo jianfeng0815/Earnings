@@ -1,0 +1,32 @@
+{
+ "slug": "nexon",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 94,
+  "batches": 9,
+  "source_chars": 288882,
+  "input_tokens": 232098,
+  "output_tokens": 722116,
+  "calls": 28,
+  "candidates": 282,
+  "facts": 67,
+  "facts_merged": 67,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 117,
+  "audit_missing_rejected_by_content_rules": 22,
+  "read_batches_without_candidates": 11
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Nexon_Financial_Results.txt",
+  "2026Q3_earnings_Nexon_Q3_2026_Press_Release.txt",
+  "2026Q3_presentation_Nexon_Presentation.txt",
+  "2026Q3_presentation_Nexon_Q3_2026_Earnings_Letter.txt",
+  "2026Q3_transcript_Nexon_Q3_2026_Prepared_Remarks.txt",
+  "2026Q3_transcript_Nexon_Q3_2026_QA_Summary.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

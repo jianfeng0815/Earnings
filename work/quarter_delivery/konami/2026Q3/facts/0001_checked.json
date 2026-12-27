@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "813,107",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "September 30, 2026",
+   "quote": "Total assets                                                   748,765              813,107",
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 12
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "623,136",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total equity",
+   "col": "September 30, 2026",
+   "quote": "Total equity                                                   564,553              623,136",
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 12
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "76.6",
+   "factor": 1,
+   "src": "B1",
+   "row": "2027年３月期中間期",
+   "col": "親会社所有者帰属持分比率",
+   "quote": "2027年３月期中間期                       813,107                   623,136                   623,120                      76.6",
+   "file": "2026Q3_earnings_Konami_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "515,355",
+   "factor": 1,
+   "src": "A15",
+   "row": "Balance at September 30, 2025",
+   "col": "Total equity",
+   "quote": "Balance at September 30, 2025             ¥47,399      ¥78,144      ¥(21,622)     ¥19,231     ¥392,187     ¥515,339         ¥16     ¥515,355",
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 15
+  }
+ ]
+}

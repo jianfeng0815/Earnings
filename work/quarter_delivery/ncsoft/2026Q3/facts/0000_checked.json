@@ -1,0 +1,76 @@
+{
+ "facts": [
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "238,499,758",
+   "factor": 0.001,
+   "src": "A11",
+   "row": "매출채권",
+   "col": "당분기말",
+   "quote": "매출채권                                       238,499,758               187,483,054",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 11
+  },
+  {
+   "m": "liquid_fa",
+   "period": "current",
+   "raw": "1,966,641",
+   "factor": 1,
+   "src": "A12",
+   "row": "유동성 금융자산의 금액",
+   "col": "당분기말",
+   "quote": "1,966,641백만원(총 자산의 44.71%)으로 유동부채 523,108백만원을 1,443,533백만원 초",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 12
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "523,108",
+   "factor": 1,
+   "src": "A12",
+   "row": "유동부채",
+   "col": "당분기말",
+   "quote": "1,966,641백만원(총 자산의 44.71%)으로 유동부채 523,108백만원을 1,443,533백만원 초",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 12
+  },
+  {
+   "m": "bonds",
+   "period": "current",
+   "raw": "39,959,865",
+   "factor": 0.001,
+   "src": "A12",
+   "row": "사채(*)",
+   "col": "장부금액",
+   "quote": "사채(*)                              39,959,865            947,200         40,947,200         41,894,400",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 12
+  },
+  {
+   "m": "equity",
+   "period": "current",
+   "raw": "3,463,960,249",
+   "factor": 0.001,
+   "src": "A13",
+   "row": "자 본",
+   "col": "당분기말",
+   "quote": "자 본                                       3,463,960,249                3,370,430,829",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 13
+  },
+  {
+   "m": "debt_ratio",
+   "period": "current",
+   "raw": "26.97%",
+   "factor": 1,
+   "src": "A13",
+   "row": "부채비율",
+   "col": "당분기말",
+   "quote": "부채비율                                      26.97%                    28.56%",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 13
+  }
+ ]
+}

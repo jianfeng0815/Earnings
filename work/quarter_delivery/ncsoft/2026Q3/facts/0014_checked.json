@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "459,486,390",
+   "factor": 0.001,
+   "src": "A147",
+   "row": "수익",
+   "col": "3개월",
+   "quote": "수익                                                459,486,390         1,431,476,775",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 147
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "298,320,268",
+   "factor": 0.001,
+   "src": "A147",
+   "row": "수익",
+   "col": "3개월",
+   "quote": "수익                                                298,320,268          952,345,733",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 147
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "355,065,017",
+   "factor": 0.001,
+   "src": "A150",
+   "row": "비용",
+   "col": "3개월",
+   "quote": "비용                                         355,065,017                1,091,567,934",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 150
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "300,437,286",
+   "factor": 0.001,
+   "src": "A150",
+   "row": "비용",
+   "col": "3개월",
+   "quote": "비용                                         300,437,286                 928,073,404",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 150
+  },
+  {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "(2,570,792)",
+   "factor": 0.001,
+   "src": "A151",
+   "row": "금융수익 합계",
+   "col": "금융상품의 종류 합계 3개월",
+   "quote": "금융수익 합계            5,979,730       17,783,888       (8,550,522)       54,262,156       (2,570,792)       72,046,044",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 151
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "31,106,178",
+   "factor": 0.001,
+   "src": "A151",
+   "row": "금융수익 합계",
+   "col": "금융상품의 종류 합계 3개월",
+   "quote": "금융수익 합계            6,139,266       14,848,768       24,966,912       72,088,635       31,106,178       86,937,403",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 151
+  },
+  {
+   "m": "fin_exp",
+   "period": "current",
+   "raw": "23,096,084",
+   "factor": 0.001,
+   "src": "A151",
+   "row": "금융비용 합계",
+   "col": "금융상품의 종류 합계 3개월",
+   "quote": "금융비용 합계            18,914,827       24,778,198          507,531         1,431,625         3,673,726         3,673,726       23,096,084       29,883,549",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 151
+  },
+  {
+   "m": "fin_exp",
+   "period": "prior",
+   "raw": "(4,495,421)",
+   "factor": -0.001,
+   "src": "A151",
+   "row": "금융비용 합계",
+   "col": "금융상품의 종류 합계 3개월",
+   "quote": "금융비용 합계            (6,237,907)       33,230,193          638,940         1,648,710         1,103,546         4,043,970        (4,495,421)       38,922,874",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 151
+  },
+  {
+   "m": "oth_gain",
+   "period": "current",
+   "raw": "(1,935,325)",
+   "factor": 0.001,
+   "src": "A152",
+   "row": "영업외수익 합계",
+   "col": "3개월",
+   "quote": "영업외수익 합계                                  (1,935,325)                   61,504,648",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 152
+  },
+  {
+   "m": "oth_gain",
+   "period": "prior",
+   "raw": "374,606,742",
+   "factor": 0.001,
+   "src": "A152",
+   "row": "영업외수익 합계",
+   "col": "3개월",
+   "quote": "영업외수익 합계                               374,606,742                 396,686,085",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 152
+  },
+  {
+   "m": "oth_loss",
+   "period": "current",
+   "raw": "61,124,372",
+   "factor": 0.001,
+   "src": "A153",
+   "row": "영업외비용 합계",
+   "col": "3개월",
+   "quote": "영업외비용 합계                                61,124,372                 101,873,937",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 153
+  },
+  {
+   "m": "oth_loss",
+   "period": "prior",
+   "raw": "(814,138)",
+   "factor": -0.001,
+   "src": "A153",
+   "row": "영업외비용 합계",
+   "col": "3개월",
+   "quote": "영업외비용 합계                                   (814,138)                   58,075,031",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 153
+  },
+  {
+   "m": "eq_method",
+   "period": "current",
+   "raw": "18,929,772",
+   "factor": 0.001,
+   "src": "A154",
+   "row": "지분법적용투자주식관련손익의 합계",
+   "col": "3개월",
+   "quote": "18,929,772                   53,036,289",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 154
+  },
+  {
+   "m": "eq_method",
+   "period": "prior",
+   "raw": "23,242,174",
+   "factor": 0.001,
+   "src": "A154",
+   "row": "지분법적용투자주식관련손익의 합계",
+   "col": "3개월",
+   "quote": "23,242,174                   33,973,003",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 154
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "konami",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 75,
+  "batches": 6,
+  "source_chars": 174369,
+  "input_tokens": 175102,
+  "output_tokens": 438084,
+  "calls": 19,
+  "candidates": 124,
+  "facts": 6,
+  "facts_merged": 6,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 83,
+  "audit_missing_rejected_by_content_rules": 14,
+  "read_batches_without_candidates": 8
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+  "2026Q3_earnings_Konami_Financial_Results.txt",
+  "2026Q3_presentation_Konami_2QFY2027_Financial_Results_Presentation_EN.txt",
+  "2026Q3_presentation_Konami_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

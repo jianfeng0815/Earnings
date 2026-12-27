@@ -1,0 +1,524 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "6,347",
+   "factor": 100,
+   "src": "D9",
+   "row": "매출액",
+   "col": "3Q26",
+   "quote": "매출액                          6,960        7,976        6,517        7,492        6,347"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "6,960",
+   "factor": 100,
+   "src": "D9",
+   "row": "매출액",
+   "col": "3Q25",
+   "quote": "매출액                          6,960        7,976        6,517        7,492        6,347"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "504",
+   "factor": 100,
+   "src": "D9",
+   "row": "영업이익",
+   "col": "3Q26",
+   "quote": "영업이익                        909        1,108         531         801         504"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "909",
+   "factor": 100,
+   "src": "D9",
+   "row": "영업이익",
+   "col": "3Q25",
+   "quote": "영업이익                        909        1,108         531         801         504"
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "197",
+   "factor": 100,
+   "src": "D9",
+   "row": "세전이익",
+   "col": "3Q26",
+   "quote": "세전이익                        559           28        2,772        2,655         197"
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "559",
+   "factor": 100,
+   "src": "D9",
+   "row": "세전이익",
+   "col": "3Q25",
+   "quote": "세전이익                        559           28        2,772        2,655         197"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "(25)",
+   "factor": 100,
+   "src": "D9",
+   "row": "법인세비용",
+   "col": "3Q26",
+   "quote": "법인세비용                        153          530          663          616              (25)"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "153",
+   "factor": 100,
+   "src": "D9",
+   "row": "법인세비용",
+   "col": "3Q25",
+   "quote": "법인세비용                        153          530          663          616              (25)"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "222",
+   "factor": 100,
+   "src": "D9",
+   "row": "순이익",
+   "col": "3Q26",
+   "quote": "순이익                          406          (502)        2,109        2,039         222"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "406",
+   "factor": 100,
+   "src": "D9",
+   "row": "순이익",
+   "col": "3Q25",
+   "quote": "순이익                          406          (502)        2,109        2,039         222"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "current",
+   "raw": "201",
+   "factor": 100,
+   "src": "D9",
+   "row": "지배주주순이익",
+   "col": "3Q26",
+   "quote": "지배주주순이익                    375          (484)        2,097        1,976         201"
+  },
+  {
+   "m": "ni_ctrl",
+   "period": "prior",
+   "raw": "375",
+   "factor": 100,
+   "src": "D9",
+   "row": "지배주주순이익",
+   "col": "3Q25",
+   "quote": "지배주주순이익                    375          (484)        2,097        1,976         201"
+  },
+  {
+   "m": "commission",
+   "period": "current",
+   "raw": "2,093",
+   "factor": 100,
+   "src": "D9",
+   "row": "지급수수료",
+   "col": "3Q26",
+   "quote": "지급수수료                         2,249          2,524          2,009          2,356          2,093"
+  },
+  {
+   "m": "commission",
+   "period": "prior",
+   "raw": "2,249",
+   "factor": 100,
+   "src": "D9",
+   "row": "지급수수료",
+   "col": "3Q25",
+   "quote": "지급수수료                         2,249          2,524          2,009          2,356          2,093"
+  },
+  {
+   "m": "labor",
+   "period": "current",
+   "raw": "1,700",
+   "factor": 100,
+   "src": "D9",
+   "row": "인건비",
+   "col": "3Q26",
+   "quote": "인건비                            1,704          1,820          1,676          1,825          1,700"
+  },
+  {
+   "m": "labor",
+   "period": "prior",
+   "raw": "1,704",
+   "factor": 100,
+   "src": "D9",
+   "row": "인건비",
+   "col": "3Q25",
+   "quote": "인건비                            1,704          1,820          1,676          1,825          1,700"
+  },
+  {
+   "m": "marketing",
+   "period": "current",
+   "raw": "1,427",
+   "factor": 100,
+   "src": "D9",
+   "row": "마케팅비",
+   "col": "3Q26",
+   "quote": "마케팅비                          1,453          1,787          1,682          1,835          1,427"
+  },
+  {
+   "m": "marketing",
+   "period": "prior",
+   "raw": "1,453",
+   "factor": 100,
+   "src": "D9",
+   "row": "마케팅비",
+   "col": "3Q25",
+   "quote": "마케팅비                          1,453          1,787          1,682          1,835          1,427"
+  },
+  {
+   "m": "other_cost",
+   "period": "current",
+   "raw": "327",
+   "factor": 100,
+   "src": "D9",
+   "row": "기타 (감가상각비 제외)",
+   "col": "3Q26",
+   "quote": "기타 (감가상각비 제외)                330          356          311          356          327"
+  },
+  {
+   "m": "other_cost",
+   "period": "prior",
+   "raw": "330",
+   "factor": 100,
+   "src": "D9",
+   "row": "기타 (감가상각비 제외)",
+   "col": "3Q25",
+   "quote": "기타 (감가상각비 제외)                330          356          311          356          327"
+  },
+  {
+   "m": "da",
+   "period": "current",
+   "raw": "296",
+   "factor": 100,
+   "src": "D9",
+   "row": "감가상각비",
+   "col": "3Q26",
+   "quote": "감가상각비                        315          381          308          319          296"
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "315",
+   "factor": 100,
+   "src": "D9",
+   "row": "감가상각비",
+   "col": "3Q25",
+   "quote": "감가상각비                        315          381          308          319          296"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "800",
+   "factor": 100,
+   "src": "D9",
+   "row": "EBITDA",
+   "col": "3Q26",
+   "quote": "EBITDA                         1,224        1,489         839        1,120         800"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "1,224",
+   "factor": 100,
+   "src": "D9",
+   "row": "EBITDA",
+   "col": "3Q25",
+   "quote": "EBITDA                         1,224        1,489         839        1,120         800"
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "7.9%",
+   "factor": 1,
+   "src": "D9",
+   "row": "마진율(%)",
+   "col": "3Q26",
+   "quote": "마진율(%)                   13.1%       13.9%        8.1%       10.7%        7.9%"
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "13.1%",
+   "factor": 1,
+   "src": "D9",
+   "row": "마진율(%)",
+   "col": "3Q25",
+   "quote": "마진율(%)                   13.1%       13.9%        8.1%       10.7%        7.9%"
+  },
+  {
+   "m": "cur_assets",
+   "period": "current",
+   "raw": "10,512",
+   "factor": 100,
+   "src": "D9",
+   "row": "유동자산",
+   "col": "3Q26",
+   "quote": "유동자산                            11,191         12,565         13,418         12,922         10,512"
+  },
+  {
+   "m": "cur_assets",
+   "period": "prior",
+   "raw": "11,191",
+   "factor": 100,
+   "src": "D9",
+   "row": "유동자산",
+   "col": "3Q25",
+   "quote": "유동자산                            11,191         12,565         13,418         12,922         10,512"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "6,599",
+   "factor": 100,
+   "src": "D9",
+   "row": "현금 및 현금성 자산",
+   "col": "3Q26",
+   "quote": "현금 및 현금성 자산                        5,914            6,889            7,564            8,097            6,599"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "5,914",
+   "factor": 100,
+   "src": "D9",
+   "row": "현금 및 현금성 자산",
+   "col": "3Q25",
+   "quote": "현금 및 현금성 자산                        5,914            6,889            7,564            8,097            6,599"
+  },
+  {
+   "m": "ar",
+   "period": "current",
+   "raw": "2,197",
+   "factor": 100,
+   "src": "D9",
+   "row": "매출채권",
+   "col": "3Q26",
+   "quote": "매출채권                                2,579            2,806            2,599            2,975            2,197"
+  },
+  {
+   "m": "ar",
+   "period": "prior",
+   "raw": "2,579",
+   "factor": 100,
+   "src": "D9",
+   "row": "매출채권",
+   "col": "3Q25",
+   "quote": "매출채권                                2,579            2,806            2,599            2,975            2,197"
+  },
+  {
+   "m": "inv_assets",
+   "period": "current",
+   "raw": "30,627",
+   "factor": 100,
+   "src": "D9",
+   "row": "투자자산",
+   "col": "3Q26",
+   "quote": "투자자산                              30,275           30,524           30,748           31,719           30,627"
+  },
+  {
+   "m": "inv_assets",
+   "period": "prior",
+   "raw": "30,275",
+   "factor": 100,
+   "src": "D9",
+   "row": "투자자산",
+   "col": "3Q25",
+   "quote": "투자자산                              30,275           30,524           30,748           31,719           30,627"
+  },
+  {
+   "m": "intangibles",
+   "period": "current",
+   "raw": "26,549",
+   "factor": 100,
+   "src": "D9",
+   "row": "무형자산",
+   "col": "3Q26",
+   "quote": "무형자산                              29,366           28,583           29,774           29,926           26,549"
+  },
+  {
+   "m": "intangibles",
+   "period": "prior",
+   "raw": "29,366",
+   "factor": 100,
+   "src": "D9",
+   "row": "무형자산",
+   "col": "3Q25",
+   "quote": "무형자산                              29,366           28,583           29,774           29,926           26,549"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "75,100",
+   "factor": 100,
+   "src": "D9",
+   "row": "자산총계",
+   "col": "3Q26",
+   "quote": "자산총계                            79,797         80,936         83,216         81,770         75,100"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "79,797",
+   "factor": 100,
+   "src": "D9",
+   "row": "자산총계",
+   "col": "3Q25",
+   "quote": "자산총계                            79,797         80,936         83,216         81,770         75,100"
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "13,288",
+   "factor": 100,
+   "src": "D9",
+   "row": "유동부채",
+   "col": "3Q26",
+   "quote": "유동부채                            17,701         19,006         19,552         15,179         13,288"
+  },
+  {
+   "m": "cur_liab",
+   "period": "prior",
+   "raw": "17,701",
+   "factor": 100,
+   "src": "D9",
+   "row": "유동부채",
+   "col": "3Q25",
+   "quote": "유동부채                            17,701         19,006         19,552         15,179         13,288"
+  },
+  {
+   "m": "st_debt",
+   "period": "current",
+   "raw": "3,070",
+   "factor": 100,
+   "src": "D9",
+   "row": "단기차입금",
+   "col": "3Q26",
+   "quote": "단기차입금                              7,358            7,613            7,625            3,059            3,070"
+  },
+  {
+   "m": "st_debt",
+   "period": "prior",
+   "raw": "7,358",
+   "factor": 100,
+   "src": "D9",
+   "row": "단기차입금",
+   "col": "3Q25",
+   "quote": "단기차입금                              7,358            7,613            7,625            3,059            3,070"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "current",
+   "raw": "6,188",
+   "factor": 100,
+   "src": "D9",
+   "row": "비유동부채",
+   "col": "3Q26",
+   "quote": "비유동부채                            7,507           7,006           5,547           6,373           6,188"
+  },
+  {
+   "m": "noncur_liab",
+   "period": "prior",
+   "raw": "7,507",
+   "factor": 100,
+   "src": "D9",
+   "row": "비유동부채",
+   "col": "3Q25",
+   "quote": "비유동부채                            7,507           7,006           5,547           6,373           6,188"
+  },
+  {
+   "m": "total_liab",
+   "period": "current",
+   "raw": "19,476",
+   "factor": 100,
+   "src": "D9",
+   "row": "부채총계",
+   "col": "3Q26",
+   "quote": "부채총계                            25,208         26,012         25,099         21,552         19,476"
+  },
+  {
+   "m": "total_liab",
+   "period": "prior",
+   "raw": "25,208",
+   "factor": 100,
+   "src": "D9",
+   "row": "부채총계",
+   "col": "3Q25",
+   "quote": "부채총계                            25,208         26,012         25,099         21,552         19,476"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "55,624",
+   "factor": 100,
+   "src": "D9",
+   "row": "자본총계",
+   "col": "3Q26",
+   "quote": "자본총계                            54,589         54,924         58,117         60,218         55,624"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "54,589",
+   "factor": 100,
+   "src": "D9",
+   "row": "자본총계",
+   "col": "3Q25",
+   "quote": "자본총계                            54,589         54,924         58,117         60,218         55,624"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "current",
+   "raw": "12.6%",
+   "factor": 1,
+   "src": "D3",
+   "row": "EBITDA 이익율",
+   "col": "3Q26",
+   "quote": "-  EBITDA 이익율은 12.6% (D&A 296억) 기록"
+  },
+  {
+   "m": "ebitda_margin",
+   "period": "prior",
+   "raw": "17.6%",
+   "factor": 1,
+   "src": "D9",
+   "row": "마진율(%)",
+   "col": "3Q25",
+   "quote": "마진율(%)                   17.6%       18.7%       12.9%       14.9%       12.6%"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "5,843",
+   "factor": 100,
+   "src": "D7",
+   "row": "영업비용",
+   "col": "3Q26",
+   "quote": "[3Q26 영업비용] 5,843억 (QoQ 12.7% ▼/ YoY 3.4% ▼)"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "6,051",
+   "factor": 100,
+   "src": "D7",
+   "row": "영업비용",
+   "col": "3Q25",
+   "quote": "6,051                 (9.3%)             5,986                (9.0%)"
+  }
+ ]
+}

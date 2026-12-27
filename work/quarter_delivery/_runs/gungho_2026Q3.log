@@ -1,0 +1,16 @@
+UNIT gungho 2026Q3 files 2 blocks 38 chars 70991 batches 3
+READ gungho 2026Q3 (2, 3, 3)
+READ gungho 2026Q3 (0, 8, 8)
+READ gungho 2026Q3 (1, 18, 12)
+FACTS gungho 2026Q3 (1, 2, 2)
+FACTS gungho 2026Q3 (0, 35, 33)
+FACTS gungho 2026Q3 (2, 4, 4)
+ASSEMBLE gungho 2026Q3 candidates 23 items 6
+AUDIT gungho 2026Q3 (2, 0, 2)
+AUDIT gungho 2026Q3 (1, 3, 8)
+AUDIT gungho 2026Q3 (0, 5, 15)
+VERIFY gungho 2026Q3 pass False errors 2 stats {'blocks': 38, 'batches': 3, 'source_chars': 71543, 'input_tokens': 51486, 'output_tokens': 261075, 'calls': 10, 'candidates': 23, 'facts': 39, 'facts_merged': 39, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 要点#5: 禁用套话 稳健
+  ERR 复核发现未进表的重点: 《Ninjala 2: The Uncharted Planet》Scheduled for Spring 2027；《 (B14)
+
+=== STDERR ===

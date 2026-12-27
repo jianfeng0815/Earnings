@@ -313,5 +313,66 @@
    "source": "A1: September 30, 2026  813,107  623,136  623,120  76.6%"
   }
  ],
- "facts": []
+ "facts": [
+  {
+   "m": "total_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "813,107",
+   "factor": 1,
+   "value": 813107.0,
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 1,
+   "quote": "September 30, 2026                  813,107               623,136               623,120              76.6%",
+   "restated_in": null
+  },
+  {
+   "m": "total_equity",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "623,136",
+   "factor": 1,
+   "value": 623136.0,
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 1,
+   "quote": "September 30, 2026                  813,107               623,136               623,120              76.6%",
+   "restated_in": null
+  },
+  {
+   "m": "equity_ratio",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "76.6%",
+   "factor": 1,
+   "value": 76.6,
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 1,
+   "quote": "September 30, 2026                  813,107               623,136               623,120              76.6%",
+   "restated_in": null
+  },
+  {
+   "m": "synkros_machines",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "150,000",
+   "factor": 1,
+   "value": 150000.0,
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 6,
+   "quote": "More than 150,000 slot machines are now connected to SYNKROS®, supporting casino operations",
+   "restated_in": null
+  },
+  {
+   "m": "pilates_studios",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "116",
+   "factor": 1,
+   "value": 116.0,
+   "file": "2026Q3_earnings_Konami_2QFY2027_Earnings_Release_EN.txt",
+   "page": 6,
+   "quote": "116 locations, adding 31 new studios, including its first locations in Hokkaido and Chiba Prefecture.",
+   "restated_in": null
+  }
+ ]
 }

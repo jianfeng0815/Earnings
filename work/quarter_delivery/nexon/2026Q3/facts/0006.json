@@ -1,0 +1,234 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "138.4",
+   "factor": 1000,
+   "src": "D2",
+   "row": "Q3 revenue",
+   "col": "Q3 2026",
+   "quote": "¥138.4 billion"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "52,833",
+   "factor": 1,
+   "src": "C33",
+   "row": "Total Cost of Revenue 1",
+   "col": "FY2026 Q3",
+   "quote": "¥52,833"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "45,822",
+   "factor": 1,
+   "src": "C33",
+   "row": "Total Cost of Revenue 1",
+   "col": "FY2025 Q3",
+   "quote": "¥45,822"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "43,819",
+   "factor": 1,
+   "src": "C33",
+   "row": "Total SG&A 1",
+   "col": "FY2026 Q3",
+   "quote": "43,819"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "38,024",
+   "factor": 1,
+   "src": "C33",
+   "row": "Total SG&A 1",
+   "col": "FY2025 Q3",
+   "quote": "38,024"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "41,788",
+   "factor": 1,
+   "src": "C34",
+   "row": "Operating Income",
+   "col": "FY2026 Q3",
+   "quote": "¥41,788"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "37,528",
+   "factor": 1,
+   "src": "C34",
+   "row": "Operating Income",
+   "col": "FY2025 Q3",
+   "quote": "¥37,528"
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "12,422",
+   "factor": 1,
+   "src": "C34",
+   "row": "Finance Income 1",
+   "col": "FY2026 Q3",
+   "quote": "12,422"
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "25,688",
+   "factor": 1,
+   "src": "C34",
+   "row": "Finance Income 1",
+   "col": "FY2025 Q3",
+   "quote": "25,688"
+  },
+  {
+   "m": "fin_costs",
+   "period": "current",
+   "raw": "2,942",
+   "factor": 1,
+   "src": "C34",
+   "row": "Finance Costs 2",
+   "col": "FY2026 Q3",
+   "quote": "2,942"
+  },
+  {
+   "m": "fin_costs",
+   "period": "prior",
+   "raw": "2,718",
+   "factor": 1,
+   "src": "C34",
+   "row": "Finance Costs 2",
+   "col": "FY2025 Q3",
+   "quote": "2,718"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "50,992",
+   "factor": 1,
+   "src": "C34",
+   "row": "Income before Income Tax",
+   "col": "FY2026 Q3",
+   "quote": "50,992"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "54,418",
+   "factor": 1,
+   "src": "C34",
+   "row": "Income before Income Tax",
+   "col": "FY2025 Q3",
+   "quote": "54,418"
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "14,087",
+   "factor": 1,
+   "src": "C34",
+   "row": "Tax expense",
+   "col": "FY2026 Q3",
+   "quote": "14,087"
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "16,696",
+   "factor": 1,
+   "src": "C34",
+   "row": "Tax expense",
+   "col": "FY2025 Q3",
+   "quote": "16,696"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "38,133",
+   "factor": 1,
+   "src": "C34",
+   "row": "Net income 3",
+   "col": "FY2026 Q3",
+   "quote": "38,133"
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "38,165",
+   "factor": 1,
+   "src": "C34",
+   "row": "Net income 3",
+   "col": "FY2025 Q3",
+   "quote": "38,165"
+  },
+  {
+   "m": "maple_franchise_yoy",
+   "period": "current",
+   "raw": "72%",
+   "factor": 1,
+   "src": "D2",
+   "row": "MapleStory franchise",
+   "col": "Q3 2026",
+   "quote": "72%"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "622,358",
+   "factor": 1,
+   "src": "C36",
+   "row": "Cash and cash equivalents",
+   "col": "September 30, 2026",
+   "quote": "622,358"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "526,573",
+   "factor": 1,
+   "src": "C35",
+   "row": "Cash and cash equivalents at end of period1",
+   "col": "9 months ended September 30, 2025",
+   "quote": "526,573"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "1,375,120",
+   "factor": 1,
+   "src": "C36",
+   "row": "Total assets",
+   "col": "September 30, 2026",
+   "quote": "1,375,120"
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "568,915",
+   "factor": 1,
+   "src": "C36",
+   "row": "Total liabilities",
+   "col": "September 30, 2026",
+   "quote": "568,915"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "806,205",
+   "factor": 1,
+   "src": "C36",
+   "row": "Total equity",
+   "col": "September 30, 2026",
+   "quote": "806,205"
+  }
+ ]
+}

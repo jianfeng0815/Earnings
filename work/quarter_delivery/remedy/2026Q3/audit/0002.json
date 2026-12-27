@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：CONTROL Resonant近半销售来自美国，平台约PC 55%、主机约45%；近50%玩家为CONTROL新玩家，未转化愿望单240万。",
+   "ok": false,
+   "reason": "仅B12的美国近半销售与平台标签可在本批找到；A5引文不在本批，B13只是相近的Close to half、2.4M表述，不能逐字核验A5的close to 50%与Outstanding wishlists currently stand at 2.4 million；PC ~55% CONSOLES ~45%为图表标签非整句。"
+  },
+  {
+   "text": "分析：CONTROL Q3销量超过对比期及2026年Q1和Q2销量，受CONTROL Resonant上线预热与原作促销带动。",
+   "ok": true,
+   "reason": "B15两条引文均为连续完整句，逐字支持Q3超过comparison period和2026 Q1/Q2，以及CONTROL Resonant上线预热加原作促销gave Control a further lift；因果强度与带动一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B12",
+   "fact": "CONTROL RESONANT 的 PC 端由 Steam 领先、主机端由 PlayStation 领先。",
+   "quote": "Steam led on PC. PlayStation                                                                                                                                        led on consoles."
+  },
+  {
+   "code": "B13",
+   "fact": "CONTROL RESONANT 后续计划以定向行动把约 50% 愿望单转化为销售。",
+   "quote": "Targeted actions to convert ~50%                                                             wishlists into sales"
+  },
+  {
+   "code": "B14",
+   "fact": "ALAN WAKE 2 累计销量 3M+，发行年份为 2023。",
+   "quote": "3M+      2023\nlifetime copies sold           launch year"
+  },
+  {
+   "code": "B14",
+   "fact": "ALAN WAKE 2 的 IP 由 Remedy Entertainment 持有，发行方为 Epic Games。",
+   "quote": "IP owned by Remedy Entertainment\nPublished by Epic Games"
+  },
+  {
+   "code": "B15",
+   "fact": "CONTROL 拥有 20M+ lifetime players，发行年份为 2019。",
+   "quote": "20M+    2019\n lifetime players          launch year"
+  },
+  {
+   "code": "B15",
+   "fact": "CONTROL 的 IP 由 Remedy Entertainment 持有，并由 Remedy Entertainment 发行。",
+   "quote": "IP owned by Remedy Entertainment\nPublished by Remedy Entertainment"
+  },
+  {
+   "code": "B16",
+   "fact": "FBC: FIREBREAK 的发行年份为 2025，且已在 Xbox Game Pass 与 PlayStation Plus 上线/可用。",
+   "quote": "2025        Available\nlaunch year                          In Xbox Game Pass & PlayStation Plus"
+  },
+  {
+   "code": "B17",
+   "fact": "CONTROL Resonant 于 2026 年 9 月 24 日发行。",
+   "quote": "Released Sep 24th, 2026\n\n                                      Max Payne                   CONTROL                          New project\n                                              1&2 remake                          Resonant"
+  }
+ ],
+ "junk": []
+}

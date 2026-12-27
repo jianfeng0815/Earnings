@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《MONSTER STRIKE》ARPU同比上升受线下活动/人气IP联动/原创角色改良支撑；MAU同比仅小幅下降。",
+   "ok": true,
+   "reason": "C.1 的连续完整句逐字支持 MONSTER STRIKE、ARPU 高于上年同季、MAU slight negative YoY 及 supported by/as 的因果；basis 中 B17 的 in-person events 与 IP collaborations 对应线下活动和联动。"
+  },
+  {
+   "text": "分析：线下活动、人气IP联动和原创角色改良支撑ARPU上升；IP联动等举措帮助MAU仅小幅下降。",
+   "ok": true,
+   "reason": "C.1/B17 连续完整句分别用 supported by、thanks to、as ... helped bring back users and attract new ones 支持该运营动作因果；数字/范围与已选 ARPU/MAU 事实一致，不是纯财务复述。"
+  },
+  {
+   "text": "战略指引：《MONSTER STRIKE》印度初始版未获充分接受，计划年底前改版突出弹射玩法乐趣与爽快感。",
+   "ok": true,
+   "reason": "C.2 连续摘录完整句逐字支持 released in India、has not gained sufficient acceptance、will revise the design、fun and exhilaration of slingshot gameplay 与 by the end of the year 的目标状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "C.1",
+   "fact": "Ultra TIPSTAR 于 10 月启动首个 IP 联动，利用 MONSTER STRIKE 等服务经验选择高亲和度 IP，并把联动元素接入 timeline/race chat 等社交功能。",
+   "quote": "in October, Ultra TIPSTAR started running its first-ever IP collaboration. Utilizing the expertise we have built up through MONSTER STRIKE and other services, we are rolling out collaborations with IPs that our users have a high level of affinity for. We have also integrated collaboration elements into social features such as the timeline and race chat."
+  },
+  {
+   "code": "C.1",
+   "fact": "EBITDA 同比增 53.8% 至 JPY 13.4 billion；除销售增加外，主要因素为《MONSTER STRIKE》日本成本优化进展。",
+   "quote": "EBITDA increased 53.8% year-over-year to JPY 13.4 billion. In addition to increased sales, the main factor was progress in cost optimization for MONSTER STRIKE in Japan."
+  },
+  {
+   "code": "C.1",
+   "fact": "《MONSTER STRIKE》等服务的旺季集中在新年假期，公司称会在任何重新评估前检视结果。",
+   "quote": "Since the peak season for MONSTER STRIKE and other services is concentrated around the New Year holidays, we will assess the results before any reevaluation."
+  }
+ ],
+ "junk": []
+}

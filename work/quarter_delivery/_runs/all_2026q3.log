@@ -1,0 +1,37 @@
+UNITS 32 workers 8 inner 3 apply False
+  ('bandai', '2026Q3', 4, 69640, 3)
+  ('bilibili', '2026Q3', 3, 89799, 3)
+  ('capcom', '2026Q3', 3, 64969, 2)
+  ('cdprojekt', '2026Q3', 5, 422943, 14)
+  ('century', '2026Q3', 1, 25691, 1)
+  ('cyberagent', '2026Q3', 4, 107362, 4)
+  ('dena', '2026Q3', 4, 99759, 4)
+  ('embracer', '2026Q3', 2, 229481, 8)
+  ('gbits', '2026Q3', 1, 38745, 2)
+  ('giant', '2026Q3', 1, 26933, 1)
+ROUND 1 todo 26 recheck False
+DONE kingsoft 2026Q3 pass None errors None rc 2 s 62.6
+DONE giant 2026Q3 pass True errors 0 rc 0 s 125.4
+DONE dena 2026Q3 pass None errors None rc 2 s 281.6
+DONE kaiying 2026Q3 pass False errors 3 rc 0 s 397.6
+DONE cyberagent 2026Q3 pass False errors 13 rc 0 s 414.3
+DONE gungho 2026Q3 pass False errors 2 rc 0 s 788.4
+DONE embracer 2026Q3 pass False errors 5 rc 0 s 982.5
+DONE koeitecmo 2026Q3 pass False errors 18 rc 0 s 957.0
+DONE mixi 2026Q3 pass False errors 2 rc 0 s 775.0
+DONE konami 2026Q3 pass False errors 6 rc 0 s 1088.9
+DONE kakaogames 2026Q3 pass False errors 11 rc 0 s 1477.8
+DONE neowiz 2026Q3 pass False errors 26 rc 0 s 1069.6
+DONE perfect 2026Q3 pass True errors 0 rc 0 s 435.0
+DONE playtika 2026Q3 pass False errors 6 rc 0 s 321.3
+DONE paradox 2026Q3 pass True errors 0 rc 0 s 788.0
+DONE shenzhou 2026Q3 pass True errors 0 rc 0 s 169.4
+DONE sea 2026Q3 pass False errors 1 rc 0 s 456.9
+DONE remedy 2026Q3 pass False errors 6 rc 0 s 805.0
+DONE ncsoft 2026Q3 pass False errors 38 rc 0 s 2086.2
+DONE nexon 2026Q3 pass False errors 3 rc 0 s 1571.9
+DONE pearlabyss 2026Q3 pass False errors 48 rc 0 s 1741.4
+DONE netmarble 2026Q3 pass False errors 4 rc 0 s 2024.0
+DONE square 2026Q3 pass True errors 0 rc 0 s 900.6
+DONE shiftup 2026Q3 pass False errors 7 rc 0 s 1294.2
+DONE segasammy 2026Q3 pass False errors 12 rc 0 s 1558.3

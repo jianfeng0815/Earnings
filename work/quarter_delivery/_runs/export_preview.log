@@ -1,0 +1,112 @@
+PASS_UNITS 20 ['bandai', 'bilibili', 'capcom', 'cdprojekt', 'century', 'cyberagent', 'embracer', 'gbits', 'giant', 'gungho', 'kaiying', 'kakaogames', 'koeitecmo', 'konami', 'mixi', 'neowiz', 'netease', 'paradox', 'perfect', 'playtika']
+APPLY bandai 2026Q3 facts 11 info 8
+APPLY bilibili 2026Q3 facts 39 info 5
+APPLY capcom 2026Q3 facts 9 info 7
+APPLY cdprojekt 2026Q3 facts 37 info 8
+APPLY century 2026Q3 facts 17 info 0
+APPLY cyberagent 2026Q3 facts 26 info 1
+APPLY embracer 2026Q3 facts 40 info 6
+APPLY gbits 2026Q3 facts 19 info 5
+APPLY giant 2026Q3 facts 18 info 0
+APPLY gungho 2026Q3 facts 6 info 5
+APPLY kaiying 2026Q3 facts 21 info 1
+APPLY kakaogames 2026Q3 facts 34 info 8
+APPLY koeitecmo 2026Q3 facts 36 info 5
+APPLY konami 2026Q3 facts 5 info 7
+APPLY mixi 2026Q3 facts 30 info 6
+APPLY neowiz 2026Q3 facts 17 info 5
+APPLY paradox 2026Q3 facts 38 info 6
+APPLY perfect 2026Q3 facts 13 info 5
+APPLY playtika 2026Q3 facts 37 info 3
+PAGE_FIX bandai 0 2
+PAGE_FIX bilibili 1 4
+PAGE_FIX capcom 0 2
+PAGE_FIX cdprojekt 0 3
+BUILD_COMPANIES 42
+tencent: facts=539 info=77 ok=132 chk=0 err=0
+netease: facts=428 info=86 ok=126 chk=0 err=0
+sony: facts=496 info=82 ok=158 chk=8 err=0
+nintendo: facts=619 info=75 ok=142 chk=0 err=0
+microsoft: facts=178 info=54 ok=45 chk=4 err=0
+ea: facts=365 info=67 ok=100 chk=0 err=0
+taketwo: facts=826 info=87 ok=350 chk=7 err=0
+roblox: facts=1094 info=85 ok=436 chk=4 err=0
+krafton: facts=575 info=88 ok=269 chk=2 err=0
+nexon: facts=62 info=8 ok=0 chk=0 err=0
+capcom: facts=9 info=15 ok=0 chk=0 err=0
+37: facts=406 info=42 ok=142 chk=1 err=0
+century: facts=534 info=18 ok=134 chk=1 err=0
+gbits: facts=391 info=54 ok=71 chk=4 err=0
+perfect: facts=550 info=34 ok=122 chk=0 err=0
+bilibili: facts=683 info=62 ok=118 chk=37 err=0
+bandai: facts=528 info=39 ok=82 chk=0 err=0
+square: facts=413 info=68 ok=42 chk=0 err=0
+segasammy: facts=476 info=65 ok=88 chk=1 err=0
+ubisoft: facts=658 info=86 ok=174 chk=9 err=0
+ncsoft: facts=299 info=68 ok=58 chk=0 err=0
+netmarble: facts=529 info=74 ok=124 chk=6 err=0
+sea: facts=787 info=64 ok=200 chk=45 err=0
+cdprojekt: facts=398 info=71 ok=45 chk=46 err=0
+giant: facts=83 info=4 ok=0 chk=0 err=0
+kaiying: facts=80 info=8 ok=0 chk=0 err=0
+shenzhou: facts=0 info=0 ok=0 chk=0 err=0
+cyberagent: facts=66 info=9 ok=0 chk=0 err=0
+konami: facts=5 info=7 ok=0 chk=0 err=0
+koeitecmo: facts=36 info=5 ok=0 chk=0 err=0
+embracer: facts=82 info=14 ok=0 chk=0 err=0
+pearlabyss: facts=0 info=0 ok=0 chk=0 err=0
+wemade: facts=0 info=0 ok=0 chk=0 err=0
+neowiz: facts=17 info=5 ok=0 chk=0 err=0
+gungho: facts=6 info=5 ok=0 chk=0 err=0
+mixi: facts=30 info=6 ok=0 chk=0 err=0
+paradox: facts=38 info=6 ok=0 chk=0 err=0
+remedy: facts=0 info=0 ok=0 chk=0 err=0
+playtika: facts=37 info=3 ok=0 chk=0 err=0
+shiftup: facts=381 info=59 ok=55 chk=12 err=0
+kakaogames: facts=502 info=63 ok=84 chk=28 err=0
+dena: facts=423 info=38 ok=96 chk=8 err=0
+saved work\quarter_delivery\_export_preview.xlsx
+
+SHEET tencent R数字 30 R文本 10 本季数字 50 要点 8
+SHEET netease R数字 22 R文本 10 本季数字 37 要点 8
+SHEET sony R数字 22 R文本 10 本季数字 22 要点 8
+SHEET nintendo R数字 38 R文本 9 本季数字 58 要点 7
+SHEET microsoft R数字 11 R文本 7 本季数字 9 要点 5
+SHEET ea R数字 2 R文本 2 本季数字 0 要点 0
+SHEET taketwo R数字 70 R文本 10 本季数字 125 要点 8
+SHEET roblox R数字 49 R文本 10 本季数字 495 要点 8
+SHEET krafton R数字 30 R文本 10 本季数字 62 要点 8
+SHEET nexon R数字 37 R文本 10 本季数字 62 要点 8
+SHEET capcom R数字 9 R文本 9 本季数字 9 要点 7
+SHEET 37 R数字 18 R文本 7 本季数字 25 要点 5
+SHEET century R数字 19 R文本 2 本季数字 17 要点 0
+SHEET gbits R数字 21 R文本 7 本季数字 19 要点 5
+SHEET perfect R数字 15 R文本 7 本季数字 13 要点 5
+SHEET bilibili R数字 41 R文本 7 本季数字 39 要点 5
+SHEET bandai R数字 11 R文本 10 本季数字 11 要点 8
+SHEET square R数字 10 R文本 8 本季数字 39 要点 6
+SHEET segasammy R数字 30 R文本 7 本季数字 54 要点 5
+SHEET ubisoft R数字 48 R文本 10 本季数字 73 要点 8
+SHEET ncsoft R数字 37 R文本 9 本季数字 54 要点 7
+SHEET netmarble R数字 39 R文本 9 本季数字 63 要点 7
+SHEET sea R数字 42 R文本 7 本季数字 75 要点 5
+SHEET cdprojekt R数字 37 R文本 10 本季数字 37 要点 8
+SHEET giant R数字 18 R文本 2 本季数字 18 要点 0
+SHEET kaiying R数字 21 R文本 3 本季数字 21 要点 1
+SHEET shenzhou R数字 0 R文本 2 本季数字 0 要点 0
+SHEET cyberagent R数字 26 R文本 3 本季数字 26 要点 1
+SHEET konami R数字 5 R文本 9 本季数字 5 要点 7
+SHEET koeitecmo R数字 36 R文本 7 本季数字 36 要点 5
+SHEET embracer R数字 40 R文本 8 本季数字 40 要点 6
+SHEET pearlabyss R数字 0 R文本 2 本季数字 0 要点 0
+SHEET wemade R数字 0 R文本 2 本季数字 0 要点 0
+SHEET neowiz R数字 17 R文本 7 本季数字 17 要点 5
+SHEET gungho R数字 6 R文本 7 本季数字 6 要点 5
+SHEET mixi R数字 30 R文本 8 本季数字 30 要点 6
+SHEET paradox R数字 38 R文本 8 本季数字 38 要点 6
+SHEET remedy R数字 0 R文本 2 本季数字 0 要点 0
+SHEET playtika R数字 37 R文本 5 本季数字 37 要点 3
+SHEET shiftup R数字 35 R文本 9 本季数字 49 要点 7
+SHEET kakaogames R数字 34 R文本 10 本季数字 34 要点 8
+SHEET dena R数字 40 R文本 6 本季数字 70 要点 4
+CHECK {'sheets': 42, 'items_checked': 1254, 'errors': 0}

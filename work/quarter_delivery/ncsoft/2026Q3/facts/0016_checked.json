@@ -1,0 +1,52 @@
+{
+ "facts": [
+  {
+   "m": "liquid_fa",
+   "period": "current",
+   "raw": "1,611,101",
+   "factor": 1,
+   "src": "A168",
+   "row": "유동성 위험의 관리를 위해 보유하는 금융자산",
+   "col": "유동성 위험",
+   "quote": "유동성 위험의 관리를 위해 보유하는 금융자산                                     1,611,101",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 168
+  },
+  {
+   "m": "cur_liab",
+   "period": "current",
+   "raw": "442,605",
+   "factor": 1,
+   "src": "A168",
+   "row": "유동 부채",
+   "col": "유동성 위험",
+   "quote": "유동 부채                                                                    442,605",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 168
+  },
+  {
+   "m": "bonds",
+   "period": "current",
+   "raw": "39,959,865",
+   "factor": 0.001,
+   "src": "A170",
+   "row": "금융부채",
+   "col": "사채",
+   "quote": "금융부채               39,959,865",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 170
+  },
+  {
+   "m": "debt_ratio",
+   "period": "current",
+   "raw": "0.1917",
+   "factor": 100,
+   "src": "A169",
+   "row": "부채비율",
+   "col": "공시금액",
+   "quote": "부채비율                                                                      0.1917",
+   "file": "2026Q3_earnings_NCSOFT_DART_분기보고서_2026.09.txt",
+   "page": 169
+  }
+ ]
+}

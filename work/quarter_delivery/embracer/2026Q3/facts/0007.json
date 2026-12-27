@@ -1,0 +1,144 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "4,127",
+   "factor": 1,
+   "src": "B17",
+   "row": "Net sales",
+   "col": "Q2",
+   "quote": "4,127"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "3,628",
+   "factor": 1,
+   "src": "B17",
+   "row": "Net sales",
+   "col": "Q2",
+   "quote": "3,628"
+  },
+  {
+   "m": "cash_ebit",
+   "period": "current",
+   "raw": "203",
+   "factor": 1,
+   "src": "B18",
+   "row": "Cash EBIT",
+   "col": "Q2",
+   "quote": "Cash EBIT                                 203         -66       925         511"
+  },
+  {
+   "m": "cash_ebit",
+   "period": "prior",
+   "raw": "-66",
+   "factor": 1,
+   "src": "B18",
+   "row": "Cash EBIT",
+   "col": "Q2",
+   "quote": "Cash EBIT                                 203         -66       925         511"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "933",
+   "factor": 1,
+   "src": "B18",
+   "row": "Adjusted EBITDA",
+   "col": "Q2",
+   "quote": "Adjusted EBITDA                            933       806       3,955       3,757"
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "prior",
+   "raw": "806",
+   "factor": 1,
+   "src": "B18",
+   "row": "Adjusted EBITDA",
+   "col": "Q2",
+   "quote": "Adjusted EBITDA                            933       806       3,955       3,757"
+  },
+  {
+   "m": "capex",
+   "period": "current",
+   "raw": "-681",
+   "factor": -1,
+   "src": "B18",
+   "row": "Capex",
+   "col": "Q2",
+   "quote": "Capex                                                -681       -805        -2,819      -3,002"
+  },
+  {
+   "m": "capex",
+   "period": "prior",
+   "raw": "-805",
+   "factor": -1,
+   "src": "B18",
+   "row": "Capex",
+   "col": "Q2",
+   "quote": "Capex                                                -681       -805        -2,819      -3,002"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "current",
+   "raw": "55",
+   "factor": 1,
+   "src": "B18",
+   "row": "Free Cash Flow after working capital1",
+   "col": "Q2",
+   "quote": "Free Cash Flow after working capital1              55       -508        755        -193"
+  },
+  {
+   "m": "fcf_after_wc",
+   "period": "prior",
+   "raw": "-508",
+   "factor": 1,
+   "src": "B18",
+   "row": "Free Cash Flow after working capital1",
+   "col": "Q2",
+   "quote": "Free Cash Flow after working capital1              55       -508        755        -193"
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "4,830",
+   "factor": 1,
+   "src": "B18",
+   "row": "Cash",
+   "col": "Sept. 30, 2026",
+   "quote": "Cash                                           4,830         6,127"
+  },
+  {
+   "m": "cash",
+   "period": "prior",
+   "raw": "6,127",
+   "factor": 1,
+   "src": "B18",
+   "row": "Cash",
+   "col": "Sept. 30, 2025",
+   "quote": "Cash                                           4,830         6,127"
+  },
+  {
+   "m": "net_cash",
+   "period": "current",
+   "raw": "3,267",
+   "factor": 1,
+   "src": "B18",
+   "row": "Net Cash",
+   "col": "Sept. 30, 2026",
+   "quote": "Net Cash                                      3,267       4,237"
+  },
+  {
+   "m": "net_cash",
+   "period": "prior",
+   "raw": "4,237",
+   "factor": 1,
+   "src": "B18",
+   "row": "Net Cash",
+   "col": "Sept. 30, 2025",
+   "quote": "Net Cash                                      3,267       4,237"
+  }
+ ]
+}

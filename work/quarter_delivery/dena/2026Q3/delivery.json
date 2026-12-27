@@ -1,0 +1,30 @@
+{
+ "slug": "dena",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 44,
+  "batches": 4,
+  "source_chars": 100600,
+  "input_tokens": 76809,
+  "output_tokens": 183312,
+  "calls": 12,
+  "candidates": 7,
+  "facts": 65,
+  "facts_merged": 65,
+  "items": 5,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 2,
+  "audit_missing_rejected_by_content_rules": 0,
+  "read_batches_without_candidates": 6
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_DeNA_Q2_FY2027_Consolidated_Financial_Results.txt",
+  "2026Q3_earnings_DeNA_Q2_FY2027_Operating_Results.txt",
+  "2026Q3_presentation_DeNA_Presentation.txt",
+  "2026Q3_transcript_DeNA_Q2_FY2027_Results_Briefing_Transcript.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

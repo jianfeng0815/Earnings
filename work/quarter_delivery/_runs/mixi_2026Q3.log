@@ -1,0 +1,22 @@
+UNIT mixi 2026Q3 files 3 blocks 76 chars 156478 batches 5
+READ mixi 2026Q3 (1, 1, 1)
+READ mixi 2026Q3 (0, 2, 2)
+READ mixi 2026Q3 (2, 6, 6)
+READ mixi 2026Q3 (3, 5, 5)
+READ mixi 2026Q3 (4, 4, 4)
+FACTS mixi 2026Q3 (0, 11, 11)
+FACTS mixi 2026Q3 (1, 48, 22)
+FACTS mixi 2026Q3 (2, 68, 44)
+FACTS mixi 2026Q3 (4, 1, 1)
+FACTS mixi 2026Q3 (3, 47, 0)
+ASSEMBLE mixi 2026Q3 candidates 18 items 6
+AUDIT mixi 2026Q3 (0, 0, 1)
+AUDIT mixi 2026Q3 (1, 0, 3)
+AUDIT mixi 2026Q3 (2, 2, 1)
+AUDIT mixi 2026Q3 (3, 3, 3)
+AUDIT mixi 2026Q3 (4, 3, 3)
+VERIFY mixi 2026Q3 pass False errors 2 stats {'blocks': 76, 'batches': 5, 'source_chars': 157587, 'input_tokens': 111771, 'output_tokens': 305122, 'calls': 16, 'candidates': 18, 'facts': 60, 'facts_merged': 60, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 11, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 5}
+  ERR 复核发现未进表的重点: TIPSTAR 净销售额同比下降 0.1%；原因是考虑营销法规而抑制了获取新用户的投资。 (B10)
+  ERR 复核发现未进表的重点: 10月，TIPSTAR 启动其首个 IP 联动 ULTRA TIPSTAR。 (B11)
+
+=== STDERR ===

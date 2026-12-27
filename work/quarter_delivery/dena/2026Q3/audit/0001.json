@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《Pokémon Trading Card Game Pocket》Q2平均MAU约2100万，海外虚拟货币消费近70%。",
+   "ok": true,
+   "reason": "B6两行是连续摘录并覆盖完整句，逐字支持产品名、In Q2、average MAU of approx. 21 million及overseas virtual currency consumption of nearly 70%，属于产品KPI。"
+  },
+  {
+   "text": "分析：《Pokémon Trading Card Game Pocket》趋势为同比环比驱动因素，故Q2产品数据可解释游戏业务波动。",
+   "ok": false,
+   "reason": "B6只说trends were the primary driver of both YoY and QoQ及Q2数据；要点新增“故Q2产品数据可解释游戏业务波动”的因果，D.1引文不在本批原文块且末句在21 million处截断，不能核验连续整句/答者。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B6",
+   "fact": "本季《Pokémon Trading Card Game Pocket》继续多层举措（含活动与推广）以驱动登录频率、留存率并维持稳定MAU，同时在制定跨至下一财年的中期用户活跃度维持/增强措施。",
+   "quote": "For Pokémon Trading Card Game Pocket, continuing multi-layered initiatives—including events & promotions—to drive login\n     frequency and retention rates and maintain steady MAU, while developing measures into next fiscal year to maintain and\n    enhance medium term user activity"
+  }
+ ],
+ "junk": [
+  {
+   "text": "分析：《Pokémon Trading Card Game Pocket》趋势为同比环比驱动因素，故Q2产品数据可解释游戏业务波动。",
+   "reason": "不是逐字支持的产品事实；与引文不一致的因果/强度，且D.1引文无法作为本批原文块的连续整句核验。"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+UNIT dena 2026Q3 files 4 blocks 44 chars 99759 batches 4
+READ dena 2026Q3 (0, 1, 1)
+READ dena 2026Q3 (3, 0, 0)
+READ dena 2026Q3 (1, 2, 2)
+READ dena 2026Q3 (2, 4, 4)
+FACTS dena 2026Q3 (2, 1, 1)
+FACTS dena 2026Q3 (3, 0, 0)
+FACTS dena 2026Q3 (1, 25, 25)
+FACTS dena 2026Q3 (0, 42, 42)
+FACTS_DEFER dena 2026Q3 batches [3] elapsed 167
+UNIT_DEFER dena 2026Q3 facts 1
+
+=== STDERR ===

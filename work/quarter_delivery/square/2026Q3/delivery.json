@@ -1,0 +1,32 @@
+{
+ "slug": "square",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 63,
+  "batches": 6,
+  "source_chars": 179374,
+  "input_tokens": 119320,
+  "output_tokens": 338115,
+  "calls": 19,
+  "candidates": 47,
+  "facts": 6,
+  "facts_merged": 6,
+  "items": 8,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 24,
+  "audit_missing_rejected_by_content_rules": 4,
+  "read_batches_without_candidates": 6
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Square Enix_2QFY27_Press_Release.txt",
+  "2026Q3_earnings_Square Enix_Financial_Results.txt",
+  "2026Q3_earnings_Square Enix_FY27_Forecast_Revision_Notice.txt",
+  "2026Q3_presentation_Square Enix_2QFY27_Results_Briefing_Slides.txt",
+  "2026Q3_presentation_Square Enix_Medium-Term_Plan_Progress_Report.txt",
+  "2026Q3_transcript_Square Enix_Briefing.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

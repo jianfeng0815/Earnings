@@ -1,0 +1,594 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "261,345",
+   "factor": 1,
+   "src": "C56",
+   "row": "Net Sales",
+   "col": "2026Q3",
+   "quote": "Net Sales  261,345  242,037  8.0%  230,688  13.3%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "242,037",
+   "factor": 1,
+   "src": "C56",
+   "row": "Net Sales",
+   "col": "2025Q3",
+   "quote": "Net Sales  261,345  242,037  8.0%  230,688  13.3%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "72,579",
+   "factor": 1,
+   "src": "C56",
+   "row": "Gross profit",
+   "col": "2026Q3",
+   "quote": "Gross profit  72,579  80,745  -10.1%  65,183  11.3%"
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "80,745",
+   "factor": 1,
+   "src": "C56",
+   "row": "Gross profit",
+   "col": "2025Q3",
+   "quote": "Gross profit  72,579  80,745  -10.1%  65,183  11.3%"
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "62,779",
+   "factor": 1,
+   "src": "C56",
+   "row": "SG&A expenses",
+   "col": "2026Q3",
+   "quote": "SG&A expenses  62,779  57,842  8.5%  50,193  25.1%"
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "57,842",
+   "factor": 1,
+   "src": "C56",
+   "row": "SG&A expenses",
+   "col": "2025Q3",
+   "quote": "SG&A expenses  62,779  57,842  8.5%  50,193  25.1%"
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "9,799",
+   "factor": 1,
+   "src": "C56",
+   "row": "Operating income",
+   "col": "2026Q3",
+   "quote": "Operating income  9,799  22,903  -57.2%  14,990  -34.6%"
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "22,903",
+   "factor": 1,
+   "src": "C56",
+   "row": "Operating income",
+   "col": "2025Q3",
+   "quote": "Operating income  9,799  22,903  -57.2%  14,990  -34.6%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "9,701",
+   "factor": 1,
+   "src": "C56",
+   "row": "Ordinary income",
+   "col": "2026Q3",
+   "quote": "Ordinary income  9,701  23,111  -58.0%  15,262  -36.4%"
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "23,111",
+   "factor": 1,
+   "src": "C56",
+   "row": "Ordinary income",
+   "col": "2025Q3",
+   "quote": "Ordinary income  9,701  23,111  -58.0%  15,262  -36.4%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "current",
+   "raw": "1,530",
+   "factor": 1,
+   "src": "C56",
+   "row": "Extraordinary income",
+   "col": "2026Q3",
+   "quote": "Extraordinary income  1,530  59  2490.4%"
+  },
+  {
+   "m": "extra_gain",
+   "period": "prior",
+   "raw": "59",
+   "factor": 1,
+   "src": "C56",
+   "row": "Extraordinary income",
+   "col": "2025Q3",
+   "quote": "Extraordinary income  1,530  59  2490.4%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "current",
+   "raw": "1,496",
+   "factor": 1,
+   "src": "C56",
+   "row": "Extraordinary loss",
+   "col": "2026Q3",
+   "quote": "Extraordinary loss  1,496  3,700  -59.5%"
+  },
+  {
+   "m": "extra_loss",
+   "period": "prior",
+   "raw": "3,700",
+   "factor": 1,
+   "src": "C56",
+   "row": "Extraordinary loss",
+   "col": "2025Q3",
+   "quote": "Extraordinary loss  1,496  3,700  -59.5%"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "188766",
+   "factor": 1,
+   "src": "B2",
+   "row": "Cost of sales",
+   "col": "2026Q3",
+   "quote": "Cost of sales|157404|166278|323682|165504|489186|188766|677952"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "9736",
+   "factor": 1,
+   "src": "B2",
+   "row": "Profit before income taxes",
+   "col": "2026Q3",
+   "quote": "Profit before income taxes|23982|28274|52256|14607|66863|9736|76599"
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "1167",
+   "factor": 1,
+   "src": "B2",
+   "row": "Total income tax",
+   "col": "2026Q3",
+   "quote": "Total income tax|8000|8672|16672|4183|20855|1167|22022"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "8569",
+   "factor": 1,
+   "src": "B2",
+   "row": "Profit",
+   "col": "2026Q3",
+   "quote": "四半期純利益|Profit|15982|19602|35584|10423|46007|8569|54576"
+  },
+  {
+   "m": "nci_profit",
+   "period": "current",
+   "raw": "1603",
+   "factor": 1,
+   "src": "B2",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "2026Q3",
+   "quote": "Profit attributable to non-controlling interests|3519|4729|8248|1724|9972|1603|11575"
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "6966",
+   "factor": 1,
+   "src": "B2",
+   "row": "Profit attributable to owners of the parent",
+   "col": "2026Q3",
+   "quote": "Profit attributable to owners of the parent|12462|14874|27336|8699|36035|6966|43001"
+  },
+  {
+   "m": "seg_media_rev",
+   "period": "current",
+   "raw": "66,114",
+   "factor": 1,
+   "src": "D1",
+   "row": "Media & IP Business  メディア&IP事業",
+   "col": "2026Q3",
+   "quote": "Media & IP Business  メディア&IP事業  55,638  57,083  56,192  62,629  231,543  62,617  62,194  59,118  66,114  250,045"
+  },
+  {
+   "m": "seg_media_rev",
+   "period": "prior",
+   "raw": "62,629",
+   "factor": 1,
+   "src": "D1",
+   "row": "Media & IP Business  メディア&IP事業",
+   "col": "2025Q3",
+   "quote": "Media & IP Business  メディア&IP事業  55,638  57,083  56,192  62,629  231,543  62,617  62,194  59,118  66,114  250,045"
+  },
+  {
+   "m": "seg_ad_rev",
+   "period": "prior",
+   "raw": "114,472",
+   "factor": 1,
+   "src": "D1",
+   "row": "Internet Advertisement Business  インターネット広告事業",
+   "col": "2025Q3",
+   "quote": "Internet Advertisement Business  インターネット広告事業  117,792  117,564  111,391  114,472  461,220  114,642  127,706  121,338  12"
+  },
+  {
+   "m": "seg_game_rev",
+   "period": "current",
+   "raw": "83,974",
+   "factor": 1,
+   "src": "D1",
+   "row": "Game Business  ゲーム事業",
+   "col": "2026Q3",
+   "quote": "Game Business  ゲーム事業  38,247  51,465  50,651  76,346  216,710  64,722  67,504  61,164  83,974  277,365"
+  },
+  {
+   "m": "seg_game_rev",
+   "period": "prior",
+   "raw": "76,346",
+   "factor": 1,
+   "src": "D1",
+   "row": "Game Business  ゲーム事業",
+   "col": "2025Q3",
+   "quote": "Game Business  ゲーム事業  38,247  51,465  50,651  76,346  216,710  64,722  67,504  61,164  83,974  277,365"
+  },
+  {
+   "m": "seg_invest_rev",
+   "period": "current",
+   "raw": "114",
+   "factor": 1,
+   "src": "D1",
+   "row": "Investment Development Business  投資育成事業",
+   "col": "2026Q3",
+   "quote": "Investment Development Business  投資育成事業  465  163  806  228  1,663  209  26  8  114  358"
+  },
+  {
+   "m": "seg_invest_rev",
+   "period": "prior",
+   "raw": "228",
+   "factor": 1,
+   "src": "D1",
+   "row": "Investment Development Business  投資育成事業",
+   "col": "2025Q3",
+   "quote": "Investment Development Business  投資育成事業  465  163  806  228  1,663  209  26  8  114  358"
+  },
+  {
+   "m": "seg_media_op",
+   "period": "current",
+   "raw": "1,626",
+   "factor": 1,
+   "src": "D1",
+   "row": "Media & IP Business  メディア&IP事業",
+   "col": "2026Q3",
+   "quote": "Media & IP Business  メディア&IP事業  1,416  3,313  2,278  282  7,291  4,900  5,496  2,781  1,626  14,804"
+  },
+  {
+   "m": "seg_media_op",
+   "period": "prior",
+   "raw": "282",
+   "factor": 1,
+   "src": "D1",
+   "row": "Media & IP Business  メディア&IP事業",
+   "col": "2025Q3",
+   "quote": "Media & IP Business  メディア&IP事業  1,416  3,313  2,278  282  7,291  4,900  5,496  2,781  1,626  14,804"
+  },
+  {
+   "m": "seg_ad_op",
+   "period": "current",
+   "raw": "3,096",
+   "factor": 1,
+   "src": "D1",
+   "row": "Internet Advertisement Business  インターネット広告事業",
+   "col": "2026Q3",
+   "quote": "Internet Advertisement Business  インターネット広告事業  6,012  6,052  3,632  1,904  17,602  4,379  6,896  4,149  3,096  18,521"
+  },
+  {
+   "m": "seg_ad_op",
+   "period": "prior",
+   "raw": "1,904",
+   "factor": 1,
+   "src": "D1",
+   "row": "Internet Advertisement Business  インターネット広告事業",
+   "col": "2025Q3",
+   "quote": "Internet Advertisement Business  インターネット広告事業  6,012  6,052  3,632  1,904  17,602  4,379  6,896  4,149  3,096  18,521"
+  },
+  {
+   "m": "seg_game_op",
+   "period": "current",
+   "raw": "9,097",
+   "factor": 1,
+   "src": "D1",
+   "row": "Game Business  ゲーム事業",
+   "col": "2026Q3",
+   "quote": "Game Business  ゲーム事業  3,352  15,355  16,454  24,901  60,063  17,675  20,921  12,326  9,097  60,021"
+  },
+  {
+   "m": "seg_game_op",
+   "period": "prior",
+   "raw": "24,901",
+   "factor": 1,
+   "src": "D1",
+   "row": "Game Business  ゲーム事業",
+   "col": "2025Q3",
+   "quote": "Game Business  ゲーム事業  3,352  15,355  16,454  24,901  60,063  17,675  20,921  12,326  9,097  60,021"
+  },
+  {
+   "m": "seg_invest_op",
+   "period": "current",
+   "raw": "-358",
+   "factor": 1,
+   "src": "D1",
+   "row": "Investment Development Business  投資育成事業",
+   "col": "2026Q3",
+   "quote": "Investment Development Business  投資育成事業  85  -835  -111  -654  -1,515  -552  -212  -884  -358  -2,007"
+  },
+  {
+   "m": "seg_invest_op",
+   "period": "prior",
+   "raw": "-654",
+   "factor": 1,
+   "src": "D1",
+   "row": "Investment Development Business  投資育成事業",
+   "col": "2025Q3",
+   "quote": "Investment Development Business  投資育成事業  85  -835  -111  -654  -1,515  -552  -212  -884  -358  -2,007"
+  },
+  {
+   "m": "seg_op_adj",
+   "period": "current",
+   "raw": "-3,661",
+   "factor": 1,
+   "src": "D1",
+   "row": "Adjustment Amount  調整額",
+   "col": "2026Q3",
+   "quote": "Adjustment Amount  調整額  -2,566  -3,017  -2,625  -3,531  -11,740  -3,008  -4,037  -3,383  -3,661  -14,090"
+  },
+  {
+   "m": "seg_op_adj",
+   "period": "prior",
+   "raw": "-3,531",
+   "factor": 1,
+   "src": "D1",
+   "row": "Adjustment Amount  調整額",
+   "col": "2025Q3",
+   "quote": "Adjustment Amount  調整額  -2,566  -3,017  -2,625  -3,531  -11,740  -3,008  -4,037  -3,383  -3,661  -14,090"
+  },
+  {
+   "m": "special_incentive",
+   "period": "current",
+   "raw": "-3,203",
+   "factor": -1,
+   "src": "D1",
+   "row": "Special incentives  特別インセンティブ",
+   "col": "2026Q3",
+   "quote": "Special incentives  特別インセンティブ  -  -  -  -3,604  -3,604  -  -  -  -3,203  -3,203"
+  },
+  {
+   "m": "special_incentive",
+   "period": "prior",
+   "raw": "-3,604",
+   "factor": -1,
+   "src": "D1",
+   "row": "Special incentives  特別インセンティブ",
+   "col": "2025Q3",
+   "quote": "Special incentives  特別インセンティブ  -  -  -  -3,604  -3,604  -  -  -  -3,203  -3,203"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "595,826",
+   "factor": 1,
+   "src": "C57",
+   "row": "Total assets",
+   "col": "2026Q3",
+   "quote": "Total assets  595,826  557,162  6.9%  551,172  8.1%"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "557,162",
+   "factor": 1,
+   "src": "C57",
+   "row": "Total assets",
+   "col": "2025Q3",
+   "quote": "Total assets  595,826  557,162  6.9%  551,172  8.1%"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "414,937",
+   "factor": 1,
+   "src": "C57",
+   "row": "Current assets",
+   "col": "2026Q3",
+   "quote": "Current assets  414,937  390,215  6.3%  374,093  10.9%"
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "390,215",
+   "factor": 1,
+   "src": "C57",
+   "row": "Current assets",
+   "col": "2025Q3",
+   "quote": "Current assets  414,937  390,215  6.3%  374,093  10.9%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "current",
+   "raw": "234,222",
+   "factor": 1,
+   "src": "C57",
+   "row": "(Cash deposits)",
+   "col": "2026Q3",
+   "quote": "(Cash deposits)  234,222  229,849  1.9%  212,081  10.4%"
+  },
+  {
+   "m": "cash_deposits",
+   "period": "prior",
+   "raw": "229,849",
+   "factor": 1,
+   "src": "C57",
+   "row": "(Cash deposits)",
+   "col": "2025Q3",
+   "quote": "(Cash deposits)  234,222  229,849  1.9%  212,081  10.4%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "current",
+   "raw": "180,860",
+   "factor": 1,
+   "src": "C57",
+   "row": "Fixed assets",
+   "col": "2026Q3",
+   "quote": "Fixed assets  180,860  166,908  8.4%  177,047  2.2%"
+  },
+  {
+   "m": "fixed_assets",
+   "period": "prior",
+   "raw": "166,908",
+   "factor": 1,
+   "src": "C57",
+   "row": "Fixed assets",
+   "col": "2025Q3",
+   "quote": "Fixed assets  180,860  166,908  8.4%  177,047  2.2%"
+  },
+  {
+   "m": "current_liab",
+   "period": "current",
+   "raw": "189,304",
+   "factor": 1,
+   "src": "C57",
+   "row": "Current liabilities",
+   "col": "2026Q3",
+   "quote": "Current liabilities  189,304  177,791  6.5%  147,059  28.7%"
+  },
+  {
+   "m": "current_liab",
+   "period": "prior",
+   "raw": "177,791",
+   "factor": 1,
+   "src": "C57",
+   "row": "Current liabilities",
+   "col": "2025Q3",
+   "quote": "Current liabilities  189,304  177,791  6.5%  147,059  28.7%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "current",
+   "raw": "106,458",
+   "factor": 1,
+   "src": "C57",
+   "row": "Fixed liabilities",
+   "col": "2026Q3",
+   "quote": "Fixed liabilities  106,458  103,689  2.7%  106,215  0.2%"
+  },
+  {
+   "m": "fixed_liab",
+   "period": "prior",
+   "raw": "103,689",
+   "factor": 1,
+   "src": "C57",
+   "row": "Fixed liabilities",
+   "col": "2025Q3",
+   "quote": "Fixed liabilities  106,458  103,689  2.7%  106,215  0.2%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "current",
+   "raw": "200,592",
+   "factor": 1,
+   "src": "C57",
+   "row": "Shareholders' equity",
+   "col": "2026Q3",
+   "quote": "Shareholders' equity  200,592  166,285  20.6%  194,902  2.9%"
+  },
+  {
+   "m": "sh_equity",
+   "period": "prior",
+   "raw": "166,285",
+   "factor": 1,
+   "src": "C57",
+   "row": "Shareholders' equity",
+   "col": "2025Q3",
+   "quote": "Shareholders' equity  200,592  166,285  20.6%  194,902  2.9%"
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "300,063",
+   "factor": 1,
+   "src": "C57",
+   "row": "Net Assets",
+   "col": "2026Q3",
+   "quote": "Net Assets  300,063  275,681  8.8%  297,897  0.7%"
+  },
+  {
+   "m": "net_assets",
+   "period": "prior",
+   "raw": "275,681",
+   "factor": 1,
+   "src": "C57",
+   "row": "Net Assets",
+   "col": "2025Q3",
+   "quote": "Net Assets  300,063  275,681  8.8%  297,897  0.7%"
+  },
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "507,133,370",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "(i) Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of September 30, 2026",
+   "quote": "As of September 30, 2026                                           507,133,370 shares"
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "506,779,600",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "(i) Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of September 30, 2025",
+   "quote": "As of September 30, 2025                                           506,779,600 shares"
+  },
+  {
+   "m": "cash_end",
+   "period": "current",
+   "raw": "200834",
+   "factor": 1,
+   "src": "B3",
+   "row": "Cash and cash equivalents at the end of period",
+   "col": "2026Q3",
+   "quote": "Cash and cash equivalents at the end of period|177949|200834"
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "226,151",
+   "factor": 1,
+   "src": "A1",
+   "row": "September 30, 2025",
+   "col": "Cash and cash equivalents at the end of the year",
+   "quote": "September 30, 2025                 79,518               (30,825)               (33,860)              226,151"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+UNIT playtika 2026Q3 files 1 blocks 12 chars 33628 batches 1
+READ playtika 2026Q3 (0, 4, 4)
+FACTS playtika 2026Q3 (0, 69, 69)
+ASSEMBLE playtika 2026Q3 candidates 4 items 3
+AUDIT playtika 2026Q3 (0, 3, 0)
+VERIFY playtika 2026Q3 pass False errors 6 stats {'blocks': 12, 'batches': 1, 'source_chars': 33799, 'input_tokens': 26729, 'output_tokens': 55381, 'calls': 4, 'candidates': 4, 'facts': 69, 'facts_merged': 69, 'items': 3, 'items_rejected_by_published_rules': 3, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+  ERR 要点#1: financial restatement
+  ERR 要点#1: no game-business anchor
+  ERR 要点#2: financial restatement
+  ERR 要点#2: no game-business anchor
+  ERR 要点#3: financial restatement
+  ERR 要点#3: no game-business anchor
+
+=== STDERR ===

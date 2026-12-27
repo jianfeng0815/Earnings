@@ -1,0 +1,28 @@
+{
+ "slug": "neowiz",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 128,
+  "batches": 9,
+  "source_chars": 270307,
+  "input_tokens": 345216,
+  "output_tokens": 408086,
+  "calls": 28,
+  "candidates": 20,
+  "facts": 31,
+  "facts_merged": 31,
+  "items": 5,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 16,
+  "audit_missing_rejected_by_content_rules": 8,
+  "read_batches_without_candidates": 22
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Neowiz_DART_분기보고서_2026.09.txt",
+  "2026Q3_presentation_Neowiz_Presentation.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

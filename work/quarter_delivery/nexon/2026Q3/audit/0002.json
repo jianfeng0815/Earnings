@@ -1,0 +1,122 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：ARC Raiders累计销量超1700万；Frozen Trail 10月8日更新并带动增量销量",
+   "ok": true,
+   "reason": "B2连续整句支持ARC Raiders® over 17 million units、October 8 released Frozen Trail及driving incremental unit sales，数字、日期、发生状态和因果一致。"
+  },
+  {
+   "text": "产品数据：DAVE THE DIVER 9月销量超1000万份；移动版9月17日全球上线，中国2月上线",
+   "ok": true,
+   "reason": "B1+B2为同一bullet跨页连续摘录并覆盖两句；DAVE THE DIVER 9月超1000万、February launch in China、September 17全球移动版上线均逐字支持。"
+  },
+  {
+   "text": "新品管线：MABINOGI MOBILE于10月7日在日本上线、7月扩台港澳；TEMPPAL: OVERGEARED与Azur Promilia定档11月26日",
+   "ok": false,
+   "reason": "B2部分支持；但D11引文不是B4该句连续摘录，改写为'Q4 adds MABINOGI MOBILE in Japan...'并加入'and formats'，状态/范围与原文不一致。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B2",
+   "fact": "Project OVERKILL 于财报发布当日公布，为 Dungeon&Fighter 宇宙的新在线动作 RPG，由 Neople 开发、腾讯在中国发行。",
+   "quote": "•   Today, Nexon announced  Project  OVERKILL, a new  online  action RPG  set  in  the\n    Dungeon&Fighter universe, developed by Neople and to be published by Tencent in China."
+  },
+  {
+   "code": "B3",
+   "fact": "Korea MapleStory 的Q4支持因素包括 autumn update、Blue Archive collaboration 和12月 winter update。",
+   "quote": "      -   Korea MapleStory: Q3 revenue exceeded the outlook and grew 19% year over year, driven\n        by the summer and autumn updates. Q4 revenue is expected to grow by strong double\n           digits year over year, with support from the autumn update, the Blue Archive collaboration,\n        and the winter update in December."
+  },
+  {
+   "code": "B3",
+   "fact": "MapleStory Classic World 是 Western service 的 hyperlocalized classic experience，10月已上线。",
+   "quote": "         growth, driven by continued momentum from Classic experiences, including MapleStory\n         Classic World, a hyperlocalized classic experience for the Western service which launched\n           in October."
+  },
+  {
+   "code": "B3",
+   "fact": "MapleStory:IdleRPG 有9月 Chuseok update；Q4由 first-anniversary update 驱动预期同比增长。",
+   "quote": "      -   MapleStory:IdleRPG: Q3 revenue exceeded the outlook, supported by a series of updates\n          that reflected player feedback, and the September Chuseok update. In Q4, revenue is\n        expected to grow year over year, driven by the first-anniversary update."
+  },
+  {
+   "code": "B3",
+   "fact": "MapleStory Worlds 2.0 计划在韩国进行 open beta test，加入 webtoon creation tools。",
+   "quote": "      -   MapleStoryWorlds: Q3 revenue was within the outlook and approximately doubled year\n         over year, led by solid performances in Korea and Taiwan. Q4 revenue is expected to nearly\n           triple year over year. An open beta test of MapleStory Worlds 2.0 is planned in Korea,\n          featuring webtoon creation tools to attract a broader audience."
+  },
+  {
+   "code": "B3",
+   "fact": "Dungeon&Fighter(PC) 中国9月 National Day update 与 new raid 对 re-engagement 影响有限。",
+   "quote": "      -   Dungeon&Fighter(PC): In China, Q3 revenue fell short of the outlook, flat year over year on\n        an as-reported basis but down in local currency. The September National Day update and\n       new raid had limited impact on re-engagement. Q4 revenue  is expected to decline\n          sequentially and year over year, reflecting the focus on stabilizing the player base with\n        updates and events. In Korea, Q3 revenue was within the outlook but declined year over\n         year against a high prior-year comparison and continued softness since earlier this year."
+  },
+  {
+   "code": "B3",
+   "fact": "Dungeon&FighterMobile 中国 National Day update 未达用户预期，Q4计划多项 hyperlocalized content releases。",
+   "quote": "      -   Dungeon&FighterMobile: In China, Q3 revenue came in below the outlook and declined\n          sequentially and year over year, owing to the National Day update falling short of user\n         expectations. Multiple hyperlocalized content releases are planned in Q4 to address an\n        expected sequential and year-over-year decline in revenue."
+  },
+  {
+   "code": "B4",
+   "fact": "THEFINALS® 的 Season 12 于10月发布。",
+   "quote": "      -  THEFINALS®: Q3 revenue declined slightly year over year, and Q4 revenue is expected to\n        be stable year over year, supported by the October release of Season 12."
+  },
+  {
+   "code": "B4",
+   "fact": "10月 Nexon 与 Chernin Entertainment 合作开发 ARC Raiders® 和 THE FINALS® 的影视改编。",
+   "quote": "      -    Also in October, Nexon and Chernin Entertainment partnered to develop film and television\n         adaptations of ARC Raiders® and THE FINALS®."
+  },
+  {
+   "code": "B4",
+   "fact": "TEMPPAL:OVERGEARED 将在 Korea、Taiwan、Hong Kong、Macau 上线。",
+   "quote": "      -   TEMPPAL:OVERGEARED:A full-3D MMORPG developed by GRAYGAMES, based on the\n         popular web novel and webtoon Overgeared, featuring a realistic medieval fantasy setting\n        and a seamless third-person open world. The game will launch in Korea, Taiwan, Hong\n        Kong, and Macau."
+  },
+  {
+   "code": "B4",
+   "fact": "AzurPromilia 为 PC 和 mobile 的 fantasy world RPG，来自 China-based Manjuu Games，计划在 Korea 发行。",
+   "quote": "      -   AzurPromilia: A fantasy world RPG for PC and mobile from China-based Manjuu Games,\n          featuring a distinct art style and an expansive worldview, is scheduled for a release in Korea."
+  },
+  {
+   "code": "B4",
+   "fact": "Arad:IdleRPG 计划于 1H 2027 上线。",
+   "quote": "      -   Arad:IdleRPG: The first step in applying MapleStory’s franchise-expansion blueprint to\n         Dungeon&Fighter. This casual idle game is set to launch in 1H 2027."
+  },
+  {
+   "code": "B4",
+   "fact": "Dungeon&FighterClassic 正开发，目标 2027 年发布。",
+   "quote": "      -   Dungeon&FighterClassic: A reboot of the original action-based experience with a modern\n           twist, in development for a 2027 release."
+  },
+  {
+   "code": "B4",
+   "fact": "Vindictus: Defying Fate 计划 2027 年以 free-to-play title 形式登陆 PC 和 console。",
+   "quote": "      -   Vindictus: Defying Fate: A modern PC and console action experience based on the\n        Mabinogi franchise to launch as a free-to-play title in 2027."
+  },
+  {
+   "code": "B4",
+   "fact": "MabinogiEternity 是原 PC Mabinogi 到 Unreal Engine 5 的转换版，9月在韩国首次 alpha test 获玩家正面反馈。",
+   "quote": "      -   MabinogiEternity: A conversion of the original PC Mabinogi to Unreal Engine 5. The first\n         alpha test in Korea this September received positive feedback from players."
+  },
+  {
+   "code": "B5",
+   "fact": "NAKWON:LASTPARADISE 计划 2027 年全球发行。",
+   "quote": "      -  NAKWON:LASTPARADISE: A zombie extraction survival game set in a post-apocalyptic\n         Seoul. The game is scheduled for a global release in 2027."
+  },
+  {
+   "code": "B5",
+   "fact": "FAREIDOLIA（前称 Project RX）在 Tokyo Game Show 2026 提供首个 playable demo。",
+   "quote": "      -   FAREIDOLIA: Formerly known as Project RX, this anime-style game for PC, mobile, and\n        consoles is developed by the IO division of Nexon Games, the team behind Blue Archive. At\n         Tokyo Game Show 2026, its first playable demo drew strong interest from players."
+  },
+  {
+   "code": "B5",
+   "fact": "CrazyRacingKartRider 将 reboot KartRider franchise 并来到 Korea 和 Taiwan。",
+   "quote": "      -   CrazyRacingKartRider: A game that reboots the timeless KartRider franchise, upgraded\n         with new technology, coming to Korea and Taiwan."
+  },
+  {
+   "code": "B5",
+   "fact": "BanchotheChef 作为 DAVE THE DIVER 的 spin-off，正在面向 PS5 和 Steam worldwide 开发。",
+   "quote": "      -   BanchotheChef: A spin-off from the globally popular DAVE THE DIVER, this new RPG-\n        meets-cooking simulator is in development for PS5 and Steam worldwide."
+  },
+  {
+   "code": "B5",
+   "fact": "GodzillaDefenseForce:X 目标 Q1 2027 全球发行。",
+   "quote": "      -   GodzillaDefenseForce:X: A strategy-management game featuring monsters from the\n       many films spanning 70 years of Godzilla history, targeting a global release in Q1 2027."
+  }
+ ],
+ "junk": []
+}

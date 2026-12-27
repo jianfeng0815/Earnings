@@ -1,0 +1,254 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "46,205",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업수익",
+   "col": "3Q26",
+   "quote": "46,205"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "75,499",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업수익",
+   "col": "3Q25",
+   "quote": "75,499"
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "25,505",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업비용",
+   "col": "3Q26",
+   "quote": "25,505"
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "25,952",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업비용",
+   "col": "3Q25",
+   "quote": "25,952"
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "20,701",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업이익",
+   "col": "3Q26",
+   "quote": "20,701"
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "49,548",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업이익",
+   "col": "3Q25",
+   "quote": "49,548"
+  },
+  {
+   "m": "opm",
+   "period": "current",
+   "raw": "44.8%",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업이익률",
+   "col": "3Q26",
+   "quote": "44.8%"
+  },
+  {
+   "m": "opm",
+   "period": "prior",
+   "raw": "65.6%",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업이익률",
+   "col": "3Q25",
+   "quote": "65.6%"
+  },
+  {
+   "m": "nonop_net",
+   "period": "current",
+   "raw": "(53,721)",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업외손익",
+   "col": "3Q26",
+   "quote": "(53,721)"
+  },
+  {
+   "m": "nonop_net",
+   "period": "prior",
+   "raw": "18,512",
+   "factor": 1,
+   "src": "B5",
+   "row": "영업외손익",
+   "col": "3Q25",
+   "quote": "18,512"
+  },
+  {
+   "m": "equity_method",
+   "period": "current",
+   "raw": "78",
+   "factor": 1,
+   "src": "B5",
+   "row": "지분법손익",
+   "col": "3Q26",
+   "quote": "78"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "(32,942)",
+   "factor": 1,
+   "src": "B5",
+   "row": "법인세차감전순손익",
+   "col": "3Q26",
+   "quote": "(32,942)"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "68,059",
+   "factor": 1,
+   "src": "B5",
+   "row": "법인세차감전순손익",
+   "col": "3Q25",
+   "quote": "68,059"
+  },
+  {
+   "m": "ni",
+   "period": "current",
+   "raw": "(25,462)",
+   "factor": 1,
+   "src": "B5",
+   "row": "분기순손익",
+   "col": "3Q26",
+   "quote": "(25,462)"
+  },
+  {
+   "m": "ni",
+   "period": "prior",
+   "raw": "54,628",
+   "factor": 1,
+   "src": "B5",
+   "row": "분기순손익",
+   "col": "3Q25",
+   "quote": "54,628"
+  },
+  {
+   "m": "ebitda",
+   "period": "current",
+   "raw": "24,056",
+   "factor": 1,
+   "src": "B6",
+   "row": "EBITDA",
+   "col": "3Q26",
+   "quote": "24,056"
+  },
+  {
+   "m": "ebitda",
+   "period": "prior",
+   "raw": "50,882",
+   "factor": 1,
+   "src": "B6",
+   "row": "EBITDA",
+   "col": "3Q25",
+   "quote": "50,882"
+  },
+  {
+   "m": "rev_nikke",
+   "period": "current",
+   "raw": "35,309",
+   "factor": 1,
+   "src": "B5",
+   "row": "승리의 여신 : 니케",
+   "col": "3Q26",
+   "quote": "35,309"
+  },
+  {
+   "m": "rev_nikke",
+   "period": "prior",
+   "raw": "44,463",
+   "factor": 1,
+   "src": "B5",
+   "row": "승리의 여신 : 니케",
+   "col": "3Q25",
+   "quote": "44,463"
+  },
+  {
+   "m": "rev_stellar",
+   "period": "current",
+   "raw": "5,924",
+   "factor": 1,
+   "src": "B5",
+   "row": "스텔라 블레이드",
+   "col": "3Q26",
+   "quote": "5,924"
+  },
+  {
+   "m": "rev_stellar",
+   "period": "prior",
+   "raw": "27,693",
+   "factor": 1,
+   "src": "B5",
+   "row": "스텔라 블레이드",
+   "col": "3Q25",
+   "quote": "27,693"
+  },
+  {
+   "m": "rev_other",
+   "period": "current",
+   "raw": "4,972",
+   "factor": 1,
+   "src": "B5",
+   "row": "기타",
+   "col": "3Q26",
+   "quote": "4,972"
+  },
+  {
+   "m": "rev_other",
+   "period": "prior",
+   "raw": "3,343",
+   "factor": 1,
+   "src": "B5",
+   "row": "기타",
+   "col": "3Q25",
+   "quote": "3,343"
+  },
+  {
+   "m": "headcount",
+   "period": "current",
+   "raw": "460",
+   "factor": 1,
+   "src": "B7",
+   "row": "전체 인원",
+   "col": "3Q26",
+   "quote": "460"
+  },
+  {
+   "m": "headcount",
+   "period": "prior",
+   "raw": "329",
+   "factor": 1,
+   "src": "B7",
+   "row": "전체 인원",
+   "col": "3Q25",
+   "quote": "329"
+  }
+ ]
+}

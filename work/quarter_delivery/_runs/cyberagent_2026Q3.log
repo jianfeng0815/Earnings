@@ -1,0 +1,30 @@
+UNIT cyberagent 2026Q3 files 4 blocks 41 chars 107362 batches 4
+READ cyberagent 2026Q3 (1, 0, 0)
+READ cyberagent 2026Q3 (0, 0, 0)
+READ cyberagent 2026Q3 (3, 0, 0)
+READ cyberagent 2026Q3 (2, 2, 2)
+FACTS cyberagent 2026Q3 (1, 6, 5)
+FACTS cyberagent 2026Q3 (2, 48, 48)
+FACTS cyberagent 2026Q3 (0, 59, 3)
+FACTS cyberagent 2026Q3 (3, 22, 22)
+ASSEMBLE cyberagent 2026Q3 candidates 2 items 1
+AUDIT cyberagent 2026Q3 (1, 0, 0)
+AUDIT cyberagent 2026Q3 (0, 0, 0)
+AUDIT cyberagent 2026Q3 (3, 0, 0)
+AUDIT cyberagent 2026Q3 (2, 1, 0)
+VERIFY cyberagent 2026Q3 pass False errors 13 stats {'blocks': 41, 'batches': 4, 'source_chars': 108634, 'input_tokens': 94096, 'output_tokens': 157283, 'calls': 13, 'candidates': 2, 'facts': 60, 'facts_merged': 60, 'items': 1, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 10}
+  ERR 数字口径冲突: ['rev', 'current'] 原文给出 [230688.0, 261345.0] (['C56', 'D1'])
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [210778.0, 242037.0] (['C56', 'D1'])
+  ERR 数字口径冲突: ['op_income', 'current'] 原文给出 [9799.0, 14990.0] (['C56', 'D1'])
+  ERR 数字口径冲突: ['op_income', 'prior'] 原文给出 [19629.0, 22903.0] (['C56', 'D1'])
+  ERR 数字口径冲突: ['seg_media_rev', 'current'] 原文给出 [59118.0, 66114.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_ad_rev', 'current'] 原文给出 [121338.0, 123993.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_game_rev', 'current'] 原文给出 [61164.0, 83974.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_invest_rev', 'current'] 原文给出 [8.0, 115.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_media_op', 'current'] 原文给出 [1626.0, 2781.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_ad_op', 'current'] 原文给出 [3096.0, 4149.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_game_op', 'current'] 原文给出 [9098.0, 12326.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_invest_op', 'current'] 原文给出 [-884.0, -359.0] (['B4', 'D1'])
+  ERR 数字口径冲突: ['seg_op_adj', 'current'] 原文给出 [-3662.0, -3383.0] (['B4', 'D1'])
+
+=== STDERR ===

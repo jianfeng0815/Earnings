@@ -1,0 +1,40 @@
+{
+ "facts": [
+  {
+   "m": "shares_issued",
+   "period": "current",
+   "raw": "507,133,370",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "(i) Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of September 30, 2026",
+   "quote": "As of September 30, 2026                                           507,133,370 shares",
+   "file": "2026Q3_earnings_CyberAgent_FY2026_Consolidated_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "shares_issued",
+   "period": "prior",
+   "raw": "506,779,600",
+   "factor": 1e-06,
+   "src": "A2",
+   "row": "(i) Total number of issued shares at the end of the period (including treasury shares)",
+   "col": "As of September 30, 2025",
+   "quote": "As of September 30, 2025                                           506,779,600 shares",
+   "file": "2026Q3_earnings_CyberAgent_FY2026_Consolidated_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "cash_end",
+   "period": "prior",
+   "raw": "226,151",
+   "factor": 1,
+   "src": "A1",
+   "row": "September 30, 2025",
+   "col": "Cash and cash equivalents at the end of the year",
+   "quote": "September 30, 2025                 79,518               (30,825)               (33,860)              226,151",
+   "file": "2026Q3_earnings_CyberAgent_FY2026_Consolidated_Financial_Results.txt",
+   "page": 1
+  }
+ ]
+}

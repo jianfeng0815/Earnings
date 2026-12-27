@@ -1,0 +1,32 @@
+{
+ "slug": "segasammy",
+ "quarter": "2026Q3",
+ "pass": true,
+ "errors": [],
+ "stats": {
+  "blocks": 98,
+  "batches": 12,
+  "source_chars": 356144,
+  "input_tokens": 323374,
+  "output_tokens": 667475,
+  "calls": 37,
+  "candidates": 166,
+  "facts": 53,
+  "facts_merged": 53,
+  "items": 7,
+  "items_rejected_by_published_rules": 0,
+  "audit_missing_locatable": 61,
+  "audit_missing_rejected_by_content_rules": 14,
+  "read_batches_without_candidates": 20
+ },
+ "benchmark": null,
+ "materials": [
+  "2026Q3_earnings_Sega Sammy_Financial_Results.txt",
+  "2026Q3_earnings_Sega Sammy_FY2027_Q2_Tanshin_EN.txt",
+  "2026Q3_presentation_Sega Sammy_FY2027_Q2_Data_Appendix_JA.txt",
+  "2026Q3_presentation_Sega Sammy_Presentation.txt",
+  "2026Q3_transcript_Sega Sammy_Major_QA_JP.txt",
+  "2026Q3_transcript_Sega Sammy_Presentation_Script_JP.txt"
+ ],
+ "transcript_note": "本季逐字稿按用户提供的业绩会材料用于要点取证；第三方转译只作定位线索，不作事实来源"
+}

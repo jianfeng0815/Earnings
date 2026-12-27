@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "text": "产品数据：《MONSTER STRIKE》2026年8月全球累计用户超过6600万。",
+   "ok": true,
+   "reason": "B37注释为连续整句，逐字含 cumulative 66 million users globally / August 2026；块标题给出 MONSTER STRIKE，发生状态与范围一致。"
+  },
+  {
+   "text": "产品数据：《MONSTER STRIKE》2020年2月终止中国服务；2017年8月起大陆下载不计入用户数。",
+   "ok": true,
+   "reason": "B37注释连续整句；mainland China / August 2017 onward / February 2020 与中文日期、范围一致，to reflect 为目的强度，未额外强化因果。"
+  },
+  {
+   "text": "新品管线：《MONSTER STRIKE》台版2014年5月上线，港澳2015年3月开始服务。",
+   "ok": false,
+   "reason": "原文只有图表碎片，basis夹入20,000,000且需重排OCR才成句；“新品管线”还把2014/2015已发生上线/开服误作管线/计划状态。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B36",
+   "fact": "FamilyAlbum 截至2026年9月30日，海外用户占总用户43.3%，约20%的总用户来自北美。",
+   "quote": "As of September 30, 2026, 43.3% of total users are from overseas, with around 20% of the total being from\n     North America"
+  },
+  {
+   "code": "B36",
+   "fact": "FamilyAlbum 用户数在2026年5月超过3000万。",
+   "quote": "Unit: persons                                                                                                  May 2026\n      35,000,000\n            Japan   Overseas                                              Exceeds 30\n      30,000,000                                                                       million"
+  },
+  {
+   "code": "B36",
+   "fact": "FamilyAlbum 于2015年4月开始服务，用户数图表截至2026年9月。",
+   "quote": "0  April 2015                                                                     September 2026\n            (Beginning of Service)"
+  }
+ ],
+ "junk": [
+  {
+   "text": "新品管线：《MONSTER STRIKE》台版2014年5月上线，港澳2015年3月开始服务。",
+   "reason": "应删除：分类为新品管线/计划状态，但原文是2014/2015已发生的历史图表标签；basis为含纵轴数字的图表碎片，不是连续完整句。"
+  }
+ ]
+}

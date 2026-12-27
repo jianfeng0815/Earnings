@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "text": "新品管线：《Chit Chat Party!》2026年9月17日面向Nintendo Switch™2上线。",
+   "ok": false,
+   "reason": "所给 basis 中 [A5] 不在本批原文块且以 and further 截断；B22 的 basis 只连续给出 Available September 17, 2026!，平台写作 Nintendo Switch   2，不逐字含 Nintendo Switch™2/上线平台。"
+  },
+  {
+   "text": "战略指引：《Zeno Survivor》试玩版将于2026年10月发布；《B.L.U.E. NOVA》将于2027年内面向Steam®发行",
+   "ok": false,
+   "reason": "所给 A5 引文不在本批且是小写截断句；B15 只覆盖 Zeno Survivor 试玩版 October 2026，B.L.U.E. NOVA 的 within 2027/Steam® 未被本批所给连续整句 basis 覆盖。"
+  },
+  {
+   "text": "战略指引：《Ragnarok: The New World》日本服务决定上线，计划2027年上半年；支持iOS/Android/PC*Planned",
+   "ok": true,
+   "reason": "B19 的四条 basis 均为连续完整行，逐字支持产品、Japan 服务决定、first half of 2027 及 iOS / Android / PC *Planned；无答者/因果强度问题。"
+  }
+ ],
+ "missing": [
+  {
+   "code": "B14",
+   "fact": "《Ninjala 2: The Uncharted Planet》Scheduled for Spring 2027；《BRAVE FRONTIER ORIGIN》Scheduled for release in 2027。",
+   "quote": "Ninjala 2: The Uncharted Planet            BRAVE FRONTIER ORIGIN\n                         Scheduled for Spring 2027                              Scheduled for release in 2027"
+  },
+  {
+   "code": "B15",
+   "fact": "《Zeno Survivor》于 October 19-26, 2026 参加 Steam Next Fest。",
+   "quote": "                                    Trial version to be released in October 2026    Zeno Survivor\n\n\n\n                                                                                                 Hunting and Gathering\n                                                                                                                 Craft your own home\n\n                                                                    October 19-26, 2026\n                                                                                  Participating in\n                                                               Steam Next Fest !!"
+  },
+  {
+   "code": "B17",
+   "fact": "After 4Q FY2026 项下，《Ragnarok: Midgard Senki》on October 23 在 Taiwan, Hong Kong, and Macau 上线，《Ragnarok: GO》on October 29 在 Southeast Asia 上线，RAGNAROK ONLINE PLUS 于 October 22 to 29 在 Korea 实施 CBT。",
+   "quote": "                                       After 4Q FY2026\n\n    Ragnarok: Midgard Senki                   Ragnarok: GO                     RAGNAROK ONLINE PLUS\n    Launched in Taiwan, Hong Kong, and Macau        Launched in Southeast Asia                  CBT conducted in Korea\n    on October 23                                on October 29                                  from October 22 to 29"
+  },
+  {
+   "code": "B18",
+   "fact": "《Ragnarok: Adventures》日本官方服务，Release Date: 4Q 2026，支持 iOS 17.0 or later / Android 9.0 or later *RAM 4.0GB or more。",
+   "quote": "                                                                                                                                                                                          Title: Ragnarok: Adventures\n                                                                                                                                          Genre: Simple auto-battle RPG\n                                                                                                                                     Supported Devices: iOS 17.0 or later /                    Official Service in Japan                                    Android 9.0 or later *RAM 4.0GB or more\n                                                                                                                                         Release Date: 4Q 2026"
+  },
+  {
+   "code": "B19",
+   "fact": "《Ragnarok: The New World》列有 January 2026 Taiwan, Hong Kong, Macau 及 July 2026 Southeast Asia Released! 的区域上线信息。",
+   "quote": "       Ragnarok: The New World                  Service launch in Japan decided!\n                                              Planned for the first half of 2027\n\n\n\n                                                                         January 2026 Taiwan, Hong Kong, Macau\n                                                                                July 2026 Southeast Asia     Released!"
+  },
+  {
+   "code": "B22",
+   "fact": "《Chit Chat Party!》标注 2–4 players、Price : 990 yen (tax included) 等具体规格。",
+   "quote": "                                                                                                                                                 Title: Chit Chat Party!\n                                                                                                                                      Genre: Party Game\n                                                                                                                                                    Platform: Nintendo Switch   2\n                                                                                                                                  Supported Languages: Japanese, English, Chinese (Traditional / Simplified), Korean,\n                                                                                                                             European Spanish    Communicate with family and friends via                                                                                                                                                       Latin American Spanish, Brazilian Portuguese, Italian\n                                                                                                                            German, French\ngame chat and work together to take on challenges!                                    NumberRelease ofDatePlayers:: September2–4 players17, 2026\n                                                                                                                                                   Price : 990 yen (tax included)"
+  },
+  {
+   "code": "B24",
+   "fact": "《Ragnarok: The New World》on July 16 在 Southeast Asia (excluding Vietnam) 上线；《Ragnarok Origin Classic》on July 23 在 North and Latin America 上线。",
+   "quote": "     Ragnarok: The New World\n     Launched in Southeast Asia (excluding Vietnam) on July 16                                                                                 Ragnarok Origin Classic\n                                        Steam Weekly Popular Games in                                                                                            Launched in North and Latin America on July 23"
+  },
+  {
+   "code": "B24",
+   "fact": "《Ragnarok M: Classic》on July 16 在 Korea 上线；《Ragnarok Zero: Global》on August 18 在 Southeast Asia, Europe, and Oceania 上线。",
+   "quote": "     Ragnarok M: Classic                                  Ragnarok Zero: Global\n      Launched in Korea on July 16                                   Launched in Southeast Asia, Europe,\n                                                                and Oceania on August 18"
+  }
+ ],
+ "junk": []
+}

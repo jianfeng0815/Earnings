@@ -1,0 +1,84 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "39.6",
+   "factor": 1,
+   "src": "B21",
+   "row": "Q3 2026: REVENUE",
+   "col": "Q3 2026",
+   "quote": "39.6"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "12.2",
+   "factor": 1,
+   "src": "B21",
+   "row": "Q3 2026: REVENUE",
+   "col": "Q3 2025",
+   "quote": "12.2"
+  },
+  {
+   "m": "rev_yoy",
+   "period": "current",
+   "raw": "+226%",
+   "factor": 1,
+   "src": "B21",
+   "row": "Q3 2026: REVENUE",
+   "col": "Q3 2026",
+   "quote": "+226%*"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "current",
+   "raw": "4,3",
+   "factor": 1,
+   "src": "B21",
+   "row": "Development Fees (EURm)",
+   "col": "Q3 2026",
+   "quote": "4,3"
+  },
+  {
+   "m": "rev_dev_fees",
+   "period": "prior",
+   "raw": "6,1",
+   "factor": 1,
+   "src": "B21",
+   "row": "Development Fees (EURm)",
+   "col": "Q3 2025",
+   "quote": "6,1"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "current",
+   "raw": "35,3",
+   "factor": 1,
+   "src": "B21",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q3 2026",
+   "quote": "35,3"
+  },
+  {
+   "m": "rev_game_sales_royalties",
+   "period": "prior",
+   "raw": "6,0",
+   "factor": 1,
+   "src": "B21",
+   "row": "Game Sales and Royalties (EURm)",
+   "col": "Q3 2025",
+   "quote": "6,0"
+  },
+  {
+   "m": "cr_wishlists",
+   "period": "current",
+   "raw": "2.4",
+   "factor": 1,
+   "src": "B13",
+   "row": "OUTSTANDING WISHLISTS",
+   "col": "Wishlists",
+   "quote": "Current wishlist stands at 2.4,"
+  }
+ ]
+}
