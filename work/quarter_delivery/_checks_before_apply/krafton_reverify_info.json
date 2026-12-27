@@ -1,0 +1,70 @@
+{
+ "info_total": 88,
+ "info_checked": 88,
+ "reverified_items": [
+  11,
+  27,
+  28,
+  29,
+  30,
+  34,
+  37,
+  38,
+  39,
+  45,
+  47,
+  56,
+  59,
+  62,
+  66,
+  68,
+  82,
+  84
+ ],
+ "name_check": "全部88条text/product/basis的作品名逐一核对",
+ "resolved": 14,
+ "unresolved": [],
+ "notes": [
+  "info#11：修复记录称已改为《完美音浪》，但文件里实际仍是《Hi-Fi Rush》。Steam国区1817230的标题是“Hi-Fi RUSH”，没有官方中文名，所以保留原名本身是对的，只是修复记录与文件不一致。建议大小写改成官方写法《Hi-Fi RUSH》（可选）。"
+ ],
+ "issues": [
+  {
+   "ref": "info#19,#21,#25,#36,#43,#46,#59,#66,#72,#77,#79,#81,#87（text）；#21,#25,#36,#43,#46,#66,#72,#77,#81（product）；#79,#87（basis）",
+   "kind": "text",
+   "detail": "《深海迷航2》不是官方名。Steam国区1962700和微软商店国区的官方简中名都是“Subnautica 2：异星水域”。前作“深海迷航”是官方名（Steam 264710“Subnautica - 深海迷航”），所以#55、#66里指系列的“深海迷航”不用改。",
+   "fix": "统一改为《Subnautica 2：异星水域》"
+  },
+  {
+   "ref": "info#18,#19,#27,#33,#39,#41,#67,#84（text）；#38、#55（text，不带书名号）；#18,#19,#27,#33,#38,#41,#67（product）",
+   "kind": "text",
+   "detail": "inZOI有官方简中名：Steam国区2456740的标题是“inZOI (云族裔)”。",
+   "fix": "统一写作《inZOI（云族裔）》或《云族裔》，与Steam国区一致"
+  },
+  {
+   "ref": "info#58（text+product）",
+   "kind": "text",
+   "detail": "MIMESIS有官方简中名：Steam国区2827200的标题是“迷魅狩猎”（KRAFTON/ReLU Games发行）。",
+   "fix": "改为《迷魅狩猎》"
+  },
+  {
+   "ref": "info#54",
+   "kind": "text",
+   "detail": "《战地6》不是官方名，Steam国区2807960的标题是“战地风云™ 6”。",
+   "fix": "改为《战地风云6》"
+  },
+  {
+   "ref": "info#30",
+   "kind": "text",
+   "detail": "本条文字已改写，所以完整重核了一遍：文字与quote一致。但说话人标为裴东根（CFO）这一点在逐字稿里无法确认：这段回答前没有任何发言人标题（上一个标题是Sophie Lee/IR），提问也没指定回答人。",
+   "fix": "speaker留空，或另找韩文原稿确认后再填（2024Q4_transcript p0）"
+  }
+ ],
+ "name_confirmed": {
+  "绝地求生": "pubg.com/zh-cn官方页用《绝地求生》《PUBG绝地求生》（Steam 578080只显示英文“PUBG: BATTLEGROUNDS”）",
+  "幻兽帕鲁": "Steam 1623730“Palworld / 幻兽帕鲁”",
+  "最后纪元": "Steam 899770",
+  "和平精英": "App Store国区1321803705（腾讯）",
+  "深海迷航（系列/前作）": "Steam 264710",
+  "无官方中文名、保留原名正确": "Hi-Fi RUSH、PUBG: DED.NET、Dark and Darker Mobile、BGMI/BGMI Air、PUBG MOBILE、Real Cricket、Bullet Echo India"
+ }
+}

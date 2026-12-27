@@ -1,0 +1,108 @@
+{
+ "facts_checked": 0,
+ "info_checked": 88,
+ "issues": [
+  {
+   "ref": "info#13",
+   "kind": "text",
+   "detail": "说话人/问答混拼：CEO回答Benchmark仅涉及KPI打磨与长线运营；“对FY25利润影响有限”是CFO回答HSBC(Ali Naqvi)的话（mobile games ... limited EBIT impact）。",
+   "fix": "删去“对FY25利润影响有限”，或改为“CFO另称两款手游原计划H2上线、对EBIT影响有限”（2024Q2_transcript p0）"
+  },
+  {
+   "ref": "info#20",
+   "kind": "text",
+   "detail": "“探索出售非核心资产”出自CFO Frédérick Duguet（“we continue exploring the sale of non-core assets”），不是CEO。",
+   "fix": "拆分说话人：CEO讲执委会复盘与评估战略选项；CFO讲出售非核心资产（2024Q3_earnings p2）"
+  },
+  {
+   "ref": "info#23",
+   "kind": "basis",
+   "detail": "①Ubisoft只披露H1经营利润（H1 non-IFRS -252.1m vs +43.5m），无“Q2由盈转亏”数据；②《刺客信条：影》原定11月15日（FY Q3），延期不影响Q2(7-9月)；③剔除合作存量+12%，说明存量并未“难以补位”，下滑来自上年Mirage首发与大额合作的高基数。",
+   "fix": "改为：Q2(7-9月)净预订下滑主因上年同期Mirage首发+大额B2B高基数，叠加《星球大战：亡命之徒》首发不及预期；剔除合作存量+12%（2024Q3_earnings p1，2024Q3_transcript p0）"
+  },
+  {
+   "ref": "info#25",
+   "kind": "text",
+   "detail": "The Crew Motorfest 官方中文名为《飙酷车神：轰鸣盛典》，不是“动力狂飙”。",
+   "fix": "改为《飙酷车神：轰鸣盛典》"
+  },
+  {
+   "ref": "info#26",
+   "kind": "quality",
+   "detail": "产品数据条无任何数字，仅定性“未达预期/口碑回升”，与2024Q3 info#16（Outlaws未达预期+更新修复）实质重复。",
+   "fix": "删除，或补具体数据；否则并入战略/分析条"
+  },
+  {
+   "ref": "info#31",
+   "kind": "basis",
+   "detail": "“本季无新作”不成立：CFO在Q3仍按new release口径报告《星球大战：亡命之徒》销售（“On the new release side ... Outlaws”），10月另有《舞力全开2025》上市。原文给出的原因是“上年Q3有两款大作首发”的高基数。",
+   "fix": "改为“上年同期两款大作首发高基数、本季仅Outlaws长尾，叠加XDefiant退款冲减PRI……”（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#32",
+   "kind": "text",
+   "detail": "“first-party stores”指主机平台方（第一方）商店，不是“首发商店”。",
+   "fix": "改为“主机第一方商店平均用户评分91/100”（2025Q1_earnings p3）"
+  },
+  {
+   "ref": "info#54",
+   "kind": "text",
+   "detail": "“仅涉及一笔FY25合作”过窄：CFO说FY25重述涉及一笔重要合作，同时新口径还影响FY26 Q2入账的第二笔合作（H1 IFRS与net bookings差异由此产生）。",
+   "fix": "改为“FY25重述涉及一笔合作，新口径亦影响FY26 Q2第二笔合作；FY19-FY25全部合作均已回款”（2025Q3_transcript p0）"
+  },
+  {
+   "ref": "info#62",
+   "kind": "quality",
+   "detail": "战略指引条基本是纯数字指引复述（净预订15亿、EBIT -10亿、加速折旧6.5亿），未写管理层给出的理由。",
+   "fix": "补理由：当季发行管线调整（取消6款、延期7款）+新运营模式下推迟部分合作谈判（2025Q4_presentation p8）"
+  },
+  {
+   "ref": "info#70",
+   "kind": "quality",
+   "detail": "人事任命（AC专属领导团队、聘Nicolo Laurent为顾问），不含方向性判断及理由，不属于“战略指引”，信息价值低。",
+   "fix": "删除，或改写进组织/转型条"
+  },
+  {
+   "ref": "info#78",
+   "kind": "text",
+   "detail": "季度错配：CFO回答Bernstein时比较的是“上年Q2大额合作 vs 本年Q2有限合作”；“Q1合作约500万欧元”是回答BNP(Nicolas Langlet)的另一问。文字写成“上年Q2…而今年Q1仅约500万”，口径不对。",
+   "fix": "改为“上年Q2有大额B2B而本年Q2合作有限（Q1合作约500万欧元）”（2026Q2_transcript p0）"
+  },
+  {
+   "ref": "info#79",
+   "kind": "basis",
+   "detail": "《刺客信条：黑旗 Resynced》7月9日发售，属FY Q2(7-9月)，不是本条分析的Q1(4-6月)驱动；Q1超指引原文只归因于《无敌少侠：守护地球》。",
+   "fix": "删去“重制老IP”作为Q1增量来源，或注明为季后事件（2026Q2_earnings p1-2）"
+  },
+  {
+   "ref": "info#81",
+   "kind": "text",
+   "detail": "原文是“in-game spending稳健(solid) + 高价版占比高于预期”；文字写成两者都高于预期，含义走样。",
+   "fix": "改为“内购稳健、高价版占比高于预期”（2026Q3_earnings p3）"
+  },
+  {
+   "ref": "info#82",
+   "kind": "text",
+   "detail": "25周年是《幽灵行动》系列25周年（franchise’s 25th anniversary），不是《幽灵行动：荒野》的25周年。",
+   "fix": "改为“系列25周年之际《幽灵行动：荒野》推出Last Rites更新，带动参与度与净预订增长”（2026Q3_earnings p3）"
+  },
+  {
+   "ref": "info#87",
+   "kind": "basis",
+   "detail": "①“10月净预订翻倍”是Q3(10月)数据，不能作为Q2(7-9月)驱动，原文称Q2围攻“in line with expectations”；②存量-55%原文归因于“上年含合作及《刺客信条：影》贡献”，不是“只因上年同期大额授权”。",
+   "fix": "删去围攻回暖作为Q2驱动；把“只因大额授权”改为“上年同期合作与《刺客信条：影》双重高基数”（2026Q3_earnings p3）"
+  },
+  {
+   "ref": "info#12",
+   "kind": "dup",
+   "detail": "“B2B贡献低于上年”在2024Q1 info#6已出现（FY25仍有B2B但规模小于FY24），本季没有新数字。",
+   "fix": "删除B2B半句，只留剔除B2B存量仍增长的判断"
+  },
+  {
+   "ref": "info#0,#2,#9,#19,#24,#28,#32,#34,#40,#46,#82等（含product字段）",
+   "kind": "text",
+   "detail": "官方中文名用冒号，例如《刺客信条：影》《星球大战：亡命之徒》《彩虹六号：围攻》《刺客信条：奥德赛》《刺客信条：英灵殿》；文件里统一写成了空格。",
+   "fix": "统一改为官方写法（带“：”）"
+  }
+ ]
+}

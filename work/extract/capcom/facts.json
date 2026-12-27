@@ -321,5 +321,114 @@
    "source": "A11: 現金及び現金同等物の中間期末残高  103,726  135,723"
   }
  ],
- "facts": []
+ "facts": [
+  {
+   "m": "cash",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,516",
+   "factor": 100,
+   "value": 151600.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    現金・預金                                     1,021    -5%      1,251   23%     1,667   33%     1,480   -11%      1,516    2%        36",
+   "restated_in": null
+  },
+  {
+   "m": "game_wip",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "607",
+   "factor": 100,
+   "value": 60700.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    ゲームソフト仕掛品                         385   23%      390    1%      492   26%      546    11%      607    11%        61",
+   "restated_in": null
+  },
+  {
+   "m": "deferred_rev",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,123",
+   "factor": 1,
+   "value": 1123.0,
+   "file": "2026Q3_earnings_Capcom_Financial_Results.txt",
+   "page": 7,
+   "quote": "    繰延収益                                                        9,065                       1,123",
+   "restated_in": null
+  },
+  {
+   "m": "total_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "3,653",
+   "factor": 100,
+   "value": 365300.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    資産合計                                    2,173   16%     2,434   12%     3,129   29%     3,393    8%     3,653    8%       260",
+   "restated_in": null
+  },
+  {
+   "m": "total_liabilities",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "659",
+   "factor": 100,
+   "value": 65900.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    負債合計                                562   38%      483   -14%      866   79%      715   -17%      659    -8%        -56",
+   "restated_in": null
+  },
+  {
+   "m": "net_assets",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "2,994",
+   "factor": 100,
+   "value": 299400.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    純資産合計                                     1,611   10%     1,950   21%     2,263   16%     2,677   18%     2,994   12%       317",
+   "restated_in": null
+  },
+  {
+   "m": "cash_eq_end",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "1,357",
+   "factor": 100,
+   "value": 135700.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12,
+   "quote": "    現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319",
+   "restated_in": null
+  },
+  {
+   "m": "store_count",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "63",
+   "factor": 1,
+   "value": 63.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8,
+   "quote": "  総店舗数             45    7%     49    9%     53    8%      61    15%      63    3%      70",
+   "restated_in": null
+  },
+  {
+   "m": "employees",
+   "q": "2026Q3",
+   "kind": "Q",
+   "raw": "4,156",
+   "factor": 1,
+   "value": 4156.0,
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14,
+   "quote": "      連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230",
+   "restated_in": null
+  }
+ ]
 }

@@ -1,0 +1,121 @@
+{
+ "facts_checked": 0,
+ "info_checked": 56,
+ "issues": [
+  {
+   "ref": "info#3",
+   "kind": "text",
+   "detail": "作品名“使命召唤”未加《》。",
+   "fix": "……游戏超预期主要靠《使命召唤》（2024Q1_transcript p0: 'primarily driven by call of duty'）"
+  },
+  {
+   "ref": "info#6",
+   "kind": "text",
+   "detail": "①作品名 Fallout 未加《》（档案：Fallout 无官方中文名，用原名但须加《》）；②“increased nearly 5x”译为“增长近5倍”有歧义（中文“增长5倍”=变成6倍），应为“增至近5倍”。",
+   "fix": "《Fallout》剧集本季登陆Amazon Prime后，《Fallout》系列在Game Pass的游玩时长环比增至近5倍（2024Q2_transcript p0）"
+  },
+  {
+   "ref": "info#7",
+   "kind": "text",
+   "detail": "“云游戏5月登陆Amazon Fire TV”与原文不符：2024-07-30 业绩会原话 'as of last month, Amazon Fire TVs'，即6月；另“6月发布会”原文只写 'showcase this quarter'，月份非原文。",
+   "fix": "本季发布会预告创纪录30款新作，18款（含《使命召唤：黑色行动 6》）将进Game Pass；云游戏6月登陆Amazon Fire TV（2024Q2_transcript p0）"
+  },
+  {
+   "ref": "info#9",
+   "kind": "quality",
+   "detail": "与 info#8 是同一个 BMO 问题的补充回答，被拆成两条；内容（“把内容带到更多设备、做成订阅/年金型业务”）偏概括，没有具体对象和数字。",
+   "fix": "并入 info#8（如：……长期KPI是软件+服务+交易收入；Hood补充靠自有IP多渠道变现），或删除本条"
+  },
+  {
+   "ref": "info#14",
+   "kind": "text",
+   "detail": "作品名写成“黑色行动6”，未加《》，也不是档案官方名《使命召唤：黑色行动 6》。",
+   "fix": "Hood：《使命召唤：黑色行动 6》进Game Pass且须联网、买断也分期确认，故指引下季内容服务约持平，游戏收入因硬件高个位数下滑（2024Q3_transcript p0）"
+  },
+  {
+   "ref": "info#20",
+   "kind": "basis",
+   "detail": "①“内容服务仅+2%（靠Game Pass和使命召唤）”混了两个口径：10-Q 说+2%由 Game Pass 增长驱动；Hood 说的是“高于预期”由暴雪/动视内容含使命召唤驱动，不是增长驱动；②“使命召唤”未加《》。",
+   "fix": "动视并表满一年后首个可比季：内容服务+2%靠Game Pass增长，超预期来自暴雪与动视内容（含《使命召唤》）；硬件-29%拖累游戏收入-7%（2024Q4_10Q p19；2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#21",
+   "kind": "quality",
+   "detail": "含榜单/排名：“在Xbox与PlayStation商店的预购和预装量均居发行商首位”（'top publisher by pre-orders and pre-installs'），违反6b。",
+   "fix": "PC Game Pass收入同比增长超45%（2025Q1_transcript p0）"
+  },
+  {
+   "ref": "info#23",
+   "kind": "quality",
+   "detail": "含榜单/第三方排名：“同名电影成为年内票房最高影片”（票房排名，第三方数据），违反6b。",
+   "fix": "《我的世界》同名电影上映后，游戏周活用户同比增长超75%（2025Q1_transcript p0）"
+  },
+  {
+   "ref": "info#26",
+   "kind": "quality",
+   "detail": "主要复述模型行 xcs_g（+8%、上季+2%）和 xhw_g（-6%、上季-29%），这些数在表里都能直接看到；真正的增量信息只有 10-Q 给的驱动（Game Pass、《使命召唤》、《我的世界》）和 Hood 的分部毛利率说法。",
+   "fix": "改成以驱动为主，例如：内容服务回升由Game Pass、《使命召唤》《我的世界》共同驱动，Hood称MPC毛利率+2pt部分来自游戏利润率改善（2025Q1_10Q p20；2025Q1_transcript p0）"
+  },
+  {
+   "ref": "info#30",
+   "kind": "quality",
+   "detail": "含排名：“本季成为Xbox和PlayStation双平台第一大发行商”（'top publisher on both Xbox and PlayStation'），违反6b。",
+   "fix": "《极限竞速：地平线 5》《上古卷轴IV：湮灭重制版》本季成功发售；在研游戏近40款（2025Q2_transcript p0）"
+  },
+  {
+   "ref": "info#32",
+   "kind": "quality",
+   "detail": "大半在复述 xcs_g 逐季增速（+2%→+8%→+13%）和全年硬件-25%，都是模型行能直接看到的数；因果信息只有“本季靠第一方内容与Game Pass”。",
+   "fix": "收窄到驱动：本季内容服务超预期来自第一方内容与Game Pass；全财年硬件因主机销量下降而下滑，收入结构向内容服务倾斜（2025Q2_transcript p0；2025Q2_10K p17）"
+  },
+  {
+   "ref": "info#34",
+   "kind": "quarter",
+   "detail": "写成“本季推出”，但 date 字段为2025-10，《Keeper》《忍者龙剑传4》《天外世界2》都在10月上市，晚于本季（7–9月）季末；原文只说 'We launched'（2025-10-29 业绩会）。",
+   "fix": "10月推出获好评的《Keeper》《忍者龙剑传4》《天外世界2》（2025Q3_transcript p0）"
+  },
+  {
+   "ref": "info#40",
+   "kind": "basis",
+   "detail": "basis 用省略号把 10-Q 的“Xbox hardware revenue decreased 32% ... on a prior year comparable that benefited from strong first-party content performance”拼在一起，但原文“上年同期第一方内容强”修饰的是内容服务-5%，不是硬件；“基数含《使命召唤：黑色行动 6》首发季”是推断，原文没点名《使命召唤：黑色行动 6》。",
+   "fix": "basis 改为：10-Q p19 'Xbox content and services revenue decreased 5% on a prior year comparable that benefited from strong first-party content performance'；text 中“基数含《使命召唤：黑色行动 6》首发季”改为“上年同期第一方内容表现强”"
+  },
+  {
+   "ref": "info#41",
+   "kind": "basis",
+   "detail": "“推高MPC营业费用6%”全归因于减值，与原文不符：10-Q p19 原文为 'increased $236 million or 6% driven by impairment charges in our Gaming business and research and development investments in compute capacity and AI talent'，是减值和AI研发投入两个因素共同推高。",
+   "fix": "本季游戏业务计提减值（未披露金额），与AI研发投入共同推高MPC营业费用6%及集团研发费用（2025Q4_10Q p19-20）"
+  },
+  {
+   "ref": "info#45",
+   "kind": "basis",
+   "detail": "①“游戏减值及相关费用……再推MPC费用+7%”是单因素归因，原文为 'driven by impairment and other related expenses in our Gaming business and continued investments in research and development compute capacity, AI talent, and data'；②其余为复述 xcs_g（-5%）和 xhw_g（-33%）模型行。",
+   "fix": "游戏减值及相关费用与研发投入共同推高MPC费用+7%；内容服务连续两季下滑，均归因上年同期第一方内容强（2026Q1_10Q p19）"
+  },
+  {
+   "ref": "info#46",
+   "kind": "basis",
+   "detail": "“或与主机销量下滑、高毛利内容占比上升有关”是原文没有的推断（用了“或”）：本季内容服务也-5%，Hood 的 'sales mix shift to higher margin businesses' 说的是分部内业务组合，不是游戏内部。原文能直接支持的是 10-Q 'Cost of revenue decreased $584 million or 10% primarily driven by lower hardware sales'。",
+   "fix": "收入降而毛利升：游戏收入-7%，但MPC毛利+6%由搜索和游戏驱动；10-Q称成本降10%主要因硬件销售减少（2026Q1_10Q p19）"
+  },
+  {
+   "ref": "info#48",
+   "kind": "quality",
+   "detail": "纯数字指引，没有理由（原文只有 'decline in the mid-single digits. Hardware revenue should decline'），不符合“战略指引=方向判断+理由”。",
+   "fix": "删除，或与 info#47 合并（Nadella 重置业务、预计FY27恢复增长）"
+  },
+  {
+   "ref": "info#50",
+   "kind": "text",
+   "detail": "“毛利率因动视无形资产摊销减少而上升”未写明是哪一级：原文是 MPC 分部 'Segment ... gross margin percentage increased year over year, driven by lower amortization from the Activision acquisition'。",
+   "fix": "……；MPC分部毛利率因动视收购摊销减少而上升（2026Q2_transcript p0）"
+  },
+  {
+   "ref": "info#55",
+   "kind": "basis",
+   "detail": "“重置后费用回落”把费用下降归因于重置，原文没有这层因果：Hood 只说 'operating expenses decreased 3%, driven by XBOX'，没给原因。",
+   "fix": "XBOX并入新设的Devices and Consumer分部，该分部费用-3%由XBOX驱动（原因未披露），动视无形资产摊销减少推高利润率（2026Q3_10Q p8；2026Q3_transcript）"
+  }
+ ],
+ "notes": "ref 为 info.json items 的0起始下标。56条逐条核对：40条有quote的全部在所标文件中原样找到，文件前缀=q；说话人按逐字稿发言标签逐条核对，全部正确（2026Q3 FY27Q1 稿按 SATYA NADELLA/AMY HOOD 段落核对）；16条分析的basis英文引文全部在对应季度10-Q/10-K/ER/逐字稿中找到（info#50中“impairment (and other related expenses)”是两季原文合写的转述，各季原文都存在）。未使用 intake_exclusions 排除的 2026Q3_earnings_Microsoft_Earnings_Release.txt。全部内容与游戏/Xbox相关。指引类条目按季重复出现，但指引数字各不相同，不算重复。"
+}

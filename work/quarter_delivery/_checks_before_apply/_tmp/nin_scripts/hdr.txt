@@ -1,0 +1,619 @@
+0 rev 2024Q1 YTD12 1,671,865 f=1 :: [Net sales] hdr=31,/2024 fy=
+1 rev 2023Q1 YTD12 1,601,677 f=1 :: [Net sales] hdr=31,/2023 fy=
+2 gp 2024Q1 YTD12 954,335 f=1 :: [Gross profit] hdr=31,/2024 fy=
+3 gp 2023Q1 YTD12 885,440 f=1 :: [Gross profit] hdr=31,/2023 fy=
+4 sga 2024Q1 YTD12 425,393 f=1 :: [ing, general and administrative expenses] hdr=31,/2024 fy=
+5 sga 2023Q1 YTD12 381,065 f=1 :: [ing, general and administrative expenses] hdr=31,/2023 fy=
+6 op 2024Q1 YTD12 528,941 f=1 :: [Operating profit] hdr=31,/2024 fy=
+7 op 2023Q1 YTD12 504,375 f=1 :: [Operating profit] hdr=31,/2023 fy=
+8 ord 2024Q1 YTD12 680,497 f=1 :: [Ordinary profit] hdr= fy=
+9 ord 2023Q1 YTD12 601,070 f=1 :: [Ordinary profit] hdr= fy=
+10 np 2024Q1 YTD12 490,602 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+11 np 2023Q1 YTD12 432,768 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+12 rd 2024Q1 YTD12 137,749 f=1 :: [Research and development expenses] hdr=31,/2024/2023: fy=
+13 rd 2023Q1 YTD12 110,015 f=1 :: [Research and development expenses] hdr=31,/2023/Year fy=
+14 adv 2024Q1 YTD12 104,312 f=1 :: [Advertising expenses] hdr=31,/2024/2023: fy=
+15 adv 2023Q1 YTD12 94,984 f=1 :: [Advertising expenses] hdr=31,/2023/Year fy=
+16 seg_dvg 2024Q1 YTD12 1,567,824 f=1 :: [Dedicated video game platform] hdr=Total fy=
+17 seg_swp 2024Q1 YTD12 1,532,438 f=1 :: [of which Nintendo Switch platform] hdr=Total fy=
+18 seg_mob 2024Q1 YTD12 92,748 f=1 :: [Mobile, IP related income, etc.] hdr=Total fy=
+19 seg_oth 2024Q1 YTD12 11,293 f=1 :: [Other -] hdr=Total fy=
+20 reg_jp 2024Q1 YTD12 362,651 f=1 :: [Total] hdr=Japan fy=
+21 reg_am 2024Q1 YTD12 741,350 f=1 :: [Total] hdr=Americas fy=
+22 reg_eu 2024Q1 YTD12 405,733 f=1 :: [Total] hdr=Europe fy=
+23 reg_ot 2024Q1 YTD12 162,130 f=1 :: [Total] hdr=Other fy=
+24 seg_dvg 2023Q1 YTD12 1,544,920 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+25 seg_swp 2023Q1 YTD12 1,509,202 f=1 :: [of which Nintendo Switch platform] hdr=Total/Total fy=
+26 seg_mob 2023Q1 YTD12 51,067 f=1 :: [Mobile, IP related income, etc.] hdr=Total/Total fy=
+27 seg_oth 2023Q1 YTD12 5,689 f=1 :: [Other -] hdr=Total/Total fy=
+28 reg_jp 2023Q1 YTD12 365,647 f=1 :: [Total] hdr=Japan/Japan fy=
+29 reg_am 2023Q1 YTD12 700,929 f=1 :: [Total] hdr=Americas/Americas fy=
+30 reg_eu 2023Q1 YTD12 394,890 f=1 :: [Total] hdr=Europe/Europe fy=
+31 reg_ot 2023Q1 YTD12 140,210 f=1 :: [Total] hdr=Other/Other fy=
+32 digital 2024Q1 Q 96.9 f=1000 :: [bn bn bn] hdr=Q4 fy=FY24
+33 digital 2023Q1 Q 95.2 f=1000 :: [bn bn bn] hdr=Q4/Q4 fy=FY23
+34 sw_hw 2024Q1 YTD12 1,570 f=0.01 :: [Total] hdr= fy=
+35 sw_hw 2023Q1 YTD12 1,797 f=0.01 :: [Total] hdr=forecast fy=
+36 sw_hw_ltd 2024Q1 PIT 14,132 f=0.01 :: [Total] hdr= fy=
+37 fc_sw_hw 2024Q1 YTD12 1,350 f=0.01 :: [Total] hdr=Forecast fy=
+38 sw_sw 2024Q1 YTD12 19,967 f=0.01 :: [Total] hdr= fy=
+39 sw_sw 2023Q1 YTD12 21,396 f=0.01 :: [Total] hdr= fy=
+40 sw_sw_ltd 2024Q1 PIT 123,582 f=0.01 :: [Total] hdr=Mar. fy=
+41 fc_sw_sw 2024Q1 YTD12 16,500 f=0.01 :: [Total] hdr= fy=
+42 fc_rev 2024Q1 YTD12 1,350,000 f=1 :: [Year ending March] hdr=Forecast fy=
+43 fc_op 2024Q1 YTD12 400,000 f=1 :: [Year ending March] hdr=Year fy=
+44 fc_ord 2024Q1 YTD12 420,000 f=1 :: [Year ending March] hdr= fy=
+45 fc_np 2024Q1 YTD12 300,000 f=1 :: [Year ending March] hdr=2025 fy=
+46 msellers 2024Q1 YTD12 31 f=1 :: [] hdr= fy=
+47 shares_out 2024Q1 PIT 1,298,690,000 f=1e-06 :: [As of Mar. :] hdr=year/ended fy= || [As of Mar. : shares As of Mar. :] hdr= fy=
+48 treasury 2024Q1 PIT 134,451,510 f=1e-06 :: [As of Mar. :] hdr=year/ended fy=
+49 shares_out 2023Q1 PIT 1,298,690,000 f=1e-06 :: [As of Mar. :] hdr=year/ended fy= || [As of Mar. : shares As of Mar. :] hdr= fy=
+50 treasury 2023Q1 PIT 134,460,640 f=1e-06 :: [As of Mar. : shares As of Mar. :] hdr= fy=
+51 hw_pct 2024Q1 Q 36.6% f=1 :: [] hdr=Q4 fy=FY24
+52 hw_pct 2023Q1 Q 42.7% f=1 :: [] hdr=Q4/Q4 fy=FY23
+53 fp_pct 2024Q1 Q 74.9% f=1 :: [] hdr=Q4 fy=FY24
+54 fp_pct 2023Q1 Q 77.9% f=1 :: [] hdr=Q4/Q4 fy=FY23
+55 dig_pct 2024Q1 Q 59.5% f=1 :: [bn bn bn bn] hdr=Q4 fy=FY24
+56 dig_pct 2023Q1 Q 56.7% f=1 :: [bn bn bn bn] hdr=Q4/Q4 fy=FY23
+57 rev 2024Q2 Q 246,638 f=1 :: [Net sales] hdr=30,/2024 fy=
+58 rev 2023Q2 Q 461,341 f=1 :: [Net sales] hdr=30,/2023 fy=
+59 gp 2024Q2 Q 152,460 f=1 :: [Gross profit] hdr=30,/2024 fy=
+60 gp 2023Q2 Q 281,098 f=1 :: [Gross profit] hdr=30,/2023 fy=
+61 sga 2024Q2 Q 97,950 f=1 :: [ing, general and administrative expenses] hdr=30,/2024 fy=
+62 sga 2023Q2 Q 95,656 f=1 :: [ing, general and administrative expenses] hdr=30,/2023 fy=
+63 op 2024Q2 Q 54,510 f=1 :: [Operating profit] hdr=30,/2024 fy=
+64 op 2023Q2 Q 185,441 f=1 :: [Operating profit] hdr=30,/2023 fy=
+65 ord 2024Q2 Q 113,469 f=1 :: [Ordinary profit] hdr=30,/2024 fy=
+66 ord 2023Q2 Q 253,766 f=1 :: [Ordinary profit] hdr=30,/2023 fy=
+67 np 2024Q2 Q 80,954 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+68 np 2023Q2 Q 181,019 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+69 rd 2024Q2 Q 34,745 f=1 :: [Research and development expenses] hdr=FY25/Q1/Europe fy=FY25
+70 rd 2023Q2 Q 29,385 f=1 :: [Research and development expenses] hdr=FY24/Q1/Japan/Americas fy=FY25
+71 adv 2024Q2 Q 17,233 f=1 :: [Advertising expenses] hdr=FY25/Q1/Europe fy=FY25
+72 adv 2023Q2 Q 21,904 f=1 :: [Advertising expenses] hdr=FY24/Q1/Japan/Americas fy=FY25
+73 seg_dvg 2024Q2 Q 229,077 f=1 :: [Dedicated video game platform] hdr=Total fy=
+74 seg_swp 2024Q2 Q 222,824 f=1 :: [of which Nintendo Switch platform] hdr=Total fy=
+75 seg_mob 2024Q2 Q 14,709 f=1 :: [Mobile, IP related income, etc.] hdr=Total fy=
+76 seg_oth 2024Q2 Q 2,851 f=1 :: [Other -] hdr=Total fy=
+77 reg_jp 2024Q2 Q 63,538 f=1 :: [Total] hdr=Japan fy=
+78 reg_am 2024Q2 Q 110,406 f=1 :: [Total] hdr=Americas fy=
+79 reg_eu 2024Q2 Q 52,423 f=1 :: [Total] hdr=Europe fy=
+80 reg_ot 2024Q2 Q 20,271 f=1 :: [Total] hdr=Other fy=
+81 seg_dvg 2023Q2 Q 427,486 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+82 seg_swp 2023Q2 Q 420,961 f=1 :: [of which Nintendo Switch platform] hdr=Total/Total fy=
+83 seg_mob 2023Q2 Q 31,857 f=1 :: [Mobile, IP related income, etc.] hdr=Total/Total fy=
+84 seg_oth 2023Q2 Q 1,996 f=1 :: [Other -] hdr=Total/Total fy=
+85 reg_jp 2023Q2 Q 92,280 f=1 :: [Total] hdr=Japan/Japan fy=
+86 reg_am 2023Q2 Q 205,734 f=1 :: [Total] hdr=Americas/Americas fy=
+87 reg_eu 2023Q2 Q 105,506 f=1 :: [Total] hdr=Europe/Europe fy=
+88 reg_ot 2023Q2 Q 57,819 f=1 :: [Total] hdr=Other/Other fy=
+89 digital 2024Q2 Q 80.7 f=1000 :: [] hdr=Q1 fy=FY25
+90 digital 2023Q2 Q 119.6 f=1000 :: [] hdr=Q1/Q1 fy=FY24
+91 sw_hw 2024Q2 Q 210 f=0.01 :: [Total] hdr=FY25/Q1 fy=FY25
+92 sw_hw 2023Q2 Q 391 f=0.01 :: [Total] hdr=FY24/Q1 fy=
+93 sw_hw_ltd 2024Q2 PIT 14,342 f=0.01 :: [Total] hdr=Life-to-date fy=FY25
+94 fc_sw_hw 2024Q2 YTD12 1,350 f=0.01 :: [Total] hdr=FY25/Forecast fy=FY25
+95 sw_sw 2024Q2 Q 3,064 f=0.01 :: [Total] hdr= fy=
+96 sw_sw 2023Q2 Q 5,221 f=0.01 :: [Total] hdr= fy=
+97 sw_sw_ltd 2024Q2 PIT 126,646 f=0.01 :: [Total] hdr= fy=
+98 fc_sw_sw 2024Q2 YTD12 16,500 f=0.01 :: [Total] hdr= fy=
+99 fc_rev 2024Q2 YTD12 1,350,000 f=1 :: [Year ending March] hdr=Forecast/31,/2025, fy=
+100 fc_op 2024Q2 YTD12 400,000 f=1 :: [Year ending March] hdr=Year/31,/2024: fy=
+101 fc_ord 2024Q2 YTD12 420,000 f=1 :: [Year ending March] hdr=31, fy=
+102 fc_np 2024Q2 YTD12 300,000 f=1 :: [Year ending March] hdr=year/year fy=
+103 msellers 2024Q2 Q 3 f=1 :: [] hdr= fy=
+104 shares_out 2024Q2 PIT 1,298,690,000 f=1e-06 :: [As of Jun.] hdr= fy= || [As of Jun. shares As of Mar.] hdr= fy=
+105 treasury 2024Q2 PIT 134,451,580 f=1e-06 :: [As of Jun.] hdr= fy=
+106 hw_pct 2024Q2 Q 40.2% f=1 :: [] hdr=Q1 fy=FY25
+107 hw_pct 2023Q2 Q 40.9% f=1 :: [] hdr=Q1/Q1 fy=FY24
+108 fp_pct 2024Q2 Q 73.2% f=1 :: [] hdr=Q1 fy=FY25
+109 fp_pct 2023Q2 Q 88.8% f=1 :: [] hdr=Q1/Q1 fy=FY24
+110 dig_pct 2024Q2 Q 58.9% f=1 :: [] hdr=Q1 fy=FY25
+111 dig_pct 2023Q2 Q 47.3% f=1 :: [] hdr=Q1/Q1 fy=FY24
+112 rev 2024Q3 YTD6 523,299 f=1 :: [Net sales] hdr=30,/2024 fy=
+113 rev 2023Q3 YTD6 796,237 f=1 :: [Net sales] hdr=30,/2023 fy=
+114 gp 2024Q3 YTD6 317,932 f=1 :: [Gross profit] hdr=30,/2024 fy=
+115 gp 2023Q3 YTD6 472,033 f=1 :: [Gross profit] hdr=30,/2023 fy=
+116 sga 2024Q3 YTD6 196,418 f=1 :: [ing, general and administrative expenses] hdr=30,/2024 fy=
+117 sga 2023Q3 YTD6 192,123 f=1 :: [ing, general and administrative expenses] hdr=30,/2023 fy=
+118 op 2024Q3 YTD6 121,513 f=1 :: [Operating profit] hdr=30,/2024 fy=
+119 op 2023Q3 YTD6 279,910 f=1 :: [Operating profit] hdr=30,/2023 fy=
+120 ord 2024Q3 YTD6 147,100 f=1 :: [Ordinary profit] hdr=30,/2024 fy=
+121 ord 2023Q3 YTD6 380,007 f=1 :: [Ordinary profit] hdr=30,/2023 fy=
+122 np 2024Q3 YTD6 108,658 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+123 np 2023Q3 YTD6 271,298 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+124 rd 2024Q3 YTD6 68,659 f=1 :: [Research and development expenses] hdr=FY25/Q1-Q2/Europe fy=FY25
+125 rd 2023Q3 YTD6 59,433 f=1 :: [Research and development expenses] hdr=FY24/Q1-Q2/Japan/Americas fy=FY25
+126 adv 2024Q3 YTD6 35,940 f=1 :: [Advertising expenses] hdr=FY25/Q1-Q2/Europe fy=FY25
+127 adv 2023Q3 YTD6 44,336 f=1 :: [Advertising expenses] hdr=FY24/Q1-Q2/Japan/Americas fy=FY25
+128 seg_dvg 2024Q3 YTD6 485,217 f=1 :: [Dedicated video game platform] hdr=Total fy=
+129 seg_swp 2024Q3 YTD6 470,216 f=1 :: [of which Nintendo Switch platform] hdr=Total fy=
+130 seg_mob 2024Q3 YTD6 31,217 f=1 :: [Mobile, IP related income, etc.] hdr=Total fy=
+131 seg_oth 2024Q3 YTD6 6,864 f=1 :: [Other] hdr=Total fy=
+132 reg_jp 2024Q3 YTD6 132,215 f=1 :: [Total] hdr=Japan fy=
+133 reg_am 2024Q3 YTD6 233,344 f=1 :: [Total] hdr=Americas fy=
+134 reg_eu 2024Q3 YTD6 117,048 f=1 :: [Total] hdr=Europe fy=
+135 reg_ot 2024Q3 YTD6 40,690 f=1 :: [Total] hdr=Other fy=
+136 seg_dvg 2023Q3 YTD6 736,767 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+137 seg_swp 2023Q3 YTD6 723,369 f=1 :: [of which Nintendo Switch platform] hdr=Total/Total fy=
+138 seg_mob 2023Q3 YTD6 55,010 f=1 :: [Mobile, IP related income, etc.] hdr=Total/Total fy=
+139 seg_oth 2023Q3 YTD6 4,459 f=1 :: [Other -] hdr=Total/Total fy=
+140 reg_jp 2023Q3 YTD6 172,537 f=1 :: [Total] hdr=Japan/Japan fy=
+141 reg_am 2023Q3 YTD6 348,111 f=1 :: [Total] hdr=Americas/Americas fy=
+142 reg_eu 2023Q3 YTD6 181,689 f=1 :: [Total] hdr=Europe/Europe fy=
+143 reg_ot 2023Q3 YTD6 93,899 f=1 :: [Total] hdr=Other/Other fy=
+144 digital 2024Q3 Q 79.2 f=1000 :: [] hdr=Q2/FY25 fy=FY25
+145 digital 2023Q3 Q 97.9 f=1000 :: [] hdr=Q2/FY24/Q2/FY25 fy=FY24
+146 sw_hw 2024Q3 YTD6 472 f=0.01 :: [Total] hdr=FY25/Q1-Q2 fy=FY25
+147 sw_hw 2023Q3 YTD6 684 f=0.01 :: [Total] hdr=FY24/Q1-Q2 fy=
+148 sw_hw_ltd 2024Q3 PIT 14,604 f=0.01 :: [Total] hdr=Life-to-date fy=FY25
+149 fc_sw_hw 2024Q3 YTD12 1,250 f=0.01 :: [Total] hdr=FY25/Forecast fy=FY25
+150 sw_sw 2024Q3 YTD6 7,028 f=0.01 :: [Total] hdr= fy=
+151 sw_sw 2023Q3 YTD6 9,708 f=0.01 :: [Total] hdr= fy=
+152 sw_sw_ltd 2024Q3 PIT 130,610 f=0.01 :: [Total] hdr= fy=
+153 fc_sw_sw 2024Q3 YTD12 16,000 f=0.01 :: [Total] hdr= fy=
+154 fc_rev 2024Q3 YTD12 1,280,000 f=1 :: [Year ending March] hdr=Forecast/2024: fy=
+155 fc_op 2024Q3 YTD12 360,000 f=1 :: [Year ending March] hdr=Year/31, fy=
+156 fc_ord 2024Q3 YTD12 420,000 f=1 :: [Year ending March] hdr=31, fy=
+157 fc_np 2024Q3 YTD12 300,000 f=1 :: [Year ending March] hdr= fy=
+158 msellers 2024Q3 YTD6 9 f=1 :: [] hdr= fy=
+159 shares_out 2024Q3 PIT 1,298,690,000 f=1e-06 :: [As of Sep.] hdr= fy= || [As of Sep. shares As of Mar.] hdr= fy=
+160 treasury 2024Q3 PIT 134,441,692 f=1e-06 :: [As of Sep.] hdr= fy=
+161 hw_pct 2024Q3 Q 42.6% f=1 :: [] hdr=Q2/FY25/total fy=FY25
+162 hw_pct 2023Q3 Q 41.5% f=1 :: [] hdr=Q2/FY24/Q2/FY25/total fy=FY24
+163 fp_pct 2024Q3 Q 66.3% f=1 :: [] hdr=Q2/FY25 fy=FY25
+164 fp_pct 2023Q3 Q 72.1% f=1 :: [] hdr=Q2/FY24/Q2/FY25 fy=FY24
+165 dig_pct 2024Q3 Q 53.9% f=1 :: [] hdr=Q2/FY25 fy=FY25
+166 dig_pct 2023Q3 Q 54.2% f=1 :: [] hdr=Q2/FY24/Q2/FY25 fy=FY24
+167 rev 2024Q4 YTD9 956,218 f=1 :: [Net sales] hdr=31,/2024 fy=
+168 rev 2023Q4 YTD9 1,394,796 f=1 :: [Net sales] hdr=31,/2023 fy=
+169 gp 2024Q4 YTD9 565,525 f=1 :: [Gross profit] hdr=31,/2024 fy=
+170 gp 2023Q4 YTD9 778,236 f=1 :: [Gross profit] hdr=31,/2023 fy=
+171 sga 2024Q4 YTD9 317,927 f=1 :: [ing, general and administrative expenses] hdr=31,/2024 fy=
+172 sga 2023Q4 YTD9 313,826 f=1 :: [ing, general and administrative expenses] hdr=31,/2023 fy=
+173 op 2024Q4 YTD9 247,597 f=1 :: [Operating profit] hdr=31,/2024 fy=
+174 op 2023Q4 YTD9 464,410 f=1 :: [Operating profit] hdr=31,/2023 fy=
+175 ord 2024Q4 YTD9 327,117 f=1 :: [Ordinary profit] hdr= fy=
+176 ord 2023Q4 YTD9 567,357 f=1 :: [Ordinary profit] hdr= fy=
+177 np 2024Q4 YTD9 237,189 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+178 np 2023Q4 YTD9 408,041 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+179 rd 2024Q4 YTD9 104,772 f=1 :: [Research and development expenses] hdr=FY25/Q1-Q3/Europe fy=FY25
+180 rd 2023Q4 YTD9 92,365 f=1 :: [Research and development expenses] hdr=FY24/Q1-Q3/Japan/Americas fy=FY25
+181 adv 2024Q4 YTD9 68,859 f=1 :: [Advertising expenses] hdr=FY25/Q1-Q3/Europe fy=FY25
+182 adv 2023Q4 YTD9 83,766 f=1 :: [Advertising expenses] hdr=FY24/Q1-Q3/Japan/Americas fy=FY25
+183 seg_dvg 2024Q4 YTD9 895,523 f=1 :: [Dedicated video game platform] hdr=Total fy=
+184 seg_swp 2024Q4 YTD9 871,613 f=1 :: [of which Nintendo Switch platform] hdr=Total fy=
+185 seg_mob 2024Q4 YTD9 49,772 f=1 :: [Mobile, IP related income, etc.] hdr=Total fy=
+186 seg_oth 2024Q4 YTD9 10,921 f=1 :: [Other] hdr=Total fy=
+187 reg_jp 2024Q4 YTD9 224,674 f=1 :: [Total] hdr=Japan fy=
+188 reg_am 2024Q4 YTD9 416,894 f=1 :: [Total] hdr=Americas fy=
+189 reg_eu 2024Q4 YTD9 242,394 f=1 :: [Total] hdr=Europe fy=
+190 reg_ot 2024Q4 YTD9 72,254 f=1 :: [Total] hdr=Other fy=
+191 seg_dvg 2023Q4 YTD9 1,310,987 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+192 seg_swp 2023Q4 YTD9 1,286,406 f=1 :: [of which Nintendo Switch platform] hdr=Total/Total fy=
+193 seg_mob 2023Q4 YTD9 75,248 f=1 :: [Mobile, IP related income, etc.] hdr=Total/Total fy=
+194 seg_oth 2023Q4 YTD9 8,561 f=1 :: [Other －] hdr=Total/Total fy=
+195 reg_jp 2023Q4 YTD9 297,264 f=1 :: [Total] hdr=Japan/Japan fy=
+196 reg_am 2023Q4 YTD9 611,766 f=1 :: [Total] hdr=Americas/Americas fy=
+197 reg_eu 2023Q4 YTD9 349,108 f=1 :: [Total] hdr=Europe/Europe fy=
+198 reg_ot 2023Q4 YTD9 136,656 f=1 :: [Total] hdr=Other/Other fy=
+199 digital 2024Q4 Q 85.9 f=1000 :: [] hdr=Q3/FY25 fy=FY25
+200 digital 2023Q4 Q 128.8 f=1000 :: [] hdr=Q3/FY24/Q3/FY25 fy=FY24
+201 sw_hw 2024Q4 YTD9 954 f=0.01 :: [Total] hdr=FY25/Q1-Q3 fy=FY25
+202 sw_hw 2023Q4 YTD9 1,374 f=0.01 :: [Total] hdr=FY24/Q1-Q3 fy=
+203 sw_hw_ltd 2024Q4 PIT 15,086 f=0.01 :: [Total] hdr=Life-to-date fy=FY25
+204 fc_sw_hw 2024Q4 YTD12 1,100 f=0.01 :: [Total] hdr=FY25/Forecast fy=FY25
+205 sw_sw 2024Q4 YTD9 12,398 f=0.01 :: [Total] hdr= fy=
+206 sw_sw 2023Q4 YTD9 16,395 f=0.01 :: [Total] hdr= fy=
+207 sw_sw_ltd 2024Q4 PIT 135,980 f=0.01 :: [Total] hdr= fy=
+208 fc_sw_sw 2024Q4 YTD12 15,000 f=0.01 :: [Total] hdr= fy=
+209 fc_rev 2024Q4 YTD12 1,190,000 f=1 :: [Year ending March] hdr=Forecast/Forecast/2024: fy=
+210 fc_op 2024Q4 YTD12 280,000 f=1 :: [Year ending March] hdr=Year/Forecast/31, fy=
+211 fc_ord 2024Q4 YTD12 370,000 f=1 :: [Year ending March] hdr=31, fy=
+212 fc_np 2024Q4 YTD12 270,000 f=1 :: [Year ending March] hdr= fy=
+213 msellers 2024Q4 YTD9 19 f=1 :: [] hdr= fy=
+214 shares_out 2024Q4 PIT 1,298,690,000 f=1e-06 :: [As of Dec.] hdr= fy= || [As of Dec. shares As of Mar.] hdr= fy=
+215 treasury 2024Q4 PIT 134,441,729 f=1e-06 :: [As of Dec.] hdr= fy=
+216 hw_pct 2024Q4 Q 51.7% f=1 :: [] hdr=Q3/FY25 fy=FY25
+217 hw_pct 2023Q4 Q 50.0% f=1 :: [] hdr=Q3/FY24/Q3/FY25 fy=FY24
+218 fp_pct 2024Q4 Q 78.0% f=1 :: [] hdr=Q3/FY25 fy=FY25
+219 fp_pct 2023Q4 Q 82.6% f=1 :: [] hdr=Q3/FY24/Q3/FY25 fy=FY24
+220 dig_pct 2024Q4 Q 43.4% f=1 :: [] hdr=Q3/FY25 fy=FY25
+221 dig_pct 2023Q4 Q 44.9% f=1 :: [] hdr=Q3/FY24/Q3/FY25 fy=FY24
+222 rev 2025Q1 YTD12 1,164,922 f=1 :: [Net sales] hdr=31,/2025 fy=
+223 rev 2024Q1 YTD12 1,671,865 f=1 :: [Net sales] hdr=31,/2024 fy=
+224 gp 2025Q1 YTD12 710,168 f=1 :: [Gross profit] hdr=31,/2025 fy=
+225 gp 2024Q1 YTD12 954,335 f=1 :: [Gross profit] hdr=31,/2024 fy=
+226 sga 2025Q1 YTD12 427,614 f=1 :: [ing, general and administrative expenses] hdr=31,/2025 fy=
+227 sga 2024Q1 YTD12 425,393 f=1 :: [ing, general and administrative expenses] hdr=31,/2024 fy=
+228 op 2025Q1 YTD12 282,553 f=1 :: [Operating profit] hdr=31,/2025 fy=
+229 op 2024Q1 YTD12 528,941 f=1 :: [Operating profit] hdr=31,/2024 fy=
+230 ord 2025Q1 YTD12 372,316 f=1 :: [Ordinary profit] hdr=31,/2025 fy=
+231 ord 2024Q1 YTD12 680,497 f=1 :: [Ordinary profit] hdr=31,/2024 fy=
+232 np 2025Q1 YTD12 278,806 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+233 np 2024Q1 YTD12 490,602 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+234 rd 2025Q1 YTD12 143,788 f=1 :: [Research and development expenses] hdr=FY25/Europe fy=FY25
+235 rd 2024Q1 YTD12 137,749 f=1 :: [Research and development expenses] hdr=FY24/Japan/Americas fy=FY24
+236 adv 2025Q1 YTD12 86,575 f=1 :: [Advertising expenses] hdr=FY25 fy=FY25
+237 adv 2024Q1 YTD12 104,312 f=1 :: [Advertising expenses] hdr=FY24 fy=FY24
+238 seg_dvg 2025Q1 YTD12 1,083,534 f=1 :: [Dedicated video game platform] hdr=Total fy=
+239 seg_swp 2025Q1 YTD12 1,050,296 f=1 :: [of which Nintendo Switch platform] hdr=Total fy=
+240 seg_mob 2025Q1 YTD12 67,673 f=1 :: [Mobile, IP related income, etc.] hdr=Total fy=
+241 seg_oth 2025Q1 YTD12 13,714 f=1 :: [Other] hdr=Total fy=
+242 reg_jp 2025Q1 YTD12 274,882 f=1 :: [Total] hdr=Japan fy=
+243 reg_am 2025Q1 YTD12 515,130 f=1 :: [Total] hdr=Americas fy=
+244 reg_eu 2025Q1 YTD12 285,744 f=1 :: [Total] hdr=Europe fy=
+245 reg_ot 2025Q1 YTD12 89,165 f=1 :: [Total] hdr=Other fy=
+246 seg_dvg 2024Q1 YTD12 1,567,824 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+247 seg_swp 2024Q1 YTD12 1,532,438 f=1 :: [of which Nintendo Switch platform] hdr=Total/Total fy=
+248 seg_mob 2024Q1 YTD12 92,748 f=1 :: [Mobile, IP related income, etc.] hdr=Total/Total fy=
+249 seg_oth 2024Q1 YTD12 11,293 f=1 :: [Other －] hdr=Total/Total fy=
+250 reg_jp 2024Q1 YTD12 362,651 f=1 :: [Total] hdr=Japan/Japan fy=
+251 reg_am 2024Q1 YTD12 741,350 f=1 :: [Total] hdr=Americas/Americas fy=
+252 reg_eu 2024Q1 YTD12 405,733 f=1 :: [Total] hdr=Europe/Europe fy=
+253 reg_ot 2024Q1 YTD12 162,130 f=1 :: [Total] hdr=Other/Other fy=
+254 digital 2025Q1 Q 80.1 f=1000 :: [] hdr=Q4 fy=FY25
+255 digital 2024Q1 Q 96.9 f=1000 :: [] hdr=Q4/Q4 fy=FY24
+256 sw_hw 2025Q1 YTD12 1,080 f=0.01 :: [Total] hdr=FY25 fy=
+257 sw_hw 2024Q1 YTD12 1,570 f=0.01 :: [Total] hdr=FY24 fy=
+258 sw_hw_ltd 2025Q1 PIT 15,212 f=0.01 :: [Total] hdr=Life-to-date fy=
+259 fc_sw_hw 2025Q1 YTD12 450 f=0.01 :: [Total] hdr=FY26/Forecast fy=
+260 sw_sw 2025Q1 YTD12 15,541 f=0.01 :: [Total] hdr= fy=
+261 sw_sw 2024Q1 YTD12 19,967 f=0.01 :: [Total] hdr= fy=
+262 sw_sw_ltd 2025Q1 PIT 139,123 f=0.01 :: [Total] hdr= fy=
+263 fc_sw_sw 2025Q1 YTD12 10,500 f=0.01 :: [Total] hdr= fy=
+264 fc_s2_hw 2025Q1 YTD12 1,500 f=0.01 :: [Total - - -] hdr=FY26/Forecast fy=FY26
+265 fc_s2_sw 2025Q1 YTD12 4,500 f=0.01 :: [Total - - -] hdr=FY26/Forecast fy=
+266 fc_rev 2025Q1 YTD12 1,900,000 f=1 :: [Year ending March] hdr=Forecast fy=
+267 fc_op 2025Q1 YTD12 320,000 f=1 :: [Year ending March] hdr= fy=
+268 fc_ord 2025Q1 YTD12 380,000 f=1 :: [Year ending March] hdr= fy=
+269 fc_np 2025Q1 YTD12 300,000 f=1 :: [Year ending March] hdr=2026 fy=
+270 msellers 2025Q1 YTD12 24 f=1 :: [] hdr= fy=
+271 shares_out 2025Q1 PIT 1,298,690,000 f=1e-06 :: [As of Mar. :] hdr=Forecast fy= || [As of Mar. : shares As of Mar. :] hdr= fy=
+272 treasury 2025Q1 PIT 134,441,816 f=1e-06 :: [As of Mar. :] hdr= fy=
+273 hw_pct 2025Q1 Q 32.2% f=1 :: [] hdr=Q4/total fy=FY25
+274 hw_pct 2024Q1 Q 36.6% f=1 :: [] hdr=Q4/Q4/total fy=FY24
+275 fp_pct 2025Q1 Q 71.5% f=1 :: [] hdr=Q4 fy=FY25
+276 fp_pct 2024Q1 Q 74.9% f=1 :: [] hdr=Q4/Q4 fy=FY24
+277 dig_pct 2025Q1 Q 62.9% f=1 :: [] hdr=Q4 fy=FY25
+278 dig_pct 2024Q1 Q 59.5% f=1 :: [] hdr=Q4/Q4 fy=FY24
+279 rev 2025Q2 Q 572,363 f=1 :: [Net sales] hdr=30,/2025 fy=
+280 rev 2024Q2 Q 246,638 f=1 :: [Net sales] hdr=30,/2024 fy=
+281 gp 2025Q2 Q 185,155 f=1 :: [Gross profit] hdr=30,/2025 fy=
+282 gp 2024Q2 Q 152,460 f=1 :: [Gross profit] hdr=30,/2024 fy=
+283 sga 2025Q2 Q 128,226 f=1 :: [ing, general and administrative expenses] hdr=30,/2025 fy=
+284 sga 2024Q2 Q 97,950 f=1 :: [ing, general and administrative expenses] hdr=30,/2024 fy=
+285 op 2025Q2 Q 56,928 f=1 :: [Operating profit] hdr=30,/2025 fy=
+286 op 2024Q2 Q 54,510 f=1 :: [Operating profit] hdr=30,/2024 fy=
+287 ord 2025Q2 Q 95,822 f=1 :: [Ordinary profit] hdr=30,/2025 fy=
+288 ord 2024Q2 Q 113,469 f=1 :: [Ordinary profit] hdr=30,/2024 fy=
+289 np 2025Q2 Q 96,032 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+290 np 2024Q2 Q 80,954 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+291 rd 2025Q2 Q 38,981 f=1 :: [Research and development expenses] hdr=FY26/Q1/Europe fy=FY26
+292 rd 2024Q2 Q 34,745 f=1 :: [Research and development expenses] hdr=FY25/Q1/Japan/Americas fy=FY26
+293 adv 2025Q2 Q 37,091 f=1 :: [Advertising expenses] hdr=FY26/Q1/Europe fy=FY26
+294 adv 2024Q2 Q 17,233 f=1 :: [Advertising expenses] hdr=FY25/Q1/Japan/Americas fy=FY26
+295 seg_dvg 2025Q2 Q 555,581 f=1 :: [Dedicated video game platform] hdr=Total fy=
+296 seg_ip 2025Q2 Q 16,782 f=1 :: [IP related income, etc.] hdr=Total fy=
+297 reg_jp 2025Q2 Q 117,315 f=1 :: [Total] hdr=Japan fy=
+298 reg_am 2025Q2 Q 231,887 f=1 :: [Total] hdr=Americas fy=
+299 reg_eu 2025Q2 Q 134,582 f=1 :: [Total] hdr=Europe fy=
+300 reg_ot 2025Q2 Q 88,578 f=1 :: [Total] hdr=Other fy=
+301 seg_dvg 2024Q2 Q 229,077 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+302 seg_ip 2024Q2 Q 17,561 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+303 reg_jp 2024Q2 Q 63,538 f=1 :: [Total] hdr=Japan/Japan fy=
+304 reg_am 2024Q2 Q 110,406 f=1 :: [Total] hdr=Americas/Americas fy=
+305 reg_eu 2024Q2 Q 52,423 f=1 :: [Total] hdr=Europe/Europe fy=
+306 reg_ot 2024Q2 Q 20,271 f=1 :: [Total] hdr=Other/Other fy=
+307 digital 2025Q2 Q 69.8 f=1000 :: [] hdr=Q1 fy=FY26
+308 digital 2024Q2 Q 80.7 f=1000 :: [] hdr=Q1/Q1 fy=FY25
+309 sw_hw 2025Q2 Q 98 f=0.01 :: [Total] hdr=FY26/Q1 fy=
+310 sw_hw 2024Q2 Q 210 f=0.01 :: [Total] hdr=FY25/Q1 fy=
+311 sw_hw_ltd 2025Q2 PIT 15,310 f=0.01 :: [Total] hdr=Life-to-date fy=
+312 fc_sw_hw 2025Q2 YTD12 450 f=0.01 :: [Total] hdr=FY26/Forecast fy=
+313 sw_sw 2025Q2 Q 2,440 f=0.01 :: [Total] hdr= fy=
+314 sw_sw 2024Q2 Q 3,064 f=0.01 :: [Total] hdr= fy=
+315 sw_sw_ltd 2025Q2 PIT 141,563 f=0.01 :: [Total] hdr= fy=
+316 fc_sw_sw 2025Q2 YTD12 10,500 f=0.01 :: [Total] hdr= fy=
+317 s2_hw 2025Q2 Q 582 f=0.01 :: [Total -] hdr=FY26/Q1 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+318 s2_hw_ltd 2025Q2 PIT 582 f=0.01 :: [Total -] hdr=FY26/Q1 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+319 fc_s2_hw 2025Q2 YTD12 1,500 f=0.01 :: [Total -] hdr=FY26/Forecast fy=
+320 s2_sw 2025Q2 Q 867 f=0.01 :: [Total -] hdr=FY26/Q1 fy= || [Total -] hdr=Life-to-date fy=
+321 s2_sw_ltd 2025Q2 PIT 867 f=0.01 :: [Total -] hdr=FY26/Q1 fy= || [Total -] hdr=Life-to-date fy=
+322 fc_s2_sw 2025Q2 YTD12 4,500 f=0.01 :: [Total -] hdr=FY26/Forecast fy=
+323 fc_rev 2025Q2 YTD12 1,900,000 f=1 :: [Year ending March] hdr=Forecast/year fy=
+324 fc_op 2025Q2 YTD12 320,000 f=1 :: [Year ending March] hdr=Year/31,/2025: fy=
+325 fc_ord 2025Q2 YTD12 380,000 f=1 :: [Year ending March] hdr=31, fy=
+326 fc_np 2025Q2 YTD12 300,000 f=1 :: [Year ending March] hdr=forecast/year/year fy=
+327 shares_out 2025Q2 PIT 1,298,690,000 f=1e-06 :: [As of Jun.] hdr= fy= || [As of Jun. shares As of Mar.] hdr= fy=
+328 treasury 2025Q2 PIT 134,441,816 f=1e-06 :: [As of Jun.] hdr= fy= || [As of Jun. shares As of Mar.] hdr= fy=
+329 hw_pct 2025Q2 Q 78.8% f=1 :: [] hdr=Q1 fy=FY26
+330 hw_pct 2024Q2 Q 40.2% f=1 :: [] hdr=Q1/Q1 fy=FY25
+331 fp_pct 2025Q2 Q 64.8% f=1 :: [] hdr=Q1 fy=FY26
+332 fp_pct 2024Q2 Q 73.2% f=1 :: [] hdr=Q1/Q1 fy=FY25
+333 dig_pct 2025Q2 Q 59.3% f=1 :: [] hdr=Q1 fy=FY26
+334 dig_pct 2024Q2 Q 58.9% f=1 :: [] hdr=Q1/Q1 fy=FY25
+335 rev 2025Q3 YTD6 1,099,565 f=1 :: [Net sales] hdr=30,/2025 fy=
+336 rev 2024Q3 YTD6 523,299 f=1 :: [Net sales] hdr=30,/2024 fy=
+337 gp 2025Q3 YTD6 398,466 f=1 :: [Gross profit] hdr=30,/2025 fy=
+338 gp 2024Q3 YTD6 317,932 f=1 :: [Gross profit] hdr=30,/2024 fy=
+339 sga 2025Q3 YTD6 253,284 f=1 :: [ing, general and administrative expenses] hdr=30,/2025 fy=
+340 sga 2024Q3 YTD6 196,418 f=1 :: [ing, general and administrative expenses] hdr=30,/2024 fy=
+341 op 2025Q3 YTD6 145,181 f=1 :: [Operating profit] hdr=30,/2025 fy=
+342 op 2024Q3 YTD6 121,513 f=1 :: [Operating profit] hdr=30,/2024 fy=
+343 ord 2025Q3 YTD6 236,040 f=1 :: [Ordinary profit] hdr= fy=
+344 ord 2024Q3 YTD6 147,100 f=1 :: [Ordinary profit] hdr= fy=
+345 np 2025Q3 YTD6 198,936 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+346 np 2024Q3 YTD6 108,658 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+347 rd 2025Q3 YTD6 82,420 f=1 :: [Research and development expenses] hdr=FY26/Q1-Q2/Europe fy=FY26
+348 rd 2024Q3 YTD6 68,659 f=1 :: [Research and development expenses] hdr=FY25/Q1-Q2/Japan/Americas fy=FY26
+349 adv 2025Q3 YTD6 64,655 f=1 :: [Advertising expenses] hdr=FY26/Q1-Q2/Europe fy=FY26
+350 adv 2024Q3 YTD6 35,940 f=1 :: [Advertising expenses] hdr=FY25/Q1-Q2/Japan/Americas fy=FY26
+351 seg_dvg 2025Q3 YTD6 1,066,199 f=1 :: [Dedicated video game platform] hdr=Total fy=
+352 seg_ip 2025Q3 YTD6 33,365 f=1 :: [IP related income, etc.] hdr=Total fy=
+353 reg_jp 2025Q3 YTD6 225,224 f=1 :: [Total] hdr=Japan fy=
+354 reg_am 2025Q3 YTD6 448,554 f=1 :: [Total] hdr=Americas fy=
+355 reg_eu 2025Q3 YTD6 262,850 f=1 :: [Total] hdr=Europe fy=
+356 reg_ot 2025Q3 YTD6 162,936 f=1 :: [Total] hdr=Other fy=
+357 seg_dvg 2024Q3 YTD6 485,217 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+358 seg_ip 2024Q3 YTD6 38,081 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+359 reg_jp 2024Q3 YTD6 132,215 f=1 :: [Total] hdr=Japan/Japan fy=
+360 reg_am 2024Q3 YTD6 233,344 f=1 :: [Total] hdr=Americas/Americas fy=
+361 reg_eu 2024Q3 YTD6 117,048 f=1 :: [Total] hdr=Europe/Europe fy=
+362 reg_ot 2024Q3 YTD6 40,690 f=1 :: [Total] hdr=Other/Other fy=
+363 digital 2025Q3 Q 85.6 f=1000 :: [] hdr=Q2/FY26 fy=FY26
+364 digital 2024Q3 Q 79.2 f=1000 :: [] hdr=Q2/FY25/Q2/FY26 fy=FY25
+365 sw_hw 2025Q3 YTD6 189 f=0.01 :: [Total] hdr=FY26/Q1-Q2 fy=
+366 sw_hw 2024Q3 YTD6 472 f=0.01 :: [Total] hdr=FY25/Q1-Q2 fy=
+367 sw_hw_ltd 2025Q3 PIT 15,401 f=0.01 :: [Total] hdr=Life-to-date fy=
+368 fc_sw_hw 2025Q3 YTD12 400 f=0.01 :: [Total] hdr=FY26/Forecast fy=
+369 sw_sw 2025Q3 YTD6 6,156 f=0.01 :: [Total] hdr= fy=
+370 sw_sw 2024Q3 YTD6 7,028 f=0.01 :: [Total] hdr= fy=
+371 sw_sw_ltd 2025Q3 PIT 145,279 f=0.01 :: [Total] hdr= fy=
+372 fc_sw_sw 2025Q3 YTD12 12,500 f=0.01 :: [Total] hdr= fy=
+373 s2_hw 2025Q3 YTD6 1,036 f=0.01 :: [Total -] hdr=FY26/Q1-Q2 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+374 s2_hw_ltd 2025Q3 PIT 1,036 f=0.01 :: [Total -] hdr=FY26/Q1-Q2 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+375 fc_s2_hw 2025Q3 YTD12 1,900 f=0.01 :: [Total -] hdr=FY26/Forecast fy=FY26
+376 s2_sw 2025Q3 YTD6 2,062 f=0.01 :: [Total -] hdr=FY26/Q1-Q2 fy= || [Total -] hdr=Life-to-date fy=
+377 s2_sw_ltd 2025Q3 PIT 2,062 f=0.01 :: [Total -] hdr=FY26/Q1-Q2 fy= || [Total -] hdr=Life-to-date fy=
+378 fc_s2_sw 2025Q3 YTD12 4,800 f=0.01 :: [Total -] hdr=FY26/Forecast fy=
+379 fc_rev 2025Q3 YTD12 2,250,000 f=1 :: [Year ending March] hdr=Forecast/2025: fy=
+380 fc_op 2025Q3 YTD12 370,000 f=1 :: [Year ending March] hdr=Year/31, fy=
+381 fc_ord 2025Q3 YTD12 460,000 f=1 :: [Year ending March] hdr=31,/Forecast fy=
+382 fc_np 2025Q3 YTD12 350,000 f=1 :: [Year ending March] hdr= fy=
+383 shares_out 2025Q3 PIT 1,298,690,000 f=1e-06 :: [As of Sep.] hdr= fy= || [As of Sep. shares As of Mar.] hdr= fy=
+384 treasury 2025Q3 PIT 134,430,936 f=1e-06 :: [As of Sep.] hdr= fy=
+385 hw_pct 2025Q3 Q 67.2% f=1 :: [] hdr=Q1/Q2 fy=FY26 || [] hdr=Q2/FY26/total fy=FY26
+386 hw_pct 2024Q3 Q 42.6% f=1 :: [] hdr=Q2/FY25/Q2/FY26/total fy=FY25
+387 fp_pct 2025Q3 Q 68.7% f=1 :: [] hdr=Q2/FY26 fy=FY26
+388 fp_pct 2024Q3 Q 66.3% f=1 :: [] hdr=Q2/FY25/Q2/FY26 fy=FY25
+389 dig_pct 2025Q3 Q 51.2% f=1 :: [] hdr=Q2/FY26 fy=FY26
+390 dig_pct 2024Q3 Q 53.9% f=1 :: [] hdr=Q2/FY25/Q2/FY26 fy=FY25
+391 rev 2025Q4 YTD9 1,905,883 f=1 :: [Net sales] hdr=31,/2025 fy=
+392 rev 2024Q4 YTD9 956,218 f=1 :: [Net sales] hdr=31,/2024 fy=
+393 gp 2025Q4 YTD9 712,459 f=1 :: [Gross profit] hdr=31,/2025 fy=
+394 gp 2024Q4 YTD9 565,525 f=1 :: [Gross profit] hdr=31,/2024 fy=
+395 sga 2025Q4 YTD9 412,065 f=1 :: [ing, general and administrative expenses] hdr=31,/2025 fy=
+396 sga 2024Q4 YTD9 317,927 f=1 :: [ing, general and administrative expenses] hdr=31,/2024 fy=
+397 op 2025Q4 YTD9 300,393 f=1 :: [Operating profit] hdr=31,/2025 fy=
+398 op 2024Q4 YTD9 247,597 f=1 :: [Operating profit] hdr=31,/2024 fy=
+399 ord 2025Q4 YTD9 455,842 f=1 :: [Ordinary profit] hdr=31,/2025 fy=
+400 ord 2024Q4 YTD9 327,117 f=1 :: [Ordinary profit] hdr=31,/2024 fy=
+401 np 2025Q4 YTD9 358,863 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+402 np 2024Q4 YTD9 237,189 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+403 rd 2025Q4 YTD9 127,570 f=1 :: [Research and development expenses] hdr=FY26/Q1-Q3/Europe fy=FY26
+404 rd 2024Q4 YTD9 104,772 f=1 :: [Research and development expenses] hdr=FY25/Q1-Q3/Japan/Americas fy=FY26
+405 adv 2025Q4 YTD9 114,424 f=1 :: [Advertising expenses] hdr=FY26/Q1-Q3/Europe fy=FY26
+406 adv 2024Q4 YTD9 68,859 f=1 :: [Advertising expenses] hdr=FY25/Q1-Q3/Japan/Americas fy=FY26
+407 seg_dvg 2025Q4 YTD9 1,851,324 f=1 :: [Dedicated video game platform] hdr=Total fy=
+408 seg_ip 2025Q4 YTD9 54,558 f=1 :: [IP related income, etc.] hdr=Total fy=
+409 reg_jp 2025Q4 YTD9 435,481 f=1 :: [Total] hdr=Japan fy=
+410 reg_am 2025Q4 YTD9 768,763 f=1 :: [Total] hdr=Americas fy=
+411 reg_eu 2025Q4 YTD9 470,728 f=1 :: [Total] hdr=Europe fy=
+412 reg_ot 2025Q4 YTD9 230,909 f=1 :: [Total] hdr=Other fy=
+413 seg_dvg 2024Q4 YTD9 895,523 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+414 seg_ip 2024Q4 YTD9 60,694 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+415 reg_jp 2024Q4 YTD9 224,674 f=1 :: [Total] hdr=Japan/Japan fy=
+416 reg_am 2024Q4 YTD9 416,894 f=1 :: [Total] hdr=Americas/Americas fy=
+417 reg_eu 2024Q4 YTD9 242,394 f=1 :: [Total] hdr=Europe/Europe fy=
+418 reg_ot 2024Q4 YTD9 72,254 f=1 :: [Total] hdr=Other/Other fy=
+419 digital 2025Q4 Q 126.5 f=1000 :: [] hdr=Q3/FY26 fy=FY26
+420 digital 2024Q4 Q 85.9 f=1000 :: [] hdr=Q3/FY25/Q3/FY26 fy=FY25
+421 sw_hw 2025Q4 YTD9 325 f=0.01 :: [Total] hdr=FY26/Q1-Q3 fy=
+422 sw_hw 2024Q4 YTD9 954 f=0.01 :: [Total] hdr=FY25/Q1-Q3 fy=
+423 sw_hw_ltd 2025Q4 PIT 15,537 f=0.01 :: [Total] hdr=Life-to-date fy=
+424 fc_sw_hw 2025Q4 YTD12 400 f=0.01 :: [Total] hdr=FY26/Forecast fy=
+425 sw_sw 2025Q4 YTD9 10,893 f=0.01 :: [Total] hdr= fy=
+426 sw_sw 2024Q4 YTD9 12,398 f=0.01 :: [Total] hdr= fy=
+427 sw_sw_ltd 2025Q4 PIT 150,016 f=0.01 :: [Total] hdr= fy=
+428 fc_sw_sw 2025Q4 YTD12 12,500 f=0.01 :: [Total] hdr= fy=
+429 s2_hw 2025Q4 YTD9 1,737 f=0.01 :: [Total -] hdr=FY26/Q1-Q3 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+430 s2_hw_ltd 2025Q4 PIT 1,737 f=0.01 :: [Total -] hdr=FY26/Q1-Q3 fy=FY26 || [Total -] hdr=Life-to-date fy=FY26
+431 fc_s2_hw 2025Q4 YTD12 1,900 f=0.01 :: [Total -] hdr=FY26/Forecast fy=FY26
+432 s2_sw 2025Q4 YTD9 3,793 f=0.01 :: [Total -] hdr=FY26/Q1-Q3 fy= || [Total -] hdr=Life-to-date fy=
+433 s2_sw_ltd 2025Q4 PIT 3,793 f=0.01 :: [Total -] hdr=FY26/Q1-Q3 fy= || [Total -] hdr=Life-to-date fy=
+434 fc_s2_sw 2025Q4 YTD12 4,800 f=0.01 :: [Total -] hdr=FY26/Forecast fy=
+435 fc_rev 2025Q4 YTD12 2,250,000 f=1 :: [Year ending March] hdr=Forecast/2025: fy=
+436 fc_op 2025Q4 YTD12 370,000 f=1 :: [Year ending March] hdr=Year/31,/2025: fy=
+437 fc_ord 2025Q4 YTD12 460,000 f=1 :: [Year ending March] hdr=31, fy=
+438 fc_np 2025Q4 YTD12 350,000 f=1 :: [Year ending March] hdr= fy=
+439 shares_out 2025Q4 PIT 1,298,690,000 f=1e-06 :: [As of Dec.] hdr= fy= || [As of Dec. shares As of Mar.] hdr= fy=
+440 treasury 2025Q4 PIT 134,431,085 f=1e-06 :: [As of Dec.] hdr= fy=
+441 hw_pct 2025Q4 Q 65.1% f=1 :: [] hdr=Q3/FY26 fy=FY26
+442 hw_pct 2024Q4 Q 51.7% f=1 :: [] hdr=Q3/FY25/Q3/FY26 fy=FY25
+443 fp_pct 2025Q4 Q 81.9% f=1 :: [] hdr=Q3/FY26 fy=FY26
+444 fp_pct 2024Q4 Q 78.0% f=1 :: [] hdr=Q3/FY25/Q3/FY26 fy=FY25
+445 dig_pct 2025Q4 Q 46.1% f=1 :: [] hdr=Q3/FY26 fy=FY26 || [] hdr=Q2/FY25/Q2/FY26/total fy=FY25
+446 dig_pct 2024Q4 Q 43.4% f=1 :: [] hdr=Q3/FY25/Q3/FY26 fy=FY25
+447 rev 2026Q1 YTD12 2,313,051 f=1 :: [Net sales] hdr=31,/2026 fy=
+448 rev 2025Q1 YTD12 1,164,922 f=1 :: [Net sales] hdr=31,/2025 fy=
+449 gp 2026Q1 YTD12 908,956 f=1 :: [Gross profit] hdr=31,/2026 fy=
+450 gp 2025Q1 YTD12 710,168 f=1 :: [Gross profit] hdr=31,/2025 fy=
+451 sga 2026Q1 YTD12 548,839 f=1 :: [ing, general and administrative expenses] hdr=31,/2026 fy=
+452 sga 2025Q1 YTD12 427,614 f=1 :: [ing, general and administrative expenses] hdr=31,/2025 fy=
+453 op 2026Q1 YTD12 360,117 f=1 :: [Operating profit] hdr=31,/2026 fy=
+454 op 2025Q1 YTD12 282,553 f=1 :: [Operating profit] hdr=31,/2025 fy=
+455 ord 2026Q1 YTD12 542,196 f=1 :: [Ordinary profit] hdr= fy=
+456 ord 2025Q1 YTD12 372,316 f=1 :: [Ordinary profit] hdr= fy=
+457 np 2026Q1 YTD12 424,056 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+458 np 2025Q1 YTD12 278,806 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+459 rd 2026Q1 YTD12 177,892 f=1 :: [Research and development expenses] hdr=FY26/Europe fy=FY26
+460 rd 2025Q1 YTD12 143,788 f=1 :: [Research and development expenses] hdr=FY25/Japan/Americas fy=FY25
+461 adv 2026Q1 YTD12 144,684 f=1 :: [Advertising expenses] hdr=FY26/Europe fy=FY26
+462 adv 2025Q1 YTD12 86,575 f=1 :: [Advertising expenses] hdr=FY25/Japan/Americas fy=FY25
+463 seg_dvg 2026Q1 YTD12 2,239,541 f=1 :: [Dedicated video game platform] hdr=Total fy=
+464 seg_ip 2026Q1 YTD12 73,510 f=1 :: [IP related income, etc.] hdr=Total fy=
+465 reg_jp 2026Q1 YTD12 534,924 f=1 :: [Total] hdr=Japan fy=
+466 reg_am 2026Q1 YTD12 935,251 f=1 :: [Total] hdr=Americas fy=
+467 reg_eu 2026Q1 YTD12 551,468 f=1 :: [Total] hdr=Europe fy=
+468 reg_ot 2026Q1 YTD12 291,405 f=1 :: [Total] hdr=Other fy=
+469 seg_dvg 2025Q1 YTD12 1,083,534 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+470 seg_ip 2025Q1 YTD12 81,388 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+471 reg_jp 2025Q1 YTD12 274,882 f=1 :: [Total] hdr=Japan/Japan fy=
+472 reg_am 2025Q1 YTD12 515,130 f=1 :: [Total] hdr=Americas/Americas fy=
+473 reg_eu 2025Q1 YTD12 285,744 f=1 :: [Total] hdr=Europe/Europe fy=
+474 reg_ot 2025Q1 YTD12 89,165 f=1 :: [Total] hdr=Other/Other fy=
+475 digital 2026Q1 Q 125.6 f=1000 :: [] hdr=Q4 fy=FY26
+476 digital 2025Q1 Q 80.1 f=1000 :: [] hdr=Q4/Q4 fy=FY25
+477 sw_hw 2026Q1 YTD12 380 f=0.01 :: [Total] hdr=FY26 fy=
+478 sw_hw 2025Q1 YTD12 1,080 f=0.01 :: [Total] hdr=FY25 fy=
+479 sw_hw_ltd 2026Q1 PIT 15,592 f=0.01 :: [Total] hdr=Life-to-date fy=
+480 fc_sw_hw 2026Q1 YTD12 200 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+481 sw_sw 2026Q1 YTD12 13,691 f=0.01 :: [Total] hdr= fy=
+482 sw_sw 2025Q1 YTD12 15,541 f=0.01 :: [Total] hdr= fy=
+483 sw_sw_ltd 2026Q1 PIT 152,814 f=0.01 :: [Total] hdr= fy=
+484 fc_sw_sw 2026Q1 YTD12 10,500 f=0.01 :: [Total] hdr= fy=
+485 s2_hw 2026Q1 YTD12 1,986 f=0.01 :: [Total -] hdr=FY26 fy= || [Total -] hdr=Life-to-date fy=
+486 s2_hw_ltd 2026Q1 PIT 1,986 f=0.01 :: [Total -] hdr=FY26 fy= || [Total -] hdr=Life-to-date fy=
+487 fc_s2_hw 2026Q1 YTD12 1,650 f=0.01 :: [Total -] hdr=FY27/Forecast fy=
+488 s2_sw 2026Q1 YTD12 4,871 f=0.01 :: [Total -] hdr=FY26 fy= || [Total -] hdr=Life-to-date fy=
+489 s2_sw_ltd 2026Q1 PIT 4,871 f=0.01 :: [Total -] hdr=FY26 fy= || [Total -] hdr=Life-to-date fy=
+490 fc_s2_sw 2026Q1 YTD12 6,000 f=0.01 :: [Total -] hdr=FY27/Forecast fy=
+491 fc_rev 2026Q1 YTD12 2,050,000 f=1 :: [Year ending March] hdr=Forecast fy=
+492 fc_op 2026Q1 YTD12 370,000 f=1 :: [Year ending March] hdr=Year fy=
+493 fc_ord 2026Q1 YTD12 430,000 f=1 :: [Year ending March] hdr= fy=
+494 fc_np 2026Q1 YTD12 310,000 f=1 :: [Year ending March] hdr=2027 fy=
+495 shares_out 2026Q1 PIT 1,287,260,000 f=1e-06 :: [As of Mar.] hdr= fy=
+496 treasury 2026Q1 PIT 134,431,295 f=1e-06 :: [As of Mar.] hdr= fy=
+497 hw_pct 2026Q1 Q 51.8% f=1 :: [] hdr=Q4/total fy=FY26
+498 hw_pct 2025Q1 Q 32.2% f=1 :: [] hdr=Q4/Q4/total fy=FY25
+499 fp_pct 2026Q1 Q 73.8% f=1 :: [] hdr=Q4 fy=FY26
+500 fp_pct 2025Q1 Q 71.5% f=1 :: [] hdr=Q4/Q4 fy=FY25
+501 dig_pct 2026Q1 Q 67.2% f=1 :: [] hdr=Q1/Q2 fy=FY26 || [] hdr=Q2/FY26/total fy=FY26 || [] hdr=Q4 fy=FY26
+502 dig_pct 2025Q1 Q 62.9% f=1 :: [] hdr=Q4/Q4 fy=FY25
+503 rev 2026Q2 Q 517,813 f=1 :: [Net sales] hdr=30,/2026 fy=
+504 rev 2025Q2 Q 572,363 f=1 :: [Net sales] hdr=30,/2025 fy=
+505 gp 2026Q2 Q 281,396 f=1 :: [Gross profit] hdr=30,/2026 fy=
+506 gp 2025Q2 Q 185,155 f=1 :: [Gross profit] hdr=30,/2025 fy=
+507 sga 2026Q2 Q 138,800 f=1 :: [ing, general and administrative expenses] hdr=30,/2026 fy=
+508 sga 2025Q2 Q 128,226 f=1 :: [ing, general and administrative expenses] hdr=30,/2025 fy=
+509 op 2026Q2 Q 142,596 f=1 :: [Operating profit] hdr=30,/2026 fy=
+510 op 2025Q2 Q 56,928 f=1 :: [Operating profit] hdr=30,/2025 fy=
+511 ord 2026Q2 Q 206,150 f=1 :: [Ordinary profit] hdr=30,/2026 fy=
+512 ord 2025Q2 Q 95,822 f=1 :: [Ordinary profit] hdr=30,/2025 fy=
+513 np 2026Q2 Q 147,423 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+514 np 2025Q2 Q 96,032 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+515 rd 2026Q2 Q 49,133 f=1 :: [Research and development expenses] hdr=FY27/Q1/Europe fy=FY27
+516 rd 2025Q2 Q 38,981 f=1 :: [Research and development expenses] hdr=FY26/Q1/Japan/Americas fy=FY27
+517 adv 2026Q2 Q 28,602 f=1 :: [Advertising expenses] hdr=FY27/Q1/Europe fy=FY27
+518 adv 2025Q2 Q 37,091 f=1 :: [Advertising expenses] hdr=FY26/Q1/Japan/Americas fy=FY27
+519 seg_dvg 2026Q2 Q 483,009 f=1 :: [Dedicated video game platform] hdr=Total fy=
+520 seg_ip 2026Q2 Q 34,803 f=1 :: [IP related income, etc.] hdr=Total fy=
+521 reg_jp 2026Q2 Q 114,532 f=1 :: [Total] hdr=Japan fy=
+522 reg_am 2026Q2 Q 218,564 f=1 :: [Total] hdr=Americas fy=
+523 reg_eu 2026Q2 Q 122,365 f=1 :: [Total] hdr=Europe fy=
+524 reg_ot 2026Q2 Q 62,351 f=1 :: [Total] hdr=Other fy=
+525 seg_dvg 2025Q2 Q 555,581 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+526 seg_ip 2025Q2 Q 16,782 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+527 reg_jp 2025Q2 Q 117,315 f=1 :: [Total] hdr=Japan/Japan fy=
+528 reg_am 2025Q2 Q 231,887 f=1 :: [Total] hdr=Americas/Americas fy=
+529 reg_eu 2025Q2 Q 134,582 f=1 :: [Total] hdr=Europe/Europe fy=
+530 reg_ot 2025Q2 Q 88,578 f=1 :: [Total] hdr=Other/Other fy=
+531 digital 2026Q2 Q 132.7 f=1000 :: [] hdr=Q1 fy=FY27
+532 digital 2025Q2 Q 69.8 f=1000 :: [] hdr=Q1/Q1 fy=FY26
+533 sw_hw 2026Q2 Q 66 f=0.01 :: [Total] hdr=FY27/Q1 fy=
+534 sw_hw 2025Q2 Q 98 f=0.01 :: [Total] hdr=FY26/Q1 fy=
+535 sw_hw_ltd 2026Q2 PIT 15,659 f=0.01 :: [Total] hdr=Life-to-date fy=
+536 fc_sw_hw 2026Q2 YTD12 200 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+537 sw_sw 2026Q2 Q 3,381 f=0.01 :: [Total] hdr= fy=
+538 sw_sw 2025Q2 Q 2,440 f=0.01 :: [Total] hdr= fy=
+539 sw_sw_ltd 2026Q2 PIT 156,195 f=0.01 :: [Total] hdr= fy=
+540 fc_sw_sw 2026Q2 YTD12 10,500 f=0.01 :: [Total] hdr= fy=
+541 s2_hw 2026Q2 Q 382 f=0.01 :: [Total] hdr=FY27/Q1 fy=
+542 s2_hw 2025Q2 Q 582 f=0.01 :: [Total] hdr=FY26/Q1 fy=
+543 s2_hw_ltd 2026Q2 PIT 2,368 f=0.01 :: [Total] hdr=Life-to-date fy=
+544 fc_s2_hw 2026Q2 YTD12 1,650 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+545 s2_sw 2026Q2 Q 946 f=0.01 :: [Total] hdr=FY27/Q1 fy=
+546 s2_sw 2025Q2 Q 867 f=0.01 :: [Total] hdr=FY26/Q1 fy=
+547 s2_sw_ltd 2026Q2 PIT 5,817 f=0.01 :: [Total] hdr=Life-to-date fy=
+548 fc_s2_sw 2026Q2 YTD12 6,000 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+549 fc_rev 2026Q2 YTD12 2,050,000 f=1 :: [Year ending March] hdr=Forecast/year fy=
+550 fc_op 2026Q2 YTD12 370,000 f=1 :: [Year ending March] hdr=Year/31,/2026: fy=
+551 fc_ord 2026Q2 YTD12 430,000 f=1 :: [Year ending March] hdr=31, fy=
+552 fc_np 2026Q2 YTD12 310,000 f=1 :: [Year ending March] hdr=year/year fy=
+553 shares_out 2026Q2 PIT 1,287,260,000 f=1e-06 :: [As of Jun.] hdr= fy= || [As of Jun. shares As of Mar.] hdr= fy=
+554 treasury 2026Q2 PIT 134,431,384 f=1e-06 :: [As of Jun.] hdr= fy=
+555 hw_pct 2026Q2 Q 55.3% f=1 :: [] hdr=Q1 fy=FY27
+556 hw_pct 2025Q2 Q 78.8% f=1 :: [] hdr=Q1/Q1 fy=FY26
+557 fp_pct 2026Q2 Q 82.6% f=1 :: [] hdr=Q1 fy=FY27
+558 fp_pct 2025Q2 Q 64.8% f=1 :: [] hdr=Q1/Q1 fy=FY26
+559 dig_pct 2026Q2 Q 61.5% f=1 :: [] hdr=Q1 fy=FY27
+560 dig_pct 2025Q2 Q 59.3% f=1 :: [] hdr=Q1/Q1 fy=FY26
+561 rev 2026Q3 YTD6 966,041 f=1 :: [Net sales] hdr=30,/2026 fy=
+562 rev 2025Q3 YTD6 1,099,565 f=1 :: [Net sales] hdr=30,/2025 fy=
+563 gp 2026Q3 YTD6 486,459 f=1 :: [Gross profit] hdr=30,/2026 fy=
+564 gp 2025Q3 YTD6 398,466 f=1 :: [Gross profit] hdr=30,/2025 fy=
+565 sga 2026Q3 YTD6 269,959 f=1 :: [ing, general and administrative expenses] hdr=30,/2026 fy=
+566 sga 2025Q3 YTD6 253,284 f=1 :: [ing, general and administrative expenses] hdr=30,/2025 fy=
+567 op 2026Q3 YTD6 216,500 f=1 :: [Operating profit] hdr=30,/2026 fy=
+568 op 2025Q3 YTD6 145,181 f=1 :: [Operating profit] hdr=30,/2025 fy=
+569 ord 2026Q3 YTD6 300,676 f=1 :: [Ordinary profit] hdr=30,/2026 fy=
+570 ord 2025Q3 YTD6 236,040 f=1 :: [Ordinary profit] hdr=30,/2025 fy=
+571 np 2026Q3 YTD6 220,917 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+572 np 2025Q3 YTD6 198,936 f=1 :: [Profit attributable to owners of parent] hdr= fy=
+573 rd 2026Q3 YTD6 96,238 f=1 :: [Research and development expenses] hdr=FY27/Q1-Q2/Europe fy=FY27
+574 rd 2025Q3 YTD6 82,420 f=1 :: [Research and development expenses] hdr=FY26/Q1-Q2/Japan/Americas fy=FY27
+575 adv 2026Q3 YTD6 53,372 f=1 :: [Advertising expenses] hdr=FY27/Q1-Q2/Europe fy=FY27
+576 adv 2025Q3 YTD6 64,655 f=1 :: [Advertising expenses] hdr=FY26/Q1-Q2/Japan/Americas fy=FY27
+577 seg_dvg 2026Q3 YTD6 903,333 f=1 :: [Dedicated video game platform] hdr=Total fy=
+578 seg_ip 2026Q3 YTD6 62,707 f=1 :: [IP related income, etc.] hdr=Total fy=
+579 reg_jp 2026Q3 YTD6 203,614 f=1 :: [Total] hdr=Japan fy=
+580 reg_am 2026Q3 YTD6 419,045 f=1 :: [Total] hdr=Americas fy=
+581 reg_eu 2026Q3 YTD6 207,491 f=1 :: [Total] hdr=Europe fy=
+582 reg_ot 2026Q3 YTD6 135,889 f=1 :: [Total] hdr=Other fy=
+583 seg_dvg 2025Q3 YTD6 1,066,199 f=1 :: [Dedicated video game platform] hdr=Total/Total fy=
+584 seg_ip 2025Q3 YTD6 33,365 f=1 :: [IP related income, etc.] hdr=Total/Total fy=
+585 reg_jp 2025Q3 YTD6 225,224 f=1 :: [Total] hdr=Japan/Japan fy=
+586 reg_am 2025Q3 YTD6 448,554 f=1 :: [Total] hdr=Americas/Americas fy=
+587 reg_eu 2025Q3 YTD6 262,850 f=1 :: [Total] hdr=Europe/Europe fy=
+588 reg_ot 2025Q3 YTD6 162,936 f=1 :: [Total] hdr=Other/Other fy=
+589 digital 2026Q3 Q 116.9 f=1000 :: [] hdr=Q2/FY27 fy=FY27
+590 digital 2025Q3 Q 85.6 f=1000 :: [] hdr=Q2/FY26/Q2/FY27 fy=FY26
+591 sw_hw 2026Q3 YTD6 127 f=0.01 :: [Total] hdr=FY27/Q1-Q2 fy=
+592 sw_hw 2025Q3 YTD6 189 f=0.01 :: [Total] hdr=FY26/Q1-Q2 fy=
+593 sw_hw_ltd 2026Q3 PIT 15,720 f=0.01 :: [Total] hdr=Life-to-date fy=
+594 fc_sw_hw 2026Q3 YTD12 200 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+595 sw_sw 2026Q3 YTD6 6,573 f=0.01 :: [Total] hdr= fy=
+596 sw_sw 2025Q3 YTD6 6,156 f=0.01 :: [Total] hdr= fy=
+597 sw_sw_ltd 2026Q3 PIT 159,387 f=0.01 :: [Total] hdr= fy=
+598 fc_sw_sw 2026Q3 YTD12 10,500 f=0.01 :: [Total] hdr= fy=
+599 s2_hw 2026Q3 YTD6 649 f=0.01 :: [Total] hdr=FY27/Q1-Q2 fy=
+600 s2_hw 2025Q3 YTD6 1,036 f=0.01 :: [Total] hdr=FY26/Q1-Q2 fy=
+601 s2_hw_ltd 2026Q3 PIT 2,635 f=0.01 :: [Total] hdr=Life-to-date fy=
+602 fc_s2_hw 2026Q3 YTD12 1,650 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+603 s2_sw 2026Q3 YTD6 2,449 f=0.01 :: [Total] hdr=FY27/Q1-Q2 fy=
+604 s2_sw 2025Q3 YTD6 2,062 f=0.01 :: [Total] hdr=FY26/Q1-Q2 fy=
+605 s2_sw_ltd 2026Q3 PIT 7,321 f=0.01 :: [Total] hdr=Life-to-date fy=
+606 fc_s2_sw 2026Q3 YTD12 6,000 f=0.01 :: [Total] hdr=FY27/Forecast fy=
+607 fc_rev 2026Q3 YTD12 2,050,000 f=1 :: [Year ending March] hdr=Forecast/2026: fy=
+608 fc_op 2026Q3 YTD12 370,000 f=1 :: [Year ending March] hdr=Year/31,/2026: fy=
+609 fc_ord 2026Q3 YTD12 430,000 f=1 :: [Year ending March] hdr=31,/2026 fy=
+610 fc_np 2026Q3 YTD12 310,000 f=1 :: [Year ending March] hdr= fy=
+611 shares_out 2026Q3 PIT 1,287,260,000 f=1e-06 :: [As of Sep.] hdr= fy= || [As of Sep. shares As of Mar.] hdr= fy=
+612 treasury 2026Q3 PIT 134,341,050 f=1e-06 :: [As of Sep.] hdr= fy=
+613 hw_pct 2026Q3 Q 53.5% f=1 :: [] hdr=Q2/FY27/total fy=FY27
+614 hw_pct 2025Q3 Q 67.2% f=1 :: [] hdr=Q4/Q4 fy=FY26 || [] hdr=Q2/FY26/Q2/FY27/total fy=FY26 || [] hdr=Q1/Q2/Q1/Q2 fy=FY26
+615 fp_pct 2026Q3 Q 69.7% f=1 :: [] hdr=Q2/FY27 fy=FY27
+616 fp_pct 2025Q3 Q 68.7% f=1 :: [] hdr=Q2/FY26/Q2/FY27 fy=FY26
+617 dig_pct 2026Q3 Q 59.8% f=1 :: [] hdr=Q2/FY27 fy=FY27
+618 dig_pct 2025Q3 Q 51.2% f=1 :: [] hdr=Q2/FY26/Q2/FY27 fy=FY26

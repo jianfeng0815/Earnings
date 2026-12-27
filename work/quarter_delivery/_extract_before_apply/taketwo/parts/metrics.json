@@ -1,0 +1,328 @@
+[
+ {
+  "id": "rev",
+  "label": "GAAP 净收入 Total net revenue",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_game",
+  "label": "净收入-游戏 Game",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rev_ad",
+  "label": "净收入-广告 Advertising",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gp",
+  "label": "毛利 Gross profit",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "gm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gp",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "sm",
+  "label": "销售费用 Selling and marketing",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "rd",
+  "label": "研发费用 Research and development",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ga",
+  "label": "管理费用 General and administrative",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "opinc",
+  "label": "营业利润(GAAP) Income (loss) from operations",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "ni",
+  "label": "净利润(GAAP，公司无归母划分) Net income (loss)",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "nb",
+  "label": "Net Bookings（核心经营指标，非GAAP）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "nb_yoy",
+  "label": "Net Bookings 同比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": {
+   "type": "yoy",
+   "of": "nb"
+  }
+ },
+ {
+  "id": "fc_nb_lo",
+  "label": "公司预测：财年 Net Bookings 指引下限（q=预测发布季度）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fc_nb_hi",
+  "label": "公司预测：财年 Net Bookings 指引上限（q=预测发布季度）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fc_nbq_lo",
+  "label": "公司预测：下一财季 Net Bookings 指引下限（q=预测发布季度）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fc_nbq_hi",
+  "label": "公司预测：下一财季 Net Bookings 指引上限（q=预测发布季度）",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "rcs_nb",
+  "label": "经常性消费(RCS) Net Bookings",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "rcs_nb_pct",
+  "label": "RCS 占 Net Bookings 比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "rcs_growth",
+  "label": "RCS 同比增速（公司披露）",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "rcs_rev",
+  "label": "RCS 净收入 Recurrent consumer spending",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "fg_rev",
+  "label": "全游戏及其他净收入 Full game and other",
+  "unit": "百万美元",
+  "section": "运营KPI",
+  "calc": null
+ },
+ {
+  "id": "rcs_rev_pct",
+  "label": "RCS 占净收入比",
+  "unit": "%",
+  "section": "运营KPI",
+  "calc": {
+   "type": "ratio",
+   "num": "rcs_rev",
+   "den": "rev"
+  }
+ },
+ {
+  "id": "plat_mobile",
+  "label": "净收入-手游 Mobile",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "plat_console",
+  "label": "净收入-主机 Console",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "plat_pc",
+  "label": "净收入-PC及其他 PC and other",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dist_digital",
+  "label": "净收入-数字线上 Digital online",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dist_physical",
+  "label": "净收入-实体零售及其他 Physical retail and other",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "geo_us",
+  "label": "净收入-美国 United States",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "geo_intl",
+  "label": "净收入-国际 International",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbplat_mobile",
+  "label": "Net Bookings-手游",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbplat_console",
+  "label": "Net Bookings-主机",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbplat_pc",
+  "label": "Net Bookings-PC及其他",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbdist_digital",
+  "label": "Net Bookings-数字线上",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbdist_physical",
+  "label": "Net Bookings-实体零售及其他",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbgeo_us",
+  "label": "Net Bookings-美国",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "nbgeo_intl",
+  "label": "Net Bookings-国际",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "fc_label_zynga",
+  "label": "公司预测：财年 Net Bookings 占比-Zynga（q=预测发布季度）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_label_2k",
+  "label": "公司预测：财年 Net Bookings 占比-2K（q=预测发布季度）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_label_rockstar",
+  "label": "公司预测：财年 Net Bookings 占比-Rockstar Games（q=预测发布季度）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "fc_label_other",
+  "label": "公司预测：财年 Net Bookings 占比-其他（q=预测发布季度）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "def_rev",
+  "label": "递延收入 Deferred revenue（流动）",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cash",
+  "label": "现金及等价物 Cash and cash equivalents",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "cfo",
+  "label": "经营现金流 Net cash from operating activities（财年累计）",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "capex",
+  "label": "资本开支 Purchases of fixed assets（财年累计）",
+  "unit": "百万美元",
+  "section": "资产负债与现金",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末股本（10-Q/10-K封面口径，日期晚于期末）",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]

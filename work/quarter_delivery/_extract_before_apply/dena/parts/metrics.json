@@ -1,0 +1,343 @@
+[
+  {
+    "id": "rev_h1",
+    "label": "营业收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Revenue  83,151  76,279"
+  },
+  {
+    "id": "cogs_h1",
+    "label": "营业成本（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Cost of sales  (34,631)  (36,406)"
+  },
+  {
+    "id": "gp_h1",
+    "label": "毛利（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Gross profit  48,521  39,873"
+  },
+  {
+    "id": "sga_h1",
+    "label": "销售及管理费用（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Selling, general and administrative expenses  (24,671)  (25,712)"
+  },
+  {
+    "id": "op_h1",
+    "label": "营业利润（IFRS，上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Operating profit  24,946  14,013"
+  },
+  {
+    "id": "fin_inc_h1",
+    "label": "财务收益（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Finance income  908  1,645"
+  },
+  {
+    "id": "fin_cost_h1",
+    "label": "财务费用（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Finance costs  (471)  (162)"
+  },
+  {
+    "id": "equity_inc_h1",
+    "label": "权益法投资收益（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A5: Share of profit of associates accounted for using the equity method was ¥40,792 million, up 835.6% year-on-"
+  },
+  {
+    "id": "pbt_h1",
+    "label": "税前利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Profit before tax  29,743  56,287"
+  },
+  {
+    "id": "tax_h1",
+    "label": "所得税费用（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Income tax expense  (6,928)  (18,719)"
+  },
+  {
+    "id": "np_h1",
+    "label": "期间利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Profit for the period  22,815  37,569"
+  },
+  {
+    "id": "np_parent_h1",
+    "label": "归母净利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A10: Owners of the parent  23,027  37,072"
+  },
+  {
+    "id": "rev_q",
+    "label": "营业收入（单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: Revenue (IFRS)  41.7  41.4  31.3  33.2  37.2  39.1  5%  -6%"
+  },
+  {
+    "id": "op_q",
+    "label": "营业利润（IFRS，单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: Operating profit (IFRS)*  13.8  11.1  -8.1  1.8  7.4  6.6  -11%  -41%"
+  },
+  {
+    "id": "op_ng_q",
+    "label": "营业利润（Non-GAAP，单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: Operating profit (Non-GAAP)*  12.5  11.3  2.1  2.2  7.2  6.3  -12%  -44%"
+  },
+  {
+    "id": "fin_net_q",
+    "label": "财务收益/费用净额（单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: Finance income / costs (net)  0.4  0.1  0.6  -2.8  1.8  -0.3  -  -"
+  },
+  {
+    "id": "equity_inc_q",
+    "label": "权益法投资收益（单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: 1.7  2.6  1.9  2.5  40.6  0.2  -99%  -92%"
+  },
+  {
+    "id": "pbt_q",
+    "label": "税前利润（单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: Profit before tax  15.9  13.9  -5.5  1.5  49.8  6.5  -87%  -53%"
+  },
+  {
+    "id": "np_parent_q",
+    "label": "归母净利润（单季Q2）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B3: 11.2  11.8  -6.2  2.2  33.4  3.6  -89%  -69%"
+  },
+  {
+    "id": "seg_game_rev",
+    "label": "游戏业务收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: Revenue of the Game Business was ¥23,897 million, down 28.8% year-on-year"
+  },
+  {
+    "id": "seg_game_op",
+    "label": "游戏业务分部利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A16: Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+  },
+  {
+    "id": "seg_live_rev",
+    "label": "直播业务收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: Revenue of the Live Streaming Business was ¥19,757 million, down 2.5% year-on-year"
+  },
+  {
+    "id": "seg_live_op",
+    "label": "直播业务分部利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A16: Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+  },
+  {
+    "id": "seg_sports_rev",
+    "label": "体育与智慧城市业务收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A5: Revenue of the Sports & Smart City Business was ¥28,011 million, up 14.0% year-on-year"
+  },
+  {
+    "id": "seg_sports_op",
+    "label": "体育与智慧城市业务分部利润（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A16: Segment profit (loss) *1  6,800  1,903  9,855  (1,450)  (1,156)  (1,790)  14,161"
+  },
+  {
+    "id": "seg_health_rev",
+    "label": "医疗健康业务收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A6: Revenue of the Healthcare & Medical Business was ¥3,480 million, down 6.4% year-on-year"
+  },
+  {
+    "id": "seg_health_op",
+    "label": "医疗健康业务分部利润（亏损，上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A6: loss was ¥1,450 million, compared with segment loss of ¥2,327 million"
+  },
+  {
+    "id": "seg_new_rev",
+    "label": "新业务及其他收入（上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A6: Revenue of the New Businesses and Others was ¥1,398 million, up 13.1% year-on-year"
+  },
+  {
+    "id": "seg_new_op",
+    "label": "新业务及其他分部利润（亏损，上半年累计）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A6: was ¥1,156 million, compared with segment loss of ¥707 million"
+  },
+  {
+    "id": "ptcgp_mau",
+    "label": "宝可梦TCG Pocket 季度平均MAU",
+    "unit": "百万",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B6: of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
+  },
+  {
+    "id": "ptcgp_overseas_share",
+    "label": "宝可梦TCG Pocket 海外虚拟货币消费占比",
+    "unit": "%",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B6: of approx. 21 million, with overseas virtual currency consumption of nearly 70%"
+  },
+  {
+    "id": "pococha_dl",
+    "label": "Pococha累计下载量（日本）",
+    "unit": "百万",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B7: Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+  },
+  {
+    "id": "iriam_dl",
+    "label": "IRIAM累计下载量（日本）",
+    "unit": "百万",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B7: Downloads reached 8.00 million for Pococha and 6.78 million for IRIAM as of September 2026"
+  },
+  {
+    "id": "join_facilities",
+    "label": "日本使用Join的医疗机构数",
+    "unit": "家",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B9: Medical: Facilities using Join in Japan reached 620 facilities at the end of Q2"
+  },
+  {
+    "id": "home_games_q",
+    "label": "棒球主场比赛场次（单季，含高潮系列赛）",
+    "unit": "场",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B8: the number of home games (incl. Climax Series) held per quarter"
+  },
+  {
+    "id": "cash",
+    "label": "现金及现金等价物（期末）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A8: Cash and cash equivalents  103,046  81,802"
+  },
+  {
+    "id": "total_assets",
+    "label": "总资产（期末）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A8: Total assets  333,244  308,572"
+  },
+  {
+    "id": "total_liab",
+    "label": "总负债（期末）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: compared to the end of the previous fiscal year to ¥74,739 million."
+  },
+  {
+    "id": "total_equity",
+    "label": "权益合计（期末）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: to the end of the previous fiscal year to ¥233,833 million."
+  },
+  {
+    "id": "cfo_h1",
+    "label": "经营活动现金流净额（上半年累计）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A13: Net cash flows from (used in) operating activities  15,055  (1,821)"
+  },
+  {
+    "id": "rev_yoy",
+    "label": "营业收入同比",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "yoy",
+      "of": "rev_q"
+    }
+  },
+  {
+    "id": "opm",
+    "label": "营业利润率",
+    "unit": "%",
+    "section": "损益",
+    "calc": {
+      "type": "ratio",
+      "num": "op_q",
+      "den": "rev_q"
+    }
+  }
+]

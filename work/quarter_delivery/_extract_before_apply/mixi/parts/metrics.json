@@ -1,0 +1,322 @@
+[
+  {
+    "id": "rev",
+    "label": "营业收入（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B5: Net Sales  36,105  48,947  +35.6%"
+  },
+  {
+    "id": "ebitda",
+    "label": "EBITDA（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B5: EBITDA  5,749  10,368  +80.3%"
+  },
+  {
+    "id": "op_inc",
+    "label": "营业利润（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B5: Operating Income  4,537  7,153  +57.7%"
+  },
+  {
+    "id": "ord_inc",
+    "label": "经常利润（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B5: Ordinary Income  5,191  6,417  +23.6%"
+  },
+  {
+    "id": "np_parent",
+    "label": "归母净利润（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B5: Attributable to  3,487  4,053  +16.2%"
+  },
+  {
+    "id": "cogs_h1",
+    "label": "营业成本（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: Cost of sales  22,587  33,206"
+  },
+  {
+    "id": "gross_profit_h1",
+    "label": "毛利（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: Gross profit  44,841  62,814"
+  },
+  {
+    "id": "sga_h1",
+    "label": "销售及管理费用（上半年累计）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A9: SG&A expenses  37,626  50,231"
+  },
+  {
+    "id": "outsourcing_cost",
+    "label": "外包成本合计（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B29: Outsourcing (Costs)  5,955  7,020  8,539  7,238  6,125  6,404  11,536  10,747  10,933  9,864"
+  },
+  {
+    "id": "ad_exp",
+    "label": "广告宣传费合计（单季）",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B29: Advertising Expense  3,325  4,831  4,892  4,679  4,181  6,151  9,089  7,965  6,780  7,910"
+  },
+  {
+    "id": "seg_sports_rev",
+    "label": "体育板块营收（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Net Sales  10,834  19,298  +78.1%"
+  },
+  {
+    "id": "seg_sports_ebitda",
+    "label": "体育板块分部利润EBITDA（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Segment Proﬁt (Loss) (EBITDA)  (163)  1,481  -"
+  },
+  {
+    "id": "seg_life_rev",
+    "label": "生活方式板块营收（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Net Sales  3,589  4,066  +13.3%"
+  },
+  {
+    "id": "seg_life_ebitda",
+    "label": "生活方式板块分部利润EBITDA（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Segment Proﬁt (Loss) (EBITDA)  141  644  +354.0%"
+  },
+  {
+    "id": "seg_de_rev",
+    "label": "数字娱乐板块营收（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Net Sales  19,615  24,071  +22.7%"
+  },
+  {
+    "id": "seg_de_ebitda",
+    "label": "数字娱乐板块分部利润EBITDA（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Segment Proﬁt (Loss) (EBITDA)  8,770  13,489  +53.8%"
+  },
+  {
+    "id": "seg_inv_rev",
+    "label": "投资板块营收（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Net Sales  2,055  1,511  (26.5%)"
+  },
+  {
+    "id": "seg_inv_ebitda",
+    "label": "投资板块分部利润EBITDA（单季）",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "B30: Segment Proﬁt (Loss) (EBITDA)  1,505  26  (98.2%)"
+  },
+  {
+    "id": "betting_rev_yoy",
+    "label": "博彩业务营收同比",
+    "unit": "%",
+    "section": "产品",
+    "calc": null,
+    "source": "B10: Net sales for betting business increased 88.9% YoY with the addition of PointsBet"
+  },
+  {
+    "id": "tipstar_rev_yoy",
+    "label": "TIPSTAR营收同比",
+    "unit": "%",
+    "section": "产品",
+    "calc": null,
+    "source": "B10: TIPSTAR net sales decreased by 0.1% year-over-year."
+  },
+  {
+    "id": "familyalbum_focus_yoy",
+    "label": "FamilyAlbum重点领域营收同比",
+    "unit": "%",
+    "section": "产品",
+    "calc": null,
+    "source": "B14: Net sales for FamilyAlbum's focus areas increased 23.0% year-over-year."
+  },
+  {
+    "id": "minimo_rev_yoy",
+    "label": "minimo营收同比",
+    "unit": "%",
+    "section": "产品",
+    "calc": null,
+    "source": "B14: minimo net sales increased 30.1% year-over-year"
+  },
+  {
+    "id": "inv_nav",
+    "label": "投资组合NAV",
+    "unit": "百万日元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B19: NAV remains at 58.3 billion yen, more than twice net invested capital."
+  },
+  {
+    "id": "inv_net_invested",
+    "label": "净投入资本",
+    "unit": "百万日元",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "B19: Net invested capital at the end of the second quarter was 24.0 billion yen"
+  },
+  {
+    "id": "total_assets",
+    "label": "总资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: As of September 30, 2026  294,609  199,770  65.0"
+  },
+  {
+    "id": "current_assets",
+    "label": "流动资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: current assets amounted to ¥177,549"
+  },
+  {
+    "id": "noncurrent_assets",
+    "label": "非流动资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: Non-current assets were ¥117,059 million"
+  },
+  {
+    "id": "current_liab",
+    "label": "流动负债",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: current liabilities came to ¥44,050 million"
+  },
+  {
+    "id": "noncurrent_liab",
+    "label": "非流动负债",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: Non-current liabilities came to ¥50,787"
+  },
+  {
+    "id": "net_assets",
+    "label": "净资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: As of September 30, 2026  294,609  199,770  65.0"
+  },
+  {
+    "id": "equity",
+    "label": "自有资本",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: Equity: As of September 30, 2026: ¥191,617 million"
+  },
+  {
+    "id": "equity_ratio",
+    "label": "自有资本比率",
+    "unit": "%",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: As of September 30, 2026  294,609  199,770  65.0"
+  },
+  {
+    "id": "cash_eq",
+    "label": "现金及现金等价物期末余额",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: million from March 31, 2026 to ¥109,571 million."
+  },
+  {
+    "id": "cfo_h1",
+    "label": "经营活动现金流（上半年累计）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: Cash provided by operating activities during the six months ended September 30, 2026 was ¥16,971 million"
+  },
+  {
+    "id": "cfi_h1",
+    "label": "投资活动现金流（上半年累计，流出）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: Cash used in investing activities during the six months ended September 30, 2026 was ¥14,957 million"
+  },
+  {
+    "id": "cff_h1",
+    "label": "筹资活动现金流（上半年累计，流出）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: Cash used in financing activities during the six months ended September 30, 2026 was ¥3,508 million"
+  },
+  {
+    "id": "capex_h1",
+    "label": "购置非流动资产支出（上半年累计）",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A6: purchase of non-current assets of ¥3,759 million"
+  },
+  {
+    "id": "shares_issued",
+    "label": "期末已发行股数（含库存股）",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A2: September 30, 2026: 68,530,850 shares"
+  },
+  {
+    "id": "treasury_shares",
+    "label": "期末库存股数",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A2: September 30, 2026: 3,220,004 shares"
+  },
+  {
+    "id": "avg_shares_h1",
+    "label": "期内平均股数（上半年累计）",
+    "unit": "百万股",
+    "section": "股本",
+    "calc": null,
+    "source": "A2: Six months ended September 30, 2026: 65,192,245 shares"
+  }
+]

@@ -1,0 +1,33 @@
+{
+ "facts_checked": 0,
+ "info_checked": 86,
+ "resolved": 29,
+ "unresolved": [],
+ "scope_note": "原29条问题全部回原文复核；被改写的29处(28条)按verify_spec重核；86条全量做跨季重复与空话/复述财务扫描。",
+ "issues": [
+  {
+   "ref": "info#55",
+   "kind": "basis",
+   "detail": "（修复连带问题）basis仍写“丁磊称聚焦已成功产品”，但#52已确认答者是胡志鹏（2025Q3_transcript p0 “Drew Peng Hu: I will answer this question”），修复没有同步过来。另外正文“Q3增长主要来自存量产品改造而非新品”与管理层同比归因冲突：原文是“FWJ Online, Aggie Party, and newly launched Where Wings Meet and Marvel Rivals, as well as certain licensed games”，燕云和漫威争锋被明确列为新品驱动",
+   "fix": "basis改为“胡志鹏称聚焦已成功产品”；正文删去“而非新品”，按管理层口径写梦幻端游、蛋仔＋燕云、漫威争锋（2025Q3_transcript p0）"
+  },
+  {
+   "ref": "info#31",
+   "kind": "basis",
+   "detail": "（范围外新发现，同#7/#15/#47一类）“全年增量主要来自梦幻手游、大话2、第五人格等长青产品创纪录及暴雪回归”找不到原文依据：创纪录不等于贡献了增量。管理层只给了Q4口径：“The Q4 growth was primarily driven by titles such as Naraka Bladepoint, Westworld Journey Online 2, and several licensed titles”（指PC端）；新闻稿p1写的是部分手游收入减少，被PC游戏（含代理）抵消",
+   "fix": "依据2024Q4_transcript p0改写为Q4 PC增长来自永劫、大话2端游和代理产品，再加漫威、燕云12月上线贡献时间短；删掉“全年增量主要来自……”"
+  },
+  {
+   "ref": "info#77",
+   "kind": "basis",
+   "detail": "（范围外新发现）管理层对2026Q2的同比归因是“higher net revenue from self-development games, such as [Fantasy Westward Journey] Franchise, and [Where Winds Meet]”，环比下降则是因为部分自研和代理游戏收入小幅下降。正文把蛋仔、逆水寒列为增长支撑，管理层并未点名，主要驱动的梦幻系反而没写",
+   "fix": "依据2026Q2_transcript p0改为“同比增长来自梦幻西游系列和燕云（管理层口径）”，蛋仔、逆水寒只作活跃度补充"
+  },
+  {
+   "ref": "info#2",
+   "kind": "quality",
+   "detail": "（轻微）后半句“持续加码UGC生态”没有具体对象和数字，属于空话",
+   "fix": "删掉后半句，或改为原文的具体动作（2024Q1_transcript p0：推出编程学习App“Learn Programming with Aggie Party”）"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "resolved": 29,
+ "unresolved": [],
+ "scope_note": "29条原问题（含#7、#27、#28各两项）逐条回原文：2024年各季作品名全部已加《》且与档案一致（Star Wars: Hunters、Game of Thrones: Legends已登记）；#82 Netflix排名已删；#84改为预测口径（演示稿p8 NO CHANGE）；#62/#28/#27/#41/#7改写已核。87条全量跨季扫描：GTA V/RDR2累计出货、RCS指引、NBA 2K各代数据均为数字更新，不算重复。",
+ "issues": [
+  {
+   "ref": "info#31",
+   "kind": "text",
+   "detail": "“《NBA 2K25》RCS+30%”与原文不符：CFO原话'NBA 2K grew over 30%'，应为“增超30%”；同季info#24也写“RCS同比增超30%”",
+   "fix": "改为“《NBA 2K》RCS增超30%抵消手游放缓；……”（2024Q4_transcript p0）"
+  },
+  {
+   "ref": "info#4",
+   "kind": "text",
+   "detail": "“Gearbox（无主之地开发商）”中作品名未加《》，档案系列名为“无主之地”",
+   "fix": "改为“Gearbox（《无主之地》开发商）”"
+  },
+  {
+   "ref": "info#35",
+   "kind": "text",
+   "detail": "“带动文明系列FY25净收入”中系列名未加《》（原文Sid Meier's Civilization franchise）",
+   "fix": "改为“带动《席德·梅尔的文明》系列FY25净收入同比增1.272亿美元”（2025Q1 10-K p21）"
+  },
+  {
+   "ref": "info#19",
+   "kind": "dup",
+   "detail": "“FY26将推《Grand Theft Auto VI》”与2024Q1 info#3（发售窗口收窄至2025年秋季）是同一事实；本条新增的是《文明VII》2月11日及《无主之地4》《四海兄弟：故乡》进FY26。轻微",
+   "fix": "改为“《席德·梅尔的文明VII》定2025年2月11日发售；《无主之地4》《四海兄弟：故乡》将与GTA VI同在FY26推出”或删去GTA VI部分"
+  }
+ ]
+}

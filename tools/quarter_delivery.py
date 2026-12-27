@@ -288,6 +288,11 @@ def factor_of(f):
 
 def all_facts(slug, q):
     """One value per metric/period; a genuine conflict stays in delivery.json."""
+    def prec(x):
+        # decimals of the value IN WORKBOOK UNITS: 1.4 billion ->
+        # 1400 (0), 1,428,803 千元 -> 1428.803 (3).
+        v = f"{abs(P.num(x)):.6f}".rstrip("0")
+        return len(v.split(".")[1]) if "." in v else 0
     out = []
     d = ledger(slug, q)
     byblock = {b["code"]: b for b in d["blocks"]}
@@ -314,23 +319,12 @@ def all_facts(slug, q):
             if (q.strip().startswith("$") or len(q.strip()) < 20 and
                     re.search(r"US\$|USD|EUR|€|\$", q, re.I) or
                     (k[0] == "deferred_rev" and abs(float(factor_of(x))) >= 100) or
-                    (len(q.strip()) < 25 and prec0(x) == 0 and
+                    (len(q.strip()) < 25 and prec(x) == 0 and
                      abs(float(factor_of(x))) == 1 and
                      re.search(r"million|billion|zloty|亿|约|nearly|over", q, re.I))):
                 x["coarse"] = True
-        def prec0(x):
-            v = f"{abs(P.num(x)):.6f}".rstrip("0")
-            return len(v.split(".")[1]) if "." in v else 0
         vals = {round(P.num(x), 6) for x in xs}
-        # 同一个数常同时出现在叙述段（billion / 约数）、四舍五入的百万表
-        # 和以千元列示的精确附注中。取最精确的那条，其余必须能被四舍五入解释；
-        # 解释不了的（正负号、口径、金额真的不同）留在验收报告里当冲突。
         if len(vals) > 1:
-            def prec(x):
-                # decimals of the value IN WORKBOOK UNITS: 1.4 billion ->
-                # 1400 (0), 1,428,803 千元 -> 1428.803 (3).
-                v = f"{abs(P.num(x)):.6f}".rstrip("0")
-                return len(v.split(".")[1]) if "." in v else 0
             def exactness(x):
                 q = str(x.get("quote", ""))
                 ntab = len(re.findall(r"\d[\d,]{2,}", q))
@@ -710,6 +704,7 @@ def apply(slug, q):
              "quote": it["evidence"][0]["quote"],
              **({"basis": it["basis"]} if it["type"] == "分析" else {})} for it in its]
     p = PARTS / slug / "parts"
+    p.mkdir(parents=True, exist_ok=True)
     backup = ROOT / "work/quarter_delivery/_parts_backup" / slug
     backup.mkdir(parents=True, exist_ok=True)
     for name, obj in ((f"facts_{q}.json", facts), (f"info_{q}.json", info)):

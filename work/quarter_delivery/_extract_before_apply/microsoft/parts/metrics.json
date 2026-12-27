@@ -1,0 +1,107 @@
+[
+ {
+  "id": "grp_rev",
+  "label": "集团收入 Total revenue",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "grp_oi",
+  "label": "集团营业利润 Operating income",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "grp_ni",
+  "label": "集团净利润 Net income (GAAP)",
+  "unit": "百万美元",
+  "section": "损益",
+  "calc": null
+ },
+ {
+  "id": "mpc_rev",
+  "label": "More Personal Computing 分部收入（2024Q1/Q2主值为旧口径，restated值为FY25重组后口径；2026Q3起分部终止）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mpc_oi",
+  "label": "More Personal Computing 分部营业利润（口径同上）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "mpc_margin",
+  "label": "MPC 营业利润率",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "ratio",
+   "num": "mpc_oi",
+   "den": "mpc_rev"
+  }
+ },
+ {
+  "id": "dc_rev",
+  "label": "Devices and Consumer 分部收入（新分部，2026Q3起；2025Q3为重述比较值）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "dc_oi",
+  "label": "Devices and Consumer 分部营业利润（新分部，2026Q3起；2025Q3为重述比较值）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gaming_rev",
+  "label": "Gaming / XBOX 收入（2026Q2起原文改名XBOX，口径不变；Q2季度为财年全年YTD12，单季由YTD还原）",
+  "unit": "百万美元",
+  "section": "分部",
+  "calc": null
+ },
+ {
+  "id": "gaming_yoy",
+  "label": "Gaming / XBOX 收入同比",
+  "unit": "%",
+  "section": "分部",
+  "calc": {
+   "type": "yoy",
+   "of": "gaming_rev"
+  }
+ },
+ {
+  "id": "xcs_g",
+  "label": "Xbox content and services 收入同比增速（reported，原文百分数；2026Q2起写XBOX）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "xhw_g",
+  "label": "Xbox hardware 收入同比增速（原文均为下降；自然Q2仅财年全年YTD12；2026Q3写XBOX hardware）",
+  "unit": "%",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "act_pts",
+  "label": "Activision 并表对 Xbox content and services 增速贡献（百分点）",
+  "unit": "百分点",
+  "section": "产品",
+  "calc": null
+ },
+ {
+  "id": "shares_out",
+  "label": "期末已发行股份数（10-Q/10-K封面，日期晚于季末）",
+  "unit": "百万股",
+  "section": "股本",
+  "calc": null
+ }
+]

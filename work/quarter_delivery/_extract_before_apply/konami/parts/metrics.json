@@ -1,0 +1,314 @@
+[
+  {
+    "id": "rev",
+    "label": "营业收入合计",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A4: total revenue amounted to ¥307,975 million (a year-on-year increase of 37.0%)"
+  },
+  {
+    "id": "rev_product",
+    "label": "产品销售收入",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Product sales revenue  ¥67,682  ¥84,814"
+  },
+  {
+    "id": "rev_service",
+    "label": "服务及其他收入",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Service and other revenue  157,157  223,161"
+  },
+  {
+    "id": "cogs",
+    "label": "营业成本合计",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Total cost of revenue  (113,801)  (139,075)"
+  },
+  {
+    "id": "gross_profit",
+    "label": "毛利",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Gross profit  111,038  168,900"
+  },
+  {
+    "id": "sga",
+    "label": "销售及一般管理费用",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Selling, general and administrative expenses  (45,952)  (56,812)"
+  },
+  {
+    "id": "biz_profit",
+    "label": "事业利益",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A4: business profit was ¥112,088"
+  },
+  {
+    "id": "other_inc_exp",
+    "label": "其他收益及其他费用净额",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Other income and other expenses, net  (818)  (824)"
+  },
+  {
+    "id": "op_profit",
+    "label": "营业利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Operating profit  64,268  111,264"
+  },
+  {
+    "id": "fin_income",
+    "label": "财务收益",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Finance income  833  1,242"
+  },
+  {
+    "id": "fin_costs",
+    "label": "财务费用",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Finance costs  (197)  (292)"
+  },
+  {
+    "id": "equity_method",
+    "label": "权益法投资收益",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B11: 持分法による投資利益  334  682"
+  },
+  {
+    "id": "pbt",
+    "label": "税前利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Profit before income taxes  65,238  112,896"
+  },
+  {
+    "id": "tax",
+    "label": "所得税",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Income taxes  (18,752)  (33,658)"
+  },
+  {
+    "id": "net_profit",
+    "label": "期间利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Profit for the period  46,486  79,238"
+  },
+  {
+    "id": "np_parent",
+    "label": "归属母公司所有者利润",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A13: Owners of the parent  46,486  79,238"
+  },
+  {
+    "id": "total_ci",
+    "label": "综合收益总额",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "A1: Total comprehensive income for the period: Six months ended September 30, 2026: ¥77,361 million; 64.7%"
+  },
+  {
+    "id": "guide_rev_fy",
+    "label": "全年营业收入指引(修正后)",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B1: 通期  583,000  18.1  200,000  39.3  193,000  42.0  193,000  37.2  135,000  35.0  995.90"
+  },
+  {
+    "id": "guide_bp_fy",
+    "label": "全年事业利益指引(修正后)",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B1: 通期  583,000  18.1  200,000  39.3  193,000  42.0  193,000  37.2  135,000  35.0  995.90"
+  },
+  {
+    "id": "guide_np_fy",
+    "label": "全年归母净利润指引(修正后)",
+    "unit": "百万日元",
+    "section": "损益",
+    "calc": null,
+    "source": "B1: 通期  583,000  18.1  200,000  39.3  193,000  42.0  193,000  37.2  135,000  35.0  995.90"
+  },
+  {
+    "id": "seg_de_rev",
+    "label": "数字娱乐事业收入",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Digital Entertainment  ¥168,777  ¥243,521  44.3"
+  },
+  {
+    "id": "seg_arcade_rev",
+    "label": "街机游戏事业收入",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Arcade Game  8,822  10,356  17.4"
+  },
+  {
+    "id": "seg_gs_rev",
+    "label": "博彩及系统事业收入",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Gaming & Systems  17,768  25,112  41.3"
+  },
+  {
+    "id": "seg_sports_rev",
+    "label": "体育事业收入",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Sports  24,904  25,720  3.3"
+  },
+  {
+    "id": "seg_other_rev",
+    "label": "其他事业收入",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A4: Others  5,644  4,559  (19.2)"
+  },
+  {
+    "id": "seg_de_bp",
+    "label": "数字娱乐事业事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_arcade_bp",
+    "label": "街机游戏事业事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_gs_bp",
+    "label": "博彩及系统事业事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_sports_bp",
+    "label": "体育事业事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_other_bp",
+    "label": "其他事业事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_adj_bp",
+    "label": "调整额(总部费用及抵销)事业利益",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "A18: Business profit (loss)  ¥107,483  ¥2,669  ¥2,414  ¥1,931  ¥803  ¥(3,212)  112,088"
+  },
+  {
+    "id": "seg_de_op",
+    "label": "数字娱乐事业营业利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "C11: Operating profit  60.8  106.0  45.1  +74.2%  131.0  181.0"
+  },
+  {
+    "id": "seg_sports_op",
+    "label": "体育事业营业利润",
+    "unit": "百万日元",
+    "section": "分部",
+    "calc": null,
+    "source": "C14: Operating profit  1.6  2.4  0.8  +49.2%  4.0  4.0"
+  },
+  {
+    "id": "synkros_machines",
+    "label": "SYNKROS联网老虎机台数",
+    "unit": "台",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A6: More than 150,000 slot machines are now connected to SYNKROS®"
+  },
+  {
+    "id": "pilates_studios",
+    "label": "Pilates Mirror门店总数",
+    "unit": "家",
+    "section": "运营KPI",
+    "calc": null,
+    "source": "A6: 116 locations, adding 31 new studios"
+  },
+  {
+    "id": "ygo_md_downloads",
+    "label": "游戏王 MASTER DUEL累计下载量",
+    "unit": "百万次",
+    "section": "产品",
+    "calc": null,
+    "source": "A5: we held a campaign to celebrate surpassing 100 million cumulative downloads"
+  },
+  {
+    "id": "total_assets",
+    "label": "总资产",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: September 30, 2026  813,107  623,136  623,120  76.6%"
+  },
+  {
+    "id": "total_equity",
+    "label": "权益合计",
+    "unit": "百万日元",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: September 30, 2026  813,107  623,136  623,120  76.6%"
+  },
+  {
+    "id": "equity_ratio",
+    "label": "归属母公司所有者权益比率",
+    "unit": "%",
+    "section": "资产负债与现金",
+    "calc": null,
+    "source": "A1: September 30, 2026  813,107  623,136  623,120  76.6%"
+  }
+]

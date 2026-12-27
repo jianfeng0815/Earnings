@@ -1,0 +1,75 @@
+{
+ "info_total": 86,
+ "info_checked": 86,
+ "reverified_items": [
+  12,
+  13,
+  20,
+  23,
+  25,
+  30,
+  31,
+  53,
+  61,
+  76,
+  77,
+  79,
+  80,
+  85
+ ],
+ "name_check": "全部86条text/product/basis的作品名逐一核对",
+ "resolved": 17,
+ "unresolved": [],
+ "issues": [
+  {
+   "ref": "info#1,#8,#15,#22,#26,#30（text）；#8,#22,#26（product）",
+   "kind": "text",
+   "detail": "“不羁联盟”（XDefiant）查无官方简体中文名：Steam国区无此游戏（只在Ubisoft Connect上过），育碧国区商店store.ubisoft.com/cn和ubisoft.com.cn也都没有收录。",
+   "fix": "统一改为原名《XDefiant》"
+  },
+  {
+   "ref": "info#65,#72,#77（text）；#72（product）",
+   "kind": "text",
+   "detail": "查无“无敌少侠：守护地球”这个官方名。Google Play国区标题是英文“Invincible: Guarding the Globe”；育碧写的中文简介称它为《无敌：守护地球》，“无敌少侠”只用来指剧集。Steam国区和App Store国区都没有上架。",
+   "fix": "改为原名《Invincible: Guarding the Globe》（如果认可育碧商店简介，也可以用《无敌：守护地球》，但不能用“无敌少侠：守护地球”）"
+  },
+  {
+   "ref": "info#1（text+product）",
+   "kind": "text",
+   "detail": "“全境封锁：心脏地带”（The Division Heartland，已取消）查无官方简体中文名：Steam国区和育碧国区商店都没有。",
+   "fix": "改为《The Division Heartland》"
+  },
+  {
+   "ref": "info#10,#42,#51,#57,#65,#81（text）；#10,#13,#57,#65,#81（product）",
+   "kind": "text",
+   "detail": "“彩虹六号 手游”是自拟名。育碧官方只有繁中名《虹彩六號 M》（ubisoft.com/zh-tw），没有简体官方名，Steam国区、App Store国区、育碧国区商店都没有。按“查不到改原名”的规则处理（修复记录里写了“未改”）。",
+   "fix": "改为《Rainbow Six Mobile》"
+  },
+  {
+   "ref": "info#51,#58（text+product）",
+   "kind": "text",
+   "detail": "“波斯王子：时之沙 重制版”查无官方简体中文名。育碧国区商店里时之沙原作也只用英文名“PRINCE OF PERSIA: SANDS OF TIME”，Steam国区的13600也是英文名。",
+   "fix": "改为《Prince of Persia: The Sands of Time Remake》"
+  }
+ ],
+ "name_confirmed": {
+  "全境封锁：曙光": "Google Play国区，育碧写的更新说明“《全境封锁：曙光》The Winter Blossom 版本”；繁中为《全境封鎖：曙光》",
+  "碧海黑帆": "Steam 2853730",
+  "纪元117：罗马和平": "Steam 3274580",
+  "极限国度": "Steam 2290180",
+  "星球大战：亡命之徒": "store.ubisoft.com/cn（Steam国区只显示英文名）",
+  "刺客信条：奥德赛": "store.ubisoft.com/cn（Steam国区只显示英文名）",
+  "阿凡达：潘多拉边境": "store.ubisoft.com/cn、Steam DLC名",
+  "彩虹六号：围攻": "Steam 359550",
+  "彩虹六号：围攻X": "Steam 359550购买项《彩虹六号：围攻X》- 免费版",
+  "刺客信条：影/幻景/英灵殿/黑旗 记忆重置": "Steam 3159330/3035570/2208920/3751950",
+  "淡路之爪": "Steam 3362550",
+  "雷曼：传奇再叙": "Steam 4084710",
+  "彩虹六号：战术行动": "Steam 3621390",
+  "魔法门之英雄无敌III 重制版": "Steam 3809850",
+  "幽灵行动：荒野": "Steam 460930",
+  "纪元1800": "Steam 916440",
+  "全境封锁2": "Steam 2221490",
+  "飙酷车神：轰鸣盛典": "Steam 2698940"
+ }
+}

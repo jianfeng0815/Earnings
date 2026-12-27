@@ -1,0 +1,9 @@
+{"facts_checked": 1094, "info_checked": 0,
+ "issues": [],
+ "notes": [
+  "opex_total 2024Q3 (fact#169/#358): extraction correct. 2024Q3 10-Q p11 total costs and expenses 1,197,881; 9M 3,433,001 minus H1 2,235,120 = 1,197,881; 2025Q3 10-Q restated column also 1,197,881. Data Sheet p1 shows 1,199 because its components are rounded and then summed (205+232+245+365+99+53), not a restatement.",
+  "sm 2024Q2 (fact#137/#301): extraction correct. 2024Q2 10-Q p11 S&M 36,290; H1 71,824 minus Q1 35,534 = 36,290; 2025Q2 10-Q prior-year column also 36,290. Data Sheet p1 shows 35 as a rounding plug so its Q2 FY24 components sum to total 1,131 (36 would give 1,132). Not a restatement.",
+  "Other Data Sheet vs 10-Q/LTR rounding differences of 1 (opinc 2024Q1/Q2/Q3, ni 2024Q3/FY24, ni_cons 2024Q3, rd 2025Q3/FY25/Q4'25, infra_ts 2024Q4, rev_eu 2025Q2, adj_ebitda 2024Q3) are the same plug-rounding effect; the 10-Q/10-K/LTR values extracted are the exact filing figures.",
+  "Low precision only (not errors): 2025Q4 dau=144, hours=35 (LTR rounded; Data Sheet 144 / 35.2); 2026Q1 hours=31 (DS 31.1), mup=31 (DS 30.7); 2026Q2 mup=27, hours=29 (DS 28.8). These are the figures as printed in the 2026 shareholder letters.",
+  "Verification coverage: all 479 Data Sheet facts compared programmatically against word-coordinate column positions on the rendered PDF pages 1-5 (also viewed ds_p1.png) -> 0 column/value errors. All 10-Q/10-K/LTR facts: column position of raw within quote checked against current vs prior-year vs YTD column; sign, factor (0.001 for thousands, 1 for 2026 millions) and value=raw*factor re-checked; Supplemental p21/23/26/34/36 facts read directly."
+ ]}

@@ -1,0 +1,25 @@
+{
+ "resolved": 15,
+ "unresolved": [],
+ "scope_note": "15条原问题逐条按text回原文确认：作品名5条（档案已改《羊蹄山之魂》，全文统一）+2条（《HELLDIVERS™ 绝地潜兵2》《Ghost of Tsushima》）；3条删除（Metacritic两条、空话一条）无残留；#30/#35/#76/#27/#72改写均回原文重核数字、说话人与因果。82条全量做跨季重复与榜单/评分扫描。",
+ "issues": [
+  {
+   "ref": "info#30",
+   "kind": "text",
+   "detail": "2024Q4分析条“上年同期有蜘蛛侠2高基数”作品名未加《》，档案名为Marvel's Spider-Man 2（Steam国区无中文名）。原文2024Q4_presentation p7：'we had the big hit of Marvelʼs Spider-Man 2 in the same quarter of the previous fiscal year'",
+   "fix": "改为“上年同期有《Marvel's Spider-Man 2》高基数，……”"
+  },
+  {
+   "ref": "info#26",
+   "kind": "text",
+   "detail": "《死亡搁浅》（前作Death Stranding）未在registry/profiles/sony.md §3登记，档案只有Death Stranding 2: On the Beach→死亡搁浅2",
+   "fix": "查证官方中文名后登记档案；或删去“《死亡搁浅》续作”，只写“FY25计划推出《死亡搁浅2》”（2024Q4_presentation p10）"
+  },
+  {
+   "ref": "info#55",
+   "kind": "dup",
+   "detail": "“下财年将推出《漫威金刚狼》”已在2025Q3 info#48（下财年上行来自《漫威金刚狼》）出现，本条新增的只有《失落星船：马拉松》3月5日与《SAROS》。轻微",
+   "fix": "改为“《失落星船：马拉松》定于3月5日发售，称Bungie已强化游戏体验；下财年还将推出《SAROS》等新作”（2025Q4_presentation p9）"
+  }
+ ]
+}
