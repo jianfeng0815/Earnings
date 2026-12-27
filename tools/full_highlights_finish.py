@@ -22,7 +22,9 @@ def one_write(t):
 
 def one_check(t):
     kind, s, q, i = t
-    return t, R.run(["check", s, q, str(i), "1"])
+    # cmd_check shards by (batch index % n == k). A large n makes exactly the
+    # requested batch eligible; n=1 would silently re-check batch 0 instead.
+    return t, R.run(["check", s, q, str(i), "10000"])
 
 
 def one_synth(t):

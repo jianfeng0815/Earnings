@@ -60,9 +60,11 @@ def main():
     print("final item files", len(done), "of", len(pairs))
     stat = collections.Counter()
     examples = []
+    selected_by_quarter = {}
     for s, q in done:
         items = json.loads((H.OUT / s / q / "final_items.json").read_text(encoding="utf-8"))
         selected, st = E.select(s, q, items)
+        selected_by_quarter[(s, q)] = selected
         for k, v in st.items():
             stat[k] += v
         for it in items:
@@ -80,7 +82,9 @@ def main():
     for name, cfg in GOOD.items():
         s, q = cfg["slug"], cfg["q"]
         p = H.OUT / s / q / "final_items.json"
-        items = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+        # The workbook shows only items that pass the published Excel rules,
+        # so that is the set the acceptance test must judge.
+        items = selected_by_quarter.get((s, q), [])
         hit = item_hit(items, cfg["need"])
         src = corpus_contains(s, q, cfg["need"])
         status = ("PASS" if all(hit) else
