@@ -19,6 +19,7 @@ COL = {q: C0 + i for i, q in enumerate(QS)}
 SECTION_ORDER = CFG.SECTIONS
 INFO_TYPES = CFG.INFO_TYPES
 
+F_HYPER = Font(name="微软雅黑", size=10, color="0563C1", underline="single")
 F_TITLE = Font(name="微软雅黑", size=14, bold=True)
 F_B = Font(name="微软雅黑", size=10, bold=True)
 F_N = Font(name="微软雅黑", size=10)
@@ -385,8 +386,18 @@ rows = [["游戏行业财报 Model｜试点版", ""], ["覆盖期间", f"{CFG.pe
         ["公司", "数字条数", "要点条数", "交叉核对一致", "待复核", "错误"]] + [list(s) for s in summary]
 for i, row in enumerate(rows, 1):
     for j, v in enumerate(row, 1):
-        readme.cell(i, j, v).font = F_B if i in (1, 8) else F_N
+        c = readme.cell(i, j, v)
+        c.font = F_B if i in (1, 8) else F_N
+        if i > 8 and j == 1 and v:
+            # 目录里的公司名一键切到对应工作表；每张公司表 A1 也放回目录。
+            c.hyperlink = f"#'{v}'!A1"
+            c.font = F_HYPER
+            ws = wb[v]
+            back = ws["A1"]
+            back.hyperlink = "#'说明'!A9"
+            back.font = F_HYPER
 readme["A1"].font = F_TITLE
+readme.freeze_panes = "A9"
 readme.column_dimensions["A"].width = 14; readme.column_dimensions["B"].width = 70
 OUT.parent.mkdir(parents=True, exist_ok=True)
 wb.save(OUT)

@@ -1,0 +1,489 @@
+PASS_UNITS 381 COMPANIES 36 QUARTERS {'2023Q1': 14, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 31, '2024Q2': 35, '2024Q3': 32, '2024Q4': 35, '2025Q1': 32, '2025Q2': 35, '2025Q3': 32, '2025Q4': 35, '2026Q1': 32, '2026Q2': 35, '2026Q3': 33}
+APPLY bandai 2023Q1 facts 11 info 5
+APPLY bandai 2024Q1 facts 11 info 6
+APPLY bandai 2024Q2 facts 34 info 6
+APPLY bandai 2024Q3 facts 11 info 4
+APPLY bandai 2024Q4 facts 28 info 6
+APPLY bandai 2025Q1 facts 10 info 7
+APPLY bandai 2025Q2 facts 32 info 4
+APPLY bandai 2025Q3 facts 11 info 5
+APPLY bandai 2025Q4 facts 27 info 6
+APPLY bandai 2026Q1 facts 11 info 7
+APPLY bandai 2026Q2 facts 34 info 6
+APPLY bandai 2026Q3 facts 11 info 8
+PAGE_FIX bandai 2026Q1 0 1
+PAGE_FIX bandai 2026Q2 0 2
+PAGE_FIX bandai 2026Q3 0 2
+APPLY bilibili 2023Q1 facts 35 info 8
+APPLY bilibili 2024Q1 facts 36 info 6
+APPLY bilibili 2024Q2 facts 36 info 6
+APPLY bilibili 2024Q3 facts 36 info 7
+APPLY bilibili 2024Q4 facts 38 info 7
+APPLY bilibili 2025Q1 facts 37 info 8
+APPLY bilibili 2025Q2 facts 38 info 8
+APPLY bilibili 2025Q3 facts 39 info 8
+APPLY bilibili 2025Q4 facts 40 info 7
+APPLY bilibili 2026Q1 facts 39 info 7
+APPLY bilibili 2026Q2 facts 39 info 6
+APPLY bilibili 2026Q3 facts 39 info 5
+PAGE_FIX bilibili 2026Q2 0 4
+PAGE_FIX bilibili 2026Q3 1 4
+APPLY capcom 2024Q1 facts 0 info 7
+APPLY capcom 2024Q2 facts 40 info 7
+APPLY capcom 2024Q3 facts 9 info 7
+APPLY capcom 2024Q4 facts 9 info 8
+APPLY capcom 2025Q1 facts 9 info 8
+APPLY capcom 2025Q2 facts 39 info 7
+APPLY capcom 2025Q3 facts 9 info 7
+APPLY capcom 2025Q4 facts 9 info 8
+APPLY capcom 2026Q1 facts 9 info 8
+APPLY capcom 2026Q2 facts 39 info 8
+APPLY capcom 2026Q3 facts 9 info 7
+PAGE_FIX capcom 2024Q1 0 2
+PAGE_FIX capcom 2024Q2 0 2
+PAGE_FIX capcom 2024Q4 0 2
+PAGE_FIX capcom 2025Q1 0 2
+PAGE_FIX capcom 2025Q4 0 2
+PAGE_FIX capcom 2026Q1 0 1
+PAGE_FIX capcom 2026Q3 0 2
+APPLY cdprojekt 2023Q1 facts 19 info 8
+APPLY cdprojekt 2024Q1 facts 28 info 7
+APPLY cdprojekt 2024Q2 facts 6 info 7
+APPLY cdprojekt 2024Q3 facts 30 info 8
+APPLY cdprojekt 2024Q4 facts 6 info 8
+APPLY cdprojekt 2025Q1 facts 26 info 7
+APPLY cdprojekt 2025Q2 facts 8 info 6
+APPLY cdprojekt 2025Q3 facts 18 info 8
+APPLY cdprojekt 2025Q4 facts 6 info 8
+APPLY cdprojekt 2026Q1 facts 30 info 8
+APPLY cdprojekt 2026Q2 facts 6 info 8
+APPLY cdprojekt 2026Q3 facts 37 info 8
+PAGE_FIX cdprojekt 2023Q1 0 2
+PAGE_FIX cdprojekt 2024Q1 0 2
+PAGE_FIX cdprojekt 2024Q2 0 2
+PAGE_FIX cdprojekt 2024Q3 0 1
+PAGE_FIX cdprojekt 2024Q4 0 1
+PAGE_FIX cdprojekt 2025Q1 0 3
+PAGE_FIX cdprojekt 2025Q2 0 2
+PAGE_FIX cdprojekt 2025Q3 0 4
+PAGE_FIX cdprojekt 2025Q4 0 4
+PAGE_FIX cdprojekt 2026Q1 0 2
+PAGE_FIX cdprojekt 2026Q2 0 3
+PAGE_FIX cdprojekt 2026Q3 0 3
+APPLY century 2023Q1 facts 37 info 0
+APPLY century 2024Q1 facts 37 info 0
+APPLY century 2024Q2 facts 12 info 6
+APPLY century 2024Q3 facts 17 info 0
+APPLY century 2024Q4 facts 30 info 8
+APPLY century 2025Q1 facts 37 info 0
+APPLY century 2025Q2 facts 12 info 4
+APPLY century 2025Q3 facts 36 info 0
+APPLY century 2025Q4 facts 15 info 3
+APPLY century 2026Q1 facts 37 info 0
+APPLY century 2026Q2 facts 21 info 5
+APPLY century 2026Q3 facts 17 info 0
+APPLY cmge 2024Q2 facts 0 info 6
+APPLY cmge 2024Q4 facts 0 info 7
+APPLY cmge 2025Q2 facts 0 info 8
+APPLY cmge 2025Q4 facts 0 info 8
+APPLY cmge 2026Q2 facts 0 info 8
+APPLY cyberagent 2024Q1 facts 24 info 7
+APPLY cyberagent 2024Q2 facts 24 info 4
+APPLY cyberagent 2024Q3 facts 14 info 4
+APPLY cyberagent 2024Q4 facts 29 info 2
+APPLY cyberagent 2025Q1 facts 25 info 2
+APPLY cyberagent 2025Q2 facts 24 info 7
+APPLY cyberagent 2025Q3 facts 13 info 1
+APPLY cyberagent 2025Q4 facts 29 info 3
+APPLY cyberagent 2026Q1 facts 25 info 4
+APPLY cyberagent 2026Q2 facts 24 info 2
+APPLY cyberagent 2026Q3 facts 19 info 1
+APPLY dena 2023Q1 facts 4 info 3
+APPLY dena 2024Q1 facts 4 info 2
+APPLY dena 2024Q2 facts 9 info 0
+APPLY dena 2024Q3 facts 27 info 4
+APPLY dena 2024Q4 facts 4 info 6
+APPLY dena 2025Q1 facts 4 info 8
+APPLY dena 2025Q2 facts 10 info 4
+APPLY dena 2025Q3 facts 4 info 5
+APPLY dena 2025Q4 facts 4 info 3
+APPLY dena 2026Q1 facts 4 info 3
+APPLY dena 2026Q2 facts 11 info 5
+APPLY dena 2026Q3 facts 40 info 5
+APPLY embracer 2024Q1 facts 23 info 8
+APPLY embracer 2024Q2 facts 23 info 8
+APPLY embracer 2024Q3 facts 23 info 8
+APPLY embracer 2024Q4 facts 23 info 8
+APPLY embracer 2025Q1 facts 24 info 8
+APPLY embracer 2025Q2 facts 28 info 7
+APPLY embracer 2025Q3 facts 25 info 8
+APPLY embracer 2025Q4 facts 27 info 8
+APPLY embracer 2026Q1 facts 25 info 8
+APPLY embracer 2026Q2 facts 40 info 8
+APPLY embracer 2026Q3 facts 40 info 6
+APPLY gbits 2023Q1 facts 31 info 6
+APPLY gbits 2024Q1 facts 30 info 6
+APPLY gbits 2024Q2 facts 16 info 3
+APPLY gbits 2024Q3 facts 21 info 5
+APPLY gbits 2024Q4 facts 17 info 4
+APPLY gbits 2025Q1 facts 34 info 5
+APPLY gbits 2025Q2 facts 16 info 8
+APPLY gbits 2025Q3 facts 18 info 6
+APPLY gbits 2025Q4 facts 23 info 8
+APPLY gbits 2026Q1 facts 37 info 6
+APPLY gbits 2026Q2 facts 17 info 8
+APPLY gbits 2026Q3 facts 19 info 5
+APPLY giant 2024Q1 facts 39 info 0
+APPLY giant 2024Q2 facts 13 info 8
+APPLY giant 2024Q3 facts 18 info 0
+APPLY giant 2024Q4 facts 31 info 8
+APPLY giant 2025Q1 facts 39 info 0
+APPLY giant 2025Q2 facts 13 info 0
+APPLY giant 2025Q3 facts 18 info 0
+APPLY giant 2025Q4 facts 17 info 7
+APPLY giant 2026Q1 facts 39 info 0
+APPLY giant 2026Q2 facts 13 info 7
+APPLY giant 2026Q3 facts 18 info 0
+APPLY gungho 2024Q1 facts 8 info 6
+APPLY gungho 2024Q2 facts 22 info 7
+APPLY gungho 2024Q3 facts 20 info 6
+APPLY gungho 2024Q4 facts 20 info 6
+APPLY gungho 2025Q1 facts 12 info 7
+APPLY gungho 2025Q2 facts 10 info 6
+APPLY gungho 2025Q3 facts 8 info 8
+APPLY gungho 2025Q4 facts 37 info 8
+APPLY gungho 2026Q1 facts 8 info 7
+APPLY gungho 2026Q2 facts 19 info 7
+APPLY gungho 2026Q3 facts 6 info 5
+APPLY igg 2024Q2 facts 0 info 8
+APPLY igg 2024Q4 facts 0 info 8
+APPLY igg 2025Q2 facts 0 info 7
+APPLY igg 2025Q4 facts 0 info 8
+APPLY igg 2026Q2 facts 0 info 8
+APPLY kaiying 2024Q1 facts 35 info 0
+APPLY kaiying 2024Q2 facts 29 info 7
+APPLY kaiying 2024Q3 facts 18 info 0
+APPLY kaiying 2024Q4 facts 36 info 7
+APPLY kaiying 2025Q1 facts 34 info 0
+APPLY kaiying 2025Q2 facts 29 info 6
+APPLY kaiying 2025Q3 facts 38 info 0
+APPLY kaiying 2025Q4 facts 39 info 7
+APPLY kaiying 2026Q1 facts 37 info 0
+APPLY kaiying 2026Q2 facts 16 info 8
+APPLY kaiying 2026Q3 facts 21 info 1
+APPLY kakaogames 2023Q1 facts 33 info 8
+APPLY kakaogames 2024Q1 facts 33 info 8
+APPLY kakaogames 2024Q2 facts 28 info 8
+APPLY kakaogames 2024Q3 facts 30 info 8
+APPLY kakaogames 2024Q4 facts 15 info 8
+APPLY kakaogames 2025Q1 facts 36 info 8
+APPLY kakaogames 2025Q2 facts 33 info 8
+APPLY kakaogames 2025Q3 facts 29 info 8
+APPLY kakaogames 2025Q4 facts 15 info 7
+APPLY kakaogames 2026Q1 facts 35 info 0
+APPLY kakaogames 2026Q2 facts 30 info 8
+APPLY kakaogames 2026Q3 facts 34 info 8
+APPLY kingsoft 2023Q1 facts 0 info 5
+APPLY kingsoft 2024Q1 facts 0 info 5
+APPLY kingsoft 2024Q2 facts 0 info 6
+APPLY kingsoft 2024Q3 facts 0 info 8
+APPLY kingsoft 2024Q4 facts 0 info 8
+APPLY kingsoft 2025Q1 facts 0 info 6
+APPLY kingsoft 2025Q2 facts 0 info 6
+APPLY kingsoft 2025Q3 facts 0 info 6
+APPLY kingsoft 2025Q4 facts 0 info 7
+APPLY kingsoft 2026Q1 facts 0 info 7
+APPLY kingsoft 2026Q2 facts 0 info 3
+APPLY kingsoft 2026Q3 facts 0 info 3
+APPLY koeitecmo 2024Q1 facts 0 info 6
+APPLY koeitecmo 2024Q2 facts 30 info 5
+APPLY koeitecmo 2024Q3 facts 8 info 6
+APPLY koeitecmo 2024Q4 facts 32 info 7
+APPLY koeitecmo 2025Q1 facts 4 info 7
+APPLY koeitecmo 2025Q2 facts 32 info 5
+APPLY koeitecmo 2025Q3 facts 35 info 7
+APPLY koeitecmo 2025Q4 facts 31 info 8
+APPLY koeitecmo 2026Q1 facts 30 info 8
+APPLY koeitecmo 2026Q2 facts 32 info 6
+APPLY koeitecmo 2026Q3 facts 36 info 5
+PAGE_FIX koeitecmo 2024Q1 0 4
+PAGE_FIX koeitecmo 2024Q2 4 1
+PAGE_FIX koeitecmo 2024Q3 0 1
+PAGE_FIX koeitecmo 2024Q4 0 2
+PAGE_FIX koeitecmo 2025Q1 0 1
+PAGE_FIX koeitecmo 2025Q3 0 1
+PAGE_FIX koeitecmo 2025Q4 0 2
+APPLY konami 2024Q1 facts 5 info 8
+APPLY konami 2024Q2 facts 31 info 5
+APPLY konami 2024Q3 facts 5 info 8
+APPLY konami 2024Q4 facts 4 info 6
+APPLY konami 2025Q1 facts 5 info 6
+APPLY konami 2025Q2 facts 32 info 6
+APPLY konami 2025Q3 facts 5 info 7
+APPLY konami 2025Q4 facts 4 info 8
+APPLY konami 2026Q1 facts 3 info 5
+APPLY konami 2026Q2 facts 33 info 6
+APPLY konami 2026Q3 facts 5 info 7
+APPLY mixi 2024Q1 facts 21 info 7
+APPLY mixi 2024Q2 facts 28 info 5
+APPLY mixi 2024Q3 facts 19 info 0
+APPLY mixi 2024Q4 facts 27 info 3
+APPLY mixi 2025Q1 facts 21 info 5
+APPLY mixi 2025Q2 facts 28 info 4
+APPLY mixi 2025Q3 facts 32 info 7
+APPLY mixi 2025Q4 facts 23 info 8
+APPLY mixi 2026Q1 facts 20 info 8
+APPLY mixi 2026Q2 facts 15 info 3
+APPLY mixi 2026Q3 facts 30 info 6
+PAGE_FIX mixi 2024Q4 0 1
+APPLY ncsoft 2023Q1 facts 0 info 0
+APPLY ncsoft 2024Q1 facts 17 info 7
+APPLY ncsoft 2024Q2 facts 17 info 8
+APPLY ncsoft 2024Q3 facts 17 info 8
+APPLY ncsoft 2024Q4 facts 17 info 5
+APPLY ncsoft 2025Q1 facts 17 info 8
+APPLY ncsoft 2025Q2 facts 17 info 7
+APPLY ncsoft 2025Q3 facts 17 info 7
+APPLY ncsoft 2025Q4 facts 17 info 8
+APPLY ncsoft 2026Q1 facts 4 info 1
+APPLY ncsoft 2026Q2 facts 18 info 8
+APPLY ncsoft 2026Q3 facts 28 info 8
+PAGE_FIX ncsoft 2025Q3 0 2
+APPLY neowiz 2024Q1 facts 22 info 5
+APPLY neowiz 2024Q2 facts 13 info 2
+APPLY neowiz 2024Q3 facts 13 info 3
+APPLY neowiz 2024Q4 facts 9 info 8
+APPLY neowiz 2025Q1 facts 23 info 4
+APPLY neowiz 2025Q2 facts 13 info 4
+APPLY neowiz 2025Q3 facts 23 info 6
+APPLY neowiz 2025Q4 facts 9 info 5
+APPLY neowiz 2026Q1 facts 15 info 6
+APPLY neowiz 2026Q2 facts 10 info 5
+APPLY neowiz 2026Q3 facts 17 info 5
+APPLY netmarble 2023Q1 facts 26 info 6
+APPLY netmarble 2024Q1 facts 26 info 8
+APPLY netmarble 2024Q2 facts 26 info 8
+APPLY netmarble 2024Q3 facts 26 info 7
+APPLY netmarble 2024Q4 facts 26 info 8
+APPLY netmarble 2025Q1 facts 26 info 8
+APPLY netmarble 2025Q2 facts 26 info 7
+APPLY netmarble 2025Q3 facts 26 info 8
+APPLY netmarble 2025Q4 facts 26 info 6
+APPLY netmarble 2026Q1 facts 26 info 7
+APPLY netmarble 2026Q2 facts 26 info 7
+APPLY netmarble 2026Q3 facts 36 info 8
+APPLY nexon 2024Q1 facts 28 info 8
+APPLY nexon 2024Q2 facts 4 info 7
+APPLY nexon 2024Q3 facts 2 info 8
+APPLY nexon 2024Q4 facts 19 info 8
+APPLY nexon 2025Q1 facts 18 info 8
+APPLY nexon 2025Q2 facts 20 info 8
+APPLY nexon 2025Q3 facts 21 info 8
+APPLY nexon 2025Q4 facts 22 info 8
+APPLY nexon 2026Q1 facts 20 info 8
+APPLY nexon 2026Q2 facts 20 info 8
+APPLY nexon 2026Q3 facts 37 info 8
+PAGE_FIX nexon 2025Q1 0 5
+PAGE_FIX nexon 2025Q2 0 3
+PAGE_FIX nexon 2025Q3 0 2
+PAGE_FIX nexon 2026Q1 0 2
+PAGE_FIX nexon 2026Q2 0 5
+PAGE_FIX nexon 2026Q3 0 2
+APPLY paradox 2024Q1 facts 34 info 8
+APPLY paradox 2024Q2 facts 34 info 8
+APPLY paradox 2024Q3 facts 34 info 8
+APPLY paradox 2024Q4 facts 34 info 8
+APPLY paradox 2025Q1 facts 35 info 6
+APPLY paradox 2025Q2 facts 34 info 8
+APPLY paradox 2025Q3 facts 34 info 8
+APPLY paradox 2025Q4 facts 34 info 8
+APPLY paradox 2026Q1 facts 34 info 8
+APPLY paradox 2026Q2 facts 35 info 8
+APPLY paradox 2026Q3 facts 38 info 6
+APPLY pearlabyss 2024Q1 facts 15 info 8
+APPLY pearlabyss 2024Q2 facts 14 info 8
+APPLY pearlabyss 2024Q3 facts 16 info 8
+APPLY pearlabyss 2024Q4 facts 16 info 8
+APPLY pearlabyss 2025Q1 facts 17 info 0
+APPLY pearlabyss 2025Q2 facts 15 info 8
+APPLY pearlabyss 2025Q3 facts 18 info 0
+APPLY pearlabyss 2025Q4 facts 6 info 8
+APPLY pearlabyss 2026Q1 facts 19 info 8
+APPLY pearlabyss 2026Q2 facts 20 info 7
+APPLY pearlabyss 2026Q3 facts 31 info 8
+APPLY perfect 2023Q1 facts 31 info 2
+APPLY perfect 2024Q1 facts 36 info 0
+APPLY perfect 2024Q2 facts 12 info 6
+APPLY perfect 2024Q3 facts 15 info 2
+APPLY perfect 2024Q4 facts 18 info 7
+APPLY perfect 2025Q1 facts 37 info 2
+APPLY perfect 2025Q2 facts 28 info 7
+APPLY perfect 2025Q3 facts 37 info 1
+APPLY perfect 2025Q4 facts 29 info 6
+APPLY perfect 2026Q1 facts 37 info 1
+APPLY perfect 2026Q2 facts 12 info 6
+APPLY perfect 2026Q3 facts 13 info 5
+APPLY playtika 2024Q1 facts 31 info 8
+APPLY playtika 2024Q2 facts 32 info 8
+APPLY playtika 2024Q3 facts 33 info 8
+APPLY playtika 2024Q4 facts 10 info 7
+APPLY playtika 2025Q1 facts 32 info 8
+APPLY playtika 2025Q2 facts 33 info 8
+APPLY playtika 2025Q3 facts 34 info 7
+APPLY playtika 2025Q4 facts 11 info 8
+APPLY playtika 2026Q1 facts 31 info 8
+APPLY playtika 2026Q2 facts 32 info 8
+APPLY playtika 2026Q3 facts 37 info 3
+APPLY remedy 2024Q1 facts 20 info 8
+APPLY remedy 2024Q2 facts 33 info 8
+APPLY remedy 2024Q3 facts 20 info 8
+APPLY remedy 2024Q4 facts 14 info 8
+APPLY remedy 2025Q1 facts 37 info 2
+APPLY remedy 2025Q2 facts 35 info 8
+APPLY remedy 2025Q3 facts 35 info 7
+APPLY remedy 2025Q4 facts 35 info 8
+APPLY remedy 2026Q1 facts 37 info 8
+APPLY remedy 2026Q2 facts 37 info 8
+APPLY remedy 2026Q3 facts 39 info 5
+APPLY sea 2023Q1 facts 36 info 8
+APPLY sea 2024Q1 facts 38 info 6
+APPLY sea 2024Q2 facts 38 info 8
+APPLY sea 2024Q3 facts 39 info 8
+APPLY sea 2024Q4 facts 38 info 6
+APPLY sea 2025Q1 facts 39 info 8
+APPLY sea 2025Q2 facts 40 info 7
+APPLY sea 2025Q3 facts 40 info 7
+APPLY sea 2025Q4 facts 40 info 8
+APPLY sea 2026Q1 facts 40 info 7
+APPLY sea 2026Q2 facts 40 info 8
+APPLY sea 2026Q3 facts 40 info 4
+APPLY segasammy 2023Q1 facts 5 info 8
+APPLY segasammy 2024Q1 facts 5 info 8
+APPLY segasammy 2024Q2 facts 30 info 8
+APPLY segasammy 2024Q3 facts 5 info 8
+APPLY segasammy 2024Q4 facts 5 info 8
+APPLY segasammy 2025Q1 facts 5 info 8
+APPLY segasammy 2025Q2 facts 31 info 8
+APPLY segasammy 2025Q3 facts 5 info 8
+APPLY segasammy 2025Q4 facts 5 info 8
+APPLY segasammy 2026Q1 facts 5 info 8
+APPLY segasammy 2026Q2 facts 30 info 8
+APPLY segasammy 2026Q3 facts 27 info 7
+PAGE_FIX segasammy 2023Q1 0 1
+PAGE_FIX segasammy 2024Q1 0 2
+PAGE_FIX segasammy 2024Q2 0 3
+PAGE_FIX segasammy 2024Q3 0 2
+PAGE_FIX segasammy 2024Q4 0 1
+PAGE_FIX segasammy 2025Q1 0 3
+PAGE_FIX segasammy 2025Q2 0 1
+PAGE_FIX segasammy 2025Q3 0 2
+PAGE_FIX segasammy 2025Q4 0 2
+PAGE_FIX segasammy 2026Q1 0 2
+PAGE_FIX segasammy 2026Q2 0 1
+PAGE_FIX segasammy 2026Q3 0 2
+APPLY shenzhou 2024Q1 facts 35 info 0
+APPLY shenzhou 2024Q2 facts 23 info 5
+APPLY shenzhou 2024Q3 facts 17 info 0
+APPLY shenzhou 2024Q4 facts 24 info 5
+APPLY shenzhou 2025Q1 facts 35 info 0
+APPLY shenzhou 2025Q2 facts 28 info 6
+APPLY shenzhou 2025Q3 facts 36 info 0
+APPLY shenzhou 2025Q4 facts 26 info 7
+APPLY shenzhou 2026Q1 facts 32 info 0
+APPLY shenzhou 2026Q2 facts 13 info 6
+APPLY shenzhou 2026Q3 facts 19 info 0
+APPLY shiftup 2024Q2 facts 21 info 3
+APPLY shiftup 2024Q3 facts 24 info 6
+APPLY shiftup 2024Q4 facts 26 info 8
+APPLY shiftup 2025Q1 facts 28 info 6
+APPLY shiftup 2025Q2 facts 28 info 8
+APPLY shiftup 2025Q3 facts 28 info 7
+APPLY shiftup 2025Q4 facts 29 info 8
+APPLY shiftup 2026Q1 facts 33 info 8
+APPLY shiftup 2026Q2 facts 34 info 8
+APPLY shiftup 2026Q3 facts 34 info 8
+APPLY square 2023Q1 facts 0 info 6
+APPLY square 2024Q1 facts 5 info 7
+APPLY square 2024Q2 facts 31 info 7
+APPLY square 2024Q3 facts 7 info 8
+APPLY square 2024Q4 facts 6 info 6
+APPLY square 2025Q1 facts 5 info 7
+APPLY square 2025Q2 facts 28 info 6
+APPLY square 2025Q3 facts 6 info 7
+APPLY square 2025Q4 facts 6 info 7
+APPLY square 2026Q1 facts 5 info 8
+APPLY square 2026Q2 facts 34 info 8
+APPLY square 2026Q3 facts 6 info 8
+PAGE_FIX square 2023Q1 0 1
+PAGE_FIX square 2024Q2 0 1
+PAGE_FIX square 2024Q3 0 2
+PAGE_FIX square 2025Q1 0 2
+PAGE_FIX square 2025Q2 0 2
+PAGE_FIX square 2025Q3 0 2
+PAGE_FIX square 2025Q4 0 3
+PAGE_FIX square 2026Q1 0 2
+PAGE_FIX square 2026Q2 0 5
+PAGE_FIX square 2026Q3 0 6
+APPLY wemade 2024Q1 facts 37 info 8
+APPLY wemade 2024Q2 facts 33 info 7
+APPLY wemade 2024Q3 facts 33 info 1
+APPLY wemade 2024Q4 facts 36 info 7
+APPLY wemade 2025Q1 facts 39 info 8
+APPLY wemade 2025Q2 facts 31 info 8
+APPLY wemade 2025Q3 facts 35 info 8
+APPLY wemade 2025Q4 facts 27 info 7
+APPLY wemade 2026Q1 facts 40 info 6
+APPLY wemade 2026Q2 facts 30 info 7
+APPLY wemade 2026Q3 facts 37 info 4
+APPLY xindong 2024Q2 facts 0 info 8
+APPLY xindong 2024Q4 facts 0 info 8
+APPLY xindong 2025Q2 facts 0 info 7
+APPLY xindong 2025Q4 facts 0 info 8
+APPLY xindong 2026Q2 facts 0 info 6
+BUILD_COMPANIES 43
+tencent: facts=539 info=77 ok=132 chk=0 err=0
+netease: facts=428 info=86 ok=126 chk=0 err=0
+sony: facts=496 info=82 ok=158 chk=8 err=0
+nintendo: facts=619 info=75 ok=142 chk=0 err=0
+microsoft: facts=178 info=54 ok=45 chk=4 err=0
+ea: facts=365 info=67 ok=100 chk=0 err=0
+taketwo: facts=826 info=87 ok=350 chk=7 err=0
+roblox: facts=1094 info=85 ok=436 chk=4 err=0
+krafton: facts=575 info=88 ok=269 chk=2 err=0
+nexon: facts=211 info=87 ok=0 chk=0 err=0
+capcom: facts=181 info=82 ok=0 chk=0 err=0
+37: facts=406 info=42 ok=142 chk=1 err=0
+century: facts=308 info=26 ok=0 chk=0 err=0
+gbits: facts=279 info=70 ok=0 chk=0 err=0
+perfect: facts=305 info=45 ok=0 chk=0 err=0
+bilibili: facts=452 info=83 ok=0 chk=0 err=0
+bandai: facts=231 info=70 ok=0 chk=0 err=0
+square: facts=139 info=85 ok=0 chk=0 err=0
+segasammy: facts=158 info=95 ok=0 chk=0 err=0
+ubisoft: facts=658 info=86 ok=174 chk=9 err=0
+ncsoft: facts=186 info=75 ok=0 chk=0 err=0
+netmarble: facts=322 info=88 ok=0 chk=0 err=0
+sea: facts=468 info=85 ok=0 chk=0 err=0
+cdprojekt: facts=220 info=91 ok=0 chk=0 err=0
+giant: facts=258 info=30 ok=0 chk=0 err=0
+kaiying: facts=332 info=36 ok=0 chk=0 err=0
+shenzhou: facts=288 info=29 ok=0 chk=0 err=0
+cyberagent: facts=250 info=37 ok=0 chk=0 err=0
+konami: facts=132 info=72 ok=0 chk=0 err=0
+koeitecmo: facts=270 info=70 ok=0 chk=0 err=0
+embracer: facts=301 info=85 ok=0 chk=0 err=0
+pearlabyss: facts=187 info=71 ok=0 chk=0 err=0
+wemade: facts=378 info=71 ok=0 chk=0 err=0
+neowiz: facts=167 info=53 ok=0 chk=0 err=0
+gungho: facts=170 info=73 ok=0 chk=0 err=0
+mixi: facts=264 info=56 ok=0 chk=0 err=0
+paradox: facts=380 info=84 ok=0 chk=0 err=0
+remedy: facts=342 info=78 ok=0 chk=0 err=0
+playtika: facts=316 info=81 ok=0 chk=0 err=0
+shiftup: facts=285 info=70 ok=0 chk=0 err=0
+kakaogames: facts=351 info=87 ok=0 chk=0 err=0
+dena: facts=125 info=48 ok=0 chk=0 err=0
+kingsoft: facts=0 info=70 ok=0 chk=0 err=0
+saved exports\游戏行业财报Model_全公司_23Q1-26Q3_逐季验收.xlsx
+
+CHECK_ALL {'sheets': 43, 'items_checked': 10804, 'errors': 0, 'per_quarter': {'2023Q1': 341, '2023Q2': 0, '2023Q3': 0, '2023Q4': 0, '2024Q1': 861, '2024Q2': 941, '2024Q3': 781, '2024Q4': 864, '2025Q1': 925, '2025Q2': 995, '2025Q3': 913, '2025Q4': 892, '2026Q1': 945, '2026Q2': 994, '2026Q3': 1352}}
