@@ -1,0 +1,8 @@
+UNIT gungho 2025Q3 files 2 blocks 36 chars 60162 batches 2
+FACTS gungho 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS gungho 2025Q3 (0, 55, 35)
+FACTS gungho 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS gungho 2025Q3 (1, 73, 6)
+VERIFY gungho 2025Q3 pass True errors 0 stats {'blocks': 36, 'batches': 2, 'source_chars': 60684, 'input_tokens': 59966, 'output_tokens': 320200, 'calls': 9, 'candidates': 32, 'facts': 11, 'facts_merged': 11, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

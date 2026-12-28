@@ -1,0 +1,8 @@
+UNIT kingsoft 2025Q2 files 2 blocks 33 chars 71120 batches 3
+FACTS kingsoft 2025Q2 1 重取无新增合格数字，保留原稿
+FACTS kingsoft 2025Q2 (1, 4, 0)
+FACTS kingsoft 2025Q2 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2025Q2 (0, 18, 0)
+VERIFY kingsoft 2025Q2 pass True errors 0 stats {'blocks': 33, 'batches': 3, 'source_chars': 71546, 'input_tokens': 67169, 'output_tokens': 133702, 'calls': 9, 'candidates': 14, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 5}
+
+=== STDERR ===

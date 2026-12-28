@@ -1,0 +1,20 @@
+UNIT segasammy 2023Q1 files 3 blocks 102 chars 255289 batches 8
+FACTS segasammy 2023Q1 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (1, 26, 6)
+FACTS segasammy 2023Q1 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (2, 18, 4)
+FACTS segasammy 2023Q1 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (0, 29, 8)
+FACTS segasammy 2023Q1 5 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (5, 0, 0)
+FACTS segasammy 2023Q1 3 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (3, 30, 8)
+FACTS segasammy 2023Q1 7 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (7, 0, 0)
+FACTS segasammy 2023Q1 6 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (6, 0, 0)
+FACTS segasammy 2023Q1 4 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 (4, 20, 0)
+VERIFY segasammy 2023Q1 pass True errors 0 stats {'blocks': 102, 'batches': 8, 'source_chars': 256831, 'input_tokens': 237064, 'output_tokens': 578668, 'calls': 33, 'candidates': 70, 'facts': 9, 'facts_merged': 9, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 10}
+
+=== STDERR ===

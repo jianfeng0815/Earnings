@@ -1,0 +1,10 @@
+UNIT capcom 2024Q3 files 3 blocks 30 chars 90713 batches 3
+FACTS capcom 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q3 (0, 33, 7)
+FACTS capcom 2024Q3 2 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q3 (2, 64, 4)
+FACTS capcom 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q3 (1, 56, 8)
+VERIFY capcom 2024Q3 pass True errors 0 stats {'blocks': 30, 'batches': 3, 'source_chars': 91190, 'input_tokens': 101905, 'output_tokens': 412219, 'calls': 13, 'candidates': 55, 'facts': 12, 'facts_merged': 12, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

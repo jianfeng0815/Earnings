@@ -1,0 +1,6 @@
+UNIT pearlabyss 2025Q4 files 3 blocks 23 chars 37729 batches 2
+FACTS pearlabyss 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS pearlabyss 2025Q4 (0, 6, 6)
+VERIFY pearlabyss 2025Q4 pass True errors 0 stats {'blocks': 23, 'batches': 2, 'source_chars': 38028, 'input_tokens': 38888, 'output_tokens': 193533, 'calls': 7, 'candidates': 35, 'facts': 6, 'facts_merged': 6, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 15, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

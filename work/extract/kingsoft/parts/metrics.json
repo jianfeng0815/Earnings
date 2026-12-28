@@ -1,1 +1,127 @@
-[]
+[
+ {
+  "id": "rev",
+  "label": "营业收入（单季）",
+  "unit": "百万元人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 收益 2,438,536 2,419,177"
+ },
+ {
+  "id": "rev_office",
+  "label": "办公软件及服务收入（单季）",
+  "unit": "百万元人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A1: 辦公軟件及服務 1,766,388 1,521,263"
+ },
+ {
+  "id": "rev_game",
+  "label": "网络游戏及其他收入（单季）",
+  "unit": "百万元人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A1: 網絡遊戲及其他 672,148 897,914"
+ },
+ {
+  "id": "op_profit",
+  "label": "营运溢利（单季）",
+  "unit": "百万元人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 營運溢利 387,662 276,827"
+ },
+ {
+  "id": "np_parent",
+  "label": "母公司拥有人应占溢利/（亏损）（单季）",
+  "unit": "百万元人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: (204,097) 213,057"
+ },
+ {
+  "id": "adj_np_parent",
+  "label": "经调整母公司拥有人应占净溢利（单季）",
+  "unit": "百万元人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 300,614 268,850"
+ },
+ {
+  "id": "eps_basic",
+  "label": "每股基本盈利（单季）",
+  "unit": "人民币元",
+  "section": "股本",
+  "calc": null,
+  "source": "A1: 每股基本盈利 0.15 0.31"
+ },
+ {
+  "id": "eps_diluted",
+  "label": "每股摊薄盈利（单季）",
+  "unit": "人民币元",
+  "section": "股本",
+  "calc": null,
+  "source": "A1: 每股攤薄盈利 0.15 0.29"
+ },
+ {
+  "id": "wps_mau",
+  "label": "全球WPS Office月活跃设备数（期末）",
+  "unit": "百万",
+  "section": "运营KPI",
+  "calc": null,
+  "source": "A2: 全球WPS Office月活躍設備數 678 669"
+ },
+ {
+  "id": "cash_resources",
+  "label": "集团现金资源（期末）",
+  "unit": "百万元人民币",
+  "section": "资产负债与现金",
+  "calc": null,
+  "source": "A3: 本集團現金資源為人民幣27,462.3百萬元"
+ },
+ {
+  "id": "rev_wps_personal",
+  "label": "WPS个人业务收益（单季）",
+  "unit": "百万元人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A3: WPS個人業務收益為人民幣1,050百萬元"
+ },
+ {
+  "id": "rev_wps_365",
+  "label": "WPS 365业务收益（单季）",
+  "unit": "百万元人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A3: WPS 365業務收益為人民幣270百萬元"
+ },
+ {
+  "id": "rev_wps_software",
+  "label": "WPS软件业务收益（单季）",
+  "unit": "百万元人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A4: WPS軟件業務收益 414"
+ },
+ {
+  "id": "rev_yoy",
+  "label": "营业收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "opm",
+  "label": "营运利润率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "op_profit",
+   "den": "rev"
+  }
+ }
+]

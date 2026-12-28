@@ -1,0 +1,8 @@
+UNIT kingsoft 2026Q2 files 1 blocks 33 chars 45073 batches 2
+FACTS kingsoft 2026Q2 1 重取无新增合格数字，保留原稿
+FACTS kingsoft 2026Q2 (1, 0, 0)
+FACTS kingsoft 2026Q2 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2026Q2 (0, 22, 0)
+VERIFY kingsoft 2026Q2 pass True errors 0 stats {'blocks': 33, 'batches': 2, 'source_chars': 45559, 'input_tokens': 61064, 'output_tokens': 79259, 'calls': 7, 'candidates': 3, 'facts': 0, 'facts_merged': 0, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+
+=== STDERR ===

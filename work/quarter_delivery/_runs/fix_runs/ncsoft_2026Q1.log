@@ -1,0 +1,6 @@
+UNIT ncsoft 2026Q1 files 2 blocks 13 chars 30918 batches 1
+FACTS ncsoft 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS ncsoft 2026Q1 (0, 8, 8)
+VERIFY ncsoft 2026Q1 pass True errors 0 stats {'blocks': 13, 'batches': 1, 'source_chars': 31075, 'input_tokens': 28156, 'output_tokens': 122522, 'calls': 5, 'candidates': 28, 'facts': 8, 'facts_merged': 8, 'items': 1, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

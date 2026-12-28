@@ -1,0 +1,6 @@
+UNIT kingsoft 2023Q1 files 1 blocks 14 chars 17057 batches 1
+FACTS kingsoft 2023Q1 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2023Q1 (0, 19, 0)
+VERIFY kingsoft 2023Q1 pass True errors 0 stats {'blocks': 14, 'batches': 1, 'source_chars': 17258, 'input_tokens': 25255, 'output_tokens': 74443, 'calls': 5, 'candidates': 7, 'facts': 0, 'facts_merged': 0, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

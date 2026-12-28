@@ -1,0 +1,12 @@
+UNIT dena 2023Q1 files 2 blocks 36 chars 149762 batches 5
+FACTS dena 2023Q1 1 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 (1, 0, 0)
+FACTS dena 2023Q1 2 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 (2, 8, 8)
+FACTS dena 2023Q1 0 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 (0, 7, 7)
+FACTS dena 2023Q1 3 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 (3, 4, 4)
+VERIFY dena 2023Q1 pass True errors 0 stats {'blocks': 36, 'batches': 5, 'source_chars': 150263, 'input_tokens': 140775, 'output_tokens': 168505, 'calls': 20, 'candidates': 8, 'facts': 8, 'facts_merged': 8, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+
+=== STDERR ===

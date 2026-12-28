@@ -1,0 +1,8 @@
+UNIT cdprojekt 2025Q4 files 3 blocks 30 chars 69515 batches 3
+FACTS cdprojekt 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q4 (1, 2, 1)
+FACTS cdprojekt 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q4 (0, 46, 12)
+VERIFY cdprojekt 2025Q4 pass True errors 0 stats {'blocks': 30, 'batches': 3, 'source_chars': 70061, 'input_tokens': 66410, 'output_tokens': 281422, 'calls': 11, 'candidates': 42, 'facts': 12, 'facts_merged': 12, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

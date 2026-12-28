@@ -1,0 +1,6 @@
+UNIT kingsoft 2025Q3 files 2 blocks 18 chars 43868 batches 2
+FACTS kingsoft 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2025Q3 (0, 19, 0)
+VERIFY kingsoft 2025Q3 pass True errors 0 stats {'blocks': 18, 'batches': 2, 'source_chars': 44069, 'input_tokens': 35710, 'output_tokens': 121844, 'calls': 6, 'candidates': 10, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

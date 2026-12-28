@@ -1,0 +1,14 @@
+UNIT segasammy 2025Q4 files 3 blocks 71 chars 173084 batches 6
+FACTS segasammy 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 (0, 47, 5)
+FACTS segasammy 2025Q4 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 (2, 22, 4)
+FACTS segasammy 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 (1, 32, 0)
+FACTS segasammy 2025Q4 4 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 (4, 0, 0)
+FACTS segasammy 2025Q4 3 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 (3, 20, 0)
+VERIFY segasammy 2025Q4 pass True errors 0 stats {'blocks': 71, 'batches': 6, 'source_chars': 174176, 'input_tokens': 163972, 'output_tokens': 526056, 'calls': 23, 'candidates': 93, 'facts': 5, 'facts_merged': 5, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 8}
+
+=== STDERR ===

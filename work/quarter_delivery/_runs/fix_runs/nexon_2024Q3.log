@@ -1,0 +1,6 @@
+UNIT nexon 2024Q3 files 2 blocks 12 chars 52468 batches 2
+FACTS nexon 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS nexon 2024Q3 (0, 2, 2)
+VERIFY nexon 2024Q3 pass True errors 0 stats {'blocks': 12, 'batches': 2, 'source_chars': 52566, 'input_tokens': 40212, 'output_tokens': 192254, 'calls': 7, 'candidates': 38, 'facts': 2, 'facts_merged': 2, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 20, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

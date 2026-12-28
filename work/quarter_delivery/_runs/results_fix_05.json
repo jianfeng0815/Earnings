@@ -1,0 +1,30 @@
+[
+ {
+  "slug": "cdprojekt",
+  "quarter": "2025Q4",
+  "returncode": 0,
+  "elapsed_s": 173.2,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\cdprojekt_2025Q4.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 30,
+   "batches": 3,
+   "source_chars": 70061,
+   "input_tokens": 66410,
+   "output_tokens": 281422,
+   "calls": 11,
+   "candidates": 42,
+   "facts": 12,
+   "facts_merged": 12,
+   "items": 8,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 13,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 3
+  },
+  "facts": 12,
+  "conflicts": 0,
+  "tail": "新增合格数字，保留原稿\nFACTS cdprojekt 2025Q4 (1, 2, 1)\nFACTS cdprojekt 2025Q4 0 重取无新增合格数字，保留原稿\nFACTS cdprojekt 2025Q4 (0, 46, 12)\nVERIFY cdprojekt 2025Q4 pass True errors 0 stats {'blocks': 30, 'batches': 3, 'source_chars': 70061, 'input_tokens': 66410, 'output_tokens': 281422, 'calls': 11, 'candidates': 42, 'facts': 12, 'facts_merged': 12, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}\n"
+ }
+]

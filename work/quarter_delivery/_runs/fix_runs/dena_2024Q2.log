@@ -1,0 +1,8 @@
+UNIT dena 2024Q2 files 3 blocks 19 chars 62010 batches 2
+FACTS dena 2024Q2 0 重取无新增合格数字，保留原稿
+FACTS dena 2024Q2 (0, 14, 14)
+FACTS dena 2024Q2 1 重取无新增合格数字，保留原稿
+FACTS dena 2024Q2 (1, 16, 0)
+VERIFY dena 2024Q2 pass True errors 0 stats {'blocks': 19, 'batches': 2, 'source_chars': 62270, 'input_tokens': 60227, 'output_tokens': 122470, 'calls': 9, 'candidates': 1, 'facts': 14, 'facts_merged': 14, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+
+=== STDERR ===

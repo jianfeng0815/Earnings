@@ -1,0 +1,12 @@
+UNIT konami 2025Q3 files 2 blocks 36 chars 105203 batches 4
+FACTS konami 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 (1, 50, 2)
+FACTS konami 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 (0, 28, 5)
+FACTS konami 2025Q3 2 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 (2, 32, 0)
+FACTS konami 2025Q3 3 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 (3, 27, 3)
+VERIFY konami 2025Q3 pass True errors 0 stats {'blocks': 36, 'batches': 4, 'source_chars': 105710, 'input_tokens': 108297, 'output_tokens': 387120, 'calls': 17, 'candidates': 78, 'facts': 5, 'facts_merged': 5, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 31, 'audit_missing_rejected_by_content_rules': 12, 'read_batches_without_candidates': 6}
+
+=== STDERR ===

@@ -1,0 +1,6 @@
+UNIT capcom 2024Q1 files 2 blocks 24 chars 32911 batches 1
+FACTS capcom 2024Q1 0 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q1 (0, 64, 0)
+VERIFY capcom 2024Q1 pass True errors 0 stats {'blocks': 24, 'batches': 1, 'source_chars': 33292, 'input_tokens': 34737, 'output_tokens': 143385, 'calls': 5, 'candidates': 21, 'facts': 0, 'facts_merged': 0, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 3, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 1}
+
+=== STDERR ===

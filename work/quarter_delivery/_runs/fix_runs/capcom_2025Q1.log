@@ -1,0 +1,14 @@
+UNIT capcom 2025Q1 files 3 blocks 55 chars 168910 batches 6
+FACTS capcom 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 (1, 28, 14)
+FACTS capcom 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 (2, 36, 4)
+FACTS capcom 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 (0, 34, 8)
+FACTS capcom 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 (4, 0, 0)
+FACTS capcom 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 (3, 50, 0)
+VERIFY capcom 2025Q1 pass True errors 0 stats {'blocks': 55, 'batches': 6, 'source_chars': 169764, 'input_tokens': 173127, 'output_tokens': 470931, 'calls': 24, 'candidates': 66, 'facts': 17, 'facts_merged': 17, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 8}
+
+=== STDERR ===

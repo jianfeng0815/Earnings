@@ -1,0 +1,8 @@
+UNIT capcom 2026Q3 files 3 blocks 31 chars 64969 batches 2
+FACTS capcom 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q3 (0, 61, 8)
+FACTS capcom 2026Q3 1 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q3 (1, 52, 28)
+VERIFY capcom 2026Q3 pass True errors 0 stats {'blocks': 31, 'batches': 2, 'source_chars': 65478, 'input_tokens': 117936, 'output_tokens': 282905, 'calls': 9, 'candidates': 54, 'facts': 28, 'facts_merged': 28, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "konami",
+  "quarter": "2025Q3",
+  "returncode": 0,
+  "elapsed_s": 291.2,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\konami_2025Q3.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 36,
+   "batches": 4,
+   "source_chars": 105710,
+   "input_tokens": 108297,
+   "output_tokens": 387120,
+   "calls": 17,
+   "candidates": 78,
+   "facts": 5,
+   "facts_merged": 5,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 31,
+   "audit_missing_rejected_by_content_rules": 12,
+   "read_batches_without_candidates": 6
+  },
+  "facts": 5,
+  "conflicts": 0,
+  "tail": "025Q3 2 重取无新增合格数字，保留原稿\nFACTS konami 2025Q3 (2, 32, 0)\nFACTS konami 2025Q3 3 重取无新增合格数字，保留原稿\nFACTS konami 2025Q3 (3, 27, 3)\nVERIFY konami 2025Q3 pass True errors 0 stats {'blocks': 36, 'batches': 4, 'source_chars': 105710, 'input_tokens': 108297, 'output_tokens': 387120, 'calls': 17, 'candidates': 78, 'facts': 5, 'facts_merged': 5, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 31, 'audit_missing_rejected_by_content_rules': 12, 'read_batches_without_candidates': 6}\n"
+ },
+ {
+  "slug": "konami",
+  "quarter": "2025Q4",
+  "returncode": 0,
+  "elapsed_s": 326.4,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\konami_2025Q4.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 39,
+   "batches": 4,
+   "source_chars": 113351,
+   "input_tokens": 117583,
+   "output_tokens": 395601,
+   "calls": 17,
+   "candidates": 68,
+   "facts": 4,
+   "facts_merged": 4,
+   "items": 8,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 33,
+   "audit_missing_rejected_by_content_rules": 6,
+   "read_batches_without_candidates": 4
+  },
+  "facts": 4,
+  "conflicts": 0,
+  "tail": "2025Q4 1 重取无新增合格数字，保留原稿\nFACTS konami 2025Q4 (1, 58, 2)\nFACTS konami 2025Q4 3 重取无新增合格数字，保留原稿\nFACTS konami 2025Q4 (3, 27, 3)\nVERIFY konami 2025Q4 pass True errors 0 stats {'blocks': 39, 'batches': 4, 'source_chars': 113351, 'input_tokens': 117583, 'output_tokens': 395601, 'calls': 17, 'candidates': 68, 'facts': 4, 'facts_merged': 4, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 33, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 4}\n"
+ }
+]

@@ -1,0 +1,8 @@
+UNIT gungho 2026Q1 files 2 blocks 34 chars 58267 batches 2
+FACTS gungho 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS gungho 2026Q1 (0, 51, 51)
+FACTS gungho 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS gungho 2026Q1 (1, 6, 6)
+VERIFY gungho 2026Q1 pass True errors 0 stats {'blocks': 34, 'batches': 2, 'source_chars': 58759, 'input_tokens': 57105, 'output_tokens': 236088, 'calls': 9, 'candidates': 26, 'facts': 11, 'facts_merged': 11, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 9, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}
+
+=== STDERR ===

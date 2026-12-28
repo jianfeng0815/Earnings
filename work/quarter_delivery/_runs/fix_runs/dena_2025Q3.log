@@ -1,0 +1,8 @@
+UNIT dena 2025Q3 files 2 blocks 21 chars 64968 batches 2
+FACTS dena 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS dena 2025Q3 (0, 43, 4)
+FACTS dena 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS dena 2025Q3 (1, 38, 4)
+VERIFY dena 2025Q3 pass True errors 0 stats {'blocks': 21, 'batches': 2, 'source_chars': 65270, 'input_tokens': 64050, 'output_tokens': 179672, 'calls': 9, 'candidates': 5, 'facts': 6, 'facts_merged': 6, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+
+=== STDERR ===
