@@ -1,15 +1,21 @@
 {
  "slug": "cdprojekt",
  "quarter": "2025Q2",
- "pass": true,
- "errors": [],
+ "pass": false,
+ "errors": [
+  "raw 不在引文里: total_assets 3194199",
+  "raw 不在引文里: equity 2877876",
+  "raw 不在引文里: share_capital 99911",
+  "raw 不在引文里: noncurrent_liab 26207",
+  "raw 不在引文里: current_liab 290116"
+ ],
  "stats": {
   "blocks": 57,
   "batches": 5,
   "source_chars": 158683,
-  "input_tokens": 166237,
-  "output_tokens": 363577,
-  "calls": 16,
+  "input_tokens": 225144,
+  "output_tokens": 497171,
+  "calls": 21,
   "candidates": 63,
   "facts": 8,
   "facts_merged": 8,

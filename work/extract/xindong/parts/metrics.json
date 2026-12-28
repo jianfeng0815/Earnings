@@ -1,0 +1,191 @@
+[
+ {
+  "id": "rev",
+  "label": "营业收入（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 收入                                    3,312,235       3,081,986              7.5"
+ },
+ {
+  "id": "gross_profit",
+  "label": "毛利（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 毛利                                    2,329,285       2,252,758              3.4"
+ },
+ {
+  "id": "op_profit",
+  "label": "经营溢利（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A13: 經營溢利                                                 846,119       861,361"
+ },
+ {
+  "id": "net_profit",
+  "label": "期内溢利/（亏损）（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 期內溢利                                724,312        810,596            -10.6"
+ },
+ {
+  "id": "np_parent",
+  "label": "本公司权益持有人应占溢利/（亏损）（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 本公司權益持有人應佔溢利             714,297        754,856              -5.4"
+ },
+ {
+  "id": "adj_net_profit",
+  "label": "期内经调整溢利/（亏损）（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 期內經調整溢利*                       783,510        852,855              -8.1"
+ },
+ {
+  "id": "adj_np_parent",
+  "label": "本公司权益持有人应占经调整溢利（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A1: 溢利*                                 771,984        795,650              -3.0"
+ },
+ {
+  "id": "ebitda_adj",
+  "label": "经调整EBITDA（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "损益",
+  "calc": null,
+  "source": "A10: 經調整EBITDA                                         921,933        916,981"
+ },
+ {
+  "id": "rev_game",
+  "label": "游戏分部收入（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A5: 遊戲                                2,317,903        70.0   2,071,260        67.2"
+ },
+ {
+  "id": "rev_taptap",
+  "label": "TapTap平台分部收入（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A5: TapTap平台                         994,332        30.0   1,010,726        32.8"
+ },
+ {
+  "id": "rev_online_game",
+  "label": "网络游戏收入（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A5: 網絡遊戲                       2,199,821        66.4   1,982,085        64.4"
+ },
+ {
+  "id": "rev_paid_game",
+  "label": "付费游戏收入（半年累计/全年累计）",
+  "unit": "百万人民币",
+  "section": "分部",
+  "calc": null,
+  "source": "A5: 付費遊戲                         82,529          2.5      63,028          2.0"
+ },
+ {
+  "id": "mau_game",
+  "label": "网络游戏平均月活跃用户（期内月均）",
+  "unit": "百万人",
+  "section": "运营KPI",
+  "calc": null,
+  "source": "A2: 平均月活躍用戶(1)                         12,548        11,409           10.0"
+ },
+ {
+  "id": "mpu_game",
+  "label": "网络游戏平均月付费用户（期内月均）",
+  "unit": "百万人",
+  "section": "运营KPI",
+  "calc": null,
+  "source": "A2: 平均月付費用戶 (2)                           1,440          1,322             8.9"
+ },
+ {
+  "id": "mau_taptap_cn",
+  "label": "TapTap中国版App平均月活跃用户（期内月均）",
+  "unit": "百万人",
+  "section": "运营KPI",
+  "calc": null,
+  "source": "A2: TapTap中國版App平均月活躍用戶         45,397        43,625             4.1"
+ },
+ {
+  "id": "mau_taptap_intl",
+  "label": "TapTap国际版App平均月活跃用户（期内月均）",
+  "unit": "百万人",
+  "section": "运营KPI",
+  "calc": null,
+  "source": "A2: TapTap國際版App平均月活躍用戶          3,115          5,020           -37.9"
+ },
+ {
+  "id": "game_portfolio",
+  "label": "现有网络游戏组合数（期末）",
+  "unit": "款",
+  "section": "产品",
+  "calc": null,
+  "source": "A3: 於2026年6月30日，我們的現有遊戲組合包括23款網絡遊戲及52款付費遊戲。"
+ },
+ {
+  "id": "cash_equivalents",
+  "label": "现金及现金等价物（期末）",
+  "unit": "百万人民币",
+  "section": "资产负债与现金",
+  "calc": null,
+  "source": "A12: 現金及現金等價物                                      3,778,775       3,689,375"
+ },
+ {
+  "id": "total_assets",
+  "label": "资产总额（期末）",
+  "unit": "百万人民币",
+  "section": "资产负债与现金",
+  "calc": null,
+  "source": "A15: 資產總額                                                 5,524,088      5,219,637"
+ },
+ {
+  "id": "eps_basic",
+  "label": "每股基本盈利/（亏损）（半年累计/全年累计）",
+  "unit": "人民币元",
+  "section": "股本",
+  "calc": null,
+  "source": "A14: 每股基本盈利（人民幣元）              10            1.49           1.57"
+ },
+ {
+  "id": "eps_diluted",
+  "label": "每股摊薄盈利/（亏损）（半年累计/全年累计）",
+  "unit": "人民币元",
+  "section": "股本",
+  "calc": null,
+  "source": "A14: 每股攤薄盈利（人民幣元）              10            1.44           1.54"
+ },
+ {
+  "id": "rev_yoy",
+  "label": "营业收入同比",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "yoy",
+   "of": "rev"
+  }
+ },
+ {
+  "id": "gpm",
+  "label": "毛利率",
+  "unit": "%",
+  "section": "损益",
+  "calc": {
+   "type": "ratio",
+   "num": "gross_profit",
+   "den": "rev"
+  }
+ }
+]

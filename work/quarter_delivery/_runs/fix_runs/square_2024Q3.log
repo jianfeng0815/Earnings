@@ -1,0 +1,10 @@
+UNIT square 2024Q3 files 3 blocks 22 chars 72584 batches 3
+FACTS square 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS square 2024Q3 (0, 42, 6)
+FACTS square 2024Q3 2 重取无新增合格数字，保留原稿
+FACTS square 2024Q3 (2, 47, 1)
+FACTS square 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS square 2024Q3 (1, 18, 1)
+VERIFY square 2024Q3 pass True errors 0 stats {'blocks': 22, 'batches': 3, 'source_chars': 72944, 'input_tokens': 78471, 'output_tokens': 328346, 'calls': 13, 'candidates': 23, 'facts': 7, 'facts_merged': 7, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 11, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 3}
+
+=== STDERR ===

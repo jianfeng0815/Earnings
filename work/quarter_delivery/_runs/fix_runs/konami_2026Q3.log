@@ -1,0 +1,16 @@
+UNIT konami 2026Q3 files 4 blocks 75 chars 173280 batches 6
+FACTS konami 2026Q3 2 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (2, 60, 5)
+FACTS konami 2026Q3 1 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (1, 59, 4)
+FACTS konami 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (0, 34, 5)
+FACTS konami 2026Q3 3 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (3, 40, 0)
+FACTS konami 2026Q3 5 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (5, 27, 3)
+FACTS konami 2026Q3 4 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 (4, 55, 3)
+VERIFY konami 2026Q3 pass True errors 0 stats {'blocks': 75, 'batches': 6, 'source_chars': 174369, 'input_tokens': 236578, 'output_tokens': 608976, 'calls': 25, 'candidates': 124, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 83, 'audit_missing_rejected_by_content_rules': 14, 'read_batches_without_candidates': 8}
+
+=== STDERR ===

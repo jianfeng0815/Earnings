@@ -84,6 +84,34 @@
   "tail": "025Q1 4 重取无新增合格数字，保留原稿\nFACTS capcom 2025Q1 (4, 0, 0)\nFACTS capcom 2025Q1 3 重取无新增合格数字，保留原稿\nFACTS capcom 2025Q1 (3, 50, 0)\nVERIFY capcom 2025Q1 pass True errors 0 stats {'blocks': 55, 'batches': 6, 'source_chars': 169764, 'input_tokens': 173127, 'output_tokens': 470931, 'calls': 24, 'candidates': 66, 'facts': 17, 'facts_merged': 17, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 8}\n"
  },
  {
+  "slug": "capcom",
+  "quarter": "2025Q3",
+  "returncode": 0,
+  "elapsed_s": 248.5,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\capcom_2025Q3.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 31,
+   "batches": 3,
+   "source_chars": 93774,
+   "input_tokens": 98764,
+   "output_tokens": 352089,
+   "calls": 13,
+   "candidates": 46,
+   "facts": 12,
+   "facts_merged": 12,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 19,
+   "audit_missing_rejected_by_content_rules": 8,
+   "read_batches_without_candidates": 3
+  },
+  "facts": 12,
+  "conflicts": 0,
+  "tail": "025Q3 2 重取无新增合格数字，保留原稿\nFACTS capcom 2025Q3 (2, 40, 12)\nFACTS capcom 2025Q3 1 重取无新增合格数字，保留原稿\nFACTS capcom 2025Q3 (1, 55, 3)\nVERIFY capcom 2025Q3 pass True errors 0 stats {'blocks': 31, 'batches': 3, 'source_chars': 93774, 'input_tokens': 98764, 'output_tokens': 352089, 'calls': 13, 'candidates': 46, 'facts': 12, 'facts_merged': 12, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 19, 'audit_missing_rejected_by_content_rules': 8, 'read_batches_without_candidates': 3}\n"
+ },
+ {
   "slug": "nexon",
   "quarter": "2024Q2",
   "returncode": 0,

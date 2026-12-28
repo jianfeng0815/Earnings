@@ -1,6 +1,34 @@
 [
  {
   "slug": "cdprojekt",
+  "quarter": "2024Q2",
+  "returncode": 0,
+  "elapsed_s": 450.4,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\cdprojekt_2024Q2.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 125,
+   "batches": 7,
+   "source_chars": 203699,
+   "input_tokens": 317121,
+   "output_tokens": 494360,
+   "calls": 27,
+   "candidates": 24,
+   "facts": 8,
+   "facts_merged": 8,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 7,
+   "audit_missing_rejected_by_content_rules": 4,
+   "read_batches_without_candidates": 15
+  },
+  "facts": 8,
+  "conflicts": 0,
+  "tail": "新增合格数字，保留原稿\nFACTS cdprojekt 2024Q2 (4, 2, 0)\nFACTS cdprojekt 2024Q2 5 重取无新增合格数字，保留原稿\nFACTS cdprojekt 2024Q2 (5, 34, 6)\nVERIFY cdprojekt 2024Q2 pass True errors 0 stats {'blocks': 125, 'batches': 7, 'source_chars': 203699, 'input_tokens': 317121, 'output_tokens': 494360, 'calls': 27, 'candidates': 24, 'facts': 8, 'facts_merged': 8, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}\n"
+ },
+ {
+  "slug": "cdprojekt",
   "quarter": "2024Q4",
   "returncode": 0,
   "elapsed_s": 122.7,
@@ -26,6 +54,34 @@
   "facts": 12,
   "conflicts": 0,
   "tail": "024Q4 files 3 blocks 29 chars 55593 batches 2\nFACTS cdprojekt 2024Q4 0 重取无新增合格数字，保留原稿\nFACTS cdprojekt 2024Q4 (0, 38, 12)\nVERIFY cdprojekt 2024Q4 pass True errors 0 stats {'blocks': 29, 'batches': 2, 'source_chars': 56092, 'input_tokens': 49611, 'output_tokens': 181700, 'calls': 7, 'candidates': 25, 'facts': 12, 'facts_merged': 12, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 2}\n"
+ },
+ {
+  "slug": "cdprojekt",
+  "quarter": "2025Q2",
+  "returncode": 0,
+  "elapsed_s": 290.8,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\cdprojekt_2025Q2.log",
+  "pass": false,
+  "errors": 5,
+  "stats": {
+   "blocks": 57,
+   "batches": 5,
+   "source_chars": 158683,
+   "input_tokens": 225144,
+   "output_tokens": 497171,
+   "calls": 21,
+   "candidates": 63,
+   "facts": 8,
+   "facts_merged": 8,
+   "items": 6,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 20,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 5
+  },
+  "facts": 8,
+  "conflicts": 0,
+  "tail": " 'batches': 5, 'source_chars': 158683, 'input_tokens': 225144, 'output_tokens': 497171, 'calls': 21, 'candidates': 63, 'facts': 8, 'facts_merged': 8, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 20, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 5}\n  ERR raw 不在引文里: total_assets 3194199\n  ERR raw 不在引文里: equity 2877876\n  ERR raw 不在引文里: share_capital 99911\n  ERR raw 不在引文里: noncurrent_liab 26207\n  ERR raw 不在引文里: current_liab 290116\n"
  },
  {
   "slug": "ncsoft",
@@ -82,5 +138,33 @@
   "facts": 5,
   "conflicts": 0,
   "tail": "无新增合格数字，保留原稿\nFACTS segasammy 2025Q4 (4, 0, 0)\nFACTS segasammy 2025Q4 3 重取无新增合格数字，保留原稿\nFACTS segasammy 2025Q4 (3, 20, 0)\nVERIFY segasammy 2025Q4 pass True errors 0 stats {'blocks': 71, 'batches': 6, 'source_chars': 174176, 'input_tokens': 163972, 'output_tokens': 526056, 'calls': 23, 'candidates': 93, 'facts': 5, 'facts_merged': 5, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 8}\n"
+ },
+ {
+  "slug": "segasammy",
+  "quarter": "2026Q1",
+  "returncode": 0,
+  "elapsed_s": 492.0,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\segasammy_2026Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 88,
+   "batches": 8,
+   "source_chars": 262214,
+   "input_tokens": 240385,
+   "output_tokens": 679484,
+   "calls": 33,
+   "candidates": 100,
+   "facts": 9,
+   "facts_merged": 9,
+   "items": 8,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 29,
+   "audit_missing_rejected_by_content_rules": 5,
+   "read_batches_without_candidates": 14
+  },
+  "facts": 9,
+  "conflicts": 0,
+  "tail": "合格数字，保留原稿\nFACTS segasammy 2026Q1 (7, 65, 0)\nFACTS segasammy 2026Q1 6 重取无新增合格数字，保留原稿\nFACTS segasammy 2026Q1 (6, 65, 0)\nVERIFY segasammy 2026Q1 pass True errors 0 stats {'blocks': 88, 'batches': 8, 'source_chars': 262214, 'input_tokens': 240385, 'output_tokens': 679484, 'calls': 33, 'candidates': 100, 'facts': 9, 'facts_merged': 9, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 29, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 14}\n"
  }
 ]

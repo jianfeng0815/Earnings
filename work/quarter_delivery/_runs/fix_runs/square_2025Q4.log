@@ -1,0 +1,12 @@
+UNIT square 2025Q4 files 3 blocks 31 chars 126253 batches 4
+FACTS square 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 (0, 42, 6)
+FACTS square 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 (1, 16, 0)
+FACTS square 2025Q4 2 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 (2, 11, 0)
+FACTS square 2025Q4 3 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 (3, 56, 0)
+VERIFY square 2025Q4 pass True errors 0 stats {'blocks': 31, 'batches': 4, 'source_chars': 126793, 'input_tokens': 119975, 'output_tokens': 330403, 'calls': 17, 'candidates': 31, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 4}
+
+=== STDERR ===

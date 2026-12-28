@@ -1,0 +1,12 @@
+UNIT koeitecmo 2024Q3 files 3 blocks 59 chars 121115 batches 4
+FACTS koeitecmo 2024Q3 2 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 (2, 0, 0)
+FACTS koeitecmo 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 (0, 64, 8)
+FACTS koeitecmo 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 (1, 8, 0)
+FACTS koeitecmo 2024Q3 3 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 (3, 2, 0)
+VERIFY koeitecmo 2024Q3 pass True errors 0 stats {'blocks': 59, 'batches': 4, 'source_chars': 122411, 'input_tokens': 108866, 'output_tokens': 248281, 'calls': 17, 'candidates': 15, 'facts': 8, 'facts_merged': 8, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 6}
+
+=== STDERR ===

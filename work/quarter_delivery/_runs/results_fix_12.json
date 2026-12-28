@@ -82,5 +82,33 @@
   "facts": 0,
   "conflicts": 0,
   "tail": "UNIT ncsoft 2023Q1 files 1 blocks 7 chars 212 batches 1\nFACTS ncsoft 2023Q1 0 重取无新增合格数字，保留原稿\nFACTS ncsoft 2023Q1 (0, 0, 0)\nVERIFY ncsoft 2023Q1 pass True errors 0 stats {'blocks': 7, 'batches': 1, 'source_chars': 341, 'input_tokens': 6830, 'output_tokens': 10478, 'calls': 5, 'candidates': 0, 'facts': 0, 'facts_merged': 0, 'items': 0, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}\n"
+ },
+ {
+  "slug": "square",
+  "quarter": "2023Q1",
+  "returncode": 0,
+  "elapsed_s": 441.3,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\square_2023Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 46,
+   "batches": 6,
+   "source_chars": 168081,
+   "input_tokens": 158872,
+   "output_tokens": 459316,
+   "calls": 25,
+   "candidates": 25,
+   "facts": 0,
+   "facts_merged": 0,
+   "items": 6,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 6,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 8
+  },
+  "facts": 0,
+  "conflicts": 0,
+  "tail": " 2023Q1 4 重取无新增合格数字，保留原稿\nFACTS square 2023Q1 (4, 12, 0)\nFACTS square 2023Q1 5 重取无新增合格数字，保留原稿\nFACTS square 2023Q1 (5, 57, 0)\nVERIFY square 2023Q1 pass True errors 0 stats {'blocks': 46, 'batches': 6, 'source_chars': 168081, 'input_tokens': 158872, 'output_tokens': 459316, 'calls': 25, 'candidates': 25, 'facts': 0, 'facts_merged': 0, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 8}\n"
  }
 ]

@@ -54,5 +54,33 @@
   "facts": 6,
   "conflicts": 0,
   "tail": " 2025Q3 3 重取无新增合格数字，保留原稿\nFACTS square 2025Q3 (3, 14, 0)\nFACTS square 2025Q3 5 重取无新增合格数字，保留原稿\nFACTS square 2025Q3 (5, 57, 0)\nVERIFY square 2025Q3 pass True errors 0 stats {'blocks': 38, 'batches': 6, 'source_chars': 173260, 'input_tokens': 154337, 'output_tokens': 428490, 'calls': 25, 'candidates': 20, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 8, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 8}\n"
+ },
+ {
+  "slug": "square",
+  "quarter": "2025Q4",
+  "returncode": 0,
+  "elapsed_s": 337.3,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\square_2025Q4.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 31,
+   "batches": 4,
+   "source_chars": 126793,
+   "input_tokens": 119975,
+   "output_tokens": 330403,
+   "calls": 17,
+   "candidates": 31,
+   "facts": 6,
+   "facts_merged": 6,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 10,
+   "audit_missing_rejected_by_content_rules": 4,
+   "read_batches_without_candidates": 4
+  },
+  "facts": 6,
+  "conflicts": 0,
+  "tail": "2025Q4 2 重取无新增合格数字，保留原稿\nFACTS square 2025Q4 (2, 11, 0)\nFACTS square 2025Q4 3 重取无新增合格数字，保留原稿\nFACTS square 2025Q4 (3, 56, 0)\nVERIFY square 2025Q4 pass True errors 0 stats {'blocks': 31, 'batches': 4, 'source_chars': 126793, 'input_tokens': 119975, 'output_tokens': 330403, 'calls': 17, 'candidates': 31, 'facts': 6, 'facts_merged': 6, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 4}\n"
  }
 ]

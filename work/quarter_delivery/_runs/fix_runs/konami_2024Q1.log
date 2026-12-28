@@ -1,0 +1,26 @@
+UNIT konami 2024Q1 files 3 blocks 120 chars 355033 batches 11
+FACTS konami 2024Q1 2 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (2, 46, 4)
+FACTS konami 2024Q1 0 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (0, 36, 8)
+FACTS konami 2024Q1 3 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (3, 0, 0)
+FACTS konami 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (1, 47, 5)
+FACTS konami 2024Q1 6 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (6, 0, 0)
+FACTS konami 2024Q1 5 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (5, 2, 0)
+FACTS konami 2024Q1 8 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (8, 0, 2)
+FACTS konami 2024Q1 4 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (4, 30, 0)
+FACTS konami 2024Q1 7 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (7, 16, 0)
+FACTS konami 2024Q1 9 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (9, 28, 0)
+FACTS konami 2024Q1 10 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 (10, 42, 6)
+VERIFY konami 2024Q1 pass True errors 0 stats {'blocks': 120, 'batches': 11, 'source_chars': 356806, 'input_tokens': 341521, 'output_tokens': 675026, 'calls': 45, 'candidates': 91, 'facts': 8, 'facts_merged': 8, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 9, 'read_batches_without_candidates': 23}
+
+=== STDERR ===

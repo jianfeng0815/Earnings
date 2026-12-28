@@ -1,0 +1,26 @@
+UNIT cdprojekt 2026Q2 files 4 blocks 255 chars 368591 batches 12
+FACTS cdprojekt 2026Q2 2 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (2, 56, 1)
+FACTS cdprojekt 2026Q2 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (0, 43, 5)
+FACTS cdprojekt 2026Q2 1 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (1, 40, 0)
+FACTS cdprojekt 2026Q2 3 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (3, 18, 0)
+FACTS cdprojekt 2026Q2 4 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (4, 22, 5)
+FACTS cdprojekt 2026Q2 7 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (7, 1, 1)
+FACTS cdprojekt 2026Q2 5 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (5, 38, 7)
+FACTS cdprojekt 2026Q2 6 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (6, 42, 0)
+FACTS cdprojekt 2026Q2 8 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (8, 18, 0)
+FACTS cdprojekt 2026Q2 10 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (10, 29, 3)
+FACTS cdprojekt 2026Q2 9 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 (9, 9, 0)
+VERIFY cdprojekt 2026Q2 pass True errors 0 stats {'blocks': 255, 'batches': 12, 'source_chars': 372525, 'input_tokens': 574656, 'output_tokens': 828429, 'calls': 48, 'candidates': 46, 'facts': 8, 'facts_merged': 8, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 18, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 22}
+
+=== STDERR ===

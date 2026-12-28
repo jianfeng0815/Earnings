@@ -2,3 +2,7 @@ FIX fix_04 units 6 workers 3 inner 3
 DONE ncsoft 2026Q1 pass True errors 0 facts 8 conf 0 rc 0 s 98.8
 DONE segasammy 2025Q4 pass True errors 0 facts 5 conf 0 rc 0 s 271.4
 DONE cdprojekt 2024Q4 pass True errors 0 facts 12 conf 0 rc 0 s 122.7
+DONE segasammy 2026Q1 pass True errors 0 facts 9 conf 0 rc 0 s 492.0
+DONE cdprojekt 2024Q2 pass True errors 0 facts 8 conf 0 rc 0 s 450.4
+DONE cdprojekt 2025Q2 pass False errors 5 facts 8 conf 0 rc 0 s 290.8
+FIX_SUMMARY fix_04 {'pass': 5, 'fail': 1}

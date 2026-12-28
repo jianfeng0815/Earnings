@@ -82,5 +82,61 @@
   "facts": 26,
   "conflicts": 0,
   "tail": "新增合格数字，保留原稿\nFACTS segasammy 2024Q3 (4, 0, 0)\nFACTS segasammy 2024Q3 3 重取无新增合格数字，保留原稿\nFACTS segasammy 2024Q3 (3, 6, 3)\nVERIFY segasammy 2024Q3 pass True errors 0 stats {'blocks': 67, 'batches': 5, 'source_chars': 156567, 'input_tokens': 150026, 'output_tokens': 494717, 'calls': 21, 'candidates': 61, 'facts': 26, 'facts_merged': 26, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 7}\n"
+ },
+ {
+  "slug": "segasammy",
+  "quarter": "2024Q4",
+  "returncode": 0,
+  "elapsed_s": 370.9,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\segasammy_2024Q4.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 46,
+   "batches": 5,
+   "source_chars": 139283,
+   "input_tokens": 131344,
+   "output_tokens": 443899,
+   "calls": 20,
+   "candidates": 52,
+   "facts": 23,
+   "facts_merged": 23,
+   "items": 8,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 16,
+   "audit_missing_rejected_by_content_rules": 1,
+   "read_batches_without_candidates": 7
+  },
+  "facts": 23,
+  "conflicts": 0,
+  "tail": "合格数字，保留原稿\nFACTS segasammy 2024Q4 (1, 48, 3)\nFACTS segasammy 2024Q4 3 重取无新增合格数字，保留原稿\nFACTS segasammy 2024Q4 (3, 65, 0)\nVERIFY segasammy 2024Q4 pass True errors 0 stats {'blocks': 46, 'batches': 5, 'source_chars': 139283, 'input_tokens': 131344, 'output_tokens': 443899, 'calls': 20, 'candidates': 52, 'facts': 23, 'facts_merged': 23, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}\n"
+ },
+ {
+  "slug": "segasammy",
+  "quarter": "2025Q3",
+  "returncode": 0,
+  "elapsed_s": 225.7,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\segasammy_2025Q3.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 61,
+   "batches": 5,
+   "source_chars": 150191,
+   "input_tokens": 140213,
+   "output_tokens": 437859,
+   "calls": 21,
+   "candidates": 83,
+   "facts": 5,
+   "facts_merged": 5,
+   "items": 8,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 33,
+   "audit_missing_rejected_by_content_rules": 1,
+   "read_batches_without_candidates": 7
+  },
+  "facts": 5,
+  "conflicts": 0,
+  "tail": "取无新增合格数字，保留原稿\nFACTS segasammy 2025Q3 (4, 0, 0)\nFACTS segasammy 2025Q3 3 重取无新增合格数字，保留原稿\nFACTS segasammy 2025Q3 (3, 6, 0)\nVERIFY segasammy 2025Q3 pass True errors 0 stats {'blocks': 61, 'batches': 5, 'source_chars': 150191, 'input_tokens': 140213, 'output_tokens': 437859, 'calls': 21, 'candidates': 83, 'facts': 5, 'facts_merged': 5, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 33, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}\n"
  }
 ]
