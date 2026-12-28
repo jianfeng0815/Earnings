@@ -1,3 +1,136 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "324.5",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "consolidated net sales",
+   "col": "FY2025/3",
+   "quote": "of ¥324.5 billion (down ¥31.8 billion YoY), operating income",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "40.5",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "operating income",
+   "col": "FY2025/3",
+   "quote": "of ¥40.5 billion (up ¥8.0 billion), and ordinary income of ¥40.9",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "40.9",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "ordinary income",
+   "col": "FY2025/3",
+   "quote": "of ¥40.5 billion (up ¥8.0 billion), and ordinary income of ¥40.9",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "24.4",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "Profit attributable to owners of parent",
+   "col": "FY2025/3",
+   "quote": "Profit attributable to owners of parent increased to ¥24.4",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "sub_hd_rev",
+   "period": "current",
+   "raw": "75.1",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "The HD Game sub-segment posted net sales",
+   "col": "FY2025/3",
+   "quote": "The HD Game sub-segment posted net sales of ¥75.1",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "sub_hd_op",
+   "period": "current",
+   "raw": "3.3",
+   "factor": 1000,
+   "src": "E.1",
+   "row": "operating income",
+   "col": "FY2025/3",
+   "quote": "billion and operating income of ¥3.3 billion. In the previous",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "sub_hd_op",
+   "period": "prior",
+   "raw": "8.1",
+   "factor": -1000,
+   "src": "E.1",
+   "row": "operating loss",
+   "col": "previous fiscal year (FY2024/3)",
+   "quote": "loss of ¥8.1 billion, but an ¥11.4 billion YoY improvement in",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "sub_mmo_rev",
+   "period": "current",
+   "raw": "55.5",
+   "factor": 1000,
+   "src": "E.2",
+   "row": "The MMO sub-segment recorded growth in both net sales",
+   "col": "FY2025/3",
+   "quote": "and operating income, to ¥55.5 billion and ¥21.9 billion,",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_mmo_op",
+   "period": "current",
+   "raw": "21.9",
+   "factor": 1000,
+   "src": "E.2",
+   "row": "operating income",
+   "col": "FY2025/3",
+   "quote": "and operating income, to ¥55.5 billion and ¥21.9 billion,",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_smart_rev",
+   "period": "current",
+   "raw": "75.8",
+   "factor": 1000,
+   "src": "E.2",
+   "row": "Games for Smart Devices/PC Browser sub-segment posted net sales",
+   "col": "FY2025/3",
+   "quote": "posted net sales of ¥75.8billion (down ¥25.7 billion YoY) and",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_smart_op",
+   "period": "current",
+   "raw": "8.5",
+   "factor": 1000,
+   "src": "E.2",
+   "row": "operating income",
+   "col": "FY2025/3",
+   "quote": "operating income of ¥8.5 billion (down ¥5.7 billion YoY).",
+   "file": "2025Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  }
+ ]
 }

@@ -1,0 +1,424 @@
+{
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "111.0",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Revenue",
+   "col": "FY2026 Q2",
+   "quote": "Revenue      95.3 88.4 91.6 103.9 84.3 92.3 75.8 94.5 96.6 96.3 92.0 91.1 113.8 111.0 16.8 +18.0%"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "96.3",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Revenue",
+   "col": "FY2025 Q2",
+   "quote": "Revenue      95.3 88.4 91.6 103.9 84.3 92.3 75.8 94.5 96.6 96.3 92.0 91.1 113.8 111.0 16.8 +18.0%"
+  },
+  {
+   "m": "biz_profit",
+   "period": "current",
+   "raw": "34.5",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Business profit",
+   "col": "FY2026 Q2",
+   "quote": "Business profit   15.1 18.0 19.5 24.6 19.9 23.0 16.5 22.3 23.6 25.2 17.7 24.6 30.6 34.5 9.3 +37.0%"
+  },
+  {
+   "m": "biz_profit",
+   "period": "prior",
+   "raw": "25.2",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Business profit",
+   "col": "FY2025 Q2",
+   "quote": "Business profit   15.1 18.0 19.5 24.6 19.9 23.0 16.5 22.3 23.6 25.2 17.7 24.6 30.6 34.5 9.3 +37.0%"
+  },
+  {
+   "m": "other_inc_exp",
+   "period": "current",
+   "raw": "△0.4",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Other income and other expenses",
+   "col": "FY2026 Q2",
+   "quote": "Other income and other expenses      1.6 0.2 △0.9 △1.7 △0.1 △1.5 △0.2 △1.0 △1.1 △0.1 1.8 △0.4 △0.4 △0.4 △0.3 -"
+  },
+  {
+   "m": "other_inc_exp",
+   "period": "prior",
+   "raw": "△0.1",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Other income and other expenses",
+   "col": "FY2025 Q2",
+   "quote": "Other income and other expenses      1.6 0.2 △0.9 △1.7 △0.1 △1.5 △0.2 △1.0 △1.1 △0.1 1.8 △0.4 △0.4 △0.4 △0.3 -"
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "34.1",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Operating profit",
+   "col": "FY2026 Q2",
+   "quote": "Operating profit         16.7 18.2 18.6 22.9 19.8 21.5 16.3 21.3 22.5 25.1 19.5 24.2 30.2 34.1 9.0 +35.8%"
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "25.1",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Operating profit",
+   "col": "FY2025 Q2",
+   "quote": "Operating profit         16.7 18.2 18.6 22.9 19.8 21.5 16.3 21.3 22.5 25.1 19.5 24.2 30.2 34.1 9.0 +35.8%"
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "34.8",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Profit before income taxes",
+   "col": "FY2026 Q2",
+   "quote": "Profit before income taxes          17.7 18.6 18.6 22.9 20.0 21.4 16.6 21.5 23.3 25.7 19.8 24.3 30.4 34.8 9.0 +34.9%"
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "25.7",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Profit before income taxes",
+   "col": "FY2025 Q2",
+   "quote": "Profit before income taxes          17.7 18.6 18.6 22.9 20.0 21.4 16.6 21.5 23.3 25.7 19.8 24.3 30.4 34.8 9.0 +34.9%"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "24.0",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Profit for the period",
+   "col": "FY2026 Q2",
+   "quote": "Profit for the period          12.0 12.6 13.4 16.9 14.2 15.3 11.8 15.0 15.9 18.1 14.2 17.4 20.8 24.0 5.9 +32.8%"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "18.1",
+   "factor": 1000,
+   "src": "B13",
+   "row": "Profit for the period",
+   "col": "FY2025 Q2",
+   "quote": "Profit for the period          12.0 12.6 13.4 16.9 14.2 15.3 11.8 15.0 15.9 18.1 14.2 17.4 20.8 24.0 5.9 +32.8%"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "24.0",
+   "factor": 1000,
+   "src": "B13",
+   "row": "(attributable to owners of the parent)",
+   "col": "FY2026 Q2",
+   "quote": "(attributable to owners of the parent)          12.0 12.6 13.4 16.9 14.2 15.3 11.8 15.0 15.9 18.0 14.2 17.4 20.8 24.0 6.0 +33.1%"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "18.0",
+   "factor": 1000,
+   "src": "B13",
+   "row": "(attributable to owners of the parent)",
+   "col": "FY2025 Q2",
+   "quote": "(attributable to owners of the parent)          12.0 12.6 13.4 16.9 14.2 15.3 11.8 15.0 15.9 18.0 14.2 17.4 20.8 24.0 6.0 +33.1%"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "78.9",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Digital Entertainment",
+   "col": "FY2026 Q2",
+   "quote": "Digital Entertainment              64.4 62.1 65.2 71.9 55.5 60.2 47.5 68.4 71.6 71.5 63.4 75.7 89.9 78.9 7.4 +10.4%"
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "71.5",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Digital Entertainment",
+   "col": "FY2025 Q2",
+   "quote": "Digital Entertainment              64.4 62.1 65.2 71.9 55.5 60.2 47.5 68.4 71.6 71.5 63.4 75.7 89.9 78.9 7.4 +10.4%"
+  },
+  {
+   "m": "seg_arcade_rev",
+   "period": "current",
+   "raw": "7.3",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Amusement",
+   "col": "FY2026 Q2",
+   "quote": "Amusement                 5.8 5.1 5.8 6.3 4.7 5.0 4.8 5.0 5.5 5.3 5.9 5.8 7.2 7.3 2.0 +38.8%"
+  },
+  {
+   "m": "seg_arcade_rev",
+   "period": "prior",
+   "raw": "5.3",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Amusement",
+   "col": "FY2025 Q2",
+   "quote": "Amusement                 5.8 5.1 5.8 6.3 4.7 5.0 4.8 5.0 5.5 5.3 5.9 5.8 7.2 7.3 2.0 +38.8%"
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "current",
+   "raw": "8.9",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Gaming & Systems",
+   "col": "FY2026 Q2",
+   "quote": "Gaming & Systems             7.6 8.1 7.8 9.5 9.9 9.9 8.1 9.1 9.6 9.0 9.1 8.5 8.9 8.9 △0.1 △1.7%"
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "prior",
+   "raw": "9.0",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Gaming & Systems",
+   "col": "FY2025 Q2",
+   "quote": "Gaming & Systems             7.6 8.1 7.8 9.5 9.9 9.9 8.1 9.1 9.6 9.0 9.1 8.5 8.9 8.9 △0.1 △1.7%"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "current",
+   "raw": "12.7",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Sports",
+   "col": "FY2026 Q2",
+   "quote": "Sports                   12.0 12.0 11.9 12.2 11.6 12.6 12.3 12.5 12.1 12.1 10.2 12.0 12.2 12.7 0.6 +5.1%"
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "prior",
+   "raw": "12.1",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Sports",
+   "col": "FY2025 Q2",
+   "quote": "Sports                   12.0 12.0 11.9 12.2 11.6 12.6 12.3 12.5 12.1 12.1 10.2 12.0 12.2 12.7 0.6 +5.1%"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "2.4",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Others",
+   "col": "FY2026 Q2",
+   "quote": "Others                   5.5 4.8 5.1 5.2 4.0 4.4 4.0 4.0 2.7 2.5 2.3 2.5 2.7 2.4 △0.1 △4.6%"
+  },
+  {
+   "m": "seg_other_rev",
+   "period": "prior",
+   "raw": "2.5",
+   "factor": 1000,
+   "src": "B18",
+   "row": "Others",
+   "col": "FY2025 Q2",
+   "quote": "Others                   5.5 4.8 5.1 5.2 4.0 4.4 4.0 4.0 2.7 2.5 2.3 2.5 2.7 2.4 △0.1 △4.6%"
+  },
+  {
+   "m": "seg_de_bp",
+   "period": "current",
+   "raw": "33.3",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Business profit",
+   "col": "FY2026 Q2",
+   "quote": "Business profit          22.6 24.1 24.7 30.2 20.7 22.7 18.5 27.0 25.6 26.3 20.6 34.6 28.0 33.3 7.0 +26.5%"
+  },
+  {
+   "m": "seg_de_bp",
+   "period": "prior",
+   "raw": "26.3",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Business profit",
+   "col": "FY2025 Q2",
+   "quote": "Business profit          22.6 24.1 24.7 30.2 20.7 22.7 18.5 27.0 25.6 26.3 20.6 34.6 28.0 33.3 7.0 +26.5%"
+  },
+  {
+   "m": "seg_de_op",
+   "period": "current",
+   "raw": "33.1",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Operating profit",
+   "col": "FY2026 Q2",
+   "quote": "Operating profit         22.6 24.1 24.6 30.1 20.7 22.7 18.4 26.9 25.5 26.1 20.6 34.5 27.8 33.1 7.0 +26.8%"
+  },
+  {
+   "m": "seg_de_op",
+   "period": "prior",
+   "raw": "26.1",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Operating profit",
+   "col": "FY2025 Q2",
+   "quote": "Operating profit         22.6 24.1 24.6 30.1 20.7 22.7 18.4 26.9 25.5 26.1 20.6 34.5 27.8 33.1 7.0 +26.8%"
+  },
+  {
+   "m": "seg_arcade_bp",
+   "period": "current",
+   "raw": "1.7",
+   "factor": 1000,
+   "src": "B20",
+   "row": "Business profit",
+   "col": "FY2026 Q2",
+   "quote": "Business profit          1.1 1.1 1.0 1.0 0.8 1.0 0.8 1.3 1.1 1.2 1.0 1.1 1.5 1.7 0.5 +41.1%"
+  },
+  {
+   "m": "seg_arcade_bp",
+   "period": "prior",
+   "raw": "1.2",
+   "factor": 1000,
+   "src": "B20",
+   "row": "Business profit",
+   "col": "FY2025 Q2",
+   "quote": "Business profit          1.1 1.1 1.0 1.0 0.8 1.0 0.8 1.3 1.1 1.2 1.0 1.1 1.5 1.7 0.5 +41.1%"
+  },
+  {
+   "m": "seg_gs_bp",
+   "period": "current",
+   "raw": "△0.0",
+   "factor": 1000,
+   "src": "B21",
+   "row": "Business profit",
+   "col": "FY2026 Q2",
+   "quote": "Business profit                0.8 1.3 0.9 1.3 1.4 1.1 0.8 1.3 1.2 1.2 1.7 1.0 1.0 △0.0 △1.2 △99.9%"
+  },
+  {
+   "m": "seg_gs_bp",
+   "period": "prior",
+   "raw": "1.2",
+   "factor": 1000,
+   "src": "B21",
+   "row": "Business profit",
+   "col": "FY2025 Q2",
+   "quote": "Business profit                0.8 1.3 0.9 1.3 1.4 1.1 0.8 1.3 1.2 1.2 1.7 1.0 1.0 △0.0 △1.2 △99.9%"
+  },
+  {
+   "m": "seg_sports_bp",
+   "period": "current",
+   "raw": "1.0",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Business profit",
+   "col": "FY2026 Q2",
+   "quote": "Business profit          0.6 0.5 0.4 0.4 0.4 0.6 0.3 0.5 0.5 0.6 0.3 0.5 0.8 1.0 0.4 +71.6%"
+  },
+  {
+   "m": "seg_sports_bp",
+   "period": "prior",
+   "raw": "0.6",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Business profit",
+   "col": "FY2025 Q2",
+   "quote": "Business profit          0.6 0.5 0.4 0.4 0.4 0.6 0.3 0.5 0.5 0.6 0.3 0.5 0.8 1.0 0.4 +71.6%"
+  },
+  {
+   "m": "seg_sports_op",
+   "period": "current",
+   "raw": "0.9",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Operating profit",
+   "col": "FY2026 Q2",
+   "quote": "Operating profit         0.5 0.5 0.3 0.4 0.4 0.6 0.3 0.4 0.5 0.6 0.3 0.4 0.7 0.9 0.3 +58.6%"
+  },
+  {
+   "m": "seg_sports_op",
+   "period": "prior",
+   "raw": "0.6",
+   "factor": 1000,
+   "src": "B22",
+   "row": "Operating profit",
+   "col": "FY2025 Q2",
+   "quote": "Operating profit         0.5 0.5 0.3 0.4 0.4 0.6 0.3 0.4 0.5 0.6 0.3 0.4 0.7 0.9 0.3 +58.6%"
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "813.1",
+   "factor": 1000,
+   "src": "B23",
+   "row": "Total assets",
+   "col": "Sep. 30, 2025",
+   "quote": "Total assets         575.6      604.8      609.0      672.3      699.7       790.3      813.1"
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "609.0",
+   "factor": 1000,
+   "src": "B23",
+   "row": "Total assets",
+   "col": "Sep. 30, 2024",
+   "quote": "Total assets         575.6      604.8      609.0      672.3      699.7       790.3      813.1"
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "623.1",
+   "factor": 1000,
+   "src": "B23",
+   "row": "Total equity",
+   "col": "Sep. 30, 2025",
+   "quote": "Total equity         436.7      456.5      465.0      503.7      533.7       602.3      623.1"
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "465.0",
+   "factor": 1000,
+   "src": "B23",
+   "row": "Total equity",
+   "col": "Sep. 30, 2024",
+   "quote": "Total equity         436.7      456.5      465.0      503.7      533.7       602.3      623.1"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "76.6%",
+   "factor": 1,
+   "src": "B23",
+   "row": "Ratio of equity attributable to owners of the parent",
+   "col": "Sep. 30, 2025",
+   "quote": "Ratio of equity attributable to owners of the parent   75.9%   75.5%   76.3%   74.9%   76.3%   76.2%   76.6%"
+  },
+  {
+   "m": "equity_ratio",
+   "period": "prior",
+   "raw": "76.3%",
+   "factor": 1,
+   "src": "B23",
+   "row": "Ratio of equity attributable to owners of the parent",
+   "col": "Sep. 30, 2024",
+   "quote": "Ratio of equity attributable to owners of the parent   75.9%   75.5%   76.3%   74.9%   76.3%   76.2%   76.6%"
+  }
+ ]
+}

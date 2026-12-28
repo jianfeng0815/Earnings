@@ -1,6 +1,246 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "1,241,513",
+   "factor": 1,
+   "src": "A17",
+   "row": "Net sales",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "1,241,513",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "1,050,210",
+   "factor": 1,
+   "src": "A17",
+   "row": "Net sales",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "1,050,210",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "746,327",
+   "factor": 1,
+   "src": "A17",
+   "row": "Cost of sales",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "746,327",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "679,251",
+   "factor": 1,
+   "src": "A17",
+   "row": "Cost of sales",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "679,251",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "495,185",
+   "factor": 1,
+   "src": "A17",
+   "row": "Gross profit",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "495,185",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "370,959",
+   "factor": 1,
+   "src": "A17",
+   "row": "Gross profit",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "370,959",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "314,956",
+   "factor": 1,
+   "src": "A17",
+   "row": "Selling, general and administrative expenses",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "314,956",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "280,277",
+   "factor": 1,
+   "src": "A17",
+   "row": "Selling, general and administrative expenses",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "280,277",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "180,229",
+   "factor": 1,
+   "src": "A17",
+   "row": "Operating profit",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "180,229",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "90,682",
+   "factor": 1,
+   "src": "A17",
+   "row": "Operating profit",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "90,682",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "186,470",
+   "factor": 1,
+   "src": "A17",
+   "row": "Ordinary profit",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "186,470",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "prior",
+   "raw": "104,164",
+   "factor": 1,
+   "src": "A17",
+   "row": "Ordinary profit",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "104,164",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "184,122",
+   "factor": 1,
+   "src": "A17",
+   "row": "Profit before income taxes",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "184,122",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "146,640",
+   "factor": 1,
+   "src": "A17",
+   "row": "Profit before income taxes",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "146,640",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "54,764",
+   "factor": 1,
+   "src": "A17",
+   "row": "Total income taxes",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "54,764",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "45,125",
+   "factor": 1,
+   "src": "A17",
+   "row": "Total income taxes",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "45,125",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "129,301",
+   "factor": 1,
+   "src": "A17",
+   "row": "Profit attributable to owners of parent",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "129,301",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "101,493",
+   "factor": 1,
+   "src": "A17",
+   "row": "Profit attributable to owners of parent",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "101,493",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 17
+  },
+  {
+   "m": "comp_income",
+   "period": "current",
+   "raw": "168,060",
+   "factor": 1,
+   "src": "A18",
+   "row": "Comprehensive income",
+   "col": "Current Fiscal Year (From April 1, 2024 to March 31, 2025)",
+   "quote": "168,060",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 18
+  },
+  {
+   "m": "comp_income",
+   "period": "prior",
+   "raw": "110,456",
+   "factor": 1,
+   "src": "A18",
+   "row": "Comprehensive income",
+   "col": "Prior Fiscal Year (From April 1, 2023 to March 31, 2024)",
+   "quote": "110,456",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 18
+  },
+  {
    "m": "cash",
    "period": "current",
    "raw": "388,460",
@@ -8,7 +248,9 @@
    "src": "A15",
    "row": "Cash and deposits",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Cash and deposits                                                          321,868                          388,460"
+   "quote": "388,460",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "cash",
@@ -18,7 +260,9 @@
    "src": "A15",
    "row": "Cash and deposits",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Cash and deposits                                                          321,868                          388,460"
+   "quote": "321,868",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "receivables",
@@ -28,7 +272,9 @@
    "src": "A15",
    "row": "Notes and accounts receivable - trade, and contract assets",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "118,190                          123,998       assets"
+   "quote": "123,998",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "receivables",
@@ -38,7 +284,9 @@
    "src": "A15",
    "row": "Notes and accounts receivable - trade, and contract assets",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "118,190                          123,998       assets"
+   "quote": "118,190",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "inventory_goods",
@@ -48,7 +296,9 @@
    "src": "A15",
    "row": "Merchandise and finished goods",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Merchandise and finished goods                                               40,170                           43,375"
+   "quote": "43,375",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "inventory_goods",
@@ -58,7 +308,9 @@
    "src": "A15",
    "row": "Merchandise and finished goods",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Merchandise and finished goods                                               40,170                           43,375"
+   "quote": "40,170",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "inv_securities",
@@ -68,7 +320,9 @@
    "src": "A15",
    "row": "Investment securities",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Investment securities                                                      116,127                          173,350"
+   "quote": "173,350",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "inv_securities",
@@ -78,7 +332,9 @@
    "src": "A15",
    "row": "Investment securities",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Investment securities                                                      116,127                          173,350"
+   "quote": "116,127",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "total_assets",
@@ -88,7 +344,9 @@
    "src": "A15",
    "row": "Total assets",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Total assets                                                                  971,838                         1,102,636"
+   "quote": "1,102,636",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "total_assets",
@@ -98,7 +356,9 @@
    "src": "A15",
    "row": "Total assets",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Total assets                                                                  971,838                         1,102,636"
+   "quote": "971,838",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 15
   },
   {
    "m": "payables",
@@ -108,7 +368,9 @@
    "src": "A16",
    "row": "Notes and accounts payable - trade",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Notes and accounts payable - trade                                             99,254                           98,068"
+   "quote": "98,068",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   },
   {
    "m": "payables",
@@ -118,7 +380,9 @@
    "src": "A16",
    "row": "Notes and accounts payable - trade",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Notes and accounts payable - trade                                             99,254                           98,068"
+   "quote": "99,254",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   },
   {
    "m": "total_liab",
@@ -128,7 +392,9 @@
    "src": "A16",
    "row": "Total liabilities",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Total liabilities                                                               272,014                          309,420"
+   "quote": "309,420",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   },
   {
    "m": "total_liab",
@@ -138,7 +404,9 @@
    "src": "A16",
    "row": "Total liabilities",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Total liabilities                                                               272,014                          309,420"
+   "quote": "272,014",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   },
   {
    "m": "net_assets",
@@ -148,7 +416,9 @@
    "src": "A16",
    "row": "Total net assets",
    "col": "Current Fiscal Year (As of March 31, 2025)",
-   "quote": "Total net assets                                                               699,823                          793,216"
+   "quote": "793,216",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   },
   {
    "m": "net_assets",
@@ -158,7 +428,9 @@
    "src": "A16",
    "row": "Total net assets",
    "col": "Prior Fiscal Year (As of March 31, 2024)",
-   "quote": "Total net assets                                                               699,823                          793,216"
+   "quote": "699,823",
+   "file": "2025Q1_earnings_Bandai Namco_Consolidated_Financial_Report.txt",
+   "page": 16
   }
  ]
 }

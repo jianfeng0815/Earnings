@@ -1,6 +1,414 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "866989",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales revenue",
+   "col": "2025",
+   "quote": " Sales revenue                                                                  798 372          866 989              68 617            9%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "798372",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales revenue",
+   "col": "2024",
+   "quote": " Sales revenue                                                                  798 372          866 989              68 617            9%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_products",
+   "period": "current",
+   "raw": "827311",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales of products and services",
+   "col": "2025",
+   "quote": "    Sales of products and services                                                     790 697             827 311               36 614            5%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_products",
+   "period": "prior",
+   "raw": "790697",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales of products and services",
+   "col": "2024",
+   "quote": "    Sales of products and services                                                     790 697             827 311               36 614            5%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_goods",
+   "period": "current",
+   "raw": "39678",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales of goods for resale and materials",
+   "col": "2025",
+   "quote": "    Sales of goods for resale and materials                                                      7 675             39 678              32 003             417%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_goods",
+   "period": "prior",
+   "raw": "7675",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Sales of goods for resale and materials",
+   "col": "2024",
+   "quote": "    Sales of goods for resale and materials                                                      7 675             39 678              32 003             417%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_cyberpunk",
+   "period": "current",
+   "raw": "671918",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Cyberpunk IP",
+   "col": "2025",
+   "quote": "      – Cyberpunk IP                                                            598 674               671 918               73 244              12%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_cyberpunk",
+   "period": "prior",
+   "raw": "598674",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Cyberpunk IP",
+   "col": "2024",
+   "quote": "      – Cyberpunk IP                                                            598 674               671 918               73 244              12%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_witcher",
+   "period": "current",
+   "raw": "154914",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Witcher IP",
+   "col": "2025",
+   "quote": "      – Witcher IP                                                                                        191 633              154 914                 -36 719               -19%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "rev_witcher",
+   "period": "prior",
+   "raw": "191633",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Witcher IP",
+   "col": "2024",
+   "quote": "      – Witcher IP                                                                                        191 633              154 914                 -36 719               -19%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "78973",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Cost of sales",
+   "col": "2025",
+   "quote": " Cost of sales                                                                                        117 812            78 973               -38 839             -33%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "117812",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Cost of sales",
+   "col": "2024",
+   "quote": " Cost of sales                                                                                        117 812            78 973               -38 839             -33%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "788016",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Gross proﬁt on sales",
+   "col": "2025",
+   "quote": " Gross proﬁt on sales                                                           680 560           788 016              107 456             16%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "680560",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Gross proﬁt on sales",
+   "col": "2024",
+   "quote": " Gross proﬁt on sales                                                           680 560           788 016              107 456             16%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "opex",
+   "period": "current",
+   "raw": "317368",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Operating costs",
+   "col": "2025",
+   "quote": " Operating costs                                                                        314 012             317 368               3 356              1%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "opex",
+   "period": "prior",
+   "raw": "314012",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Operating costs",
+   "col": "2024",
+   "quote": " Operating costs                                                                        314 012             317 368               3 356              1%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "selling_exp",
+   "period": "current",
+   "raw": "119214",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Selling expenses",
+   "col": "2025",
+   "quote": "     Selling expenses                                                               92 144                 119 214               27 070            29%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "selling_exp",
+   "period": "prior",
+   "raw": "92144",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Selling expenses",
+   "col": "2024",
+   "quote": "     Selling expenses                                                               92 144                 119 214               27 070            29%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "admin_exp",
+   "period": "current",
+   "raw": "224031",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Administrative expenses",
+   "col": "2025",
+   "quote": "     Administrative expenses                                                           237 338            224 031                    -13 307              -6%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "admin_exp",
+   "period": "prior",
+   "raw": "237338",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Administrative expenses",
+   "col": "2024",
+   "quote": "     Administrative expenses                                                           237 338            224 031                    -13 307              -6%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "research_cost",
+   "period": "current",
+   "raw": "38601",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Research works costs",
+   "col": "2025",
+   "quote": "      – Research works costs                                                           78 504             38 601                -39 903               -51%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "research_cost",
+   "period": "prior",
+   "raw": "78504",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "– Research works costs",
+   "col": "2024",
+   "quote": "      – Research works costs                                                           78 504             38 601                -39 903               -51%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "ebit",
+   "period": "current",
+   "raw": "470648",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "EBIT",
+   "col": "2025",
+   "quote": " EBIT                                                                        366 548           470 648              104 100           28%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "ebit",
+   "period": "prior",
+   "raw": "366548",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "EBIT",
+   "col": "2024",
+   "quote": " EBIT                                                                        366 548           470 648              104 100           28%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "17450",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Income tax",
+   "col": "2025",
+   "quote": "    Income tax                                                                                                  -14 555                 17 450              32 005           -220%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "-14555",
+   "factor": -0.001,
+   "src": "B13",
+   "row": "Income tax",
+   "col": "2024",
+   "quote": "    Income tax                                                                                                  -14 555                 17 450              32 005           -220%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np_cont",
+   "period": "current",
+   "raw": "520869",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt from continuing operations",
+   "col": "2025",
+   "quote": " Net proﬁt from continuing operations                                                442 991          520 869               77 878             18%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np_cont",
+   "period": "prior",
+   "raw": "442991",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt from continuing operations",
+   "col": "2024",
+   "quote": " Net proﬁt from continuing operations                                                442 991          520 869               77 878             18%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np_disc",
+   "period": "current",
+   "raw": "73839",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt from discontinued operations*",
+   "col": "2025",
+   "quote": " Net proﬁt from discontinued operations*                                                                     1 262             73 839              72 577          5 751%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np_disc",
+   "period": "prior",
+   "raw": "1262",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt from discontinued operations*",
+   "col": "2024",
+   "quote": " Net proﬁt from discontinued operations*                                                                     1 262             73 839              72 577          5 751%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np",
+   "period": "current",
+   "raw": "594708",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt",
+   "col": "2025",
+   "quote": " Net proﬁt                                                                     444 253           594 708              150 455           34%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "np",
+   "period": "prior",
+   "raw": "444253",
+   "factor": 0.001,
+   "src": "B13",
+   "row": "Net proﬁt",
+   "col": "2024",
+   "quote": " Net proﬁt                                                                     444 253           594 708              150 455           34%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "538319,00",
+   "factor": 0.001,
+   "src": "A1",
+   "row": "IV. Zysk przed opodatkowaniem",
+   "col": "w tys. PLN 2025",
+   "quote": "   IV. Zysk przed opodatkowaniem                                      538 319,00      428 436,00      127 046,00       99 539,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 1
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "428436,00",
+   "factor": 0.001,
+   "src": "A1",
+   "row": "IV. Zysk przed opodatkowaniem",
+   "col": "w tys. PLN 2024",
+   "quote": "   IV. Zysk przed opodatkowaniem                                      538 319,00      428 436,00      127 046,00       99 539,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 1
+  },
+  {
    "m": "cash_reserves",
    "period": "current",
    "raw": "1324910",
@@ -8,7 +416,9 @@
    "src": "B18",
    "row": "*Cash, bank deposits and bonds – total",
    "col": "31.12.2025",
-   "quote": "*Cash, bank deposits and bonds – total                                                                         1 472 034                 1 324 910               -147 124                -10%"
+   "quote": " *Cash, bank deposits and bonds – total                                                                         1 472 034                 1 324 910               -147 124                -10%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 18
   },
   {
    "m": "cash_reserves",
@@ -18,7 +428,9 @@
    "src": "B18",
    "row": "*Cash, bank deposits and bonds – total",
    "col": "31.12.2024",
-   "quote": "*Cash, bank deposits and bonds – total                                                                         1 472 034                 1 324 910               -147 124                -10%"
+   "quote": " *Cash, bank deposits and bonds – total                                                                         1 472 034                 1 324 910               -147 124                -10%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 18
   },
   {
    "m": "total_assets",
@@ -28,7 +440,9 @@
    "src": "B18",
    "row": "Total assets",
    "col": "31.12.2025",
-   "quote": "Total assets                                                              3 026 438         3 503 320          476 882             16%"
+   "quote": " Total assets                                                              3 026 438         3 503 320          476 882             16%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 18
   },
   {
    "m": "total_assets",
@@ -38,7 +452,9 @@
    "src": "B18",
    "row": "Total assets",
    "col": "31.12.2024",
-   "quote": "Total assets                                                              3 026 438         3 503 320          476 882             16%"
+   "quote": " Total assets                                                              3 026 438         3 503 320          476 882             16%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 18
   },
   {
    "m": "equity",
@@ -48,7 +464,9 @@
    "src": "B19",
    "row": "Equity",
    "col": "31.12.2025",
-   "quote": "Equity                                                                  2 774 059         3 289 859            515 800              19%"
+   "quote": " Equity                                                                  2 774 059         3 289 859            515 800              19%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 19
   },
   {
    "m": "equity",
@@ -58,7 +476,9 @@
    "src": "B19",
    "row": "Equity",
    "col": "31.12.2024",
-   "quote": "Equity                                                                  2 774 059         3 289 859            515 800              19%"
+   "quote": " Equity                                                                  2 774 059         3 289 859            515 800              19%",
+   "file": "2025Q4_presentation_CD Projekt_Presentation.txt",
+   "page": 19
   },
   {
    "m": "noncurrent_liab",
@@ -67,8 +487,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXIV. Zobowiązania długoterminowe",
-   "col": "2025",
-   "quote": "XXIV. Zobowiązania długoterminowe                                    33 157,00       22 574,00        7 845,00        5 283,00"
+   "col": "w tys. PLN 2025",
+   "quote": "   XXIV. Zobowiązania długoterminowe                                    33 157,00       22 574,00        7 845,00        5 283,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   },
   {
    "m": "noncurrent_liab",
@@ -77,8 +499,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXIV. Zobowiązania długoterminowe",
-   "col": "2024",
-   "quote": "XXIV. Zobowiązania długoterminowe                                    33 157,00       22 574,00        7 845,00        5 283,00"
+   "col": "w tys. PLN 2024",
+   "quote": "   XXIV. Zobowiązania długoterminowe                                    33 157,00       22 574,00        7 845,00        5 283,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   },
   {
    "m": "current_liab",
@@ -87,8 +511,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXV. Zobowiązania krótkoterminowe",
-   "col": "2025",
-   "quote": "XXV. Zobowiązania krótkoterminowe                                  180 304,00      229 805,00       42 658,00       53 781,00"
+   "col": "w tys. PLN 2025",
+   "quote": "   XXV. Zobowiązania krótkoterminowe                                  180 304,00      229 805,00       42 658,00       53 781,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   },
   {
    "m": "current_liab",
@@ -97,8 +523,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXV. Zobowiązania krótkoterminowe",
-   "col": "2024",
-   "quote": "XXV. Zobowiązania krótkoterminowe                                  180 304,00      229 805,00       42 658,00       53 781,00"
+   "col": "w tys. PLN 2024",
+   "quote": "   XXV. Zobowiązania krótkoterminowe                                  180 304,00      229 805,00       42 658,00       53 781,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   },
   {
    "m": "share_capital",
@@ -107,8 +535,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXVII. Kapitał zakładowy",
-   "col": "2025",
-   "quote": "XXVII. Kapitał zakładowy                                             99 911,00       99 911,00       23 638,00       23 382,00"
+   "col": "w tys. PLN 2025",
+   "quote": "   XXVII. Kapitał zakładowy                                             99 911,00       99 911,00       23 638,00       23 382,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   },
   {
    "m": "share_capital",
@@ -117,8 +547,10 @@
    "factor": 0.001,
    "src": "A2",
    "row": "XXVII. Kapitał zakładowy",
-   "col": "2024",
-   "quote": "XXVII. Kapitał zakładowy                                             99 911,00       99 911,00       23 638,00       23 382,00"
+   "col": "w tys. PLN 2024",
+   "quote": "   XXVII. Kapitał zakładowy                                             99 911,00       99 911,00       23 638,00       23 382,00",
+   "file": "2025Q4_earnings_CD Projekt_Annual_Report.txt",
+   "page": 2
   }
  ]
 }

@@ -1,6 +1,438 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "215,455",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net sales",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Net sales                                                               248,519              215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "248,519",
+   "factor": 1,
+   "src": "A10",
+   "row": "Net sales",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Net sales                                                               248,519              215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "93,369",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cost of sales",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Cost of sales                                                            122,440                93,369",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "122,440",
+   "factor": 1,
+   "src": "A10",
+   "row": "Cost of sales",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Cost of sales                                                            122,440                93,369",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "122,085",
+   "factor": 1,
+   "src": "A10",
+   "row": "Gross profit",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Gross profit                                                             126,078              122,085",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "126,078",
+   "factor": 1,
+   "src": "A10",
+   "row": "Gross profit",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Gross profit                                                             126,078              122,085",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "75,698",
+   "factor": 1,
+   "src": "A10",
+   "row": "Selling, general and administrative expenses",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Selling, general and administrative expenses                                  92,697                75,698",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "92,697",
+   "factor": 1,
+   "src": "A10",
+   "row": "Selling, general and administrative expenses",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Selling, general and administrative expenses                                  92,697                75,698",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "46,387",
+   "factor": 1,
+   "src": "A10",
+   "row": "Operating income",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Operating income                                                          33,381                46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "33,381",
+   "factor": 1,
+   "src": "A10",
+   "row": "Operating income",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Operating income                                                          33,381                46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "53,169",
+   "factor": 1,
+   "src": "A10",
+   "row": "Ordinary income",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Ordinary income                                                           37,759                53,169",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "37,759",
+   "factor": 1,
+   "src": "A10",
+   "row": "Ordinary income",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Ordinary income                                                           37,759                53,169",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "40,993",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit before income taxes",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Profit before income taxes                                                  37,721                40,993",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "37,721",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit before income taxes",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Profit before income taxes                                                  37,721                40,993",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "15,365",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total income taxes",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Total income taxes                                                         12,982                15,365",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "12,982",
+   "factor": 1,
+   "src": "A10",
+   "row": "Total income taxes",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Total income taxes                                                         12,982                15,365",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "25,607",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit attributable to owners of parent",
+   "col": "Nine months ended December 31, 2025",
+   "quote": " Profit attributable to owners of parent                                         24,718                25,607",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "24,718",
+   "factor": 1,
+   "src": "A10",
+   "row": "Profit attributable to owners of parent",
+   "col": "Nine months ended December 31, 2024",
+   "quote": " Profit attributable to owners of parent                                         24,718                25,607",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 10
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "122,356",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Digital Entertainment (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Total                          122,356     53,272     21,900     19,394    216,924      (1,469)   215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "160,386",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Digital Entertainment (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Total                          160,386     53,409     22,236     14,816    250,848      (2,328)   248,519",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_de_op",
+   "period": "current",
+   "raw": "35,519",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Digital Entertainment (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Segment operating income        35,519      6,373      7,483      9,889     59,265     (12,877)    46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_de_op",
+   "period": "prior",
+   "raw": "27,689",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Digital Entertainment (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Segment operating income        27,689      6,088      7,916      4,971     46,666     (13,285)    33,381",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "53,272",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Amusement (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Total                          122,356     53,272     21,900     19,394    216,924      (1,469)   215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "prior",
+   "raw": "53,409",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Amusement (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Total                          160,386     53,409     22,236     14,816    250,848      (2,328)   248,519",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "6,373",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Amusement (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Segment operating income        35,519      6,373      7,483      9,889     59,265     (12,877)    46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_am_op",
+   "period": "prior",
+   "raw": "6,088",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Amusement (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Segment operating income        27,689      6,088      7,916      4,971     46,666     (13,285)    33,381",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_pub_rev",
+   "period": "current",
+   "raw": "21,900",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Publication (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Total                          122,356     53,272     21,900     19,394    216,924      (1,469)   215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_pub_rev",
+   "period": "prior",
+   "raw": "22,236",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Publication (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Total                          160,386     53,409     22,236     14,816    250,848      (2,328)   248,519",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_pub_op",
+   "period": "current",
+   "raw": "7,483",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Publication (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Segment operating income        35,519      6,373      7,483      9,889     59,265     (12,877)    46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_pub_op",
+   "period": "prior",
+   "raw": "7,916",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Publication (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Segment operating income        27,689      6,088      7,916      4,971     46,666     (13,285)    33,381",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "current",
+   "raw": "19,394",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Merchandising (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Total                          122,356     53,272     21,900     19,394    216,924      (1,469)   215,455",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "prior",
+   "raw": "14,816",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total",
+   "col": "Merchandising (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Total                          160,386     53,409     22,236     14,816    250,848      (2,328)   248,519",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_md_op",
+   "period": "current",
+   "raw": "9,889",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Merchandising (Reporting Segments); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Segment operating income        35,519      6,373      7,483      9,889     59,265     (12,877)    46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_md_op",
+   "period": "prior",
+   "raw": "4,971",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Merchandising (Reporting Segments); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Segment operating income        27,689      6,088      7,916      4,971     46,666     (13,285)    33,381",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_adj_op",
+   "period": "current",
+   "raw": "(12,877)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Adjustment (Note 1); II. Outline of reporting segments for the Nine-Month period ended December 31, 2025",
+   "quote": "  Segment operating income        35,519      6,373      7,483      9,889     59,265     (12,877)    46,387",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
+   "m": "seg_adj_op",
+   "period": "prior",
+   "raw": "(13,285)",
+   "factor": 1,
+   "src": "A13",
+   "row": "Segment operating income",
+   "col": "Adjustment (Note 1); I. Outline of reporting segments for the Nine-Month period ended December 31, 2024",
+   "quote": "  Segment operating income        27,689      6,088      7,916      4,971     46,666     (13,285)    33,381",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 13
+  },
+  {
    "m": "total_assets",
    "period": "current",
    "raw": "423,370",
@@ -8,7 +440,9 @@
    "src": "A8",
    "row": "Total assets",
    "col": "As of December 31, 2025",
-   "quote": "Total assets                                                         416,160                423,370"
+   "quote": "   Total assets                                                         416,160                423,370",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 8
   },
   {
    "m": "current_assets",
@@ -18,7 +452,9 @@
    "src": "A8",
    "row": "Total current assets",
    "col": "As of December 31, 2025",
-   "quote": "Total current assets                                                  344,515                356,854"
+   "quote": "    Total current assets                                                  344,515                356,854",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 8
   },
   {
    "m": "current_liab",
@@ -28,7 +464,9 @@
    "src": "A9",
    "row": "Total current liabilities",
    "col": "As of December 31, 2025",
-   "quote": "Total current liabilities                                                  67,360                 66,429"
+   "quote": "   Total current liabilities                                                  67,360                 66,429",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 9
   },
   {
    "m": "total_liab",
@@ -38,7 +476,9 @@
    "src": "A9",
    "row": "Total liabilities",
    "col": "As of December 31, 2025",
-   "quote": "Total liabilities                                                          79,792                 81,134"
+   "quote": "  Total liabilities                                                          79,792                 81,134",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 9
   },
   {
    "m": "net_assets",
@@ -48,7 +488,9 @@
    "src": "A9",
    "row": "Total net assets",
    "col": "As of December 31, 2025",
-   "quote": "Total net assets                                                      336,368                342,235"
+   "quote": "  Total net assets                                                      336,368                342,235",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 9
   },
   {
    "m": "equity_ratio",
@@ -57,8 +499,10 @@
    "factor": 1,
    "src": "A1",
    "row": "December 31, 2025",
-   "col": "Equity ratio",
-   "quote": "December 31, 2025                    423,370                    342,235                        80.7"
+   "col": "Equity ratio (％); As of December 31, 2025",
+   "quote": " December 31, 2025                    423,370                    342,235                        80.7",
+   "file": "2025Q4_earnings_Square Enix_Square_Enix_square_9M_ended_2025-12.txt",
+   "page": 1
   }
  ]
 }

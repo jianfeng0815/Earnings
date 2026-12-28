@@ -110,5 +110,61 @@
   "facts": 6,
   "conflicts": 0,
   "tail": "024Q3 1 重取无新增合格数字，保留原稿\nFACTS konami 2024Q3 (1, 54, 3)\nFACTS konami 2024Q3 3 重取无新增合格数字，保留原稿\nFACTS konami 2024Q3 (3, 46, 0)\nVERIFY konami 2024Q3 pass True errors 0 stats {'blocks': 35, 'batches': 4, 'source_chars': 101371, 'input_tokens': 107135, 'output_tokens': 406437, 'calls': 17, 'candidates': 67, 'facts': 6, 'facts_merged': 6, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 38, 'audit_missing_rejected_by_content_rules': 11, 'read_batches_without_candidates': 6}\n"
+ },
+ {
+  "slug": "konami",
+  "quarter": "2024Q4",
+  "returncode": 0,
+  "elapsed_s": 285.3,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\konami_2024Q4.log",
+  "pass": false,
+  "errors": 1,
+  "stats": {
+   "blocks": 39,
+   "batches": 4,
+   "source_chars": 108779,
+   "input_tokens": 115937,
+   "output_tokens": 382499,
+   "calls": 17,
+   "candidates": 83,
+   "facts": 63,
+   "facts_merged": 63,
+   "items": 6,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 36,
+   "audit_missing_rejected_by_content_rules": 3,
+   "read_batches_without_candidates": 4
+  },
+  "facts": 63,
+  "conflicts": 1,
+  "tail": "新增合格数字，保留原稿\nFACTS konami 2024Q4 (3, 25, 3)\nVERIFY konami 2024Q4 pass False errors 1 stats {'blocks': 39, 'batches': 4, 'source_chars': 108779, 'input_tokens': 115937, 'output_tokens': 382499, 'calls': 17, 'candidates': 83, 'facts': 63, 'facts_merged': 63, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 4}\n  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-2300.0, 2260.0] (['A17', 'B6'])\n"
+ },
+ {
+  "slug": "konami",
+  "quarter": "2025Q1",
+  "returncode": 0,
+  "elapsed_s": 686.9,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\konami_2025Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 117,
+   "batches": 12,
+   "source_chars": 365253,
+   "input_tokens": 343139,
+   "output_tokens": 690258,
+   "calls": 49,
+   "candidates": 90,
+   "facts": 60,
+   "facts_merged": 60,
+   "items": 6,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 48,
+   "audit_missing_rejected_by_content_rules": 11,
+   "read_batches_without_candidates": 28
+  },
+  "facts": 60,
+  "conflicts": 0,
+  "tail": "9 重取无新增合格数字，保留原稿\nFACTS konami 2025Q1 (9, 9, 2)\nFACTS konami 2025Q1 11 重取无新增合格数字，保留原稿\nFACTS konami 2025Q1 (11, 30, 6)\nVERIFY konami 2025Q1 pass True errors 0 stats {'blocks': 117, 'batches': 12, 'source_chars': 365253, 'input_tokens': 343139, 'output_tokens': 690258, 'calls': 49, 'candidates': 90, 'facts': 60, 'facts_merged': 60, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 11, 'read_batches_without_candidates': 28}\n"
  }
 ]

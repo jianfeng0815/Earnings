@@ -1,24 +1,172 @@
 {
  "facts": [
   {
-   "m": "employees",
+   "m": "rev",
    "period": "current",
-   "raw": "3,766",
+   "raw": "169,604",
    "factor": 1,
-   "src": "A9",
-   "row": "No. of employees (consolidated)",
-   "col": "March 31, 2025",
-   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766"
+   "src": "A14",
+   "row": "Net sales",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Net sales                                                                   152,410                  169,604",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
   },
   {
-   "m": "employees",
+   "m": "rev",
    "period": "prior",
-   "raw": "3,531",
+   "raw": "152,410",
    "factor": 1,
-   "src": "A9",
-   "row": "No. of employees (consolidated)",
-   "col": "March 31, 2024",
-   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766"
+   "src": "A14",
+   "row": "Net sales",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Net sales                                                                   152,410                  169,604",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "70,846",
+   "factor": 1,
+   "src": "A14",
+   "row": "Cost of sales",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Cost of sales                                                                  67,755                    70,846",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "67,755",
+   "factor": 1,
+   "src": "A14",
+   "row": "Cost of sales",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Cost of sales                                                                  67,755                    70,846",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "98,757",
+   "factor": 1,
+   "src": "A14",
+   "row": "Gross profit",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Gross profit                                                                   84,654                    98,757",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "84,654",
+   "factor": 1,
+   "src": "A14",
+   "row": "Gross profit",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Gross profit                                                                   84,654                    98,757",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "32,980",
+   "factor": 1,
+   "src": "A14",
+   "row": "Selling, general and administrative expenses",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Selling, general and administrative expenses                                       27,572                    32,980",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "27,572",
+   "factor": 1,
+   "src": "A14",
+   "row": "Selling, general and administrative expenses",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Selling, general and administrative expenses                                       27,572                    32,980",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "65,777",
+   "factor": 1,
+   "src": "A14",
+   "row": "Operating income",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Operating income                                                              57,081                    65,777",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "op",
+   "period": "prior",
+   "raw": "57,081",
+   "factor": 1,
+   "src": "A14",
+   "row": "Operating income",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Operating income                                                              57,081                    65,777",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "65,635",
+   "factor": 1,
+   "src": "A14",
+   "row": "Ordinary income",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Ordinary income                                                               59,422                    65,635",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "59,422",
+   "factor": 1,
+   "src": "A14",
+   "row": "Ordinary income",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Ordinary income                                                               59,422                    65,635",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "48,453",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net income attributable to owners of the parent",
+   "col": "Current fiscal year April 1, 2024 to March 31, 2025",
+   "quote": "Net income attributable to owners of the parent                                    43,374                    48,453",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "ni_parent",
+   "period": "prior",
+   "raw": "43,374",
+   "factor": 1,
+   "src": "A14",
+   "row": "Net income attributable to owners of the parent",
+   "col": "Previous fiscal year April 1, 2023 to March 31, 2024",
+   "quote": "Net income attributable to owners of the parent                                    43,374                    48,453",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 14
   },
   {
    "m": "cash",
@@ -28,7 +176,9 @@
    "src": "A12",
    "row": "Cash on hand and in banks",
    "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Cash on hand and in banks                                              125,191                  166,783"
+   "quote": "Cash on hand and in banks                                              125,191                  166,783",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "cash",
@@ -38,7 +188,9 @@
    "src": "A12",
    "row": "Cash on hand and in banks",
    "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Cash on hand and in banks                                              125,191                  166,783"
+   "quote": "Cash on hand and in banks                                              125,191                  166,783",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "game_wip",
@@ -48,7 +200,9 @@
    "src": "A12",
    "row": "Work in progress for game software",
    "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Work in progress for game software                                        39,035                    49,209"
+   "quote": "Work in progress for game software                                        39,035                    49,209",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "game_wip",
@@ -58,27 +212,9 @@
    "src": "A12",
    "row": "Work in progress for game software",
    "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Work in progress for game software                                        39,035                    49,209"
-  },
-  {
-   "m": "total_assets",
-   "period": "current",
-   "raw": "312,982",
-   "factor": 1,
-   "src": "A12",
-   "row": "Total assets",
-   "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Total assets                                                               243,476                  312,982"
-  },
-  {
-   "m": "total_assets",
-   "period": "prior",
-   "raw": "243,476",
-   "factor": 1,
-   "src": "A12",
-   "row": "Total assets",
-   "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Total assets                                                               243,476                  312,982"
+   "quote": "Work in progress for game software                                        39,035                    49,209",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "deferred_rev",
@@ -88,7 +224,9 @@
    "src": "A13",
    "row": "Deferred revenue",
    "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Deferred revenue                                                      683                    20,590"
+   "quote": "Deferred revenue                                                      683                    20,590",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
   },
   {
    "m": "deferred_rev",
@@ -98,7 +236,33 @@
    "src": "A13",
    "row": "Deferred revenue",
    "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Deferred revenue                                                      683                    20,590"
+   "quote": "Deferred revenue                                                      683                    20,590",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "312,982",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "Current fiscal year (March 31, 2025)",
+   "quote": "Total assets                                                               243,476                  312,982",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "243,476",
+   "factor": 1,
+   "src": "A12",
+   "row": "Total assets",
+   "col": "Previous fiscal year (March 31, 2024)",
+   "quote": "Total assets                                                               243,476                  312,982",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "total_liabilities",
@@ -108,7 +272,9 @@
    "src": "A13",
    "row": "Total liabilities",
    "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Total liabilities                                                            48,394                    86,678"
+   "quote": "Total liabilities                                                            48,394                    86,678",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
   },
   {
    "m": "total_liabilities",
@@ -118,7 +284,9 @@
    "src": "A13",
    "row": "Total liabilities",
    "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Total liabilities                                                            48,394                    86,678"
+   "quote": "Total liabilities                                                            48,394                    86,678",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
   },
   {
    "m": "net_assets",
@@ -128,7 +296,9 @@
    "src": "A13",
    "row": "Total net assets",
    "col": "Current fiscal year (March 31, 2025)",
-   "quote": "Total net assets                                                          195,081                  226,303"
+   "quote": "Total net assets                                                          195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
   },
   {
    "m": "net_assets",
@@ -138,7 +308,33 @@
    "src": "A13",
    "row": "Total net assets",
    "col": "Previous fiscal year (March 31, 2024)",
-   "quote": "Total net assets                                                          195,081                  226,303"
+   "quote": "Total net assets                                                          195,081                  226,303",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "3,766",
+   "factor": 1,
+   "src": "A9",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2025",
+   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 9
+  },
+  {
+   "m": "employees",
+   "period": "prior",
+   "raw": "3,531",
+   "factor": 1,
+   "src": "A9",
+   "row": "No. of employees (consolidated)",
+   "col": "March 31, 2024",
+   "quote": "No. of employees (consolidated)             3,152       3,206       3,332       3,531       3,766",
+   "file": "2025Q1_earnings_Capcom_Financial_Results.txt",
+   "page": 9
   }
  ]
 }

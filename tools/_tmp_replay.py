@@ -28,5 +28,21 @@ def replay(slug, q):
     for c in conflicts: print("  CONFLICT", c, flush=True)
     return fs, conflicts
 
+def clear_stale(slug, q):
+    """Remove other units' pre-contract sealed answers so --facts-refresh
+    re-reads the official blocks instead of short-circuiting on empty files."""
+    d, bs = Q.batches(slug, q)
+    dd = Q.d_of(slug, q)
+    n = 0
+    for i in range(len(bs)):
+        if not Q.fact_blocks(bs[i]): continue
+        p = dd / "facts" / f"{i:04d}.json"
+        if p.exists() and not Q.load(p).get("facts"):
+            p.unlink(); n += 1
+    return n
+
 if __name__ == "__main__":
-    replay(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == "--clear-stale":
+        print("CLEAR", sys.argv[2], sys.argv[3], clear_stale(sys.argv[2], sys.argv[3]))
+    else:
+        replay(sys.argv[1], sys.argv[2])

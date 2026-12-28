@@ -1,3 +1,196 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "297.6",
+   "factor": 1000,
+   "src": "D.1",
+   "row": "net sales",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "¥297.6 billion (down ¥26.9 billion YoY)",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "54.7",
+   "factor": 1000,
+   "src": "D.1",
+   "row": "Operating income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "Operating income was ¥54.7 billion.",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "64.4",
+   "factor": 1000,
+   "src": "D.1",
+   "row": "ordinary income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "ordinary income of ¥64.4 billion (up",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "29.6",
+   "factor": 1000,
+   "src": "D.1",
+   "row": "profit attributable to owners of parent",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "¥29.6 billion (up ¥5.2 billion YoY).",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "18.4%",
+   "factor": 1,
+   "src": "D.1",
+   "row": "Operating margin",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "Operating margin was 18.4%, up 5.9",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "12.5%",
+   "factor": 1,
+   "src": "D.1",
+   "row": "Operating margin",
+   "col": "FY2025/3 (prior fiscal year full year)",
+   "quote": "percentage points from 12.5% in FY2025/3, and the results were",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 1
+  },
+  {
+   "m": "sub_hd_rev",
+   "period": "current",
+   "raw": "76.5",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "net sales",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "net sales were ¥76.5 billion, up ¥1.4 billion YoY, and",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_hd_op",
+   "period": "current",
+   "raw": "14.1",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "operating income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "operating income was ¥14.1 billion, up ¥10.8 billion YoY.",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_mmo_rev",
+   "period": "current",
+   "raw": "41.0",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "In MMOs, net sales",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "In MMOs, net sales were ¥41.0 billion (down ¥14.5 billion YoY),",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_mmo_op",
+   "period": "current",
+   "raw": "15.1",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "operating income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "and operating income was ¥15.1 billion (down ¥6.8 billion YoY).",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_smart_rev",
+   "period": "current",
+   "raw": "55.2",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "In Smart Devices/PC Browser, net sales",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "In Smart Devices/PC Browser, net sales were ¥55.2 billion (down",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_smart_op",
+   "period": "current",
+   "raw": "14.0",
+   "factor": 1000,
+   "src": "D.2",
+   "row": "operating income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "¥20.6 billion YoY), while operating income was ¥14.0 billion (up",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "current",
+   "raw": "25.0",
+   "factor": 1000,
+   "src": "D.3",
+   "row": "In the Merchandising segment, net sales",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "In the Merchandising segment, net sales were ¥25.0 billion and",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_md_op",
+   "period": "current",
+   "raw": "11.2",
+   "factor": 1000,
+   "src": "D.3",
+   "row": "operating income",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "operating income was ¥11.2 billion, representing substantial",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 5
+  },
+  {
+   "m": "units_total",
+   "period": "current",
+   "raw": "26.68",
+   "factor": 1,
+   "src": "D.2",
+   "row": "Total unit sales in the Digital Entertainment segment",
+   "col": "FY2026/3 (fiscal year ended March 31, 2026; consolidated full-year results)",
+   "quote": "Total unit sales in the Digital Entertainment segment were 26.68",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  },
+  {
+   "m": "units_total",
+   "period": "prior",
+   "raw": "25.45",
+   "factor": 1,
+   "src": "D.2",
+   "row": "Total unit sales in the Digital Entertainment segment",
+   "col": "FY2025/3 (prior fiscal year full year)",
+   "quote": "million units, up from 25.45 million units in FY2025/3. By region,",
+   "file": "2026Q1_transcript_Square Enix_Briefing.txt",
+   "page": 3
+  }
+ ]
 }

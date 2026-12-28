@@ -1,0 +1,342 @@
+CONFLICT_DETAIL capcom Adjustments*                   -59             -       -69          -       -87            -       -96            -   -110          -    -126           -        -15 ('seg_adj', 'current') src0 A13 vals [-11000.0, 11013.0]
+  X A21 (11,013) -1.0 11013.0 col Current fiscal year (From April 1, 2024 to March 31, 2025) / Adjustmen row Operating income (loss) coarse None rank (-1.0, 0, 3) quote Operating income (loss)         65,172        2,432        6,701      74,306    
+  X B5 -110 100 -11000.0 col Operating income / 25/3 row Adjustments* coarse None rank (-100.0, 0, 1) quote Adjustments*                   -59             -       -69          -       -87 
+CONFLICT_DETAIL capcom Adjustments*                   -59             -       -69          -       -87            -       -96            -   -110          -    -126           -        -15 ('seg_adj', 'prior') src0 A13 vals [-9600.0, 9619.0]
+  X A20 (9,619) -1.0 9619.0 col Previous fiscal year (From April 1, 2023 to March 31, 2024) / Adjustme row Operating income (loss) coarse None rank (-1.0, 0, 3) quote Operating income (loss)         59,831        1,868        4,117      65,817    
+  X B5 -96 100 -9600.0 col Operating income / 24/3 row Adjustments* coarse None rank (-100.0, 0, 1) quote Adjustments*                   -59             -       -69          -       -87 
+CONFLICT_DETAIL capcom Adjustments (*1)                -122             -        -137             -        -14 ('seg_adj', 'current') src0 A13 vals [-12200.0, 12203.0]
+  X A22 (12,203) -1.0 12203.0 col Current fiscal year (From April 1, 2025 to March 31, 2026) / Adjustmen row Operating profit (loss) coarse None rank (-1.0, 0, 3) quote Operating profit (loss)         70,618      3,201     10,033     83,853      3,6
+  X B13 -122 100 -12200.0 col 26/3 row Adjustments (*1) coarse None rank (-100.0, 0, 1) quote Adjustments (*1)                -122             -        -137             -    
+CONFLICT_DETAIL cdprojekt Equity
+2 484 354
+2 403 223
+5
+76
+015
+552 71
+9 ('equity', 'prior') src0 A3 vals [2030.807, 2403.223]
+  X A15 2030807 0.001 2030.807 col Total equity row Equity as at 30.06.2023 coarse None rank (-0.001, 3, 3) quote Equity as at 30.06.20 23 99 911 1 714 6 04 116 700 - 12 98 4 208 ( 3 819 ) 90 21
+  X A2 2403223 0.001 2403.223 col PLN 31.12.2023* row Equity coarse None rank (-0.001, 3, 3) quote Equity 2 484 354 2 403 223 5 76 015 552 71 9
+CONFLICT_DETAIL cdprojekt 120 111        159 742 ('opex', 'current') src0 D13 vals [159.742, 291.756]
+  X A64 291756 0.001 291.756 col 01.01.2024–30.06.2024 row Total coarse None rank (-0.001, 3, 3) quote Total 291 756 25 2 382
+  X C5 159742 0.001 159.742 col CD PROJEKT GROUP H1 2024 row Operating costs coarse None rank (-0.001, 3, 3) quote 120 111        159 742
+CONFLICT_DETAIL cdprojekt 120 111        159 742 ('opex', 'prior') src0 D13 vals [120.111, 252.382]
+  X A64 252382 0.001 252.382 col 01.01.2023–30.06.2023* row Total coarse None rank (-0.001, 3, 3) quote Total 291 756 25 2 382
+  X C5 120111 0.001 120.111 col CD PROJEKT GROUP H1 2023 row Operating costs coarse None rank (-0.001, 3, 3) quote 120 111        159 742
+CONFLICT_DETAIL cdprojekt 3 503 320         3 787 693          284 373            8% ('total_assets', 'current') src0 A3 vals [3779.696, 3787.693]
+  X A10 3787693 0.001 3787.693 col 30.06.2026 row TOTAL ASSETS coarse None rank (-0.001, 3, 3) quote TOTAL ASSETS 3 787 69 3 3 503 320
+  X A87 3779696 0.001 3779.696 col 30.06.2026 row TOTAL ASSETS coarse None rank (-0.001, 3, 3) quote TOTAL ASSETS 3 779 6 96 3 507 416
+  X B2 3787693 0.001 3787.693 col 30.06.2026 row Total assets coarse None rank (-0.001, 3, 2) quote Total asset s 3 787 693
+  X B10 3787693 0.001 3787.693 col 30.06.2026 row TOTAL ASSETS coarse None rank (-0.001, 3, 2) quote TOTAL ASSETS 3 787 69 3
+  X B87 3779696 0.001 3779.696 col 30.06.2026 row TOTAL ASSETS coarse None rank (-0.001, 3, 3) quote TOTAL ASSETS 3 779 6 96 3 507 416
+  X C18 3787693 0.001 3787.693 col 30.06.2026 row Total assets coarse None rank (-0.001, 3, 3) quote 3 503 320         3 787 693          284 373            8%
+CONFLICT_DETAIL cdprojekt Sales revenue                                                                 355 021           435 308             80 287           23% ('rev', 'prior') src0 A7 vals [355.021, 355.023]
+  X A1 355021 0.001 355.021 col PLN 01.01.2025–30.06.2025* row Net sales of products, goods for resale, and  coarse None rank (-0.001, 3, 3) quote Net sale s of produc ts , goods f or resale, and mate rials 435 308 355 021 102 
+  X A32 355021 0.001 355.021 col 01.01.2025 – 30.06.2025* in PLN row Total coarse None rank (-0.001, 3, 3) quote Total 435 308 100% 355 0 21 100%
+  X A84 355023 0.001 355.023 col 01.01.2025–30.06.2025* row Sales revenue coarse None rank (-0.001, 3, 3) quote Sales revenue 435 308 355 023
+  X B1 355021 0.001 355.021 col PLN 01.01.2025–30.06.2025* row Net sales of products, goods for resale, and  coarse None rank (-0.001, 3, 3) quote Net sale s of produc ts , goods f or resale, and mate rials 435 308 355 021
+  X B32 355021 0.001 355.021 col 01.01.2025 – 30.06.2025* in PLN row Total coarse None rank (-0.001, 3, 3) quote Total 435 308 100% 355 0 21 100%
+  X B84 355023 0.001 355.023 col 01.01.2025 – 30.06.2025* row Sales revenue coarse None rank (-0.001, 3, 3) quote Sales revenue 435 308 355 023
+  X C16 355021 0.001 355.021 col H1 2025* row Sales revenue coarse None rank (-0.001, 3, 3) quote Sales revenue                                                                 35
+CONFLICT_DETAIL cdprojekt EBIT                                                                                166 208           245 339               79 131           48% ('ebit', 'prior') src0 A7 vals [166.208, 169.387]
+  X A1 166208 0.001 166.208 col PLN 01.01.2025–30.06.2025* row Operating profit coarse None rank (-0.001, 3, 3) quote Operatin g profit 245 339 166 208 57 697 39 378
+  X A27 166208 0.001 166.208 col 01.01.2025 – 30.06.2025 restated data row Operating profit coarse None rank (-0.001, 3, 2) quote Operating profit 1 68 06 2 (1 854) 166 2 08
+  X B1 166208 0.001 166.208 col PLN 01.01.2025–30.06.2025* row Operating profit coarse None rank (-0.001, 3, 3) quote Operatin g profit 245 339 166 208
+  X B7 166208 0.001 166.208 col 01.01.2025 – 30.06.2025* row Operating profit coarse None rank (-0.001, 3, 3) quote Operating profit 245 339 166 208
+  X B27 166208 0.001 166.208 col 01.01.2025 – 30.06.2025 restated data row Operating profit coarse None rank (-0.001, 3, 2) quote Operating profit 1 68 06 2 (1 854) 166 2 08
+  X B97 169387 0.001 169.387 col 01.01.2025 – 30.06.2025 restated data row Operating profit coarse None rank (-0.001, 3, 3) quote Operating profit 170 311 (924 ) 169 387
+  X C16 166208 0.001 166.208 col H1 2025* row EBIT coarse None rank (-0.001, 3, 3) quote EBIT                                                                            
+CONFLICT_DETAIL cdprojekt Profit before ta
+x
+20
+5
+073
+-
+205
+073 ('pbt', 'prior') src0 A7 vals [201.863, 205.073]
+  X A1 201863 0.001 201.863 col PLN 01.01.2025–30.06.2025* row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit before tax 274 612 201 863 64 581 47 8 26
+  X A27 201863 0.001 201.863 col 01.01.2025 – 30.06.2025 restated data row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit before ta x 201 094 7 69 201 863
+  X B1 201863 0.001 201.863 col PLN 01.01.2025–30.06.2025* row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit b efore tax 274 612 201 863
+  X B7 201863 0.001 201.863 col 01.01.2025 – 30.06.2025* row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit before ta x 274 612 201 863
+  X B27 201863 0.001 201.863 col 01.01.2025 – 30.06.2025 restated data row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit before ta x 201 094 7 69 201 863
+  X B97 205073 0.001 205.073 col 01.01.2025 – 30.06.2025 restated data row Profit before tax coarse None rank (-0.001, 3, 3) quote Profit before ta x 20 5 073 - 205 073
+CONFLICT_DETAIL cdprojekt Net proﬁt on continuing operations                                                              181 627           249 107              67 480            37% ('np_cont', 'prior') src0 A7 vals [181.627, 184.376]
+  X A1 181627 0.001 181.627 col PLN 01.01.2025–30.06.2025* row Net profit on continuing operations coarse None rank (-0.001, 3, 3) quote Net p rofit on cont inuing operat ions 249 107 181 627
+  X A27 181627 0.001 181.627 col 01.01.2025 – 30.06.2025 restated data row Net profit on continuing operations coarse None rank (-0.001, 3, 3) quote Net p rofit on continu ing op erations 154 956 26 671 181 627
+  X B1 181627 0.001 181.627 col PLN 01.01.2025–30.06.2025* row Net profit on continuing operations coarse None rank (-0.001, 3, 3) quote Net profit on cont inuing operat ions 249 107 181 627
+  X B7 181627 0.001 181.627 col 01.01.2025 – 30.06.2025* row Net profit on continuing operations coarse None rank (-0.001, 3, 3) quote Net p rofit on continu ing op erations 249 107 181 6 27
+  X B27 181627 0.001 181.627 col 01.01.2025 – 30.06.2025 restated data row Net profit on continuing operations coarse None rank (-0.001, 3, 3) quote Net p rofit on continu ing op erations 154 956 26 671 181 627
+  X B97 184376 0.001 184.376 col 01.01.2025 – 30.06.2025 restated data row Net profit from continuing operations coarse None rank (-0.001, 3, 2) quote Net profit from continuing o pera tions 158 58 4 25 79 2 184 37 6
+  X C16 181627 0.001 181.627 col H1 2025* row Net proﬁt on continuing operations coarse None rank (-0.001, 3, 3) quote Net proﬁt on continuing operations                                              
+CONFLICT_DETAIL cdprojekt Net profit
+1
+58
+584
+25
+792
+184
+37
+6 ('np', 'prior') src0 A7 vals [180.748, 184.376]
+  X A2 180748 0.001 180.748 col PLN 01.01.2025–30.06.2025* row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 249 107 180 748 58 583 42 823
+  X A28 180748 0.001 180.748 col 01.01.2025 – 30.06.2025 restated data row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 154 956 25 79 2 180 748
+  X B2 180748 0.001 180.748 col PLN 01.01.2025–30.06.2025* row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 249 107 180 748
+  X B7 180748 0.001 180.748 col 01.01.2025 – 30.06.2025* row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 249 107 180 748
+  X B27 180748 0.001 180.748 col 01.01.2025 – 30.06.2025 restated data row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 154 956 25 792 1 80 74 8
+  X B97 184376 0.001 184.376 col 01.01.2025 – 30.06.2025 restated data row Net profit coarse None rank (-0.001, 3, 3) quote Net profit 1 58 584 25 792 184 37 6
+CONFLICT_DETAIL cdprojekt Sales of prod
+ucts
+421
+040
+336 077 ('rev_products', 'prior') src0 A7 vals [336.075, 336.077]
+  X A26 336075 0.001 336.075 col 01.01.2025 – 30.06.2025 restated data row Sales of products coarse None rank (-0.001, 3, 3) quote Sales of prod ucts 339 007 (2 932) 336 075
+  X A84 336077 0.001 336.077 col 01.01.2025–30.06.2025* row Sales of products coarse None rank (-0.001, 3, 3) quote Sales of prod ucts 421 040 336 077
+  X B26 336075 0.001 336.075 col 01.01.2025 – 30.06.2025 restated data row Sales of products coarse None rank (-0.001, 3, 3) quote Sales of prod ucts 339 007 (2 932) 336 075
+  X B84 336077 0.001 336.077 col 01.01.2025 – 30.06.2025* row Sales of products coarse None rank (-0.001, 3, 3) quote Sales of prod ucts 421 040 336 077
+CONFLICT_DETAIL cdprojekt Operating costs                                                                      150 817            160 579              9 762            6% ('opex', 'current') src0 D13 vals [160.579, 196.043]
+  X B34 196043 0.001 196.043 col 01.01.2026 – 30.06.2026 (Note 3. Operating expenses) row Total coarse None rank (-0.001, 3, 3) quote Total 196 043 193 000
+  X C16 160579 0.001 160.579 col H1 2026 row Operating costs coarse None rank (-0.001, 3, 3) quote Operating costs                                                                 
+CONFLICT_DETAIL cdprojekt Operating costs                                                                      150 817            160 579              9 762            6% ('opex', 'prior') src0 D13 vals [150.817, 193.0]
+  X B34 193000 0.001 193.0 col 01.01.2025 – 30.06.2025* (Note 3. Operating expenses) row Total coarse None rank (-0.001, 0, 3) quote Total 196 043 193 000
+  X C16 150817 0.001 150.817 col H1 2025* row Operating costs coarse None rank (-0.001, 3, 3) quote Operating costs                                                                 
+CONFLICT_DETAIL dena Total liabilities                                                     114,949                    115,683 ('total_liab', 'current') src0 A6 vals [115638.0, 115683.0]
+  X A8 115,638 1 115638.0 col at the end of the fiscal year ended March 31, 2024 row Total liabilities coarse None rank (-1.0, 0, 1) quote the end of the previous fiscal year to ¥115,638 million.
+  X A23 115,683 1 115683.0 col As of March 31, 2024 row Total liabilities coarse None rank (-1.0, 0, 1) quote Total liabilities                                                     114,949   
+CONFLICT_DETAIL dena Segment profit (loss) *1           2,380          (797)       7,484        (2,631)        (505)          77         6,008 ('seg_live_op', 'prior') src0 A16 vals [-797.0, 797.0]
+  X A5 797 -1 -797.0 col for the same period of the previous fiscal year row Live Streaming Business segment loss coarse None rank (-1.0, 0, 1) quote was ¥2,265 million, compared with segment loss of ¥797 million for the same peri
+  X A15 (797) -1.0 797.0 col Live Streaming Business, For the six months ended September 30, 2024 ( row Segment profit (loss) *1 coarse None rank (-1.0, 0, 2) quote Segment profit (loss) *1           2,380          (797)       7,484        (2,63
+CONFLICT_DETAIL dena Segment profit (loss) *1          21,026          (376)       5,044        (3,545)        (776)          22       21,395 ('seg_live_op', 'prior') src0 A16 vals [-376.0, 376.0]
+  X A5 376 -1 -376.0 col for the same period of the previous fiscal year row segment loss coarse None rank (-1.0, 0, 1) quote ¥3,302 million, compared with segment loss of ¥376 million for the same period o
+  X A15 (376) -1.0 376.0 col For the nine months ended December 31, 2024, Live Streaming Business row Segment profit (loss) *1 coarse None rank (-1.0, 0, 2) quote Segment profit (loss) *1          21,026          (376)       5,044        (3,54
+CONFLICT_DETAIL gungho     105.7                  91.3                                        85.8                                                        84.8                              75.0               77.5                         62.6           66.5                        64.4               66.5                     64.9                                     57.3                                  43.2 ('op', 'prior') src0 A7 vals [6440.0, 6490.0]
+  X B19 64.9 100 6490.0 col 2023.1Q row Operating Profit coarse None rank (-100.0, 0, 1) quote 64.9                                     57.3                                  4
+  X B19 64.4 100 6440.0 col 2023.1Q row Operating Profit coarse None rank (-100.0, 0, 1) quote     105.7                  91.3                                        85.8     
+CONFLICT_DETAIL gungho 16,888 ('rev_gravity', 'current') src0 B27 vals [14373.0, 16888.0]
+  X B23 14,373 1 14373.0 col 1Q row Gravity coarse None rank (-1.0, 0, 1) quote 14,373
+  X B23 16,888 1 16888.0 col 1Q 2026 (Units: Millions of Yen) row Gravity coarse None rank (-1.0, 0, 1) quote 16,888
+CONFLICT_DETAIL gungho 13,536 ('rev_gravity', 'prior') src0 B27 vals [11893.0, 13536.0]
+  X B23 11,893 1 11893.0 col 1Q row Gravity coarse None rank (-1.0, 0, 1) quote 11,893
+  X B23 13,536 1 13536.0 col 1Q 2025 (Units: Millions of Yen) row Gravity coarse None rank (-1.0, 0, 1) quote 13,536
+CONFLICT_DETAIL gungho 9,705 ('rev_ex_gravity', 'current') src0 B27 vals [8634.0, 9705.0]
+  X B23 8,634 1 8634.0 col 1Q row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 8,634
+  X B23 9,705 1 9705.0 col 1Q 2026 (Units: Millions of Yen) row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 9,705
+CONFLICT_DETAIL gungho 10,239 ('rev_ex_gravity', 'prior') src0 B27 vals [7752.0, 10239.0]
+  X B23 7,752 1 7752.0 col 1Q row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 7,752
+  X B23 10,239 1 10239.0 col 1Q 2025 (Units: Millions of Yen) row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 10,239
+CONFLICT_DETAIL gungho 13,536 ('rev_gravity', 'prior') src0 B27 vals [13536.0, 16888.0]
+  X B27 16,888 1 16888.0 col 2025 3Q row Gravity coarse None rank (-1.0, 0, 1) quote 16,888
+  X B27 13,536 1 13536.0 col 2025 3Q row Gravity coarse None rank (-1.0, 0, 1) quote 13,536
+CONFLICT_DETAIL gungho 10,239 ('rev_ex_gravity', 'prior') src0 B27 vals [9705.0, 10239.0]
+  X B27 9,705 1 9705.0 col 2025 3Q row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 9,705
+  X B27 10,239 1 10239.0 col 2025 3Q row Excluding Gravity coarse None rank (-1.0, 0, 1) quote 10,239
+CONFLICT_DETAIL koeitecmo Sum 計                                                    18,653     16,109     14,677     28,978     18,297     21,425     21,413     23,448     17,607      17,590      17,379      30,574          78,417        84,584        83,150           90,000          92,000 ('rev', 'current') src0 A5 vals [30574.0, 83150.0]
+  X A6 83,150 1 83150.0 col For the fiscal year ended March 31, 2025 row Net sales coarse None rank (-1.0, 0, 1) quote Net sales                                                                   84,5
+  X C1.2 30,574 1 30574.0 col FY24 4Q row Sum 計 coarse None rank (-1.0, 0, 3) quote Sum 計                                                    18,653     16,109     1
+CONFLICT_DETAIL koeitecmo Sum 計                                                    18,653     16,109     14,677     28,978     18,297     21,425     21,413     23,448     17,607      17,590      17,379      30,574          78,417        84,584        83,150           90,000          92,000 ('rev', 'prior') src0 A5 vals [23448.0, 84584.0]
+  X A6 84,584 1 84584.0 col For the fiscal year ended March 31, 2024 row Net sales coarse None rank (-1.0, 0, 1) quote Net sales                                                                   84,5
+  X C1.2 23,448 1 23448.0 col FY23 4Q row Sum 計 coarse None rank (-1.0, 0, 3) quote Sum 計                                                    18,653     16,109     1
+CONFLICT_DETAIL konami Digital Entertainment              213.4      249.1      35.7  +16.7%     233.0 ('seg_de_rev', 'current') src0 A4 vals [248462.0, 249100.0, 249121.0]
+  X A5 249,121 1 249121.0 col Year ended March 31, 2024 row Digital Entertainment coarse None rank (-1.0, 0, 1) quote    Digital Entertainment                                ¥213,432                
+  X A20 248,462 1 248462.0 col Digital Entertainment (For the year ended March 31, 2024) row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥248,462       ¥24,916       ¥39,636       ¥47,300      
+  X B25 249,121 1 249121.0 col Digital Entertainment, For the year ended March 31, 2024 row Total coarse None rank (-1.0, 0, 3) quote Total               249,121       26,427       39,729       47,631      362,908 
+  X B54 248,462 1 248462.0 col Total revenue / For the fiscal year ended March 31, 2024 row Digital Entertainment coarse None rank (-1.0, 0, 3) quote Digital Entertainment           ¥     184,527    ¥      33,051    ¥      20,353 
+  X C5 249.1 1000 249100.0 col FY2024 Actual / 12 months ended March 2024 row Digital Entertainment coarse None rank (-1000.0, 0, 3) quote Digital Entertainment              213.4      249.1      35.7  +16.7%     233.0
+CONFLICT_DETAIL konami Digital Entertainment              213.4      249.1      35.7  +16.7%     233.0 ('seg_de_rev', 'prior') src0 A4 vals [212750.0, 213400.0, 213432.0]
+  X A5 213,432 1 213432.0 col Year ended March 31, 2023 row Digital Entertainment coarse None rank (-1.0, 0, 1) quote    Digital Entertainment                                ¥213,432                
+  X A19 212,750 1 212750.0 col Digital Entertainment / For the year ended March 31, 2023 row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥212,750       ¥17,964       ¥38,453       ¥45,154      
+  X B24 213,432 1 213432.0 col Digital Entertainment, For the year ended March 31, 2023 row Total coarse None rank (-1.0, 0, 3) quote Total               213,432       19,533       38,573       45,473      317,011 
+  X B54 212,750 1 212750.0 col Total revenue / For the fiscal year ended March 31, 2023 row Digital Entertainment coarse None rank (-1.0, 0, 3) quote Digital Entertainment           ¥     153,578    ¥      33,742    ¥      16,236 
+  X C5 213.4 1000 213400.0 col FY2023 Actual / 12 months ended March 2023 row Digital Entertainment coarse None rank (-1000.0, 0, 3) quote Digital Entertainment              213.4      249.1      35.7  +16.7%     233.0
+CONFLICT_DETAIL konami Revenue                19.5       26.4      6.9  +35.3%       36.0 ('seg_arcade_rev', 'current') src0 A4 vals [24916.0, 26400.0, 26427.0, 39729.0]
+  X A5 26,427 1 26427.0 col Year ended March 31, 2024 row Amusement coarse None rank (-1.0, 0, 1) quote   Amusement                                           19,533                    
+  X A20 24,916 1 24916.0 col Amusement (For the year ended March 31, 2024) row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥248,462       ¥24,916       ¥39,636       ¥47,300      
+  X B25 39,729 1 39729.0 col Amusement, For the year ended March 31, 2024 row Total coarse None rank (-1.0, 0, 3) quote Total               249,121       26,427       39,729       47,631      362,908 
+  X B54 24,916 1 24916.0 col Total revenue / For the fiscal year ended March 31, 2024 row Amusement coarse None rank (-1.0, 0, 1) quote Amusement                           24,916                       -              
+  X C13 26.4 1000 26400.0 col Amusement FY2024 Actual 12 months ended March 2024 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                19.5       26.4      6.9  +35.3%       36.0
+CONFLICT_DETAIL konami Revenue                19.5       26.4      6.9  +35.3%       36.0 ('seg_arcade_rev', 'prior') src0 A4 vals [17964.0, 19500.0, 19533.0, 38573.0]
+  X A5 19,533 1 19533.0 col Year ended March 31, 2023 row Amusement coarse None rank (-1.0, 0, 1) quote   Amusement                                           19,533                    
+  X A19 17,964 1 17964.0 col Amusement / For the year ended March 31, 2023 row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥212,750       ¥17,964       ¥38,453       ¥45,154      
+  X B24 38,573 1 38573.0 col Amusement, For the year ended March 31, 2023 row Total coarse None rank (-1.0, 0, 3) quote Total               213,432       19,533       38,573       45,473      317,011 
+  X B54 17,964 1 17964.0 col Total revenue / For the fiscal year ended March 31, 2023 row Amusement coarse None rank (-1.0, 0, 3) quote Amusement                           16,970                       -              
+  X C13 19.5 1000 19500.0 col Amusement FY2023 Actual 12 months ended March 2023 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                19.5       26.4      6.9  +35.3%       36.0
+CONFLICT_DETAIL konami Revenue                38.6       39.7      1.2   +3.0%       40.0 ('seg_gs_rev', 'current') src0 A4 vals [26427.0, 39636.0, 39700.0, 39729.0]
+  X A5 39,729 1 39729.0 col Year ended March 31, 2024 row Gaming & Systems coarse None rank (-1.0, 0, 1) quote   Gaming & Systems                                    38,573                    
+  X A20 39,636 1 39636.0 col Gaming & Systems (For the year ended March 31, 2024) row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥248,462       ¥24,916       ¥39,636       ¥47,300      
+  X B25 26,427 1 26427.0 col Gaming & Systems, For the year ended March 31, 2024 row Total coarse None rank (-1.0, 0, 3) quote Total               249,121       26,427       39,729       47,631      362,908 
+  X B54 39,636 1 39636.0 col Total revenue / For the fiscal year ended March 31, 2024 row Gaming & Systems coarse None rank (-1.0, 0, 3) quote Gaming & Systems                                   -           32,100           
+  X C5 39.7 1000 39700.0 col FY2024 Actual / 12 months ended March 2024 row Gaming & Systems coarse None rank (-1000.0, 0, 1) quote Gaming & Systems                 38.6       39.7       1.2   +3.0%       39.0
+  X C14 39.7 1000 39700.0 col Gaming & Systems FY2024 Actual 12 months ended March 2024 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                38.6       39.7      1.2   +3.0%       40.0
+CONFLICT_DETAIL konami Revenue                38.6       39.7      1.2   +3.0%       40.0 ('seg_gs_rev', 'prior') src0 A4 vals [19533.0, 38453.0, 38573.0, 38600.0]
+  X A5 38,573 1 38573.0 col Year ended March 31, 2023 row Gaming & Systems coarse None rank (-1.0, 0, 1) quote   Gaming & Systems                                    38,573                    
+  X A19 38,453 1 38453.0 col Gaming & Systems / For the year ended March 31, 2023 row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥212,750       ¥17,964       ¥38,453       ¥45,154      
+  X B24 19,533 1 19533.0 col Gaming & Systems, For the year ended March 31, 2023 row Total coarse None rank (-1.0, 0, 3) quote Total               213,432       19,533       38,573       45,473      317,011 
+  X B54 38,453 1 38453.0 col Total revenue / For the fiscal year ended March 31, 2023 row Gaming & Systems coarse None rank (-1.0, 0, 3) quote Gaming & Systems                                   -           32,443           
+  X C5 38.6 1000 38600.0 col FY2023 Actual / 12 months ended March 2023 row Gaming & Systems coarse None rank (-1000.0, 0, 1) quote Gaming & Systems                 38.6       39.7       1.2   +3.0%       39.0
+  X C14 38.6 1000 38600.0 col Gaming & Systems FY2023 Actual 12 months ended March 2023 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                38.6       39.7      1.2   +3.0%       40.0
+CONFLICT_DETAIL konami Revenue                45.5       47.6      2.2   +4.7%       49.0 ('seg_sports_rev', 'current') src0 A4 vals [47300.0, 47600.0, 47631.0]
+  X A5 47,631 1 47631.0 col Year ended March 31, 2024 row Sports coarse None rank (-1.0, 0, 1) quote   Sports                                                45,473                  
+  X A20 47,300 1 47300.0 col Sports (For the year ended March 31, 2024) row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥248,462       ¥24,916       ¥39,636       ¥47,300      
+  X B25 47,631 1 47631.0 col Sports, For the year ended March 31, 2024 row Total coarse None rank (-1.0, 0, 3) quote Total               249,121       26,427       39,729       47,631      362,908 
+  X B54 47,300 1 47300.0 col Total revenue / For the fiscal year ended March 31, 2024 row Sports coarse None rank (-1.0, 0, 1) quote Sports                                47,300                       -            
+  X C5 47.6 1000 47600.0 col FY2024 Actual / 12 months ended March 2024 row Sports coarse None rank (-1000.0, 0, 1) quote Sports                           45.5       47.6       2.2   +4.7%       47.5
+  X C15 47.6 1000 47600.0 col Sports FY2024 Actual 12 months ended March 2024 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                45.5       47.6      2.2   +4.7%       49.0
+CONFLICT_DETAIL konami Revenue                45.5       47.6      2.2   +4.7%       49.0 ('seg_sports_rev', 'prior') src0 A4 vals [45154.0, 45473.0, 45500.0]
+  X A5 45,473 1 45473.0 col Year ended March 31, 2023 row Sports coarse None rank (-1.0, 0, 1) quote   Sports                                                45,473                  
+  X A19 45,154 1 45154.0 col Sports / For the year ended March 31, 2023 row External customers coarse None rank (-1.0, 0, 3) quote External customers      ¥212,750       ¥17,964       ¥38,453       ¥45,154      
+  X B24 45,473 1 45473.0 col Sports, For the year ended March 31, 2023 row Total coarse None rank (-1.0, 0, 3) quote Total               213,432       19,533       38,573       45,473      317,011 
+  X B54 45,154 1 45154.0 col Total revenue / For the fiscal year ended March 31, 2023 row Sports coarse None rank (-1.0, 0, 1) quote Sports                                45,154                       -            
+  X C5 45.5 1000 45500.0 col FY2023 Actual / 12 months ended March 2023 row Sports coarse None rank (-1000.0, 0, 1) quote Sports                           45.5       47.6       2.2   +4.7%       47.5
+  X C15 45.5 1000 45500.0 col Sports FY2023 Actual 12 months ended March 2023 row Revenue coarse None rank (-1000.0, 0, 1) quote Revenue                45.5       47.6      2.2   +4.7%       49.0
+CONFLICT_DETAIL konami Business profit              2.8         5.2      2.4  +86.4%         8.0 ('seg_arcade_bp', 'current') src0 A18 vals [5187.0, 5200.0, 6213.0]
+  X A6 5,187 1 5187.0 col business profit for the fiscal year ended March 31, 2024 row Amusement coarse None rank (-1.0, 0, 3) quote fiscal year ended March 31, 2024 amounted to ¥5,187 million (a year-on-year incr
+  X A20 5,187 1 5187.0 col Amusement (For the year ended March 31, 2024) row Business profit coarse None rank (-1.0, 0, 3) quote Business profit           ¥79,363        ¥5,187        ¥6,213        ¥2,328     
+  X B25 6,213 1 6213.0 col Amusement, For the year ended March 31, 2024 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit                 79,363        5,187        6,213        2,328   
+  X C13 5.2 1000 5200.0 col Amusement FY2024 Actual 12 months ended March 2024 row Business profit coarse None rank (-1000.0, 0, 1) quote Business profit              2.8         5.2      2.4  +86.4%         8.0
+CONFLICT_DETAIL konami Business profit              5.2         6.2      1.0  +20.2%         7.5 ('seg_gs_bp', 'current') src0 A18 vals [5187.0, 6200.0, 6213.0]
+  X A7 6,213 1 6213.0 col business profit for the fiscal year ended March 31, 2024 row Gaming & Systems coarse None rank (-1.0, 0, 3) quote fiscal year ended March 31, 2024 amounted to ¥6,213 million (a year-on-year incr
+  X A20 6,213 1 6213.0 col Gaming & Systems (For the year ended March 31, 2024) row Business profit coarse None rank (-1.0, 0, 3) quote Business profit           ¥79,363        ¥5,187        ¥6,213        ¥2,328     
+  X B25 5,187 1 5187.0 col Gaming & Systems, For the year ended March 31, 2024 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit                 79,363        5,187        6,213        2,328   
+  X C6 6.2 1000 6200.0 col FY2024 Actual / 12 months ended March 2024 row Gaming & Systems coarse None rank (-1000.0, 0, 1) quote Gaming & Systems                   5.2        6.2       1.0  +20.2%        6.5
+  X C14 6.2 1000 6200.0 col Gaming & Systems FY2024 Actual 12 months ended March 2024 row Business profit coarse None rank (-1000.0, 0, 1) quote Business profit              5.2         6.2      1.0  +20.2%         7.5
+CONFLICT_DETAIL konami △ 8.0     2.2% ('other_inc_exp', 'current') src0 A13 vals [-8000.0, -7900.0, 7950.0]
+  X A15 (7,950) -1.0 7950.0 col Year ended March 31, 2024 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote Other income and other expenses, net                       (10,426)             
+  X B5 (7,950) -1.0 7950.0 col Fiscal year ended March 31, 2024 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote Other income and other expenses, net                  25                        
+  X B25 (7,950) -1.0 7950.0 col Consolidated, For the year ended March 31, 2024 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote expenses, net                            -                 -                 -  
+  X C4 △7.9 1000 -7900.0 col FY2024 Actual / 12 months ended March 2024 row Other income and other expenses coarse None rank (-1000.0, 0, 1) quote Other income and other expenses   △10.4    △ 7.9          2.5
+  X C18 △8.0 1000 -8000.0 col Consolidated Business Performance FY2024 (12 months ended March 2024) row Other income and other expenses coarse None rank (-1000.0, 0, 1) quote △ 8.0     2.2%
+CONFLICT_DETAIL konami Other income and other expenses      △10.4     3.3% ('other_inc_exp', 'prior') src0 A13 vals [-10400.0, 10426.0]
+  X A15 (10,426) -1.0 10426.0 col Year ended March 31, 2023 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote Other income and other expenses, net                       (10,426)             
+  X B5 (10,426) -1.0 10426.0 col Fiscal year ended March 31, 2023 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote Other income and other expenses, net                  25                        
+  X B24 (10,426) -1.0 10426.0 col Consolidated, For the year ended March 31, 2023 row Other income and other expenses, net coarse None rank (-1.0, 0, 1) quote expenses, net                            -                 -                 -  
+  X C4 △10.4 1000 -10400.0 col FY2023 Actual / 12 months ended March 2023 row Other income and other expenses coarse None rank (-1000.0, 0, 1) quote Other income and other expenses   △10.4    △ 7.9          2.5
+  X C18 △10.4 1000 -10400.0 col Consolidated Business Performance FY2023 (12 months ended March 2023) row Other income and other expenses coarse None rank (-1000.0, 0, 1) quote Other income and other expenses      △10.4     3.3%
+CONFLICT_DETAIL konami Business profit              2.8         5.2      2.4  +86.4%         8.0 ('seg_arcade_bp', 'prior') src0 A18 vals [2782.0, 2800.0, 5169.0]
+  X A19 2,782 1 2782.0 col Amusement / For the year ended March 31, 2023 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit           ¥53,009        ¥2,782        ¥5,169         ¥451      
+  X B24 5,169 1 5169.0 col Amusement, For the year ended March 31, 2023 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit                 53,009        2,782        5,169         451    
+  X C13 2.8 1000 2800.0 col Amusement FY2023 Actual 12 months ended March 2023 row Business profit coarse None rank (-1000.0, 0, 1) quote Business profit              2.8         5.2      2.4  +86.4%         8.0
+CONFLICT_DETAIL konami Business profit              5.2         6.2      1.0  +20.2%         7.5 ('seg_gs_bp', 'prior') src0 A18 vals [2782.0, 5169.0, 5200.0]
+  X A19 5,169 1 5169.0 col Gaming & Systems / For the year ended March 31, 2023 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit           ¥53,009        ¥2,782        ¥5,169         ¥451      
+  X B24 2,782 1 2782.0 col Gaming & Systems, For the year ended March 31, 2023 row Business profit coarse None rank (-1.0, 0, 3) quote Business profit                 53,009        2,782        5,169         451    
+  X C6 5.2 1000 5200.0 col FY2023 Actual / 12 months ended March 2023 row Gaming & Systems coarse None rank (-1000.0, 0, 1) quote Gaming & Systems                   5.2        6.2       1.0  +20.2%        6.5
+  X C14 5.2 1000 5200.0 col Gaming & Systems FY2023 Actual 12 months ended March 2023 row Business profit coarse None rank (-1000.0, 0, 1) quote Business profit              5.2         6.2      1.0  +20.2%         7.5
+CONFLICT_DETAIL konami △             Corporate expenses and eliminations    △ 1.5                                                         2.0   △ 0.5              -    △ 5.5 ('seg_adj_bp', 'prior') src0 A18 vals [-1500.0, 1528.0]
+  X A17 (1,528) -1 1528.0 col For the six months ended September 30, 2023 / Intersegment elimination row Business profit coarse None rank (-1.0, 0, 3) quote Business profit          ¥31,032        ¥1,193        ¥3,117        ¥1,600      
+  X B6 1.5 -1000 -1500.0 col FY2024 H1 (6 months ended September 2023) row Corporate expenses and eliminations coarse None rank (-1000.0, 0, 1) quote △             Corporate expenses and eliminations    △ 1.5                      
+CONFLICT_DETAIL konami △             Corporate expenses and eliminations    △ 2.3                                                         2.9                                           △ 0.6              -    △ 5.5 ('seg_adj_bp', 'prior') src0 A18 vals [-2300.0, 2260.0]
+  X A17 (2,260) -1.0 2260.0 col For the nine months ended December 31, 2023, Intersegment eliminations row Business profit coarse None rank (-1.0, 0, 3) quote Business profit          ¥55,902        ¥2,222        ¥4,878        ¥2,079      
+  X B6 △2.3 1000 -2300.0 col FY2024 Q1-3 / 9 months ended December 2023 / （JPY in billions） row Corporate expenses and eliminations coarse None rank (-1000.0, 0, 1) quote △             Corporate expenses and eliminations    △ 2.3                      
+CONFLICT_DETAIL konami Others                  △ 0.7        0.9       1.5              -        1.0 ('seg_other_bp', 'prior') src0 A18 vals [-700.0, 667.0]
+  X A17 (667) -1.0 667.0 col For the nine months ended December 31, 2024 / Others row Business profit coarse None rank (-1.0, 0, 2) quote Business profit             ¥80,817        ¥3,249        ¥4,723        ¥1,877   
+  X B6 △0.7 1000 -700.0 col FY2025 Q1-3 9 months ended December 2024 row Others coarse None rank (-1000.0, 0, 1) quote Others                  △ 0.7        0.9       1.5              -        1.0
+CONFLICT_DETAIL konami Corporate expenses and eliminations    △ 2.9    △ 3.7                                          △ 0.8              -    △ 7.5 ('seg_adj_bp', 'prior') src0 A18 vals [-2900.0, 2856.0]
+  X A17 (2,856) -1.0 2856.0 col For the nine months ended December 31, 2024 / Adjustments row Business profit coarse None rank (-1.0, 0, 3) quote Business profit             ¥80,817        ¥3,249        ¥4,723        ¥1,877   
+  X B6 △2.9 1000 -2900.0 col FY2025 Q1-3 9 months ended December 2024 row Corporate expenses and eliminations coarse None rank (-1000.0, 0, 1) quote Corporate expenses and eliminations    △ 2.9    △ 3.7                           
+CONFLICT_DETAIL konami            Others                   △ 0.5        0.5       1.1              -        1.0 ('seg_other_bp', 'prior') src0 A18 vals [-500.0, 532.0]
+  X A17 (532) -1.0 532.0 col For the year ended March 31, 2025, Others row Business profit coarse None rank (-1.0, 0, 2) quote Business profit              ¥98,935        ¥6,470        ¥7,359        ¥2,231  
+  X C6 0.5 -1000 -500.0 col FY2025 Actual / 12 months ended March 2025 row Others coarse None rank (-1000.0, 0, 1) quote            Others                   △ 0.5        0.5       1.1              -   
+CONFLICT_DETAIL konami              Corporate expenses and eliminations    △ 5.3    △ 6.8                                           △ 1.5              -    △ 7.5 ('seg_adj_bp', 'prior') src0 A18 vals [-5300.0, 5346.0]
+  X A17 (5,346) -1.0 5346.0 col For the year ended March 31, 2025, Adjustments row Business profit coarse None rank (-1.0, 0, 3) quote Business profit              ¥98,935        ¥6,470        ¥7,359        ¥2,231  
+  X C6 5.3 -1000 -5300.0 col FY2025 Actual / 12 months ended March 2025 row Corporate expenses and eliminations coarse None rank (-1000.0, 0, 1) quote              Corporate expenses and eliminations    △ 5.3    △ 6.8              
+CONFLICT_DETAIL konami 全社及び消去                △22     △32   △10       -     △75 ('seg_adj_bp', 'prior') src0 A18 vals [-2247.0, -2200.0, 2247.0]
+  X A17 (2,247) -1.0 2247.0 col Adjustments (For the six months ended September 30, 2025) row Business profit (loss) coarse None rank (-1.0, 0, 1) quote (2,247)
+  X B15 △2,247 1 -2247.0 col 前中間連結会計期間（自　2025年４月１日　至　2025年９月30日）／調整額 row 事業利益 coarse None rank (-1.0, 0, 3) quote 事業利益                         61,378      1,777         949       1,773       1,4
+  X C6 2.2 -1000 -2200.0 col FY2026 H1 / 6 months ended September 2025 row Corporate expenses and eliminations coarse None rank (-1000.0, 0, 1) quote △             Corporate expenses and eliminations    △ 2.2                      
+  X D6 △22 100 -2200.0 col 2026年3月期 第2四半期('25/4-9) row 全社及び消去 coarse None rank (-100.0, 0, 1) quote 全社及び消去                △22     △32   △10       -     △75
+CONFLICT_DETAIL playtika Impairment charges | 68.9 | 51.3 | — ('impairment', 'current') src0 A8 vals [29.9, 68.9]
+  X A18.1 68.9 1 68.9 col Year ended December 31, (in millions), 2024 row Impairment charges coarse None rank (-1.0, 1, 1) quote Impairment charges | 68.9 | 51.3
+  X A20 68.9 1 68.9 col Year ended December 31, 2024 row Impairment charges coarse None rank (-1.0, 1, 1) quote Impairment charges | 68.9 | 51.3 | —
+  X A24 29.9 1 29.9 col fourth quarter of 2024 row impairment charge coarse None rank (-1.0, 1, 1) quote 29.9
+  X A18.2 68.9 1 68.9 col Year ended December 31, 2024 row Impairment charges coarse None rank (-1.0, 1, 1) quote Impairment charges | 68.9 | 51.3 | —
+CONFLICT_DETAIL segasammy  Sales                                  75.8         94.2       115.0 ('pp_rev', 'current') src0 A8 vals [94200.0, 94253.0, 94828.0]
+  X A5 94,253 1 94253.0 col Pachislot and Pachinko Machines, for the fiscal year ended March 31, 2 row net sales in this segment coarse None rank (-1.0, 0, 1) quote As a result, net sales in this segment were ¥94,253 million (an increase of 24.2
+  X A21 94,828 1 94828.0 col Current year (From April 1, 2022 to March 31, 2023), Pachislot and Pac row Total coarse None rank (-1.0, 0, 3) quote Total                  283,192         94,828         11,619      389,640       
+  X B3 94.2 1000 94200.0 col FY2023/3 Full Year Results row Pachislot and Pachinko Machines coarse None rank (-1000.0, 0, 1) quote Pachislot and Pachinko Machines            75.8        94.2     115.0
+  X B20 94.2 1000 94200.0 col FY2023/3 Full Year Results row Sales coarse None rank (-1000.0, 0, 1) quote  Sales                                  75.8         94.2       115.0
+CONFLICT_DETAIL segasammy Unit Sales (units)                   77,870      94,966     146,000 ('pachislot_units', 'current') src0 D15 vals [94000.0, 94966.0]
+  X A5 94 1000 94000.0 col Pachislot machines, for the fiscal year ended March 31, 2023 row overall sales coarse None rank (-1000.0, 0, 1) quote For pachislot machines, the Group recorded overall sales of 94 thousand units
+  X B20 94,966 1 94966.0 col FY2023/3 Full Year Results row Unit Sales (units) coarse None rank (-1.0, 0, 3) quote Unit Sales (units)                   77,870      94,966     146,000
+CONFLICT_DETAIL segasammy Unit Sales (units)                   77,870      94,966     146,000 ('pachislot_units', 'prior') src0 D15 vals [77000.0, 77870.0]
+  X A5 77 1000 77000.0 col Pachislot machines, for the previous fiscal year (Year ended March 31, row overall sales coarse None rank (-1000.0, 0, 1) quote 77 thousand units for the previous
+  X B20 77,870 1 77870.0 col FY2022/3 Full Year Results row Unit Sales (units) coarse None rank (-1.0, 0, 3) quote Unit Sales (units)                   77,870      94,966     146,000
+CONFLICT_DETAIL segasammy     Unit Sales (units)                   97,027     103,556      93,000 ('pachinko_units', 'current') src0 D15 vals [103000.0, 103556.0]
+  X A5 103 1000 103000.0 col Pachinko machines, for the fiscal year ended March 31, 2023 row overall sales coarse None rank (-1000.0, 0, 1) quote to overall sales of 103 thousand units (97 thousand units for the previous fisca
+  X B20 103,556 1 103556.0 col FY2023/3 Full Year Results row Unit Sales (units) coarse None rank (-1.0, 0, 3) quote     Unit Sales (units)                   97,027     103,556      93,000
+CONFLICT_DETAIL segasammy Sales                               133.2         105.0 ('pp_rev', 'current') src0 A8 vals [133200.0, 135900.0, 135969.0, 136862.0]
+  X A7 135,969 1 135969.0 col « Pachislot and Pachinko Machines », Results for the Fiscal Year Ended row net sales in this segment coarse None rank (-1.0, 0, 3) quote  As a result, net sales in this segment were ¥135,969 million (an increase of 44
+  X A21 136,862 1 136862.0 col Current year (From April 1, 2023 to March 31, 2024), Reporting segment row Total coarse None rank (-1.0, 0, 3) quote             Total                  318,343       136,862         12,389      467
+  X B3 135.9 1000 135900.0 col FY2024/3 Full Year Results row Pachislot and Pachinko Machines coarse None rank (-1000.0, 0, 1) quote 75.8        94.2       135.9
+  X B28 133.2 1000 133200.0 col FY2024/3 Results* (Full Year, Pachislot & Pachinko) row Sales coarse None rank (-1000.0, 0, 1) quote Sales                               133.2         105.0
+CONFLICT_DETAIL segasammy Unit Sales (units)                     77,870     94,966    180,090 ('pachislot_units', 'prior') src0 D15 vals [94000.0, 94966.0]
+  X A7 94 1000 94000.0 col prior fiscal year; thousand units row overall sales of pachislot machines coarse None rank (-1000.0, 0, 1) quote leading to overall sales of 180 thousand units (94 thousand units for the prior 
+  X B19 94,966 1 94966.0 col FY2023/3 Results (Full Year, Pachislot / Unit Sales) row Unit Sales (units) coarse None rank (-1.0, 0, 3) quote Unit Sales (units)                     77,870     94,966    180,090
+CONFLICT_DETAIL segasammy Unit Sales (units)                     97,027    103,556     88,236 ('pachinko_units', 'prior') src0 D15 vals [103000.0, 103556.0]
+  X A7 103 1000 103000.0 col prior fiscal year; thousand units row overall sales of pachinko machines coarse None rank (-1000.0, 0, 1) quote Group sold "P Hokuto No Ken Bokyosei", etc., leading to overall sales of 88 thou
+  X B19 103,556 1 103556.0 col FY2023/3 Results (Full Year, Pachinko / Unit Sales) row Unit Sales (units) coarse None rank (-1.0, 0, 3) quote Unit Sales (units)                     97,027    103,556     88,236
+CONFLICT_DETAIL segasammy Sales                                    75.8       94.2      135.9 ('pp_rev', 'prior') src0 A8 vals [94200.0, 94828.0]
+  X A20 94,828 1 94828.0 col Prior year (From April 1, 2022 to March 31, 2023), Reporting segment,  row Total coarse None rank (-1.0, 0, 3) quote             Total                  283,192         94,828         11,619      38
+  X B3 94.2 1000 94200.0 col FY2023/3 Full Year Results row Pachislot and Pachinko Machines coarse None rank (-1000.0, 0, 1) quote 75.8        94.2       135.9
+  X B19 94.2 1000 94200.0 col FY2023/3 Results (Full Year, Pachislot & Pachinko Machines Business) row Sales coarse None rank (-1000.0, 0, 1) quote Sales                                    75.8       94.2      135.9
+CONFLICT_DETAIL segasammy Consumer                         224.0         235.0 ('consumer_rev', 'current') src0 D11 vals [222600.0, 224000.0]
+  X B13 222.6 1000 222600.0 col FY2024/3 Full Year Results row Consumer coarse None rank (-1000.0, 0, 3) quote 158.3      187.9      222.6
+  X B28 224.0 1000 224000.0 col FY2024/3 Results* (Full Year, Entertainment Contents) row Consumer coarse None rank (-1000.0, 0, 1) quote Consumer                         224.0         235.0
+CONFLICT_DETAIL segasammy 38.2                                                                        34.8   33.0 ('ordinary_income', 'current') src0 A11 vals [33095.0, 38200.0]
+  X A7 33,095 1 33095.0 col September 30, 2024 row Ordinary income coarse None rank (-1.0, 0, 3) quote     Ordinary income                    42,086                33,095           (8
+  X A12 33,095 1 33095.0 col Current period From April 01, 2024 To September 30, 2024 row Ordinary income coarse None rank (-1.0, 0, 1) quote Ordinary income                                                                 
+  X B7 38.2 1000 38200.0 col FY2025/3 Thru Q2 row Ordinary income coarse None rank (-1000.0, 0, 1) quote 38.2                                                                        34.8
+CONFLICT_DETAIL segasammy 38.2                                                                        34.8   33.0 ('adj_ebitda', 'current') src0 A1 vals [33000.0, 34800.0, 34806.0]
+  X A7 34,806 1 34806.0 col September 30, 2024 row Adjusted EBITDA※1 coarse None rank (-1.0, 0, 3) quote   Adjusted EBITDA※1                 37,564                34,806           (2,75
+  X B4 34.8 1000 34800.0 col FY2025/3 Thru Q2 row Adjusted EBITDA coarse None rank (-1000.0, 0, 1) quote Adjusted EBITDA                              37.5          54.7           34.8  
+  X B7 33.0 1000 33000.0 col FY2025/3 Thru Q2 row Adjusted EBITDA coarse None rank (-1000.0, 0, 1) quote 38.2                                                                        34.8
+CONFLICT_DETAIL segasammy Ordinary Income                      -0.2      2.1       -0.7      0.0 ('gm_ord_income', 'current') src0 A8 vals [-700.0, 723.0]
+  X A7 (723) -1.0 723.0 col September 30, 2025 / Six months ended / Gaming / Unit: Millions of yen row Ordinary income coarse None rank (-1.0, 0, 2) quote     Ordinary income                       (283)                  (723)          
+  X A14 (723) -1.0 723.0 col Gaming, Current period (From April 01, 2025 to September 30, 2025) row Segment income (loss) coarse None rank (-1.0, 0, 2) quote Segment income (loss)           15,557           3,575           (723)       18,
+  X B19 -0.7 1000 -700.0 col FY2026/3 Thru Q2 row Ordinary Income coarse None rank (-1000.0, 0, 1) quote Ordinary Income                      -0.2      2.1       -0.7      0.0
+CONFLICT_DETAIL segasammy Adjusted EBITDA                     -0.8      1.0       -1.3      -2.5 ('gm_adj_ebitda', 'current') src0 A8 vals [-1300.0, 1384.0]
+  X A7 (1,384) -1.0 1384.0 col September 30, 2025 / Six months ended / Gaming / Unit: Millions of yen row Adjusted EBITDA coarse None rank (-1.0, 0, 3) quote    Adjusted EBITDA                      (805)                 (1,384)           
+  X B4 -1.3 1000 -1300.0 col FY2026/3 Thru Q2, Adjusted EBITDA row Gaming coarse None rank (-1000.0, 0, 1) quote Gaming                                         -0.8            1.0             -
+  X B19 -1.3 1000 -1300.0 col FY2026/3 Thru Q2 row Adjusted EBITDA coarse None rank (-1000.0, 0, 1) quote Adjusted EBITDA                     -0.8      1.0       -1.3      -2.5
+CONFLICT_DETAIL segasammy Adjusted EBITDA                     -0.8      1.0       -1.3      -2.5 ('gm_adj_ebitda', 'prior') src0 A8 vals [-800.0, 805.0]
+  X A7 (805) -1.0 805.0 col September 30, 2024 / Six months ended / Gaming / Unit: Millions of yen row Adjusted EBITDA coarse None rank (-1.0, 0, 2) quote    Adjusted EBITDA                      (805)                 (1,384)           
+  X B4 -0.8 1000 -800.0 col FY2025/3 Thru Q2, Adjusted EBITDA row Gaming coarse None rank (-1000.0, 0, 1) quote Gaming                                         -0.8            1.0             -
+  X B19 -0.8 1000 -800.0 col FY2025/3 Thru Q2 row Adjusted EBITDA coarse None rank (-1000.0, 0, 1) quote Adjusted EBITDA                     -0.8      1.0       -1.3      -2.5
+CONFLICT_DETAIL segasammy Sales                            238.6      321.5       242.2       336.0       330.0 ('ec_rev', 'current') src0 A7 vals [242200.0, 242296.0, 242741.0]
+  X A6 242,741 1 242741.0 col December 31, 2025 (Entertainment Contents) row Total net sales coarse None rank (-1.0, 0, 3) quote Total net sales                    239,050              242,741            3,691
+  X A14 242,296 1 242296.0 col 2. Current period (From April 01, 2025 to December 31, 2025) / Enterta row (1) Sales to third parties coarse None rank (-1.0, 0, 3) quote (1) Sales to third parties           242,296         73,385         16,795      
+  X B15 242.2 1000 242200.0 col FY2026/3 Thru Q3 row Sales coarse None rank (-1000.0, 0, 3) quote Sales                            238.6      321.5       242.2       336.0       
+CONFLICT_DETAIL segasammy Sales                            238.6      321.5       242.2       336.0       330.0 ('ec_rev', 'prior') src0 A7 vals [238600.0, 238624.0, 239050.0]
+  X A6 239,050 1 239050.0 col December 31, 2024 (Entertainment Contents) row Total net sales coarse None rank (-1.0, 0, 3) quote Total net sales                    239,050              242,741            3,691
+  X A14 238,624 1 238624.0 col 1. Prior period (From April 01, 2024 to December 31, 2024) / Entertain row (1) Sales to third parties coarse None rank (-1.0, 0, 3) quote (1) Sales to third parties           238,624         76,430           3,101     
+  X B15 238.6 1000 238600.0 col FY2025/3 Thru Q3 row Sales coarse None rank (-1000.0, 0, 3) quote Sales                            238.6      321.5       242.2       336.0       
+CONFLICT_DETAIL segasammy Sales                          76.4       97.1        73.3       130.0       133.0 ('pp_rev', 'current') src0 A8 vals [73300.0, 73385.0, 73462.0]
+  X A6 73,462 1 73462.0 col December 31, 2025 (Pachislot & Pachinko Machines) row Total net sales coarse None rank (-1.0, 0, 3) quote Total net sales                     76,522                73,462            (3,0
+  X A14 73,385 1 73385.0 col 2. Current period (From April 01, 2025 to December 31, 2025) / Pachisl row (1) Sales to third parties coarse None rank (-1.0, 0, 3) quote (1) Sales to third parties           242,296         73,385         16,795      
+  X B22 73.3 1000 73300.0 col FY2026/3 Thru Q3 row Sales coarse None rank (-1000.0, 0, 1) quote Sales                          76.4       97.1        73.3       130.0       133
+CONFLICT_DETAIL segasammy Sales                          76.4       97.1        73.3       130.0       133.0 ('pp_rev', 'prior') src0 A8 vals [76400.0, 76430.0, 76522.0]
+  X A6 76,522 1 76522.0 col December 31, 2024 (Pachislot & Pachinko Machines) row Total net sales coarse None rank (-1.0, 0, 3) quote Total net sales                     76,522                73,462            (3,0
+  X A14 76,430 1 76430.0 col 1. Prior period (From April 01, 2024 to December 31, 2024) / Pachislot row (1) Sales to third parties coarse None rank (-1.0, 0, 3) quote (1) Sales to third parties           238,624         76,430           3,101     
+  X B22 76.4 1000 76400.0 col FY2025/3 Thru Q3 row Sales coarse None rank (-1000.0, 0, 1) quote Sales                          76.4       97.1        73.3       130.0       133
+CONFLICT_DETAIL segasammy Sales                                3.1      5.4      16.7          6.0        24.0 ('gm_rev', 'prior') src0 A8 vals [3100.0, 3101.0, 3118.0]
+  X A6 3,118 1 3118.0 col December 31, 2024 (Gaming) row Total net sales coarse None rank (-1.0, 0, 3) quote Total net sales                       3,118                16,795           13,6
+  X A14 3,101 1 3101.0 col 1. Prior period (From April 01, 2024 to December 31, 2024) / Gaming row (1) Sales to third parties coarse None rank (-1.0, 0, 3) quote (1) Sales to third parties           238,624         76,430           3,101     
+  X B26 3.1 1000 3100.0 col FY2025/3 Thru Q3 row Sales coarse None rank (-1000.0, 0, 1) quote Sales                                3.1      5.4      16.7          6.0        
+CONFLICT_DETAIL segasammy Extraordinary losses            8.3      58.8        1.0 ('extra_loss', 'current') src0 A11 vals [-3783.0, 58800.0, 58841.0]
+  X A8 3,783 -1 -3783.0 col in the fiscal year ended March 31, 2026 row loss before income taxes coarse None rank (-1.0, 0, 1) quote  amortization, despite factors including recording ¥3,783 million of loss before
+  X A14 58,841 1 58841.0 col Current year From April 01, 2025 To March 31, 2026 row Total extraordinary losses coarse None rank (-1.0, 0, 1) quote Total extraordinary losses                                                      
+  X B3 58.8 1000 58800.0 col FY2026/3 Full-year Results row Extraordinary losses coarse None rank (-1000.0, 0, 1) quote Extraordinary losses            8.3      58.8        1.0
+CONFLICT_DETAIL segasammy Income (loss) before income taxes                                                   54,803                       (3,783) ('pretax_income', 'current') src0 A11 vals [-3783.0, 3783.0]
+  X A8 3,783 -1 -3783.0 col in the fiscal year ended March 31, 2026 row loss before income taxes coarse None rank (-1.0, 0, 1) quote  amortization, despite factors including recording ¥3,783 million of loss before
+  X A14 (3,783) -1.0 3783.0 col Current year From April 01, 2025 To March 31, 2026 row Income (loss) before income taxes coarse None rank (-1.0, 0, 1) quote Income (loss) before income taxes                                               
+CONFLICT_DETAIL segasammy Profit or loss attributable to                            45.0        -5.7      32.5  owners of parent ('net_income_parent', 'current') src0 A11 vals [-5700.0, 5756.0]
+  X A1 (5,756) -1.0 5756.0 col Year ended March 31, 2026, Profit attributable to owners of parent Mil row March 31, 2026 coarse None rank (-1.0, 0, 3) quote   March 31, 2026          487,542    13.7     47,128      (2.1)     54,205      
+  X A14 (5,756) -1.0 5756.0 col Current year From April 01, 2025 To March 31, 2026 row Profit (loss) attributable to owners of paren coarse None rank (-1.0, 0, 1) quote Profit (loss) attributable to owners of parent                                  
+  X B3 -5.7 1000 -5700.0 col FY2026/3 Full-year Results row Profit or loss attributable to owners of pare coarse None rank (-1000.0, 0, 1) quote Profit or loss attributable to                            45.0        -5.7      
+CONFLICT_DETAIL segasammy 2.1       -0.8       -8.0 ('gm_ord_income', 'current') src0 A8 vals [-800.0, 842.0]
+  X A7 (842) -1.0 842.0 col Fiscal Year ended March 31, 2026 (Gaming) row Ordinary income (loss) coarse None rank (-1.0, 0, 2) quote Ordinary income (loss)                   2,186                  (842)           
+  X B21 -0.8 1000 -800.0 col FY2026/3 Full-year Results row Ordinary Income coarse None rank (-1000.0, 0, 1) quote 2.1       -0.8       -8.0
+CONFLICT_DETAIL segasammy 1.0     -18.4       -4.0 ('gm_adj_ebitda', 'current') src0 A8 vals [-18400.0, 18406.0]
+  X A7 (18,406) -1.0 18406.0 col Fiscal Year ended March 31, 2026 (Gaming) row Adjusted EBITDA coarse None rank (-1.0, 0, 3) quote   Adjusted EBITDA                     1,023               (18,406)          (19,
+  X B5 -18.4 1000 -18400.0 col FY2026/3 Full-year Results row Gaming coarse None rank (-1000.0, 0, 1) quote Gaming                                       1.0           -18.4             -4.
+  X B21 -18.4 1000 -18400.0 col FY2026/3 Full-year Results row Adjusted EBITDA coarse None rank (-1000.0, 0, 1) quote 1.0     -18.4       -4.0
+CONFLICT_DETAIL xindong Cash and cash equivalents                                   2,163,500      3,206,821 ('cash_equivalents', 'prior') src0 A12 vals [3206.821, 3301.473]
+  X A19 3,206,821 0.001 3206.821 col 於2023年12月31日（人民幣千元）（經審核） row 現金及現金等價物 coarse None rank (-0.001, 3, 2) quote 現金及現金等價物                                                   2,163,500           3
+  X A58 3,301,473 0.001 3301.473 col 截至6月30日止六個月／2023年 row 期末現金及現金等價物 coarse None rank (-0.001, 3, 2) quote 期末現金及現金等價物                                  21           2,163,500           3,3
+  X B19 3,206,821 0.001 3206.821 col As at December 31, 2023 (RMB’000, Audited) row Cash and cash equivalents coarse None rank (-0.001, 3, 2) quote Cash and cash equivalents                                   2,163,500      3,206

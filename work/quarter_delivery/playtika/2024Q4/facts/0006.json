@@ -1,3 +1,28 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "111.1",
+   "factor": 1,
+   "src": "A29.1",
+   "row": "Total interest expense and other, net",
+   "col": "Year ended December 31, 2024",
+   "quote": "Total interest expense and other, net | 111.1 | 109.5 | 110.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 29
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "109.5",
+   "factor": 1,
+   "src": "A29.1",
+   "row": "Total interest expense and other, net",
+   "col": "Year ended December 31, 2023",
+   "quote": "Total interest expense and other, net | 111.1 | 109.5 | 110.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 29
+  }
+ ]
 }

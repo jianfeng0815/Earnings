@@ -6,9 +6,11 @@
    "raw": "71,396",
    "factor": 1,
    "src": "A2",
-   "row": "Fiscal year ended March 31, 2024",
-   "col": "Cash and cash equivalents at end of period",
-   "quote": "(10,839)              (12,629)               (4,930)             71,396"
+   "row": "Cash and cash equivalents at end of period",
+   "col": "Fiscal year ended March 31, 2024",
+   "quote": "(10,839)              (12,629)               (4,102)             71,396",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
   },
   {
    "m": "cash",
@@ -16,9 +18,11 @@
    "raw": "97,732",
    "factor": 1,
    "src": "A2",
-   "row": "Fiscal year ended March 31, 2023",
-   "col": "Cash and cash equivalents at end of period",
-   "quote": "10,808               12,451                (4,930)             97,732"
+   "row": "Cash and cash equivalents at end of period",
+   "col": "Fiscal year ended March 31, 2023",
+   "quote": "10,808               12,451                (4,930)             97,732",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
   },
   {
    "m": "total_assets",
@@ -26,9 +30,11 @@
    "raw": "335,708",
    "factor": 1,
    "src": "A2",
-   "row": "As of March 31, 2024",
-   "col": "Total assets",
-   "quote": "335,708         220,025         209,204            62.3          1,871.47"
+   "row": "Total assets",
+   "col": "As of March 31, 2024",
+   "quote": "335,708         220,025         209,204            62.3          1,871.47",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
   },
   {
    "m": "total_assets",
@@ -36,29 +42,11 @@
    "raw": "348,942",
    "factor": 1,
    "src": "A2",
-   "row": "As of March 31, 2023",
-   "col": "Total assets",
-   "quote": "348,942         233,993         221,626            63.5          1,983.78"
-  },
-  {
-   "m": "total_equity",
-   "period": "current",
-   "raw": "220,025",
-   "factor": 1,
-   "src": "A2",
-   "row": "As of March 31, 2024",
-   "col": "Total equity",
-   "quote": "335,708         220,025         209,204            62.3          1,871.47"
-  },
-  {
-   "m": "total_equity",
-   "period": "prior",
-   "raw": "233,993",
-   "factor": 1,
-   "src": "A2",
-   "row": "As of March 31, 2023",
-   "col": "Total equity",
-   "quote": "348,942         233,993         221,626            63.5          1,983.78"
+   "row": "Total assets",
+   "col": "As of March 31, 2023",
+   "quote": "348,942         233,993         221,626            63.5          1,983.78",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
   },
   {
    "m": "total_liab",
@@ -66,9 +54,35 @@
    "raw": "115,638",
    "factor": 1,
    "src": "A8",
-   "row": "Total liabilities at the end of the fiscal year ended March 31, 2024",
-   "col": "to ¥115,638 million",
-   "quote": "the end of the previous fiscal year to ¥115,638 million."
+   "row": "Total liabilities",
+   "col": "at the end of the fiscal year ended March 31, 2024",
+   "quote": "the end of the previous fiscal year to ¥115,638 million.",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "total_equity",
+   "period": "current",
+   "raw": "220,025",
+   "factor": 1,
+   "src": "A2",
+   "row": "Total equity",
+   "col": "As of March 31, 2024",
+   "quote": "335,708         220,025         209,204            62.3          1,871.47",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
+  },
+  {
+   "m": "total_equity",
+   "period": "prior",
+   "raw": "233,993",
+   "factor": 1,
+   "src": "A2",
+   "row": "Total equity",
+   "col": "As of March 31, 2023",
+   "quote": "348,942         233,993         221,626            63.5          1,983.78",
+   "file": "2024Q1_earnings_DeNA_Consolidated_Financial_Results.txt",
+   "page": 2
   }
  ]
 }

@@ -227,6 +227,54 @@
    "quote": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 428.8 and 427.1 shares issued, respectively, and 377.0 and 375.3 shares outstanding, respectively | 4.3 | 4.1",
    "file": "2025Q4_earnings_Playtika_10K.txt",
    "page": 20
+  },
+  {
+   "m": "ocf_9m",
+   "period": "current",
+   "raw": "567.7",
+   "factor": 1,
+   "src": "A21.1",
+   "row": "Net cash provided by operating activities",
+   "col": "Year ended December 31, 2025",
+   "quote": "Net cash provided by operating activities | 567.7 | 490.1 | 515.6",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 21
+  },
+  {
+   "m": "ocf_9m",
+   "period": "prior",
+   "raw": "490.1",
+   "factor": 1,
+   "src": "A21.1",
+   "row": "Net cash provided by operating activities",
+   "col": "Year ended December 31, 2024",
+   "quote": "Net cash provided by operating activities | 567.7 | 490.1 | 515.6",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 21
+  },
+  {
+   "m": "contingent_consid_paid_9m",
+   "period": "current",
+   "raw": "(37.6)",
+   "factor": -1,
+   "src": "A21.1",
+   "row": "Payment of contingent consideration",
+   "col": "Year ended December 31, 2025",
+   "quote": "Payment of contingent consideration | ( 37.6 ) | ( 28.4 ) | —",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 21
+  },
+  {
+   "m": "contingent_consid_paid_9m",
+   "period": "prior",
+   "raw": "(28.4)",
+   "factor": -1,
+   "src": "A21.1",
+   "row": "Payment of contingent consideration",
+   "col": "Year ended December 31, 2024",
+   "quote": "Payment of contingent consideration | ( 37.6 ) | ( 28.4 ) | —",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 21
   }
  ]
 }

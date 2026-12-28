@@ -1,0 +1,13 @@
+UNIT konami 2024Q4 files 2 blocks 39 chars 108212 batches 4
+FACTS konami 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 (0, 30, 4)
+FACTS konami 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 (1, 54, 2)
+FACTS konami 2024Q4 2 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 (2, 39, 0)
+FACTS konami 2024Q4 3 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 (3, 25, 3)
+VERIFY konami 2024Q4 pass False errors 1 stats {'blocks': 39, 'batches': 4, 'source_chars': 108779, 'input_tokens': 115937, 'output_tokens': 382499, 'calls': 17, 'candidates': 83, 'facts': 63, 'facts_merged': 63, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-2300.0, 2260.0] (['A17', 'B6'])
+
+=== STDERR ===

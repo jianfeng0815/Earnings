@@ -1,8 +1,19 @@
 {
  "slug": "igg",
  "quarter": "2024Q4",
- "pass": true,
- "errors": [],
+ "pass": false,
+ "errors": [
+  "覆盖: 第 0 批缺 facts 答案",
+  "覆盖: 第 1 批缺 facts 答案",
+  "覆盖: 第 2 批缺 facts 答案",
+  "覆盖: 第 3 批缺 facts 答案",
+  "覆盖: 第 4 批缺 facts 答案",
+  "覆盖: 第 5 批缺 facts 答案",
+  "覆盖: 第 6 批缺 facts 答案",
+  "覆盖: 第 7 批缺 facts 答案",
+  "覆盖: 第 8 批缺 facts 答案",
+  "覆盖: 第 9 批缺 facts 答案"
+ ],
  "stats": {
   "blocks": 264,
   "batches": 11,

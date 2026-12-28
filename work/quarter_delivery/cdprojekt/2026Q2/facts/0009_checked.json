@@ -1,3 +1,64 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "316753",
+   "factor": 0.001,
+   "src": "B97",
+   "row": "Gross profit on sales",
+   "col": "01.01.2025 – 30.06.2025 restated data",
+   "quote": "Gross profit o\nn sales\n316 753\n-\n316 753",
+   "file": "2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 97
+  },
+  {
+   "m": "other_op_exp",
+   "period": "prior",
+   "raw": "7498",
+   "factor": 0.001,
+   "src": "B97",
+   "row": "Other operating expenses",
+   "col": "01.01.2025 – 30.06.2025 restated data",
+   "quote": "Other op\nerati\nng exp\nenses\n6\n574\n924\n7\n498",
+   "file": "2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 97
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "39321",
+   "factor": 0.001,
+   "src": "B97",
+   "row": "Finance costs",
+   "col": "01.01.2025 – 30.06.2025 restated data",
+   "quote": "Finance costs\n40\n245\n(\n924)\n39\n321",
+   "file": "2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 97
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "26319",
+   "factor": 0.001,
+   "src": "B100",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.01.2026 – 30.06.2026",
+   "quote": "Income tax expense shown in the\nincome statement\n26\n319\n20\n69\n7",
+   "file": "2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 100
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "20697",
+   "factor": 0.001,
+   "src": "B100",
+   "row": "Income tax expense shown in the income statement",
+   "col": "01.01.2025 – 30.06.2025*",
+   "quote": "Income tax expense shown in the\nincome statement\n26\n319\n20\n69\n7",
+   "file": "2026Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 100
+  }
+ ]
 }

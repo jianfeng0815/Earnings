@@ -24,6 +24,30 @@
   "restated_in": null
  },
  {
+  "m": "rev",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "443039",
+  "factor": 0.001,
+  "value": 443.039,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Sales revenue                                             424 683       443 039       355 442        94 304           -6 707          18 356         4%",
+  "restated_in": null
+ },
+ {
+  "m": "np",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "154956",
+  "factor": 0.001,
+  "value": 154.95600000000002,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Net proﬁt                                                       170 006        154 956        155 835           -806             -73           -15 050          -9%",
+  "restated_in": null
+ },
+ {
   "m": "cash_reserves",
   "q": "2025Q2",
   "kind": "Q",
@@ -45,6 +69,18 @@
   "file": "2025Q2_earnings_CD Projekt_cdprojekt_Consolidated.txt",
   "page": 23,
   "quote": "amounted to PLN 2 877 876",
+  "restated_in": null
+ },
+ {
+  "m": "share_capital",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "99910510",
+  "factor": 1e-06,
+  "value": 99.91051,
+  "file": "2025Q2_earnings_CD Projekt_cdprojekt_Consolidated.txt",
+  "page": 27,
+  "quote": "The Company’s share capital amounts to 99 910 510 PLN, divided into 99 910 510 shares with a nominal value of 1 PLN per share.",
   "restated_in": null
  },
  {
@@ -84,15 +120,159 @@
   "restated_in": null
  },
  {
-  "m": "share_capital",
+  "m": "rev_products",
   "q": "2025Q2",
   "kind": "Q",
-  "raw": "99911",
+  "raw": "340176",
   "factor": 0.001,
-  "value": 99.911,
+  "value": 340.176,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Sales of products and services                                 344 401        340 176       336 496          820         2 860             -4 225             -1%",
+  "restated_in": null
+ },
+ {
+  "m": "rev_goods",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "102863",
+  "factor": 0.001,
+  "value": 102.863,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Sales of goods for resale and materials                         80 282        102 863           18 946        93 484           -9 567         22 581        28%",
+  "restated_in": null
+ },
+ {
+  "m": "cogs",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "99258",
+  "factor": 0.001,
+  "value": 99.258,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Cost of sales                                                          112 845       99 258        37 996        67 924           -6 662            -13 587          -12%",
+  "restated_in": null
+ },
+ {
+  "m": "gross_profit",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "343781",
+  "factor": 0.001,
+  "value": 343.781,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Gross proﬁt on sales                                                    311 838       343 781        317 446       26 380             -45           31 943         10%",
+  "restated_in": null
+ },
+ {
+  "m": "opex",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "175719",
+  "factor": 0.001,
+  "value": 175.719,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Operating costs                                                          171 615        175 719        150 314        25 370           35          4 104         2%",
+  "restated_in": null
+ },
+ {
+  "m": "selling_exp",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "77797",
+  "factor": 0.001,
+  "value": 77.797,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Selling expenses                                         60 875         77 797        58 675          19 095            27            16 922        28%",
+  "restated_in": null
+ },
+ {
+  "m": "admin_exp",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "102306",
+  "factor": 0.001,
+  "value": 102.306,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Administrative expenses                                                      117 834        102 306        96 329         6 005             -28            -15 528           -13%",
+  "restated_in": null
+ },
+ {
+  "m": "research_cost",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "17878",
+  "factor": 0.001,
+  "value": 17.878,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "– Research works costs                                    45 918            17 878            17 878            0            0          -28 040           -61%",
+  "restated_in": null
+ },
+ {
+  "m": "ebit",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "168062",
+  "factor": 0.001,
+  "value": 168.062,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "EBIT                                                          140 223        168 062        167 132             1 010            -80         27 839        20%",
+  "restated_in": null
+ },
+ {
+  "m": "pbt",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "201094",
+  "factor": 0.001,
+  "value": 201.094,
   "file": "2025Q2_earnings_CD Projekt_cdprojekt_Consolidated_extracted.txt",
   "page": 1,
-  "quote": "XXII. Kapitał zakładowy                                                  99 911         99 911          23 553         23 382",
+  "quote": "IV. Zysk/(strata) przed opodatkowaniem                                   201 094       174 857          47 644         40 562",
+  "restated_in": null
+ },
+ {
+  "m": "tax",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "46138",
+  "factor": 0.001,
+  "value": 46.138,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "Income tax                                                  4 851         46 138        46 028            83            27            41 287         851%",
+  "restated_in": null
+ },
+ {
+  "m": "rev_witcher",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "62575",
+  "factor": 0.001,
+  "value": 62.575,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "– The Witcher 1, 2, 3 + expansions *                                 61 284        62 575         62 118                                                                1 290         2%",
+  "restated_in": null
+ },
+ {
+  "m": "rev_cyberpunk",
+  "q": "2025Q2",
+  "kind": "Q",
+  "raw": "264092",
+  "factor": 0.001,
+  "value": 264.092,
+  "file": "2025Q2_presentation_CD Projekt_Presentation.txt",
+  "page": 10,
+  "quote": "– CP 2077 + expansion *                                  257 667       264 092         261 815                                    6 425         2%",
   "restated_in": null
  }
 ]

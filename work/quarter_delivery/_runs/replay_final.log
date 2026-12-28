@@ -1,0 +1,506 @@
+REPLAY_UNITS 73
+FACTS bandai 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 5 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 6 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 7 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 8 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 9 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 10 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 11 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 12 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 13 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 14 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 15 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 16 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 18 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 19 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 20 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 21 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 22 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 23 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 24 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 25 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 26 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 27 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 29 重取无新增合格数字，保留原稿
+FACTS bandai 2025Q1 31 重取无新增合格数字，保留原稿
+VERIFY bandai 2025Q1 pass True errors 0 stats {'blocks': 318, 'batches': 74, 'source_chars': 2195473, 'input_tokens': 1151648, 'output_tokens': 2191545, 'calls': 253, 'candidates': 74, 'facts': 68, 'facts_merged': 68, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 176}
+APPLY bandai 2025Q1 facts 34 info 7
+REPLAY {'slug': 'bandai', 'quarter': '2025Q1', 'refreshed_batches': 30, 'added_checked': 36, 'facts': 68, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2024Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2024Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 0, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q3 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2024Q3', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 66, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS capcom 2024Q4 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2024Q4', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 72, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q1 4 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2025Q1', 'refreshed_batches': 5, 'added_checked': 0, 'facts': 78, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q3 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2025Q3', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 74, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS capcom 2025Q4 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2025Q4', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 70, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q1 3 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q1 4 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q1 5 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2026Q1', 'refreshed_batches': 6, 'added_checked': 0, 'facts': 78, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS capcom 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS capcom 2026Q3 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'capcom', 'quarter': '2026Q3', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 74, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS cdprojekt 2024Q2 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2024Q2 1 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2024Q2 3 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2024Q2 4 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2024Q2 5 重取无新增合格数字，保留原稿
+VERIFY cdprojekt 2024Q2 pass False errors 2 stats {'blocks': 125, 'batches': 7, 'source_chars': 203699, 'input_tokens': 317121, 'output_tokens': 494360, 'calls': 27, 'candidates': 24, 'facts': 55, 'facts_merged': 55, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}
+  ERR 数字口径冲突: ['opex', 'current'] 原文给出 [159.742, 291.756] (['A64', 'C5'])
+  ERR 数字口径冲突: ['opex', 'prior'] 原文给出 [120.111, 252.382] (['A64', 'C5'])
+REPLAY {'slug': 'cdprojekt', 'quarter': '2024Q2', 'refreshed_batches': 6, 'added_checked': 2, 'facts': 55, 'conflicts': 2, 'pass': False, 'errors': 2}
+FACTS cdprojekt 2024Q4 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'cdprojekt', 'quarter': '2024Q4', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 38, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS cdprojekt 2025Q2 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q2 1 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q2 2 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q2 3 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q2 4 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'cdprojekt', 'quarter': '2025Q2', 'refreshed_batches': 5, 'added_checked': 0, 'facts': 38, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS cdprojekt 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2025Q4 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'cdprojekt', 'quarter': '2025Q4', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 46, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS cdprojekt 2026Q2 0 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 2 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 4 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 5 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 7 重取无新增合格数字，保留原稿
+FACTS cdprojekt 2026Q2 10 重取无新增合格数字，保留原稿
+VERIFY cdprojekt 2026Q2 pass False errors 9 stats {'blocks': 255, 'batches': 12, 'source_chars': 372525, 'input_tokens': 574656, 'output_tokens': 828429, 'calls': 48, 'candidates': 46, 'facts': 64, 'facts_merged': 64, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 18, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 22}
+  ERR 数字口径冲突: ['total_assets', 'current'] 原文给出 [3779.696, 3787.693] (['A10', 'A87', 'B2', 'B10', 'B87', 'C18'])
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [355.021, 355.023] (['A1', 'A32', 'A84', 'B1', 'B32', 'B84', 'C16'])
+  ERR 数字口径冲突: ['ebit', 'prior'] 原文给出 [166.208, 169.387] (['A1', 'A27', 'B1', 'B7', 'B27', 'B97', 'C16'])
+  ERR 数字口径冲突: ['pbt', 'prior'] 原文给出 [201.863, 205.073] (['A1', 'A27', 'B1', 'B7', 'B27', 'B97'])
+  ERR 数字口径冲突: ['np_cont', 'prior'] 原文给出 [181.627, 184.376] (['A1', 'A27', 'B1', 'B7', 'B27', 'B97', 'C16'])
+  ERR 数字口径冲突: ['np', 'prior'] 原文给出 [180.748, 184.376] (['A2', 'A28', 'B2', 'B7', 'B27', 'B97'])
+  ERR 数字口径冲突: ['rev_products', 'prior'] 原文给出 [336.075, 336.077] (['A26', 'A84', 'B26', 'B84'])
+  ERR 数字口径冲突: ['opex', 'current'] 原文给出 [160.579, 196.043] (['B34', 'C16'])
+  ERR 数字口径冲突: ['opex', 'prior'] 原文给出 [150.817, 193.0] (['B34', 'C16'])
+REPLAY {'slug': 'cdprojekt', 'quarter': '2026Q2', 'refreshed_batches': 11, 'added_checked': 12, 'facts': 64, 'conflicts': 9, 'pass': False, 'errors': 9}
+FACTS dena 2023Q1 0 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 1 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 2 重取无新增合格数字，保留原稿
+FACTS dena 2023Q1 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2023Q1', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 8, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS dena 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS dena 2024Q1 2 重取无新增合格数字，保留原稿
+FACTS dena 2024Q1 3 重取无新增合格数字，保留原稿
+FACTS dena 2024Q1 4 重取无新增合格数字，保留原稿
+VERIFY dena 2024Q1 pass False errors 1 stats {'blocks': 38, 'batches': 5, 'source_chars': 154047, 'input_tokens': 150412, 'output_tokens': 203002, 'calls': 21, 'candidates': 4, 'facts': 8, 'facts_merged': 8, 'items': 2, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 13}
+  ERR 数字口径冲突: ['total_liab', 'current'] 原文给出 [115638.0, 115683.0] (['A8', 'A23'])
+REPLAY {'slug': 'dena', 'quarter': '2024Q1', 'refreshed_batches': 5, 'added_checked': 1, 'facts': 8, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS dena 2024Q2 0 重取无新增合格数字，保留原稿
+FACTS dena 2024Q2 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2024Q2', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 18, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS dena 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS dena 2024Q4 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2024Q4', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 52, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS dena 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS dena 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS dena 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS dena 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS dena 2025Q1 4 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2025Q1', 'refreshed_batches': 5, 'added_checked': 0, 'facts': 8, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS dena 2025Q2 0 重取无新增合格数字，保留原稿
+FACTS dena 2025Q2 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2025Q2', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 18, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS dena 2025Q3 0 重取无新增合格数字，保留原稿
+VERIFY dena 2025Q3 pass False errors 1 stats {'blocks': 21, 'batches': 2, 'source_chars': 65270, 'input_tokens': 64050, 'output_tokens': 179672, 'calls': 9, 'candidates': 5, 'facts': 52, 'facts_merged': 52, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 0, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+  ERR 数字口径冲突: ['seg_live_op', 'prior'] 原文给出 [-797.0, 797.0] (['A5', 'A15'])
+REPLAY {'slug': 'dena', 'quarter': '2025Q3', 'refreshed_batches': 2, 'added_checked': 1, 'facts': 52, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS dena 2025Q4 0 重取无新增合格数字，保留原稿
+VERIFY dena 2025Q4 pass False errors 1 stats {'blocks': 21, 'batches': 3, 'source_chars': 73478, 'input_tokens': 68832, 'output_tokens': 185083, 'calls': 11, 'candidates': 6, 'facts': 52, 'facts_merged': 52, 'items': 3, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 2, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 3}
+  ERR 数字口径冲突: ['seg_live_op', 'prior'] 原文给出 [-376.0, 376.0] (['A5', 'A15'])
+REPLAY {'slug': 'dena', 'quarter': '2025Q4', 'refreshed_batches': 2, 'added_checked': 1, 'facts': 52, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS dena 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS dena 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS dena 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS dena 2026Q1 3 重取无新增合格数字，保留原稿
+FACTS dena 2026Q1 4 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'dena', 'quarter': '2026Q1', 'refreshed_batches': 5, 'added_checked': 0, 'facts': 8, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS gungho 2024Q1 0 重取无新增合格数字，保留原稿
+VERIFY gungho 2024Q1 pass True errors 0 stats {'blocks': 31, 'batches': 2, 'source_chars': 48617, 'input_tokens': 52342, 'output_tokens': 294569, 'calls': 9, 'candidates': 36, 'facts': 11, 'facts_merged': 11, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 2}
+APPLY gungho 2024Q1 facts 8 info 6
+REPLAY {'slug': 'gungho', 'quarter': '2024Q1', 'refreshed_batches': 2, 'added_checked': 1, 'facts': 11, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS gungho 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS gungho 2025Q3 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'gungho', 'quarter': '2025Q3', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 12, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS gungho 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS gungho 2026Q1 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'gungho', 'quarter': '2026Q1', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 11, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS gungho 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS gungho 2026Q3 1 重取无新增合格数字，保留原稿
+VERIFY gungho 2026Q3 pass False errors 2 stats {'blocks': 38, 'batches': 3, 'source_chars': 71543, 'input_tokens': 70789, 'output_tokens': 342167, 'calls': 13, 'candidates': 23, 'facts': 11, 'facts_merged': 11, 'items': 5, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 10, 'audit_missing_rejected_by_content_rules': 2, 'read_batches_without_candidates': 3}
+  ERR 数字口径冲突: ['rev_gravity', 'prior'] 原文给出 [13536.0, 16888.0] (['B27', 'B27'])
+  ERR 数字口径冲突: ['rev_ex_gravity', 'prior'] 原文给出 [9705.0, 10239.0] (['B27', 'B27'])
+REPLAY {'slug': 'gungho', 'quarter': '2026Q3', 'refreshed_batches': 3, 'added_checked': 2, 'facts': 11, 'conflicts': 2, 'pass': False, 'errors': 2}
+FACTS kingsoft 2023Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2023Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2024Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2024Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 17, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2024Q2 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2024Q2 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2024Q2', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2024Q3 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2024Q3', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 15, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2024Q4 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2024Q4', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 17, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2025Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2025Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2025Q2 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2025Q2 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2025Q2', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2025Q3 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2025Q3', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2025Q4 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2025Q4', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 19, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2026Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2026Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 17, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2026Q2 0 重取无新增合格数字，保留原稿
+FACTS kingsoft 2026Q2 1 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2026Q2', 'refreshed_batches': 2, 'added_checked': 0, 'facts': 22, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS kingsoft 2026Q3 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'kingsoft', 'quarter': '2026Q3', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 22, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS koeitecmo 2024Q1 0 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q1 2 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q1 3 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q1 4 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q1 5 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'koeitecmo', 'quarter': '2024Q1', 'refreshed_batches': 6, 'added_checked': 0, 'facts': 66, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS koeitecmo 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 2 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2024Q3 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'koeitecmo', 'quarter': '2024Q3', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 72, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS koeitecmo 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 5 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 6 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 7 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 8 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 9 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 10 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 11 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 12 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 13 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 14 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 15 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 17 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 18 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 19 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 20 重取无新增合格数字，保留原稿
+FACTS koeitecmo 2025Q1 21 重取无新增合格数字，保留原稿
+VERIFY koeitecmo 2025Q1 pass False errors 4 stats {'blocks': 157, 'batches': 22, 'source_chars': 677749, 'input_tokens': 539065, 'output_tokens': 1186424, 'calls': 89, 'candidates': 161, 'facts': 76, 'facts_merged': 76, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 25, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 38}
+  ERR 数字口径冲突: ['rev', 'current'] 原文给出 [30574.0, 83150.0] (['A6', 'C1.2', 'D4'])
+  ERR 数字口径冲突: ['rev', 'prior'] 原文给出 [23448.0, 84584.0] (['A6', 'C1.2', 'D4'])
+  ERR 数字口径冲突: ['units_digital', 'current'] 原文给出 [2650.0, 5960.0] (['C2.2', 'D7'])
+  ERR 数字口径冲突: ['units_digital', 'prior'] 原文给出 [1350.0, 5110.0] (['C2.2', 'D7'])
+REPLAY {'slug': 'koeitecmo', 'quarter': '2025Q1', 'refreshed_batches': 22, 'added_checked': 50, 'facts': 76, 'conflicts': 4, 'pass': False, 'errors': 4}
+FACTS konami 2024Q1 0 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 2 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 3 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 4 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 5 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 6 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 7 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 8 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 9 重取无新增合格数字，保留原稿
+FACTS konami 2024Q1 10 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2024Q1', 'refreshed_batches': 11, 'added_checked': 0, 'facts': 64, 'conflicts': 14, 'pass': False, 'errors': 14}
+FACTS konami 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS konami 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS konami 2024Q3 2 重取无新增合格数字，保留原稿
+FACTS konami 2024Q3 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2024Q3', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 62, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS konami 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS konami 2024Q4 2 重取无新增合格数字，保留原稿
+VERIFY konami 2024Q4 pass False errors 1 stats {'blocks': 39, 'batches': 4, 'source_chars': 108779, 'input_tokens': 115937, 'output_tokens': 382499, 'calls': 17, 'candidates': 83, 'facts': 63, 'facts_merged': 63, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 4}
+  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-2300.0, 2260.0] (['A17', 'B6'])
+REPLAY {'slug': 'konami', 'quarter': '2024Q4', 'refreshed_batches': 4, 'added_checked': 22, 'facts': 63, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS konami 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 5 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 6 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 7 重取无新增合格数字，保留原稿
+FACTS konami 2025Q1 8 重取无新增合格数字，保留原稿
+VERIFY konami 2025Q1 pass False errors 1 stats {'blocks': 117, 'batches': 12, 'source_chars': 365253, 'input_tokens': 343139, 'output_tokens': 690258, 'calls': 49, 'candidates': 90, 'facts': 64, 'facts_merged': 64, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 48, 'audit_missing_rejected_by_content_rules': 11, 'read_batches_without_candidates': 28}
+  ERR 数字口径冲突: ['seg_adj_bp', 'prior'] 原文给出 [-4900.0, 4879.0] (['A17', 'C6'])
+REPLAY {'slug': 'konami', 'quarter': '2025Q1', 'refreshed_batches': 12, 'added_checked': 68, 'facts': 64, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS konami 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 2 重取无新增合格数字，保留原稿
+FACTS konami 2025Q3 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2025Q3', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 55, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS konami 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS konami 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS konami 2025Q4 2 重取无新增合格数字，保留原稿
+FACTS konami 2025Q4 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2025Q4', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 64, 'conflicts': 2, 'pass': False, 'errors': 2}
+FACTS konami 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 3 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 4 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 5 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 6 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 7 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 8 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 9 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 10 重取无新增合格数字，保留原稿
+FACTS konami 2026Q1 11 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2026Q1', 'refreshed_batches': 12, 'added_checked': 0, 'facts': 68, 'conflicts': 2, 'pass': False, 'errors': 2}
+FACTS konami 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 1 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 2 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 3 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 4 重取无新增合格数字，保留原稿
+FACTS konami 2026Q3 5 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'konami', 'quarter': '2026Q3', 'refreshed_batches': 6, 'added_checked': 0, 'facts': 67, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS ncsoft 2023Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'ncsoft', 'quarter': '2023Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 0, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS ncsoft 2026Q1 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'ncsoft', 'quarter': '2026Q1', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 8, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS nexon 2024Q2 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'nexon', 'quarter': '2024Q2', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 4, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS nexon 2024Q3 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'nexon', 'quarter': '2024Q3', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 2, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS pearlabyss 2025Q4 0 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'pearlabyss', 'quarter': '2025Q4', 'refreshed_batches': 1, 'added_checked': 0, 'facts': 6, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS playtika 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 2 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 4 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 6 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 7 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 8 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 9 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 11 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 12 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 13 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 14 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 15 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 16 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 17 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 19 重取无新增合格数字，保留原稿
+FACTS playtika 2024Q4 20 重取无新增合格数字，保留原稿
+VERIFY playtika 2024Q4 pass False errors 1 stats {'blocks': 88, 'batches': 21, 'source_chars': 622203, 'input_tokens': 639067, 'output_tokens': 872204, 'calls': 85, 'candidates': 77, 'facts': 60, 'facts_merged': 60, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 37}
+  ERR 数字口径冲突: ['impairment', 'current'] 原文给出 [29.9, 68.9] (['A18.1', 'A20', 'A24', 'A18.2'])
+REPLAY {'slug': 'playtika', 'quarter': '2024Q4', 'refreshed_batches': 21, 'added_checked': 17, 'facts': 60, 'conflicts': 1, 'pass': False, 'errors': 1}
+FACTS segasammy 2023Q1 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 5 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 6 重取无新增合格数字，保留原稿
+FACTS segasammy 2023Q1 7 重取无新增合格数字，保留原稿
+VERIFY segasammy 2023Q1 pass False errors 4 stats {'blocks': 102, 'batches': 8, 'source_chars': 256831, 'input_tokens': 237064, 'output_tokens': 578668, 'calls': 33, 'candidates': 70, 'facts': 55, 'facts_merged': 55, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 26, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 10}
+  ERR 数字口径冲突: ['pp_rev', 'current'] 原文给出 [94200.0, 94253.0, 94828.0] (['A5', 'A21', 'B3', 'B20'])
+  ERR 数字口径冲突: ['pachislot_units', 'current'] 原文给出 [94000.0, 94966.0] (['A5', 'B20'])
+  ERR 数字口径冲突: ['pachislot_units', 'prior'] 原文给出 [77000.0, 77870.0] (['A5', 'B20'])
+  ERR 数字口径冲突: ['pachinko_units', 'current'] 原文给出 [103000.0, 103556.0] (['A5', 'B20'])
+REPLAY {'slug': 'segasammy', 'quarter': '2023Q1', 'refreshed_batches': 8, 'added_checked': 6, 'facts': 55, 'conflicts': 4, 'pass': False, 'errors': 4}
+FACTS segasammy 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q1 5 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q1 6 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q1 7 重取无新增合格数字，保留原稿
+VERIFY segasammy 2024Q1 pass False errors 5 stats {'blocks': 109, 'batches': 8, 'source_chars': 248395, 'input_tokens': 225839, 'output_tokens': 594447, 'calls': 33, 'candidates': 53, 'facts': 59, 'facts_merged': 59, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 21, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 10}
+  ERR 数字口径冲突: ['pp_rev', 'current'] 原文给出 [133200.0, 135900.0, 135969.0, 136862.0] (['A7', 'A21', 'B3', 'B28'])
+  ERR 数字口径冲突: ['pachislot_units', 'prior'] 原文给出 [94000.0, 94966.0] (['A7', 'B19'])
+  ERR 数字口径冲突: ['pachinko_units', 'prior'] 原文给出 [103000.0, 103556.0] (['A7', 'B19'])
+  ERR 数字口径冲突: ['pp_rev', 'prior'] 原文给出 [94200.0, 94828.0] (['A20', 'B3', 'B19'])
+  ERR 数字口径冲突: ['consumer_rev', 'current'] 原文给出 [222600.0, 224000.0] (['B13', 'B28'])
+REPLAY {'slug': 'segasammy', 'quarter': '2024Q1', 'refreshed_batches': 8, 'added_checked': 8, 'facts': 59, 'conflicts': 5, 'pass': False, 'errors': 5}
+FACTS segasammy 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q3 3 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q3 4 重取无新增合格数字，保留原稿
+VERIFY segasammy 2024Q3 pass False errors 2 stats {'blocks': 67, 'batches': 5, 'source_chars': 156567, 'input_tokens': 150026, 'output_tokens': 494717, 'calls': 21, 'candidates': 61, 'facts': 67, 'facts_merged': 67, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 7}
+  ERR 数字口径冲突: ['ordinary_income', 'current'] 原文给出 [33095.0, 38200.0] (['A7', 'A12', 'B7'])
+  ERR 数字口径冲突: ['adj_ebitda', 'current'] 原文给出 [33000.0, 34800.0, 34806.0] (['A7', 'B4', 'B7'])
+REPLAY {'slug': 'segasammy', 'quarter': '2024Q3', 'refreshed_batches': 5, 'added_checked': 4, 'facts': 67, 'conflicts': 2, 'pass': False, 'errors': 2}
+FACTS segasammy 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q4 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2024Q4 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'segasammy', 'quarter': '2024Q4', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 52, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS segasammy 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 5 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 6 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 7 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 8 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 9 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 10 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 11 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 12 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 13 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 14 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 15 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 16 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 17 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 18 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 19 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 20 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 21 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 22 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 23 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 24 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 25 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 26 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 27 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 28 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 29 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 30 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 31 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q1 34 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'segasammy', 'quarter': '2025Q1', 'refreshed_batches': 33, 'added_checked': 0, 'facts': 51, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS segasammy 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q3 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q3 4 重取无新增合格数字，保留原稿
+VERIFY segasammy 2025Q3 pass False errors 3 stats {'blocks': 61, 'batches': 5, 'source_chars': 150191, 'input_tokens': 140213, 'output_tokens': 437859, 'calls': 21, 'candidates': 83, 'facts': 59, 'facts_merged': 59, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 33, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 7}
+  ERR 数字口径冲突: ['gm_ord_income', 'current'] 原文给出 [-700.0, 723.0] (['A7', 'A14', 'B19'])
+  ERR 数字口径冲突: ['gm_adj_ebitda', 'current'] 原文给出 [-1300.0, 1384.0] (['A7', 'B4', 'B19'])
+  ERR 数字口径冲突: ['gm_adj_ebitda', 'prior'] 原文给出 [-800.0, 805.0] (['A7', 'B4', 'B19'])
+REPLAY {'slug': 'segasammy', 'quarter': '2025Q3', 'refreshed_batches': 5, 'added_checked': 6, 'facts': 59, 'conflicts': 3, 'pass': False, 'errors': 3}
+FACTS segasammy 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS segasammy 2025Q4 4 重取无新增合格数字，保留原稿
+VERIFY segasammy 2025Q4 pass False errors 5 stats {'blocks': 71, 'batches': 6, 'source_chars': 174176, 'input_tokens': 163972, 'output_tokens': 526056, 'calls': 23, 'candidates': 93, 'facts': 57, 'facts_merged': 57, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 36, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 8}
+  ERR 数字口径冲突: ['ec_rev', 'current'] 原文给出 [242200.0, 242296.0, 242741.0] (['A6', 'A14', 'B15'])
+  ERR 数字口径冲突: ['ec_rev', 'prior'] 原文给出 [238600.0, 238624.0, 239050.0] (['A6', 'A14', 'B15'])
+  ERR 数字口径冲突: ['pp_rev', 'current'] 原文给出 [73300.0, 73385.0, 73462.0] (['A6', 'A14', 'B22'])
+  ERR 数字口径冲突: ['pp_rev', 'prior'] 原文给出 [76400.0, 76430.0, 76522.0] (['A6', 'A14', 'B22'])
+  ERR 数字口径冲突: ['gm_rev', 'prior'] 原文给出 [3100.0, 3101.0, 3118.0] (['A6', 'A14', 'B26'])
+REPLAY {'slug': 'segasammy', 'quarter': '2025Q4', 'refreshed_batches': 5, 'added_checked': 10, 'facts': 57, 'conflicts': 5, 'pass': False, 'errors': 5}
+FACTS segasammy 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS segasammy 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS segasammy 2026Q1 5 重取无新增合格数字，保留原稿
+FACTS segasammy 2026Q1 6 重取无新增合格数字，保留原稿
+FACTS segasammy 2026Q1 7 重取无新增合格数字，保留原稿
+VERIFY segasammy 2026Q1 pass False errors 5 stats {'blocks': 88, 'batches': 8, 'source_chars': 262214, 'input_tokens': 240385, 'output_tokens': 679484, 'calls': 33, 'candidates': 100, 'facts': 71, 'facts_merged': 71, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 29, 'audit_missing_rejected_by_content_rules': 5, 'read_batches_without_candidates': 14}
+  ERR 数字口径冲突: ['gm_ord_income', 'current'] 原文给出 [-800.0, 842.0] (['A7', 'B21'])
+  ERR 数字口径冲突: ['gm_adj_ebitda', 'current'] 原文给出 [-18400.0, 18406.0] (['A7', 'B5', 'B21'])
+  ERR 数字口径冲突: ['extra_loss', 'current'] 原文给出 [-3783.0, 58800.0, 58841.0] (['A8', 'A14', 'B3'])
+  ERR 数字口径冲突: ['pretax_income', 'current'] 原文给出 [-3783.0, 3783.0] (['A8', 'A14'])
+  ERR 数字口径冲突: ['net_income_parent', 'current'] 原文给出 [-5700.0, 5756.0] (['A1', 'A14', 'B3'])
+REPLAY {'slug': 'segasammy', 'quarter': '2026Q1', 'refreshed_batches': 8, 'added_checked': 8, 'facts': 71, 'conflicts': 5, 'pass': False, 'errors': 5}
+FACTS square 2023Q1 0 重取无新增合格数字，保留原稿
+FACTS square 2023Q1 1 重取无新增合格数字，保留原稿
+FACTS square 2023Q1 2 重取无新增合格数字，保留原稿
+FACTS square 2023Q1 3 重取无新增合格数字，保留原稿
+FACTS square 2023Q1 4 重取无新增合格数字，保留原稿
+FACTS square 2023Q1 5 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2023Q1', 'refreshed_batches': 6, 'added_checked': 0, 'facts': 46, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2024Q1 0 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 1 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 2 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 3 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 4 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 5 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 6 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 7 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 8 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 9 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 10 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 12 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 15 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 16 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 17 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 18 重取无新增合格数字，保留原稿
+FACTS square 2024Q1 19 重取无新增合格数字，保留原稿
+VERIFY square 2024Q1 pass True errors 0 stats {'blocks': 141, 'batches': 20, 'source_chars': 620454, 'input_tokens': 540357, 'output_tokens': 902013, 'calls': 81, 'candidates': 34, 'facts': 50, 'facts_merged': 50, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 44}
+APPLY square 2024Q1 facts 25 info 7
+REPLAY {'slug': 'square', 'quarter': '2024Q1', 'refreshed_batches': 20, 'added_checked': 64, 'facts': 50, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2024Q3 0 重取无新增合格数字，保留原稿
+FACTS square 2024Q3 1 重取无新增合格数字，保留原稿
+FACTS square 2024Q3 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2024Q3', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 49, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2024Q4 0 重取无新增合格数字，保留原稿
+FACTS square 2024Q4 1 重取无新增合格数字，保留原稿
+FACTS square 2024Q4 2 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2024Q4', 'refreshed_batches': 3, 'added_checked': 0, 'facts': 49, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2025Q1 0 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 1 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 2 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 3 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 4 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 5 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 6 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 7 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 8 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 9 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 10 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 11 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 12 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 13 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 14 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 15 重取无新增合格数字，保留原稿
+FACTS square 2025Q1 16 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2025Q1', 'refreshed_batches': 17, 'added_checked': 0, 'facts': 59, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2025Q3 0 重取无新增合格数字，保留原稿
+FACTS square 2025Q3 1 重取无新增合格数字，保留原稿
+FACTS square 2025Q3 2 重取无新增合格数字，保留原稿
+FACTS square 2025Q3 3 重取无新增合格数字，保留原稿
+FACTS square 2025Q3 4 重取无新增合格数字，保留原稿
+FACTS square 2025Q3 5 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2025Q3', 'refreshed_batches': 6, 'added_checked': 0, 'facts': 48, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2025Q4 0 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 1 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 2 重取无新增合格数字，保留原稿
+FACTS square 2025Q4 3 重取无新增合格数字，保留原稿
+REPLAY {'slug': 'square', 'quarter': '2025Q4', 'refreshed_batches': 4, 'added_checked': 0, 'facts': 52, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 3 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 4 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 5 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 6 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 8 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 9 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 10 重取无新增合格数字，保留原稿
+VERIFY square 2026Q1 pass True errors 0 stats {'blocks': 83, 'batches': 11, 'source_chars': 324790, 'input_tokens': 281010, 'output_tokens': 712706, 'calls': 45, 'candidates': 47, 'facts': 48, 'facts_merged': 48, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}
+APPLY square 2026Q1 facts 31 info 8
+REPLAY {'slug': 'square', 'quarter': '2026Q1', 'refreshed_batches': 11, 'added_checked': 16, 'facts': 48, 'conflicts': 0, 'pass': True, 'errors': 0}
+FACTS square 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 1 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 2 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 3 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 5 重取无新增合格数字，保留原稿
+VERIFY square 2026Q3 pass True errors 0 stats {'blocks': 63, 'batches': 6, 'source_chars': 179374, 'input_tokens': 165067, 'output_tokens': 507815, 'calls': 25, 'candidates': 47, 'facts': 64, 'facts_merged': 64, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 6}
+APPLY square 2026Q3 facts 35 info 8
+REPLAY {'slug': 'square', 'quarter': '2026Q3', 'refreshed_batches': 6, 'added_checked': 1, 'facts': 64, 'conflicts': 0, 'pass': True, 'errors': 0}
+REPLAY_SUMMARY {'pass': 52, 'fail': 21} total_facts 3051

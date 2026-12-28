@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Claude-Workspace\Earnings\tools\igg_facts_refresh.py", line 60, in <module>
+    main()
+    ~~~~^^
+  File "D:\Claude-Workspace\Earnings\tools\igg_facts_refresh.py", line 49, in main
+    led, bs = Q.batches(slug, q)
+              ~~~~~~~~~^^^^^^^^^
+  File "D:\Claude-Workspace\Earnings\tools\quarter_delivery.py", line 176, in batches
+    d = ledger(slug, q)
+  File "D:\Claude-Workspace\Earnings\tools\quarter_delivery.py", line 170, in ledger
+    assert d["n_files"] and d["n_blocks"], f"no local material for {slug}/{q}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: no local material for igg/3

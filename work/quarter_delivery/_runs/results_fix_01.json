@@ -1,5 +1,33 @@
 [
  {
+  "slug": "bandai",
+  "quarter": "2025Q1",
+  "returncode": 0,
+  "elapsed_s": 2422.7,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\bandai_2025Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 318,
+   "batches": 74,
+   "source_chars": 2195473,
+   "input_tokens": 1380804,
+   "output_tokens": 2791247,
+   "calls": 297,
+   "candidates": 74,
+   "facts": 68,
+   "facts_merged": 68,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 4,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 176
+  },
+  "facts": 68,
+  "conflicts": 0,
+  "tail": "无新增合格数字，保留原稿\nFACTS bandai 2025Q1 (73, 0, 0)\nFACTS bandai 2025Q1 71 重取无新增合格数字，保留原稿\nFACTS bandai 2025Q1 (71, 52, 0)\nVERIFY bandai 2025Q1 pass True errors 0 stats {'blocks': 318, 'batches': 74, 'source_chars': 2195473, 'input_tokens': 1380804, 'output_tokens': 2791247, 'calls': 297, 'candidates': 74, 'facts': 68, 'facts_merged': 68, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 176}\n"
+ },
+ {
   "slug": "capcom",
   "quarter": "2025Q4",
   "returncode": 0,
@@ -82,6 +110,34 @@
   "facts": 28,
   "conflicts": 0,
   "tail": "026Q3 0 重取无新增合格数字，保留原稿\nFACTS capcom 2026Q3 (0, 61, 8)\nFACTS capcom 2026Q3 1 重取无新增合格数字，保留原稿\nFACTS capcom 2026Q3 (1, 52, 28)\nVERIFY capcom 2026Q3 pass True errors 0 stats {'blocks': 31, 'batches': 2, 'source_chars': 65478, 'input_tokens': 117936, 'output_tokens': 282905, 'calls': 9, 'candidates': 54, 'facts': 28, 'facts_merged': 28, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 13, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 2}\n"
+ },
+ {
+  "slug": "square",
+  "quarter": "2024Q1",
+  "returncode": 0,
+  "elapsed_s": 893.0,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\square_2024Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 141,
+   "batches": 20,
+   "source_chars": 620454,
+   "input_tokens": 540357,
+   "output_tokens": 902013,
+   "calls": 81,
+   "candidates": 34,
+   "facts": 30,
+   "facts_merged": 30,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 6,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 44
+  },
+  "facts": 30,
+  "conflicts": 0,
+  "tail": "19 重取无新增合格数字，保留原稿\nFACTS square 2024Q1 (19, 0, 0)\nFACTS square 2024Q1 18 重取无新增合格数字，保留原稿\nFACTS square 2024Q1 (18, 47, 0)\nVERIFY square 2024Q1 pass True errors 0 stats {'blocks': 141, 'batches': 20, 'source_chars': 620454, 'input_tokens': 540357, 'output_tokens': 902013, 'calls': 81, 'candidates': 34, 'facts': 30, 'facts_merged': 30, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 6, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 44}\n"
  },
  {
   "slug": "square",

@@ -1,3 +1,196 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "297.6",
+   "factor": 1000,
+   "src": "B1",
+   "row": "net sales",
+   "col": "FY2026/3",
+   "quote": "¥297.6 billion (down ¥26.9 billion YoY), operating income of ¥54.7",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "54.7",
+   "factor": 1000,
+   "src": "B1",
+   "row": "Operating income",
+   "col": "FY2026/3",
+   "quote": "the Merchandising segment. Operating income was ¥54.7 billion.",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "op_margin",
+   "period": "current",
+   "raw": "18.4%",
+   "factor": 1,
+   "src": "B1",
+   "row": "Operating margin",
+   "col": "FY2026/3",
+   "quote": "Operating margin was 18.4%, up 5.9",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "op_margin",
+   "period": "prior",
+   "raw": "12.5%",
+   "factor": 1,
+   "src": "B1",
+   "row": "Operating margin",
+   "col": "FY2025/3",
+   "quote": "percentage points from 12.5% in FY2025/3, and the results were",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "64.4",
+   "factor": 1000,
+   "src": "B1",
+   "row": "ordinary income",
+   "col": "FY2026/3",
+   "quote": "billion (up ¥14.2 billion YoY), ordinary income of ¥64.4 billion (up",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "29.6",
+   "factor": 1000,
+   "src": "B1",
+   "row": "profit attributable to owners of parent",
+   "col": "FY2026/3",
+   "quote": "¥29.6 billion (up ¥5.2 billion YoY). As stated above, while net sales",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 1
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "current",
+   "raw": "25.0",
+   "factor": 1000,
+   "src": "B5",
+   "row": "Merchandising segment net sales",
+   "col": "FY2026/3",
+   "quote": "In the Merchandising segment, net sales were ¥25.0 billion and",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_md_op",
+   "period": "current",
+   "raw": "11.2",
+   "factor": 1000,
+   "src": "B5",
+   "row": "Merchandising segment operating income",
+   "col": "FY2026/3",
+   "quote": "operating income was ¥11.2 billion, representing substantial",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 5
+  },
+  {
+   "m": "sub_hd_rev",
+   "period": "current",
+   "raw": "76.5",
+   "factor": 1000,
+   "src": "B3",
+   "row": "HD Games net sales",
+   "col": "FY2026/3",
+   "quote": "In HD Games, net sales were ¥76.5 billion, up ¥1.4 billion YoY, and",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_hd_op",
+   "period": "current",
+   "raw": "14.1",
+   "factor": 1000,
+   "src": "B3",
+   "row": "HD Games operating income",
+   "col": "FY2026/3",
+   "quote": "operating income was ¥14.1 billion, up ¥10.8 billion YoY. In the",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_mmo_rev",
+   "period": "current",
+   "raw": "41.0",
+   "factor": 1000,
+   "src": "B3",
+   "row": "MMOs net sales",
+   "col": "FY2026/3",
+   "quote": "In MMOs, net sales were ¥41.0 billion (down ¥14.5 billion YoY),",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_mmo_op",
+   "period": "current",
+   "raw": "15.1",
+   "factor": 1000,
+   "src": "B3",
+   "row": "MMOs operating income",
+   "col": "FY2026/3",
+   "quote": "and operating income was ¥15.1 billion (down ¥6.8 billion YoY).",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 3
+  },
+  {
+   "m": "sub_smart_rev",
+   "period": "current",
+   "raw": "55.2",
+   "factor": 1000,
+   "src": "B4",
+   "row": "Smart Devices/PC Browser net sales",
+   "col": "FY2026/3",
+   "quote": "In Smart Devices/PC Browser, net sales were ¥55.2 billion (down",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "sub_smart_op",
+   "period": "current",
+   "raw": "14.0",
+   "factor": 1000,
+   "src": "B4",
+   "row": "Smart Devices/PC Browser operating income",
+   "col": "FY2026/3",
+   "quote": "¥20.6 billion YoY), while operating income was ¥14.0 billion (up",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "units_total",
+   "period": "current",
+   "raw": "26.68",
+   "factor": 1,
+   "src": "B4",
+   "row": "Total unit sales in the Digital Entertainment segment",
+   "col": "FY2026/3",
+   "quote": "Total unit sales in the Digital Entertainment segment were 26.68",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 4
+  },
+  {
+   "m": "units_total",
+   "period": "prior",
+   "raw": "25.45",
+   "factor": 1,
+   "src": "B4",
+   "row": "Total unit sales in the Digital Entertainment segment",
+   "col": "FY2025/3",
+   "quote": "million units, up from 25.45 million units in FY2025/3. By region,",
+   "file": "2026Q1_presentation_Square Enix_Presentation.txt",
+   "page": 4
+  }
+ ]
 }

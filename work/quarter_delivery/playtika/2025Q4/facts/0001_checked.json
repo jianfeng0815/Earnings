@@ -1,3 +1,124 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "2,755.4",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "revenues",
+   "col": "year ended December 31, 2025",
+   "quote": "We have a powerful combination of scale and free cash flow. In the year ended December 31, 2025, we generated $2,755.4 million in revenues, net loss of $206.4 million and $753.2 million in Adjusted EBITDA, representing a net loss margin of 7.5%, and an Adjusted EBITDA margin of 27.3%.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "206.4",
+   "factor": -1,
+   "src": "A11.1",
+   "row": "net loss",
+   "col": "year ended December 31, 2025",
+   "quote": "We have a powerful combination of scale and free cash flow. In the year ended December 31, 2025, we generated $2,755.4 million in revenues, net loss of $206.4 million and $753.2 million in Adjusted EBITDA, representing a net loss margin of 7.5%, and an Adjusted EBITDA margin of 27.3%.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "753.2",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Adjusted EBITDA",
+   "col": "year ended December 31, 2025",
+   "quote": "We have a powerful combination of scale and free cash flow. In the year ended December 31, 2025, we generated $2,755.4 million in revenues, net loss of $206.4 million and $753.2 million in Adjusted EBITDA, representing a net loss margin of 7.5%, and an Adjusted EBITDA margin of 27.3%.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "adj_ebitda_margin",
+   "period": "current",
+   "raw": "27.3",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Adjusted EBITDA margin",
+   "col": "year ended December 31, 2025",
+   "quote": "We have a powerful combination of scale and free cash flow. In the year ended December 31, 2025, we generated $2,755.4 million in revenues, net loss of $206.4 million and $753.2 million in Adjusted EBITDA, representing a net loss margin of 7.5%, and an Adjusted EBITDA margin of 27.3%.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "4.4%",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Daily Payer Conversion",
+   "col": "year ended December 31, 2025",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "3.8%",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "Daily Payer Conversion",
+   "col": "year ended December 31, 2024",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "arpdau",
+   "period": "current",
+   "raw": "0.89",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "ARPDAU",
+   "col": "year ended December 31, 2025",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "arpdau",
+   "period": "prior",
+   "raw": "0.86",
+   "factor": 1,
+   "src": "A11.1",
+   "row": "ARPDAU",
+   "col": "year ended December 31, 2024",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "0.370",
+   "factor": 1000,
+   "src": "A11.1",
+   "row": "average DPUs",
+   "col": "year ended December 31, 2025",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "0.312",
+   "factor": 1000,
+   "src": "A11.1",
+   "row": "average DPUs",
+   "col": "year ended December 31, 2024",
+   "quote": "Our user acquisition strategy is centered on a payback period methodology and we optimize spend between the acquisition of new users and the reactivation of inactive players. Our Daily Payer Conversion increased from 3.8% in the year ended December 31, 2024, to 4.4% in the year ended December 31, 2025, and our ARPDAU increased from $0.86 in the year ended December 31, 2024, to $0.89 in the year ended December 31, 2025. In addition, our average DPUs increased from 0.312 million in December 31, 2024 to 0.370 million in the year ended December 31, 2025.",
+   "file": "2025Q4_earnings_Playtika_10K.txt",
+   "page": 11
+  }
+ ]
 }

@@ -2,13 +2,39 @@
  "facts": [
   {
    "m": "rev",
+   "period": "current",
+   "raw": "211,663",
+   "factor": 1,
+   "src": "A7",
+   "row": "Net Sales",
+   "col": "September 30, 2024",
+   "quote": "       Net Sales                      221,620               211,663           (9,957)               (4.5)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "rev",
    "period": "prior",
    "raw": "221,620",
    "factor": 1,
    "src": "A7",
    "row": "Net Sales",
    "col": "September 30, 2023",
-   "quote": "Net Sales                      221,620               211,663           (9,957)               (4.5)"
+   "quote": "       Net Sales                      221,620               211,663           (9,957)               (4.5)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "32,816",
+   "factor": 1,
+   "src": "A7",
+   "row": "Operating income",
+   "col": "September 30, 2024",
+   "quote": "    Operating income                   40,058                32,816           (7,241)             (18.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "op_income",
@@ -18,7 +44,21 @@
    "src": "A7",
    "row": "Operating income",
    "col": "September 30, 2023",
-   "quote": "Operating income                   40,058                32,816           (7,241)             (18.1)"
+   "quote": "    Operating income                   40,058                32,816           (7,241)             (18.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "33,095",
+   "factor": 1,
+   "src": "A7",
+   "row": "Ordinary income",
+   "col": "September 30, 2024",
+   "quote": "    Ordinary income                    42,086                33,095           (8,990)             (21.4)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "ordinary_income",
@@ -28,7 +68,21 @@
    "src": "A7",
    "row": "Ordinary income",
    "col": "September 30, 2023",
-   "quote": "Ordinary income                    42,086                33,095           (8,990)             (21.4)"
+   "quote": "    Ordinary income                    42,086                33,095           (8,990)             (21.4)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "net_income_parent",
+   "period": "current",
+   "raw": "30,385",
+   "factor": 1,
+   "src": "A7",
+   "row": "Profit attributable to owners of parent",
+   "col": "September 30, 2024",
+   "quote": "   Profit attributable to                                       23,182                30,385            7,203              31.1",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "net_income_parent",
@@ -38,7 +92,21 @@
    "src": "A7",
    "row": "Profit attributable to owners of parent",
    "col": "September 30, 2023",
-   "quote": "Profit attributable to                                       23,182                30,385            7,203              31.1"
+   "quote": "   Profit attributable to                                       23,182                30,385            7,203              31.1",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "adj_ebitda",
+   "period": "current",
+   "raw": "34,806",
+   "factor": 1,
+   "src": "A7",
+   "row": "Adjusted EBITDA※1",
+   "col": "September 30, 2024",
+   "quote": "  Adjusted EBITDA※1                 37,564                34,806           (2,758)               (7.3)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "adj_ebitda",
@@ -48,7 +116,21 @@
    "src": "A7",
    "row": "Adjusted EBITDA※1",
    "col": "September 30, 2023",
-   "quote": "Adjusted EBITDA※1                 37,564                34,806           (2,758)               (7.3)"
+   "quote": "  Adjusted EBITDA※1                 37,564                34,806           (2,758)               (7.3)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "comp_income",
+   "period": "current",
+   "raw": "25,546",
+   "factor": 1,
+   "src": "A1",
+   "row": "Comprehensive income",
+   "col": "Six months ended September 30, 2024",
+   "quote": "    Six months ended September 30, 2024     : ¥25,546 million   ((24.9)%)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 1
   },
   {
    "m": "comp_income",
@@ -58,7 +140,21 @@
    "src": "A1",
    "row": "Comprehensive income",
    "col": "Six months ended September 30, 2023",
-   "quote": "Six months ended September 30, 2023     : ¥34,016 million    ( - %)"
+   "quote": "    Six months ended September 30, 2023     : ¥34,016 million    ( - %)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 1
+  },
+  {
+   "m": "ec_rev",
+   "period": "current",
+   "raw": "142,060",
+   "factor": 1,
+   "src": "A7",
+   "row": "Total net sales",
+   "col": "September 30, 2024",
+   "quote": "      Total net sales                    122,080              142,060           19,980              16.4",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "ec_rev",
@@ -68,7 +164,21 @@
    "src": "A7",
    "row": "Total net sales",
    "col": "September 30, 2023",
-   "quote": "Total net sales                    122,080              142,060           19,980              16.4"
+   "quote": "      Total net sales                    122,080              142,060           19,980              16.4",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "ec_ord_income",
+   "period": "current",
+   "raw": "18,348",
+   "factor": 1,
+   "src": "A7",
+   "row": "Ordinary income",
+   "col": "September 30, 2024",
+   "quote": "    Ordinary income                     9,170                18,348            9,178            100.1",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "ec_ord_income",
@@ -78,7 +188,21 @@
    "src": "A7",
    "row": "Ordinary income",
    "col": "September 30, 2023",
-   "quote": "Ordinary income                     9,170                18,348            9,178            100.1"
+   "quote": "    Ordinary income                     9,170                18,348            9,178            100.1",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "ec_adj_ebitda",
+   "period": "current",
+   "raw": "18,600",
+   "factor": 1,
+   "src": "A7",
+   "row": "Adjusted EBITDA",
+   "col": "September 30, 2024",
+   "quote": "   Adjusted EBITDA                    2,779                18,600           15,820            569.2",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
   },
   {
    "m": "ec_adj_ebitda",
@@ -88,7 +212,21 @@
    "src": "A7",
    "row": "Adjusted EBITDA",
    "col": "September 30, 2023",
-   "quote": "Adjusted EBITDA                    2,779                18,600           15,820            569.2"
+   "quote": "   Adjusted EBITDA                    2,779                18,600           15,820            569.2",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 7
+  },
+  {
+   "m": "pp_rev",
+   "period": "current",
+   "raw": "64,776",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total net sales",
+   "col": "September 30, 2024",
+   "quote": "      Total net sales                     92,709                64,776          (27,933)             (30.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "pp_rev",
@@ -98,7 +236,21 @@
    "src": "A8",
    "row": "Total net sales",
    "col": "September 30, 2023",
-   "quote": "Total net sales                     92,709                64,776          (27,933)             (30.1)"
+   "quote": "      Total net sales                     92,709                64,776          (27,933)             (30.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "pp_ord_income",
+   "period": "current",
+   "raw": "21,588",
+   "factor": 1,
+   "src": "A8",
+   "row": "Ordinary income",
+   "col": "September 30, 2024",
+   "quote": "    Ordinary income                    39,356                21,588          (17,768)             (45.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "pp_ord_income",
@@ -108,7 +260,21 @@
    "src": "A8",
    "row": "Ordinary income",
    "col": "September 30, 2023",
-   "quote": "Ordinary income                    39,356                21,588          (17,768)             (45.1)"
+   "quote": "    Ordinary income                    39,356                21,588          (17,768)             (45.1)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "pp_adj_ebitda",
+   "period": "current",
+   "raw": "23,256",
+   "factor": 1,
+   "src": "A8",
+   "row": "Adjusted EBITDA",
+   "col": "September 30, 2024",
+   "quote": "   Adjusted EBITDA                   40,606                23,256          (17,350)             (42.7)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "pp_adj_ebitda",
@@ -118,7 +284,21 @@
    "src": "A8",
    "row": "Adjusted EBITDA",
    "col": "September 30, 2023",
-   "quote": "Adjusted EBITDA                   40,606                23,256          (17,350)             (42.7)"
+   "quote": "   Adjusted EBITDA                   40,606                23,256          (17,350)             (42.7)",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "gm_rev",
+   "period": "current",
+   "raw": "1,813",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total net sales",
+   "col": "September 30, 2024",
+   "quote": "      Total net sales                      647                 1,813            1,166            180.0",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "gm_rev",
@@ -128,7 +308,21 @@
    "src": "A8",
    "row": "Total net sales",
    "col": "September 30, 2023",
-   "quote": "Total net sales                      647                 1,813            1,166            180.0"
+   "quote": "      Total net sales                      647                 1,813            1,166            180.0",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "gm_ord_income",
+   "period": "current",
+   "raw": "(283)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Ordinary income",
+   "col": "September 30, 2024",
+   "quote": "    Ordinary income                       7                  (283)             (290)                      -",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "gm_ord_income",
@@ -138,7 +332,21 @@
    "src": "A8",
    "row": "Ordinary income",
    "col": "September 30, 2023",
-   "quote": "Ordinary income                       7                  (283)             (290)                      -"
+   "quote": "    Ordinary income                       7                  (283)             (290)                      -",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "gm_adj_ebitda",
+   "period": "current",
+   "raw": "(805)",
+   "factor": 1,
+   "src": "A8",
+   "row": "Adjusted EBITDA",
+   "col": "September 30, 2024",
+   "quote": "   Adjusted EBITDA                       (13)                  (805)             (792)                      -",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "gm_adj_ebitda",
@@ -148,37 +356,21 @@
    "src": "A8",
    "row": "Adjusted EBITDA",
    "col": "September 30, 2023",
-   "quote": "Adjusted EBITDA                       (13)                  (805)             (792)                      -"
+   "quote": "   Adjusted EBITDA                       (13)                  (805)             (792)                      -",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "total_assets",
    "period": "current",
    "raw": "634,828",
    "factor": 1,
-   "src": "A2",
-   "row": "September 30, 2024",
-   "col": "Total assets",
-   "quote": "September 30, 2024         634,828           368,912              58.0"
-  },
-  {
-   "m": "net_assets",
-   "period": "current",
-   "raw": "368,912",
-   "factor": 1,
-   "src": "A2",
-   "row": "September 30, 2024",
-   "col": "Net assets",
-   "quote": "September 30, 2024         634,828           368,912              58.0"
-  },
-  {
-   "m": "equity_ratio",
-   "period": "current",
-   "raw": "58.0%",
-   "factor": 1,
-   "src": "A8",
-   "row": "The equity ratio at the end of the six months ended September 30, 2024",
-   "col": "at the end of the six months ended September 30, 2024",
-   "quote": "end of the prior fiscal year to 58.0%."
+   "src": "A10",
+   "row": "Total assets",
+   "col": "Current period (As of September 30, 2024)",
+   "quote": "  Total assets                                                                  653,994                     634,828",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 10
   },
   {
    "m": "total_liabilities",
@@ -186,9 +378,35 @@
    "raw": "265,916",
    "factor": 1,
    "src": "A8",
-   "row": "Total liabilities as of the end of the six months ended September 30, 2024",
+   "row": "Total liabilities",
    "col": "as of the end of the six months ended September 30, 2024",
-   "quote": "of the prior fiscal year to ¥265,916 million. This was attributable to decreases in provision for bonuses and income tax"
+   "quote": "¥265,916 million",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "368,912",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net assets",
+   "col": "as of the end of the six month ended September 30, 2024",
+   "quote": "¥368,912 million",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "equity_ratio",
+   "period": "current",
+   "raw": "58.0%",
+   "factor": 1,
+   "src": "A8",
+   "row": "The equity ratio",
+   "col": "at the end of the six months ended September 30, 2024",
+   "quote": "58.0%",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "current_ratio",
@@ -196,9 +414,11 @@
    "raw": "347.4%",
    "factor": 1,
    "src": "A8",
-   "row": "The current ratio at the end of the six months ended September 30, 2024",
+   "row": "The current ratio",
    "col": "at the end of the six months ended September 30, 2024",
-   "quote": "end of the prior fiscal year to 347.4%."
+   "quote": "347.4%",
+   "file": "2024Q3_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 8
   }
  ]
 }

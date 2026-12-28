@@ -138,5 +138,33 @@
   "facts": 6,
   "conflicts": 0,
   "tail": "2025Q4 files 3 blocks 23 chars 37729 batches 2\nFACTS pearlabyss 2025Q4 0 重取无新增合格数字，保留原稿\nFACTS pearlabyss 2025Q4 (0, 6, 6)\nVERIFY pearlabyss 2025Q4 pass True errors 0 stats {'blocks': 23, 'batches': 2, 'source_chars': 38028, 'input_tokens': 38888, 'output_tokens': 193533, 'calls': 7, 'candidates': 35, 'facts': 6, 'facts_merged': 6, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 15, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 2}\n"
+ },
+ {
+  "slug": "playtika",
+  "quarter": "2024Q4",
+  "returncode": 0,
+  "elapsed_s": 839.6,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\playtika_2024Q4.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 88,
+   "batches": 21,
+   "source_chars": 622203,
+   "input_tokens": 639067,
+   "output_tokens": 872204,
+   "calls": 85,
+   "candidates": 77,
+   "facts": 57,
+   "facts_merged": 57,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 16,
+   "audit_missing_rejected_by_content_rules": 6,
+   "read_batches_without_candidates": 37
+  },
+  "facts": 57,
+  "conflicts": 0,
+  "tail": "格数字，保留原稿\nFACTS playtika 2024Q4 (17, 73, 0)\nFACTS playtika 2024Q4 20 重取无新增合格数字，保留原稿\nFACTS playtika 2024Q4 (20, 68, 0)\nVERIFY playtika 2024Q4 pass True errors 0 stats {'blocks': 88, 'batches': 21, 'source_chars': 622203, 'input_tokens': 639067, 'output_tokens': 872204, 'calls': 85, 'candidates': 77, 'facts': 57, 'facts_merged': 57, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 6, 'read_batches_without_candidates': 37}\n"
  }
 ]

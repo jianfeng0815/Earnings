@@ -5,11 +5,20 @@ process can exit before its checked-file merge. This replays those verbatim mode
 answers locally through the same stage_facts quote/period/unit checks; nothing is
 invented or recomputed. Then a full quarter verify + apply runs for each unit.
 """
-import sys, json, pathlib, collections
+import sys, json, pathlib, collections, re
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import quarter_delivery as Q
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+
+def parse(t):
+    t = t[t.find("{"):t.rfind("}") + 1]
+    # A few model answers contain an invalid JSON escape such as "Profit b\efore";
+    # the \e is the model's typo for a newline inside the verbatim quote. Drop
+    # just that stray backslash, then reject the answer if it still won't parse.
+    t = re.sub(r"\\(?![\"\\/bfnrtu])", "", t)
+    return json.loads(t)
 
 
 def units():
@@ -27,8 +36,10 @@ def replay(s, q):
     orig = Q.call
     for p in fresh:
         t = p.read_text(encoding="utf-8")
-        try: ans = json.loads(t[t.find("{"):t.rfind("}") + 1])
-        except json.JSONDecodeError: continue
+        try: ans = parse(t)
+        except json.JSONDecodeError as e:
+            print("REPLAY_PARSE_FAIL", s, q, p.name, e, flush=True)
+            continue
         i = int(p.name[:4])
         before = len(Q.load(dd / "facts" / f"{i:04d}_checked.json").get("facts", []))
         Q.call = lambda inp, system, dest, tag, attempt=1, a=ans: a

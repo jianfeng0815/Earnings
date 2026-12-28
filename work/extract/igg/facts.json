@@ -1,0 +1,178 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "收入（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 收入                                                                2,877,708        2,721,445"
+  },
+  {
+   "id": "cogs",
+   "label": "销售成本（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 銷售成本                                                               (428,449)         (464,301)"
+  },
+  {
+   "id": "sd",
+   "label": "销售及分销费用（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 銷售及分銷費用                                                         (1,413,972)       (1,346,044)"
+  },
+  {
+   "id": "admin",
+   "label": "行政费用（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 行政費用                                                               (192,365)         (159,503)"
+  },
+  {
+   "id": "rd",
+   "label": "研发费用（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 研發費用                                                               (446,896)         (393,924)"
+  },
+  {
+   "id": "net_profit",
+   "label": "期间溢利/（亏损）（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 期間溢利                                                           312,670          324,691"
+  },
+  {
+   "id": "core_profit",
+   "label": "主营业务利润（非IFRS指标，半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 其中：主營業務利潤（非IFRS指標）                                     322,353          344,370"
+  },
+  {
+   "id": "np_parent",
+   "label": "本公司权益股东应占期间溢利（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 本公司權益股東應佔期間溢利                                          308,395          321,519"
+  },
+  {
+   "id": "adj_net_profit",
+   "label": "经调整净利润（非IFRS指标，半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "损益",
+   "calc": null,
+   "source": "A5: 經調整淨利潤（非IFRS指標）                                          325,150          331,529"
+  },
+  {
+   "id": "rev_lords",
+   "label": "《王国纪元》收入（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "产品",
+   "calc": null,
+   "source": "A10: 《王國紀元》                             1,024,437           36     1,147,300           42"
+  },
+  {
+   "id": "rev_doomsday",
+   "label": "《Doomsday: Last Survivors》收入（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "产品",
+   "calc": null,
+   "source": "A10: 《Doomsday: Last survivors》               697,427           24       523,644           19"
+  },
+  {
+   "id": "rev_viking",
+   "label": "《Viking Rise》收入（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "产品",
+   "calc": null,
+   "source": "A10: 《Viking Rise》                            344,698           12       364,343           13"
+  },
+  {
+   "id": "rev_app",
+   "label": "APP业务收入（半年累计/全年累计）",
+   "unit": "百万港元",
+   "section": "分部",
+   "calc": null,
+   "source": "A10: APP業務                                  566,300           20       530,422           20"
+  },
+  {
+   "id": "mau_game",
+   "label": "游戏月活跃用户数（期末）",
+   "unit": "百万人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A7: 遊戲總 用戶數約16.8億，月活躍用戶逾1,200萬1"
+  },
+  {
+   "id": "cash_equivalents",
+   "label": "现金及现金等价物（期末）",
+   "unit": "百万港元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A62: 現金及現金等價物                                           16(b)        1,993,789       2,414,275"
+  },
+  {
+   "id": "current_assets",
+   "label": "流动资产总额（期末）",
+   "unit": "百万港元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A62: 流動資產總額                                                         2,590,108       2,988,344"
+  },
+  {
+   "id": "total_equity",
+   "label": "权益总额（期末）",
+   "unit": "百万港元",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "A63: 權益總額                                                             3,201,048       3,476,452"
+  },
+  {
+   "id": "eps_basic",
+   "label": "每股基本盈利（半年累计/全年累计）",
+   "unit": "港元",
+   "section": "股本",
+   "calc": null,
+   "source": "A74: 每股基本盈利（每股港元）                                       0.2773          0.2805"
+  },
+  {
+   "id": "eps_diluted",
+   "label": "每股摊薄盈利（半年累计/全年累计）",
+   "unit": "港元",
+   "section": "股本",
+   "calc": null,
+   "source": "A75: 每股攤薄盈利（每股港元）                                       0.2756          0.2789"
+  },
+  {
+   "id": "rev_yoy",
+   "label": "营业收入同比",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "yoy",
+    "of": "rev"
+   }
+  },
+  {
+   "id": "npm",
+   "label": "净利润率",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "ratio",
+    "num": "net_profit",
+    "den": "rev"
+   }
+  }
+ ],
+ "facts": []
+}

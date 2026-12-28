@@ -1,3 +1,144 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "580,676",
+   "factor": 0.001,
+   "src": "C165",
+   "row": "本公司權益股東應佔溢利（千港元）",
+   "col": "二零二四年（本年度，全年累计）",
+   "quote": "     本公司權益股東應佔溢利（千港元）                           580,676           73,053"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "73,053",
+   "factor": 0.001,
+   "src": "C165",
+   "row": "本公司權益股東應佔溢利（千港元）",
+   "col": "二零二三年（上年同期全年累计）",
+   "quote": "     本公司權益股東應佔溢利（千港元）                           580,676           73,053"
+  },
+  {
+   "m": "rev_lords",
+   "period": "current",
+   "raw": "2,588,892",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《王國紀元》",
+   "col": "二零二四年 千港元（截至二零二四年十二月三十一日止年度）",
+   "quote": "     －《王國紀元》                                                 2,588,892        3,107,515"
+  },
+  {
+   "m": "rev_lords",
+   "period": "prior",
+   "raw": "3,107,515",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《王國紀元》",
+   "col": "二零二三年 千港元（上年同期全年累计）",
+   "quote": "     －《王國紀元》                                                 2,588,892        3,107,515"
+  },
+  {
+   "m": "rev_doomsday",
+   "period": "current",
+   "raw": "1,020,890",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《Doomsday: Last Survivors》",
+   "col": "二零二四年 千港元（截至二零二四年十二月三十一日止年度）",
+   "quote": "       －《Doomsday: Last Survivors》                                 1,020,890          678,575"
+  },
+  {
+   "m": "rev_doomsday",
+   "period": "prior",
+   "raw": "678,575",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《Doomsday: Last Survivors》",
+   "col": "二零二三年 千港元（上年同期全年累计）",
+   "quote": "       －《Doomsday: Last Survivors》                                 1,020,890          678,575"
+  },
+  {
+   "m": "rev_viking",
+   "period": "current",
+   "raw": "679,725",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《Viking Rise》",
+   "col": "二零二四年 千港元（截至二零二四年十二月三十一日止年度）",
+   "quote": "        －《Viking Rise》                                               679,725          408,551"
+  },
+  {
+   "m": "rev_viking",
+   "period": "prior",
+   "raw": "408,551",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "－《Viking Rise》",
+   "col": "二零二三年 千港元（上年同期全年累计）",
+   "quote": "        －《Viking Rise》                                               679,725          408,551"
+  },
+  {
+   "m": "rev_app",
+   "period": "current",
+   "raw": "1,088,359",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "來自APP業務的收入",
+   "col": "二零二四年 千港元（截至二零二四年十二月三十一日止年度）",
+   "quote": "     來自APP業務的收入                                            1,088,359          579,643"
+  },
+  {
+   "m": "rev_app",
+   "period": "prior",
+   "raw": "579,643",
+   "factor": 0.001,
+   "src": "C156",
+   "row": "來自APP業務的收入",
+   "col": "二零二三年 千港元（上年同期全年累计）",
+   "quote": "     來自APP業務的收入                                            1,088,359          579,643"
+  },
+  {
+   "m": "eps_basic",
+   "period": "current",
+   "raw": "0.5061",
+   "factor": 1,
+   "src": "C165",
+   "row": "每股基本盈利（每股港元）",
+   "col": "二零二四年（本年度，全年累计）",
+   "quote": "     每股基本盈利（每股港元）                                     0.5061           0.0625"
+  },
+  {
+   "m": "eps_basic",
+   "period": "prior",
+   "raw": "0.0625",
+   "factor": 1,
+   "src": "C165",
+   "row": "每股基本盈利（每股港元）",
+   "col": "二零二三年（上年同期全年累计）",
+   "quote": "     每股基本盈利（每股港元）                                     0.5061           0.0625"
+  },
+  {
+   "m": "eps_diluted",
+   "period": "current",
+   "raw": "0.5026",
+   "factor": 1,
+   "src": "C166",
+   "row": "每股攤薄盈利（每股港元）",
+   "col": "二零二四年（本年度，全年累计）",
+   "quote": "       每股攤薄盈利（每股港元）                                     0.5026           0.0620"
+  },
+  {
+   "m": "eps_diluted",
+   "period": "prior",
+   "raw": "0.0620",
+   "factor": 1,
+   "src": "C166",
+   "row": "每股攤薄盈利（每股港元）",
+   "col": "二零二三年（上年同期全年累计）",
+   "quote": "       每股攤薄盈利（每股港元）                                     0.5026           0.0620"
+  }
+ ]
 }

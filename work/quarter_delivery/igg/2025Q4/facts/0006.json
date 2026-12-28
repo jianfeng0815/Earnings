@@ -1,3 +1,184 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "5,497,009",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "收入",
+   "col": "二零二五年 千港元",
+   "quote": "5,497,009"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,737,114",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "收入",
+   "col": "二零二四年 千港元",
+   "quote": "5,737,114"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(936,571)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "銷售成本",
+   "col": "二零二五年 千港元",
+   "quote": "(936,571)"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(1,126,244)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "銷售成本",
+   "col": "二零二四年 千港元",
+   "quote": "(1,126,244)"
+  },
+  {
+   "m": "sd",
+   "period": "current",
+   "raw": "(2,769,292)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "銷售及分銷費用",
+   "col": "二零二五年 千港元",
+   "quote": "(2,769,292)"
+  },
+  {
+   "m": "sd",
+   "period": "prior",
+   "raw": "(2,811,049)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "銷售及分銷費用",
+   "col": "二零二四年 千港元",
+   "quote": "(2,811,049)"
+  },
+  {
+   "m": "admin",
+   "period": "current",
+   "raw": "(316,623)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "行政費用",
+   "col": "二零二五年 千港元",
+   "quote": "(316,623)"
+  },
+  {
+   "m": "admin",
+   "period": "prior",
+   "raw": "(348,735)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "行政費用",
+   "col": "二零二四年 千港元",
+   "quote": "(348,735)"
+  },
+  {
+   "m": "rd",
+   "period": "current",
+   "raw": "(844,122)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "研發費用",
+   "col": "二零二五年 千港元",
+   "quote": "(844,122)"
+  },
+  {
+   "m": "rd",
+   "period": "prior",
+   "raw": "(787,408)",
+   "factor": -0.001,
+   "src": "C141",
+   "row": "研發費用",
+   "col": "二零二四年 千港元",
+   "quote": "(787,408)"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "585,755",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "年度溢利",
+   "col": "二零二五年 千港元",
+   "quote": "585,755"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "582,580",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "年度溢利",
+   "col": "二零二四年 千港元",
+   "quote": "582,580"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "580,493",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "本公司權益股東",
+   "col": "二零二五年 千港元",
+   "quote": "580,493"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "580,676",
+   "factor": 0.001,
+   "src": "C141",
+   "row": "本公司權益股東",
+   "col": "二零二四年 千港元",
+   "quote": "580,676"
+  },
+  {
+   "m": "eps_basic",
+   "period": "current",
+   "raw": "0.5102",
+   "factor": 1,
+   "src": "C141",
+   "row": "基本",
+   "col": "二零二五年（每股盈利（每股以港元為單位））",
+   "quote": "0.5102"
+  },
+  {
+   "m": "eps_basic",
+   "period": "prior",
+   "raw": "0.5061",
+   "factor": 1,
+   "src": "C141",
+   "row": "基本",
+   "col": "二零二四年（每股盈利（每股以港元為單位））",
+   "quote": "0.5061"
+  },
+  {
+   "m": "eps_diluted",
+   "period": "current",
+   "raw": "0.5070",
+   "factor": 1,
+   "src": "C141",
+   "row": "攤薄",
+   "col": "二零二五年（每股盈利（每股以港元為單位））",
+   "quote": "0.5070"
+  },
+  {
+   "m": "eps_diluted",
+   "period": "prior",
+   "raw": "0.5026",
+   "factor": 1,
+   "src": "C141",
+   "row": "攤薄",
+   "col": "二零二四年（每股盈利（每股以港元為單位））",
+   "quote": "0.5026"
+  }
+ ]
 }

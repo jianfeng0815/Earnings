@@ -1,0 +1,29 @@
+SKIP xindong 2024Q2 already replayed 7
+SKIP xindong 2024Q4 already replayed 2
+REFRESH xindong 2025Q2 try1 rc=0 secs=454 raw=6
+FACTS xindong 2025Q2 (1, 16, 16)
+FACTS xindong 2025Q2 (0, 35, 35)
+FACTS xindong 2025Q2 (2, 23, 23)
+FACTS xindong 2025Q2 (3, 1, 1)
+FACTS xindong 2025Q2 (4, 39, 39)
+FACTS xindong 2025Q2 (5, 6, 6)
+VERIFY xindong 2025Q2 pass False errors 1 stats {'blocks': 149, 'batches': 6, 'source_chars': 179917, 'input_tokens': 274185, 'output_tokens': 414450, 'calls': 25, 'candidates': 50, 'facts': 40, 'facts_merged': 40, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 12}
+  ERR 数字口径冲突: ['cash_equivalents', 'prior'] 原文给出 [2163.5, 2781.173] (['A18', 'A59'])
+FACTS xindong 2025Q2 0 重取无新增合格数字，保留原稿
+REPLAY xindong 2025Q2 0 fresh 35 checked 35
+FACTS xindong 2025Q2 1 重取无新增合格数字，保留原稿
+REPLAY xindong 2025Q2 1 fresh 16 checked 16
+FACTS xindong 2025Q2 2 重取无新增合格数字，保留原稿
+REPLAY xindong 2025Q2 2 fresh 23 checked 23
+FACTS xindong 2025Q2 3 重取无新增合格数字，保留原稿
+REPLAY xindong 2025Q2 3 fresh 1 checked 1
+REPLAY xindong 2025Q2 4 fresh 39 checked 41
+FACTS xindong 2025Q2 5 重取无新增合格数字，保留原稿
+REPLAY xindong 2025Q2 5 fresh 6 checked 6
+REPLAY_SUM xindong 2025Q2 checked_total 122 merged 40 conflicts 1
+  CONFLICT {'key': ['cash_equivalents', 'prior'], 'values': [2163.5, 2781.173], 'blocks': ['A18', 'A59']}
+VERIFY UNIT xindong 2025Q2 files 2 blocks 149 chars 177656 batches 6
+VERIFY xindong 2025Q2 pass False errors 1 stats {'blocks': 149, 'batches': 6, 'source_chars': 179917, 'input_tokens': 274185, 'output_tokens': 414450, 'calls': 25, 'candidates': 50, 'facts': 40, 'facts_merged': 40, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 3, 'read_batches_without_candidates': 12}
+  ERR 数字口径冲突: ['cash_equivalents', 'prior'] 原文给出 [2163.5, 2781.173] (['A18', 'A59'])
+NOT_APPLIED xindong 2025Q2 ["数字口径冲突: ['cash_equivalents', 'prior'] 原文给出 [2163.5, 2781.173] (['A18', 'A59'])"]
+CLEAR xindong 2025Q4 CLEAR xindong 2025Q4 0

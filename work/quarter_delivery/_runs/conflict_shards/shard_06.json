@@ -1,0 +1,121 @@
+{
+ "company": "segasammy",
+ "units": [
+  "segasammy/2023Q1",
+  "segasammy/2024Q1",
+  "segasammy/2024Q3",
+  "segasammy/2025Q3",
+  "segasammy/2025Q4",
+  "segasammy/2026Q1"
+ ],
+ "keys": {
+  "segasammy/2023Q1": [
+   [
+    "pp_rev",
+    "current"
+   ],
+   [
+    "pachislot_units",
+    "current"
+   ],
+   [
+    "pachislot_units",
+    "prior"
+   ],
+   [
+    "pachinko_units",
+    "current"
+   ]
+  ],
+  "segasammy/2024Q1": [
+   [
+    "pp_rev",
+    "current"
+   ],
+   [
+    "pachislot_units",
+    "prior"
+   ],
+   [
+    "pachinko_units",
+    "prior"
+   ],
+   [
+    "pp_rev",
+    "prior"
+   ],
+   [
+    "consumer_rev",
+    "current"
+   ]
+  ],
+  "segasammy/2024Q3": [
+   [
+    "ordinary_income",
+    "current"
+   ],
+   [
+    "adj_ebitda",
+    "current"
+   ]
+  ],
+  "segasammy/2025Q3": [
+   [
+    "gm_ord_income",
+    "current"
+   ],
+   [
+    "gm_adj_ebitda",
+    "current"
+   ],
+   [
+    "gm_adj_ebitda",
+    "prior"
+   ]
+  ],
+  "segasammy/2025Q4": [
+   [
+    "ec_rev",
+    "current"
+   ],
+   [
+    "ec_rev",
+    "prior"
+   ],
+   [
+    "pp_rev",
+    "current"
+   ],
+   [
+    "pp_rev",
+    "prior"
+   ],
+   [
+    "gm_rev",
+    "prior"
+   ]
+  ],
+  "segasammy/2026Q1": [
+   [
+    "extra_loss",
+    "current"
+   ],
+   [
+    "pretax_income",
+    "current"
+   ],
+   [
+    "net_income_parent",
+    "current"
+   ],
+   [
+    "gm_ord_income",
+    "current"
+   ],
+   [
+    "gm_adj_ebitda",
+    "current"
+   ]
+  ]
+ }
+}

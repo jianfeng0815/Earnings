@@ -1,0 +1,44 @@
+{
+ "company": "gungho",
+ "units": [
+  "gungho/2024Q1",
+  "gungho/2026Q1",
+  "gungho/2026Q3"
+ ],
+ "keys": {
+  "gungho/2024Q1": [
+   [
+    "op",
+    "prior"
+   ]
+  ],
+  "gungho/2026Q1": [
+   [
+    "rev_gravity",
+    "current"
+   ],
+   [
+    "rev_gravity",
+    "prior"
+   ],
+   [
+    "rev_ex_gravity",
+    "current"
+   ],
+   [
+    "rev_ex_gravity",
+    "prior"
+   ]
+  ],
+  "gungho/2026Q3": [
+   [
+    "rev_gravity",
+    "prior"
+   ],
+   [
+    "rev_ex_gravity",
+    "prior"
+   ]
+  ]
+ }
+}

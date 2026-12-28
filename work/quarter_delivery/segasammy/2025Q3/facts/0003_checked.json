@@ -1,3 +1,40 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "gm_rev",
+   "period": "current",
+   "raw": "8.5",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Sales",
+   "col": "FY2026/3 Thru Q2",
+   "quote": "Sales                               1.8      5.4       8.5      6.0",
+   "file": "2025Q3_presentation_Sega Sammy_Presentation.txt",
+   "page": 19
+  },
+  {
+   "m": "gm_rev",
+   "period": "prior",
+   "raw": "1.8",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Sales",
+   "col": "FY2025/3 Thru Q2",
+   "quote": "Sales                               1.8      5.4       8.5      6.0",
+   "file": "2025Q3_presentation_Sega Sammy_Presentation.txt",
+   "page": 19
+  },
+  {
+   "m": "gm_ord_income",
+   "period": "prior",
+   "raw": "-0.2",
+   "factor": 1000,
+   "src": "B19",
+   "row": "Ordinary Income",
+   "col": "FY2025/3 Thru Q2",
+   "quote": "Ordinary Income                      -0.2      2.1       -0.7      0.0",
+   "file": "2025Q3_presentation_Sega Sammy_Presentation.txt",
+   "page": 19
+  }
+ ]
 }

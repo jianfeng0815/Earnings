@@ -1,0 +1,26 @@
+UNIT square 2026Q1 files 4 blocks 83 chars 323378 batches 11
+FACTS square 2026Q1 1 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (1, 28, 0)
+FACTS square 2026Q1 0 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (0, 28, 0)
+FACTS square 2026Q1 2 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (2, 55, 0)
+FACTS square 2026Q1 3 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (3, 16, 0)
+FACTS square 2026Q1 5 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (5, 10, 0)
+FACTS square 2026Q1 4 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (4, 59, 0)
+FACTS square 2026Q1 6 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (6, 0, 10)
+FACTS square 2026Q1 8 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (8, 47, 0)
+FACTS square 2026Q1 9 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (9, 53, 0)
+FACTS square 2026Q1 7 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (7, 16, 0)
+FACTS square 2026Q1 10 重取无新增合格数字，保留原稿
+FACTS square 2026Q1 (10, 57, 0)
+VERIFY square 2026Q1 pass True errors 0 stats {'blocks': 83, 'batches': 11, 'source_chars': 324790, 'input_tokens': 281010, 'output_tokens': 712706, 'calls': 45, 'candidates': 47, 'facts': 48, 'facts_merged': 48, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 17, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 15}
+
+=== STDERR ===

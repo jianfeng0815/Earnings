@@ -1,14 +1,184 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "224,839",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Revenue (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "184,084",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Revenue (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "biz_profit",
+   "period": "current",
+   "raw": "65,086",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Business profit (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "biz_profit",
+   "period": "prior",
+   "raw": "50,217",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Business profit (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "64,268",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Operating profit (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "49,844",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Operating profit (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "65,238",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Profit before income taxes (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "50,863",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Profit before income taxes (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "46,486",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Profit for the period (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "36,401",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Profit for the period (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "46,486",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2025",
+   "col": "Profit attributable to owners of the parent (Six months ended September 30, 2025)",
+   "quote": "Six months ended September 30, 2025    224,839       65,086        64,268        65,238        46,486        46,486",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "36,401",
+   "factor": 1,
+   "src": "A1",
+   "row": "Six months ended September 30, 2024",
+   "col": "Profit attributable to owners of the parent (Six months ended September 30, 2024)",
+   "quote": "Six months ended September 30, 2024    184,084       50,217        49,844        50,863        36,401        36,401",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "total_ci",
+   "period": "current",
+   "raw": "46,980",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total comprehensive income for the period",
+   "col": "Six months ended September 30, 2025",
+   "quote": "Total comprehensive income for the period: Six months ended September 30, 2025: ¥46,980 million; 47.8%",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
+   "m": "total_ci",
+   "period": "prior",
+   "raw": "31,788",
+   "factor": 1,
+   "src": "A1",
+   "row": "Total comprehensive income for the period",
+   "col": "Six months ended September 30, 2024",
+   "quote": "Six months ended September 30, 2024: ¥31,788 million; (8.1)%",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
+  },
+  {
    "m": "total_assets",
    "period": "current",
    "raw": "681,185",
    "factor": 1,
    "src": "A1",
    "row": "September 30, 2025",
-   "col": "Total assets",
-   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%"
+   "col": "Total assets (September 30, 2025)",
+   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
   },
   {
    "m": "total_equity",
@@ -17,8 +187,10 @@
    "factor": 1,
    "src": "A1",
    "row": "September 30, 2025",
-   "col": "Total equity",
-   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%"
+   "col": "Total equity (September 30, 2025)",
+   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
   },
   {
    "m": "equity_ratio",
@@ -27,18 +199,118 @@
    "factor": 1,
    "src": "A1",
    "row": "September 30, 2025",
-   "col": "Ratio of equity attributable to owners of the parent",
-   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%"
+   "col": "Ratio of equity attributable to owners of the parent (September 30, 2025)",
+   "quote": "September 30, 2025                  681,185               515,355               515,339              75.7%",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 1
   },
   {
-   "m": "ygo_md_downloads",
+   "m": "seg_de_rev",
    "period": "current",
-   "raw": "90",
+   "raw": "168,777",
+   "factor": 1,
+   "src": "A4",
+   "row": "Digital Entertainment",
+   "col": "Six months ended September 30, 2025",
+   "quote": "Digital Entertainment                                ¥131,650                  ¥168,777                     28.2",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "prior",
+   "raw": "131,650",
+   "factor": 1,
+   "src": "A4",
+   "row": "Digital Entertainment",
+   "col": "Six months ended September 30, 2024",
+   "quote": "Digital Entertainment                                ¥131,650                  ¥168,777                     28.2",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "current",
+   "raw": "17,768",
+   "factor": 1,
+   "src": "A4",
+   "row": "Gaming & Systems",
+   "col": "Six months ended September 30, 2025",
+   "quote": "Gaming & Systems                                    18,602                    17,768                        (4.5)",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_gs_rev",
+   "period": "prior",
+   "raw": "18,602",
+   "factor": 1,
+   "src": "A4",
+   "row": "Gaming & Systems",
+   "col": "Six months ended September 30, 2024",
+   "quote": "Gaming & Systems                                    18,602                    17,768                        (4.5)",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "current",
+   "raw": "24,904",
+   "factor": 1,
+   "src": "A4",
+   "row": "Sports",
+   "col": "Six months ended September 30, 2025",
+   "quote": "Sports                                                24,204                    24,904                       2.9",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_sports_rev",
+   "period": "prior",
+   "raw": "24,204",
+   "factor": 1,
+   "src": "A4",
+   "row": "Sports",
+   "col": "Six months ended September 30, 2024",
+   "quote": "Sports                                                24,204                    24,904                       2.9",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 4
+  },
+  {
+   "m": "seg_de_bp",
+   "period": "current",
+   "raw": "61,378",
    "factor": 1,
    "src": "A5",
-   "row": "Yu-Gi-Oh! MASTER DUEL",
-   "col": "cumulative downloads",
-   "quote": "enjoyed by many players, has surpassed 90 million cumulative downloads. Furthermore, we launched a"
+   "row": "Digital Entertainment",
+   "col": "business profit for the six months ended September 30, 2025",
+   "quote": "six months ended September 30, 2025 amounted to ¥61,378 million",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_gs_bp",
+   "period": "current",
+   "raw": "949",
+   "factor": 1,
+   "src": "A6",
+   "row": "Gaming & Systems",
+   "col": "business profit for the six months ended September 30, 2025",
+   "quote": "six months ended September 30, 2025 amounted to ¥949 million",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_sports_bp",
+   "period": "current",
+   "raw": "1,773",
+   "factor": 1,
+   "src": "A7",
+   "row": "Sports",
+   "col": "business profit for the six months ended September 30, 2025",
+   "quote": "six months ended September 30, 2025 amounted to ¥1,773 million",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 7
   },
   {
    "m": "pilates_studios",
@@ -48,7 +320,21 @@
    "src": "A7",
    "row": "Pilates Mirror",
    "col": "total number of studios",
-   "quote": "bringing the total number of studios to 72. “Pilates Mirror” has been well received by customers, with"
+   "quote": "bringing the total number of studios to 72.",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 7
+  },
+  {
+   "m": "ygo_md_downloads",
+   "period": "current",
+   "raw": "90",
+   "factor": 1,
+   "src": "A5",
+   "row": "Yu-Gi-Oh! MASTER DUEL",
+   "col": "cumulative downloads",
+   "quote": "has surpassed 90 million cumulative downloads.",
+   "file": "2025Q3_earnings_Konami_Earnings_Release.txt",
+   "page": 5
   }
  ]
 }

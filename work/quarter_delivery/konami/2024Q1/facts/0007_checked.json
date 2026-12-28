@@ -1,3 +1,100 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "360,314",
+   "factor": 1,
+   "src": "B54",
+   "row": "Revenue from external customers",
+   "col": "Total revenue / For the fiscal year ended March 31, 2024",
+   "quote": "customers                   ¥     256,743    ¥      65,151    ¥      20,353    ¥      18,067    ¥     360,314",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 54
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "314,321",
+   "factor": 1,
+   "src": "B54",
+   "row": "Revenue from external customers",
+   "col": "Total revenue / For the fiscal year ended March 31, 2023",
+   "quote": "customers                   ¥     215,702    ¥      66,185    ¥      16,236    ¥      16,198    ¥     314,321",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 54
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "2,814",
+   "factor": 1,
+   "src": "B58",
+   "row": "Total",
+   "col": "Fiscal year ended March 31, 2024",
+   "quote": "Total                              ¥       1,550             ¥       2,814",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 58
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "1,550",
+   "factor": 1,
+   "src": "B58",
+   "row": "Total",
+   "col": "Fiscal year ended March 31, 2023",
+   "quote": "Total                              ¥       1,550             ¥       2,814",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 58
+  },
+  {
+   "m": "fin_costs",
+   "period": "current",
+   "raw": "665",
+   "factor": 1,
+   "src": "B58",
+   "row": "Total",
+   "col": "Fiscal year ended March 31, 2024",
+   "quote": "Total                              ¥        752             ¥        665",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 58
+  },
+  {
+   "m": "fin_costs",
+   "period": "prior",
+   "raw": "752",
+   "factor": 1,
+   "src": "B58",
+   "row": "Total",
+   "col": "Fiscal year ended March 31, 2023",
+   "quote": "Total                              ¥        752             ¥        665",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 58
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "59,171",
+   "factor": 1,
+   "src": "B60",
+   "row": "Profit attributable to owners of the parent",
+   "col": "Fiscal year ended March 31, 2024",
+   "quote": "Profit attributable to owners of the parent                    34,895 million yen           59,171 million yen",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 60
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "34,895",
+   "factor": 1,
+   "src": "B60",
+   "row": "Profit attributable to owners of the parent",
+   "col": "Fiscal year ended March 31, 2023",
+   "quote": "Profit attributable to owners of the parent                    34,895 million yen           59,171 million yen",
+   "file": "2024Q1_earnings_Konami_Financial.txt",
+   "page": 60
+  }
+ ]
 }

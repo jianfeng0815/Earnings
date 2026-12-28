@@ -2,13 +2,39 @@
  "facts": [
   {
    "m": "rev",
+   "period": "current",
+   "raw": "73,595",
+   "factor": 1,
+   "src": "A8",
+   "row": "Net sales",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Net sales                                                      76,484                     73,595",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "rev",
    "period": "prior",
    "raw": "76,484",
    "factor": 1,
    "src": "A8",
    "row": "Net sales",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "76,484"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Net sales                                                      76,484                     73,595",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "39,721",
+   "factor": 1,
+   "src": "A8",
+   "row": "Cost of sales",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Cost of sales                                                   36,946                     39,721",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "cogs",
@@ -17,8 +43,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Cost of sales",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "36,946"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Cost of sales                                                   36,946                     39,721",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "33,874",
+   "factor": 1,
+   "src": "A8",
+   "row": "Gross profit",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Gross profit                                                    39,537                     33,874",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "gross_profit",
@@ -27,8 +67,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Gross profit",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "39,537"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Gross profit                                                    39,537                     33,874",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "28,005",
+   "factor": 1,
+   "src": "A8",
+   "row": "Selling, general and administrative expenses",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Selling, general and administrative expenses                       23,715                     28,005",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "sga",
@@ -37,8 +91,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Selling, general and administrative expenses",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "23,715"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Selling, general and administrative expenses                       23,715                     28,005",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "op",
+   "period": "current",
+   "raw": "5,868",
+   "factor": 1,
+   "src": "A8",
+   "row": "Operating profit",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Operating profit                                                 15,822                       5,868",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "op",
@@ -47,8 +115,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Operating profit",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "15,822"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Operating profit                                                 15,822                       5,868",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "non_op_income",
+   "period": "current",
+   "raw": "1,428",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating income",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Total non-operating income                                     1,535                       1,428",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "non_op_income",
@@ -57,8 +139,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Total non-operating income",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "1,535"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Total non-operating income                                     1,535                       1,428",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "interest_income",
+   "period": "current",
+   "raw": "1,331",
+   "factor": 1,
+   "src": "A8",
+   "row": "Interest income",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Interest income                                                1,388                       1,331",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "interest_income",
@@ -67,8 +163,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Interest income",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "1,388"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Interest income                                                1,388                       1,331",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "non_op_exp",
+   "period": "current",
+   "raw": "328",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total non-operating expenses",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Total non-operating expenses                                   110                      328",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "non_op_exp",
@@ -77,8 +187,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Total non-operating expenses",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "110"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Total non-operating expenses                                   110                      328",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "fx_loss",
+   "period": "current",
+   "raw": "300",
+   "factor": 1,
+   "src": "A8",
+   "row": "Foreign exchange losses",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Foreign exchange losses                                      83                      300",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "fx_loss",
@@ -87,8 +211,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Foreign exchange losses",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "83"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Foreign exchange losses                                      83                      300",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "ordinary_profit",
+   "period": "current",
+   "raw": "6,968",
+   "factor": 1,
+   "src": "A8",
+   "row": "Ordinary profit",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Ordinary profit                                                  17,247                       6,968",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "ordinary_profit",
@@ -97,8 +235,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Ordinary profit",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "17,247"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Ordinary profit                                                  17,247                       6,968",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "60",
+   "factor": 1,
+   "src": "A8",
+   "row": "Impairment losses",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Impairment losses                                            65                       60",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "impairment",
@@ -107,8 +259,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Impairment losses",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "65"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Impairment losses                                            65                       60",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "6,907",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit before income taxes",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Profit before income taxes                                       17,181                       6,907",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "pbt",
@@ -117,8 +283,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Profit before income taxes",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "17,181"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Profit before income taxes                                       17,181                       6,907",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "1,661",
+   "factor": 1,
+   "src": "A8",
+   "row": "Total income taxes",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Total income taxes                                                4,679                       1,661",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "income_tax",
@@ -127,8 +307,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Total income taxes",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "4,679"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Total income taxes                                                4,679                       1,661",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "profit",
+   "period": "current",
+   "raw": "5,246",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Profit                                                          12,501                       5,246",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "profit",
@@ -137,8 +331,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Profit",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "12,501"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Profit                                                          12,501                       5,246",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "np_nci",
+   "period": "current",
+   "raw": "2,353",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to non-controlling interests",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Profit attributable to non-controlling interests                         2,809                       2,353",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "np_nci",
@@ -147,8 +355,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Profit attributable to non-controlling interests",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "2,809"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Profit attributable to non-controlling interests                         2,809                       2,353",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "2,892",
+   "factor": 1,
+   "src": "A8",
+   "row": "Profit attributable to owners of parent",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Profit attributable to owners of parent                                9,691                       2,892",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
   },
   {
    "m": "np_parent",
@@ -157,8 +379,22 @@
    "factor": 1,
    "src": "A8",
    "row": "Profit attributable to owners of parent",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "9,691"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024(From January 1, 2024 to September 30, 2024)",
+   "quote": "Profit attributable to owners of parent                                9,691                       2,892",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 8
+  },
+  {
+   "m": "comprehensive_income",
+   "period": "current",
+   "raw": "4,552",
+   "factor": 1,
+   "src": "A9",
+   "row": "Comprehensive income",
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2025 (From January 1, 2025 to September 30, 2025)",
+   "quote": "Comprehensive income                                         12,445                       4,552",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 9
   },
   {
    "m": "comprehensive_income",
@@ -167,28 +403,22 @@
    "factor": 1,
    "src": "A9",
    "row": "Comprehensive income",
-   "col": "3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
-   "quote": "12,445"
+   "col": "Nine-months Period / 3rd quarter of the Fiscal Year 2024 (From January 1, 2024 to September 30, 2024)",
+   "quote": "Comprehensive income                                         12,445                       4,552",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 9
   },
   {
-   "m": "da",
-   "period": "prior",
-   "raw": "692",
+   "m": "overseas_ratio",
+   "period": "current",
+   "raw": "66",
    "factor": 1,
-   "src": "A10",
-   "row": "Depreciation and amortization",
-   "col": "Nine months ended September 30, 2024",
-   "quote": "692"
-  },
-  {
-   "m": "avg_shares",
-   "period": "prior",
-   "raw": "60,201,227",
-   "factor": 1,
-   "src": "A3",
-   "row": "Average number of shares during the 3rd quarter",
-   "col": "As of September 30, 2024",
-   "quote": "60,201,227"
+   "src": "B6",
+   "row": "Overseas Net Sales Ratio",
+   "col": "FY2025 3Q",
+   "quote": "Overseas Net Sales Ratio: 66％",
+   "file": "2025Q3_presentation_GungHo_Presentation.txt",
+   "page": 6
   },
   {
    "m": "cash",
@@ -198,7 +428,9 @@
    "src": "A6",
    "row": "Cash and deposits",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "130,192"
+   "quote": "Cash and deposits                                          99,598                    130,192",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "ar",
@@ -208,7 +440,9 @@
    "src": "A6",
    "row": "Accounts receivable - trade, and contract assets",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "10,263"
+   "quote": "Accounts receivable - trade, and contract                                                                13,515                     10,263",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "securities",
@@ -218,7 +452,9 @@
    "src": "A6",
    "row": "Securities",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "5,778"
+   "quote": "Securities                                                   5,018                       5,778",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "current_assets",
@@ -228,7 +464,9 @@
    "src": "A6",
    "row": "Total current assets",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "152,411"
+   "quote": "Total current assets                                        120,875                    152,411",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "invest_other",
@@ -238,7 +476,9 @@
    "src": "A6",
    "row": "Total investments and other assets",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "13,405"
+   "quote": "Total investments and other assets                          52,513                     13,405",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "total_assets",
@@ -248,7 +488,9 @@
    "src": "A6",
    "row": "Total assets",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "167,909"
+   "quote": "Total assets                                                 175,464                    167,909",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "ap",
@@ -258,7 +500,9 @@
    "src": "A6",
    "row": "Accounts payable - trade",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "6,463"
+   "quote": "Accounts payable - trade                                    5,861                       6,463",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "tax_payable",
@@ -268,7 +512,9 @@
    "src": "A6",
    "row": "Income taxes payable",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "697"
+   "quote": "Income taxes payable                                       2,989                      697",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "current_liab",
@@ -278,7 +524,9 @@
    "src": "A6",
    "row": "Total current liabilities",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "15,457"
+   "quote": "Total current liabilities                                      19,453                     15,457",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "total_liab",
@@ -288,7 +536,9 @@
    "src": "A6",
    "row": "Total liabilities",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "18,039"
+   "quote": "Total liabilities                                               21,929                     18,039",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "nci",
@@ -298,7 +548,9 @@
    "src": "A6",
    "row": "Non-controlling interests",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "26,831"
+   "quote": "Non-controlling interests                                      24,759                     26,831",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "net_assets",
@@ -308,7 +560,9 @@
    "src": "A6",
    "row": "Total net assets",
    "col": "3rd quarter of this Fiscal Year (As of September 30, 2025)",
-   "quote": "149,870"
+   "quote": "Total net assets                                            153,535                    149,870",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 6
   },
   {
    "m": "equity_ratio",
@@ -318,17 +572,45 @@
    "src": "A1",
    "row": "Nine months ended September 30, 2025",
    "col": "Shareholder’s equity ratio",
-   "quote": "72.6"
+   "quote": "167,909             149,870                 72.6",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 1
   },
   {
-   "m": "overseas_ratio",
+   "m": "da",
    "period": "current",
-   "raw": "66％",
+   "raw": "743",
    "factor": 1,
-   "src": "B6",
-   "row": "Overseas Net Sales Ratio",
-   "col": "FY2025 3Q",
-   "quote": "Overseas Net Sales Ratio: 66％"
+   "src": "A10",
+   "row": "Depreciation and amortization",
+   "col": "Nine months ended September 30, 2025",
+   "quote": "Depreciation and amortization                    692                      743",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 10
+  },
+  {
+   "m": "da",
+   "period": "prior",
+   "raw": "692",
+   "factor": 1,
+   "src": "A10",
+   "row": "Depreciation and amortization",
+   "col": "Nine months ended September 30, 2024",
+   "quote": "Depreciation and amortization                    692                      743",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 10
+  },
+  {
+   "m": "buyback_amt",
+   "period": "current",
+   "raw": "4,999",
+   "factor": 1,
+   "src": "A10",
+   "row": "Treasury shares increased",
+   "col": "during this period",
+   "quote": "Treasury shares increased by JPY4,999 million during this period due to the acquisition of treasury shares",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 10
   },
   {
    "m": "shares_issued",
@@ -338,7 +620,9 @@
    "src": "A3",
    "row": "Number of shares of common stock outstanding at the end of the period (including treasury shares)",
    "col": "As of September 30, 2025",
-   "quote": "69,161,416"
+   "quote": "As of September   69,161,416 Fiscal year ended     83,161,416",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 3
   },
   {
    "m": "treasury_shares",
@@ -348,7 +632,33 @@
    "src": "A3",
    "row": "Number of treasury shares at the end of the period",
    "col": "As of September 30, 2025",
-   "quote": "14,818,252"
+   "quote": "As of September   14,818,252 Fiscal year ended     27,341,332",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 3
+  },
+  {
+   "m": "avg_shares",
+   "period": "current",
+   "raw": "54,656,507",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the 3rd quarter",
+   "col": "As of September 30, 2025",
+   "quote": "As of September   54,656,507 As of September 30,   60,201,227",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 3
+  },
+  {
+   "m": "avg_shares",
+   "period": "prior",
+   "raw": "60,201,227",
+   "factor": 1,
+   "src": "A3",
+   "row": "Average number of shares during the 3rd quarter",
+   "col": "As of September 30, 2024",
+   "quote": "As of September   54,656,507 As of September 30,   60,201,227",
+   "file": "2025Q3_earnings_GungHo_Financial_Results.txt",
+   "page": 3
   }
  ]
 }

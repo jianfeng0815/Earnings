@@ -1,0 +1,109 @@
+{
+ "company": "konami",
+ "units": [
+  "konami/2024Q1",
+  "konami/2024Q3",
+  "konami/2024Q4",
+  "konami/2025Q4",
+  "konami/2026Q1",
+  "konami/2026Q3"
+ ],
+ "keys": {
+  "konami/2024Q1": [
+   [
+    "seg_de_rev",
+    "current"
+   ],
+   [
+    "seg_de_rev",
+    "prior"
+   ],
+   [
+    "seg_arcade_rev",
+    "current"
+   ],
+   [
+    "seg_arcade_rev",
+    "prior"
+   ],
+   [
+    "seg_gs_rev",
+    "current"
+   ],
+   [
+    "seg_gs_rev",
+    "prior"
+   ],
+   [
+    "seg_sports_rev",
+    "current"
+   ],
+   [
+    "seg_sports_rev",
+    "prior"
+   ],
+   [
+    "seg_arcade_bp",
+    "current"
+   ],
+   [
+    "seg_gs_bp",
+    "current"
+   ],
+   [
+    "other_inc_exp",
+    "current"
+   ],
+   [
+    "other_inc_exp",
+    "prior"
+   ],
+   [
+    "seg_arcade_bp",
+    "prior"
+   ],
+   [
+    "seg_gs_bp",
+    "prior"
+   ]
+  ],
+  "konami/2024Q3": [
+   [
+    "seg_adj_bp",
+    "prior"
+   ]
+  ],
+  "konami/2024Q4": [
+   [
+    "seg_adj_bp",
+    "prior"
+   ]
+  ],
+  "konami/2025Q4": [
+   [
+    "seg_other_bp",
+    "prior"
+   ],
+   [
+    "seg_adj_bp",
+    "prior"
+   ]
+  ],
+  "konami/2026Q1": [
+   [
+    "seg_other_bp",
+    "prior"
+   ],
+   [
+    "seg_adj_bp",
+    "prior"
+   ]
+  ],
+  "konami/2026Q3": [
+   [
+    "seg_adj_bp",
+    "prior"
+   ]
+  ]
+ }
+}

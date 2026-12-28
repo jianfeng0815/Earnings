@@ -1,3 +1,76 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "754,856",
+   "factor": 0.001,
+   "src": "B28",
+   "row": "本公司權益持有人應佔溢利（人民幣千元）",
+   "col": "截至6月30日止六個月 2025年",
+   "quote": "  本公司權益持有人應佔溢利（人民幣千元）         754,856       205,102",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 28
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "205,102",
+   "factor": 0.001,
+   "src": "B28",
+   "row": "本公司權益持有人應佔溢利（人民幣千元）",
+   "col": "截至6月30日止六個月 2024年",
+   "quote": "  本公司權益持有人應佔溢利（人民幣千元）         754,856       205,102",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 28
+  },
+  {
+   "m": "eps_basic",
+   "period": "current",
+   "raw": "1.57",
+   "factor": 1,
+   "src": "B28",
+   "row": "每股基本盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2025年",
+   "quote": "  每股基本盈利（人民幣元）                               1.57           0.43",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 28
+  },
+  {
+   "m": "eps_basic",
+   "period": "prior",
+   "raw": "0.43",
+   "factor": 1,
+   "src": "B28",
+   "row": "每股基本盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2024年",
+   "quote": "  每股基本盈利（人民幣元）                               1.57           0.43",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 28
+  },
+  {
+   "m": "eps_diluted",
+   "period": "current",
+   "raw": "1.54",
+   "factor": 1,
+   "src": "B29",
+   "row": "每股攤薄盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2025年",
+   "quote": "  每股攤薄盈利（人民幣元）                               1.54           0.43",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 29
+  },
+  {
+   "m": "eps_diluted",
+   "period": "prior",
+   "raw": "0.43",
+   "factor": 1,
+   "src": "B29",
+   "row": "每股攤薄盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2024年",
+   "quote": "  每股攤薄盈利（人民幣元）                               1.54           0.43",
+   "file": "2025Q2_earnings_心动公司_xindong_心动公司2025中期业绩公告CN_H1-2025.txt",
+   "page": 29
+  }
+ ]
 }

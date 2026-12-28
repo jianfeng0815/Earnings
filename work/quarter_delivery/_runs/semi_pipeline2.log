@@ -1,0 +1,36 @@
+SKIP xindong 2024Q2 already replayed 7
+SKIP xindong 2024Q4 already replayed 2
+SKIP xindong 2025Q2 already replayed 6
+SKIP xindong 2025Q4 already replayed 5
+CLEAR xindong 2026Q2 CLEAR xindong 2026Q2 0
+REFRESH xindong 2026Q2 try1 rc=0 secs=221 raw=2
+UNIT xindong 2026Q2 files 1 blocks 41 chars 39247 batches 2
+FACTS xindong 2026Q2 (0, 39, 39)
+FACTS xindong 2026Q2 1 重取无新增合格数字，保留原稿
+FACTS xindong 2026Q2 (1, 39, 0)
+VERIFY xindong 2026Q2 pass True errors 0 stats {'blocks': 41, 'batches': 2, 'source_chars': 39853, 'input_tokens': 79928, 'output_tokens': 165117, 'calls': 9, 'candidates': 16, 'facts': 39, 'facts_merged': 39, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+REPLAY xindong 2026Q2 0 fresh 39 checked 41
+FACTS xindong 2026Q2 1 重取无新增合格数字，保留原稿
+REPLAY xindong 2026Q2 1 fresh 39 checked 0
+REPLAY_SUM xindong 2026Q2 checked_total 41 merged 39 conflicts 0
+VERIFY UNIT xindong 2026Q2 files 1 blocks 41 chars 39247 batches 2
+VERIFY xindong 2026Q2 pass True errors 0 stats {'blocks': 41, 'batches': 2, 'source_chars': 39853, 'input_tokens': 79928, 'output_tokens': 165117, 'calls': 9, 'candidates': 16, 'facts': 39, 'facts_merged': 39, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 7, 'audit_missing_rejected_by_content_rules': 1, 'read_batches_without_candidates': 4}
+APPLY APPLY xindong 2026Q2 facts 21 info 6
+CLEAR cmge 2024Q2 CLEAR cmge 2024Q2 0
+REFRESH cmge 2024Q2 try1 rc=0 secs=312 raw=4
+UNIT cmge 2024Q2 files 1 blocks 68 chars 115181 batches 4
+FACTS cmge 2024Q2 (1, 13, 13)
+FACTS cmge 2024Q2 (0, 31, 28)
+FACTS cmge 2024Q2 3 重取无新增合格数字，保留原稿
+FACTS cmge 2024Q2 (3, 0, 0)
+FACTS cmge 2024Q2 (2, 14, 16)
+VERIFY cmge 2024Q2 pass True errors 0 stats {'blocks': 68, 'batches': 4, 'source_chars': 116209, 'input_tokens': 204570, 'output_tokens': 282541, 'calls': 17, 'candidates': 15, 'facts': 30, 'facts_merged': 30, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 2, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 10}
+REPLAY cmge 2024Q2 0 fresh 31 checked 35
+FACTS cmge 2024Q2 1 重取无新增合格数字，保留原稿
+REPLAY cmge 2024Q2 1 fresh 13 checked 13
+REPLAY cmge 2024Q2 2 fresh 14 checked 18
+REPLAY_SUM cmge 2024Q2 checked_total 66 merged 32 conflicts 0
+VERIFY UNIT cmge 2024Q2 files 1 blocks 68 chars 115181 batches 4
+VERIFY cmge 2024Q2 pass True errors 0 stats {'blocks': 68, 'batches': 4, 'source_chars': 116209, 'input_tokens': 204570, 'output_tokens': 282541, 'calls': 17, 'candidates': 15, 'facts': 32, 'facts_merged': 32, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 2, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 10}
+APPLY APPLY cmge 2024Q2 facts 16 info 6
+CLEAR cmge 2024Q4 CLEAR cmge 2024Q4 0

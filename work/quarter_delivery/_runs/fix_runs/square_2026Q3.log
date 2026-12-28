@@ -1,0 +1,16 @@
+UNIT square 2026Q3 files 6 blocks 63 chars 178362 batches 6
+FACTS square 2026Q3 0 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (0, 32, 6)
+FACTS square 2026Q3 1 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (1, 45, 5)
+FACTS square 2026Q3 2 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (2, 22, 0)
+FACTS square 2026Q3 4 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (4, 48, 0)
+FACTS square 2026Q3 5 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (5, 53, 0)
+FACTS square 2026Q3 3 重取无新增合格数字，保留原稿
+FACTS square 2026Q3 (3, 49, 0)
+VERIFY square 2026Q3 pass True errors 0 stats {'blocks': 63, 'batches': 6, 'source_chars': 179374, 'input_tokens': 165067, 'output_tokens': 507815, 'calls': 25, 'candidates': 47, 'facts': 64, 'facts_merged': 64, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 24, 'audit_missing_rejected_by_content_rules': 4, 'read_batches_without_candidates': 6}
+
+=== STDERR ===

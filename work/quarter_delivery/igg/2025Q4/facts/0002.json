@@ -1,3 +1,324 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "5,497,009",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "收入",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "收入                                                               5,497,009        5,737,114"
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "5,737,114",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "收入",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "收入                                                               5,497,009        5,737,114"
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "(936,571)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "銷售成本",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "銷售成本                                                              (936,571)       (1,126,244)"
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "(1,126,244)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "銷售成本",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "銷售成本                                                              (936,571)       (1,126,244)"
+  },
+  {
+   "m": "sd",
+   "period": "current",
+   "raw": "(2,769,292)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "銷售及分銷費用",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "銷售及分銷費用                                                       (2,769,292)       (2,811,049)"
+  },
+  {
+   "m": "sd",
+   "period": "prior",
+   "raw": "(2,811,049)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "銷售及分銷費用",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "銷售及分銷費用                                                       (2,769,292)       (2,811,049)"
+  },
+  {
+   "m": "admin",
+   "period": "current",
+   "raw": "(316,623)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "行政費用",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "行政費用                                                              (316,623)         (348,735)"
+  },
+  {
+   "m": "admin",
+   "period": "prior",
+   "raw": "(348,735)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "行政費用",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "行政費用                                                              (316,623)         (348,735)"
+  },
+  {
+   "m": "rd",
+   "period": "current",
+   "raw": "(844,122)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "研發費用",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "研發費用                                                              (844,122)         (787,408)"
+  },
+  {
+   "m": "rd",
+   "period": "prior",
+   "raw": "(787,408)",
+   "factor": -0.001,
+   "src": "C9",
+   "row": "研發費用",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "研發費用                                                              (844,122)         (787,408)"
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "585,755",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "年度溢利",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "年度溢利                                                          585,755          582,580"
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "582,580",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "年度溢利",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "年度溢利                                                          585,755          582,580"
+  },
+  {
+   "m": "core_profit",
+   "period": "current",
+   "raw": "566,714",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "其中：主營業務利潤（非IFRS指標）",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "其中：主營業務利潤（非IFRS指標）                                   566,714          655,542"
+  },
+  {
+   "m": "core_profit",
+   "period": "prior",
+   "raw": "655,542",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "其中：主營業務利潤（非IFRS指標）",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "其中：主營業務利潤（非IFRS指標）                                   566,714          655,542"
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "580,493",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "本公司權益股東應佔年度溢利",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "本公司權益股東應佔年度溢利                                         580,493          580,676"
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "580,676",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "本公司權益股東應佔年度溢利",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "本公司權益股東應佔年度溢利                                         580,493          580,676"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "current",
+   "raw": "615,690",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "經調整淨利潤（非IFRS指標）",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "經調整淨利潤（非IFRS指標）                                         615,690          607,011"
+  },
+  {
+   "m": "adj_net_profit",
+   "period": "prior",
+   "raw": "607,011",
+   "factor": 0.001,
+   "src": "C9",
+   "row": "經調整淨利潤（非IFRS指標）",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "經調整淨利潤（非IFRS指標）                                         615,690          607,011"
+  },
+  {
+   "m": "rev_lords",
+   "period": "current",
+   "raw": "2,165,251",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《王國紀元》",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "《王國紀元》                                 2,165,251          39    2,588,892          45"
+  },
+  {
+   "m": "rev_lords",
+   "period": "prior",
+   "raw": "2,588,892",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《王國紀元》",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "《王國紀元》                                 2,165,251          39    2,588,892          45"
+  },
+  {
+   "m": "rev_doomsday",
+   "period": "current",
+   "raw": "1,140,570",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《Doomsday: Last survivors》",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "《Doomsday: Last survivors》                  1,140,570          21    1,020,890          18"
+  },
+  {
+   "m": "rev_doomsday",
+   "period": "prior",
+   "raw": "1,020,890",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《Doomsday: Last survivors》",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "《Doomsday: Last survivors》                  1,140,570          21    1,020,890          18"
+  },
+  {
+   "m": "rev_viking",
+   "period": "current",
+   "raw": "723,884",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《Viking Rise》",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "《Viking Rise》                               723,884          13     679,725          12"
+  },
+  {
+   "m": "rev_viking",
+   "period": "prior",
+   "raw": "679,725",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "《Viking Rise》",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "《Viking Rise》                               723,884          13     679,725          12"
+  },
+  {
+   "m": "rev_app",
+   "period": "current",
+   "raw": "1,061,872",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "APP業務",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "APP業務                                      1,061,872          19    1,088,359          19"
+  },
+  {
+   "m": "rev_app",
+   "period": "prior",
+   "raw": "1,088,359",
+   "factor": 0.001,
+   "src": "C11",
+   "row": "APP業務",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "APP業務                                      1,061,872          19    1,088,359          19"
+  },
+  {
+   "m": "mau_game",
+   "period": "current",
+   "raw": "1,700萬",
+   "factor": 0.01,
+   "src": "C7",
+   "row": "遊戲月活躍用戶",
+   "col": "截至二零二五年十二月三十一日止年度（全球地位）",
+   "quote": "遊戲總用戶數約16億，遊戲月活躍用戶近1,700萬。"
+  },
+  {
+   "m": "cash_equivalents",
+   "period": "current",
+   "raw": "2,414,275",
+   "factor": 0.001,
+   "src": "C14",
+   "row": "於十二月三十一日的現金及現金等價物",
+   "col": "截至十二月三十一日止年度 二零二五年 千港元",
+   "quote": "於十二月三十一日的現金及現金等價物                                 2,414,275        2,245,666"
+  },
+  {
+   "m": "cash_equivalents",
+   "period": "prior",
+   "raw": "2,245,666",
+   "factor": 0.001,
+   "src": "C14",
+   "row": "於十二月三十一日的現金及現金等價物",
+   "col": "截至十二月三十一日止年度 二零二四年 千港元",
+   "quote": "於十二月三十一日的現金及現金等價物                                 2,414,275        2,245,666"
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "2,990",
+   "factor": 1,
+   "src": "B15",
+   "row": "Current assets",
+   "col": "Data as at 31 December 2025",
+   "quote": "➢    Current assets of approximately HK$2,990M"
+  },
+  {
+   "m": "eps_basic",
+   "period": "current",
+   "raw": "0.5102",
+   "factor": 1,
+   "src": "B13",
+   "row": "Earnings per share (basic, HK$)",
+   "col": "2025",
+   "quote": "Earnings per share (basic, HK$)                     0.5061   0.5102       +1%"
+  },
+  {
+   "m": "eps_basic",
+   "period": "prior",
+   "raw": "0.5061",
+   "factor": 1,
+   "src": "B13",
+   "row": "Earnings per share (basic, HK$)",
+   "col": "2024",
+   "quote": "Earnings per share (basic, HK$)                     0.5061   0.5102       +1%"
+  }
+ ]
 }

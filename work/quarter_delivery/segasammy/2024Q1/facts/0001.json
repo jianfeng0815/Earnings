@@ -1,14 +1,280 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "467,896",
+   "factor": 1,
+   "src": "A13",
+   "row": "Net sales",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Net sales                                                                       389,635                    467,896",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "389,635",
+   "factor": 1,
+   "src": "A13",
+   "row": "Net sales",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Net sales                                                                       389,635                    467,896",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "271,159",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cost of sales",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Cost of sales                                                                    231,568                    271,159",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "231,568",
+   "factor": 1,
+   "src": "A13",
+   "row": "Cost of sales",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Cost of sales                                                                    231,568                    271,159",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "196,737",
+   "factor": 1,
+   "src": "A13",
+   "row": "Gross profit",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Gross profit                                                                     158,067                    196,737",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "158,067",
+   "factor": 1,
+   "src": "A13",
+   "row": "Gross profit",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Gross profit                                                                     158,067                    196,737",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "139,901",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total selling, general and administrative expenses",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Total selling, general and administrative expenses                                    111,278                    139,901",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "111,278",
+   "factor": 1,
+   "src": "A13",
+   "row": "Total selling, general and administrative expenses",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Total selling, general and administrative expenses                                    111,278                    139,901",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "56,836",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating income",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Operating income                                                                  46,789                     56,836",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "46,789",
+   "factor": 1,
+   "src": "A13",
+   "row": "Operating income",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Operating income                                                                  46,789                     56,836",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "59,778",
+   "factor": 1,
+   "src": "A13",
+   "row": "Ordinary income",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Ordinary income                                                                  49,473                     59,778",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "ordinary_income",
+   "period": "prior",
+   "raw": "49,473",
+   "factor": 1,
+   "src": "A13",
+   "row": "Ordinary income",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Ordinary income                                                                  49,473                     59,778",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 13
+  },
+  {
+   "m": "extra_loss",
+   "period": "current",
+   "raw": "19,279",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total extraordinary losses",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Total extraordinary losses                                                           2,408                     19,279",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "extra_loss",
+   "period": "prior",
+   "raw": "2,408",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total extraordinary losses",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Total extraordinary losses                                                           2,408                     19,279",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "pretax_income",
+   "period": "current",
+   "raw": "41,831",
+   "factor": 1,
+   "src": "A14",
+   "row": "Income before income taxes",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Income before income taxes                                                         47,069                     41,831",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "pretax_income",
+   "period": "prior",
+   "raw": "47,069",
+   "factor": 1,
+   "src": "A14",
+   "row": "Income before income taxes",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Income before income taxes                                                         47,069                     41,831",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "income_tax",
+   "period": "current",
+   "raw": "8,699",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total income taxes",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Total income taxes                                                                   1,136                       8,699",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "income_tax",
+   "period": "prior",
+   "raw": "1,136",
+   "factor": 1,
+   "src": "A14",
+   "row": "Total income taxes",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Total income taxes                                                                   1,136                       8,699",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "net_income_parent",
+   "period": "current",
+   "raw": "33,055",
+   "factor": 1,
+   "src": "A14",
+   "row": "Profit attributable to owners of parent",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Profit attributable to owners of parent                                                45,938                     33,055",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "net_income_parent",
+   "period": "prior",
+   "raw": "45,938",
+   "factor": 1,
+   "src": "A14",
+   "row": "Profit attributable to owners of parent",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Profit attributable to owners of parent                                                45,938                     33,055",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "comp_income",
+   "period": "current",
+   "raw": "52,720",
+   "factor": 1,
+   "src": "A14",
+   "row": "Comprehensive income",
+   "col": "Current year From April 1, 2023 To March 31, 2024",
+   "quote": "Comprehensive income                                                             52,057                     52,720",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
+   "m": "comp_income",
+   "period": "prior",
+   "raw": "52,057",
+   "factor": 1,
+   "src": "A14",
+   "row": "Comprehensive income",
+   "col": "Prior year From April 1, 2022 To March 31, 2023",
+   "quote": "Comprehensive income                                                             52,057                     52,720",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 14
+  },
+  {
    "m": "total_assets",
    "period": "current",
    "raw": "653,994",
    "factor": 1,
    "src": "A11",
    "row": "Total assets",
-   "col": "Current year",
-   "quote": "653,994"
+   "col": "Current year (As of March 31, 2024)",
+   "quote": "Total assets                                                                  501,566                     653,994",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 11
   },
   {
    "m": "total_assets",
@@ -17,8 +283,10 @@
    "factor": 1,
    "src": "A11",
    "row": "Total assets",
-   "col": "Prior year",
-   "quote": "501,566"
+   "col": "Prior year (As of March 31, 2023)",
+   "quote": "Total assets                                                                  501,566                     653,994",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 11
   },
   {
    "m": "total_liabilities",
@@ -27,8 +295,10 @@
    "factor": 1,
    "src": "A12",
    "row": "Total liabilities",
-   "col": "Current year",
-   "quote": "296,292"
+   "col": "Current year (As of March 31, 2024)",
+   "quote": "Total liabilities                                                               170,218                     296,292",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "total_liabilities",
@@ -37,8 +307,10 @@
    "factor": 1,
    "src": "A12",
    "row": "Total liabilities",
-   "col": "Prior year",
-   "quote": "170,218"
+   "col": "Prior year (As of March 31, 2023)",
+   "quote": "Total liabilities                                                               170,218                     296,292",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "net_assets",
@@ -47,8 +319,10 @@
    "factor": 1,
    "src": "A12",
    "row": "Total net assets",
-   "col": "Current year",
-   "quote": "357,702"
+   "col": "Current year (As of March 31, 2024)",
+   "quote": "Total net assets                                                               331,347                     357,702",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 12
   },
   {
    "m": "net_assets",
@@ -57,8 +331,10 @@
    "factor": 1,
    "src": "A12",
    "row": "Total net assets",
-   "col": "Prior year",
-   "quote": "331,347"
+   "col": "Prior year (As of March 31, 2023)",
+   "quote": "Total net assets                                                               331,347                     357,702",
+   "file": "2024Q1_earnings_Sega Sammy_Financial_Results.txt",
+   "page": 12
   }
  ]
 }

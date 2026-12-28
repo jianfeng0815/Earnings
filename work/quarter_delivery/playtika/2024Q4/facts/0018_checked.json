@@ -1,3 +1,172 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "2,549.3",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Revenues",
+   "col": "Year ended December 31, 2024",
+   "quote": "Revenues | 2,549.3 | 2,567.0 | 2,615.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "2,567.0",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Revenues",
+   "col": "Year ended December 31, 2023",
+   "quote": "Revenues | 2,549.3 | 2,567.0 | 2,615.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "2,157.7",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Total cost and expenses",
+   "col": "Year ended December 31, 2024",
+   "quote": "Total cost and expenses | 2,157.7 | 2,065.4 | 2,144.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "2,065.4",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Total cost and expenses",
+   "col": "Year ended December 31, 2023",
+   "quote": "Total cost and expenses | 2,157.7 | 2,065.4 | 2,144.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "391.6",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Operating income",
+   "col": "Year ended December 31, 2024",
+   "quote": "Operating income | 391.6 | 501.6 | 471.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "501.6",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Operating income",
+   "col": "Year ended December 31, 2023",
+   "quote": "Operating income | 391.6 | 501.6 | 471.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "162.2",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Net income",
+   "col": "Year ended December 31, 2024",
+   "quote": "Net income | 162.2 | 235.0 | 275.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "235.0",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Net income",
+   "col": "Year ended December 31, 2023",
+   "quote": "Net income | 162.2 | 235.0 | 275.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "dau",
+   "period": "current",
+   "raw": "8.1",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average DAUs",
+   "col": "Year ended December 31, 2024",
+   "quote": "Average DAUs | 8.1 | 8.7 | 9.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "dau",
+   "period": "prior",
+   "raw": "8.7",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average DAUs",
+   "col": "Year ended December 31, 2023",
+   "quote": "Average DAUs | 8.1 | 8.7 | 9.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "dpu",
+   "period": "current",
+   "raw": "312",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average DPUs (in thousands)",
+   "col": "Year ended December 31, 2024",
+   "quote": "Average DPUs (in thousands) | 312 | 310 | 314",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "dpu",
+   "period": "prior",
+   "raw": "310",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average DPUs (in thousands)",
+   "col": "Year ended December 31, 2023",
+   "quote": "Average DPUs (in thousands) | 312 | 310 | 314",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "payer_conversion",
+   "period": "current",
+   "raw": "3.8",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average Daily Payer Conversion",
+   "col": "Year ended December 31, 2024",
+   "quote": "Average Daily Payer Conversion | 3.8 | 3.6 | 3.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  },
+  {
+   "m": "payer_conversion",
+   "period": "prior",
+   "raw": "3.6",
+   "factor": 1,
+   "src": "A17.5",
+   "row": "Average Daily Payer Conversion",
+   "col": "Year ended December 31, 2023",
+   "quote": "Average Daily Payer Conversion | 3.8 | 3.6 | 3.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 17
+  }
+ ]
 }

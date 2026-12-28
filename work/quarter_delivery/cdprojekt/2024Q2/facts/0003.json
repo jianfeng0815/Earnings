@@ -1,6 +1,54 @@
 {
  "facts": [
   {
+   "m": "fin_inc",
+   "period": "current",
+   "raw": "43465",
+   "factor": 0.001,
+   "src": "A67",
+   "row": "Total finance income",
+   "col": "01.01.2024 – 30.06.2024",
+   "quote": "Total fi\nnance incom\ne\n43 465\n5\n1 610",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 67
+  },
+  {
+   "m": "fin_inc",
+   "period": "prior",
+   "raw": "51610",
+   "factor": 0.001,
+   "src": "A67",
+   "row": "Total finance income",
+   "col": "01.01.2023 – 30.06.2023",
+   "quote": "Total fi\nnance incom\ne\n43 465\n5\n1 610",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 67
+  },
+  {
+   "m": "fin_cost",
+   "period": "current",
+   "raw": "8831",
+   "factor": 0.001,
+   "src": "A67",
+   "row": "Total finance costs",
+   "col": "01.01.2024 – 30.06.2024",
+   "quote": "Total fi\nnance cos\nts\n8 831\n29 970",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 67
+  },
+  {
+   "m": "fin_cost",
+   "period": "prior",
+   "raw": "29970",
+   "factor": 0.001,
+   "src": "A67",
+   "row": "Total finance costs",
+   "col": "01.01.2023 – 30.06.2023",
+   "quote": "Total fi\nnance cos\nts\n8 831\n29 970",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 67
+  },
+  {
    "m": "share_capital",
    "period": "current",
    "raw": "99911",
@@ -8,7 +56,21 @@
    "src": "A68",
    "row": "Share capital",
    "col": "30.06.2024",
-   "quote": "99 911"
+   "quote": "Share capi\ntal\n99 911\n99 91\n1",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 68
+  },
+  {
+   "m": "share_capital",
+   "period": "prior",
+   "raw": "99911",
+   "factor": 0.001,
+   "src": "A68",
+   "row": "Share capital",
+   "col": "31.12.2023",
+   "quote": "Share capi\ntal\n99 911\n99 91\n1",
+   "file": "2024Q2_earnings_CD Projekt_cdprojekt_Consolidated_compact.txt",
+   "page": 68
   }
  ]
 }

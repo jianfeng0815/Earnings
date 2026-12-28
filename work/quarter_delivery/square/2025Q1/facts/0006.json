@@ -1,44 +1,160 @@
 {
  "facts": [
   {
-   "m": "total_assets",
+   "m": "rev",
    "period": "current",
-   "raw": "416,160",
+   "raw": "324,506",
    "factor": 1,
-   "src": "B14",
-   "row": "Total assets",
-   "col": "As of March 31, 2025",
-   "quote": "Total assets                                                             410,876              416,160"
+   "src": "B5",
+   "row": "Net sales",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Net sales for the fiscal year ended March 31, 2025 totaled ¥324,506 million (a decrease of 8.9％ from the",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
   },
   {
-   "m": "total_assets",
-   "period": "prior",
-   "raw": "410,876",
-   "factor": 1,
-   "src": "B14",
-   "row": "Total assets",
-   "col": "As of March 31, 2024",
-   "quote": "Total assets                                                             410,876              416,160"
-  },
-  {
-   "m": "current_assets",
+   "m": "op_income",
    "period": "current",
-   "raw": "344,515",
+   "raw": "40,580",
    "factor": 1,
-   "src": "B14",
-   "row": "Total current assets",
-   "col": "As of March 31, 2025",
-   "quote": "Total current assets                                                   339,219              344,515"
+   "src": "B5",
+   "row": "operating income",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "prior fiscal year), operating income amounted to ¥40,580 million (an increase of 24.6％ from the prior fiscal",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
   },
   {
-   "m": "current_assets",
-   "period": "prior",
-   "raw": "339,219",
+   "m": "ordinary_income",
+   "period": "current",
+   "raw": "40,939",
    "factor": 1,
-   "src": "B14",
-   "row": "Total current assets",
-   "col": "As of March 31, 2024",
-   "quote": "Total current assets                                                   339,219              344,515"
+   "src": "B5",
+   "row": "ordinary income",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "year), ordinary income amounted to ¥40,939 million (a decrease of 1.4％ from the prior fiscal year), and profit",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
+  },
+  {
+   "m": "ni_parent",
+   "period": "current",
+   "raw": "24,414",
+   "factor": 1,
+   "src": "B5",
+   "row": "profit attributable to owners of the parent",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "attributable to owners of the parent amounted to ¥24,414 million (an increase of 63.7% from the prior fiscal",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_de_rev",
+   "period": "current",
+   "raw": "206,536",
+   "factor": 1,
+   "src": "B5",
+   "row": "Net sales and operating income in the Digital Entertainment segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Net sales and operating income in the Digital Entertainment segment totaled ¥206,536 million (a decrease of",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_de_op",
+   "period": "current",
+   "raw": "33,867",
+   "factor": 1,
+   "src": "B5",
+   "row": "Net sales and operating income in the Digital Entertainment segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "16.8％ from the prior fiscal year), and ¥33,867 million (an increase of 33.0％ from the prior fiscal year),",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 5
+  },
+  {
+   "m": "seg_am_rev",
+   "period": "current",
+   "raw": "71,215",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Amusement segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Net sales and operating income in the Amusement segment totaled ¥71,215 million (an increase of 15.7％",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_am_op",
+   "period": "current",
+   "raw": "7,846",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Amusement segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "from the prior fiscal year), and ¥7,846 million (an increase of 3.7％ from the prior fiscal year).",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_pub_rev",
+   "period": "current",
+   "raw": "30,752",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Publication segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Net sales and operating income in the Publication segment totaled ¥30,752 million (a decrease of 1.1％ from",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_pub_op",
+   "period": "current",
+   "raw": "10,977",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Publication segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "the prior fiscal year), and ¥10,977 million(a decrease of 8.4％ from the prior fiscal year), respectively.",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_md_rev",
+   "period": "current",
+   "raw": "19,067",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Merchandising segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Net sales and operating income in the Merchandising segment totaled ¥19,067 million (an increase of 0.8％",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "seg_md_op",
+   "period": "current",
+   "raw": "6,067",
+   "factor": 1,
+   "src": "B6",
+   "row": "Net sales and operating income in the Merchandising segment",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "from the prior fiscal year), and ¥6,067 million (an increase of 7.2％ from the prior fiscal year), respectively.",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "39,542",
+   "factor": 1,
+   "src": "B7",
+   "row": "Profit before income taxes",
+   "col": "the fiscal year ended March 31, 2025",
+   "quote": "Profit before income taxes of ¥39,542 million, a decrease of trade receivables ¥11,538 million, depreciation",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 7
   },
   {
    "m": "current_liab",
@@ -48,7 +164,9 @@
    "src": "B6",
    "row": "total current liabilities",
    "col": "As of March 31, 2025",
-   "quote": "As of March 31, 2025, total current liabilities were ¥67,360 million, a decrease of 17.4％ from the prior fiscal"
+   "quote": "As of March 31, 2025, total current liabilities were ¥67,360 million, a decrease of 17.4％ from the prior fiscal",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
   },
   {
    "m": "total_liab",
@@ -58,7 +176,9 @@
    "src": "B6",
    "row": "total liabilities",
    "col": "As of March 31, 2025",
-   "quote": "As a result, total liabilities were ¥79,792 million, a decrease of 14.9％ from the prior fiscal year."
+   "quote": "As a result, total liabilities were ¥79,792 million, a decrease of 14.9％ from the prior fiscal year.",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
   },
   {
    "m": "net_assets",
@@ -68,7 +188,57 @@
    "src": "B6",
    "row": "net assets",
    "col": "As of March 31, 2025",
-   "quote": "As of March 31, 2025, net assets were ¥336,368 million, an increase of 6.1％ from the prior fiscal year. This"
+   "quote": "As of March 31, 2025, net assets were ¥336,368 million, an increase of 6.1％ from the prior fiscal year. This",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 6
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "416,160",
+   "factor": 1,
+   "src": "B14",
+   "row": "Total assets",
+   "col": "As of March 31, 2025",
+   "quote": "410,876              416,160",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 14
+  },
+  {
+   "m": "total_assets",
+   "period": "prior",
+   "raw": "410,876",
+   "factor": 1,
+   "src": "B14",
+   "row": "Total assets",
+   "col": "As of March 31, 2024",
+   "quote": "410,876              416,160",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 14
+  },
+  {
+   "m": "current_assets",
+   "period": "current",
+   "raw": "344,515",
+   "factor": 1,
+   "src": "B14",
+   "row": "Total current assets",
+   "col": "As of March 31, 2025",
+   "quote": "339,219              344,515",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 14
+  },
+  {
+   "m": "current_assets",
+   "period": "prior",
+   "raw": "339,219",
+   "factor": 1,
+   "src": "B14",
+   "row": "Total current assets",
+   "col": "As of March 31, 2024",
+   "quote": "339,219              344,515",
+   "file": "2025Q1_earnings_Square Enix_Square_Enix_square_Full_Year_ended_2025-.txt",
+   "page": 14
   }
  ]
 }

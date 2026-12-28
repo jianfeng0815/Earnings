@@ -1,6 +1,294 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "421.6",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Revenue",
+   "col": "FY2025",
+   "quote": "Revenue                 360.3   100.0%    421.6   100.0%    61.3   +17.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "360.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Revenue",
+   "col": "FY2024",
+   "quote": "Revenue                 360.3   100.0%    421.6   100.0%    61.3   +17.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "cogs",
+   "period": "current",
+   "raw": "222.7",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Total cost of revenue",
+   "col": "FY2025",
+   "quote": "Total cost of revenue     △ 200.3    55.6%  △ 222.7    52.8%  △ 22.4",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "cogs",
+   "period": "prior",
+   "raw": "200.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Total cost of revenue",
+   "col": "FY2024",
+   "quote": "Total cost of revenue     △ 200.3    55.6%  △ 222.7    52.8%  △ 22.4",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "89.8",
+   "factor": 1000,
+   "src": "C18",
+   "row": "SG&A",
+   "col": "FY2025",
+   "quote": "SG&A               △ 71.8    19.9%                                                              89.8    21.3%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "sga",
+   "period": "prior",
+   "raw": "71.8",
+   "factor": 1000,
+   "src": "C18",
+   "row": "SG&A",
+   "col": "FY2024",
+   "quote": "SG&A               △ 71.8    19.9%                                                              89.8    21.3%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "other_inc_exp",
+   "period": "current",
+   "raw": "7.2",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Other income and other expenses",
+   "col": "FY2025",
+   "quote": "Other income and other expenses    △ 8.0     2.2%                                                                   7.2     1.7%      0.8",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "other_inc_exp",
+   "period": "prior",
+   "raw": "8.0",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Other income and other expenses",
+   "col": "FY2024",
+   "quote": "Other income and other expenses    △ 8.0     2.2%                                                                   7.2     1.7%      0.8",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "101.9",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Operating profit",
+   "col": "FY2025",
+   "quote": "Operating profit             80.3    22.3%    101.9    24.2%    21.7   +27.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "80.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Operating profit",
+   "col": "FY2024",
+   "quote": "Operating profit             80.3    22.3%    101.9    24.2%    21.7   +27.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "fin_income",
+   "period": "current",
+   "raw": "2.2",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Finance income",
+   "col": "FY2025",
+   "quote": "Finance income               2.8              2.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "fin_income",
+   "period": "prior",
+   "raw": "2.8",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Finance income",
+   "col": "FY2024",
+   "quote": "Finance income               2.8              2.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "fin_costs",
+   "period": "current",
+   "raw": "0.5",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Finance costs",
+   "col": "FY2025",
+   "quote": "Finance costs           △ 0.7         △ 0.5               0.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "fin_costs",
+   "period": "prior",
+   "raw": "0.7",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Finance costs",
+   "col": "FY2024",
+   "quote": "Finance costs           △ 0.7         △ 0.5               0.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "equity_method",
+   "period": "current",
+   "raw": "0.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit from investments accounted for using the equity method",
+   "col": "FY2025",
+   "quote": "0.3              0.3               0.0                                       for using the equity method",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "equity_method",
+   "period": "prior",
+   "raw": "0.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit from investments accounted for using the equity method",
+   "col": "FY2024",
+   "quote": "0.3              0.3               0.0                                       for using the equity method",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "pbt",
+   "period": "current",
+   "raw": "104.0",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit before income taxes",
+   "col": "FY2025",
+   "quote": "Profit before income taxes     82.7    22.9%    104.0    24.7%    21.3   +25.8%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "pbt",
+   "period": "prior",
+   "raw": "82.7",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit before income taxes",
+   "col": "FY2024",
+   "quote": "Profit before income taxes     82.7    22.9%    104.0    24.7%    21.3   +25.8%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "29.3",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Income taxes",
+   "col": "FY2025",
+   "quote": "Income taxes           △ 23.5     6.5%                                                              29.3     7.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "23.5",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Income taxes",
+   "col": "FY2024",
+   "quote": "Income taxes           △ 23.5     6.5%                                                              29.3     7.0%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "74.7",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit for the year",
+   "col": "FY2025",
+   "quote": "Profit for the year            59.2    16.4%     74.7    17.7%    15.5   +26.2%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "59.2",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Profit for the year",
+   "col": "FY2024",
+   "quote": "Profit for the year            59.2    16.4%     74.7    17.7%    15.5   +26.2%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "74.7",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Owners of the parent",
+   "col": "FY2025",
+   "quote": "Owners of the parent        59.2    16.4%     74.7    17.7%    15.5   +26.2%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "59.2",
+   "factor": 1000,
+   "src": "C18",
+   "row": "Owners of the parent",
+   "col": "FY2024",
+   "quote": "Owners of the parent        59.2    16.4%     74.7    17.7%    15.5   +26.2%",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 18
+  },
+  {
    "m": "total_assets",
    "period": "current",
    "raw": "665.0",
@@ -8,7 +296,9 @@
    "src": "C19",
    "row": "Total assets",
    "col": "Mar 31, 2025",
-   "quote": "Total assets                       605.9     665.0      59.2"
+   "quote": "Total assets                       605.9     665.0      59.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   },
   {
    "m": "total_assets",
@@ -18,7 +308,9 @@
    "src": "C19",
    "row": "Total assets",
    "col": "Mar 31, 2024",
-   "quote": "Total assets                       605.9     665.0      59.2"
+   "quote": "Total assets                       605.9     665.0      59.2",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   },
   {
    "m": "total_equity",
@@ -28,7 +320,9 @@
    "src": "C19",
    "row": "Total equity",
    "col": "Mar 31, 2025",
-   "quote": "Total equity                     427.4     481.9      54.5"
+   "quote": "Total equity                     427.4     481.9      54.5",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   },
   {
    "m": "total_equity",
@@ -38,7 +332,9 @@
    "src": "C19",
    "row": "Total equity",
    "col": "Mar 31, 2024",
-   "quote": "Total equity                     427.4     481.9      54.5"
+   "quote": "Total equity                     427.4     481.9      54.5",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   },
   {
    "m": "equity_ratio",
@@ -48,7 +344,9 @@
    "src": "C19",
    "row": "Total equity attributable to owners of the parent",
    "col": "Mar 31, 2025",
-   "quote": "owners of the parent              (70.5%)    (72.5%)"
+   "quote": "owners of the parent              (70.5%)    (72.5%)",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   },
   {
    "m": "equity_ratio",
@@ -58,7 +356,9 @@
    "src": "C19",
    "row": "Total equity attributable to owners of the parent",
    "col": "Mar 31, 2024",
-   "quote": "owners of the parent              (70.5%)    (72.5%)"
+   "quote": "owners of the parent              (70.5%)    (72.5%)",
+   "file": "2025Q1_earnings_Konami_Financial_Results.txt",
+   "page": 19
   }
  ]
 }

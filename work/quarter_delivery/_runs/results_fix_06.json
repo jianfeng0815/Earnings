@@ -28,6 +28,34 @@
   "tail": "重取无新增合格数字，保留原稿\nFACTS koeitecmo 2024Q3 (1, 8, 0)\nFACTS koeitecmo 2024Q3 3 重取无新增合格数字，保留原稿\nFACTS koeitecmo 2024Q3 (3, 2, 0)\nVERIFY koeitecmo 2024Q3 pass True errors 0 stats {'blocks': 59, 'batches': 4, 'source_chars': 122411, 'input_tokens': 108866, 'output_tokens': 248281, 'calls': 17, 'candidates': 15, 'facts': 8, 'facts_merged': 8, 'items': 6, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 4, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 6}\n"
  },
  {
+  "slug": "koeitecmo",
+  "quarter": "2025Q1",
+  "returncode": 0,
+  "elapsed_s": 846.9,
+  "log": "work\\quarter_delivery\\_runs\\fix_runs\\koeitecmo_2025Q1.log",
+  "pass": true,
+  "errors": 0,
+  "stats": {
+   "blocks": 157,
+   "batches": 22,
+   "source_chars": 677749,
+   "input_tokens": 539065,
+   "output_tokens": 1186424,
+   "calls": 89,
+   "candidates": 161,
+   "facts": 40,
+   "facts_merged": 40,
+   "items": 7,
+   "items_rejected_by_published_rules": 0,
+   "audit_missing_locatable": 25,
+   "audit_missing_rejected_by_content_rules": 0,
+   "read_batches_without_candidates": 38
+  },
+  "facts": 40,
+  "conflicts": 0,
+  "tail": "稿\nFACTS koeitecmo 2025Q1 (19, 75, 0)\nFACTS koeitecmo 2025Q1 21 重取无新增合格数字，保留原稿\nFACTS koeitecmo 2025Q1 (21, 63, 0)\nVERIFY koeitecmo 2025Q1 pass True errors 0 stats {'blocks': 157, 'batches': 22, 'source_chars': 677749, 'input_tokens': 539065, 'output_tokens': 1186424, 'calls': 89, 'candidates': 161, 'facts': 40, 'facts_merged': 40, 'items': 7, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 25, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 38}\n"
+ },
+ {
   "slug": "konami",
   "quarter": "2025Q3",
   "returncode": 0,

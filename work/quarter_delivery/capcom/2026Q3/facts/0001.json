@@ -1,134 +1,112 @@
 {
  "facts": [
   {
-   "m": "cash",
+   "m": "rev",
    "period": "current",
-   "raw": "1,516",
+   "raw": "1,208",
    "factor": 100,
-   "src": "B12",
-   "row": "現金・預金",
+   "src": "B13",
+   "row": "売　上　高",
    "col": "26/9",
-   "quote": "    現金・預金                                     1,021    -5%      1,251   23%     1,667   33%     1,480   -11%      1,516    2%        36"
+   "quote": "売　上　高                    1,259    14.4%     1,524    21.0%     1,696    11.3%     1,953    15.2%     1,208       2,100   7.5%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "game_wip",
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "772",
+   "factor": 100,
+   "src": "B13",
+   "row": "売 上 総 利 益",
+   "col": "26/9",
+   "quote": "売 上 総 利 益                738    20.4%     846    14.7%     987    16.7%     1,102    11.6%      772",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "sga",
+   "period": "current",
+   "raw": "164",
+   "factor": 100,
+   "src": "B13",
+   "row": "販 売 管 理 費",
+   "col": "26/9",
+   "quote": "販 売 管 理 費                230    25.0%     275    19.8%     329    19.5%     349     6.0%      164",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
+  },
+  {
+   "m": "op",
    "period": "current",
    "raw": "607",
    "factor": 100,
-   "src": "B12",
-   "row": "ゲームソフト仕掛品",
+   "src": "B13",
+   "row": "営 業 利 益",
    "col": "26/9",
-   "quote": "    ゲームソフト仕掛品                         385   23%      390    1%      492   26%      546    11%      607    11%        61"
+   "quote": "営 業 利 益                 508    18.4%     570    12.3%     657    15.2%     752    14.5%      607       830  10.2%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "deferred_rev",
+   "m": "ordinary_income",
    "period": "current",
-   "raw": "11",
+   "raw": "612",
    "factor": 100,
-   "src": "B12",
-   "row": "繰延収益",
+   "src": "B13",
+   "row": "経 常 利 益",
    "col": "26/9",
-   "quote": "    繰延収益                                 54   -39%        6   -87%      205 2915%       90   -56%        11   -88%        -79"
+   "quote": "経 常 利 益                  513    15.9%     594    15.7%     656    10.5%      741    12.9%      612       830  12.0%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "total_assets",
+   "m": "ni_parent",
    "period": "current",
-   "raw": "3,653",
+   "raw": "430",
    "factor": 100,
-   "src": "B12",
-   "row": "資産合計",
+   "src": "B13",
+   "row": "親会社株主に帰属する当期純利益",
    "col": "26/9",
-   "quote": "    資産合計                                    2,173   16%     2,434   12%     3,129   29%     3,393    8%     3,653    8%       260"
+   "quote": "親会社株主に帰属する当期純利益          367    12.9%     433    18.1%     484    11.7%     545    12.7%      430       580   6.3%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "total_liabilities",
+   "m": "seg_dc_rev",
    "period": "current",
-   "raw": "659",
+   "raw": "851",
    "factor": 100,
-   "src": "B12",
-   "row": "負債合計",
-   "col": "26/9",
-   "quote": "    負債合計                                562   38%      483   -14%      866   79%      715   -17%      659    -8%        -56"
+   "src": "B13",
+   "row": "売上高",
+   "col": "26/9（デジタルコンテンツ）",
+   "quote": "売上高           981    12.1%     1,198    22.1%     1,251     4.4%     1,442    15.3%      851       1,522   5.5%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "net_assets",
+   "m": "seg_dc_op",
    "period": "current",
-   "raw": "2,994",
+   "raw": "523",
    "factor": 100,
-   "src": "B12",
-   "row": "純資産合計",
-   "col": "26/9",
-   "quote": "    純資産合計                                     1,611   10%     1,950   21%     2,263   16%     2,677   18%     2,994   12%       317"
+   "src": "B13",
+   "row": "営業利益",
+   "col": "26/9（デジタルコンテンツ）",
+   "quote": "デジタルコンテンツ      営業利益         535    18.0%     598    11.8%      651     8.9%      706     8.4%      523       795  12.6%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 13
   },
   {
-   "m": "cash_eq_end",
+   "m": "seg_amfac_rev",
    "period": "current",
-   "raw": "1,357",
+   "raw": "157",
    "factor": 100,
-   "src": "B12",
-   "row": "現金及び現金同等物の中間期末残高",
-   "col": "26/9",
-   "quote": "    現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319"
-  },
-  {
-   "m": "store_count",
-   "period": "current",
-   "raw": "63",
-   "factor": 1,
    "src": "B8",
-   "row": "総店舗数",
+   "row": "売上高",
    "col": "26/9",
-   "quote": "  総店舗数             45    7%     49    9%     53    8%      61    15%      63    3%      70"
-  },
-  {
-   "m": "employees",
-   "period": "current",
-   "raw": "4,156",
-   "factor": 1,
-   "src": "B14",
-   "row": "連結",
-   "col": "26/9",
-   "quote": "      連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230"
-  },
-  {
-   "m": "units_total",
-   "period": "prior",
-   "raw": "2,385",
-   "factor": 1,
-   "src": "B6",
-   "row": "販売本数合計",
-   "col": "25/9",
-   "quote": "販売本数合計                     2,130                 2,260                 2,002                 2,385                 3,686                  6,500"
-  },
-  {
-   "m": "units_new",
-   "period": "prior",
-   "raw": "99",
-   "factor": 1,
-   "src": "B6",
-   "row": "新作本数",
-   "col": "25/9",
-   "quote": "新作本数               525   24.6%  -20.5%    500   22.1%   -4.8%    107    5.4%  -78.5%     99    4.2%   -7.2%    468   12.7% 372.7%    1,200   18.5%  25.0%"
-  },
-  {
-   "m": "units_repeat",
-   "period": "prior",
-   "raw": "2,285",
-   "factor": 1,
-   "src": "B6",
-   "row": "リピート作本数",
-   "col": "25/9",
-   "quote": "リピート作本数            1,605   75.4%   21.6%   1,760   77.9%    9.7%   1,895   94.6%    7.7%   2,285   95.8%  20.6%   3,218   87.3%  40.8%   5,300   81.5%    7.2%"
-  },
-  {
-   "m": "units_digital",
-   "period": "prior",
-   "raw": "2,241",
-   "factor": 1,
-   "src": "B6",
-   "row": "デジタル販売本数",
-   "col": "25/9",
-   "quote": "デジタル販売本数          1,950   91.5%  40.3%   2,000   88.5%    2.6%   1,876   93.7%   -6.2%   2,241   94.0%   19.4%   3,405   92.4%   51.9%   6,200   95.4%   12.9%"
+   "quote": "売上高               73    30%      91    25%     109    20%     124    13%     157    26%     293",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
   },
   {
    "m": "seg_amfac_rev",
@@ -138,7 +116,21 @@
    "src": "B8",
    "row": "売上高",
    "col": "25/9",
-   "quote": "   売上高               73    30%      91    25%     109    20%     124    13%     157    26%     293"
+   "quote": "売上高               73    30%      91    25%     109    20%     124    13%     157    26%     293",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
+  },
+  {
+   "m": "seg_amfac_op",
+   "period": "current",
+   "raw": "26",
+   "factor": 100,
+   "src": "B8",
+   "row": "営業利益",
+   "col": "26/9",
+   "quote": "営業利益              6   854%      11    67%      16    48%     20    21%     26    33%      33",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
   },
   {
    "m": "seg_amfac_op",
@@ -148,17 +140,21 @@
    "src": "B8",
    "row": "営業利益",
    "col": "25/9",
-   "quote": "   営業利益              6   854%      11    67%      16    48%     20    21%     26    33%      33"
+   "quote": "営業利益              6   854%      11    67%      16    48%     20    21%     26    33%      33",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
   },
   {
-   "m": "sss_yoy",
-   "period": "prior",
-   "raw": "108",
-   "factor": 1,
-   "src": "B8",
-   "row": "既存店売上（前年同期比）",
-   "col": "25/9",
-   "quote": "   既存店売上（前年同期比）    126%          -    110%          -    114%          -   108%          -   120%         -    106%"
+   "m": "seg_ammach_rev",
+   "period": "current",
+   "raw": "165",
+   "factor": 100,
+   "src": "B9",
+   "row": "売上高",
+   "col": "26/9",
+   "quote": "売上高             30    88%     25    -14%      31    22%     151   378%     165    9%     209",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
   },
   {
    "m": "seg_ammach_rev",
@@ -168,7 +164,21 @@
    "src": "B9",
    "row": "売上高",
    "col": "25/9",
-   "quote": "  売上高             30    88%     25    -14%      31    22%     151   378%     165    9%     209"
+   "quote": "売上高             30    88%     25    -14%      31    22%     151   378%     165    9%     209",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
+  },
+  {
+   "m": "seg_ammach_op",
+   "period": "current",
+   "raw": "92",
+   "factor": 100,
+   "src": "B9",
+   "row": "営業利益",
+   "col": "26/9",
+   "quote": "営業利益            17   344%      17    4%      15    -11%     90   472%     92    2%     104",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
   },
   {
    "m": "seg_ammach_op",
@@ -178,17 +188,21 @@
    "src": "B9",
    "row": "営業利益",
    "col": "25/9",
-   "quote": "  営業利益            17   344%      17    4%      15    -11%     90   472%     92    2%     104"
+   "quote": "営業利益            17   344%      17    4%      15    -11%     90   472%     92    2%     104",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
   },
   {
-   "m": "pachislot_units",
-   "period": "prior",
-   "raw": "38.6",
-   "factor": 1,
-   "src": "B9",
-   "row": "販売台数（千台）",
-   "col": "25/9",
-   "quote": "  販売台数（千台）        27.7   226%     18.0    -35%     17.0     -6%     38.6   127%     41.0    6%     53.0"
+   "m": "seg_other_rev",
+   "period": "current",
+   "raw": "34",
+   "factor": 100,
+   "src": "B10",
+   "row": "売上高",
+   "col": "26/9",
+   "quote": "売上高              26      -9%     18     -29%     24     30%     36     49%     34    -5%      76",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 10
   },
   {
    "m": "seg_other_rev",
@@ -198,7 +212,21 @@
    "src": "B10",
    "row": "売上高",
    "col": "25/9",
-   "quote": "   売上高              26      -9%     18     -29%     24     30%     36     49%     34    -5%      76"
+   "quote": "売上高              26      -9%     18     -29%     24     30%     36     49%     34    -5%      76",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 10
+  },
+  {
+   "m": "seg_other_op",
+   "period": "current",
+   "raw": "19",
+   "factor": 100,
+   "src": "B10",
+   "row": "営業利益",
+   "col": "26/9",
+   "quote": "営業利益              12      -8%     6     -51%      11     95%     20     74%     19    -5%      35",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 10
   },
   {
    "m": "seg_other_op",
@@ -208,47 +236,165 @@
    "src": "B10",
    "row": "営業利益",
    "col": "25/9",
-   "quote": "   営業利益              12      -8%     6     -51%      11     95%     20     74%     19    -5%      35"
+   "quote": "営業利益              12      -8%     6     -51%      11     95%     20     74%     19    -5%      35",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 10
   },
   {
-   "m": "cfo",
-   "period": "prior",
-   "raw": "45",
-   "factor": 100,
-   "src": "B12",
-   "row": "営業活動によるキャッシュ・フロー",
-   "col": "25/9",
-   "quote": "    営業活動によるキャッシュ・フロー                145            272            140             45            367             322"
+   "m": "units_total",
+   "period": "current",
+   "raw": "3,686",
+   "factor": 1,
+   "src": "B6",
+   "row": "販売本数合計",
+   "col": "26/9",
+   "quote": "販売本数合計                     2,130                 2,260                 2,002                 2,385                 3,686                  6,500",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
   },
   {
-   "m": "cfi",
+   "m": "units_total",
    "period": "prior",
-   "raw": "-350",
-   "factor": 100,
-   "src": "B12",
-   "row": "投資活動によるキャッシュ・フロー",
+   "raw": "2,385",
+   "factor": 1,
+   "src": "B6",
+   "row": "販売本数合計",
    "col": "25/9",
-   "quote": "    投資活動によるキャッシュ・フロー                   -19             -32              -14            -350             84             435"
+   "quote": "販売本数合計                     2,130                 2,260                 2,002                 2,385                 3,686                  6,500",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
   },
   {
-   "m": "cff",
-   "period": "prior",
-   "raw": "-167",
-   "factor": 100,
-   "src": "B12",
-   "row": "財務活動によるキャッシュ・フロー",
-   "col": "25/9",
-   "quote": "    財務活動によるキャッシュ・フロー                -204             -93             -100             -167             -114             52"
+   "m": "units_new",
+   "period": "current",
+   "raw": "468",
+   "factor": 1,
+   "src": "B6",
+   "row": "新作本数",
+   "col": "26/9",
+   "quote": "新作本数               525   24.6%  -20.5%    500   22.1%   -4.8%    107    5.4%  -78.5%     99    4.2%   -7.2%    468   12.7% 372.7%    1,200   18.5%  25.0%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
   },
   {
-   "m": "cash_eq_end",
+   "m": "units_new",
    "period": "prior",
-   "raw": "1,037",
-   "factor": 100,
-   "src": "B12",
-   "row": "現金及び現金同等物の中間期末残高",
+   "raw": "99",
+   "factor": 1,
+   "src": "B6",
+   "row": "新作本数",
    "col": "25/9",
-   "quote": "    現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319"
+   "quote": "新作本数               525   24.6%  -20.5%    500   22.1%   -4.8%    107    5.4%  -78.5%     99    4.2%   -7.2%    468   12.7% 372.7%    1,200   18.5%  25.0%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "units_repeat",
+   "period": "current",
+   "raw": "3,218",
+   "factor": 1,
+   "src": "B6",
+   "row": "リピート作本数",
+   "col": "26/9",
+   "quote": "リピート作本数            1,605   75.4%   21.6%   1,760   77.9%    9.7%   1,895   94.6%    7.7%   2,285   95.8%  20.6%   3,218   87.3%  40.8%   5,300   81.5%    7.2%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "units_repeat",
+   "period": "prior",
+   "raw": "2,285",
+   "factor": 1,
+   "src": "B6",
+   "row": "リピート作本数",
+   "col": "25/9",
+   "quote": "リピート作本数            1,605   75.4%   21.6%   1,760   77.9%    9.7%   1,895   94.6%    7.7%   2,285   95.8%  20.6%   3,218   87.3%  40.8%   5,300   81.5%    7.2%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "units_digital",
+   "period": "current",
+   "raw": "3,405",
+   "factor": 1,
+   "src": "B6",
+   "row": "デジタル販売本数",
+   "col": "26/9",
+   "quote": "デジタル販売本数          1,950   91.5%  40.3%   2,000   88.5%    2.6%   1,876   93.7%   -6.2%   2,241   94.0%   19.4%   3,405   92.4%   51.9%   6,200   95.4%   12.9%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "units_digital",
+   "period": "prior",
+   "raw": "2,241",
+   "factor": 1,
+   "src": "B6",
+   "row": "デジタル販売本数",
+   "col": "25/9",
+   "quote": "デジタル販売本数          1,950   91.5%  40.3%   2,000   88.5%    2.6%   1,876   93.7%   -6.2%   2,241   94.0%   19.4%   3,405   92.4%   51.9%   6,200   95.4%   12.9%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 6
+  },
+  {
+   "m": "sss_yoy",
+   "period": "current",
+   "raw": "120%",
+   "factor": 1,
+   "src": "B8",
+   "row": "既存店売上（前年同期比）",
+   "col": "26/9",
+   "quote": "既存店売上（前年同期比）    126%          -    110%          -    114%          -   108%          -   120%         -    106%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
+  },
+  {
+   "m": "sss_yoy",
+   "period": "prior",
+   "raw": "108%",
+   "factor": 1,
+   "src": "B8",
+   "row": "既存店売上（前年同期比）",
+   "col": "25/9",
+   "quote": "既存店売上（前年同期比）    126%          -    110%          -    114%          -   108%          -   120%         -    106%",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 8
+  },
+  {
+   "m": "pachislot_units",
+   "period": "current",
+   "raw": "41.0",
+   "factor": 1,
+   "src": "B9",
+   "row": "販売台数（千台）",
+   "col": "26/9",
+   "quote": "販売台数（千台）        27.7   226%     18.0    -35%     17.0     -6%     38.6   127%     41.0    6%     53.0",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
+  },
+  {
+   "m": "pachislot_units",
+   "period": "prior",
+   "raw": "38.6",
+   "factor": 1,
+   "src": "B9",
+   "row": "販売台数（千台）",
+   "col": "25/9",
+   "quote": "販売台数（千台）        27.7   226%     18.0    -35%     17.0     -6%     38.6   127%     41.0    6%     53.0",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 9
+  },
+  {
+   "m": "store_count",
+   "period": "current",
+   "raw": "63",
+   "factor": 1,
+   "src": "B14",
+   "row": "連結",
+   "col": "26/9",
+   "quote": "連結              42     0.0%      47    11.9%       51     8.5%      57    11.8%      63     10.5%       70",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
   },
   {
    "m": "store_count",
@@ -258,7 +404,21 @@
    "src": "B14",
    "row": "連結",
    "col": "25/9",
-   "quote": "      連結              42     0.0%      47    11.9%       51     8.5%      57    11.8%      63     10.5%       70"
+   "quote": "連結              42     0.0%      47    11.9%       51     8.5%      57    11.8%      63     10.5%       70",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
+  },
+  {
+   "m": "employees",
+   "period": "current",
+   "raw": "4,156",
+   "factor": 1,
+   "src": "B14",
+   "row": "連結",
+   "col": "26/9",
+   "quote": "連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
   },
   {
    "m": "employees",
@@ -268,7 +428,21 @@
    "src": "B14",
    "row": "連結",
    "col": "25/9",
-   "quote": "      連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230"
+   "quote": "連結             3,346     1.8%     3,521     5.2%    3,755     6.6%    3,979     6.0%     4,156      4.4%     4,230",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
+  },
+  {
+   "m": "dev_invest",
+   "period": "current",
+   "raw": "273",
+   "factor": 100,
+   "src": "B14",
+   "row": "連結",
+   "col": "26/9",
+   "quote": "連結             168     4.1%      189    12.6%      221    17.1%     237     7.3%     273     15.1%      629",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
   },
   {
    "m": "dev_invest",
@@ -278,7 +452,177 @@
    "src": "B14",
    "row": "連結",
    "col": "25/9",
-   "quote": "      連結             168     4.1%      189    12.6%      221    17.1%     237     7.3%     273     15.1%      629"
+   "quote": "連結             168     4.1%      189    12.6%      221    17.1%     237     7.3%     273     15.1%      629",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 14
+  },
+  {
+   "m": "cash",
+   "period": "current",
+   "raw": "1,516",
+   "factor": 100,
+   "src": "B12",
+   "row": "現金・預金",
+   "col": "26/9",
+   "quote": "現金・預金                                     1,021    -5%      1,251   23%     1,667   33%     1,480   -11%      1,516    2%        36",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "game_wip",
+   "period": "current",
+   "raw": "607",
+   "factor": 100,
+   "src": "B12",
+   "row": "ゲームソフト仕掛品",
+   "col": "26/9",
+   "quote": "ゲームソフト仕掛品                         385   23%      390    1%      492   26%      546    11%      607    11%        61",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "deferred_rev",
+   "period": "current",
+   "raw": "11",
+   "factor": 100,
+   "src": "B12",
+   "row": "繰延収益",
+   "col": "26/9",
+   "quote": "繰延収益                                 54   -39%        6   -87%      205 2915%       90   -56%        11   -88%        -79",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3,653",
+   "factor": 100,
+   "src": "B12",
+   "row": "資産合計",
+   "col": "26/9",
+   "quote": "資産合計                                    2,173   16%     2,434   12%     3,129   29%     3,393    8%     3,653    8%       260",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "total_liabilities",
+   "period": "current",
+   "raw": "659",
+   "factor": 100,
+   "src": "B12",
+   "row": "負債合計",
+   "col": "26/9",
+   "quote": "負債合計                                562   38%      483   -14%      866   79%      715   -17%      659    -8%        -56",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "net_assets",
+   "period": "current",
+   "raw": "2,994",
+   "factor": 100,
+   "src": "B12",
+   "row": "純資産合計",
+   "col": "26/9",
+   "quote": "純資産合計                                     1,611   10%     1,950   21%     2,263   16%     2,677   18%     2,994   12%       317",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cfo",
+   "period": "current",
+   "raw": "367",
+   "factor": 100,
+   "src": "B12",
+   "row": "営業活動によるキャッシュ・フロー",
+   "col": "26/9",
+   "quote": "営業活動によるキャッシュ・フロー                145            272            140             45            367             322",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cfo",
+   "period": "prior",
+   "raw": "45",
+   "factor": 100,
+   "src": "B12",
+   "row": "営業活動によるキャッシュ・フロー",
+   "col": "25/9",
+   "quote": "営業活動によるキャッシュ・フロー                145            272            140             45            367             322",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cfi",
+   "period": "current",
+   "raw": "84",
+   "factor": 100,
+   "src": "B12",
+   "row": "投資活動によるキャッシュ・フロー",
+   "col": "26/9",
+   "quote": "投資活動によるキャッシュ・フロー                   -19             -32              -14            -350             84             435",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cfi",
+   "period": "prior",
+   "raw": "-350",
+   "factor": 100,
+   "src": "B12",
+   "row": "投資活動によるキャッシュ・フロー",
+   "col": "25/9",
+   "quote": "投資活動によるキャッシュ・フロー                   -19             -32              -14            -350             84             435",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cff",
+   "period": "current",
+   "raw": "-114",
+   "factor": 100,
+   "src": "B12",
+   "row": "財務活動によるキャッシュ・フロー",
+   "col": "26/9",
+   "quote": "財務活動によるキャッシュ・フロー                -204             -93             -100             -167             -114             52",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cff",
+   "period": "prior",
+   "raw": "-167",
+   "factor": 100,
+   "src": "B12",
+   "row": "財務活動によるキャッシュ・フロー",
+   "col": "25/9",
+   "quote": "財務活動によるキャッシュ・フロー                -204             -93             -100             -167             -114             52",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "current",
+   "raw": "1,357",
+   "factor": 100,
+   "src": "B12",
+   "row": "現金及び現金同等物の中間期末残高",
+   "col": "26/9",
+   "quote": "現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
+  },
+  {
+   "m": "cash_eq_end",
+   "period": "prior",
+   "raw": "1,037",
+   "factor": 100,
+   "src": "B12",
+   "row": "現金及び現金同等物の中間期末残高",
+   "col": "25/9",
+   "quote": "現金及び現金同等物の中間期末残高              914            1,078             1,106            1,037            1,357             319",
+   "file": "2026Q3_presentation_Capcom_Presentation.txt",
+   "page": 12
   }
  ]
 }

@@ -1,6 +1,318 @@
 {
  "facts": [
   {
+   "m": "rev",
+   "period": "current",
+   "raw": "2,549.3",
+   "factor": 1,
+   "src": "A20",
+   "row": "Revenues",
+   "col": "Year ended December 31, 2024",
+   "quote": "Revenues | 2,549.3 | 2,567.0 | 2,615.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "2,567.0",
+   "factor": 1,
+   "src": "A20",
+   "row": "Revenues",
+   "col": "Year ended December 31, 2023",
+   "quote": "Revenues | 2,549.3 | 2,567.0 | 2,615.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "current",
+   "raw": "692.1",
+   "factor": 1,
+   "src": "A20",
+   "row": "Cost of revenue",
+   "col": "Year ended December 31, 2024",
+   "quote": "Cost of revenue | 692.1 | 718.5 | 735.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "cost_of_rev",
+   "period": "prior",
+   "raw": "718.5",
+   "factor": 1,
+   "src": "A20",
+   "row": "Cost of revenue",
+   "col": "Year ended December 31, 2023",
+   "quote": "Cost of revenue | 692.1 | 718.5 | 735.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "rnd",
+   "period": "current",
+   "raw": "403.0",
+   "factor": 1,
+   "src": "A20",
+   "row": "Research and development",
+   "col": "Year ended December 31, 2024",
+   "quote": "Research and development | 403.0 | 406.4 | 472.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "rnd",
+   "period": "prior",
+   "raw": "406.4",
+   "factor": 1,
+   "src": "A20",
+   "row": "Research and development",
+   "col": "Year ended December 31, 2023",
+   "quote": "Research and development | 403.0 | 406.4 | 472.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "snm",
+   "period": "current",
+   "raw": "705.0",
+   "factor": 1,
+   "src": "A20",
+   "row": "Sales and marketing",
+   "col": "Year ended December 31, 2024",
+   "quote": "Sales and marketing | 705.0 | 585.7 | 603.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "snm",
+   "period": "prior",
+   "raw": "585.7",
+   "factor": 1,
+   "src": "A20",
+   "row": "Sales and marketing",
+   "col": "Year ended December 31, 2023",
+   "quote": "Sales and marketing | 705.0 | 585.7 | 603.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "gna",
+   "period": "current",
+   "raw": "288.7",
+   "factor": 1,
+   "src": "A20",
+   "row": "General and administrative",
+   "col": "Year ended December 31, 2024",
+   "quote": "General and administrative | 288.7 | 303.5 | 332.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "gna",
+   "period": "prior",
+   "raw": "303.5",
+   "factor": 1,
+   "src": "A20",
+   "row": "General and administrative",
+   "col": "Year ended December 31, 2023",
+   "quote": "General and administrative | 288.7 | 303.5 | 332.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "68.9",
+   "factor": 1,
+   "src": "A20",
+   "row": "Impairment charges",
+   "col": "Year ended December 31, 2024",
+   "quote": "Impairment charges | 68.9 | 51.3 | —",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "impairment",
+   "period": "prior",
+   "raw": "51.3",
+   "factor": 1,
+   "src": "A20",
+   "row": "Impairment charges",
+   "col": "Year ended December 31, 2023",
+   "quote": "Impairment charges | 68.9 | 51.3 | —",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "total_costs",
+   "period": "current",
+   "raw": "2,157.7",
+   "factor": 1,
+   "src": "A20",
+   "row": "Total costs and expenses",
+   "col": "Year ended December 31, 2024",
+   "quote": "Total costs and expenses | 2,157.7 | 2,065.4 | 2,144.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "total_costs",
+   "period": "prior",
+   "raw": "2,065.4",
+   "factor": 1,
+   "src": "A20",
+   "row": "Total costs and expenses",
+   "col": "Year ended December 31, 2023",
+   "quote": "Total costs and expenses | 2,157.7 | 2,065.4 | 2,144.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "op_income",
+   "period": "current",
+   "raw": "391.6",
+   "factor": 1,
+   "src": "A20",
+   "row": "Income from operations",
+   "col": "Year ended December 31, 2024",
+   "quote": "Income from operations | 391.6 | 501.6 | 471.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "op_income",
+   "period": "prior",
+   "raw": "501.6",
+   "factor": 1,
+   "src": "A20",
+   "row": "Income from operations",
+   "col": "Year ended December 31, 2023",
+   "quote": "Income from operations | 391.6 | 501.6 | 471.4",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "interest_other",
+   "period": "current",
+   "raw": "111.1",
+   "factor": 1,
+   "src": "A20",
+   "row": "Interest and other, net",
+   "col": "Year ended December 31, 2024",
+   "quote": "Interest and other, net | 111.1 | 109.5 | 110.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "interest_other",
+   "period": "prior",
+   "raw": "109.5",
+   "factor": 1,
+   "src": "A20",
+   "row": "Interest and other, net",
+   "col": "Year ended December 31, 2023",
+   "quote": "Interest and other, net | 111.1 | 109.5 | 110.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "pretax",
+   "period": "current",
+   "raw": "280.5",
+   "factor": 1,
+   "src": "A20",
+   "row": "Income before income taxes",
+   "col": "Year ended December 31, 2024",
+   "quote": "Income before income taxes | 280.5 | 392.1 | 360.8",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "pretax",
+   "period": "prior",
+   "raw": "392.1",
+   "factor": 1,
+   "src": "A20",
+   "row": "Income before income taxes",
+   "col": "Year ended December 31, 2023",
+   "quote": "Income before income taxes | 280.5 | 392.1 | 360.8",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "tax",
+   "period": "current",
+   "raw": "118.3",
+   "factor": 1,
+   "src": "A20",
+   "row": "Provision for income taxes",
+   "col": "Year ended December 31, 2024",
+   "quote": "Provision for income taxes | 118.3 | 157.1 | 85.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "tax",
+   "period": "prior",
+   "raw": "157.1",
+   "factor": 1,
+   "src": "A20",
+   "row": "Provision for income taxes",
+   "col": "Year ended December 31, 2023",
+   "quote": "Provision for income taxes | 118.3 | 157.1 | 85.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "net_income",
+   "period": "current",
+   "raw": "162.2",
+   "factor": 1,
+   "src": "A20",
+   "row": "Net income",
+   "col": "Year ended December 31, 2024",
+   "quote": "Net income | 162.2 | 235.0 | 275.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "net_income",
+   "period": "prior",
+   "raw": "235.0",
+   "factor": 1,
+   "src": "A20",
+   "row": "Net income",
+   "col": "Year ended December 31, 2023",
+   "quote": "Net income | 162.2 | 235.0 | 275.3",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "current",
+   "raw": "372.1",
+   "factor": 1,
+   "src": "A20",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "Year ended December 31, 2024",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 372.1 | 366.8 | 401.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
+   "m": "wavg_shares_diluted",
+   "period": "prior",
+   "raw": "366.8",
+   "factor": 1,
+   "src": "A20",
+   "row": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted",
+   "col": "Year ended December 31, 2023",
+   "quote": "Weighted-average shares used in computing net income per share attributable to common stockholders, diluted | 372.1 | 366.8 | 401.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
+  },
+  {
    "m": "cash",
    "period": "current",
    "raw": "565.8",
@@ -8,7 +320,9 @@
    "src": "A20",
    "row": "Cash and cash equivalents",
    "col": "December 31, 2024",
-   "quote": "Cash and cash equivalents | 565.8 | 1,029.7"
+   "quote": "Cash and cash equivalents | 565.8 | 1,029.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "cash",
@@ -18,7 +332,9 @@
    "src": "A20",
    "row": "Cash and cash equivalents",
    "col": "December 31, 2023",
-   "quote": "Cash and cash equivalents | 565.8 | 1,029.7"
+   "quote": "Cash and cash equivalents | 565.8 | 1,029.7",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_assets",
@@ -28,7 +344,9 @@
    "src": "A20",
    "row": "Total assets",
    "col": "December 31, 2024",
-   "quote": "Total assets | 3,639.2 | 3,175.0"
+   "quote": "Total assets | 3,639.2 | 3,175.0",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_assets",
@@ -38,7 +356,9 @@
    "src": "A20",
    "row": "Total assets",
    "col": "December 31, 2023",
-   "quote": "Total assets | 3,639.2 | 3,175.0"
+   "quote": "Total assets | 3,639.2 | 3,175.0",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "goodwill",
@@ -48,7 +368,9 @@
    "src": "A20",
    "row": "Goodwill",
    "col": "December 31, 2024",
-   "quote": "Goodwill | 1,692.3 | 987.2"
+   "quote": "Goodwill | 1,692.3 | 987.2",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "goodwill",
@@ -58,7 +380,9 @@
    "src": "A20",
    "row": "Goodwill",
    "col": "December 31, 2023",
-   "quote": "Goodwill | 1,692.3 | 987.2"
+   "quote": "Goodwill | 1,692.3 | 987.2",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "contingent_consid_nc",
@@ -68,7 +392,9 @@
    "src": "A20",
    "row": "Contingent consideration",
    "col": "December 31, 2024",
-   "quote": "Contingent consideration | 354.6 | 20.8"
+   "quote": "Contingent consideration | 354.6 | 20.8",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "contingent_consid_nc",
@@ -78,7 +404,9 @@
    "src": "A20",
    "row": "Contingent consideration",
    "col": "December 31, 2023",
-   "quote": "Contingent consideration | 354.6 | 20.8"
+   "quote": "Contingent consideration | 354.6 | 20.8",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "lt_debt",
@@ -88,7 +416,9 @@
    "src": "A20",
    "row": "Long-term debt",
    "col": "December 31, 2024",
-   "quote": "Long-term debt | 2,388.5 | 2,399.6"
+   "quote": "Long-term debt | 2,388.5 | 2,399.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "lt_debt",
@@ -98,7 +428,9 @@
    "src": "A20",
    "row": "Long-term debt",
    "col": "December 31, 2023",
-   "quote": "Long-term debt | 2,388.5 | 2,399.6"
+   "quote": "Long-term debt | 2,388.5 | 2,399.6",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_liab",
@@ -108,7 +440,9 @@
    "src": "A20",
    "row": "Total liabilities",
    "col": "December 31, 2024",
-   "quote": "Total liabilities | 3,770.3 | 3,396.5"
+   "quote": "Total liabilities | 3,770.3 | 3,396.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_liab",
@@ -118,7 +452,9 @@
    "src": "A20",
    "row": "Total liabilities",
    "col": "December 31, 2023",
-   "quote": "Total liabilities | 3,770.3 | 3,396.5"
+   "quote": "Total liabilities | 3,770.3 | 3,396.5",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_equity",
@@ -128,7 +464,9 @@
    "src": "A20",
    "row": "Total stockholders' deficit",
    "col": "December 31, 2024",
-   "quote": "Total stockholders' deficit | ( 131.1 ) | ( 221.5 )"
+   "quote": "Total stockholders' deficit | ( 131.1 ) | ( 221.5 )",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "total_equity",
@@ -138,7 +476,9 @@
    "src": "A20",
    "row": "Total stockholders' deficit",
    "col": "December 31, 2023",
-   "quote": "Total stockholders' deficit | ( 131.1 ) | ( 221.5 )"
+   "quote": "Total stockholders' deficit | ( 131.1 ) | ( 221.5 )",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "shares_outstanding",
@@ -148,7 +488,9 @@
    "src": "A20",
    "row": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively",
    "col": "December 31, 2024",
-   "quote": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively | 4.1 | 4.1"
+   "quote": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively | 4.1 | 4.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   },
   {
    "m": "shares_outstanding",
@@ -158,7 +500,9 @@
    "src": "A20",
    "row": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively",
    "col": "December 31, 2023",
-   "quote": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively | 4.1 | 4.1"
+   "quote": "Common stock of US $ 0.01 par value: 1,600.0 shares authorized; 375.3 and 370.0 shares issued and outstanding at December 31, 2024 and 2023, respectively | 4.1 | 4.1",
+   "file": "2024Q4_earnings_Playtika_10K.txt",
+   "page": 20
   }
  ]
 }

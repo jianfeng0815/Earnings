@@ -1,0 +1,54 @@
+{
+ "facts": [
+  {
+   "m": "impairment",
+   "period": "current",
+   "raw": "29.9",
+   "factor": 1,
+   "src": "A24",
+   "row": "impairment charge",
+   "col": "fourth quarter of 2024",
+   "quote": "29.9"
+  },
+  {
+   "m": "contingent_consid_cur",
+   "period": "current",
+   "raw": "25.0",
+   "factor": 1,
+   "src": "A24",
+   "row": "Contingent consideration",
+   "col": "2024",
+   "quote": "Contingent consideration | 25.0 | 46.0"
+  },
+  {
+   "m": "contingent_consid_cur",
+   "period": "prior",
+   "raw": "46.0",
+   "factor": 1,
+   "src": "A24",
+   "row": "Contingent consideration",
+   "col": "2023",
+   "quote": "Contingent consideration | 25.0 | 46.0"
+  },
+  {
+   "m": "lt_debt",
+   "period": "current",
+   "raw": "2,388.5",
+   "factor": 1,
+   "src": "A24",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,388.5 | 2,409.8 | 2,399.6"
+  },
+  {
+   "m": "lt_debt",
+   "period": "prior",
+   "raw": "2,399.6",
+   "factor": 1,
+   "src": "A24",
+   "row": "Long-term debt",
+   "col": "Book value",
+   "quote": "Long-term debt | 2,388.5 | 2,409.8 | 2,399.6"
+  }
+ ]
+}

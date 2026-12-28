@@ -1,0 +1,17 @@
+SKIP cmge 2024Q2 already replayed 3
+SKIP cmge 2024Q4 already replayed 2
+CLEAR cmge 2025Q2 CLEAR cmge 2025Q2 0
+REFRESH cmge 2025Q2 try1 rc=0 secs=275 raw=2
+UNIT cmge 2025Q2 files 1 blocks 50 chars 56014 batches 2
+FACTS cmge 2025Q2 (0, 25, 25)
+FACTS cmge 2025Q2 (1, 13, 13)
+VERIFY cmge 2025Q2 pass True errors 0 stats {'blocks': 50, 'batches': 2, 'source_chars': 56755, 'input_tokens': 130380, 'output_tokens': 215586, 'calls': 9, 'candidates': 48, 'facts': 27, 'facts_merged': 27, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+FACTS cmge 2025Q2 0 重取无新增合格数字，保留原稿
+REPLAY cmge 2025Q2 0 fresh 25 checked 25
+FACTS cmge 2025Q2 1 重取无新增合格数字，保留原稿
+REPLAY cmge 2025Q2 1 fresh 13 checked 13
+REPLAY_SUM cmge 2025Q2 checked_total 38 merged 27 conflicts 0
+VERIFY UNIT cmge 2025Q2 files 1 blocks 50 chars 56014 batches 2
+VERIFY cmge 2025Q2 pass True errors 0 stats {'blocks': 50, 'batches': 2, 'source_chars': 56755, 'input_tokens': 130380, 'output_tokens': 215586, 'calls': 9, 'candidates': 48, 'facts': 27, 'facts_merged': 27, 'items': 8, 'items_rejected_by_published_rules': 0, 'audit_missing_locatable': 16, 'audit_missing_rejected_by_content_rules': 0, 'read_batches_without_candidates': 4}
+APPLY APPLY cmge 2025Q2 facts 14 info 8
+CLEAR cmge 2025Q4 CLEAR cmge 2025Q4 0

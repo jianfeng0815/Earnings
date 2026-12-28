@@ -399,7 +399,12 @@ def all_facts(slug, q):
         # 的（费用按正金额入表等）保持不动，避免把符号翻过来。
         for x in xs:
             raw = str(x.get("raw", "")).strip()
-            if raw.startswith("(") and raw.endswith(")") and float(factor_of(x)) > 0:
+            # 金山官方公告用 "(204,097)" 记母公司拥有人应占亏损。这个指标按
+            # 经济符号入表，括号本身已是一次负号，不能再翻 factor 得正数；
+            # 其余公司历史口径（费用按正金额入表）保持不变。
+            kingsoft_loss = (slug == "kingsoft" and k[0] in ("np_parent", "eps_basic", "eps_diluted"))
+            if (raw.startswith("(") and raw.endswith(")") and
+                    float(factor_of(x)) > 0 and not kingsoft_loss):
                 # 括号是工作表里负值的记法：当取数阶段给的 factor 为正时，
                 # 补回负号（P.num 也会按括号算一次，结果仍是负）。
                 x["factor"] = -abs(float(factor_of(x)))
@@ -470,6 +475,31 @@ def all_facts(slug, q):
                 xs = [x for x in xs if len(str(x.get("raw", "")).replace("%", "")) ==
                       max(len(str(y.get("raw", "")).replace("%", "")) for y in xs)][:1]
                 vals = {round(P.num(x), 6) for x in xs}
+            # 同一份报告的财务报表附注、演示页、摘要页会重复列同一指标。
+            # 重取数字时若出现两种真实口径，只认合同主表/附注里带明确期间
+            # 的那一组（无期间标签的图表列、跨期对比列、四舍五入的亿单位页
+            # 均不接管）；若两边都没有可辨认的期间，则保留冲突报错，不猜。
+            # 特例：指标合同自己就写明「季度/单季」时，带季标的摘要列优先。
+            contract_label = str(next((m.get("label", "") for m in load(mp)
+                                      if m.get("id") == k[0]), "")) if mp.exists() else ""
+            quarter_contract = bool(re.search(r"季度|单季|当季|Q[1-4]|quarter", contract_label, re.I))
+            def labeled(x):
+                c = str(x.get("col", ""))
+                plain = bool(re.search(
+                    r"\d{4}[-/.年]|\d{1,2}[-/.]?\d{1,2}[-/.]\d{4}|"
+                    r"(?:FY|fiscal|year\s+ended|quarter|H1|H2|six\s+months|"
+                    r"nine\s+months|full[- ]year|from\s+\w+\s+\d|as\s+of|"
+                    r"上半年|前九个月|全年|期末|本期|累计|同期|截至|止三个月)",
+                    c, re.I))
+                if quarter_contract and re.search(r"\d{4}Q\d|\b[1-4]Q\b|quarter|季度|单季", c, re.I):
+                    return 2
+                return 1 if plain else 0
+            top = max(labeled(x) for x in xs)
+            if top:
+                grp = [x for x in xs if labeled(x) == top]
+                gv = {round(P.num(x), 6) for x in grp}
+                if len(gv) == 1 and len({round(P.num(x), 6) for x in xs}) > 1:
+                    xs, vals = grp, gv
             if len(vals) > 1:
                 conflicts.append({"key": [str(y) for y in k], "values": sorted(vals),
                                   "blocks": [x.get("src") for x in xs]})

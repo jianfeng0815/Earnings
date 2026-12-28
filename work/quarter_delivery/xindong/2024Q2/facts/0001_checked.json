@@ -1,3 +1,196 @@
 {
- "facts": []
+ "facts": [
+  {
+   "m": "rev",
+   "period": "current",
+   "raw": "2,220,567",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "收入",
+   "col": "截至6月30日止六個月 2024年（人民幣千元，未經審核）",
+   "quote": "收入                                                  6            2,220,567           1,753,102",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "rev",
+   "period": "prior",
+   "raw": "1,753,102",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "收入",
+   "col": "截至6月30日止六個月 2023年（人民幣千元，未經審核）",
+   "quote": "收入                                                  6            2,220,567           1,753,102",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "gross_profit",
+   "period": "current",
+   "raw": "1,496,811",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "毛利",
+   "col": "截至6月30日止六個月 2024年（人民幣千元，未經審核）",
+   "quote": "毛利                                                               1,496,811           1,037,261",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "gross_profit",
+   "period": "prior",
+   "raw": "1,037,261",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "毛利",
+   "col": "截至6月30日止六個月 2023年（人民幣千元，未經審核）",
+   "quote": "毛利                                                               1,496,811           1,037,261",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "op_profit",
+   "period": "current",
+   "raw": "270,513",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "經營溢利",
+   "col": "截至6月30日止六個月 2024年（人民幣千元，未經審核）",
+   "quote": "經營溢利                                                           270,513            122,693",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "op_profit",
+   "period": "prior",
+   "raw": "122,693",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "經營溢利",
+   "col": "截至6月30日止六個月 2023年（人民幣千元，未經審核）",
+   "quote": "經營溢利                                                           270,513            122,693",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "net_profit",
+   "period": "current",
+   "raw": "250,579",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "期內溢利",
+   "col": "截至6月30日止六個月 2024年（人民幣千元，未經審核）",
+   "quote": "期內溢利                                                           250,579            102,788",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "net_profit",
+   "period": "prior",
+   "raw": "102,788",
+   "factor": 0.001,
+   "src": "A49",
+   "row": "期內溢利",
+   "col": "截至6月30日止六個月 2023年（人民幣千元，未經審核）",
+   "quote": "期內溢利                                                           250,579            102,788",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 49
+  },
+  {
+   "m": "np_parent",
+   "period": "current",
+   "raw": "205,102",
+   "factor": 0.001,
+   "src": "A50",
+   "row": "本公司權益持有人",
+   "col": "截至6月30日止六個月 2024年（人民幣千元，未經審核）",
+   "quote": "本公司權益持有人                                                   205,102             90,194",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "np_parent",
+   "period": "prior",
+   "raw": "90,194",
+   "factor": 0.001,
+   "src": "A50",
+   "row": "本公司權益持有人",
+   "col": "截至6月30日止六個月 2023年（人民幣千元，未經審核）",
+   "quote": "本公司權益持有人                                                   205,102             90,194",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "cash_equivalents",
+   "period": "current",
+   "raw": "2,163,500",
+   "factor": 0.001,
+   "src": "A52",
+   "row": "現金及現金等價物",
+   "col": "於2024年6月30日（人民幣千元，未經審核）",
+   "quote": "現金及現金等價物                                      21           2,163,500           3,206,821",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 52
+  },
+  {
+   "m": "total_assets",
+   "period": "current",
+   "raw": "3,380,158",
+   "factor": 0.001,
+   "src": "A52",
+   "row": "資產總額",
+   "col": "於2024年6月30日（人民幣千元，未經審核）",
+   "quote": "資產總額                                                           3,380,158           4,409,442",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 52
+  },
+  {
+   "m": "eps_basic",
+   "period": "current",
+   "raw": "0.43",
+   "factor": 1,
+   "src": "A50",
+   "row": "每股基本盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2024年",
+   "quote": "每股基本盈利（人民幣元）                               12                0.43                0.19",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "eps_basic",
+   "period": "prior",
+   "raw": "0.19",
+   "factor": 1,
+   "src": "A50",
+   "row": "每股基本盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2023年",
+   "quote": "每股基本盈利（人民幣元）                               12                0.43                0.19",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "eps_diluted",
+   "period": "current",
+   "raw": "0.43",
+   "factor": 1,
+   "src": "A50",
+   "row": "每股攤薄盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2024年",
+   "quote": "每股攤薄盈利（人民幣元）                               12                0.43                0.19",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  },
+  {
+   "m": "eps_diluted",
+   "period": "prior",
+   "raw": "0.19",
+   "factor": 1,
+   "src": "A50",
+   "row": "每股攤薄盈利（人民幣元）",
+   "col": "截至6月30日止六個月 2023年",
+   "quote": "每股攤薄盈利（人民幣元）                               12                0.43                0.19",
+   "file": "2024Q2_earnings_心动公司_Interim_Report.txt",
+   "page": 50
+  }
+ ]
 }

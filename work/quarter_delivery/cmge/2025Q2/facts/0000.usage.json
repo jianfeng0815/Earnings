@@ -1,10 +1,17 @@
 {
  "model": "hy4-ioa",
+ "response_id": "422405869805422ba83f892336576091",
  "status": "completed",
- "tag": "facts:cmge:2025Q2:0",
+ "elapsed_s": 112.82,
  "usage": {
-  "input_tokens": 0,
-  "output_tokens": 0
+  "input_tokens": 20349,
+  "output_tokens": 22383,
+  "cache_read_input_tokens": 768
  },
- "note": "该公司无指标合同，按 stage_facts 口径补齐空答案"
+ "input_chars": 38176,
+ "input_sha256": "1db3a953b2c9ab0d26967af48b611f43a8a8b2fe446725e67d82be1c6b3531e2",
+ "output_sha256": "68ee092ddfff2625293ad431b5665c178c820ac3fd99ac0fd28c153f78d4b9e8",
+ "system_sha256": "37037cb8ef30b408e2d340736c522109fa2320f4a68709f5b586f383ab39b2a6",
+ "started_epoch": 1798428826.5953124,
+ "tag": "facts:cmge:2025Q2:0"
 }

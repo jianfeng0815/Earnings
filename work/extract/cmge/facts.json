@@ -1,0 +1,363 @@
+{
+ "metrics": [
+  {
+   "id": "rev",
+   "label": "收益（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: 收益                                    355,122        763,034"
+  },
+  {
+   "id": "gross_profit",
+   "label": "毛利（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A17: 毛利                                                     67,785        258,579"
+  },
+  {
+   "id": "net_loss",
+   "label": "期内亏损（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: 期內虧損                                   (89,735)      (644,254)"
+  },
+  {
+   "id": "np_parent",
+   "label": "归属于母公司拥有人的期内亏损（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A1: 歸屬於母公司擁有人的期內虧損                       (90,155)      (638,550)"
+  },
+  {
+   "id": "adj_net_loss",
+   "label": "经调整净亏损（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "B1: 經調整淨虧損(1)                                        (638,550)      (208,036)"
+  },
+  {
+   "id": "sga",
+   "label": "销售及分销开支（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A17: 銷售及分銷開支                                           (30,518)      (372,861)"
+  },
+  {
+   "id": "rd",
+   "label": "研发成本（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "损益",
+   "calc": null,
+   "source": "A17: 研發成本                                                   (22,964)        (93,908)"
+  },
+  {
+   "id": "mau",
+   "label": "平均每月活跃用户（期内月均）",
+   "unit": "百万人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: 平均每月活躍用戶（千人）                                  11,573      14,392"
+  },
+  {
+   "id": "mpu",
+   "label": "平均每月付费用户（期内月均）",
+   "unit": "百万人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: 平均每月付費用戶（千人）                                  833       1,027"
+  },
+  {
+   "id": "arppu",
+   "label": "每名付费用户每月平均收益ARPPU（期内月均）",
+   "unit": "人民币元",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: ARPPU（人民幣元）                                         152.7       200.2"
+  },
+  {
+   "id": "new_reg",
+   "label": "新注册用户总数（半年累计/全年累计）",
+   "unit": "百万人",
+   "section": "运营KPI",
+   "calc": null,
+   "source": "A3: 新註冊用戶總數（千人）                                    42,824      47,297"
+  },
+  {
+   "id": "rev_ip_owned",
+   "label": "本集团持有授权及自有IP游戏收益（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "B25: (i) 本集團持有的獲授權及自有IP                         991,051   1,019,207"
+  },
+  {
+   "id": "rev_non_ip",
+   "label": "非IP游戏收益（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "产品",
+   "calc": null,
+   "source": "B25: 非IP 遊戲                                                384,655     876,080"
+  },
+  {
+   "id": "rev_overseas",
+   "label": "海外业务收入（半年累计/全年累计）",
+   "unit": "百万人民币",
+   "section": "分部",
+   "calc": null,
+   "source": "B6: 截至2026年6月30日止六個月，本集團錄得海外業務收入人民幣77.7百萬元。"
+  },
+  {
+   "id": "total_assets",
+   "label": "资产总额（期末）",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B5: 資產總額                                                                          3,252,401        3,419,679"
+  },
+  {
+   "id": "total_liabilities",
+   "label": "负债总额（期末）",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B5: 負債總額                                                                        938,050        1,017,886"
+  },
+  {
+   "id": "total_equity",
+   "label": "权益总额（期末）",
+   "unit": "百万人民币",
+   "section": "资产负债与现金",
+   "calc": null,
+   "source": "B5: 權益總額                                                                          2,314,351        2,401,793"
+  },
+  {
+   "id": "eps_basic",
+   "label": "每股基本及摊薄亏损（半年累计/全年累计）",
+   "unit": "人民币分",
+   "section": "股本",
+   "calc": null,
+   "source": "B5: 每股基本及攤薄虧損（人民幣）                                                   (2.97)分        (21.32)分"
+  },
+  {
+   "id": "rev_yoy",
+   "label": "营业收入同比",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "yoy",
+    "of": "rev"
+   }
+  },
+  {
+   "id": "gpm",
+   "label": "毛利率",
+   "unit": "%",
+   "section": "损益",
+   "calc": {
+    "type": "ratio",
+    "num": "gross_profit",
+    "den": "rev"
+   }
+  }
+ ],
+ "facts": [
+  {
+   "m": "rev",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "1,233,336",
+   "factor": 0.001,
+   "value": 1233.336,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 15,
+   "quote": "1,233,336",
+   "restated_in": null
+  },
+  {
+   "m": "gross_profit",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "372,764",
+   "factor": 0.001,
+   "value": 372.764,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 15,
+   "quote": "372,764",
+   "restated_in": null
+  },
+  {
+   "m": "net_loss",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "(241,051)",
+   "factor": -0.001,
+   "value": 241.05100000000002,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 15,
+   "quote": "(241,051)",
+   "restated_in": null
+  },
+  {
+   "m": "np_parent",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "(236,220)",
+   "factor": -0.001,
+   "value": 236.22,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 16,
+   "quote": "(236,220)",
+   "restated_in": null
+  },
+  {
+   "m": "adj_net_loss",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "(208,036)",
+   "factor": -0.001,
+   "value": 208.036,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 16,
+   "quote": "(208,036)",
+   "restated_in": null
+  },
+  {
+   "m": "sga",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "(148,554)",
+   "factor": -0.001,
+   "value": 148.554,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 15,
+   "quote": "(148,554)",
+   "restated_in": null
+  },
+  {
+   "m": "rd",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "110,173",
+   "factor": 0.001,
+   "value": 110.173,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 20,
+   "quote": "110,173",
+   "restated_in": null
+  },
+  {
+   "m": "mau",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "14,392",
+   "factor": 0.001,
+   "value": 14.392,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 6,
+   "quote": "14,392",
+   "restated_in": null
+  },
+  {
+   "m": "mpu",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "1,027",
+   "factor": 0.001,
+   "value": 1.027,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 6,
+   "quote": "1,027",
+   "restated_in": null
+  },
+  {
+   "m": "arppu",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "200.2",
+   "factor": 1,
+   "value": 200.2,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 6,
+   "quote": "200.2",
+   "restated_in": null
+  },
+  {
+   "m": "new_reg",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "47,297",
+   "factor": 0.001,
+   "value": 47.297000000000004,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 6,
+   "quote": "47,297",
+   "restated_in": null
+  },
+  {
+   "m": "rev_overseas",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "176,376",
+   "factor": 0.001,
+   "value": 176.376,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 45,
+   "quote": "其他國家╱地區                         166,841          9,535        —       176,376",
+   "restated_in": null
+  },
+  {
+   "m": "total_assets",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "6,847,702",
+   "factor": 0.001,
+   "value": 6847.702,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 5,
+   "quote": "6,847,702",
+   "restated_in": null
+  },
+  {
+   "m": "total_liabilities",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "1,354,280",
+   "factor": 0.001,
+   "value": 1354.28,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 5,
+   "quote": "1,354,280",
+   "restated_in": null
+  },
+  {
+   "m": "total_equity",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "5,493,422",
+   "factor": 0.001,
+   "value": 5493.4220000000005,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 5,
+   "quote": "5,493,422",
+   "restated_in": null
+  },
+  {
+   "m": "eps_basic",
+   "q": "2024Q2",
+   "kind": "Q",
+   "raw": "(8.58)",
+   "factor": -1.0,
+   "value": 8.58,
+   "file": "2024Q2_earnings_中手游_Interim_Report.txt",
+   "page": 5,
+   "quote": "(8.58) 分",
+   "restated_in": null
+  }
+ ]
+}
